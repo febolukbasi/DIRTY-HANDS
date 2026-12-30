@@ -500,6 +500,15 @@ def gloves_x(m):
     for s in(-1,1):
         m.box('enamel_red',s*.07,0,0,.09,.16,.02,.01,rz=s*8)
         for i in range(4): m.box('enamel_red',s*.07-.033+i*.022,.115,.0,.018,.08,.017,.007,rz=s*4)
+@model
+def long_clock(m):
+    m.box('wood_dark',0,0,0,.62,.36,.34,.02).box('wood_dark',0,0,.34,.44,.28,1.2,.012).box('wood_dark',0,0,1.54,.6,.36,.62,.02).box('wood_mid',0,0,2.16,.66,.4,.08,.02).box('ink',0,-.142,.44,.26,.006,1.0,0).box('brass',0,-.15,.62,.13,.012,.13,.06).box('brass',0,-.148,.74,.014,.008,.62,0)
+    m.box('ivory',0,-.183,1.62,.44,.008,.44,.004)
+    for i in range(12): a=i*math.pi/6; m.box('ink',math.sin(a)*.18,-.189,1.84+math.cos(a)*.18-.02,.016,.004,.04,0)
+    m.box('ink',.05,-.192,1.8,.1,.005,.016,0,rz=0).box('ink',.07,-.194,1.77,.15,.005,.012,0)
+    for i in range(5): m.box('glass_clear',-.12+i*.06,-.2,1.64+(i*7%5)*.07,.05,.003,.1,0)
+@model
+def safe_x(m): m.box('iron',0,0,0,.66,.58,.9,.03).box('enamel_green',0,-.292,.06,.56,.02,.78,.01).box('brass',-.12,-.32,.44,.12,.05,.12,.05).box('steel',.14,-.33,.46,.16,.03,.03,.008).box('steel',.2,-.33,.4,.03,.03,.15,.008)
 # --- morgue / court
 @model
 def slab_table(m):

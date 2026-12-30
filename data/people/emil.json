@@ -1,0 +1,34 @@
+{
+ "name": "Emil Sault",
+ "voice": "",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.69,
+  "skin": "#bdb6aa",
+  "age": 0.9,
+  "width": 0.94,
+  "nose": 1.1,
+  "hair": "short",
+  "hair_c": "#c8c4ba",
+  "brow_thick": 0.5,
+  "iris": "#5a5a5a",
+  "dead": true,
+  "wound": true,
+  "curl": 0.5,
+  "outfit": {
+   "kind": "suit",
+   "color": "#4a1f22",
+   "legs": "#1f1d20",
+   "shirt": "#cfc9ba",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "Yes?",
+  "Still me.",
+  "..."
+ ]
+}

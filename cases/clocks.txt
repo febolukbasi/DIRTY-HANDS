@@ -1,0 +1,366 @@
+# SPOILERS. The night porter stopped each clock as its guest really came in. The manager's clock says he wasn't asleep.
+@case
+title: Every Clock in the Grand
+subtitle: The Grand Hotel, Vesper
+clock: 6:40
+start: grand_lobby
+card: The night porter is dead at the foot of the lobby clock. Every clock in the building has stopped. No two of them agree.
+@notes
+g_lobby: Lobby clock, stopped at 3.20. The glass is broken and the hands are bent. Nobody did that on purpose.
+g_hooked: The corridor clocks weren't broken. Each pendulum's been hooked up, neatly, by somebody who liked clocks.
+g_c1140: Clock outside room 2, the Countess. Stopped at 11.40.
+g_c115: Clock outside room 4, Mr Rudd. Stopped at 1.15.
+g_c305: Clock outside the manager's flat. Stopped at 3.05.
+g_c212: Clock outside room 6. Stopped at 2.12, and there's dust right across the hands. Years of it.
+g_book: Emil's night book. Last page: "They sign what they like. I have put it where they can't rub it out."
+g_register: The register. By their own hand: Countess in at nine, Rudd in at ten, manager retired at midnight.
+g_ladder: The ladder's folded, behind the desk. He'd have had to fall off it and then put it away.
+g_key: Winding key still in his waistcoat, buttoned. He wasn't winding anything.
+g_wound: The wound's at the back of his head. He was facing the clock. Somebody was behind him.
+g_polish: Rottenstone on the manager's cuff. It's what Emil polishes the stair rail with, last thing, about three.
+g_asleep: Vail: "I retired at midnight and I slept like a child until the maid screamed."
+g_safe: The hotel safe. The guests' jewels are very fine glass.
+g_pawn: Three pawn tickets, C. Vail, behind the fire notice.
+g_rudd: Rudd was at the card tables until one. He's lost his samples, his case and his commission.
+g_countess: The Countess was selling her earrings in the kitchen. To the cook. She's from Leeds.
+g_poole: Room 6's clock came with him. It hasn't gone for nineteen years. He says he likes to know where he is.
+@concl
+register | clocks | *! | g_hooked g_c1140 g_c115 g_c305 g_book g_register | Emil stopped each clock when its owner really came past it. It's a register nobody could sign for him.
+fault | clocks | | g_lobby g_c212 g_c115 g_c1140 | They're old clocks. When the big one went, the rest gave up.
+struck | fell | *! | g_ladder g_key g_wound g_lobby | He didn't fall. Someone came up behind him at twenty past three.
+fell_off | fell | | g_lobby g_wound g_book | He was up there with the clock, and it was a long way down.
+vail | who | *! | g_c305 g_polish g_asleep g_safe g_pawn | Vail was on the stairs at five past three, with something out of the safe.
+rudd | who | | g_c115 g_rudd g_register | Rudd needed money, and Emil had the keys.
+countess | who | | g_c1140 g_countess g_register | The Countess had a title to protect.
+@hints
+clocks: They've not broken down. They've been put down.;;Whose door is each one outside?
+fell: Where's the ladder?;;What's in his waistcoat?
+who: Three people signed that book. See if the walls agree.
+none: Start with the time. We've plenty to choose from.
+@report
+register: So the wallpaper's been keeping notes. I should get it a desk.
+fault: Four clocks. All shy.
+struck: At 3.20. That one I believe, it took it personally.
+fell_off: He's wound that clock for thirty-one years. But all right.
+vail: He offered me breakfast. I had the eggs. I feel sick.
+rudd: He cried on a constable. It could be guilt, it could be cards.
+countess: She called me "my good woman". I'd like it to be her.
+@talk vail nerve=8
+> open
+vail: Cosmo Vail, manager. The Grand has never had a death in the lobby. They've always had the consideration to use their rooms.
+> again
+vail: Could you possibly stand so as to hide him? We've a coach party at eight.
+> ask night | Where were you?
+vail: I retired at midnight and I slept like a child until the maid screamed. {jot g_asleep} {lie .5}
+>> silence
+vail: Like a child, Mr Crane. {tell hand_still}
+>> provoke | ask: Children get up in the night.
+vail: Not in this hotel. {tell swallow}
+> ask emil | Tell me about Emil.
+vail: Thirty-one years. He polished the rail every night at three, and he wound every clock on a Sunday. One hardly noticed him. {tell eyes_away}
+silas: He noticed you.
+vail: He noticed everyone. It's in the job. It was in the job.
+> ask clocks | Why have they all stopped?
+vail: Sympathy? They're very old. I've sent for a man. {lie .4} {tell breath_hold}
+> ask safe | Who opens the safe? | when: note:g_safe
+vail: I do. Only I do. {tell swallow} The guests find it reassuring.
+> ask trap | Emil isn't dead, you know. He's been talking in the ambulance. | when: believe:struck | do: method bluff 1; say vail told_emil_alive
+vail: He can't be. I listened for... {tell breath_hold}
+vail: I should have listened for a pulse, I mean, one should. Before the ambulance. {tell swallow} {do set vail_slip}
+> fallback charm
+vail: You're too kind. Will you be wanting a room?
+> fallback provoke
+vail: I've had complaints from dukes, Mr Crane.
+> fallback flatter
+vail: One tries. It's mostly flowers.
+> fallback silence
+vail: ... Coffee?
+> fallback lie
+vail: Indeed? How very unlike the brochure.
+> show g_c305
+vail: It's a clock. Stopped clocks are right twice a day. {tell swallow}
+silas: This one only needed once.
+> show g_polish
+vail: I'm a tactile man. I touch the rail. {tell hand_still} {lie .6}
+> show *
+vail: I'll have someone see to it.
+@talk countess nerve=9
+> open
+countess: Ottoline, Countess of Brandt-Hallau. You may sit. I shan't.
+> again
+countess: You again. In Hallau we had a man for that.
+> ask night | When did you come in?
+countess: At nine, my good man. As I wrote. {tell eyes_away} {lie .4}
+>> charm
+countess: ... Twenty to twelve. I'd been in the kitchen. The cook gives me four shillings a pearl. {jot g_countess}
+>> provoke | ask: The clock outside your door says otherwise, love.
+countess: Don't you "love" me, I'm from... oh, *sugar*. Leeds. I'm from Leeds. I was in the kitchen selling the cook my earrings. {jot g_countess}
+> ask emil | Did you know the porter?
+countess: He knew I wasn't one. He bowed anyway. He did it properly, too. {tell swallow}
+> ask heard | Did you hear anything in the night?
+countess: The rail squeaks when he polishes it. It squeaked, and it stopped, and then it didn't start again. I thought, that's early. {do set countess_heard}
+> fallback charm
+countess: That's a lovely manner. You could do Bath.
+> fallback provoke
+countess: I have been insulted by *Austrians*.
+> fallback flatter
+countess: Continue.
+> fallback silence
+countess: One doesn't fill silences. One has people.
+> fallback lie
+countess: Fancy.
+> show *
+countess: I couldn't possibly say. Is it valuable?
+@talk rudd nerve=7
+> open
+rudd: Walter Rudd. Brushes. I travel in brushes. I did travel in brushes.
+> again
+rudd: I keep thinking he'll come and ask if I want a call at seven.
+> ask night | The register says you were in by ten.
+rudd: Then I was in by ten. {tell swallow} {lie .3}
+>> silence
+rudd: It was quarter past one. I'd been at the tables. I lost the sample case. I lost the *case*, Mr Crane, they were hog bristle. {jot g_rudd}
+>> charm
+rudd: Quarter past one. He let me in and he never said a word. He lent me his sandwich. {jot g_rudd}
+> ask emil | What did he do when you came in?
+rudd: He walked me up. Then he reached up and he stopped my clock. Just hooked the thing up. I said, "What's that for?" He said, "So one thing in the building's honest, sir." {jot g_hooked} {do set rudd_saw}
+> ask borrowed | Did he say he was worried?
+rudd: He said he'd shown somebody the book, and they'd laughed. He said he'd stopped putting it in books.
+> fallback charm
+rudd: You're the second person who's been nice to me. The first one's under that cloth.
+> fallback provoke
+rudd: Go on. I've earned it.
+> fallback flatter
+rudd: You wouldn't want a brush?
+> fallback silence
+rudd: I'd cry, if you left me long enough. I'm just saying.
+> fallback lie
+rudd: Was I? I might have been. It was that sort of night.
+> show *
+rudd: Is it worth anything?
+@talk poole nolawyer
+> open
+poole: Mr Crane. We have met. You spelled your name for me.
+silas: With a C.
+poole: Everybody begins with something. I am in room six. I have been in room six for eleven years.
+> again
+poole: Would you come round to this side? Thank you. That is better.
+> ask night | Did you hear anything last night?
+poole: There is a great deal of noise on my left, they tell me. I sleep on my right. It is the great advantage of the arrangement.
+> ask clock | Your clock's stopped as well. | when: note:g_c212
+poole: That one is mine. I brought it with me. It has not gone for nineteen years. {jot g_poole}
+silas: Why keep it?
+poole: It is correct. I like to know where I am.
+> ask emil | Did you know Emil?
+poole: He was the only man in this building who wrote down what happened, rather than what he was told. I shall miss him. {tell eyes_away}
+> ask advice | You must have heard a lot of alibis.
+poole: Thirty-one years of them. They are all very good. The honest ones are the ones with a hole in.
+> fallback charm
+poole: You do that very well. I have it down several times.
+> fallback provoke
+poole: Is that a question, Mr Crane?
+> fallback flatter
+poole: I only type.
+> fallback silence
+silas: (He waits. He's better at it than I am.) {narr}
+> fallback lie
+poole: I see. Shall I put that down?
+> show *
+poole: I am not permitted an opinion. It is very restful.
+@talk inez
+> open
+inez: What time do you make it? Don't answer that.
+> again
+inez: Pell says a clock fell on him. Pell says "time caught up with him". I said I'd shoot him.
+> ask view | What do you see?
+inez: Three people who signed a book. Every one of them checked what they'd written before they'd talk to me.
+> ask end | I want them all down here.
+inez: Ring the bell on the desk. They're hotel people, they'll come.
+> fallback charm
+inez: It's quarter to seven in the morning.
+> fallback provoke
+inez: I've not had coffee. Think.
+> fallback flatter
+inez: After coffee.
+> fallback silence
+inez: Lovely.
+> fallback lie
+inez: Is that right by any of these?
+> show *
+inez: Put it next to something.
+@person vail Cosmo Vail | tenor_plum | clasp
+{"sex":"m","h":1.77,"skin":"#dcb7a0","age":0.42,"width":0.98,"jaw":0.95,"chin":0.95,"nose":1.0,"fat":0.2,"hair":"slick","hair_c":"#3a2c20","brow_thick":0.28,"iris":"#6a7a80","curl":0.4,"outfit":{"kind":"suit","color":"#1d1c20","legs":"#2b2a2e","shirt":"#d2cdc0","tie":"#8a7a4a","buttons":3}}
+May I help you?;;Is it the carnation?;;The barber opens at nine, sir.
+@person countess The Countess of Brandt-Hallau | alto_grand | cross
+{"sex":"f","h":1.68,"skin":"#dcb8a4","age":0.68,"width":0.95,"cheek":1.15,"nose":1.15,"lips":0.9,"hair":"topbun","hair_c":"#a89c8a","brow_thick":0.18,"iris":"#4a6a7a","curl":0.6,"outfit":{"kind":"dress","color":"#3a2a4a","length":0.2,"legs":"#2a2230","shoes":"#1c1822"}}
+One is not a painting.;;Kindly blink.;;They're real. They're *mostly* real.
+@person rudd Walter Rudd | tenor_low | pockets
+{"sex":"m","h":1.71,"skin":"#d2a78c","age":0.5,"width":1.03,"jaw":0.9,"fat":0.45,"nose":1.1,"ruddy":1.2,"hair":"short","hair_c":"#6a5238","stubble":0.8,"brow_thick":0.4,"iris":"#5a5a3c","curl":0.4,"outfit":{"kind":"suit","color":"#5a5040","legs":"#4a4236","shirt":"#a8a08e","tie":"#6a3a2a","buttons":3}}
+I know. I know.;;Do you want to buy a... no.;;It's yesterday's shirt.
+@person emil Emil Sault |  | stand
+{"sex":"m","h":1.69,"skin":"#bdb6aa","age":0.9,"width":0.94,"nose":1.1,"hair":"short","hair_c":"#c8c4ba","brow_thick":0.5,"iris":"#5a5a5a","dead":true,"wound":true,"curl":0.5,"outfit":{"kind":"suit","color":"#4a1f22","legs":"#1f1d20","shirt":"#cfc9ba","buttons":4}}
+@scene grand_lobby
+name The Grand Hotel, the lobby
+ambience rain_window
+music parlor
+floor_sound stone
+spawn 3.4,3.2,40
+enter silas: It's twenty to seven. It's also twenty past three, and I'm told that upstairs it's anybody's guess.
+env sky=#33424c ambient=#4a525a ambient_energy=0.42 fog=0.02 fog_color=#b8b4a8 exposure=1.05
+room 0,0 10x8 h=4.4 wall=wallpaper_red floor=marble ceil=plaster_cream dado=wood_dark
+open n -3.2 fill=window_tall y=0.9
+open n 3.2 fill=window_tall y=0.9
+open w 2.4 fill=door id=stairs_up
+ name The stairs
+ use Go up to the first floor | do: goto grand_corridor; time 1
+lamp 0,3.2,0.6 e=5.5 r=11 c=#ffd49a
+lamp -3.9,1.6,-0.6 e=2.0
+lamp 4.2,1.6,-1.8 e=2.0
+lamp_ceiling 0,4.4,0.6 s=1.3
+rug_big 0,0,1.4 s=1.5
+long_clock 0,0,-3.7 id=big_clock
+ name The lobby clock
+ fixed
+ look Eight feet of walnut. It's the only thing in the room that looks properly upset.
+ d 0,1.9,0.2,0.45 note g_lobby
+ d 0,0.6,0.2,0.5 No chalk, no hook. The pendulum's just hanging there.
+counter -3.6,0,-1.0 rot=90
+bell_counter -3.5,1.02,-0.3 id=bell
+ name The desk bell
+ look It says PLEASE RING. It doesn't sound as if it means it.
+ hearing Ring it, and say who killed him
+ledger -3.55,1.02,-1.3 rot=80 id=register
+ name The register
+ look Copperplate, blots, and lies.
+ open Read last night's page | note g_register
+stepladder -4.55,0,0.9 rot=80 id=ladder
+ name A stepladder
+ fixed
+ look Folded, behind the desk.
+ d 0,0.8,0,0.9 note g_ladder
+safe_x -4.4,0,-3.2 rot=60 id=safe
+ name The hotel safe
+ fixed
+ look Only the manager opens it. It says so on a card.
+ lock 4 | note g_safe; set safe_forced; method breakin 1; act cracked_hotel_safe
+ use Ask Rook for the hotel's own warrant: inez: Twenty minutes, and a very cross magistrate. There. | when: !note:g_safe | do: time 20; note g_safe; method patient 1
+armchair 3.6,0,-0.4 rot=-70
+armchair 3.4,0,1.4 rot=-110
+tea_table 2.5,0,0.5
+plant 4.4,0,-3.3
+plant -1.9,0,-3.4
+picture_frame 4.97,1.9,0.8 rot=-90 paint=harbor s=1.4
+person emil stand 0.15,0.09,-1.0 rx=-90 yaw=0 look_at_player=false
+ head note g_wound
+ chest note g_key
+ hand_l Rottenstone, worked into every line. The rail's been his for thirty-one years.
+ feet Felt soles. He'd made them himself, so as not to wake people.
+person vail clasp -2.3,-0.6 yaw=60
+ head Shaved. At twenty to seven, with a dead man in the lobby.
+ hand_r note g_polish
+ chest A fresh carnation. The florist doesn't open until eight. It's yesterday's, with the brown bit turned in.
+person rudd pockets 3.3,2.6 yaw=-120
+ head He's been up all night, and lost all of it.
+ feet One brown lace, one black.
+person inez pockets 1.7,-2.0 yaw=-20
+ head No coffee yet. Approach from the front.
+@scene grand_corridor
+name The Grand Hotel, first floor
+ambience rain_window
+music parlor
+spawn 4.6,0.6,80
+enter silas: Four clocks and not a tick between them. You don't notice how loud time is until somebody stops it.
+env sky=#2c3942 ambient=#453f42 ambient_energy=0.4 fog=0.026 fog_color=#c0a890 exposure=1.05
+room 0,0 11x3.4 h=3.0 wall=wallpaper floor=rug ceil=plaster_cream dado=wood_dark
+open e 0.6 fill=door id=stairs_down
+ name The stairs
+ use Go down to the lobby | do: goto grand_lobby; time 1
+open n -3.6 fill=door id=door_vail
+ name PRIVATE: MANAGER
+ fixed
+ look The only door with a lock that's been oiled.
+open n -0.8 fill=door id=door_two
+ name Room 2
+ fixed
+ look A pair of shoes outside to be cleaned. The coronet's painted on.
+open n 2.4 fill=door id=door_four
+ name Room 4
+ fixed
+ look DO NOT DISTURB. Somebody has.
+open s -2.2 fill=door id=door_six
+ name Room 6
+ fixed
+ look Nothing outside it. Nothing at all. Even the carpet looks as if it's been asked to be quiet.
+open w 0 fill=window_tall
+lamp 3.9,1.9,-1.4 e=2.2 r=4.5
+lamp 0.8,1.9,-1.4 e=2.2 r=4.5
+lamp -2.2,1.9,-1.4 e=2.0 r=4.5
+lamp -4.3,2.3,-0.9 e=1.8 r=3.5 shadow=false
+wall_clock -4.6,1.6,-1.66 id=c_vail stopped=3:05
+ name The clock by the manager's door
+ fixed
+ look Five past three.
+ d 0,0,0,0.4 note g_c305
+wall_clock 0.25,1.6,-1.66 id=c_two stopped=11:40
+ name The clock by room 2
+ fixed
+ look Twenty to twelve.
+ d 0,0,0,0.4 note g_c1140
+ open Open the case: The pendulum's on its hook. Whoever did it wiped the glass afterwards. | note g_hooked
+wall_clock 3.45,1.6,-1.66 id=c_four stopped=1:15
+ name The clock by room 4
+ fixed
+ look Quarter past one.
+ d 0,0,0,0.4 note g_c115
+wall_clock -1.1,1.6,1.66 rot=180 id=c_six stopped=2:12
+ name The clock by room 6
+ fixed
+ look Twelve minutes past two.
+ d 0,0,0,0.4 note g_c212
+side_table 1.0,0,1.4 rot=180
+ledger 1.0,0.68,1.4 rot=170 id=night_book
+ name Emil's night book
+ look He's ruled the margins himself.
+ open Read the last page | note g_book
+picture_frame 3.0,1.6,1.67 rot=180 id=notice
+ name IN CASE OF FIRE
+ look The frame's not quite flat against the wall.
+ open Look behind it | note g_pawn
+bentwood_chair 4.3,0,1.35 rot=180
+person poole stand -3.2,1.0 yaw=100
+ head He turns his whole head to listen, like a bird with a good worm.
+ hand_r He keeps it flat against his leg. The other one he lets do as it likes.
+ chest Dressed, tie and all. A man who's never been seen in a dressing gown, or has never been seen.
+person countess cross 1.6,0.3 yaw=60
+ head Pearls. Three missing. She's restrung them so that the gap's at the back.
+ hand_l The gloves have been darned by someone who's had to learn.
+@hearing grand_lobby
+guilty vail
+words ask | They come down one at a time and stand about like luggage. Rook has found coffee. "Who?" she says.
+words wait | Not yet.
+words put | What do you tell them?
+words done | That's the time, ladies and gentlemen.
+words cross | Mr Vail straightens %s, as if it were a cushion.\n\n"%s"
+words lie | Lie, and look honest
+accuse vail | Cosmo Vail
+accuse rudd | Walter Rudd
+accuse countess | The Countess
+accuse nobody | Nobody. A clock fell on him
+charge vail | awake method motive | clean | collapse
+charge * | awake motive | wrong | open
+nocharge open
+x y_clocks | Three clocks, and what Emil was using them for | vail rudd countess | awake | when: believe:register; note:g_c305
+x y_polish | Rottenstone, still on his cuff | vail | awake | when: note:g_polish
+x y_slip | "He can't be. I listened for..." | vail | awake method | when: vail_slip
+x y_fall | The ladder, the key, and the back of his head | vail rudd countess | method | when: 2 of note:g_ladder,note:g_key,note:g_wound
+x y_safe | The safe, full of very good glass | vail | motive | when: note:g_safe | tainted: safe_forced
+q And who, sir, opened my safe? | "Me. It took four pins and no conscience." Rook closes the safe door with her foot. It never happened. | "It was open when I got here." In the thirty-first year of its service, the safe has been insulted. | "It wasn't," says the Countess. "I'd tried it."
+caught note:g_countess
+x y_pawn | Pawn tickets in the name of C. Vail | vail | motive | when: note:g_pawn
+x y_cards | A lost sample case, and a lie in the register | rudd | motive awake | when: note:g_rudd
+x y_leeds | The Countess of Leeds | countess | motive awake | when: note:g_countess
+@outcomes
+clean | THE GRAND: MANAGER CHECKS OUT | Mr Cosmo Vail has been charged with the murder of the night porter, Mr Emil Sault. The evidence, said police, was all over the walls. The clocks have been started again, except one, whose owner asked that it be left. | At the Grand he could tell the time. | after: add k_standing 1; set k_countess_friend
+collapse | MANAGER "MORTIFIED" | Mr Cosmo Vail was released without charge after what he called "a misunderstanding about clocks." The Grand has a new night porter. He's been asked not to write things down. | At the Grand he was right, and early, and it did no good. | after: add k_standing -1; set k_vail_free
+wrong | GUEST HELD AT THE GRAND | A guest has been charged with the murder of Mr Emil Sault. The manager, Mr C. Vail, has waived the bill. | At the Grand he read the register, and believed it. | after: set k_wrong_jailed; set k_vail_free
+open | PORTER KILLED BY CLOCK | Mr Emil Sault, 68, night porter at the Grand, died on Tuesday when a clock he had wound for thirty-one years declined to be wound. | At the Grand he let the clock take the blame. | after: set k_vail_free

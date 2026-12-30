@@ -61,7 +61,9 @@
    "statement": "It starts with the Harrow Ferry.",
    "from": [
     "z_photo_ferry",
-    "z_file"
+    "z_file",
+    "g_c212",
+    "g_poole"
    ],
    "true": true
   }
@@ -76,6 +78,11 @@
    "id": "dead_by_eight",
    "label": "Larch Close. The victim rang it in himself",
    "blurb": "He's still there. He says to come before eight."
+  },
+  {
+   "id": "clocks",
+   "label": "The Grand Hotel. The porter, and every clock",
+   "blurb": "All stopped. All different. The manager would like it kept quiet, which it is."
   }
  ],
  "radio": [

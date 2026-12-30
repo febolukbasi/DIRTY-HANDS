@@ -1,0 +1,439 @@
+{
+ "vail": {
+  "nerve": 8,
+  "open": [
+   "vail: Cosmo Vail, manager. The Grand has never had a death in the lobby. They've always had the consideration to use their rooms."
+  ],
+  "again": [
+   "vail: Could you possibly stand so as to hide him? We've a coach party at eight."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "Where were you?",
+    "lines": [
+     {
+      "t": "vail: I retired at midnight and I slept like a child until the maid screamed.",
+      "jot": "g_asleep",
+      "lie": 0.5
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "vail: Like a child, Mr Crane.",
+        "tell": "hand_still"
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "Children get up in the night.",
+      "lines": [
+       {
+        "t": "vail: Not in this hotel.",
+        "tell": "swallow"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "emil",
+    "ask": "Tell me about Emil.",
+    "lines": [
+     {
+      "t": "vail: Thirty-one years. He polished the rail every night at three, and he wound every clock on a Sunday. One hardly noticed him.",
+      "tell": "eyes_away"
+     },
+     "silas: He noticed you.",
+     "vail: He noticed everyone. It's in the job. It was in the job."
+    ]
+   },
+   {
+    "id": "clocks",
+    "ask": "Why have they all stopped?",
+    "lines": [
+     {
+      "t": "vail: Sympathy? They're very old. I've sent for a man.",
+      "lie": 0.4,
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "safe",
+    "ask": "Who opens the safe?",
+    "when": "note:g_safe",
+    "lines": [
+     {
+      "t": "vail: I do. Only I do. The guests find it reassuring.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "Emil isn't dead, you know. He's been talking in the ambulance.",
+    "when": "believe:struck",
+    "do": [
+     "method bluff 1",
+     "say vail told_emil_alive"
+    ],
+    "lines": [
+     {
+      "t": "vail: He can't be. I listened for...",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "vail: I should have listened for a pulse, I mean, one should. Before the ambulance.",
+      "tell": "swallow",
+      "do": [
+       "set vail_slip"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "vail: You're too kind. Will you be wanting a room?"
+   ],
+   "provoke": [
+    "vail: I've had complaints from dukes, Mr Crane."
+   ],
+   "flatter": [
+    "vail: One tries. It's mostly flowers."
+   ],
+   "silence": [
+    "vail: ... Coffee?"
+   ],
+   "lie": [
+    "vail: Indeed? How very unlike the brochure."
+   ]
+  },
+  "show": {
+   "g_c305": {
+    "lines": [
+     {
+      "t": "vail: It's a clock. Stopped clocks are right twice a day.",
+      "tell": "swallow"
+     },
+     "silas: This one only needed once."
+    ]
+   },
+   "g_polish": {
+    "lines": [
+     {
+      "t": "vail: I'm a tactile man. I touch the rail.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "vail: I'll have someone see to it."
+    ]
+   }
+  }
+ },
+ "countess": {
+  "nerve": 9,
+  "open": [
+   "countess: Ottoline, Countess of Brandt-Hallau. You may sit. I shan't."
+  ],
+  "again": [
+   "countess: You again. In Hallau we had a man for that."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "When did you come in?",
+    "lines": [
+     {
+      "t": "countess: At nine, my good man. As I wrote.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ],
+    "press": {
+     "charm": {
+      "lines": [
+       {
+        "t": "countess: ... Twenty to twelve. I'd been in the kitchen. The cook gives me four shillings a pearl.",
+        "jot": "g_countess"
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "The clock outside your door says otherwise, love.",
+      "lines": [
+       {
+        "t": "countess: Don't you \"love\" me, I'm from... oh, *sugar*. Leeds. I'm from Leeds. I was in the kitchen selling the cook my earrings.",
+        "jot": "g_countess"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "emil",
+    "ask": "Did you know the porter?",
+    "lines": [
+     {
+      "t": "countess: He knew I wasn't one. He bowed anyway. He did it properly, too.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "heard",
+    "ask": "Did you hear anything in the night?",
+    "lines": [
+     {
+      "t": "countess: The rail squeaks when he polishes it. It squeaked, and it stopped, and then it didn't start again. I thought, that's early.",
+      "do": [
+       "set countess_heard"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "countess: That's a lovely manner. You could do Bath."
+   ],
+   "provoke": [
+    "countess: I have been insulted by *Austrians*."
+   ],
+   "flatter": [
+    "countess: Continue."
+   ],
+   "silence": [
+    "countess: One doesn't fill silences. One has people."
+   ],
+   "lie": [
+    "countess: Fancy."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "countess: I couldn't possibly say. Is it valuable?"
+    ]
+   }
+  }
+ },
+ "rudd": {
+  "nerve": 7,
+  "open": [
+   "rudd: Walter Rudd. Brushes. I travel in brushes. I did travel in brushes."
+  ],
+  "again": [
+   "rudd: I keep thinking he'll come and ask if I want a call at seven."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "The register says you were in by ten.",
+    "lines": [
+     {
+      "t": "rudd: Then I was in by ten.",
+      "tell": "swallow",
+      "lie": 0.3
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "rudd: It was quarter past one. I'd been at the tables. I lost the sample case. I lost the *case*, Mr Crane, they were hog bristle.",
+        "jot": "g_rudd"
+       }
+      ]
+     },
+     "charm": {
+      "lines": [
+       {
+        "t": "rudd: Quarter past one. He let me in and he never said a word. He lent me his sandwich.",
+        "jot": "g_rudd"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "emil",
+    "ask": "What did he do when you came in?",
+    "lines": [
+     {
+      "t": "rudd: He walked me up. Then he reached up and he stopped my clock. Just hooked the thing up. I said, \"What's that for?\" He said, \"So one thing in the building's honest, sir.\"",
+      "jot": "g_hooked",
+      "do": [
+       "set rudd_saw"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "borrowed",
+    "ask": "Did he say he was worried?",
+    "lines": [
+     "rudd: He said he'd shown somebody the book, and they'd laughed. He said he'd stopped putting it in books."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "rudd: You're the second person who's been nice to me. The first one's under that cloth."
+   ],
+   "provoke": [
+    "rudd: Go on. I've earned it."
+   ],
+   "flatter": [
+    "rudd: You wouldn't want a brush?"
+   ],
+   "silence": [
+    "rudd: I'd cry, if you left me long enough. I'm just saying."
+   ],
+   "lie": [
+    "rudd: Was I? I might have been. It was that sort of night."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "rudd: Is it worth anything?"
+    ]
+   }
+  }
+ },
+ "poole": {
+  "nerve": 99,
+  "open": [
+   "poole: Mr Crane. We have met. You spelled your name for me.",
+   "silas: With a C.",
+   "poole: Everybody begins with something. I am in room six. I have been in room six for eleven years."
+  ],
+  "again": [
+   "poole: Would you come round to this side? Thank you. That is better."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "Did you hear anything last night?",
+    "lines": [
+     "poole: There is a great deal of noise on my left, they tell me. I sleep on my right. It is the great advantage of the arrangement."
+    ]
+   },
+   {
+    "id": "clock",
+    "ask": "Your clock's stopped as well.",
+    "when": "note:g_c212",
+    "lines": [
+     {
+      "t": "poole: That one is mine. I brought it with me. It has not gone for nineteen years.",
+      "jot": "g_poole"
+     },
+     "silas: Why keep it?",
+     "poole: It is correct. I like to know where I am."
+    ]
+   },
+   {
+    "id": "emil",
+    "ask": "Did you know Emil?",
+    "lines": [
+     {
+      "t": "poole: He was the only man in this building who wrote down what happened, rather than what he was told. I shall miss him.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "advice",
+    "ask": "You must have heard a lot of alibis.",
+    "lines": [
+     "poole: Thirty-one years of them. They are all very good. The honest ones are the ones with a hole in."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "poole: You do that very well. I have it down several times."
+   ],
+   "provoke": [
+    "poole: Is that a question, Mr Crane?"
+   ],
+   "flatter": [
+    "poole: I only type."
+   ],
+   "silence": [
+    {
+     "t": "silas: (He waits. He's better at it than I am.)",
+     "narr": true
+    }
+   ],
+   "lie": [
+    "poole: I see. Shall I put that down?"
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "poole: I am not permitted an opinion. It is very restful."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: What time do you make it? Don't answer that."
+  ],
+  "again": [
+   "inez: Pell says a clock fell on him. Pell says \"time caught up with him\". I said I'd shoot him."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you see?",
+    "lines": [
+     "inez: Three people who signed a book. Every one of them checked what they'd written before they'd talk to me."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want them all down here.",
+    "lines": [
+     "inez: Ring the bell on the desk. They're hotel people, they'll come."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: It's quarter to seven in the morning."
+   ],
+   "provoke": [
+    "inez: I've not had coffee. Think."
+   ],
+   "flatter": [
+    "inez: After coffee."
+   ],
+   "silence": [
+    "inez: Lovely."
+   ],
+   "lie": [
+    "inez: Is that right by any of these?"
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Put it next to something."
+    ]
+   }
+  }
+ }
+}

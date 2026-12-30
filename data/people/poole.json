@@ -2,7 +2,8 @@
  "name": "Ansel Poole",
  "voice": "tenor_paper",
  "poses": [
-  "type"
+  "type",
+  "stand"
  ],
  "look": {
   "sex": "m",

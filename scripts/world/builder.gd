@@ -468,6 +468,8 @@ func tick(time: float, st: StateData) -> void:
 	var h: float = float(st.clock) + st.num("clock_frac")
 	for id: String in props:
 		var p: Prop = props[id]
+		if p.data.has("stopped"):
+			_hands(p, Rules.parse_time(p.data["stopped"]))
 		if p.data.get("clock", false):
 			var mh: Node3D = p.part("minute")
 			var hh: Node3D = p.part("hour")
@@ -479,3 +481,11 @@ func tick(time: float, st: StateData) -> void:
 			var arm: Node3D = p.part("arm")
 			if arm != null:
 				arm.rotation.z = sin(time * PI * 1.2) * 0.5
+
+
+func _hands(p: Prop, t: int) -> void:
+	var mh: Node3D = p.part("minute")
+	var hh: Node3D = p.part("hour")
+	if mh != null and hh != null:
+		mh.rotation.z = -TAU * (t % 60) / 60.0
+		hh.rotation.z = -TAU * fmod(t / 60.0, 12.0) / 12.0

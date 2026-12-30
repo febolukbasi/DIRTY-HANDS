@@ -1,0 +1,451 @@
+{
+ "env": {
+  "sky": "#33424c",
+  "ambient": "#4a525a",
+  "ambient_energy": 0.42,
+  "fog": 0.02,
+  "fog_color": "#b8b4a8",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    10.0,
+    8.0
+   ],
+   "h": 4.4,
+   "wall": "wallpaper_red",
+   "floor": "marble",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "n",
+     "x": -3.2,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.9,
+     "fill": "window_tall"
+    },
+    {
+     "side": "n",
+     "x": 3.2,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.9,
+     "fill": "window_tall"
+    },
+    {
+     "side": "w",
+     "x": 2.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "stairs_up",
+     "x_": {
+      "name": "The stairs",
+      "use": {
+       "label": "Go up to the first floor",
+       "do": [
+        "goto grand_corridor",
+        "time 1"
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -3.2,
+    2.0904,
+    -6.5
+   ],
+   "to": [
+    -1.92,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    3.2,
+    2.0904,
+    -6.5
+   ],
+   "to": [
+    1.92,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    3.2,
+    0.6
+   ],
+   "color": "#ffd49a",
+   "energy": 5.5,
+   "range": 11.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.9,
+    1.6,
+    -0.6
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    4.2,
+    1.6,
+    -1.8
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 5,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    4.4,
+    0.6
+   ],
+   "s": 1.3
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    0.0,
+    0.0,
+    1.4
+   ],
+   "s": 1.5
+  },
+  {
+   "m": "long_clock",
+   "at": [
+    0.0,
+    0.0,
+    -3.7
+   ],
+   "id": "big_clock",
+   "x": {
+    "name": "The lobby clock",
+    "fixed": true,
+    "look": "Eight feet of walnut. It's the only thing in the room that looks properly upset.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.9,
+       0.2
+      ],
+      "r": 0.45,
+      "note": "g_lobby"
+     },
+     {
+      "at": [
+       0.0,
+       0.6,
+       0.2
+      ],
+      "r": 0.5,
+      "say": "No chalk, no hook. The pendulum's just hanging there."
+     }
+    ]
+   }
+  },
+  {
+   "m": "counter",
+   "at": [
+    -3.6,
+    0.0,
+    -1.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    -3.5,
+    1.02,
+    -0.3
+   ],
+   "id": "bell",
+   "x": {
+    "name": "The desk bell",
+    "look": "It says PLEASE RING. It doesn't sound as if it means it.",
+    "use": {
+     "label": "Ring it, and say who killed him",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "ledger",
+   "at": [
+    -3.55,
+    1.02,
+    -1.3
+   ],
+   "rot": 80.0,
+   "id": "register",
+   "x": {
+    "name": "The register",
+    "look": "Copperplate, blots, and lies.",
+    "open": {
+     "label": "Read last night's page",
+     "note": "g_register"
+    }
+   }
+  },
+  {
+   "m": "stepladder",
+   "at": [
+    -4.55,
+    0.0,
+    0.9
+   ],
+   "rot": 80.0,
+   "id": "ladder",
+   "x": {
+    "name": "A stepladder",
+    "fixed": true,
+    "look": "Folded, behind the desk.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.8,
+       0.0
+      ],
+      "r": 0.9,
+      "note": "g_ladder"
+     }
+    ]
+   }
+  },
+  {
+   "m": "safe_x",
+   "at": [
+    -4.4,
+    0.0,
+    -3.2
+   ],
+   "rot": 60.0,
+   "id": "safe",
+   "x": {
+    "name": "The hotel safe",
+    "fixed": true,
+    "look": "Only the manager opens it. It says so on a card.",
+    "lock": {
+     "pins": 4,
+     "do": [
+      "note g_safe",
+      "set safe_forced",
+      "method breakin 1",
+      "act cracked_hotel_safe"
+     ]
+    },
+    "use": {
+     "label": "Ask Rook for the hotel's own warrant",
+     "say": "inez: Twenty minutes, and a very cross magistrate. There.",
+     "do": [
+      "time 20",
+      "note g_safe",
+      "method patient 1"
+     ],
+     "show_when": "!note:g_safe"
+    }
+   }
+  },
+  {
+   "m": "armchair",
+   "at": [
+    3.6,
+    0.0,
+    -0.4
+   ],
+   "rot": -70.0
+  },
+  {
+   "m": "armchair",
+   "at": [
+    3.4,
+    0.0,
+    1.4
+   ],
+   "rot": -110.0
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    2.5,
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "m": "plant",
+   "at": [
+    4.4,
+    0.0,
+    -3.3
+   ]
+  },
+  {
+   "m": "plant",
+   "at": [
+    -1.9,
+    0.0,
+    -3.4
+   ]
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    4.97,
+    1.9,
+    0.8
+   ],
+   "rot": -90.0,
+   "paint": "harbor",
+   "s": 1.4
+  }
+ ],
+ "people": [
+  {
+   "who": "emil",
+   "pose": "stand",
+   "at": [
+    0.15,
+    0.09,
+    -1.0
+   ],
+   "look_at_player": false,
+   "rx": -90.0,
+   "yaw": 0.0,
+   "details": {
+    "head": {
+     "note": "g_wound"
+    },
+    "chest": {
+     "note": "g_key"
+    },
+    "hand_l": {
+     "say": "Rottenstone, worked into every line. The rail's been his for thirty-one years."
+    },
+    "feet": {
+     "say": "Felt soles. He'd made them himself, so as not to wake people."
+    }
+   }
+  },
+  {
+   "who": "vail",
+   "pose": "clasp",
+   "at": [
+    -2.3,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "head": {
+     "say": "Shaved. At twenty to seven, with a dead man in the lobby."
+    },
+    "hand_r": {
+     "note": "g_polish"
+    },
+    "chest": {
+     "say": "A fresh carnation. The florist doesn't open until eight. It's yesterday's, with the brown bit turned in."
+    }
+   }
+  },
+  {
+   "who": "rudd",
+   "pose": "pockets",
+   "at": [
+    3.3,
+    0,
+    2.6
+   ],
+   "look_at_player": true,
+   "yaw": -120.0,
+   "details": {
+    "head": {
+     "say": "He's been up all night, and lost all of it."
+    },
+    "feet": {
+     "say": "One brown lace, one black."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.7,
+    0,
+    -2.0
+   ],
+   "look_at_player": true,
+   "yaw": -20.0,
+   "details": {
+    "head": {
+     "say": "No coffee yet. Approach from the front."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: It's twenty to seven. It's also twenty past three, and I'm told that upstairs it's anybody's guess."
+ ],
+ "name": "The Grand Hotel, the lobby",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   3.4,
+   0,
+   3.2
+  ],
+  "yaw": 40.0
+ }
+}

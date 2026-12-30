@@ -1,0 +1,405 @@
+{
+ "env": {
+  "sky": "#2c3942",
+  "ambient": "#453f42",
+  "ambient_energy": 0.4,
+  "fog": 0.026,
+  "fog_color": "#c0a890",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    11.0,
+    3.4
+   ],
+   "h": 3.0,
+   "wall": "wallpaper",
+   "floor": "rug",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 0.6,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "stairs_down",
+     "x_": {
+      "name": "The stairs",
+      "use": {
+       "label": "Go down to the lobby",
+       "do": [
+        "goto grand_lobby",
+        "time 1"
+       ]
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": -3.6,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "door_vail",
+     "x_": {
+      "name": "PRIVATE: MANAGER",
+      "fixed": true,
+      "look": "The only door with a lock that's been oiled."
+     }
+    },
+    {
+     "side": "n",
+     "x": -0.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "door_two",
+     "x_": {
+      "name": "Room 2",
+      "fixed": true,
+      "look": "A pair of shoes outside to be cleaned. The coronet's painted on."
+     }
+    },
+    {
+     "side": "n",
+     "x": 2.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "door_four",
+     "x_": {
+      "name": "Room 4",
+      "fixed": true,
+      "look": "DO NOT DISTURB. Somebody has."
+     }
+    },
+    {
+     "side": "s",
+     "x": -2.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "door_six",
+     "x_": {
+      "name": "Room 6",
+      "fixed": true,
+      "look": "Nothing outside it. Nothing at all. Even the carpet looks as if it's been asked to be quiet."
+     }
+    },
+    {
+     "side": "w",
+     "x": 0.0,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -8.0,
+    1.9103999999999999,
+    0.0
+   ],
+   "to": [
+    0.6,
+    0.2,
+    0.0
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.9,
+    1.9,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.2,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.8,
+    1.9,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.2,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.2,
+    1.9,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -4.3,
+    2.3,
+    -0.9
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 3.5,
+   "shadow": false
+  }
+ ],
+ "props": [
+  {
+   "m": "wall_clock",
+   "at": [
+    -4.6,
+    1.6,
+    -1.66
+   ],
+   "id": "c_vail",
+   "stopped": "3:05",
+   "x": {
+    "name": "The clock by the manager's door",
+    "fixed": true,
+    "look": "Five past three.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "g_c305"
+     }
+    ]
+   }
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    0.25,
+    1.6,
+    -1.66
+   ],
+   "id": "c_two",
+   "stopped": "11:40",
+   "x": {
+    "name": "The clock by room 2",
+    "fixed": true,
+    "look": "Twenty to twelve.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "g_c1140"
+     }
+    ],
+    "open": {
+     "label": "Open the case",
+     "say": "The pendulum's on its hook. Whoever did it wiped the glass afterwards.",
+     "note": "g_hooked"
+    }
+   }
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    3.45,
+    1.6,
+    -1.66
+   ],
+   "id": "c_four",
+   "stopped": "1:15",
+   "x": {
+    "name": "The clock by room 4",
+    "fixed": true,
+    "look": "Quarter past one.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "g_c115"
+     }
+    ]
+   }
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    -1.1,
+    1.6,
+    1.66
+   ],
+   "rot": 180.0,
+   "id": "c_six",
+   "stopped": "2:12",
+   "x": {
+    "name": "The clock by room 6",
+    "fixed": true,
+    "look": "Twelve minutes past two.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "g_c212"
+     }
+    ]
+   }
+  },
+  {
+   "m": "side_table",
+   "at": [
+    1.0,
+    0.0,
+    1.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "ledger",
+   "at": [
+    1.0,
+    0.68,
+    1.4
+   ],
+   "rot": 170.0,
+   "id": "night_book",
+   "x": {
+    "name": "Emil's night book",
+    "look": "He's ruled the margins himself.",
+    "open": {
+     "label": "Read the last page",
+     "note": "g_book"
+    }
+   }
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    3.0,
+    1.6,
+    1.67
+   ],
+   "rot": 180.0,
+   "id": "notice",
+   "x": {
+    "name": "IN CASE OF FIRE",
+    "look": "The frame's not quite flat against the wall.",
+    "open": {
+     "label": "Look behind it",
+     "note": "g_pawn"
+    }
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    4.3,
+    0.0,
+    1.35
+   ],
+   "rot": 180.0
+  }
+ ],
+ "people": [
+  {
+   "who": "poole",
+   "pose": "stand",
+   "at": [
+    -3.2,
+    0,
+    1.0
+   ],
+   "look_at_player": true,
+   "yaw": 100.0,
+   "details": {
+    "head": {
+     "say": "He turns his whole head to listen, like a bird with a good worm."
+    },
+    "hand_r": {
+     "say": "He keeps it flat against his leg. The other one he lets do as it likes."
+    },
+    "chest": {
+     "say": "Dressed, tie and all. A man who's never been seen in a dressing gown, or has never been seen."
+    }
+   }
+  },
+  {
+   "who": "countess",
+   "pose": "cross",
+   "at": [
+    1.6,
+    0,
+    0.3
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "head": {
+     "say": "Pearls. Three missing. She's restrung them so that the gap's at the back."
+    },
+    "hand_l": {
+     "say": "The gloves have been darned by someone who's had to learn."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Four clocks and not a tick between them. You don't notice how loud time is until somebody stops it."
+ ],
+ "name": "The Grand Hotel, first floor",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "spawn": {
+  "at": [
+   4.6,
+   0,
+   0.6
+  ],
+  "yaw": 80.0
+ }
+}

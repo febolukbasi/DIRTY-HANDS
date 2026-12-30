@@ -1,0 +1,36 @@
+{
+ "name": "Cosmo Vail",
+ "voice": "tenor_plum",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.77,
+  "skin": "#dcb7a0",
+  "age": 0.42,
+  "width": 0.98,
+  "jaw": 0.95,
+  "chin": 0.95,
+  "nose": 1.0,
+  "fat": 0.2,
+  "hair": "slick",
+  "hair_c": "#3a2c20",
+  "brow_thick": 0.28,
+  "iris": "#6a7a80",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "suit",
+   "color": "#1d1c20",
+   "legs": "#2b2a2e",
+   "shirt": "#d2cdc0",
+   "tie": "#8a7a4a",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "May I help you?",
+  "Is it the carnation?",
+  "The barber opens at nine, sir."
+ ]
+}

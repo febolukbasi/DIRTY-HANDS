@@ -1,0 +1,353 @@
+{
+ "notes": {
+  "g_lobby": "Lobby clock, stopped at 3.20. The glass is broken and the hands are bent. Nobody did that on purpose.",
+  "g_hooked": "The corridor clocks weren't broken. Each pendulum's been hooked up, neatly, by somebody who liked clocks.",
+  "g_c1140": "Clock outside room 2, the Countess. Stopped at 11.40.",
+  "g_c115": "Clock outside room 4, Mr Rudd. Stopped at 1.15.",
+  "g_c305": "Clock outside the manager's flat. Stopped at 3.05.",
+  "g_c212": "Clock outside room 6. Stopped at 2.12, and there's dust right across the hands. Years of it.",
+  "g_book": "Emil's night book. Last page: \"They sign what they like. I have put it where they can't rub it out.\"",
+  "g_register": "The register. By their own hand: Countess in at nine, Rudd in at ten, manager retired at midnight.",
+  "g_ladder": "The ladder's folded, behind the desk. He'd have had to fall off it and then put it away.",
+  "g_key": "Winding key still in his waistcoat, buttoned. He wasn't winding anything.",
+  "g_wound": "The wound's at the back of his head. He was facing the clock. Somebody was behind him.",
+  "g_polish": "Rottenstone on the manager's cuff. It's what Emil polishes the stair rail with, last thing, about three.",
+  "g_asleep": "Vail: \"I retired at midnight and I slept like a child until the maid screamed.\"",
+  "g_safe": "The hotel safe. The guests' jewels are very fine glass.",
+  "g_pawn": "Three pawn tickets, C. Vail, behind the fire notice.",
+  "g_rudd": "Rudd was at the card tables until one. He's lost his samples, his case and his commission.",
+  "g_countess": "The Countess was selling her earrings in the kitchen. To the cook. She's from Leeds.",
+  "g_poole": "Room 6's clock came with him. It hasn't gone for nineteen years. He says he likes to know where he is."
+ },
+ "conclusions": [
+  {
+   "id": "register",
+   "question": "clocks",
+   "statement": "Emil stopped each clock when its owner really came past it. It's a register nobody could sign for him.",
+   "from": [
+    "g_hooked",
+    "g_c1140",
+    "g_c115",
+    "g_c305",
+    "g_book",
+    "g_register"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "fault",
+   "question": "clocks",
+   "statement": "They're old clocks. When the big one went, the rest gave up.",
+   "from": [
+    "g_lobby",
+    "g_c212",
+    "g_c115",
+    "g_c1140"
+   ]
+  },
+  {
+   "id": "struck",
+   "question": "fell",
+   "statement": "He didn't fall. Someone came up behind him at twenty past three.",
+   "from": [
+    "g_ladder",
+    "g_key",
+    "g_wound",
+    "g_lobby"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "fell_off",
+   "question": "fell",
+   "statement": "He was up there with the clock, and it was a long way down.",
+   "from": [
+    "g_lobby",
+    "g_wound",
+    "g_book"
+   ]
+  },
+  {
+   "id": "vail",
+   "question": "who",
+   "statement": "Vail was on the stairs at five past three, with something out of the safe.",
+   "from": [
+    "g_c305",
+    "g_polish",
+    "g_asleep",
+    "g_safe",
+    "g_pawn"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "rudd",
+   "question": "who",
+   "statement": "Rudd needed money, and Emil had the keys.",
+   "from": [
+    "g_c115",
+    "g_rudd",
+    "g_register"
+   ]
+  },
+  {
+   "id": "countess",
+   "question": "who",
+   "statement": "The Countess had a title to protect.",
+   "from": [
+    "g_c1140",
+    "g_countess",
+    "g_register"
+   ]
+  }
+ ],
+ "hints": {
+  "clocks": [
+   "inez: They've not broken down. They've been put down.",
+   "inez: Whose door is each one outside?"
+  ],
+  "fell": [
+   "inez: Where's the ladder?",
+   "inez: What's in his waistcoat?"
+  ],
+  "who": [
+   "inez: Three people signed that book. See if the walls agree."
+  ],
+  "none": [
+   "inez: Start with the time. We've plenty to choose from."
+  ]
+ },
+ "report": {
+  "register": "inez: So the wallpaper's been keeping notes. I should get it a desk.",
+  "fault": "inez: Four clocks. All shy.",
+  "struck": "inez: At 3.20. That one I believe, it took it personally.",
+  "fell_off": "inez: He's wound that clock for thirty-one years. But all right.",
+  "vail": "inez: He offered me breakfast. I had the eggs. I feel sick.",
+  "rudd": "inez: He cried on a constable. It could be guilt, it could be cards.",
+  "countess": "inez: She called me \"my good woman\". I'd like it to be her."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "THE GRAND: MANAGER CHECKS OUT",
+   "press": "Mr Cosmo Vail has been charged with the murder of the night porter, Mr Emil Sault. The evidence, said police, was all over the walls. The clocks have been started again, except one, whose owner asked that it be left.",
+   "line": "At the Grand he could tell the time.",
+   "after": [
+    "add k_standing 1",
+    "set k_countess_friend"
+   ]
+  },
+  "collapse": {
+   "title": "MANAGER \"MORTIFIED\"",
+   "press": "Mr Cosmo Vail was released without charge after what he called \"a misunderstanding about clocks.\" The Grand has a new night porter. He's been asked not to write things down.",
+   "line": "At the Grand he was right, and early, and it did no good.",
+   "after": [
+    "add k_standing -1",
+    "set k_vail_free"
+   ]
+  },
+  "wrong": {
+   "title": "GUEST HELD AT THE GRAND",
+   "press": "A guest has been charged with the murder of Mr Emil Sault. The manager, Mr C. Vail, has waived the bill.",
+   "line": "At the Grand he read the register, and believed it.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_vail_free"
+   ]
+  },
+  "open": {
+   "title": "PORTER KILLED BY CLOCK",
+   "press": "Mr Emil Sault, 68, night porter at the Grand, died on Tuesday when a clock he had wound for thirty-one years declined to be wound.",
+   "line": "At the Grand he let the clock take the blame.",
+   "after": [
+    "set k_vail_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Every Clock in the Grand",
+ "subtitle": "The Grand Hotel, Vesper",
+ "clock": "6:40",
+ "card": "The night porter is dead at the foot of the lobby clock. Every clock in the building has stopped. No two of them agree.",
+ "start_scene": "grand_lobby",
+ "hearing": {
+  "scene": "grand_lobby",
+  "accusable": [
+   [
+    "vail",
+    "Cosmo Vail"
+   ],
+   [
+    "rudd",
+    "Walter Rudd"
+   ],
+   [
+    "countess",
+    "The Countess"
+   ],
+   [
+    "nobody",
+    "Nobody. A clock fell on him"
+   ]
+  ],
+  "charge": {
+   "vail": {
+    "elements": [
+     "awake",
+     "method",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "awake",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "y_clocks",
+    "name": "Three clocks, and what Emil was using them for",
+    "against": [
+     "vail",
+     "rudd",
+     "countess"
+    ],
+    "proves": [
+     "awake"
+    ],
+    "when": [
+     "believe:register",
+     "note:g_c305"
+    ]
+   },
+   {
+    "id": "y_polish",
+    "name": "Rottenstone, still on his cuff",
+    "against": [
+     "vail"
+    ],
+    "proves": [
+     "awake"
+    ],
+    "when": "note:g_polish"
+   },
+   {
+    "id": "y_slip",
+    "name": "\"He can't be. I listened for...\"",
+    "against": [
+     "vail"
+    ],
+    "proves": [
+     "awake",
+     "method"
+    ],
+    "when": "vail_slip"
+   },
+   {
+    "id": "y_fall",
+    "name": "The ladder, the key, and the back of his head",
+    "against": [
+     "vail",
+     "rudd",
+     "countess"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": {
+     "count": 2,
+     "of": [
+      "note:g_ladder",
+      "note:g_key",
+      "note:g_wound"
+     ]
+    }
+   },
+   {
+    "id": "y_safe",
+    "name": "The safe, full of very good glass",
+    "against": [
+     "vail"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:g_safe",
+    "tainted_when": "safe_forced",
+    "challenge": {
+     "q": "And who, sir, opened my safe?",
+     "truth": "\"Me. It took four pins and no conscience.\" Rook closes the safe door with her foot. It never happened.",
+     "lie": "\"It was open when I got here.\" In the thirty-first year of its service, the safe has been insulted.",
+     "caught": "\"It wasn't,\" says the Countess. \"I'd tried it.\"",
+     "caught_when": "note:g_countess"
+    }
+   },
+   {
+    "id": "y_pawn",
+    "name": "Pawn tickets in the name of C. Vail",
+    "against": [
+     "vail"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:g_pawn"
+   },
+   {
+    "id": "y_cards",
+    "name": "A lost sample case, and a lie in the register",
+    "against": [
+     "rudd"
+    ],
+    "proves": [
+     "motive",
+     "awake"
+    ],
+    "when": "note:g_rudd"
+   },
+   {
+    "id": "y_leeds",
+    "name": "The Countess of Leeds",
+    "against": [
+     "countess"
+    ],
+    "proves": [
+     "motive",
+     "awake"
+    ],
+    "when": "note:g_countess"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "vail",
+  "words": {
+   "ask": "They come down one at a time and stand about like luggage. Rook has found coffee. \"Who?\" she says.",
+   "wait": "Not yet.",
+   "put": "What do you tell them?",
+   "done": "That's the time, ladies and gentlemen.",
+   "cross": "Mr Vail straightens %s, as if it were a cushion.\\n\\n\"%s\"",
+   "lie": "Lie, and look honest"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_rudd 7",
+  "add nerve_countess 9",
+  "add nerve_vail 8"
+ ]
+}

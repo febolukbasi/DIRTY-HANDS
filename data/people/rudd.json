@@ -1,0 +1,37 @@
+{
+ "name": "Walter Rudd",
+ "voice": "tenor_low",
+ "poses": [
+  "pockets"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.71,
+  "skin": "#d2a78c",
+  "age": 0.5,
+  "width": 1.03,
+  "jaw": 0.9,
+  "fat": 0.45,
+  "nose": 1.1,
+  "ruddy": 1.2,
+  "hair": "short",
+  "hair_c": "#6a5238",
+  "stubble": 0.8,
+  "brow_thick": 0.4,
+  "iris": "#5a5a3c",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "suit",
+   "color": "#5a5040",
+   "legs": "#4a4236",
+   "shirt": "#a8a08e",
+   "tie": "#6a3a2a",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "I know. I know.",
+  "Do you want to buy a... no.",
+  "It's yesterday's shirt."
+ ]
+}
