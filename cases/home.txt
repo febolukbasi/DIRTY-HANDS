@@ -21,7 +21,8 @@ street | Out, on foot | do: time 1; clear at_home; goto street | say: It's raini
 station | Constitution Street police station | when: at_home | do: time 9; clear at_home; goto station | say: Nine minutes, eight of them red lights.
 home | Home | when: !at_home | do: time 9; set at_home; goto apartment | say: Up four flights. The third-floor bulb has been out since spring, and I've grown to rely on it.
 @events
-19:10 | when: k_guest_page; !k_chair_moved | do: set k_chair_moved
+19:10 | when: 2 of done:house_arrest,done:ninth_time,done:dead_by_eight,done:clocks,done:low_season,done:one_more | do: set k_guest_page
+19:10 | when: 4 of done:house_arrest,done:ninth_time,done:dead_by_eight,done:clocks,done:low_season,done:one_more | do: set k_chair_moved
 @hints
 none: Go home, Silas.
 @talk inez

@@ -392,11 +392,15 @@ func hub() -> void:
 	State.data.outcomes["opening"] = "late"
 	for n: String in ["h_chair", "h_dots", "h_square"]:
 		State.data.archive[n] = "house_arrest"
-	State.apply(["set k_guest_page", "act pickpocket"])
+	State.apply(["act pickpocket"])
+	State.data.outcomes.merge({"house_arrest": "open", "clocks": "open"})
 	g.pages.close()
 	g.start_case("home")
 	await until(walking, "the apartment")
 	ok(State.data.scene_id == "apartment", "between cases Silas is at home")
+	await frames(3)
+	ok(State.data.flags.has("k_guest_page") and g.builder.props["obit"].visible, "after two cases something is waiting for him")
+	ok(not State.data.flags.has("k_chair_moved"), "and the rest waits a while longer")
 	await rummage(["wall", "obit", "wireless", "phone"])
 	ok(State.data.notes.has("z_ring") and State.data.notes.has("z_facts"), "the old envelope can be read")
 	g.pages.wall()

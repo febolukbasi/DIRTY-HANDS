@@ -54,10 +54,34 @@
  "events": [
   {
    "at": "19:10",
-   "when": [
-    "k_guest_page",
-    "!k_chair_moved"
-   ],
+   "when": {
+    "count": 2,
+    "of": [
+     "done:house_arrest",
+     "done:ninth_time",
+     "done:dead_by_eight",
+     "done:clocks",
+     "done:low_season",
+     "done:one_more"
+    ]
+   },
+   "do": [
+    "set k_guest_page"
+   ]
+  },
+  {
+   "at": "19:10",
+   "when": {
+    "count": 4,
+    "of": [
+     "done:house_arrest",
+     "done:ninth_time",
+     "done:dead_by_eight",
+     "done:clocks",
+     "done:low_season",
+     "done:one_more"
+    ]
+   },
    "do": [
     "set k_chair_moved"
    ]
