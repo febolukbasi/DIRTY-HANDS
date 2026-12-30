@@ -1,0 +1,14 @@
+.godot/
+.import/
+*.translation
+export/
+build/
+*.exe
+*.pck
+*.zip
+__pycache__/
+*.pyc
+*.blend1
+/shots/tmp/
+.DS_Store
+Thumbs.db
