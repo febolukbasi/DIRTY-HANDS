@@ -33,7 +33,8 @@ func run(case_id: String, n: int, notes: Dictionary) -> String:
 		tick()
 		if st.outcome != "":
 			break
-		if scene != (c.get("hearing", {}) as Dictionary).get("scene", "-"):
+		var h: Dictionary = c.get("hearing", {})
+		if scene != h.get("scene", "-") or (h.get("in_place", false) and i < 250):
 			step(i)
 		else:
 			hear()
@@ -206,6 +207,8 @@ func hear() -> void:
 		for k: String in ["iris"]:
 			if st.believes("iris_here"):
 				h.accused = k
+		if c["hearing"].has("guilty"):
+			h.accused = c["hearing"]["guilty"]
 	for e: Dictionary in h.available():
 		h.submitted.append(e["id"])
 	for x: String in h.challenged():

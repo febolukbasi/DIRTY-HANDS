@@ -16,7 +16,7 @@ def one(x):
     if ' / ' in x: return {"any":[one(y) for y in x.split(' / ')]}
     return x
 def effs(s): return [x.strip() for x in s.split(';') if x.strip()]
-def flds(s,n=0): p=[x.strip() for x in s.split(' | ')]; return p+['']*(n-len(p))
+def flds(s,n=0): p=[x.strip() for x in re.split(r'\s\|(?=\s|$)',' '+s)]; return p+['']*(n-len(p))
 def opts(ps):
     """trailing 'key: value' fields"""
     o={}
@@ -192,10 +192,12 @@ def compile(path):
                 if w=='accuse': H['accusable'].append([p[0],p[1]])
                 elif w=='charge': H['charge'][p[0]]={"elements":p[1].split(),"held":p[2],"dismissed":p[3]}
                 elif w=='words': H.setdefault('words',{})[p[0]]=p[1]
+                elif w=='guilty': H['guilty']=r.strip()
                 elif w=='nocharge': H['no_charge']=r.strip()
                 elif w=='x': q=opts([y for y in p[4:] if not y.startswith('q ')]); H['exhibits'].append({"id":p[0],"name":p[1],"against":p[2].split(),"proves":p[3].split(),**{('tainted_when' if z=='tainted' else z):v for z,v in q.items() if z!='caught'}}); 
                 elif w=='q': H['exhibits'][-1]['challenge']=dict(zip(('q','truth','lie','caught'),p)); 
                 elif w=='caught': H['exhibits'][-1]['challenge']['caught_when']=cond(r)
+            if 'words' in H: H['in_place']=True
             c['hearing']=H
         elif k=='recon': c['recon']=json.loads('\n'.join(ls))
         else: die('unknown section '+k)

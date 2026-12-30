@@ -1,0 +1,501 @@
+{
+ "leonard": {
+  "nerve": 9,
+  "open": [
+   "leonard: Leonard Pike. I'm the... well, it hardly matters now, does it? I'm the double. I was the double.",
+   {
+    "t": "leonard: It should have been me in there. It's always me. Tonight he said, \"Leonard, I'll do it myself.\"",
+    "tell": "swallow",
+    "lie": 0.5
+   }
+  ],
+  "again": [
+   {
+    "t": "leonard: Forgive me. One feels one ought to say something, and there's no orchestra.",
+    "tell": "breath_hold"
+   }
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "Tell me about tonight.",
+    "lines": [
+     "leonard: I sat in the trap under the stage. I counted. At ninety he should have come down to me. At a hundred and twenty I was screaming.",
+     "silas: Nobody heard you.",
+     {
+      "t": "leonard: There was applause.",
+      "tell": "eyes_away"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "leonard: You must understand, applause is very loud from underneath.",
+        "lie": 0.4
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "You must be very good. Nobody's ever noticed there were two of you.",
+      "lines": [
+       {
+        "t": "leonard: Nobody has ever noticed because the presentation is... he was remarkable. People looked where he wanted them to.",
+        "tell": "lean_forward"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "trick",
+    "ask": "How do you get out of it? You, I mean. Every night.",
+    "lines": [
+     {
+      "t": "leonard: There's a catch. In the lid. One simply...",
+      "tell": "hand_still"
+     },
+     {
+      "t": "leonard: Here. On the left. One presses.",
+      "jot": "m_demo"
+     },
+     "silas: On the left.",
+     {
+      "t": "leonard: I do it in the dark, Mr Crane.",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "tivoli",
+    "ask": "You'd had an offer from the Tivoli.",
+    "when": "note:m_offer",
+    "lines": [
+     {
+      "t": "leonard: Had I? Yes. I'd have said no. I'd nothing of my own to put on a bill.",
+      "tell": "eyes_away",
+      "lie": 0.3
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "He'd have been finished without you.",
+      "lines": [
+       {
+        "t": "leonard: He'd have managed! ... He'd have managed. He had a great deal of... he was the one they came to see.",
+        "tell": "blink",
+        "do": [
+         "set oz_vain"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "money",
+    "ask": "He insured his life. In your favour.",
+    "when": "note:m_policy",
+    "lines": [
+     {
+      "t": "leonard: He was generous. People didn't know that.",
+      "lie": 0.7,
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "ring",
+    "ask": "This is his ring.",
+    "when": "note:m_ring",
+    "lines": [
+     {
+      "t": "leonard: He gave it to me to hold. Before he... You've been in my waistcoat, Mr Crane.",
+      "tell": "lean_back"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "leonard: You're kind. I'm told I don't invite it."
+   ],
+   "provoke": [
+    "leonard: I've been heckled by sailors."
+   ],
+   "flatter": [
+    {
+     "t": "leonard: Do go on. I mean: please don't.",
+     "tell": "lean_forward"
+    }
+   ],
+   "silence": [
+    "leonard: ... You leave a very good pause. Have you had training?"
+   ],
+   "lie": [
+    "leonard: How extraordinary. And you saw this yourself?"
+   ]
+  },
+  "show": {
+   "m_ear": {
+    "after": [
+     "set oz_shaken"
+    ],
+    "lines": [
+     {
+      "t": "leonard: Ears.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "leonard: I suppose nobody looks at a double's ears. That's rather the point of us.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "m_poster": {
+    "after": [
+     "set oz_shaken"
+    ],
+    "lines": [
+     {
+      "t": "leonard: Ears.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "leonard: I suppose nobody looks at a double's ears. That's rather the point of us.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "leonard: I'm sure it means something. Things did, around him."
+    ]
+   }
+  }
+ },
+ "lottie": {
+  "nerve": 8,
+  "open": [
+   "lottie: Lottie Vane. I hand him things and point. I've been pointing for six years."
+  ],
+  "again": [
+   "lottie: I've still got the sequins on. I can't get them off, my hands won't."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "When did you know?",
+    "lines": [
+     {
+      "t": "lottie: At two minutes. I kept pointing. I didn't know what else you do.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "double",
+    "ask": "He used a double.",
+    "lines": [
+     "lottie: ... Who told you? Well. Leonard's been in the water every single night. The great man stands in the cellar with a towel and a watch.",
+     {
+      "t": "lottie: So why he'd get in tonight I couldn't tell you. He couldn't swim. He told the papers he was raised by otters.",
+      "do": [
+       "set lottie_told"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rabbit",
+    "ask": "Whose is the rabbit?",
+    "lines": [
+     "lottie: Marguerite. She bites. Me, Kirk, Leonard. Leonard had a stitch. She only ever liked him.",
+     {
+      "t": "lottie: She's been trying to get to Leonard all night, look. Animals know when you're sad.",
+      "jot": "m_rabbit"
+     }
+    ]
+   },
+   {
+    "id": "tuesday",
+    "ask": "You threw a dove at him on Tuesday.",
+    "lines": [
+     {
+      "t": "lottie: It was a stuffed dove. The real ones have a union.",
+      "jot": "m_row"
+     },
+     "lottie: He'd told me Leonard was leaving us, and it was my fault for being nice to him."
+    ],
+    "press": {
+     "charm": {
+      "lines": [
+       {
+        "t": "lottie: I was nice to him. He'd bring me tea in the trap. He had the sweetest awful ears.",
+        "tell": "eyes_away",
+        "do": [
+         "set lottie_ears"
+        ]
+       }
+      ]
+     },
+     "silence": {
+      "lines": [
+       {
+        "t": "lottie: ... I'd have gone with him. To the Tivoli. He'd asked.",
+        "do": [
+         "set lottie_ears"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "leonard_now",
+    "ask": "How does Leonard seem to you tonight?",
+    "when": "lottie_told",
+    "lines": [
+     "lottie: He won't look at me. He called me \"my dear\". Leonard's never called anybody \"my dear\" in his life."
+    ]
+   },
+   {
+    "id": "safe",
+    "ask": "I don't think you did this.",
+    "do": [
+     "say lottie told_lottie_safe"
+    ],
+    "lines": [
+     "lottie: Thank you. I've been wondering, you see. I handed him the padlock."
+    ]
+   },
+   {
+    "id": "suspect",
+    "ask": "You were closest to the lid.",
+    "do": [
+     "say lottie told_lottie_suspect"
+    ],
+    "lines": [
+     {
+      "t": "lottie: I'm always closest to the lid. It's in the contract.",
+      "tell": "lean_back"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "lottie: You've a nice voice. He'd have made you wear a hat."
+   ],
+   "provoke": [
+    "lottie: I've been sawn in half by professionals."
+   ],
+   "flatter": [
+    "lottie: Don't. I'll cry on the sequins."
+   ],
+   "silence": [
+    "lottie: ..."
+   ],
+   "lie": [
+    "lottie: If you say so."
+   ]
+  },
+  "show": {
+   "m_ear": {
+    "after": [
+     "set lottie_knows"
+    ],
+    "lines": [
+     {
+      "t": "lottie: That's... That nick was a budgerigar. He was nine.",
+      "tell": "swallow"
+     },
+     {
+      "t": "lottie: That's not him. That's not Ozimund. Mr Crane, that's *Leonard*.",
+      "do": [
+       "set lottie_ident"
+      ]
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "lottie: I don't know. I only hold them up."
+    ]
+   }
+  }
+ },
+ "kirk": {
+  "nerve": 8,
+  "open": [
+   "kirk: Barnaby Kirk, stage manager. I've had four die on this stage, and he's the first who wasn't a comic."
+  ],
+  "again": [
+   "kirk: I'd offer you a seat, but they're bolted down."
+  ],
+  "topics": [
+   {
+    "id": "catch",
+    "ask": "Who checks the cabinet?",
+    "lines": [
+     {
+      "t": "kirk: Me. Six o'clock, every night. The catch moved like a kiss. I'd swear to it.",
+      "jot": "m_kirk_wax"
+     },
+     "kirk: Then it's locked in the dock. I've a key, he's a key. Leonard borrows his."
+    ]
+   },
+   {
+    "id": "water",
+    "ask": "Is the water always that cold?",
+    "lines": [
+     {
+      "t": "kirk: Straight off the main. I offered him a kettle. He said the shiver was artistic.",
+      "jot": "m_cramp"
+     }
+    ]
+   },
+   {
+    "id": "job",
+    "ask": "What happens to you now?",
+    "lines": [
+     {
+      "t": "kirk: I was out on Saturday anyway. Nineteen years. He told me by postcard, and he was in the building.",
+      "jot": "m_fire",
+      "tell": "hand_still"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "That's a reason.",
+      "lines": [
+       "kirk: It's a reason to spit in his tea. I've been doing that since the spring."
+      ]
+     },
+     "silence": {
+      "lines": [
+       "kirk: You'll want to know where I was. Prompt corner, with a book. Two hundred witnesses, if any of 'em had looked. They never look at me."
+      ]
+     }
+    }
+   },
+   {
+    "id": "double",
+    "ask": "You knew there were two of them.",
+    "lines": [
+     {
+      "t": "kirk: Everybody back here knows. Leonard does the work, and himself does the bow. If you drop a tray in this building there's only one man'll bow to it.",
+      "do": [
+       "set kirk_tray"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "tray",
+    "ask": "Do me a favour. Drop a tray.",
+    "when": [
+     "kirk_tray",
+     "believe:is_double"
+    ],
+    "do": [
+     "method bluff 1"
+    ],
+    "lines": [
+     "kirk: What, now?",
+     {
+      "t": "kirk: ... Well, I'll be damned.",
+      "jot": "m_bow"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "kirk: I've worked with tenors. It doesn't touch the sides."
+   ],
+   "provoke": [
+    "kirk: Mind the ropes."
+   ],
+   "flatter": [
+    "kirk: Nineteen years, and it's a copper's friend that says it."
+   ],
+   "silence": [
+    "kirk: I can stand in the dark all night. It's the job."
+   ],
+   "lie": [
+    "kirk: That's what the last manager said."
+   ]
+  },
+  "show": {
+   "m_wax": {
+    "lines": [
+     "kirk: Wax. Not in my dock. There's no naked flame back here, not since the pantomime."
+    ]
+   },
+   "m_stub": {
+    "lines": [
+     "kirk: Wax. Not in my dock. There's no naked flame back here, not since the pantomime."
+    ]
+   },
+   "*": {
+    "lines": [
+     "kirk: Props is next door."
+    ]
+   }
+  }
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Two hundred people saw it, and they've all described a different man."
+  ],
+  "again": [
+   "inez: Pell says it's suicide by showmanship. He's pleased with the phrase."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you see?",
+    "lines": [
+     "inez: Three people who are sorry. One of them's sorry like he's waiting for it to be over."
+    ]
+   },
+   {
+    "id": "when",
+    "ask": "Can I have them all on the stage?",
+    "lines": [
+     "inez: When you've got something to say to them, stand at the footlights and say it. Not before. I hate an improviser."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: No."
+   ],
+   "provoke": [
+    "inez: Also no."
+   ],
+   "flatter": [
+    "inez: That's three."
+   ],
+   "silence": [
+    "inez: Good. Yes."
+   ],
+   "lie": [
+    {
+     "t": "inez: Pick a card, Silas.",
+     "tell": "eyes_away"
+    }
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Go on, then. Join it to something."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name": "The man in the tailcoat",
+ "voice": "",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.79,
+  "skin": "#b9b6ae",
+  "age": 0.4,
+  "width": 0.98,
+  "jaw": 0.95,
+  "chin": 0.95,
+  "nose": 1.05,
+  "hair": "slick",
+  "hair_c": "#1a1614",
+  "brow_thick": 0.4,
+  "iris": "#4a5a5a",
+  "dead": true,
+  "curl": 0.6,
+  "outfit": {
+   "kind": "suit",
+   "color": "#101114",
+   "legs": "#101114",
+   "shirt": "#d8d4c8",
+   "tie": "#d8d4c8",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "Yes?",
+  "Still me.",
+  "..."
+ ]
+}

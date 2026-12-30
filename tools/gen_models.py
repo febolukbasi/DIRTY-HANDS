@@ -468,6 +468,31 @@ def tray_files(m):
     m.box('wood_dark',0,0,0,.36,.27,.012,.002)
     for y in(-.135,.135): m.box('wood_dark',0,y,0,.36,.012,.07,.002)
     for i in range(6): m.box('parcel' if i%2 else 'paper_dark',.004*(-1)**i,0,.012+i*.011,.3,.225,.01,0,rz=(-1)**i*2)
+@model
+def water_cabinet(m):
+    m.box('iron',0,0,0,1.1,1.1,.22,.02).box('brass',0,0,.22,1.14,1.14,.04,.008)
+    for x in(-.52,.52):
+        for y in(-.52,.52): m.box('brass',x,y,.24,.06,.06,1.8,.008)
+    for x,y,w,d in((0,-.52,.98,.012),(0,.52,.98,.012),(-.52,0,.012,.98),(.52,0,.012,.98)): m.box('glass_clear',x,y,.26,w,d,1.76,0)
+    m.box('brass',0,0,2.04,1.14,1.14,.05,.008).box('iron',0,.62,2.02,1.0,.05,.03,.004).box('iron_rust',0,-.6,2.05,.16,.06,.05,.006)
+    m.box('puddle',0,0,.27,.98,.98,.01,0)
+@model
+def rabbit_hutch(m):
+    m.box('wood_pale',0,0,0,.5,.36,.03,.004).box('wood_pale',0,0,.33,.52,.38,.03,.004)
+    for x in(-.24,.24):
+        for y in(-.17,.17): m.box('wood_pale',x,y,.03,.025,.025,.3,.002)
+    for i in range(15): m.box('iron',-.22+i*.0315,-.175,.03,.004,.004,.3,0)
+    m.box('fur',.04,.02,.03,.2,.13,.12,.055).box('fur',-.09,.0,.1,.1,.09,.09,.04).box('fur',-.08,-.02,.18,.018,.03,.1,.008).box('fur',-.08,.025,.18,.018,.03,.1,.008)
+@model
+def candle_stub(m): m.box('wood_mid',0,0,0,.2,.14,.03,.004).box('wax',.02,0,.03,.022,.022,.07,.01).box('wax',-.05,.02,.03,.05,.03,.008,.003).box('ink',-.02,-.04,.03,.04,.02,.02,.004)
+@model
+def stepladder(m):
+    for x in(-.24,.24): m.box('wood_pale',x,-.2,0,.05,.03,1.6,.004,rx=-7).box('wood_pale',x,.3,0,.04,.03,1.55,.004,rx=9)
+    for i in range(5): m.box('wood_pale',0,-.17+i*.035,.28+i*.29,.46,.11,.025,.004)
+@model
+def music_stand_x(m):
+    m.box('iron',0,0,0,3.4,.2,.08,.01)
+    for i in range(9): m.box('bulb',-1.5+i*.375,-.01,.08,.07,.07,.08,.03).box('brass',-1.5+i*.375,.08,.05,.16,.012,.16,.004)
 # --- morgue / court
 @model
 def slab_table(m):

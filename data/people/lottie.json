@@ -1,0 +1,33 @@
+{
+ "name": "Lottie Vane",
+ "voice": "alto_bright",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.65,
+  "skin": "#e0b8a2",
+  "age": 0.12,
+  "width": 0.92,
+  "cheek": 1.1,
+  "lips": 1.1,
+  "hair": "bob",
+  "hair_c": "#c79a4e",
+  "brow_thick": 0.22,
+  "iris": "#4f7a80",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#7a2230",
+   "length": 0.45,
+   "legs": "#d2ab95",
+   "shoes": "#2a1a1c"
+  }
+ },
+ "noticed": [
+  "Have I still got glitter on?",
+  "I'm not on for ten minutes.",
+  "Sorry. I keep smiling. It's habit."
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "env": {
+  "sky": "#07080a",
+  "ambient": "#2c2a30",
+  "ambient_energy": 0.3,
+  "fog": 0.03,
+  "fog_color": "#b09a80",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    11.0,
+    8.0
+   ],
+   "h": 5.2,
+   "wall": "velvet_ox",
+   "floor": "floor_wood",
+   "ceil": "soot",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.5,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_dressing",
+     "x_": {
+      "name": "The pass door",
+      "use": {
+       "label": "Go down to the dressing rooms",
+       "say": "silas: Mind the ropes, says a sign. The ropes don't mind back.",
+       "do": [
+        "goto dressing",
+        "time 1"
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "spot",
+   "at": [
+    0.2,
+    5.0,
+    2.6
+   ],
+   "to": [
+    -0.6,
+    0.8,
+    -1.0
+   ],
+   "color": "#ffe0b0",
+   "energy": 16.0,
+   "range": 9.0,
+   "angle": 24.0,
+   "shadow": true
+  },
+  {
+   "type": "spot",
+   "at": [
+    -4.2,
+    4.6,
+    2.0
+   ],
+   "to": [
+    1.8,
+    0.6,
+    -0.2
+   ],
+   "color": "#8fb0d8",
+   "energy": 9.0,
+   "range": 10.0,
+   "angle": 26.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    4.2,
+    1.6,
+    -2.4
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 5,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "curtain",
+   "at": [
+    -4.6,
+    0.0,
+    -3.7
+   ],
+   "s": 1.5
+  },
+  {
+   "m": "curtain",
+   "at": [
+    -3.2,
+    0.0,
+    -3.7
+   ],
+   "s": 1.5
+  },
+  {
+   "m": "curtain",
+   "at": [
+    3.2,
+    0.0,
+    -3.7
+   ],
+   "s": 1.5
+  },
+  {
+   "m": "curtain",
+   "at": [
+    4.6,
+    0.0,
+    -3.7
+   ],
+   "s": 1.5
+  },
+  {
+   "m": "curtain",
+   "at": [
+    -1.6,
+    0.0,
+    -3.8
+   ],
+   "s": 1.5
+  },
+  {
+   "m": "curtain",
+   "at": [
+    1.6,
+    0.0,
+    -3.8
+   ],
+   "s": 1.5
+  },
+  {
+   "m": "water_cabinet",
+   "at": [
+    -0.6,
+    0.0,
+    -1.6
+   ],
+   "id": "cabinet",
+   "x": {
+    "name": "The Water Cabinet",
+    "fixed": true,
+    "look": "Brass, plate glass, and a floor that isn't quite where you'd think.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       2.07,
+       0.5
+      ],
+      "r": 0.5,
+      "note": "m_catch"
+     },
+     {
+      "at": [
+       0.0,
+       2.04,
+       0.6
+      ],
+      "r": 0.18,
+      "note": "m_wax"
+     },
+     {
+      "at": [
+       0.0,
+       0.4,
+       0.0
+      ],
+      "r": 0.6,
+      "say": "Still a hand's depth of water. The rest went down the trap and into the orchestra."
+     }
+    ],
+    "smell": {
+     "say": "Cold iron, greasepaint. And church.",
+     "note": "m_wax"
+    }
+   }
+  },
+  {
+   "m": "puddle",
+   "at": [
+    -0.2,
+    0.005,
+    0.2
+   ],
+   "s": 1.6
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    5.47,
+    1.7,
+    -1.2
+   ],
+   "rot": -90.0,
+   "s": 1.6,
+   "id": "poster",
+   "x": {
+    "name": "A framed poster",
+    "fixed": true,
+    "look": "THE GREAT OZIMUND. In profile, as if the front were extra.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.0
+      ],
+      "r": 0.6,
+      "note": "m_poster"
+     }
+    ]
+   },
+   "text": [
+    {
+     "at": [
+      0.0,
+      0.34,
+      0.03
+     ],
+     "size": 16.0,
+     "font": "title",
+     "str": "OZIMUND\nHE CANNOT BE HELD"
+    }
+   ]
+  },
+  {
+   "m": "stepladder",
+   "at": [
+    1.6,
+    0.0,
+    -2.4
+   ],
+   "rot": 25.0,
+   "id": "ladder",
+   "x": {
+    "name": "A stepladder",
+    "fixed": true,
+    "look": "To reach the lid you'd need this, or a very good friend."
+   }
+  },
+  {
+   "m": "crate",
+   "at": [
+    -3.9,
+    0.0,
+    -1.4
+   ],
+   "rot": 12.0
+  },
+  {
+   "m": "rope_coil",
+   "at": [
+    -3.9,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "m": "trunk_box",
+   "at": [
+    3.4,
+    0.0,
+    -2.9
+   ],
+   "rot": -12.0
+  },
+  {
+   "m": "lamp_floor",
+   "at": [
+    4.6,
+    0.0,
+    -2.7
+   ]
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    3.2,
+    0.0,
+    1.6
+   ],
+   "rot": -60.0
+  },
+  {
+   "m": "music_stand_x",
+   "at": [
+    0.0,
+    0.0,
+    3.7
+   ],
+   "id": "footlights",
+   "x": {
+    "name": "The footlights",
+    "fixed": true,
+    "look": "Stand here and everyone in the building has to listen. It must be very bad for a person.",
+    "use": {
+     "label": "Call everyone on stage and say who did it",
+     "hearing": true
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "drowned",
+   "pose": "stand",
+   "at": [
+    -0.3,
+    0.09,
+    1.6
+   ],
+   "look_at_player": false,
+   "rx": -90.0,
+   "yaw": 0.0,
+   "details": {
+    "head": {
+     "note": "m_ear"
+    },
+    "hand_l": {
+     "note": "m_callus"
+    },
+    "hand_r": {
+     "note": "m_callus"
+    },
+    "chest": {
+     "note": "m_costume"
+    },
+    "feet": {
+     "note": "m_bruise"
+    }
+   }
+  },
+  {
+   "who": "kirk",
+   "pose": "cross",
+   "at": [
+    3.6,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": -70.0,
+   "details": {
+    "head": {
+     "say": "He watches the ropes, not the body. It's how he's being polite about it."
+    },
+    "hand_l": {
+     "say": "A burn from a rope, thirty years old. He's proud of it. He shows it to people instead of a photograph."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -2.9,
+    0,
+    1.5
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {
+    "chest": {
+     "say": "She's sat him out of the light. She does that. She'd deny it."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Two hundred empty seats, and every one of them facing him."
+ ],
+ "name": "The Alhambra, on stage",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "night",
+ "spawn": {
+  "at": [
+   0.6,
+   0,
+   3.4
+  ],
+  "yaw": 10.0
+ }
+}

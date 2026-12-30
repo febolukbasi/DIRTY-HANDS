@@ -1,0 +1,349 @@
+# SPOILERS. The dead man is the double. The man who says he is the double is the magician.
+@case
+title: The Ninth Time
+subtitle: The Alhambra Theatre
+clock: 22:20
+start: stage
+card: The Great Ozimund has escaped from the Water Cabinet eight nights running. Tonight he let everybody have a proper look.
+contradictions: told_lottie_safe,told_lottie_suspect,Lottie
+@notes
+m_ear: The dead man's left ear: free lobe, with an old nick in it.
+m_poster: The poster, taken this summer. Ozimund in profile. No lobe to speak of: it runs straight into the jaw.
+m_callus: A ridge of callus across both palms, where you'd hang from a bar. Years of it.
+m_bruise: Bruises on both shins, yellow and green and new. He's been folded into something small, nightly.
+m_soft: The double's hands. Soft as a bishop's, with a pale stripe where a big ring goes.
+m_rabbit: The rabbit bites everybody but Ozimund, Lottie says. She's got her nose through the bars at the double's trouser leg.
+m_catch: Escape catch, inside the lid. Doesn't move. It ought to go with one finger.
+m_wax: Candle wax, packed down into the catch. Warm it runs, cold it sets. The water's cold.
+m_stub: Half a white candle in the dressing-room drawer, bottom end melted, not the top.
+m_kirk_wax: Kirk checked the catch at six. It moved like a kiss, he says.
+m_cramp: The water's straight off the main. A man could cramp in it.
+m_costume: He's wearing Ozimund's tailcoat, and Ozimund's name in the collar.
+m_policy: Insurance on the life of Ozimund, eight thousand. Taken out in August. Payable to Leonard Pike.
+m_offer: Letter to L. Pike from the Tivoli: his own name, his own bill, start Monday.
+m_debts: Ozimund's debts, in a hatbox. Alphabetical. He'd got as far as W.
+m_row: Lottie and Ozimund were heard shouting on Tuesday. She threw a dove.
+m_fire: Kirk was to be let go at the end of the run. Nineteen years.
+m_demo: Asked how he gets out of the cabinet, the double showed me the wrong side of the lid.
+m_bow: The double bowed when somebody dropped a tray. All the way down, with the hand.
+m_ring: Ozimund's opal ring, in the double's waistcoat pocket.
+@concl
+is_double | who_dead | *! | m_ear m_poster m_callus m_bruise m_soft m_rabbit m_bow m_demo | The man on the stage isn't Ozimund. He's the man who does the work.
+is_oz | who_dead | | m_costume m_bruise m_callus m_cramp | It's Ozimund. He should have stopped at eight.
+waxed | how | *! | m_catch m_wax m_stub m_kirk_wax | The catch was waxed shut, after six, by someone with a candle and a key to the lid.
+cramped | how | | m_catch m_cramp m_bruise | The cold got him. He never reached the catch.
+new_man | why | *! | m_policy m_offer m_debts m_ring | Ozimund's debts die with him, and Leonard Pike gets eight thousand. So it's a good night to be Leonard Pike.
+love | why | | m_row m_offer m_debts | Lottie had had enough of him, and aimed higher than a dove.
+sacked | why | | m_fire m_kirk_wax m_stub | Kirk had nineteen years, a grudge and a stepladder.
+@hints
+who_dead: Look at his hands, then look at everybody else's.;;Ask yourself which of them has ever done a day's work.
+how: A catch that worked at six and not at ten. I don't believe in tired metal.
+why: Follow the money. If it's embarrassed, follow the letters.
+none: You've got eyes. Start at the top of him and work down.
+@report
+is_double: Then who've I got giving a statement in the wings?
+is_oz: Eight out of nine. I've had worse constables.
+waxed: Wax. So somebody stood up here with a candle, in a theatre, and nobody thought it was odd.
+cramped: Accidental. The manager will be thrilled, he can print it.
+new_man: Dead, solvent and rich. I should try it.
+love: I've thrown things at men. They mostly lived.
+sacked: He was crying when I took his name. They do cry, though.
+@talk leonard nerve=9
+> open
+leonard: Leonard Pike. I'm the... well, it hardly matters now, does it? I'm the double. I was the double.
+leonard: It should have been me in there. It's always me. Tonight he said, "Leonard, I'll do it myself." {tell swallow} {lie .5}
+> again
+leonard: Forgive me. One feels one ought to say something, and there's no orchestra. {tell breath_hold}
+> ask night | Tell me about tonight.
+leonard: I sat in the trap under the stage. I counted. At ninety he should have come down to me. At a hundred and twenty I was screaming.
+silas: Nobody heard you.
+leonard: There was applause. {tell eyes_away}
+>> silence
+leonard: You must understand, applause is very loud from underneath. {lie .4}
+>> flatter | ask: You must be very good. Nobody's ever noticed there were two of you.
+leonard: Nobody has ever noticed because the presentation is... he was remarkable. People looked where he wanted them to. {tell lean_forward}
+> ask trick | How do you get out of it? You, I mean. Every night.
+leonard: There's a catch. In the lid. One simply... {tell hand_still}
+leonard: Here. On the left. One presses. {jot m_demo}
+silas: On the left.
+leonard: I do it in the dark, Mr Crane. {tell swallow} {lie .6}
+> ask tivoli | You'd had an offer from the Tivoli. | when: note:m_offer
+leonard: Had I? Yes. I'd have said no. I'd nothing of my own to put on a bill. {tell eyes_away} {lie .3}
+>> provoke | ask: He'd have been finished without you.
+leonard: He'd have managed! ... He'd have managed. He had a great deal of... he was the one they came to see. {tell blink} {do set oz_vain}
+> ask money | He insured his life. In your favour. | when: note:m_policy
+leonard: He was generous. People didn't know that. {lie .7} {tell breath_hold}
+> ask ring | This is his ring. | when: note:m_ring
+leonard: He gave it to me to hold. Before he... You've been in my waistcoat, Mr Crane. {tell lean_back}
+> fallback charm
+leonard: You're kind. I'm told I don't invite it.
+> fallback provoke
+leonard: I've been heckled by sailors.
+> fallback flatter
+leonard: Do go on. I mean: please don't. {tell lean_forward}
+> fallback silence
+leonard: ... You leave a very good pause. Have you had training?
+> fallback lie
+leonard: How extraordinary. And you saw this yourself?
+> show m_ear m_poster | after: set oz_shaken
+leonard: Ears. {tell breath_hold}
+leonard: I suppose nobody looks at a double's ears. That's rather the point of us. {tell swallow}
+> show *
+leonard: I'm sure it means something. Things did, around him.
+@talk lottie nerve=8
+> open
+lottie: Lottie Vane. I hand him things and point. I've been pointing for six years.
+> again
+lottie: I've still got the sequins on. I can't get them off, my hands won't.
+> ask night | When did you know?
+lottie: At two minutes. I kept pointing. I didn't know what else you do. {tell breath_hold}
+> ask double | He used a double.
+lottie: ... Who told you? Well. Leonard's been in the water every single night. The great man stands in the cellar with a towel and a watch.
+lottie: So why he'd get in tonight I couldn't tell you. He couldn't swim. He told the papers he was raised by otters. {do set lottie_told}
+> ask rabbit | Whose is the rabbit?
+lottie: Marguerite. She bites. Me, Kirk, Leonard. Leonard had a stitch. She only ever liked him.
+lottie: She's been trying to get to Leonard all night, look. Animals know when you're sad. {jot m_rabbit}
+> ask tuesday | You threw a dove at him on Tuesday.
+lottie: It was a stuffed dove. The real ones have a union. {jot m_row}
+lottie: He'd told me Leonard was leaving us, and it was my fault for being nice to him.
+>> charm
+lottie: I was nice to him. He'd bring me tea in the trap. He had the sweetest awful ears. {tell eyes_away} {do set lottie_ears}
+>> silence
+lottie: ... I'd have gone with him. To the Tivoli. He'd asked. {do set lottie_ears}
+> ask leonard_now | How does Leonard seem to you tonight? | when: lottie_told
+lottie: He won't look at me. He called me "my dear". Leonard's never called anybody "my dear" in his life.
+> ask safe | I don't think you did this. | do: say lottie told_lottie_safe
+lottie: Thank you. I've been wondering, you see. I handed him the padlock.
+> ask suspect | You were closest to the lid. | do: say lottie told_lottie_suspect
+lottie: I'm always closest to the lid. It's in the contract. {tell lean_back}
+> fallback charm
+lottie: You've a nice voice. He'd have made you wear a hat.
+> fallback provoke
+lottie: I've been sawn in half by professionals.
+> fallback flatter
+lottie: Don't. I'll cry on the sequins.
+> fallback silence
+lottie: ...
+> fallback lie
+lottie: If you say so.
+> show m_ear | after: set lottie_knows
+lottie: That's... {tell breath_hold} That nick was a budgerigar. He was nine. {tell swallow}
+lottie: That's not him. That's not Ozimund. Mr Crane, that's *Leonard*. {do set lottie_ident}
+> show *
+lottie: I don't know. I only hold them up.
+@talk kirk nerve=8
+> open
+kirk: Barnaby Kirk, stage manager. I've had four die on this stage, and he's the first who wasn't a comic.
+> again
+kirk: I'd offer you a seat, but they're bolted down.
+> ask catch | Who checks the cabinet?
+kirk: Me. Six o'clock, every night. The catch moved like a kiss. I'd swear to it. {jot m_kirk_wax}
+kirk: Then it's locked in the dock. I've a key, he's a key. Leonard borrows his.
+> ask water | Is the water always that cold?
+kirk: Straight off the main. I offered him a kettle. He said the shiver was artistic. {jot m_cramp}
+> ask job | What happens to you now?
+kirk: I was out on Saturday anyway. Nineteen years. He told me by postcard, and he was in the building. {jot m_fire} {tell hand_still}
+>> provoke | ask: That's a reason.
+kirk: It's a reason to spit in his tea. I've been doing that since the spring.
+>> silence
+kirk: You'll want to know where I was. Prompt corner, with a book. Two hundred witnesses, if any of 'em had looked. They never look at me.
+> ask double | You knew there were two of them.
+kirk: Everybody back here knows. Leonard does the work, and himself does the bow. If you drop a tray in this building there's only one man'll bow to it. {do set kirk_tray}
+> ask tray | Do me a favour. Drop a tray. | when: kirk_tray; believe:is_double | do: method bluff 1
+kirk: What, now?
+kirk: ... Well, I'll be damned. {jot m_bow}
+> fallback charm
+kirk: I've worked with tenors. It doesn't touch the sides.
+> fallback provoke
+kirk: Mind the ropes.
+> fallback flatter
+kirk: Nineteen years, and it's a copper's friend that says it.
+> fallback silence
+kirk: I can stand in the dark all night. It's the job.
+> fallback lie
+kirk: That's what the last manager said.
+> show m_wax m_stub
+kirk: Wax. Not in my dock. There's no naked flame back here, not since the pantomime.
+> show *
+kirk: Props is next door.
+@talk inez
+> open
+inez: Two hundred people saw it, and they've all described a different man.
+> again
+inez: Pell says it's suicide by showmanship. He's pleased with the phrase.
+> ask view | What do you see?
+inez: Three people who are sorry. One of them's sorry like he's waiting for it to be over.
+> ask when | Can I have them all on the stage?
+inez: When you've got something to say to them, stand at the footlights and say it. Not before. I hate an improviser.
+> fallback charm
+inez: No.
+> fallback provoke
+inez: Also no.
+> fallback flatter
+inez: That's three.
+> fallback silence
+inez: Good. Yes.
+> fallback lie
+inez: Pick a card, Silas. {tell eyes_away}
+> show *
+inez: Go on, then. Join it to something.
+@person leonard Leonard Pike | tenor_plum | clasp
+{"sex":"m","h":1.79,"skin":"#d8b39c","age":0.45,"width":1.0,"jaw":1.05,"chin":1.15,"nose":1.12,"hair":"slick","hair_c":"#1a1614","brow_thick":0.45,"iris":"#3f5a6a","curl":0.35,"outfit":{"kind":"suit","color":"#4a4038","legs":"#35302c","shirt":"#a9a293","buttons":3}}
+Have we met? No. No, of course.;;My better side, I'm afraid.;;Is it the light?
+@person lottie Lottie Vane | alto_bright | clasp
+{"sex":"f","h":1.65,"skin":"#e0b8a2","age":0.12,"width":0.92,"cheek":1.1,"lips":1.1,"hair":"bob","hair_c":"#c79a4e","brow_thick":0.22,"iris":"#4f7a80","curl":0.5,"outfit":{"kind":"dress","color":"#7a2230","length":0.45,"legs":"#d2ab95","shoes":"#2a1a1c"}}
+Have I still got glitter on?;;I'm not on for ten minutes.;;Sorry. I keep smiling. It's habit.
+@person kirk Barnaby Kirk | bass_gravel | cross
+{"sex":"m","h":1.7,"skin":"#c08e74","age":0.75,"width":1.05,"jaw":1.0,"nose":1.2,"ruddy":1.2,"fat":0.3,"hair":"short","hair_c":"#7d776e","stubble":0.7,"brow_thick":0.6,"iris":"#4b4238","curl":0.6,"build":1.1,"outfit":{"kind":"jacket","color":"#2b2d2c","legs":"#232424","shirt":"#6c5a48","buttons":3}}
+You're standing on a trap.;;What? It's paint.;;I don't do autographs.
+@person drowned The man in the tailcoat |  | stand
+{"sex":"m","h":1.79,"skin":"#b9b6ae","age":0.4,"width":0.98,"jaw":0.95,"chin":0.95,"nose":1.05,"hair":"slick","hair_c":"#1a1614","brow_thick":0.4,"iris":"#4a5a5a","dead":true,"curl":0.6,"outfit":{"kind":"suit","color":"#101114","legs":"#101114","shirt":"#d8d4c8","tie":"#d8d4c8","buttons":2}}
+@scene stage
+name The Alhambra, on stage
+ambience rain_roof
+music night
+spawn 0.6,3.4,10
+enter silas: Two hundred empty seats, and every one of them facing him.
+env sky=#07080a ambient=#2c2a30 ambient_energy=0.3 fog=0.03 fog_color=#b09a80 exposure=1.05
+room 0,0 11x8 h=5.2 wall=velvet_ox floor=floor_wood ceil=soot
+open e 1.5 fill=door id=to_dressing
+ name The pass door
+ use Go down to the dressing rooms: Mind the ropes, says a sign. The ropes don't mind back. | do: goto dressing; time 1
+spot 0.2,5.0,2.6 -0.6,0.8,-1.0 e=16 angle=24 r=9
+spot -4.2,4.6,2.0 1.8,0.6,-0.2 e=9 c=#8fb0d8 angle=26 r=10
+lamp 4.2,1.6,-2.4 e=1.8
+curtain -4.6,0,-3.7 s=1.5
+curtain -3.2,0,-3.7 s=1.5
+curtain 3.2,0,-3.7 s=1.5
+curtain 4.6,0,-3.7 s=1.5
+curtain -1.6,0,-3.8 s=1.5
+curtain 1.6,0,-3.8 s=1.5
+water_cabinet -0.6,0,-1.6 id=cabinet
+ name The Water Cabinet
+ fixed
+ look Brass, plate glass, and a floor that isn't quite where you'd think.
+ d 0,2.07,0.5,0.5 note m_catch
+ d 0,2.04,0.6,0.18 note m_wax
+ d 0,0.4,0,0.6 Still a hand's depth of water. The rest went down the trap and into the orchestra.
+ smell Cold iron, greasepaint. And church. | note m_wax
+puddle -0.2,0.005,0.2 s=1.6
+picture_frame 5.47,1.7,-1.2 rot=-90 s=1.6 id=poster
+ name A framed poster
+ fixed
+ look THE GREAT OZIMUND. In profile, as if the front were extra.
+ text at=0,0.34,0.03 size=16 font=title | OZIMUND\nHE CANNOT BE HELD
+ d 0,0.3,0,0.6 note m_poster
+stepladder 1.6,0,-2.4 rot=25 id=ladder
+ name A stepladder
+ fixed
+ look To reach the lid you'd need this, or a very good friend.
+crate -3.9,0,-1.4 rot=12
+rope_coil -3.9,0,0.0
+trunk_box 3.4,0,-2.9 rot=-12
+lamp_floor 4.6,0,-2.7
+chair_wood 3.2,0,1.6 rot=-60
+music_stand_x 0,0,3.7 id=footlights
+ name The footlights
+ fixed
+ look Stand here and everyone in the building has to listen. It must be very bad for a person.
+ hearing Call everyone on stage and say who did it
+person drowned stand -0.3,0.09,1.6 rx=-90 yaw=0 look_at_player=false
+ head note m_ear
+ hand_l note m_callus
+ hand_r note m_callus
+ chest note m_costume
+ feet note m_bruise
+person kirk cross 3.6,-0.6 yaw=-70
+ head He watches the ropes, not the body. It's how he's being polite about it.
+ hand_l A burn from a rope, thirty years old. He's proud of it. He shows it to people instead of a photograph.
+person inez pockets -2.9,1.5 yaw=70
+ chest She's sat him out of the light. She does that. She'd deny it.
+@scene dressing
+name The Alhambra, dressing room one
+ambience rain_roof
+music night
+spawn 1.9,1.9,45
+env sky=#07080a ambient=#3a3030 ambient_energy=0.36 fog=0.018 fog_color=#c0a080 exposure=1.05
+room 0,0 6x5 h=2.7 wall=wallpaper_red floor=floor_wood ceil=plaster_cream dado=wood_dark
+open s 1.9 fill=door id=to_stage
+ name The stairs up
+ use Go back up to the stage | do: goto stage; time 1
+lamp -0.6,1.7,-2.1 e=2.8 r=4.5
+lamp 2.5,1.5,-1.9 e=1.8
+workbench -0.6,0,-2.15
+mirror -0.6,1.5,-2.47 id=glass
+ name His mirror
+ fixed
+ look Eleven bulbs, nine working. He'd turned the other two to face the wall.
+desk 2.2,0,-1.4 rot=-60
+lamp_table 2.5,0.757,-1.75 s=0.85
+hat -1.1,0.86,-2.15 id=tophat
+ name His hat
+ look There's a false top. There's another false top under it. After that it's just a hat.
+candle_stub -0.2,0.86,-2.1 id=stub
+ name A drawer full of ends
+ look Greasepaint, collar studs, a candle.
+ d 0,0,0,0.3 note m_stub
+trunk_box -2.4,0,-0.4 rot=90 id=hatbox
+ name A hatbox trunk
+ fixed
+ look It says HATS. It's been said by someone who hopes you'll stop there.
+ open Lift the lid | note m_debts
+paper_sheet 2.0,0.758,-1.25 rot=20 id=offer
+ name A letter from the Tivoli
+ look Addressed to Pike. Opened by somebody with a paperknife and a temper.
+ d 0,0,0,0.3 note m_offer
+envelope 2.35,0.76,-1.05 rot=-35 id=policy
+ name The Harbor & General Assurance Company
+ look They've spelled "magician" with a query after it.
+ open Read the policy | note m_policy
+rabbit_hutch 0.75,0.0,1.9 rot=180 id=hutch
+ name Marguerite
+ fixed
+ look A white rabbit with the expression of a disappointed aunt.
+ d 0,0.2,0,0.4 She's got her back to Lottie and her nose toward the double. She's chosen.
+rug_big 0,0,0.3 s=0.8
+armchair -1.9,0,1.4 rot=130
+overcoat 2.88,0,0.4 rot=-90
+person leonard clasp 0.2,0.9 yaw=160
+ head He's wiped off the greasepaint. He's missed a line of it, under the jaw. A double wouldn't need any.
+ hand_l note m_soft
+ hand_r note m_soft
+ chest Leonard Pike's jacket. It's tight in the shoulders, and he's apologetic about it.
+ pocket A ring. An opal, big as a boiled sweet. | note m_ring | do: set ring_lifted; act pickpocket; method breakin 1 | caught: leonard: I beg your pardon. That was very nearly good.
+person lottie clasp -1.4,0.2 yaw=70
+ head She's done her crying in one eye at a time, to save the paint.
+ hand_l Holding a padlock. She doesn't know she's still got it.
+@hearing stage
+guilty leonard
+words ask | The house lights come up a third. Four people on a wet stage, and one lying down. "Well?" says Rook. "Who?"
+words wait | Not yet.
+words put | What do you tell them? Anything you got the wrong way, he'll ask how you got it.
+words done | That's the trick.
+words cross | He holds up a hand, for silence, and gets it. He means %s.\n\n"%s"
+words lie | Lie, with Rook listening
+accuse leonard | The double
+accuse lottie | Lottie Vane
+accuse kirk | Barnaby Kirk
+accuse nobody | Nobody. The water was cold
+charge leonard | identity method motive | clean | collapse
+charge * | method motive | wrong | open
+nocharge open
+x x_ear | The dead man's ears, and the ones on the poster | leonard | identity | when: note:m_ear; note:m_poster
+x x_hands | One pair of hands that hung from a bar for years, and one pair that didn't | leonard | identity | when: note:m_callus; note:m_soft
+x x_lottie | Lottie, who knew the ear | leonard | identity | when: lottie_ident
+x x_bow | Kirk, a tray, and a bow | leonard | identity | when: note:m_bow
+x x_ring | Ozimund's ring, from the double's pocket | leonard | identity motive | when: note:m_ring | tainted: ring_lifted
+q And how, sir, did you come to have your hand in my waistcoat? | "I was looking for Leonard." Rook takes the ring off you and puts it in an envelope marked NOTHING. It's gone. | "You dropped it." The house considers this. It's a theatre. It's heard worse. | "He took it off you in the dressing room," says Lottie. "I watched him do it. He's not bad."
+caught caught_pickpocket
+x x_wax | The catch, and what's packed in it | leonard lottie kirk | method | when: note:m_wax
+x x_stub | A candle, melted from the wrong end | leonard lottie kirk | method | when: note:m_stub; note:m_kirk_wax
+x x_policy | Eight thousand, payable to Leonard Pike | leonard | motive | when: note:m_policy
+x x_offer | The Tivoli's letter, and the hatbox | leonard | motive | when: note:m_offer; note:m_debts
+x x_dove | A quarrel, and a stuffed dove | lottie | motive | when: note:m_row
+x x_sack | Nineteen years, ended by postcard | kirk | motive | when: note:m_fire
+@outcomes
+clean | THE GREAT OZIMUND APPEARS | The conjuror Osmond Crisp, known as Ozimund, was last night arrested for the murder of the conjuror Osmond Crisp. The dead man was Mr Leonard Pike, 38, who for six years performed every escape for which Mr Crisp was applauded. The Tivoli has kept his name on Monday's bill. | At the Alhambra he looked at a dead man's hands, and gave him his name back. | after: add k_standing 1; set k_lottie_friend
+collapse | POLICE LEVITATE THEORY, DROP IT | A theatrical double, Mr L. Pike, was accused on stage last night of being somebody else, and released for want of proof. He has since collected eight thousand pounds and retired. He is said to be considering a comeback. | At the Alhambra he knew the trick, and could not show how it was done. | after: add k_standing -1; set k_ozimund_free
+wrong | ARREST AT THE ALHAMBRA | A member of the company has been charged with the murder of the Great Ozimund. Mr Leonard Pike, the late magician's double, wept, and was applauded. | At the Alhambra he looked where he was told to look. | after: set k_wrong_jailed; set k_ozimund_free
+open | OZIMUND: IT WAS THE COLD | The Great Ozimund died of a cramp, the coroner believes, during an escape he had performed eight times. Mr Leonard Pike will continue the act, out of respect. | At the Alhambra he believed the poster. | after: set k_ozimund_free

@@ -66,7 +66,13 @@
    "true": true
   }
  ],
- "tray": [],
+ "tray": [
+  {
+   "id": "ninth_time",
+   "label": "The Alhambra. Drowned, in front of an audience",
+   "blurb": "A magician. He'd done it eight times. Rook has underlined \"eight\"."
+  }
+ ],
  "radio": [
   {
    "when": "outcome:opening:saved",

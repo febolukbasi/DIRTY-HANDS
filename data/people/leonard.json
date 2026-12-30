@@ -1,0 +1,34 @@
+{
+ "name": "Leonard Pike",
+ "voice": "tenor_plum",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.79,
+  "skin": "#d8b39c",
+  "age": 0.45,
+  "width": 1.0,
+  "jaw": 1.05,
+  "chin": 1.15,
+  "nose": 1.12,
+  "hair": "slick",
+  "hair_c": "#1a1614",
+  "brow_thick": 0.45,
+  "iris": "#3f5a6a",
+  "curl": 0.35,
+  "outfit": {
+   "kind": "suit",
+   "color": "#4a4038",
+   "legs": "#35302c",
+   "shirt": "#a9a293",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Have we met? No. No, of course.",
+  "My better side, I'm afraid.",
+  "Is it the light?"
+ ]
+}

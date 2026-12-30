@@ -1,0 +1,394 @@
+{
+ "notes": {
+  "m_ear": "The dead man's left ear: free lobe, with an old nick in it.",
+  "m_poster": "The poster, taken this summer. Ozimund in profile. No lobe to speak of: it runs straight into the jaw.",
+  "m_callus": "A ridge of callus across both palms, where you'd hang from a bar. Years of it.",
+  "m_bruise": "Bruises on both shins, yellow and green and new. He's been folded into something small, nightly.",
+  "m_soft": "The double's hands. Soft as a bishop's, with a pale stripe where a big ring goes.",
+  "m_rabbit": "The rabbit bites everybody but Ozimund, Lottie says. She's got her nose through the bars at the double's trouser leg.",
+  "m_catch": "Escape catch, inside the lid. Doesn't move. It ought to go with one finger.",
+  "m_wax": "Candle wax, packed down into the catch. Warm it runs, cold it sets. The water's cold.",
+  "m_stub": "Half a white candle in the dressing-room drawer, bottom end melted, not the top.",
+  "m_kirk_wax": "Kirk checked the catch at six. It moved like a kiss, he says.",
+  "m_cramp": "The water's straight off the main. A man could cramp in it.",
+  "m_costume": "He's wearing Ozimund's tailcoat, and Ozimund's name in the collar.",
+  "m_policy": "Insurance on the life of Ozimund, eight thousand. Taken out in August. Payable to Leonard Pike.",
+  "m_offer": "Letter to L. Pike from the Tivoli: his own name, his own bill, start Monday.",
+  "m_debts": "Ozimund's debts, in a hatbox. Alphabetical. He'd got as far as W.",
+  "m_row": "Lottie and Ozimund were heard shouting on Tuesday. She threw a dove.",
+  "m_fire": "Kirk was to be let go at the end of the run. Nineteen years.",
+  "m_demo": "Asked how he gets out of the cabinet, the double showed me the wrong side of the lid.",
+  "m_bow": "The double bowed when somebody dropped a tray. All the way down, with the hand.",
+  "m_ring": "Ozimund's opal ring, in the double's waistcoat pocket."
+ },
+ "conclusions": [
+  {
+   "id": "is_double",
+   "question": "who_dead",
+   "statement": "The man on the stage isn't Ozimund. He's the man who does the work.",
+   "from": [
+    "m_ear",
+    "m_poster",
+    "m_callus",
+    "m_bruise",
+    "m_soft",
+    "m_rabbit",
+    "m_bow",
+    "m_demo"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "is_oz",
+   "question": "who_dead",
+   "statement": "It's Ozimund. He should have stopped at eight.",
+   "from": [
+    "m_costume",
+    "m_bruise",
+    "m_callus",
+    "m_cramp"
+   ]
+  },
+  {
+   "id": "waxed",
+   "question": "how",
+   "statement": "The catch was waxed shut, after six, by someone with a candle and a key to the lid.",
+   "from": [
+    "m_catch",
+    "m_wax",
+    "m_stub",
+    "m_kirk_wax"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "cramped",
+   "question": "how",
+   "statement": "The cold got him. He never reached the catch.",
+   "from": [
+    "m_catch",
+    "m_cramp",
+    "m_bruise"
+   ]
+  },
+  {
+   "id": "new_man",
+   "question": "why",
+   "statement": "Ozimund's debts die with him, and Leonard Pike gets eight thousand. So it's a good night to be Leonard Pike.",
+   "from": [
+    "m_policy",
+    "m_offer",
+    "m_debts",
+    "m_ring"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "love",
+   "question": "why",
+   "statement": "Lottie had had enough of him, and aimed higher than a dove.",
+   "from": [
+    "m_row",
+    "m_offer",
+    "m_debts"
+   ]
+  },
+  {
+   "id": "sacked",
+   "question": "why",
+   "statement": "Kirk had nineteen years, a grudge and a stepladder.",
+   "from": [
+    "m_fire",
+    "m_kirk_wax",
+    "m_stub"
+   ]
+  }
+ ],
+ "hints": {
+  "who_dead": [
+   "inez: Look at his hands, then look at everybody else's.",
+   "inez: Ask yourself which of them has ever done a day's work."
+  ],
+  "how": [
+   "inez: A catch that worked at six and not at ten. I don't believe in tired metal."
+  ],
+  "why": [
+   "inez: Follow the money. If it's embarrassed, follow the letters."
+  ],
+  "none": [
+   "inez: You've got eyes. Start at the top of him and work down."
+  ]
+ },
+ "report": {
+  "is_double": "inez: Then who've I got giving a statement in the wings?",
+  "is_oz": "inez: Eight out of nine. I've had worse constables.",
+  "waxed": "inez: Wax. So somebody stood up here with a candle, in a theatre, and nobody thought it was odd.",
+  "cramped": "inez: Accidental. The manager will be thrilled, he can print it.",
+  "new_man": "inez: Dead, solvent and rich. I should try it.",
+  "love": "inez: I've thrown things at men. They mostly lived.",
+  "sacked": "inez: He was crying when I took his name. They do cry, though."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "THE GREAT OZIMUND APPEARS",
+   "press": "The conjuror Osmond Crisp, known as Ozimund, was last night arrested for the murder of the conjuror Osmond Crisp. The dead man was Mr Leonard Pike, 38, who for six years performed every escape for which Mr Crisp was applauded. The Tivoli has kept his name on Monday's bill.",
+   "line": "At the Alhambra he looked at a dead man's hands, and gave him his name back.",
+   "after": [
+    "add k_standing 1",
+    "set k_lottie_friend"
+   ]
+  },
+  "collapse": {
+   "title": "POLICE LEVITATE THEORY, DROP IT",
+   "press": "A theatrical double, Mr L. Pike, was accused on stage last night of being somebody else, and released for want of proof. He has since collected eight thousand pounds and retired. He is said to be considering a comeback.",
+   "line": "At the Alhambra he knew the trick, and could not show how it was done.",
+   "after": [
+    "add k_standing -1",
+    "set k_ozimund_free"
+   ]
+  },
+  "wrong": {
+   "title": "ARREST AT THE ALHAMBRA",
+   "press": "A member of the company has been charged with the murder of the Great Ozimund. Mr Leonard Pike, the late magician's double, wept, and was applauded.",
+   "line": "At the Alhambra he looked where he was told to look.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_ozimund_free"
+   ]
+  },
+  "open": {
+   "title": "OZIMUND: IT WAS THE COLD",
+   "press": "The Great Ozimund died of a cramp, the coroner believes, during an escape he had performed eight times. Mr Leonard Pike will continue the act, out of respect.",
+   "line": "At the Alhambra he believed the poster.",
+   "after": [
+    "set k_ozimund_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [
+  [
+   "told_lottie_safe",
+   "told_lottie_suspect",
+   "Lottie"
+  ]
+ ],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Ninth Time",
+ "subtitle": "The Alhambra Theatre",
+ "clock": "22:20",
+ "card": "The Great Ozimund has escaped from the Water Cabinet eight nights running. Tonight he let everybody have a proper look.",
+ "start_scene": "stage",
+ "hearing": {
+  "scene": "stage",
+  "accusable": [
+   [
+    "leonard",
+    "The double"
+   ],
+   [
+    "lottie",
+    "Lottie Vane"
+   ],
+   [
+    "kirk",
+    "Barnaby Kirk"
+   ],
+   [
+    "nobody",
+    "Nobody. The water was cold"
+   ]
+  ],
+  "charge": {
+   "leonard": {
+    "elements": [
+     "identity",
+     "method",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "method",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "x_ear",
+    "name": "The dead man's ears, and the ones on the poster",
+    "against": [
+     "leonard"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": [
+     "note:m_ear",
+     "note:m_poster"
+    ]
+   },
+   {
+    "id": "x_hands",
+    "name": "One pair of hands that hung from a bar for years, and one pair that didn't",
+    "against": [
+     "leonard"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": [
+     "note:m_callus",
+     "note:m_soft"
+    ]
+   },
+   {
+    "id": "x_lottie",
+    "name": "Lottie, who knew the ear",
+    "against": [
+     "leonard"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": "lottie_ident"
+   },
+   {
+    "id": "x_bow",
+    "name": "Kirk, a tray, and a bow",
+    "against": [
+     "leonard"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": "note:m_bow"
+   },
+   {
+    "id": "x_ring",
+    "name": "Ozimund's ring, from the double's pocket",
+    "against": [
+     "leonard"
+    ],
+    "proves": [
+     "identity",
+     "motive"
+    ],
+    "when": "note:m_ring",
+    "tainted_when": "ring_lifted",
+    "challenge": {
+     "q": "And how, sir, did you come to have your hand in my waistcoat?",
+     "truth": "\"I was looking for Leonard.\" Rook takes the ring off you and puts it in an envelope marked NOTHING. It's gone.",
+     "lie": "\"You dropped it.\" The house considers this. It's a theatre. It's heard worse.",
+     "caught": "\"He took it off you in the dressing room,\" says Lottie. \"I watched him do it. He's not bad.\"",
+     "caught_when": "caught_pickpocket"
+    }
+   },
+   {
+    "id": "x_wax",
+    "name": "The catch, and what's packed in it",
+    "against": [
+     "leonard",
+     "lottie",
+     "kirk"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": "note:m_wax"
+   },
+   {
+    "id": "x_stub",
+    "name": "A candle, melted from the wrong end",
+    "against": [
+     "leonard",
+     "lottie",
+     "kirk"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": [
+     "note:m_stub",
+     "note:m_kirk_wax"
+    ]
+   },
+   {
+    "id": "x_policy",
+    "name": "Eight thousand, payable to Leonard Pike",
+    "against": [
+     "leonard"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:m_policy"
+   },
+   {
+    "id": "x_offer",
+    "name": "The Tivoli's letter, and the hatbox",
+    "against": [
+     "leonard"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": [
+     "note:m_offer",
+     "note:m_debts"
+    ]
+   },
+   {
+    "id": "x_dove",
+    "name": "A quarrel, and a stuffed dove",
+    "against": [
+     "lottie"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:m_row"
+   },
+   {
+    "id": "x_sack",
+    "name": "Nineteen years, ended by postcard",
+    "against": [
+     "kirk"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:m_fire"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "leonard",
+  "words": {
+   "ask": "The house lights come up a third. Four people on a wet stage, and one lying down. \"Well?\" says Rook. \"Who?\"",
+   "wait": "Not yet.",
+   "put": "What do you tell them? Anything you got the wrong way, he'll ask how you got it.",
+   "done": "That's the trick.",
+   "cross": "He holds up a hand, for silence, and gets it. He means %s.\\n\\n\"%s\"",
+   "lie": "Lie, with Rook listening"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_kirk 8",
+  "add nerve_lottie 8",
+  "add nerve_leonard 9"
+ ]
+}
