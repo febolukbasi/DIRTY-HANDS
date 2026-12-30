@@ -241,4 +241,19 @@ registered as destroyed + her blood (she nicked her left thumb on the clasp: she
 11. **Low Season** (closed amusement park): the ghost-train dummy is the body; nobody noticed for a season. The hook is that he had reported in sick by post since.
 12. **The Lost Property Office** : a man collects a coat not his; every pocket holds a confession, written by the clerk who has been listening for years. 
 
-Pieces of the main case are hidden in: 1 (loft chair, transcript), 5 (Ansel reads back), 7 (one recipient is a ferry witness), 10 (Ansel resident; Harrow Ferry clock 02:12 stopped = p. 212), 12 (Della's scarf, with request slip).
+Pieces of the main case are hidden in: 1 (loft chair, transcript), 5 (Ansel reads back, sits right-ear-on: `g_ear`), 7 (Ferry Relief Fund, "Wren, widow of": `g_fund`), 10 (Ansel resident; Harrow Ferry clock 02:12 stopped = p. 212), 12 (Della's umbrella, with request slip: `g_slip`). As built, 8 hides Alaric's real body in the "empty" coffin; Crake did it.
+
+## 8b. TWELVE MORE SMALLER CASES (ideas only, nothing built)
+Premises without answers are in docs/PLAN.md. Answers:
+13. **The Understain**: the restorer painted the murder *before* it happened as she was commissioned to; the client needed the picture dated to give himself an alibi by its drying time. Oil paint skins at a known rate.
+14. **Dead Air**: the broadcast was a recording; the weather in it is yesterday's. Producer did it during his own "live" programme. Ansel hook: the station's transcript has pauses marked.
+15. **The Twelve O'Clock Widow**: three wives of one bigamist met years ago and like each other. None killed him; the fourth husband-to-be of the youngest did. The wives lie to protect *her*.
+16. **A Good Address**: the street doesn't exist on any map since the postman invented it to collect one lonely man's letters; he wrote them all. The dead man found out, forgave him, and died naturally. The crime is the landlord moving the body for the rent.
+17. **Second Helping**: the poisoner is the food critic; only the dish he *praised* was safe. He kills the chef who knew he had lost his sense of taste.
+18. **The Quiet Carriage of Bees**: hives are moved at dusk; the bees went to the old position, over the grave. The brother moved them to hide turned earth.
+19. **Lot 19**: the bidder paying too much is the thief buying back a wardrobe, as the owner is inside it. The auctioneer knew by the weight.
+20. **The Man Who Won Twice**: the lighthouse chess-by-post champion has been dead two years; his daughter plays his games. The opponent killed him, and recognised the improvement.
+21. **Fog Signal**: the harbor pilot steered by a church bell. It was rung from the wrong tower, by the salvage man.
+22. **Understudies' Night**: the wax museum's new figure is accurate in a detail that only the killer knew: the watch on the wrong wrist. The sculptor is innocent; he worked from a photograph he was sent. Links to the lesser killer the Tailor.
+23. **Paid in Full**: a dead moneylender's debts are all settled by one person, in small coins. The payer is the blackmailed vicar's housekeeper; the killer is the one debtor whose debt she did *not* pay, for she knew.
+24. **Last Orders**: five regulars each say that they left last. Each is truthful: the pub clock was put forward for closing time, and one of them noticed. The one who says "ten past" had his own watch.

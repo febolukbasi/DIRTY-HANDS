@@ -35,9 +35,24 @@ Rendered: scripted camera shots through software Vulkan, inspected by eye.
 - Side obituaries: short, optional portraits of strangers, solved by noticing.
 - "Previously" recap when a save is loaded.
 
-## Where to pick up (saved 30 Dec, 20:25 UTC)
-- Done: opening, eight of the twelve smaller cases (House Arrest, The Ninth Time, Dead by Eight, Every Clock in the Grand, Low Season, One More Outside, Something Borrowed, Berth Eleven), apartment, wall, station, a city block, driving, pause anywhere.
+## Where to pick up (saved 30 Dec, 21:10 UTC)
+- Done: opening, all twelve smaller cases (House Arrest, The Ninth Time, Dead by Eight, Every Clock in the Grand, Low Season, One More Outside, Something Borrowed, Berth Eleven, Twelve Angry Exhibits, By Hand, Regrets Only, The Lost Property Office), apartment, wall, station, a city block, driving, pause anywhere.
 - New cases are one text file each in `cases/`, compiled by `tools/build_cases.py`. Then run `gen_models.py` / `gen_people.py` for new names, `godot --headless --import`, `tests/run.sh`. Add the case to `tray` in `data/main.json`. `tests/run.sh` picks new cases up by itself.
 - Known gaps: The Ninth Time, Dead by Eight, Every Clock, Low Season and One More Outside have no staged reconstruction yet (add `@recon` with a `truth`, as in `cases/borrowed.txt`; the tests then try every theory). `k_guest_page` and `k_chair_moved` are set in `cases/home.txt` after two and four closed cases: chapter 2 should take that over. Pictures of the staged reconstruction, newspaper, lock and saw screens have never been looked at.
-- Next: the other four smaller cases, four lesser killers, eight chapters, joining route, endings, then more city.
+- Next: four lesser killers, eight chapters, joining route, endings, then more city.
 - Commit and push after every case, and at least every 30 minutes (player's request).
+
+## Twelve more smaller cases (ideas, spoiler-free; none is built)
+The player asked for these to be noted, not built. Answers are in SPOILERS.md, section 8b.
+13. **The Understain**: a restorer cleans an old painting and finds a murder under it. It happened last week.
+14. **Dead Air**: a radio host is killed during his own live programme, and never stops talking.
+15. **The Twelve O'Clock Widow**: three widows arrive to identify one husband. They've brought sandwiches to share.
+16. **A Good Address**: a man is found dead at an address the city has no record of. He got post there every day.
+17. **Second Helping**: a restaurant critic gives a rave review to the meal that killed the chef.
+18. **The Quiet Carriage of Bees**: a beekeeper vanishes, and his bees won't go home.
+19. **Lot 19**: at an auction, somebody pays a fortune for a worthless wardrobe, and won't have it opened.
+20. **The Man Who Won Twice**: a lighthouse keeper is winning a chess game by post. He's been dead for some time.
+21. **Fog Signal**: a ship follows the right bell onto the wrong rocks.
+22. **Understudies' Night**: a wax museum unveils a new murder scene. The police haven't found the body yet.
+23. **Paid in Full**: a moneylender is killed, and overnight somebody pays off everyone's debts in small change.
+24. **Last Orders**: five regulars each swear they were the last to leave the pub.

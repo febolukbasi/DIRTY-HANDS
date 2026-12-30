@@ -307,7 +307,7 @@ frame_big 1.2,1.4,-2.46 id=staff_photo
  look MERCER STREET DEPOT, all ranks. Everybody's level. It's been taken by somebody tidy.
  d 0,0.25,0,0.4 note t_photo
 desk 3.2,0,0.6 rot=-90
-clip_paper 3.2,0.758,0.4 rot=-80 id=accident
+clipboard 3.2,0.758,0.4 rot=-80 id=accident
  name The accident report
  look One page. Most men get two.
  d 0,0,0,0.25 note t_report

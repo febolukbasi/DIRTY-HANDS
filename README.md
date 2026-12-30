@@ -35,7 +35,7 @@ Nothing tells you what matters. Look closely, write it down, then tick notes aga
 - [x] Silas's apartment, evidence wall, police station, file tray, wireless, a growing obituary
 - [x] Pause at any moment, cutscenes included; quiet starting volume
 - [x] A first piece of the city: one block in the rain, to walk or drive
-- [ ] The smaller cases: 8 of 12, counting the first full case
+- [x] The smaller cases: all 12, counting the first full case
 - [ ] Lesser killers (0 of 4), main chapters (0 of 8; the opening is a prologue to them)
 - [ ] The offer, the endings, the final obituary
 - [ ] The rest of the city: driving to case locations, traffic, people with routines, day and night, changing weather

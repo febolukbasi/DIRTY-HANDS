@@ -314,7 +314,7 @@ paper_sheet -5.75,0.758,0.45 rot=80 id=punched
  name Used tickets
  look Ten little pasteboards, all with a hole in.
  d 0,0,0,0.25 note r_star
-clip_paper -5.8,0.758,0.1 rot=100 id=sheet
+clipboard -5.8,0.758,0.1 rot=100 id=sheet
  name The crew sheet
  look Ruled by someone who likes ruling.
  d 0,0,0,0.25 note r_change

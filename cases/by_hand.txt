@@ -242,7 +242,7 @@ hand_wax 0.55,0.78,0.3 rot=8 id=wax_b
 hand_wax 1.05,0.78,0.15 rot=30
 hand_wax -0.95,0.78,0.0 rot=60
 hand_wax 1.45,0.78,0.3 rot=-25
-parcel_wrap -0.3,0.78,-0.15 rot=10 id=labels
+parcel_string -0.3,0.78,-0.15 rot=10 id=labels
  name The wrappings
  look Six squares of brown paper, ironed.
  d 0,0.01,0,0.15 note y_labels
@@ -308,7 +308,7 @@ paper_sheet -2.5,0.758,-1.95 rot=15 s=0.7 id=slip
  name A slip of paper
  look It was under the blotter. That's where people put things they'd like to be asked about.
  d 0,0,0,0.2 note y_split
-clip_paper -2.1,0.758,-1.95 rot=-10 id=certificates
+clipboard -2.1,0.758,-1.95 rot=-10 id=certificates
  name Medical certificates
  look Seven of them, one a year, clipped together.
  d 0,0,0,0.25 note y_nunn
@@ -318,7 +318,7 @@ cupboard_x -3.15,0,0.5 rot=90 id=cupboard
  look There's a new padlock on it, and there's nothing in the building worth locking.
  lock 3 | set cupboard_open; act picked_cupboard; method breakin 1
  open Look inside | note y_ring | when: cupboard_open / led_told
-paper_sheet 1.2,1.5,-2.46 rx=90 id=rota
+paper_sheet 2.5,1.5,-2.46 rx=90 id=rota
  name The cleaning rota
  fixed
  look Pinned by the window. Mondays, Tuesdays, Fridays.
@@ -353,7 +353,7 @@ person ledbetter clasp -0.9,-0.95 yaw=10
 "paths":{"pantry":[[2.9,0,1.4],[1.4,0,0.9],[-0.6,0,0.9]],"surgery":[[2.9,0,1.4],[1.4,0,0.9],[-0.6,0,0.9]],"cupboard":[[-2.3,0,0.6],[-1.6,0,0.9],[-0.6,0,0.9]]},
 "figures":{},"poses":{"nunn":"stand","pym":"cross","ledbetter":"clasp"},"sounds":{"hettie":"open","same":"put_down","thief":"open"},
 "beats":[{"cam":[1.9,1.7,1.9],"look":[-1.4,1.0,0.5]},{"cam":[0.9,1.6,1.5],"look":[-0.4,1.1,0.2]},{"cam":[-0.2,1.6,1.6],"look":[-3.0,1.0,0.5]}],
-"marks":{"ring":[[-1.7,1.5,0.6],[-3.1,1.0,0.5]],"book":[[0.5,1.6,0.5],[0.3,1.03,-0.2]],"rota":[[1.2,1.6,-1.4],[1.2,1.5,-2.46]]},
+"marks":{"ring":[[-1.7,1.5,0.6],[-3.1,1.0,0.5]],"book":[[0.5,1.6,0.5],[0.3,1.03,-0.2]],"rota":[[2.3,1.6,-1.3],[2.5,1.5,-2.46]]},
 "fits":{"text":"Nothing argues. Every Friday at five to six a clerk says good evening to a jar. Then one Friday a woman comes in with a duster, and moves it to do behind.","do":["set recon_fits"]}}
 @hearing dead_letters
 guilty ledbetter
