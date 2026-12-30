@@ -35,9 +35,9 @@ Rendered: scripted camera shots through software Vulkan, inspected by eye.
 - Side obituaries: short, optional portraits of strangers, solved by noticing.
 - "Previously" recap when a save is loaded.
 
-## Where to pick up (saved 30 Dec)
-- Done: opening, House Arrest, apartment, evidence wall, station, file tray, wireless, growing obituary, The Ninth Time.
-- In progress: Dead by Eight is written (`cases/dead_by_eight.txt`). Check `tests/run.sh` and look at its rooms before calling it done.
-- New cases are one text file each in `cases/`, compiled by `tools/build_cases.py`. Then run `gen_models.py` / `gen_people.py` for new names, `godot --headless --import`, `tests/run.sh`. Add the case to `tray` in `data/main.json`.
-- Next: the other ten smaller cases, four lesser killers, eight chapters, joining route, endings, open city.
+## Where to pick up (saved 30 Dec, 20:05 UTC)
+- Done: opening, six of the twelve smaller cases (House Arrest, The Ninth Time, Dead by Eight, Every Clock in the Grand, Low Season, One More Outside), apartment, wall, station, a city block, driving, pause anywhere.
+- New cases are one text file each in `cases/`, compiled by `tools/build_cases.py`. Then run `gen_models.py` / `gen_people.py` for new names, `godot --headless --import`, `tests/run.sh`. Add the case to `tray` in `data/main.json`. `tests/run.sh` picks new cases up by itself.
+- Known gaps: the newer five cases have no staged reconstruction yet (`@recon` is supported by the compiler). `k_guest_page`, which starts the obituary and the moved chair, is not set by any case yet: chapter 2 should set it. Pictures of the staged reconstruction, newspaper, lock and saw screens have never been looked at.
+- Next: the other six smaller cases, four lesser killers, eight chapters, joining route, endings, then more city.
 - Commit and push after every case, and at least every 30 minutes (player's request).

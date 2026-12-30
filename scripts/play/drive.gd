@@ -37,7 +37,15 @@ func start(g: Game, p: Prop) -> void:
 		l.rotation = Vector3(0.06, PI, 0)
 		car.add_child(l)
 		lights.append(l)
+	_glass(false)
 	g.hud.hint.text = "[W / S] go, stop, reverse    [A / D] steer    [E] get out"
+
+
+## From inside, the panes would only hide the road.
+func _glass(on: bool) -> void:
+	for n: Node in car.model.find_children("*", "Node3D", true, false):
+		if n.name.begins_with("windscreen") or n.name.begins_with("glass_") or n.name.begins_with("window_rear"):
+			(n as Node3D).visible = on
 
 
 ## Would the car fit here?
@@ -97,7 +105,7 @@ func _process(dt: float) -> void:
 	var sway: float = 1.0 if Settings.g("sway") else 0.0
 	var hum: float = sin(game.time * 31.0) * 0.0012 * minf(1.0, absf(speed)) * sway
 	var cam: Camera3D = game.player.cam
-	cam.global_transform = car.global_transform * Transform3D(Basis(Vector3.UP, PI + look.x) * Basis(Vector3.RIGHT, look.y - 0.05), Vector3(-0.36, 1.27 + hum, -0.3))
+	cam.global_transform = car.global_transform * Transform3D(Basis(Vector3.UP, PI + look.x) * Basis(Vector3.RIGHT, look.y - 0.06), Vector3(-0.36, 1.3 + hum, -0.42))
 	if Input.is_action_just_pressed("touch") or Input.is_action_just_pressed("cancel"):
 		if ready_to_leave:
 			stop()
@@ -126,6 +134,7 @@ func stop() -> void:
 func _leave(at: Vector3) -> void:
 	for l: SpotLight3D in lights:
 		l.queue_free()
+	_glass(true)
 	car.home = car.transform
 	State.data.vars["k_car_x"] = car.position.x
 	State.data.vars["k_car_z"] = car.position.z

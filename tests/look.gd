@@ -64,6 +64,17 @@ func _ready() -> void:
 			g.hands.t = 1.0
 			g.hud.reveal = 999.0
 			await snap(a["out"], 5)
+		"drive":
+			g.hands.held = g.builder.props["my_car"]
+			var d: Drive = Drive.new()
+			g.world.add_child(d)
+			var c2: Prop = g.hands.held
+			g.hands.held = null
+			d.start(g, c2)
+			await snap(a["out"], 5)
+		"pause":
+			g.menu.stop()
+			await snap(a["out"], 4)
 		"court":
 			g.pages.hearing()
 			await snap(a["out"], 4)
