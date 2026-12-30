@@ -27,6 +27,10 @@ func build(d: Dictionary, st: StateData) -> Node3D:
 		_room(r)
 	for b: Dictionary in d.get("blocks", []):
 		_solid(v3(b["at"]), v3(b["size"]), b["mat"], b.get("rot", 0.0), b.get("collide", true), b.get("wet", false))
+	for r: Dictionary in d.get("ramps", []):
+		_ramp(r)
+	if d.has("rain"):
+		_rain(d["rain"])
 	for l: Dictionary in d.get("lights", []):
 		_light(l)
 	if d.has("water"):
@@ -220,6 +224,53 @@ func _dado_spans(length: float, opens: Array) -> Array:
 	return out.filter(func(s: Array) -> bool: return s[1] - s[0] > 0.02)
 
 
+## Invisible slope under a staircase model.
+func _ramp(r: Dictionary) -> void:
+	var a: Vector3 = v3(r["from"])
+	var b: Vector3 = v3(r["to"])
+	var sb: StaticBody3D = StaticBody3D.new()
+	var cs: CollisionShape3D = CollisionShape3D.new()
+	var bx: BoxShape3D = BoxShape3D.new()
+	bx.size = Vector3(r["w"], 0.1, a.distance_to(b) + 0.1)
+	cs.shape = bx
+	sb.add_child(cs)
+	root.add_child(sb)
+	sb.transform = Transform3D(Basis.looking_at(b - a), (a + b) / 2)
+	sb.position -= sb.basis.y * 0.05
+
+
+func _rain(r: Dictionary) -> void:
+	var sz: Vector2 = Vector2(r["size"][0], r["size"][1])
+	var top: Vector3 = v3(r["at"])
+	for kind: int in 2:
+		var p: GPUParticles3D = GPUParticles3D.new()
+		var pm: ParticleProcessMaterial = ParticleProcessMaterial.new()
+		pm.emission_shape = ParticleProcessMaterial.EMISSION_SHAPE_BOX
+		pm.direction = Vector3.DOWN if kind == 0 else Vector3.UP
+		pm.spread = 1.5 if kind == 0 else 40.0
+		pm.gravity = Vector3.ZERO if kind == 0 else Vector3(0, -6, 0)
+		pm.initial_velocity_min = 9.0 if kind == 0 else 0.5
+		pm.initial_velocity_max = 11.0 if kind == 0 else 1.1
+		pm.emission_box_extents = Vector3(sz.x / 2, 0.05, sz.y / 2)
+		p.process_material = pm
+		p.amount = int(sz.x * sz.y * [2.0, 5.0, 8.0, 12.0][int(Settings.g("preset"))] * (1.0 if kind == 0 else 0.7))
+		p.lifetime = top.y / 10.0 if kind == 0 else 0.25
+		p.preprocess = 1.0
+		p.visibility_aabb = AABB(Vector3(-sz.x / 2, -top.y, -sz.y / 2), Vector3(sz.x, top.y + 1.0, sz.y))
+		var q: QuadMesh = QuadMesh.new()
+		q.size = Vector2(0.005, 0.3) if kind == 0 else Vector2(0.012, 0.012)
+		var m: StandardMaterial3D = StandardMaterial3D.new()
+		m.albedo_color = Color(0.72, 0.8, 0.86, 0.16 if kind == 0 else 0.3)
+		m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		m.billboard_mode = BaseMaterial3D.BILLBOARD_FIXED_Y if kind == 0 else BaseMaterial3D.BILLBOARD_ENABLED
+		m.roughness = 0.2
+		q.material = m
+		p.draw_pass_1 = q
+		p.position = top if kind == 0 else Vector3(top.x, 0.02, top.z)
+		p.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		root.add_child(p)
+
+
 func _light(l: Dictionary) -> void:
 	var li: Light3D
 	if l["type"] in ["window", "spot"]:
@@ -277,6 +328,8 @@ func add_prop(p: Dictionary, st: StateData) -> Prop:
 	var node: Prop = Prop.new()
 	node.setup(p)
 	root.add_child(node)
+	if p.has("pic"):
+		return _decal(node, p, st)
 	var path: String = "res://assets/models/%s.glb" % p["m"]
 	if not ResourceLoader.exists(path):
 		push_error("Missing model %s" % p["m"])
@@ -306,6 +359,33 @@ func add_prop(p: Dictionary, st: StateData) -> Prop:
 		Paint.hang(node, p["paint"])
 	for t: Dictionary in p.get("text", []):
 		Paint.label(node, t)
+	if p.get("id", "") != "":
+		props[p["id"]] = node
+	if st != null:
+		node.refresh(st)
+	return node
+
+
+## A flat stain or picture with no model of its own.
+func _decal(node: Prop, p: Dictionary, st: StateData) -> Prop:
+	node.model = Node3D.new()
+	node.add_child(node.model)
+	var mi: MeshInstance3D = MeshInstance3D.new()
+	var qm: QuadMesh = QuadMesh.new()
+	qm.size = Vector2(p.get("w", 1.6), p.get("h", 1.2))
+	mi.mesh = qm
+	mi.position.y = qm.size.y / 2 - 0.2
+	var m: StandardMaterial3D = StandardMaterial3D.new()
+	m.albedo_texture = Paint.picture(p["pic"])
+	m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	m.roughness = 0.25
+	mi.material_override = m
+	node.model.add_child(mi)
+	node.size = Vector3(qm.size.x, qm.size.y, 0.02)
+	node.position = v3(p["at"])
+	node.rotation_degrees.y = p.get("rot", 0.0)
+	node.home = node.transform
+	_body(node, mi.transform * mi.get_aabb(), p)
 	if p.get("id", "") != "":
 		props[p["id"]] = node
 	if st != null:

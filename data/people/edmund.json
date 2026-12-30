@@ -28,5 +28,10 @@
    "shirt": "#cfc8b4",
    "tie": "#31404a"
   }
- }
+ },
+ "noticed": [
+  "Is that you or the lamp?",
+  "I can't see you doing it, but I can hear you.",
+  "Hm."
+ ]
 }

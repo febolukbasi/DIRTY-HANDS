@@ -164,7 +164,9 @@ def hand_mesh(L,curl,side):
         nn=np.array([0,-math.sin(ang)*0,-1.]) ; bk=np.array([0,-math.sin(ang),-math.cos(ang)]); np_=p+bk*r*.72; m=(((q-np_)**2).sum(1)<(r*.62)**2)[:,None]*.75; nc=hexc(L['nails']) if 'nails' in L else base*np.array([1.05,.85,.8]); col=col*(1-m)+nc*m
     for x,y,l,r in Ls: w=np.exp(-(((q-np.array([x,y+.2,-1.1]))**2).sum(1))/1.1)[:,None]*(.35+.4*kn); col=col*(1-w)+red*w
     if L.get('dead'): col=col*.4+col.mean(1,keepdims=True)*.6
-    for mk in L.get('marks_'+('l' if side<0 else 'r'),[]):
+    for mk in L.get('marks_'+('l' if side>0 else 'r'),[]):
+        
+        if 'band' in mk: m=(q[:,1]>mk['band'][0])&(q[:,1]<mk['band'][1]); col[m]=col[m]*np.array(mk['mul']); continue
         ct=np.array(mk['at']); col[((q-ct)**2).sum(1)<mk['r']**2]=hexc(mk['c'])
     v=v.copy(); v[:,0]*=side; f=f if side>0 else f[:,::-1]
     return v/100,f,col
@@ -174,15 +176,15 @@ def mir(a): return (-a[0],a[1],a[2])
 def pose(name,h,L):
     s=h/1.76
     P={'stand':dict(pel=(0,.95,0),chest=(0,1.27,.0),neck=(0,1.47,-.02),head=(0,1.635,.02),sh=(.185,1.415,-.02),el=(.255,1.15,-.05),wr=(.235,.91,.05),hip=(.09,.92,0),kn=(.105,.5,.02),an=(.11,.09,-.02))}
-    P['clasp']=dict(P['stand'],el=(.265,1.15,.0),wr=(.055,1.0,.205)); P['clip']=dict(P['stand'],el=(.25,1.15,-.02),wr=(.235,.91,.05),el_l=(-.245,1.14,.0),wr_l=(-.1,1.1,.23))
-    P['cross']=dict(P['stand'],el=(.25,1.19,.06),wr=(-.09,1.22,.19),el_l=(-.25,1.17,.06),wr_l=(.09,1.16,.215)); P['pockets']=dict(P['stand'],el=(.285,1.16,-.07),wr=(.2,.93,.06))
+    P['clasp']=dict(P['stand'],el=(.265,1.15,.0),wr=(.055,1.0,.205)); P['clip']=dict(P['stand'],el=(.25,1.15,-.02),wr=(.235,.91,.05),el_o=(-.245,1.14,.0),wr_o=(-.1,1.1,.23))
+    P['cross']=dict(P['stand'],el=(.25,1.19,.06),wr=(-.09,1.22,.19),el_o=(-.25,1.17,.06),wr_o=(.09,1.16,.215)); P['pockets']=dict(P['stand'],el=(.285,1.16,-.07),wr=(.2,.93,.06))
     P['sit_low']=dict(pel=(0,.52,0),chest=(0,.83,-.03),neck=(0,1.02,-.03),head=(0,1.185,.025),sh=(.185,.965,-.03),el=(.25,.72,.05),wr=(.075,.635,.27),hip=(.09,.5,.02),kn=(.12,.52,.47),an=(.12,.09,.45))
     P['sit']=P['sit_low']; P['sit_knees']=dict(P['sit_low'],chest=(0,.8,.09),neck=(0,.97,.15),head=(0,1.11,.235),sh=(.19,.93,.13),el=(.25,.7,.33),wr=(.07,.56,.52),kn=(.19,.52,.46),an=(.19,.09,.44))
-    P['type']=dict(P['sit_low'],el=(.23,.72,.05),wr=(.09,.74,.3)); P['slump']=dict(pel=(0,.52,.02),chest=(0,.82,-.12),neck=(0,1.01,-.17),head=(.045,1.16,-.1),sh=(.185,.94,-.16),el=(.3,.68,-.08),wr=(.36,.5,.14),hip=(.09,.5,.04),kn=(.17,.5,.48),an=(.15,.09,.52),el_l=(-.27,.68,-.04),wr_l=(-.12,.6,.22))
+    P['type']=dict(P['sit_low'],el=(.23,.72,.05),wr=(.09,.74,.3)); P['slump']=dict(pel=(0,.52,.02),chest=(0,.82,-.12),neck=(0,1.01,-.17),head=(.045,1.16,-.1),sh=(.185,.94,-.16),el=(.3,.68,-.08),wr=(.36,.5,.14),hip=(.09,.5,.04),kn=(.17,.5,.48),an=(.15,.09,.52),el_o=(-.27,.68,-.04),wr_o=(-.12,.6,.22))
     p=P[name]; return {k:np.array(v,float)*s for k,v in p.items()},s
 def body(L,pname):
     J,s=pose(pname,L.get('h',1.72),L); S={}
-    for k in('sh','el','wr','hip','kn','an'): S[k+'_r']=J[k]; S[k+'_l']=J.get(k+'_l',np.array(mir(J[k])))
+    for k in('sh','el','wr','hip','kn','an'): S[k+'_l']=J[k]; S[k+'_r']=J.get(k+'_o',np.array(mir(J[k])))
     fem=L.get('sex')=='f'; fat=L.get('fat',0.); b=L.get('build',1.); o=L['outfit']; kind=o['kind']; sit=pname.startswith('sit') or pname in('slump','type')
     lo=np.array([-.52,-.02,-.36]);hi=np.array([.52,J['neck'][1]+.12,.68 if sit else .42]);st=.0068;P=grid(lo,hi,st); x,y,z=P[...,0],P[...,1],P[...,2]
     pel,ch,nk=J['pel'],J['chest'],J['neck']; up=(nk-pel);up/=np.linalg.norm(up); mid=pel*.55+ch*.45
@@ -241,14 +243,14 @@ def body(L,pname):
     # shoes
     for q in'lr':
         if L.get('no_foot_'+q): continue
-        a_=S['an_'+q]; lo3=a_+np.array([-.08,-.1*s-.0,-.1]); lo3[1]=-.012; Q=grid(lo3,a_+np.array([.08,.07,.24]),.004); tw=np.array([.012 if q=='r' else -.012,0,0])
+        a_=S['an_'+q]; lo3=a_+np.array([-.08,-.1*s-.0,-.1]); lo3[1]=-.012; Q=grid(lo3,a_+np.array([.08,.07,.24]),.004); tw=np.array([.012 if q=='l' else -.012,0,0])
         D=smin(cap(Q,a_+np.array([0,.02,0]),(a_[0],.05,a_[2]-.005),.043,.045),ell(Q,(a_[0]+tw[0],.036,a_[2]+.115),(.046,.036,.075)),.05); D=smin(D,ell(Q,(a_[0],.045,a_[2]+.04),(.04,.045,.1)),.03); D=smax(D,-Q[...,1]+.004,.004)
         if L.get('barefoot'):
-            for i,(tx,tz,tr) in enumerate(((-.03,.186,.015),(-.008,.19,.0115),(.01,.183,.011),(.026,.173,.0105),(.039,.16,.01))): D=smin(D,ell(Q,(a_[0]+(tx if q=='r' else -tx),.016,a_[2]+tz-.0),(tr,tr*.9,.024)),.006)
+            for i,(tx,tz,tr) in enumerate(((-.03,.186,.015),(-.008,.19,.0115),(.01,.183,.011),(.026,.173,.0105),(.039,.16,.01))): D=smin(D,ell(Q,(a_[0]+(tx if q=='l' else -tx),.016,a_[2]+tz-.0),(tr,tr*.9,.024)),.006)
         else: sole=np.maximum(np.maximum(ell(Q,(a_[0]+tw[0]*.6,.01,a_[2]+.07),(.053,.05,.142)),Q[...,1]-.016),-Q[...,1]); D=np.minimum(D,sole)
-        v,f=mesh(D,lo3,.004); out.append(('skin' if L.get('barefoot') else 'cloth',v,f,np.tile(hexc(L['skin'] if L.get('barefoot') else o.get('shoes','#120d0b')),(len(v),1))*(.62 if L.get('dead') and L.get('barefoot') else 1)))
+        v,f=mesh(D,lo3,.004); out.append((('foot_'+q) if L.get('barefoot') else 'cloth',v,f,np.tile(hexc(L['skin'] if L.get('barefoot') else o.get('shoes','#120d0b')),(len(v),1))*(.62 if L.get('dead') and L.get('barefoot') else 1)))
     if L.get('dead'):
-        out=[(m,v,f,c*.6+c.mean(1,keepdims=True)*.4 if m=='skin' else c) for m,v,f,c in out]
+        out=[(m,v,f,c*.6+c.mean(1,keepdims=True)*.4 if m!='cloth' else c) for m,v,f,c in out]
     return J,S,s,out
 def basis(y,zhint):
     y=y/np.linalg.norm(y); z=zhint-(zhint@y)*y; z/=np.linalg.norm(z); x=np.cross(y,z); return np.stack([x,y,z],1)
@@ -284,7 +286,7 @@ def build(pid,L,pname,out):
                 k=ob.shape_key_add(name=kn); k.data.foreach_set('co',conv(v+dv).astype(F).ravel()); k.value=0
         return ob
     # body weights
-    for mat in('cloth','skin'):
+    for mat in('cloth','skin','foot_l','foot_r'):
         ps=[p for p in parts if p[0]==mat]
         if not ps: continue
         n=0;fs=[]
@@ -293,7 +295,7 @@ def build(pid,L,pname,out):
         seg={'hips':cap(v,J['pel']-np.array([0,.6 if pname[:3]!='sit' else .1,0]),J['pel'],.12),'chest':cap(v,J['pel']+np.array([0,.2*s,0]),J['neck']-np.array([0,.08,0]),.13)}
         for q in'lr': seg['arm_'+q]=cap(v,S['sh_'+q]+(S['el_'+q]-S['sh_'+q])*.2,S['el_'+q],.055); seg['fore_'+q]=cap(v,S['el_'+q],S['wr_'+q],.05); seg['hips']=np.minimum(seg['hips'],np.minimum(cap(v,S['hip_'+q],S['kn_'+q],.09),cap(v,S['kn_'+q],S['an_'+q],.07)))
         E={k:np.exp(-np.maximum(d,-.02)/.022) for k,d in seg.items()}; T=sum(E.values())+1e-9; W={k:e/T for k,e in E.items()}
-        add('body' if mat=='cloth' else 'legs','person_'+mat,v,f,c,W)
+        add({'cloth':'body','skin':'legs'}.get(mat,'mesh_'+mat),'person_'+('cloth' if mat=='cloth' else 'skin'),v,f,c,W)
     H=J['head']; to=lambda p:p*hs+H
     tilt=L.get('tilt')
     P=grid((-10.5,-19,-13),(10.5,14,12.5),.27); D=head_sdf(P,L); v,f=mesh(D,(-10.5,-19,-13),.27,.5); keep=v[:,1]>-18.7; n=norms(v,f); c=head_color(v,n,L); ks={k:d*hs for k,d in shapes(v).items()}
@@ -307,8 +309,8 @@ def build(pid,L,pname,out):
     if L.get('moustache') or L.get('beard'):
         P3=grid((-8,-13,-3),(8,-2,11),.16); fd=facial_sdf(P3,L,head_sdf(P3,L)); v,f=mesh(fd,(-8,-13,-3),.16); hv.append(v);hf.append(f+n0);hc.append(np.tile(hexc(L.get('beard_c',L.get('hair_c','#2a1d14'))),(len(v),1)));n0+=len(v)
     if hv: v=np.concatenate(hv); add('hair_mesh','person_hair',to(crook(v,L)),np.concatenate(hf),np.concatenate(hc),{'head':np.ones(len(v))},{k:d*hs for k,d in shapes(v).items() if k!='swallow'})
-    for q,sd in(('l',-1),('r',1)):
-        cu=L.get('curl_'+q,L.get('curl',.45)); L['_thumb']=.5; v,f,c=hand_mesh(L,cu,sd); wr=S['wr_'+q];d=wr-S['el_'+q]; u=d/np.linalg.norm(d); palm={'stand':(-sd,0,.25),'pockets':(-sd,0,.2),'clasp':(-sd*.25,.1,-1),'sit_low':(0,-1,-.1),'sit':(0,-1,-.1),'type':(0,-1,0),'sit_knees':(-sd*.7,-.6,.2),'slump':(0,-.3,1),'cross':(-sd*.0,.0,-1),'clip':(-1,0,.2) if q=='r' else (0,.9,-.6)}[pname]
+    for q,sd in(('l',1),('r',-1)):
+        cu=L.get('curl_'+q,L.get('curl',.45)); L['_thumb']=.5; v,f,c=hand_mesh(L,cu,sd); wr=S['wr_'+q];d=wr-S['el_'+q]; u=d/np.linalg.norm(d); palm={'stand':(-sd,0,.25),'pockets':(-sd,0,.2),'clasp':(-sd*.25,.1,-1),'sit_low':(0,-1,-.1),'sit':(0,-1,-.1),'type':(0,-1,0),'sit_knees':(-sd*.7,-.6,.2),'slump':(0,-.3,1),'cross':(-sd*.0,.0,-1),'clip':(-1,0,.2) if q=='l' else (0,.9,-.6)}[pname]
         bend=L.get('bend',{}).get(q,0.); R=basis(-u,np.array(palm,float)); v=v*s@R.T+wr; add('hand_mesh_'+q,'person_skin',v,f,c,{'hand_'+q:np.ones(len(v))})
     os.makedirs(out,exist_ok=True); meta=bpy.data.objects.new('eyes',None)
     bpy.ops.export_scene.gltf(filepath=f'{out}/{pid}_{pname}.glb',export_yup=True,export_animations=False,export_vertex_color='ACTIVE',export_all_vertex_colors=False,export_morph_normal=False,export_skins=True,export_texcoords=False,export_try_sparse_sk=True)

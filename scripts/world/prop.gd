@@ -34,6 +34,8 @@ func refresh(st: StateData) -> void:
 	visible = show_it
 	for b: Node in find_children("*", "CollisionShape3D", true, false):
 		(b as CollisionShape3D).disabled = not show_it
+	if info.has("parts"):
+		Dismantle.refresh(self, st)
 
 
 ## Details near a point given in this prop's own space.

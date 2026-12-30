@@ -1,0 +1,107 @@
+extends Node
+## Rules-level tests, no rendering:  godot --headless --path . res://tests/logic.tscn
+## 1 data sanity  2 every note reachable  3 essential conclusions survive losing any clue  4 every outcome reachable
+## 5 random play never dead-ends  6 save/load round trip
+
+var fails: int = 0
+
+
+func ok(c: bool, what: String) -> void:
+	if not c:
+		fails += 1
+		print("FAIL  ", what)
+
+
+func _ready() -> void:
+	for id: String in DB.cases:
+		sanity(id)
+		clues(id)
+		play(id)
+	saves()
+	print("LOGIC ", "FAILED %d" % fails if fails > 0 else "PASSED")
+	get_tree().quit(1 if fails > 0 else 0)
+
+
+func scenes_of(c: Dictionary) -> Array[String]:
+	var out: Array[String] = [c["start_scene"]]
+	var todo: Array = [c]
+	while not todo.is_empty():
+		var v: Variant = todo.pop_back()
+		if v is String and (v as String).begins_with("goto ") and not out.has(v.substr(5)):
+			out.append(v.substr(5))
+			todo.append(DB.scenes.get(v.substr(5), {}))
+		elif v is Array:
+			todo.append_array(v)
+		elif v is Dictionary:
+			todo.append_array((v as Dictionary).values())
+	return out
+
+
+func sanity(id: String) -> void:
+	var c: Dictionary = DB.cases[id]
+	for s: String in scenes_of(c):
+		ok(DB.scenes.has(s), "%s: scene %s exists" % [id, s])
+		var d: Dictionary = DB.scenes.get(s, {})
+		for p: Dictionary in d.get("props", []):
+			ok(p.has("pic") or ResourceLoader.exists("res://assets/models/%s.glb" % p["m"]), "%s: model %s" % [s, p["m"]])
+			for t: Dictionary in (p.get("x", {}) as Dictionary).get("details", []):
+				ok(not t.has("note") or c["notes"].has(t["note"]), "%s: note %s" % [s, t.get("note", "")])
+		for p: Dictionary in d.get("people", []):
+			ok(DB.people.has(p["who"]), "%s: person %s" % [s, p["who"]])
+			ok(ResourceLoader.exists("res://assets/models/people/%s_%s.glb" % [p["who"], p["pose"]]), "%s: pose %s" % [p["who"], p["pose"]])
+	for k: Dictionary in c.get("conclusions", []):
+		for n: String in k["from"]:
+			ok(c["notes"].has(n), "%s: conclusion %s uses unknown note %s" % [id, k["id"], n])
+		if k.get("essential", false):
+			ok((k["from"] as Array).size() >= 3, "%s: %s has under three clues" % [id, k["id"]])
+
+
+func clues(id: String) -> void:
+	var c: Dictionary = DB.cases[id]
+	for k: Dictionary in c.get("conclusions", []):
+		if not k.get("essential", false):
+			continue
+		# Lose any one clue, whichever it is: the rest must still carry it.
+		for lost: String in k["from"]:
+			var left: Array = (k["from"] as Array).filter(func(n: String) -> bool: return n != lost)
+			var got: bool = false
+			for i: int in left.size():
+				for j: int in range(i + 1, left.size()):
+					var st: StateData = StateData.new()
+					st.begin_case(id, c)
+					for r: Dictionary in Deduction.readings(c, [left[i], left[j]], st):
+						got = got or r["id"] == k["id"]
+			ok(got, "%s: %s fails without %s" % [id, k["id"], lost])
+
+
+## A random but tireless player. Every action it takes is one the real game offers.
+func play(id: String) -> void:
+	var c: Dictionary = DB.cases[id]
+	var seen: Dictionary = {}
+	var notes: Dictionary = {}
+	var runs: int = 400
+	for r: int in runs:
+		seed(r * 7919 + 13)
+		var o: String = Bot.new().run(id, r, notes)
+		seen[o] = int(seen.get(o, 0)) + 1
+	print(id, " outcomes over ", runs, " runs: ", seen)
+	ok(not seen.has(""), "%s: some run never ended" % id)
+	for o: String in c["outcomes"]:
+		ok(seen.has(o), "%s: outcome %s never reached" % [id, o])
+	for n: String in c["notes"]:
+		ok(notes.has(n), "%s: note %s never written by any run" % [id, n])
+
+
+func saves() -> void:
+	State.new_game()
+	State.data.begin_case("house_arrest", DB.cases["house_arrest"])
+	State.data.write_note("h_dog")
+	State.apply(["set a_flag", "item ledger tainted", "method lie 3", "know iris x", "say gus dead"])
+	State.data.believe("time", "early")
+	# Numbers come back from JSON as floats, so both sides go through it once.
+	var a: String = JSON.stringify(JSON.parse_string(JSON.stringify(State.data.to_dict())))
+	ok(State.save_game("test"), "saving")
+	State.new_game()
+	ok(State.load_game("test"), "loading")
+	ok(JSON.stringify(JSON.parse_string(JSON.stringify(State.data.to_dict()))) == a, "save and load give the same state")
+	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://saves/test.json"))

@@ -422,6 +422,41 @@ def pennies(m):
     random.seed(3)
     for i in range(9): m.ball('crumb',random.uniform(-.09,.09),random.uniform(-.05,.05),.004,random.uniform(.004,.01),random.uniform(.004,.009),.004,8)
 D['crumbs']=D.pop('pennies')
+@model
+def wristwatch(m):
+    m.tube('leather_black',[(math.cos(a*math.pi/12)*.031,math.sin(a*math.pi/12)*.025,0) for a in range(24)],.0042,8,True).cyl('steel',0,.022,0,.0135,.008,ax='y').cyl('ivory',0,.0302,0,.0115,.0006,ax='y',b=0).box('ink',0,.0312,0,.0012,.0004,.009,0).box('ink',.0025,.0312,-.0004,.006,.0004,.0012,0)
+@model
+def chair_dust(m): m.cyl('dust',0,-.01,.4705,.188,.0012,b=0).box('clean_wood',.004,-.016,.4718,.21,.2,.0004,0,rz=3)
+@model
+def floor_dots(m):
+    m.box('dust',0,0,0,1.5,1.2,.0012,0)
+    for a in(90,210,330): m.cyl('clean_wood',.18*math.cos(R(a)),.18*math.sin(R(a)),.001,.012,.0006,b=0)
+@model
+def clip_paper(m): m.box('wood_mid',0,0,0,.23,.008,.32,.003).box('paper',0,-.005,.01,.21,.002,.285,0).box('steel',0,-.008,.28,.07,.01,.03,.002)
+@model
+def screwdriver(m): m.lathe('wood_mid',[(0,0),(.012,0),(.016,.03),(.014,.08),(.008,.095),(0,.095)]).cyl('steel',0,0,.095,.004,.13).box('steel',0,0,.215,.009,.002,.012,0)
+@model
+def pawn_ticket(m): m.box('paper_dark',0,0,0,.12,.07,.0006,0)
+@model
+def burnt_letter(m): m.slab('paper_dark',[(-.08,-.05),(.07,-.06),(.09,.0),(.05,.02),(.06,.05),(0,.035),(-.03,.06),(-.07,.03),(-.09,.0)],.0008,0,0,.001,0,'xy').slab('char',[(-.086,-.055),(.076,-.066),(.1,.0),(.055,.03),(.067,.06),(0,.045),(-.035,.07),(-.076,.036),(-.1,.0)],.0006,0,0,.0004,0,'xy')
+@model
+def clipboard(m): m.box('wood_mid',0,0,0,.23,.32,.006,.002).box('paper',0,.005,.006,.21,.28,.003,0).box('steel',0,.145,.006,.08,.02,.012,.002)
+@model
+def coat_button(m): m.lathe('bakelite',[(0,0),(.01,0),(.012,.002),(.011,.004),(.004,.003),(0,.003)],seg=20)
+@model
+def handbag(m): m.box('leather_ox',0,0,0,.42,.18,.28,.03,3).tube('leather_ox',[(-.1,0,.28),(-.08,0,.4),(.08,0,.4),(.1,0,.28)],.009).box('brass',0,-.092,.2,.05,.01,.03,.003)
+@model
+def bowls_dog(m): m.lathe('enamel_white',[(0,0),(.09,0),(.11,.05),(.105,.052),(.08,.01),(0,.01)])
+@model
+def puddle(m): m.lathe('puddle',[(0,.0),(.5,.0),(.52,.001),(0,.002)],seg=24)
+@model
+def neon_tube(m): m.tube('neon_red',[(-1.75,0,0),(1.75,0,0)],.012)
+@model
+def rubber_hose(m): m.tube('rubber',[(.12*math.cos(i*.5)*(1-.01*i),.12*math.sin(i*.5)*(1-.01*i),.012+.004*i) for i in range(40)],.011,8)
+@model
+def mirror(m):
+    m.box('silver',0,0,0,.5,.01,.7,0)
+    for x,z,w,h in((0,-.03,.58,.05),(0,.68,.58,.05),(-.265,0,.05,.7),(.265,0,.05,.7)): m.box('wood_dark',x,-.005,z,w,.03,h,.006)
 # --- morgue / court
 @model
 def slab_table(m):

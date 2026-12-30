@@ -30,5 +30,10 @@
    "tie": "#22242a",
    "buttons": 3
   }
- }
+ },
+ "noticed": [
+  "Delighted.",
+  "Quite finished?",
+  "Do write it down."
+ ]
 }

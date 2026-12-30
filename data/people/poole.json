@@ -30,5 +30,10 @@
    "tie": "#3b3f38",
    "buttons": 2
   }
- }
+ },
+ "noticed": [
+  "I beg your pardon. Were you speaking?",
+  "People do not generally look at this end of the room.",
+  "Quite all right."
+ ]
 }

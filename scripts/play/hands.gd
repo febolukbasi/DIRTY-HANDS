@@ -18,6 +18,8 @@ var cam_to: Transform3D
 var compare: Prop
 var hits: Dictionary = {}
 var work: Control
+var apart: Dismantle
+var last_point: Vector3 = Vector3.ZERO
 
 
 func _ready() -> void:
@@ -65,6 +67,11 @@ func pick(p: Prop) -> void:
 	Sound.play("pick_up", -10.0)
 	game.hud.say("silas", str(p.info.get("look", "")))
 	State.data.flags["held_" + p.id()] = true
+	apart = null
+	if p.info.has("parts"):
+		apart = Dismantle.new()
+		apart.game = game
+		apart.prop = p
 	_menu()
 
 
@@ -88,6 +95,17 @@ func _menu() -> void:
 	for b: Dictionary in ([i["break"]] if i.has("break") else []) + (i.get("work", []) as Array):
 		if Rules.check(b.get("when"), State.data) and (not b.has("needs") or State.data.items.has(b["needs"])):
 			_verb(b["label"], func() -> void: _force(b))
+	if i.get("travel", false):
+		_verb("Go", _travel)
+	if apart != null:
+		if State.data.items.has("screwdriver"):
+			_verb("Undo its screws", func() -> void:
+				apart.unscrew()
+				_name_part())
+		if State.data.items.has("crowbar"):
+			_verb("Hit it", func() -> void:
+				apart.hit()
+				_name_part())
 	if i.has("take"):
 		_verb("Pocket it", func() -> void:
 			State.apply(i["take"])
@@ -125,6 +143,18 @@ func _result(d: Dictionary) -> void:
 	game.after_change()
 
 
+func _travel() -> void:
+	drop()
+	game.pages.travel()
+
+
+func _name_part() -> void:
+	var n: String = held.info.get("name", "")
+	if apart.aimed_part != "" and not apart.is_off(apart.aimed_part):
+		n += ": " + str(apart.parts()[apart.aimed_part].get("name", apart.aimed_part))
+	title.text = n
+
+
 func _use() -> void:
 	var u: Dictionary = held.info["use"]
 	if not Rules.check(u.get("when"), State.data):
@@ -133,8 +163,11 @@ func _use() -> void:
 	if u.has("sound"):
 		Sound.play(u["sound"])
 	if u.get("travel", false):
+		_travel()
+		return
+	if u.get("hearing", false):
 		drop()
-		game.pages.travel()
+		game.pages.hearing()
 		return
 	if u.has("say"):
 		game.say_raw(u["say"])
@@ -166,6 +199,12 @@ func _under_cursor() -> Vector3:
 	var h: Dictionary = get_world_3d().direct_space_state.intersect_ray(q)
 	if h.is_empty() or not (h["collider"] as Object).has_meta("prop") or (h["collider"] as Object).get_meta("prop") != held:
 		return Vector3.INF
+	last_point = h["position"]
+	if apart != null and not _over_panel():
+		var pn: String = apart.part_at(h["collider"])
+		if pn != "" and pn != apart.aimed_part:
+			apart.aimed_part = pn
+			_name_part()
 	return h["position"]
 
 
@@ -293,7 +332,49 @@ func _lock(l: Dictionary) -> void:
 		game.after_change())
 
 
+func _saw(_b: Dictionary) -> void:
+	panel.visible = false
+	game.set_mode(Game.Mode.WORK)
+	var blade: Node3D = null
+	var cam: Camera3D = game.player.cam
+	if int(Settings.g("gore")) == 1:
+		blade = (load("res://assets/models/saw.glb") as PackedScene).instantiate() as Node3D
+		Mats.dress(blade, false)
+		var hold: Node3D = Node3D.new()
+		game.world.add_child(hold)
+		hold.global_position = held.global_position + Vector3(0, 0.12, 0.02)
+		hold.rotation = Vector3(0, 0, 0)
+		hold.add_child(blade)
+		cam.global_transform = Transform3D(Basis.looking_at(held.global_position - (held.global_position + Vector3(0.5, 0.55, 0.42))), held.global_position + Vector3(0.5, 0.55, 0.42))
+	else:
+		var k: Vector3 = Vector3(2.6, 0.95, -1.1)
+		cam.global_transform = Transform3D(Basis.looking_at(k - Vector3(1.4, 1.5, -0.4)), Vector3(1.4, 1.5, -0.4))
+	var w: SawWork = SawWork.new()
+	w.setup(game, blade)
+	work = w
+	layer.add_child(w)
+	w.done.connect(func(ok: bool) -> void:
+		var late: bool = w.secs > w.limit
+		w.queue_free()
+		work = null
+		if blade != null:
+			blade.get_parent().queue_free()
+		if ok:
+			Sound.play("put_down", 0.0, 0.7)
+			State.apply(["set sawed", "set strap_open", "act sawed_foot", "method cruelty 2", "time 4"])
+			game.say_raw("silas: There. He always said he'd leave on his own two feet. Well.")
+		if late:
+			State.apply(["set bunny_saw", "clear bunny_away"])
+			game.say_raw("bunny: ...Oh, that's very neat. That's really very neat, dear. Tea's up.")
+		drop()
+		game.set_mode(Game.Mode.WALK)
+		game.after_change(), CONNECT_ONE_SHOT)
+
+
 func _force(b: Dictionary) -> void:
+	if b.get("saw", false):
+		_saw(b)
+		return
 	var key: String = held.id() + str(b["label"])
 	hits[key] = int(hits.get(key, 0)) + 1
 	Sound.play(b.get("sound", "metal_hit"))

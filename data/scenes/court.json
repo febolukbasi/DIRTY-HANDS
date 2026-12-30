@@ -1,0 +1,25 @@
+{
+"name": "Courtroom Two", "ambience": ["rain_window", "clock"], "music": "court", "floor_sound": "wood",
+"spawn": {"at": [0.4, 0, 3.6], "yaw": 0},
+"on_enter": ["inez: Whatever you're going to say, say it as if somebody were writing it down."],
+"env": {"sky": "#4a5c66", "ambient": "#4a5860", "ambient_energy": 0.4, "fog": 0.026, "fog_color": "#a7b6bc", "exposure": 1.05},
+"rooms": [{"at": [0, 0], "size": [10, 9], "h": 5, "wall": "plaster_cream", "floor": "floor_wood", "ceil": "plaster_cream", "dado": "wood_dark", "open": [{"side": "w", "x": -2.2, "w": 1.3, "h": 1.92, "y": 1.7, "fill": "window_tall"}, {"side": "w", "x": 0.4, "w": 1.3, "h": 1.92, "y": 1.7, "fill": "window_tall"}, {"side": "w", "x": 3.0, "w": 1.3, "h": 1.92, "y": 1.7, "fill": "window_tall"}, {"side": "s", "x": 0, "w": 1.0, "h": 2.1, "y": 0, "fill": "door"}]}],
+"blocks": [{"mat": "wood_dark", "at": [0, 0.15, -3.6], "size": [5.4, 0.3, 1.8]}],
+"lights": [
+ {"type": "window", "at": [-9.0, 5.4, -2.2], "to": [-0.5, 0.4, -1.6], "color": "#b9cdd6", "energy": 11, "angle": 18, "range": 16, "shadow": true}, {"type": "window", "at": [-9.0, 5.4, 0.4], "to": [0, 0.2, 1.0], "color": "#b9cdd6", "energy": 11, "angle": 18, "range": 16, "shadow": true},
+ {"type": "omni", "at": [1.0, 2.0, -3.1], "color": "#ffc07f", "energy": 1.5, "range": 4, "shadow": true}, {"type": "omni", "at": [0, 3.6, 0.5], "color": "#ffd9a8", "energy": 1.6, "range": 8, "shadow": false}],
+"props": [
+ {"m": "bench_judge", "at": [0, 0, -2.75]}, {"m": "lamp_table", "at": [1.0, 1.3, -2.9], "lit": true}, {"m": "book_stack", "at": [-0.9, 1.3, -2.8], "rot": 20}, {"m": "witness_box", "at": [2.7, 0, -1.7], "rot": -30}, {"m": "flag", "at": [-3.6, 0, -3.8]}, {"m": "wall_clock", "at": [0, 3.6, -4.45], "clock": true, "id": "c_clock"},
+ {"m": "picture_frame", "at": [2.9, 2.4, -4.46], "s": 1.5, "paint": "harbor"},
+ {"m": "side_table", "at": [1.25, 0, -1.15], "rot": 8, "s": 0.8}, {"m": "bentwood_chair", "at": [1.3, 0, -1.75], "rot": 38}, {"m": "cushion", "at": [1.3, 0.46, -1.74], "rot": 38, "id": "cushion", "x": {"name": "A grey cushion", "fixed": true, "look": "Square. Home-made. It's been a great many places for a cushion."}},
+ {"m": "stenotype", "at": [1.62, 0, -1.33], "rot": 38, "id": "stenotype", "x": {"name": "A stenotype", "fixed": true, "look": "Eleven keys and three little rubber feet. The whole of the law goes through it.", "details": [{"at": [0, 0.01, 0], "r": 0.25, "say": "The lino's worn into three small dents, just here. He sets it down in the same place every morning."}, {"at": [0, 0.73, 0.09], "r": 0.12, "say": "The keys are blank. If you have to look, you're the wrong person."}]}},
+ {"m": "tea_table", "at": [-1.9, 0, -0.1], "s": 1.4}, {"m": "tea_table", "at": [1.9, 0, 0.9], "s": 1.4}, {"m": "chair_wood", "at": [-1.9, 0, 0.75], "rot": 180}, {"m": "chair_wood", "at": [1.9, 0, 1.75], "rot": 180},
+ {"m": "book_stack", "at": [-1.7, 0.7, -0.1], "id": "docket", "x": {"name": "Your papers", "look": "Everything I know, in the order I'd like it to have happened.", "use": {"label": "Begin the hearing", "hearing": true}}},
+ {"m": "pew", "at": [-2.1, 0, 2.7], "rot": 180}, {"m": "pew", "at": [2.3, 0, 2.7], "rot": 180}, {"m": "pew", "at": [-2.1, 0, 3.7], "rot": 180}, {"m": "pew", "at": [2.5, 0, 3.7], "rot": 180}],
+"people": [
+ {"who": "judge", "pose": "type", "at": [0, 0.75, -3.45], "yaw": 0, "look_at_player": true, "details": {"head": {"say": "He's had the same expression since the war. It's got him a long way."}}},
+ {"who": "poole", "pose": "type", "at": [1.3, 0.0, -1.76], "yaw": 38, "look_at_player": true, "details": {"head": {"say": "He turns his head to listen. The right side gets the best of it."}, "hand_r": {"say": "He rests that hand flat on the table between words. It's very still. He's making it be."}, "hand_l": {"say": "Clean nails, a paper cut, a ring-mark with no ring. He's a man who's packed things away."}, "chest": {"say": "Brown suit, brushed. If you asked me tomorrow what he was wearing I'd say: a stenographer."}, "feet": {"say": "Grey dust in the welt of his shoe. Courthouses are filthy."}}},
+ {"who": "counsel", "pose": "stand", "at": [2.4, 0, 0.1], "yaw": -40, "look_at_player": true, "details": {"head": {"say": "Mr Octavian Sleet. He smiles the way a door closes."}, "hand_l": {"say": "Three fountain pens. One for each kind of lie."}}},
+ {"who": "inez", "pose": "pockets", "at": [-3.0, 0, 0.7], "yaw": 60, "look_at_player": true, "details": {"head": {"say": "She's looking at the clock, and not at me, and that's how I know."}}}
+]
+}

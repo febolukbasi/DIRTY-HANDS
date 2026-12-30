@@ -29,5 +29,12 @@
    "legs": "#3b3a3c",
    "collar": true
   }
- }
+ },
+ "wear": [
+  {
+   "m": "wristwatch",
+   "bone": "hand_l",
+   "y": -0.004
+  }
+ ]
 }

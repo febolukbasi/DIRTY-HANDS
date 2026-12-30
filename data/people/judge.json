@@ -26,5 +26,10 @@
    "length": 0.2,
    "collar_c": "#d8d2c2"
   }
- }
+ },
+ "noticed": [
+  "The bench is not an exhibit.",
+  "Mr Crane.",
+  "Sit down."
+ ]
 }

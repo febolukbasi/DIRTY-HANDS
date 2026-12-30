@@ -33,5 +33,10 @@
    "buttons": 4,
    "button_c": "#7a7668"
   }
- }
+ },
+ "noticed": [
+  "Have I got jam on me?",
+  "It's only jam, dear.",
+  "Ooh, you're thorough."
+ ]
 }

@@ -14,7 +14,8 @@
   "add nerve_teddy 5",
   "add nerve_gus 7",
   "add trust_inez 3",
-  "clear body_moved"
+  "set at_laundry",
+  "set iris_at_laundry"
  ],
  "events": [
   {
@@ -73,7 +74,7 @@
   "h_draft": "Carbon of Gideon's statement for tomorrow: \"I will also speak to the matter of the officer who was paid to look away.\"",
   "h_clipboard": "Teddy: \"There's a lady with a clipboard gets the envelope. I just drive.\"",
   "h_pawn": "Pawn ticket, tonight, 21:20. One silver tea service. Teddy was across the river.",
-  "h_grate": "Letter burnt in the office grate tonight. What's left says \"--and I shan't be here when you--\".",
+  "h_grate": "Letter burnt in the boiler tonight. What's left says \"--and I shan't be here when you--\".",
   "h_rehearsed": "Nell, twice, word for word: \"I was at the counter till ten and I heard nothing but the machines.\"",
   "h_boiler_nell": "The steam was shut off again at five past ten. Small wet handprint on the wheel. Nell's size.",
   "h_gin": "Gus: peppermints on top, gin underneath. He wasn't guarding anything after nine but the bottle.",
@@ -593,6 +594,260 @@
    "text": "Nothing argues. The steam comes up, and the figure bends at his ankle like someone tying a child's shoe. Then it leaves, and the dog watches it go, wagging.",
    "do": [
     "set recon_fits"
+   ]
+  },
+  "paths": {
+   "front": [
+    [
+     -5.4,
+     0,
+     1.0
+    ],
+    [
+     -3.6,
+     0,
+     1.0
+    ],
+    [
+     -1.0,
+     0,
+     -0.6
+    ],
+    [
+     -0.8,
+     0,
+     -1.35
+    ]
+   ],
+   "back": [
+    [
+     2.6,
+     0,
+     5.0
+    ],
+    [
+     2.6,
+     0,
+     2.4
+    ],
+    [
+     0.9,
+     0,
+     0.2
+    ],
+    [
+     -0.62,
+     0,
+     -1.35
+    ]
+   ],
+   "pipe": [
+    [
+     3.6,
+     2.9,
+     -0.7
+    ],
+    [
+     4.0,
+     2.9,
+     -0.6
+    ],
+    [
+     4.0,
+     0,
+     2.4
+    ],
+    [
+     1.2,
+     0,
+     0.4
+    ],
+    [
+     -0.62,
+     0,
+     -1.35
+    ]
+   ]
+  },
+  "figures": {
+   "stranger": "teddy"
+  },
+  "poses": {
+   "nell": "clasp",
+   "teddy": "stand",
+   "gus": "sit_knees",
+   "iris": "clip"
+  },
+  "beats": [
+   {
+    "cam": [
+     -2.9,
+     1.7,
+     1.4
+    ],
+    "look": [
+     0.6,
+     0.9,
+     -0.6
+    ]
+   },
+   {
+    "cam": [
+     1.5,
+     1.5,
+     -0.4
+    ],
+    "look": [
+     -0.7,
+     1.1,
+     -1.9
+    ]
+   },
+   {
+    "cam": [
+     -2.9,
+     1.2,
+     -0.4
+    ],
+    "look": [
+     -0.6,
+     0.8,
+     -2.0
+    ]
+   }
+  ],
+  "marks": {
+   "dog": [
+    [
+     2.4,
+     1.0,
+     6.3
+    ],
+    [
+     1.2,
+     0.2,
+     4.75
+    ]
+   ],
+   "door": [
+    [
+     1.2,
+     1.5,
+     6.0
+    ],
+    [
+     2.6,
+     1.1,
+     4.0
+    ]
+   ],
+   "car": [
+    [
+     0.4,
+     1.7,
+     8.6
+    ],
+    [
+     -3.7,
+     0.5,
+     7.5
+    ]
+   ],
+   "watch": [
+    [
+     -1.6,
+     1.3,
+     -1.1
+    ],
+    [
+     -1.05,
+     0.75,
+     -2.0
+    ]
+   ],
+   "reach": [
+    [
+     1.5,
+     1.5,
+     -0.8
+    ],
+    [
+     -0.3,
+     1.3,
+     -3.4
+    ]
+   ],
+   "web": [
+    [
+     5.2,
+     1.8,
+     5.4
+    ],
+    [
+     6.1,
+     2.3,
+     4.1
+    ]
+   ],
+   "bell": [
+    [
+     -8.4,
+     1.6,
+     1.6
+    ],
+    [
+     -7.1,
+     1.0,
+     0.7
+    ]
+   ],
+   "wound": [
+    [
+     -1.6,
+     1.4,
+     -1.2
+    ],
+    [
+     -0.8,
+     1.2,
+     -2.2
+    ]
+   ],
+   "iron": [
+    [
+     2.0,
+     1.5,
+     -2.4
+    ],
+    [
+     2.9,
+     1.1,
+     -3.3
+    ]
+   ],
+   "steam": [
+    [
+     0.7,
+     1.6,
+     -1.2
+    ],
+    [
+     -0.1,
+     1.2,
+     -2.2
+    ]
+   ],
+   "drawers": [
+    [
+     -2.6,
+     1.4,
+     -0.6
+    ],
+    [
+     -4.1,
+     0.7,
+     -1.3
+    ]
    ]
   }
  },

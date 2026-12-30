@@ -293,8 +293,11 @@ func _walk(real: float) -> void:
 		resume()
 	elif Input.is_action_just_pressed("touch") and not a.is_empty():
 		if a.has("person"):
-			if (a["person"] as Person).dead:
-				jot_person(a)
+			if player.crouch > 0.5 and pocket(a["person"]):
+				pass
+			elif (a["person"] as Person).dead:
+				if not pages.body_acts(a):
+					jot_person(a)
 			else:
 				talk_ui.start((a["person"] as Person).who)
 		else:
@@ -304,6 +307,36 @@ func _walk(real: float) -> void:
 			jot_person(a)
 		else:
 			jot_prop(a["prop"], a["point"])
+
+
+## Crouch, get behind somebody, and touch. If they can see you, they'll say so, and so will everyone else.
+func pocket(p: Person) -> bool:
+	var d: Dictionary = p.data.get("pocket", {})
+	if d.is_empty() or st().flags.has("picked_" + p.who):
+		return false
+	var to: Vector3 = (player.global_position - p.global_position) * Vector3(1, 0, 1)
+	st().flags["picked_" + p.who] = true
+	if to.normalized().dot(p.global_basis.z) > 0.25:
+		State.apply(["set caught_pickpocket", "add nerve_%s -1" % p.who, "add warm_%s -2" % p.who, "act pickpocket"])
+		p.tell("lean_back")
+		hud.say(p.who, d.get("caught", "That is my coat, Mr Crane. I'm in it."))
+		return true
+	Sound.play("pick_up", -14.0)
+	State.apply(d.get("do", []))
+	if d.has("note") and st().write_note(d["note"]):
+		hud.write(DB.note_text(d["note"]))
+	hud.say("silas", d["say"])
+	after_change()
+	return true
+
+
+## Could this person see the player just now?
+func seen_by(who: String) -> bool:
+	var p: Person = builder.people.get(who)
+	if p == null or not p.visible:
+		return false
+	var to: Vector3 = player.global_position - p.global_position
+	return to.length() < 7.0 and to.normalized().dot(p.global_basis.z) > 0.1
 
 
 func jot_person(a: Dictionary) -> void:

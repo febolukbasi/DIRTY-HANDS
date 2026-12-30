@@ -37,6 +37,7 @@ var time: float = 0.0
 var meta: Dictionary = {}
 var bones: Dictionary = {}
 var ghost: bool = false
+var setup_done: bool = false
 
 
 func setup(d: Dictionary) -> void:
@@ -199,6 +200,10 @@ func refresh(st: StateData) -> void:
 	visible = Rules.check(data.get("when"), st) and not (data.has("hide_when") and Rules.check(data["hide_when"], st))
 	for b: Node in find_children("*", "CollisionShape3D", true, false):
 		(b as CollisionShape3D).disabled = not visible
+	for g: String in data.get("gone_when", {}):
+		var n: Node3D = find_child(g, true, false) as Node3D
+		if n != null:
+			n.visible = not Rules.check(data["gone_when"][g], st)
 
 
 func eye_point() -> Vector3:
@@ -242,7 +247,8 @@ func _process(dt: float) -> void:
 		return
 	time += dt
 	if dead or ghost:
-		_apply_dead()
+		if dead:
+			_apply_dead()
 		return
 	# Breath
 	held_breath = maxf(0.0, held_breath - dt)

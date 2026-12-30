@@ -29,5 +29,10 @@
    "shirt": "#7f8d92",
    "buttons": 3
   }
- }
+ },
+ "noticed": [
+  "Sorry. Sorry, what?",
+  "Am I doing something?",
+  "I'll just look over here, then."
+ ]
 }

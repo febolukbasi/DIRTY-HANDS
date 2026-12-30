@@ -32,5 +32,10 @@
    "buttons": 3,
    "v": 0.02
   }
- }
+ },
+ "noticed": [
+  "Do that to somebody else.",
+  "Still me.",
+  "I will arrest you for it."
+ ]
 }
