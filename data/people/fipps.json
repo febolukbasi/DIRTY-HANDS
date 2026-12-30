@@ -1,0 +1,36 @@
+{
+ "name": "Denis Fipps",
+ "voice": "tenor_young",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.78,
+  "skin": "#d8b29c",
+  "age": 0.35,
+  "width": 0.94,
+  "jaw": 1.0,
+  "chin": 1.05,
+  "cheek": 1.1,
+  "nose": 1.05,
+  "hair": "slick",
+  "hair_c": "#5a4632",
+  "brow_thick": 0.45,
+  "iris": "#5a7a8a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "coat",
+   "color": "#26334a",
+   "length": 0.36,
+   "legs": "#2a2c34",
+   "shirt": "#d0cabb",
+   "tie": "#7a3a3a"
+  }
+ },
+ "noticed": [
+  "This is my good side. They're both good.",
+  "Should I be doing something with my hands?",
+  "Is this a notice?"
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "notes": {
+  "t_ticket": "Mr Dray's ticket: \"One brown overcoat, gent's.\" The coat he was given is grey, and two sizes too big.",
+  "t_pockets": "Five pockets, five confessions, five different people. They're all on the backs of luggage labels, in one handwriting.",
+  "t_hand": "The labels on the shelves are in the same hand as the confessions. The g has a tail like a cat's.",
+  "t_tube": "There's a speaking tube by the clerk's stool. Put your ear to it and you're sitting in the waiting room.",
+  "t_grille": "Under the waiting room clock there's a brass grille. It's been polished. Nobody polishes a grille.",
+  "t_fare": "The third label. \"I short the box on Sundays. It's only for the boy's shoes.\"",
+  "t_fifth": "The fifth label's in quotation marks, and it's written out twice. \"He missed his footing. He always took them two at a time.\"",
+  "t_thorne": "Superintendent Thorne, about the dead inspector: \"He missed his footing. He always took them two at a time.\"",
+  "t_again": "Thorne said it again. Same words, same breath in the middle. Nobody remembers things that neatly. They learn them.",
+  "t_boot": "One boot, left, with a sole three inches thick. \"Found on depot stairs, the 9th.\"",
+  "t_photo": "Staff photograph. Inspector Gage is at the end, on a stick, with one foot up on a box to make him level.",
+  "t_report": "The accident report, signed B. Thorne. \"Deceased was in the habit of hurrying.\"",
+  "t_nametape": "Sewn into the collar of the grey coat: N. GAGE. The top button's been torn off, and taken some cloth with it.",
+  "t_button": "A grey horn button, in the turn-up of Thorne's trousers. He hasn't noticed it.",
+  "t_memo": "In the lining of the coat, in pencil: \"Number 14. New brake blocks signed for. None fitted. Ask B.T. where the money is.\"",
+  "g_slip": "An umbrella, handed in two years ago. There's a slip in the folds. \"Records request: Harrow Ferry inquest, p. 212. D. Crane. 11 October.\""
+ },
+ "conclusions": [
+  {
+   "id": "clerk",
+   "question": "wrote",
+   "statement": "Miss Fray wrote them. She hears what's said in the waiting room, and she can't say it herself.",
+   "from": [
+    "t_hand",
+    "t_tube",
+    "t_grille",
+    "t_pockets"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "owners",
+   "question": "wrote",
+   "statement": "Five guilty people have been using that coat as a confessional.",
+   "from": [
+    "t_pockets",
+    "t_fare",
+    "t_fifth"
+   ]
+  },
+  {
+   "id": "pushed",
+   "question": "fell",
+   "statement": "Gage had one leg three inches shorter than the other. He never took a stair two at a time in his life.",
+   "from": [
+    "t_boot",
+    "t_photo",
+    "t_report",
+    "t_thorne"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "slipped",
+   "question": "fell",
+   "statement": "A lame man, a wet staircase. It was an accident.",
+   "from": [
+    "t_report",
+    "t_photo"
+   ]
+  },
+  {
+   "id": "thorne",
+   "question": "who",
+   "statement": "Thorne pushed him, over the brake money, and then sat out there practising how to be sorry.",
+   "from": [
+    "t_again",
+    "t_fifth",
+    "t_button",
+    "t_memo",
+    "t_nametape"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "nan",
+   "question": "who",
+   "statement": "Nan Pitkin did it. Gage had found out about the fare box.",
+   "from": [
+    "t_fare",
+    "t_nametape",
+    "t_fifth"
+   ]
+  }
+ ],
+ "hints": {
+  "wrote": [
+   "inez: Five confessions and one pen.",
+   "inez: She's been there eleven years. Has anyone ever asked her anything?"
+  ],
+  "fell": [
+   "inez: What was he like on stairs? Somebody must've seen him.",
+   "inez: There's a shelf of boots behind you. They come in twos, mostly."
+  ],
+  "who": [
+   "inez: Ask the same question twice. It's rude, but it's cheap."
+  ],
+  "none": [
+   "inez: It's a coat. Start with whose."
+  ]
+ },
+ "report": {
+  "clerk": "inez: I asked her a question and she wrote me an answer. It was a better one than I usually get.",
+  "owners": "inez: What, they queue?",
+  "pushed": "inez: Two at a time. He'd have had to sit down for each one.",
+  "slipped": "inez: Then what's his boot doing at the *top*?",
+  "thorne": "inez: He rehearsed. On a bench. Under a clock.",
+  "nan": "inez: One and nine, on Sundays. She's kept count so that she can pay it back."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "TRAMWAYS CHIEF CHARGED WITH INSPECTOR'S MURDER",
+   "press": "Mr Basil Thorne was charged yesterday with the murder of Inspector Noel Gage. The number 14 has been withdrawn, and will be stopped. The principal witness, Miss Ottoline Fray, gave her evidence in writing. The court waited.",
+   "line": "In the lost property office he returned something to its owner.",
+   "after": [
+    "add k_standing 1",
+    "set k_fray_friend"
+   ]
+  },
+  "collapse": {
+   "title": "TRAMWAYS CHIEF \"UNDERSTANDING\"",
+   "press": "Mr Basil Thorne, released yesterday, bears no ill will. The lost property office at Mercer Street is to close, for economy.",
+   "line": "In the lost property office he had the right coat, and couldn't prove whose.",
+   "after": [
+    "add k_standing -1",
+    "set k_thorne_free"
+   ]
+  },
+  "wrong": {
+   "title": "TRAMWAYS EMPLOYEE HELD",
+   "press": "An employee of Vesper Tramways has been charged in the matter of Inspector Gage. \"He missed his footing,\" said Mr B. Thorne. \"He always took them two at a time.\"",
+   "line": "In the lost property office he picked up the wrong thing, and left with it.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_thorne_free"
+   ]
+  },
+  "open": {
+   "title": "COAT UNCLAIMED",
+   "press": "A grey overcoat remains at the Mercer Street lost property office. The clerk has asked that anybody with information should write.",
+   "line": "In the lost property office he took his hat.",
+   "after": [
+    "set k_thorne_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Lost Property Office",
+ "subtitle": "Vesper Tramways, Mercer Street",
+ "clock": "10:15",
+ "card": "A man went to collect his overcoat, and was given somebody else's. There was a confession in every pocket. None of them was his.",
+ "start_scene": "lost_office",
+ "recon": {
+  "scene": "tram_waiting",
+  "truth": {
+   "who": "thorne",
+   "door": "slow",
+   "weapon": "push",
+   "after": "rehearse"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who was on the stairs with him?",
+    "options": [
+     [
+      "nobody",
+      "Nobody"
+     ],
+     [
+      "nan",
+      "Nan Pitkin"
+     ],
+     [
+      "thorne",
+      "Mr Thorne"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How was Gage taking them?",
+    "options": [
+     [
+      "two",
+      "Two at a time"
+     ],
+     [
+      "slow",
+      "One at a time, with a rest"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What happened?",
+    "options": [
+     [
+      "slip",
+      "He slipped"
+     ],
+     [
+      "push",
+      "He was pushed, and he grabbed something"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And afterwards?",
+    "options": [
+     [
+      "ran",
+      "They ran"
+     ],
+     [
+      "tell",
+      "They told somebody"
+     ],
+     [
+      "rehearse",
+      "They came in here and practised"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "two"
+    },
+    "beat": 0,
+    "show": "photo",
+    "text": "The figure goes at the stairs two at a time. In the photograph, a man on a stick is standing on a box. He watches himself do it. He looks impressed."
+   },
+   {
+    "when": {
+     "who": "nobody"
+    },
+    "beat": 1,
+    "show": "bench",
+    "text": "He falls by himself. And then a button comes off by itself, and gets into another man's trousers."
+   },
+   {
+    "when": {
+     "who": "nan"
+    },
+    "beat": 1,
+    "show": "bench",
+    "text": "Nan's arm goes up. Then it takes his elbow, and he tells her not to help. She'd nothing to fear from him till Christmas."
+   },
+   {
+    "when": {
+     "weapon": "slip"
+    },
+    "beat": 1,
+    "show": "report",
+    "text": "He slips. The coat goes down the stairs with all its buttons on, and the report's perfectly true. It would be the first one."
+   },
+   {
+    "when": {
+     "after": "ran"
+    },
+    "beat": 2,
+    "show": "bench",
+    "text": "They run. The bench is empty, and the clock hears nothing at all. So who's Miss Fray quoting?"
+   },
+   {
+    "when": {
+     "after": "tell"
+    },
+    "beat": 2,
+    "show": "report",
+    "text": "They tell somebody. It'd have come out wrong, with bits missing, the way it does. This came out finished."
+   }
+  ],
+  "paths": {
+   "two": [
+    [
+     -3.2,
+     0,
+     1.2
+    ],
+    [
+     -1.4,
+     0,
+     0.2
+    ],
+    [
+     -0.4,
+     0,
+     -1.1
+    ]
+   ],
+   "slow": [
+    [
+     -3.2,
+     0,
+     1.2
+    ],
+    [
+     -1.4,
+     0,
+     0.2
+    ],
+    [
+     -0.4,
+     0,
+     -1.1
+    ]
+   ]
+  },
+  "figures": {
+   "nobody": "thorne"
+  },
+  "poses": {
+   "nan": "cross",
+   "thorne": "clasp"
+  },
+  "sounds": {
+   "rehearse": "put_down",
+   "ran": "open",
+   "tell": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     1.9,
+     1.7,
+     1.4
+    ],
+    "look": [
+     -1.4,
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "cam": [
+     1.2,
+     1.6,
+     0.2
+    ],
+    "look": [
+     -0.4,
+     1.1,
+     -1.1
+    ]
+   },
+   {
+    "cam": [
+     0.9,
+     1.5,
+     0.3
+    ],
+    "look": [
+     -0.6,
+     1.5,
+     -2.2
+    ]
+   }
+  ],
+  "marks": {
+   "photo": [
+    [
+     1.2,
+     1.6,
+     -1.2
+    ],
+    [
+     1.2,
+     1.65,
+     -2.46
+    ]
+   ],
+   "bench": [
+    [
+     0.4,
+     1.4,
+     -0.4
+    ],
+    [
+     -0.6,
+     0.8,
+     -2.0
+    ]
+   ],
+   "report": [
+    [
+     2.4,
+     1.5,
+     0.5
+    ],
+    [
+     3.2,
+     0.76,
+     0.4
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. The figure sits down under the clock, and moves its lips. It takes a breath in the middle. Then it does it again. Behind the wall, somebody picks up a pen.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "lost_office",
+  "accusable": [
+   [
+    "thorne",
+    "Superintendent Thorne"
+   ],
+   [
+    "nan",
+    "Nan Pitkin"
+   ],
+   [
+    "fray",
+    "Miss Fray"
+   ],
+   [
+    "nobody",
+    "\"Unclaimed.\""
+   ]
+  ],
+  "charge": {
+   "thorne": {
+    "elements": [
+     "murder",
+     "presence",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "t_x_boot",
+    "name": "A boot with a three-inch sole, and a man who \"always hurried\"",
+    "against": [
+     "thorne"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:t_boot",
+     "note:t_thorne"
+    ]
+   },
+   {
+    "id": "t_x_photo",
+    "name": "The staff photograph, and the accident report",
+    "against": [
+     "thorne"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:t_photo",
+     "note:t_report"
+    ]
+   },
+   {
+    "id": "t_x_button",
+    "name": "A grey horn button, and the coat it's from",
+    "against": [
+     "thorne"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": [
+     "note:t_button",
+     "note:t_nametape"
+    ]
+   },
+   {
+    "id": "t_x_twice",
+    "name": "The same sentence, three times",
+    "against": [
+     "thorne"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": [
+     "note:t_fifth",
+     "note:t_again"
+    ]
+   },
+   {
+    "id": "t_x_fray",
+    "name": "Miss Fray, who'd like to say something",
+    "against": [
+     "thorne"
+    ],
+    "proves": [
+     "presence",
+     "murder"
+    ],
+    "when": "fray_witness"
+   },
+   {
+    "id": "t_x_memo",
+    "name": "\"Ask B.T. where the money is\"",
+    "against": [
+     "thorne"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:t_memo"
+   },
+   {
+    "id": "t_x_nan",
+    "name": "Number 14 doesn't stop. She considers it",
+    "against": [
+     "thorne"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "nan_brakes"
+   },
+   {
+    "id": "t_x_car",
+    "name": "A motor-car, paid for in cash",
+    "against": [
+     "thorne"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "thorne_picked",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "And how did you come by a receipt from *my pocket*?",
+     "truth": "\"Out of your pocket.\" Even Miss Fray winces. Rook hands it back to him between two fingers.",
+     "lie": "\"It was handed in.\" Miss Fray writes something on a label, turns it over, and says nothing, which is the only thing she could do.",
+     "caught": "\"I'd have given you a ticket for it,\" says the label that Miss Fray holds up. She's written it very small.",
+     "caught_when": "fray_choice"
+    }
+   },
+   {
+    "id": "t_x_fare",
+    "name": "One and nine, on Sundays",
+    "against": [
+     "nan"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": "note:t_fare"
+   },
+   {
+    "id": "t_x_labels",
+    "name": "Five confessions in Miss Fray's handwriting",
+    "against": [
+     "fray"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": "note:t_hand"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "thorne",
+  "words": {
+   "ask": "It's a small bell, but they all come. Thorne stands nearest the door. Miss Fray lays out five labels in a row, and one clean one. \"Right,\" says Rook. \"What's been found?\"",
+   "wait": "Not yet.",
+   "put": "What do you tell them?",
+   "done": "Claimed.",
+   "cross": "Mr Thorne clears his throat, takes a breath in the middle, and looks at %s.\\n\\n\"%s\"",
+   "lie": "Lie, in front of Miss Fray"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_thorne 8",
+  "add nerve_nan 9"
+ ]
+}

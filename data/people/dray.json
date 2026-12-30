@@ -1,0 +1,35 @@
+{
+ "name": "Lambert Dray",
+ "voice": "tenor_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.7,
+  "skin": "#d8b09a",
+  "age": 0.8,
+  "width": 0.92,
+  "jaw": 0.9,
+  "nose": 1.18,
+  "hair": "short",
+  "hair_c": "#dcd8ce",
+  "brow_thick": 0.7,
+  "iris": "#5a6e80",
+  "curl": 0.55,
+  "knuckle": 0.6,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#5e5644",
+   "legs": "#3c3a34",
+   "shirt": "#d2ccba",
+   "tie": "#3a4a3a",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Yes? You at the back?",
+  "I've been stared at by whole forms.",
+  "Chalk, I expect. It never quite comes off."
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "fray": {
+  "nerve": 99,
+  "open": [
+   {
+    "t": "silas: (She holds up a label. It says: \"Miss O. Fray. I don't speak. I can hear perfectly well. Please don't shout.\")",
+    "narr": true
+   }
+  ],
+  "again": [
+   {
+    "t": "silas: (She's already got a clean label out.)",
+    "narr": true
+   }
+  ],
+  "topics": [
+   {
+    "id": "coat",
+    "ask": "Did you give Mr Dray the wrong coat?",
+    "lines": [
+     {
+      "t": "silas: (She writes: \"I gave him *a* coat.\")",
+      "narr": true
+     },
+     "silas: On purpose?",
+     {
+      "t": "silas: (She looks at me for some time. She writes: \"He says thank you. Most don't.\")",
+      "narr": true,
+      "do": [
+       "set fray_choice"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "tube",
+    "ask": "How long have you been able to hear them?",
+    "lines": [
+     {
+      "t": "silas: (She writes: \"Eleven years.\" She turns the label over. \"People tell a clock anything.\")",
+      "narr": true,
+      "do": [
+       "set fray_tube"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "police",
+    "ask": "Why didn't you go to the police?",
+    "when": {
+     "any": [
+      "believe:clerk",
+      "fray_tube"
+     ]
+    },
+    "lines": [
+     {
+      "t": "silas: (She writes: \"I did. Twice. The sergeant said to come back with someone who could talk.\")",
+      "narr": true,
+      "do": [
+       "set fray_police"
+      ]
+     },
+     "silas: I'm sorry.",
+     {
+      "t": "silas: (She writes: \"You came.\")",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "man",
+    "ask": "Whose voice was the fifth one?",
+    "when": "note:t_fifth",
+    "lines": [
+     {
+      "t": "silas: (She writes nothing. She takes a deep breath, and lets it out in the middle. Twice, exactly the same.)",
+      "narr": true,
+      "do": [
+       "set fray_voice"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "umbrella",
+    "ask": "That umbrella. Who handed it in?",
+    "when": "note:g_slip",
+    "lines": [
+     {
+      "t": "silas: (She writes for a long while.)",
+      "narr": true
+     },
+     {
+      "t": "silas: (\"Tram 9, the Friday. She'd left it in a hurry. She came in on the Saturday to ask, and I was at lunch. I've been in at lunch ever since.\")",
+      "narr": true,
+      "do": [
+       "set fray_della"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "court",
+    "ask": "Would you say it to a room, if they'd wait while you wrote?",
+    "when": "believe:clerk",
+    "lines": [
+     {
+      "t": "silas: (She thinks about it. She puts on her hat.)",
+      "narr": true,
+      "do": [
+       "set fray_witness"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    {
+     "t": "silas: (She writes: \"You'd be surprised how often I hear that one. It's about Tuesdays.\")",
+     "narr": true
+    }
+   ],
+   "provoke": [
+    {
+     "t": "silas: (She writes: \"No need to shout,\" and underlines it.)",
+     "narr": true
+    }
+   ],
+   "flatter": [
+    {
+     "t": "silas: (She straightens her pencils.)",
+     "narr": true
+    }
+   ],
+   "silence": [
+    {
+     "t": "silas: (We get on very well, for a bit.)",
+     "narr": true
+    }
+   ],
+   "lie": [
+    {
+     "t": "silas: (She taps her ear, and shakes her head.)",
+     "narr": true
+    }
+   ]
+  },
+  "show": {
+   "t_fifth": {
+    "lines": [
+     {
+      "t": "silas: (She nods. She holds up two fingers. Twice.)",
+      "narr": true
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     {
+      "t": "silas: (She reaches for a label and ties it on.)",
+      "narr": true
+     }
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "dray": {
+  "nerve": 99,
+  "open": [
+   "dray: Lambert Dray. I only wanted my coat. I taught Latin for forty years, and I never read anything as bad as that."
+  ],
+  "again": [
+   "dray: I do still need a coat."
+  ],
+  "topics": [
+   {
+    "id": "pockets",
+    "ask": "What did you find?",
+    "lines": [
+     {
+      "t": "dray: Labels. One in each pocket. A lady who's fond of her sister's husband. A man who voted twice. Someone fiddling the fares.",
+      "jot": "t_pockets"
+     },
+     "dray: I marked one, I'm afraid. It's habit. He'd split an infinitive."
+    ]
+   },
+   {
+    "id": "odd",
+    "ask": "Did any of them seem different?",
+    "lines": [
+     {
+      "t": "dray: The last. The rest are sorry. That one's only *tidy*. And it's in inverted commas. One doesn't quote oneself.",
+      "do": [
+       "set dray_quote"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "clerk",
+    "ask": "Do you know Miss Fray?",
+    "lines": [
+     {
+      "t": "dray: I lose a glove most weeks. One has to talk to somebody.",
+      "tell": "smile_late"
+     },
+     "silas: She doesn't talk.",
+     {
+      "t": "dray: No. It's very restful. She has a beautiful g.",
+      "tell": "eyes_away"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "dray: Bene dictum."
+   ],
+   "provoke": [
+    "dray: I've had chalk thrown at me by viscounts."
+   ],
+   "flatter": [
+    "dray: Seven out of ten."
+   ],
+   "silence": [
+    "dray: (He waits, like a man with thirty years of waiting for hands to go up.)"
+   ],
+   "lie": [
+    "dray: See me afterwards."
+   ]
+  },
+  "show": {
+   "t_nametape": {
+    "lines": [
+     {
+      "t": "dray: Gage? The inspector? I used to give him my seat. He never would take it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "dray: Nil. I'm so sorry."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "nan": {
+  "nerve": 9,
+  "open": [
+   "nan: Nan Pitkin, conductress, number 14. If you're not travelling you'll have to stand over there."
+  ],
+  "again": [
+   "nan: Hold tight."
+  ],
+  "topics": [
+   {
+    "id": "gage",
+    "ask": "What was Inspector Gage like?",
+    "lines": [
+     {
+      "t": "nan: Strict. Fair. He'd get on at Mercer Street and it'd take him the whole stop to climb up. You weren't to help.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "stairs",
+    "ask": "Did he hurry on stairs?",
+    "lines": [
+     {
+      "t": "nan: *Hurry?* He'd that boot. He'd do one, and have a think, and do the other.",
+      "do": [
+       "set nan_stairs"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fares",
+    "ask": "Somebody's been shorting the fare box on Sundays.",
+    "when": "note:t_fare",
+    "lines": [
+     {
+      "t": "nan: ... Who said?",
+      "tell": "swallow"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "nan: One and nine. It's the boy's shoes. I've wrote it all down, I'm going to put it back.",
+        "tell": "breath_hold",
+        "do": [
+         "set nan_fare"
+        ]
+       }
+      ]
+     },
+     "charm": {
+      "lines": [
+       {
+        "t": "nan: One and nine, Sundays. Mr Gage knew. He said he'd not seen anything, and he'd not see it till Christmas.",
+        "do": [
+         "set nan_fare"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "brakes",
+    "ask": "Is there anything wrong with the 14?",
+    "when": "note:t_memo",
+    "lines": [
+     {
+      "t": "nan: She doesn't stop. She sort of *considers* it. I told Mr Thorne. He said new blocks went on in August.",
+      "tell": "lean_forward",
+      "do": [
+       "set nan_brakes"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "nan: Fares, please."
+   ],
+   "provoke": [
+    "nan: I've put bigger than you off at the lights."
+   ],
+   "flatter": [
+    "nan: It's the hat."
+   ],
+   "silence": [
+    "nan: Ding ding."
+   ],
+   "lie": [
+    "nan: That's not valid on this route."
+   ]
+  },
+  "show": {
+   "t_boot": {
+    "lines": [
+     {
+      "t": "nan: That's his. He'd two pair, he had them made. He'd not go to the *door* without it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "nan: Hand it in, love. That's what it's for."
+    ]
+   }
+  }
+ },
+ "thorne": {
+  "nerve": 8,
+  "open": [
+   "thorne: Basil Thorne, Superintendent. I understand there's been a muddle with a coat."
+  ],
+  "again": [
+   "thorne: We do have trams to run."
+  ],
+  "topics": [
+   {
+    "id": "gage",
+    "ask": "Tell me about Inspector Gage.",
+    "lines": [
+     {
+      "t": "thorne: A tragedy. He missed his footing. He always took them two at a time.",
+      "jot": "t_thorne",
+      "lie": 0.6
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "thorne: As I say.",
+        "tell": "swallow"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "again",
+    "ask": "Sorry, how did he come to fall?",
+    "when": "note:t_thorne",
+    "lines": [
+     {
+      "t": "thorne: He missed his footing. He always took them two at a time.",
+      "jot": "t_again",
+      "tell": "hand_still",
+      "lie": 0.8
+     },
+     "silas: That's very well put.",
+     {
+      "t": "thorne: ... One finds the words.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "coat",
+    "ask": "Whose coat is it?",
+    "lines": [
+     {
+      "t": "thorne: I couldn't say. It ought to be burned. I mean, it's in a shocking state.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "brakes",
+    "ask": "Who signs for the brake blocks?",
+    "lines": [
+     {
+      "t": "thorne: I do. They were fitted in August. It's all in order.",
+      "tell": "eyes_away",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "You were heard practising it.",
+    "when": [
+     "believe:clerk",
+     "note:t_fifth"
+    ],
+    "do": [
+     "method bluff 1",
+     "say thorne told_heard"
+    ],
+    "lines": [
+     {
+      "t": "thorne: By whom? There was nobody there. I *looked*.",
+      "tell": "breath_hold"
+     },
+     "silas: Looked where?",
+     {
+      "t": "thorne: In the... I sat under the clock and there wasn't a soul. One's allowed to *practise*, isn't one? One's allowed to be nervous?",
+      "tell": "lean_back",
+      "do": [
+       "set thorne_told"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "thorne: Put it in writing to the Company."
+   ],
+   "provoke": [
+    "thorne: I don't care for your tone. Nor would the Board."
+   ],
+   "flatter": [
+    "thorne: We're very proud of our punctuality."
+   ],
+   "silence": [
+    {
+     "t": "thorne: That's the 10.22. Two minutes late.",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "thorne: I find that hard to credit."
+   ]
+  },
+  "show": {
+   "t_boot": {
+    "lines": [
+     {
+      "t": "thorne: People leave all sorts.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   "t_memo": {
+    "lines": [
+     {
+      "t": "thorne: The man was a fantasist.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "thorne: Miss Fray will give you a receipt."
+    ]
+   }
+  },
+  "lawyer": "The Company has a solicitor for this sort of thing. I'll have him sent up."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: One coat, five confessions. I've arrested one of them already. He voted twice."
+  ],
+  "again": [
+   "inez: I handed in a glove here in March. She's still got it. She's *mended* it."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     "inez: Four of them made me feel sorry. One of them made me feel I was being told something."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want everybody in here, and I want them quiet.",
+    "lines": [
+     "inez: Bell on the counter. She rings it when a thing's been claimed."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: I'll put you on a shelf."
+   ],
+   "provoke": [
+    "inez: Mind the doors."
+   ],
+   "flatter": [
+    "inez: Finders keepers."
+   ],
+   "silence": [
+    "inez: She does it better."
+   ],
+   "lie": [
+    "inez: Have you got a ticket for that?"
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Who'd lose *that*?"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "name": "Imogen Penhale",
+ "voice": "alto_grand",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.7,
+  "skin": "#d8ae98",
+  "age": 0.42,
+  "width": 0.92,
+  "cheek": 1.12,
+  "nose": 1.05,
+  "lips": 1.05,
+  "hair": "bob",
+  "hair_c": "#3c2a22",
+  "brow_thick": 0.35,
+  "iris": "#5e6e5a",
+  "curl": 0.5,
+  "hat": "hat_felt",
+  "outfit": {
+   "kind": "coat",
+   "color": "#141417",
+   "length": 0.44,
+   "legs": "#17171a",
+   "shirt": "#1e1e22"
+  }
+ },
+ "noticed": [
+  "I'm quite all right. That's what I say.",
+  "You're looking for tears. I've run out.",
+  "He'd have liked you. He liked rude people."
+ ]
+}

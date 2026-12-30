@@ -519,7 +519,9 @@ func staged(c: Dictionary) -> void:
 	for right: bool in [false, true]:
 		g.pages.theory = (r["truth"] as Dictionary).duplicate()
 		if not right:
-			g.pages.theory["after"] = "ran"
+			for o: Array in r["slots"][-1]["options"]:
+				if o[0] != r["truth"][r["slots"][-1]["id"]]:
+					g.pages.theory[r["slots"][-1]["id"]] = o[0]
 		g.pages.reconstruct()
 		await frames(2)
 		await click(g.pages.body, "Show me")

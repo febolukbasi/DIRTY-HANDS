@@ -1,0 +1,371 @@
+# SPOILERS. Crake, the solicitor and trustee, killed Alaric seven years ago and spent the trust. He's burying the real body in the "empty" coffin, and has hired an actor to be alive long enough to sign the trust's accounts off.
+@case
+title: Regrets Only
+subtitle: St Osyth's, a private chapel
+clock: 14:25
+start: chapel
+card: Alaric Penhale was lost at sea seven years ago, and today they buried an empty coffin. Halfway through the second hymn he walked in, sat at the front, and said he'd never met any of them.
+@notes
+n_order: Order of service. "The coffin is empty, the sea having kept its own."
+n_trestle: The trestles under the coffin are bowed. You don't bow oak with an empty box.
+n_bearers: Miss Penhale says the bearers had to put him down twice on the path.
+n_lime: White powder along the seam of the coffin. Quicklime. Somebody's worried about the smell.
+n_open: It isn't empty. A man in a yellow oilskin, seven years dead, with a hole in the back of his head.
+n_letter: Instructions, typed. "Sit at the front. Say you know nobody. Sign the book A. Penhale, as per sample. Five guineas." Every e is chipped.
+n_spirit: Spirit gum along his hairline, and a scar on his chin that's come up at one corner.
+n_playbill: A playbill in his hat: "Denis Fipps, as Second Gentleman."
+n_book: The book of condolence. There's a carbon under the first page, and under the carbon, a deed: "I, Alaric Penhale, being alive, release my trustee from all account."
+n_trust: Penhale Trust. Sixty-one thousand pounds, seven years ago. This morning, forty.
+n_type: Mr Crake typed the eulogy himself. Every e is chipped.
+n_oil: Crake told the inquest: "He took the dinghy out at nine, in his yellow oilskin. I waved."
+n_shop: Miss Penhale: "The oilskin? He'd only bought it that afternoon. He was going to show me at breakfast."
+n_dinghy: Imogen Penhale found the dinghy the next day, still tied up. Mr Crake told her she was mistaken, on account of grief.
+@concl
+actor | man | *! | n_letter n_spirit n_playbill | He's not Alaric Penhale. He's an actor, and nobody's told him what the play is.
+amnesia | man | | n_order n_dinghy | He's Alaric, and he's lost his memory. It was the sea that did it.
+sign | why | *! | n_book n_trust n_letter | He's here for one signature. A living man can forgive his trustee. A dead man's money gets counted.
+inherit | why | | n_order n_trust | It's the family. They want him alive so that they can go on spending.
+inside | coffin | *! | n_trestle n_bearers n_lime n_open n_oil n_shop n_dinghy | Alaric never went to sea. He's in the box, and Crake put him in it.
+ballast | coffin | | n_trestle n_bearers n_order | They've put sandbags in, so it'd feel respectful.
+@hints
+man: Look at his chin. No, closer. I'll distract him.;;He says he doesn't know anyone. I think that's the only true thing I've heard all day.
+why: Who loses if Alaric's dead? Who loses if he's not?;;There's a lot of book for one signature.
+coffin: Empty, it says here. Have you ever carried an empty box?;;You could ask her if you can open it. People forget you can ask.
+none: Start with him. He's eaten nine sandwiches.
+@report
+actor: Second Gentleman. I saw that. He was good.
+amnesia: He knows all the hymns. He doesn't know his wife. I've met men like that, but they weren't ill.
+sign: So he's alive till the ink's dry.
+inherit: The widow's got a job in a hat shop. If she's spending it, it isn't on hats.
+inside: At his own funeral. He's the only one who turned up as himself.
+ballast: Nobody puts sandbags in a yellow coat.
+@talk fipps nerve=99 nolawyer
+> open
+fipps: I don't know any of you. ... Sorry. Was that all right? I mean, I don't. I don't know any of you.
+> again
+fipps: Is there any more of the egg ones?
+> ask name | What's your name?
+fipps: I'd rather not say. It's in my... I'd rather not say. {tell eyes_away} {lie .3}
+>> charm
+fipps: Denis. Fipps. Were you *in*? Tuesday? There were eleven people in, I thought one of them might've been you. {do set fipps_name}
+>> flatter | ask: That entrance. The pause before you sat down.
+fipps: Oh, you *noticed*. Thank you. I nearly cut it. {tell smile_late} Denis Fipps. How d'you do. {do set fipps_name}
+> ask job | Who hired you?
+fipps: It came in the post. Five guineas, half up front. I thought it was one of those modern things. {do set fipps_hired}
+fipps: They all *cried*, when I came in. I thought, they're very good.
+> ask sign | Have you signed the book?
+fipps: Not yet. The gentleman in the good coat keeps asking. I said I like to find the character first. {tell smile_late} {do set fipps_waits}
+> ask wife | That's his widow, over there.
+fipps: She's not in the company? {tell breath_hold}
+fipps: She touched my face. She said, "Oh, you're not." And she thanked me for coming. {tell swallow} That's *real*? {do set fipps_knows}
+> ask swap | Would you do one more performance? | when: fipps_knows; believe:actor
+fipps: What's my motivation?
+silas: He's alive, he's remembered everything, and he's looking at the man in the good coat.
+fipps: Oh, I can do *that*. {do set fipps_plays; method bluff 1}
+> fallback charm
+fipps: You're very kind. Are you a producer?
+> fallback provoke
+fipps: I've had worse. In Harrow.
+> fallback flatter
+fipps: One does what one can with the material.
+> fallback silence
+fipps: ... Line?
+> fallback lie
+fipps: Is that in the script?
+> show n_playbill
+fipps: Second *Gentleman*. I've two lines, and they cut one.
+> show n_oil n_open
+fipps: I don't want to be him any more, please.
+> show *
+fipps: Is that a prop?
+@talk imogen nerve=99 nolawyer
+> open
+imogen: Imogen Penhale. I've been a widow for seven years, and married again for about a minute and a half.
+> again
+imogen: I'd finally bought a black that fits.
+> ask him | You knew it wasn't Alaric?
+imogen: Alaric had a cold nose. Always. I put my hand on that man's face and I thought, oh, you poor thing, you're warm.
+> ask boat | Tell me about the night he was lost.
+imogen: He went to see Mr Crake about the trust. Mr Crake says he sailed afterwards. But I went down in the morning, and the dinghy was there. Tied up. {jot n_dinghy}
+imogen: Mr Crake was very patient. He explained that I was upset. I was. That's not a sort of *eyesight*. {tell breath_hold}
+> ask open_it | May I open the coffin? | when: note:n_trestle / note:n_lime / note:n_bearers
+imogen: It's empty. It says so on the... {tell breath_hold}
+imogen: It isn't, is it. I watched them carry it.
+imogen: Yes. Please. I'd like somebody to have asked. {do set imogen_yes; time 6}
+> ask new | Is there somebody new?
+imogen: Mr Tibbs. He's in hats. He's waiting outside with an umbrella. He says he'll wait as long as it takes. {tell smile_late} He's *got* a cold nose.
+> fallback charm
+imogen: That's a nice thing to say at a funeral. If that's what this is.
+> fallback provoke
+imogen: I've been pitied by experts. You can't touch me.
+> fallback flatter
+imogen: It's the veil.
+> fallback silence
+imogen: He hummed. I'd forgotten that. When he shaved.
+> fallback lie
+imogen: People have been so careful what they tell me. I'd know that tone anywhere.
+> show n_open
+imogen: Is it the yellow one? ... Then he's been here. The whole time, he's been *here*. {tell breath_hold}
+> show *
+imogen: I'm afraid Mr Crake dealt with all that.
+@talk gwen nerve=99 nolawyer
+> open
+gwen: Gwendolen Penhale. The sister. I've got one good ear, one good hip, and no patience.
+> again
+gwen: He was always late. I didn't think he'd overdo it.
+> ask him | Is that your brother?
+gwen: My brother couldn't hold a tune. That one did a *descant*.
+> ask bearers | How did the carrying go?
+gwen: Shocking. They put him down twice on the path. Six grown men, for an empty box. I said, what have you got in there, his conscience? {jot n_bearers}
+> ask oilskin | Crake says he was wearing a yellow oilskin.
+gwen: The yellow one? He'd only bought it that afternoon. He rang me up about it. He was going to show me at breakfast. {jot n_shop}
+gwen: Nobody'd seen it. {tell breath_hold}
+silas: No.
+gwen: Then how did Tobit know it was yellow?
+> ask crake | How long has Mr Crake looked after things?
+gwen: Since Father. He sends me a ham at Christmas. It's been getting smaller. {tell eyes_away}
+> fallback charm
+gwen: Get on with it.
+> fallback provoke
+gwen: Oh, *good*. Somebody awake.
+> fallback flatter
+gwen: I'm seventy-four and I'm wearing a curtain.
+> fallback silence
+gwen: Other ear.
+> fallback lie
+gwen: Rubbish.
+> show n_trust
+gwen: Forty pounds? That's not a trust. That's a ham.
+> show *
+gwen: Speak up, and hold it further off.
+@talk crake nerve=8 lawyer="I am a solicitor, Mr Crane. I shall retain myself."
+> open
+crake: Tobit Crake, of Crake and Crake. The family's solicitor. It's a miracle, isn't it? One doesn't like to use the word on a weekday.
+> again
+crake: If you could encourage him to sign the book. It'd mean a great deal to the family.
+> ask miracle | You're sure that's Alaric?
+crake: I'd know him anywhere. The chin. {tell smile_late} {lie .5}
+silas: His wife doesn't.
+crake: Grief is a kind of fog. {tell hand_still}
+> ask night | When did you last see him?
+crake: That night. He took the dinghy out at nine, in his yellow oilskin. I waved. It's all in the inquest. {jot n_oil} {lie .7}
+>> silence
+crake: I've often thought about that wave. {tell swallow}
+> ask book | Why does it matter if he signs?
+crake: Closure. {tell eyes_away} {lie .6}
+> ask box | What's in the coffin?
+crake: Nothing. That's rather the point of it. {tell breath_hold} {lie .7}
+> ask trap | Alaric's remembered something. He'd like to tell you himself. | when: fipps_plays | do: say crake told_alive
+fipps: Tobit. ... You didn't wave.
+crake: ... {tell breath_hold}
+fipps: I had my back to you.
+crake: You were *dead*. I stood there an hour. I put the *lime* on. {tell lean_back} You were dead! {do set crake_broke}
+fipps: ... Was that all right?
+> fallback charm
+crake: How kind. I'll make a note of it. Six and eightpence.
+> fallback provoke
+crake: That's actionable.
+> fallback flatter
+crake: We've always tried to give satisfaction.
+> fallback silence
+crake: Quite. A moment's reflection.
+> fallback lie
+crake: Without prejudice, I don't believe you.
+> show n_type n_letter
+crake: Half the machines in Vesper chip an e. {tell swallow} {lie .7}
+> show n_trust
+crake: Markets, Mr Crane. {tell hand_still} {lie .8}
+> show *
+crake: I should want that notarised.
+@talk inez
+> open
+inez: There's a dead man having a sandwich. I've been to livelier funerals, but not by much.
+> again
+inez: The vicar's asked if he should finish. I said give it ten minutes.
+> ask view | What do you think?
+inez: I think a man who's come back from the dead would ask for a drink. That one asked where he should stand.
+> ask end | I'd like to say a few words.
+inez: Lectern's free. It's that or the hymn.
+> fallback charm
+inez: Flowers only.
+> fallback provoke
+inez: There's a hole outside with your name on it.
+> fallback flatter
+inez: I'd like that read out at mine.
+> fallback silence
+inez: That's respectful. For you.
+> fallback lie
+inez: He was a good man, a kind man, and other things people say.
+> show *
+inez: He's not taking it with him.
+@person fipps Denis Fipps | tenor_young | clasp
+{"sex":"m","h":1.78,"skin":"#d8b29c","age":0.35,"width":0.94,"jaw":1.0,"chin":1.05,"cheek":1.1,"nose":1.05,"hair":"slick","hair_c":"#5a4632","brow_thick":0.45,"iris":"#5a7a8a","curl":0.5,"outfit":{"kind":"coat","color":"#26334a","length":0.36,"legs":"#2a2c34","shirt":"#d0cabb","tie":"#7a3a3a"}}
+This is my good side. They're both good.;;Should I be doing something with my hands?;;Is this a notice?
+@person imogen Imogen Penhale | alto_grand | clasp
+{"sex":"f","h":1.7,"skin":"#d8ae98","age":0.42,"width":0.92,"cheek":1.12,"nose":1.05,"lips":1.05,"hair":"bob","hair_c":"#3c2a22","brow_thick":0.35,"iris":"#5e6e5a","curl":0.5,"hat":"hat_felt","outfit":{"kind":"coat","color":"#141417","length":0.44,"legs":"#17171a","shirt":"#1e1e22"}}
+I'm quite all right. That's what I say.;;You're looking for tears. I've run out.;;He'd have liked you. He liked rude people.
+@person gwen Gwendolen Penhale | alto_smoke | cross
+{"sex":"f","h":1.56,"skin":"#d0a890","age":0.95,"width":0.98,"jaw":1.08,"nose":1.25,"hair":"topbun","hair_c":"#cdc8be","brow_thick":0.5,"iris":"#5a6a7a","curl":0.65,"knuckle":0.8,"outfit":{"kind":"dress","color":"#2e2438","length":0.24,"legs":"#201c26","shoes":"#1c1a1e","collar_c":"#8a8296"}}
+What are *you* gawping at?;;I had my portrait done once. He charged by the chin.;;Well?
+@person crake Tobit Crake | bass_plum | clasp
+{"sex":"m","h":1.74,"skin":"#d4aa94","age":0.65,"width":1.04,"jaw":0.98,"nose":1.05,"fat":0.35,"hair":"short","hair_c":"#9a948a","brow_thick":0.35,"iris":"#6a6a60","curl":0.4,"outfit":{"kind":"coat","color":"#1c1c20","legs":"#1e1e22","shirt":"#dcd8cc","tie":"#2a2a30","length":0.42}}
+A sad day. A happy day. One hardly knows how to bill for it.;;My condolences. To whomever.;;Mr Crane?
+@scene chapel
+name The Penhale chapel, St Osyth's
+ambience rain_roof
+music parlor
+floor_sound stone
+spawn 0.0,4.4,0
+from vestry -3.6,-1.6,-60
+enter silas: The flowers say REST IN PEACE. He's on his ninth sandwich.
+env sky=#5a6a76 ambient=#5c5a56 ambient_energy=0.5 fog=0.026 fog_color=#c4bea8 exposure=1.05
+room 0,0 9.4x11.4 h=5.6 wall=stone_wet floor=concrete ceil=wood_dark trim=false
+open w -2.0 fill=door id=to_vestry
+ name The vestry door
+ use Go through to the vestry | do: goto vestry; time 1 | sound: open
+open e -2.4 fill=window_tall y=1.7
+open e 1.4 fill=window_tall y=1.7
+open w 1.6 fill=window_tall y=1.7
+lamp 0,3.6,-2.6 e=6 r=9
+lamp 0,3.6,2.4 e=4.5 r=8
+lamp -3.2,2.0,-4.0 e=2.4 r=5 c=#ffb060
+lamp 3.2,2.0,-4.0 e=2.4 r=5 c=#ffb060
+lamp_ceiling 0,5.6,-2.6 s=1.3
+coffin 0,0,-3.2 id=coffin
+ name The coffin
+ fixed
+ look ALARIC JOHN PENHALE. LOST AT SEA. The brass is new, and so are the screws.
+ d 0,0.3,0.3,0.5 note n_trestle
+ d 0.6,0.95,0.3,0.4 note n_lime
+ smell Lilies. Chalk. And something the lilies are for.
+ use Take out the screws: Eight of them, and they're only finger-tight at the end. I'm sorry, Mr Penhale. I'd have written you something better. | when: !note:n_open; note:n_lime / !note:n_open; note:n_trestle / !note:n_open; note:n_bearers | do: note n_open; act opened_coffin; time 5
+wreath -1.35,0,-3.6 rot=20
+wreath 1.35,0,-3.7 rot=-20
+plant -2.6,0,-4.8 s=1.4
+plant 2.6,0,-4.8 s=1.4
+lectern 2.6,0,-2.7 rot=-25 id=lectern
+ name The lectern
+ fixed
+ look A brass bird holding up a Bible, looking as if it's heard it before.
+ hearing Say a few words
+paper_sheet 1.6,0.47,1.25 rot=10 s=0.8 id=order
+ name An order of service
+ look Black edges, good card. The second hymn's "Eternal Father, Strong to Save". It hadn't been.
+ d 0,0,0,0.2 note n_order
+pew 1.9,0,-0.6 rot=180
+pew 1.9,0,1.3 rot=180
+pew 1.9,0,2.6 rot=180
+pew -1.9,0,-0.6 rot=180
+pew -1.9,0,1.3 rot=180
+pew -1.9,0,2.6 rot=180
+side_table 3.9,0,0.6 rot=-90
+guest_book 3.9,0.69,0.6 rot=-90 id=condolences
+ name The book of condolence
+ look Open at the first page. There's a pencil cross where he's meant to sign.
+ open Lift the page | note n_book
+biscuit_plate -3.9,0.69,3.0 rot=20
+side_table -3.9,0,3.0 rot=90
+hat -1.4,0.47,-0.65 id=his_hat
+ name His hat
+ look It says WARDROBE inside.
+ open Look in the lining | note n_playbill
+person fipps clasp -0.6,-1.7 yaw=10
+ head note n_spirit
+ hand_r Greasepaint, in the creases. He's had other hands than these.
+ pocket A typed letter, folded small. | note n_letter | do: act pickpocket | caught: fipps: Oh! Sorry. Is that in the scene?
+person imogen clasp 2.9,-1.6 yaw=-30
+ head A veil, pushed back. She stopped needing it halfway up the aisle.
+ hand_l Two rings, one on each hand. She doesn't know which one's lying.
+person gwen cross -3.0,0.4 yaw=60
+ head The hearing aid's switched off. She did it during the sermon.
+person crake clasp 3.5,2.4 yaw=-50
+ head He's smiling at everyone. It arrives a bit after his face does.
+ hand_r There are little white burns across the knuckles. Lime does that, if you don't wear gloves.
+person inez pockets -0.9,3.4 yaw=20
+ head She's got a lily pinned on. She doesn't know who did it.
+@scene vestry
+name The vestry
+ambience rain_window
+music parlor
+floor_sound stone
+spawn 1.7,0.9,70
+env sky=#5a6a76 ambient=#5a5648 ambient_energy=0.5 fog=0.018 fog_color=#c8bc9c exposure=1.05
+room 0,0 5.4x4.2 h=2.8 wall=plaster_cream floor=floor_wood ceil=plaster_cream dado=wood_dark
+open n 0.8 fill=window_factory
+open e 0.8 fill=door id=to_chapel
+ name The chapel door
+ use Go back in to the chapel | do: goto chapel; time 1 | sound: open
+lamp -0.4,2.1,0 e=3.6 r=6
+lamp_ceiling -0.4,2.8,0
+desk -0.8,0,-1.6
+clip_paper -0.6,0.758,-1.55 rot=10 id=eulogy
+ name Mr Crake's eulogy
+ look "A man of whom it can truly be said." It doesn't go on to say it.
+ d 0,0,0,0.25 note n_type
+paper_sheet -1.05,0.758,-1.6 rot=-14 id=instructions
+ name A carbon copy
+ look He's kept a copy. They can't help it. It's the training.
+ d 0,0,0,0.25 note n_letter
+satchel -2.2,0.02,-0.4 rot=60 id=case
+ name Mr Crake's case
+ look Pigskin, brass lock, CRAKE & CRAKE. There's only ever been the one.
+ lock 3 | set case_open; act picked_case; method breakin 1
+ open Read the accounts | note n_trust | when: case_open
+coat_stand 2.2,0,-1.7
+overcoat 2.1,0,-1.6 rot=-30
+trunk_box -2.1,0,1.4 rot=100
+bookshelf 0.6,0,1.85 rot=180
+candle_stub -0.3,0.757,-1.75
+teacup -1.2,0.757,-1.35 rot=50
+@recon
+{"scene":"chapel","truth":{"who":"crake","door":"shore","weapon":"behind","after":"box"},"slots":[
+{"id":"who","ask":"Who killed Alaric?","options":[["imogen","His wife"],["gwen","His sister"],["crake","Mr Crake"]]},
+{"id":"door","ask":"Where did he die?","options":[["sea","At sea"],["shore","Ashore, before he ever sailed"]]},
+{"id":"weapon","ask":"How?","options":[["drown","Drowned"],["behind","Hit from behind"]]},
+{"id":"after","ask":"Where's he been since?","options":[["lost","Lost at sea"],["walked","Wandering, with no memory"],["box","Under lime. Now he's in that box"]]}],
+"misfits":[
+{"when":{"who":"imogen"},"beat":1,"show":"book","text":"The widow does it. Then she goes to work in a hat shop for seven years, and gets nothing. Somebody else has got a pencil cross waiting."},
+{"when":{"who":"gwen"},"beat":1,"show":"book","text":"The sister does it, and goes home to a smaller ham every Christmas. It isn't her the deed lets off."},
+{"when":{"door":"sea"},"beat":0,"show":"coffin","text":"The figure rows away into the dark. Behind it the dinghy's still tied up, and the trestles are still bending."},
+{"when":{"weapon":"drown"},"beat":1,"show":"coffin","text":"He goes under. Drowned men don't come back in a dry oilskin, and nobody limes them."},
+{"when":{"after":"lost"},"beat":2,"show":"path","text":"Lost at sea. Six men pick up nothing at all, and have to put it down twice."},
+{"when":{"after":"walked"},"beat":2,"show":"hat","text":"He wanders for seven years with no memory, and it all comes back to him as two lines in the second act."}],
+"paths":{"sea":[[0.0,0,4.6],[0.0,0,1.0],[0.5,0,-1.9]],"shore":[[0.0,0,4.6],[0.0,0,1.0],[0.5,0,-1.9]]},
+"figures":{},"poses":{"imogen":"clasp","gwen":"cross","crake":"clasp"},"sounds":{"box":"put_down","lost":"open","walked":"open"},
+"beats":[{"cam":[-1.9,1.8,-2.0],"look":[0.2,1.1,1.0]},{"cam":[-1.4,1.6,-0.9],"look":[0.4,1.1,-2.2]},{"cam":[1.9,1.9,-1.4],"look":[0,0.8,-3.2]}],
+"marks":{"coffin":[[1.3,1.6,-1.7],[0,0.6,-3.2]],"book":[[3.0,1.5,0.6],[3.9,0.75,0.6]],"path":[[0,1.6,1.2],[0,0.7,-3.2]],"hat":[[-0.9,1.2,0.2],[-1.4,0.5,-0.65]]},
+"fits":{"text":"Nothing argues. A man in a new yellow coat turns round to look at the weather. Seven years later somebody holds the door for him, very politely, and hands out the hymn sheets.","do":["set recon_fits"]}}
+@hearing chapel
+guilty crake
+words ask | The brass bird looks past me. Everybody stands up, out of habit, and then sits down again. "Dearly beloved," says Rook, very quietly. "Get on with it."
+words wait | Not yet.
+words put | What do you tell the mourners?
+words done | Here ends the lesson.
+words cross | Mr Crake folds his hands, and looks sadly at %s.\n\n"%s"
+words lie | Lie, in church
+accuse crake | Tobit Crake
+accuse fipps | The man who says he's nobody
+accuse imogen | Imogen Penhale
+accuse gwen | Gwendolen Penhale
+accuse nobody | "He was a good man."
+charge crake | body hand motive | clean | collapse
+charge * | body motive | wrong | open
+nocharge open
+x n_x_body | Alaric Penhale, in a yellow oilskin | crake imogen gwen fipps | body | when: note:n_open | tainted: act:opened_coffin; !imogen_yes
+q Desecration! On whose authority did you open that coffin? | "Mine." There's a silence. Imogen Penhale looks at the box, and then at me. "You could have asked," she says. Rook has to let it go, and it goes. | "The screws were loose." It passes. It's a stone floor, and it echoes. | "They weren't," says Gwendolen. "I tightened them myself, he hated a draught."
+caught note:n_bearers
+x n_x_weight | Bowed oak, six sore shoulders, and quicklime | crake | body | when: note:n_trestle; note:n_lime; note:n_bearers
+x n_x_yellow | "He took the dinghy out, in his yellow oilskin" | crake | hand | when: note:n_oil; note:n_shop
+x n_x_boat | A dinghy that never left | crake | hand | when: note:n_dinghy; note:n_oil
+x n_x_said | "You were dead. I put the lime on." | crake | hand body | when: crake_broke
+x n_x_type | A chipped e, twice, and five guineas | crake | motive | when: note:n_type; note:n_letter
+x n_x_book | A deed under a carbon under a kindness | crake | motive | when: note:n_book
+x n_x_fraud | A false chin and a stage name | fipps | body motive | when: note:n_spirit / note:n_playbill
+x n_x_trust | Sixty-one thousand pounds, less sixty thousand nine hundred and sixty | crake imogen gwen | motive | when: note:n_trust | tainted: act:picked_case
+q My case was locked. Those papers are privileged. | "It's not much of a lock." He's right, though, and the papers go back in the case. | "You'd left it open." It passes, under the eye of the bird. | "He never leaves it open," says Gwendolen. "He takes it into the *lavatory*."
+caught case_open
+@outcomes
+clean | SOLICITOR HELD: "EMPTY" COFFIN WAS NOT | Mr Tobit Crake was charged yesterday with the murder of Mr Alaric Penhale, at Mr Penhale's funeral, which was then resumed. The part of the deceased was played by Mr Denis Fipps, who has had several offers. Mrs Penhale is to marry a Mr Tibbs, in hats. | At St Osyth's he gave a dead man the last word. | after: add k_standing 1; set k_fipps_friend
+collapse | FUNERAL CONCLUDED | Mr Tobit Crake has forgiven the police for a misunderstanding at a private service. Mr Alaric Penhale is believed to be travelling. | At St Osyth's he was sure of everything except how to say it. | after: add k_standing -1; set k_crake_free
+wrong | ARREST AT GRAVESIDE | A mourner was taken into custody yesterday at the funeral of Mr Alaric Penhale. The interment went ahead. Mr T. Crake said a few words, and sent in his account. | At St Osyth's he buried the evidence, with flowers. | after: set k_wrong_jailed; set k_crake_free
+open | MIRACLE AT ST OSYTH'S | Mr Alaric Penhale, returned from the sea after seven years, signed the visitors' book and left before the tea. He has not been seen since. His family are "getting used to it". | At St Osyth's he took a sandwich, and went home. | after: set k_crake_free

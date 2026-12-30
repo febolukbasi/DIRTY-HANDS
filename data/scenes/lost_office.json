@@ -1,0 +1,464 @@
+{
+ "env": {
+  "sky": "#5a6a74",
+  "ambient": "#645a48",
+  "ambient_energy": 0.55,
+  "fog": 0.018,
+  "fog_color": "#c8b690",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    9.4,
+    6.2
+   ],
+   "h": 3.2,
+   "wall": "plaster_green",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_mid",
+   "open": [
+    {
+     "side": "n",
+     "x": 2.8,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    },
+    {
+     "side": "e",
+     "x": 1.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_waiting",
+     "x_": {
+      "name": "The waiting room door",
+      "use": {
+       "label": "Go through to the waiting room",
+       "do": [
+        "goto tram_waiting",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    2.8,
+    1.9060000000000001,
+    -5.6
+   ],
+   "to": [
+    1.68,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.4,
+    0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 4.5,
+   "range": 8.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.4,
+    2.0,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.4,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    3.2,
+    0.4
+   ]
+  },
+  {
+   "m": "counter",
+   "at": [
+    -0.8,
+    0.0,
+    -0.4
+   ]
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    -0.1,
+    1.02,
+    -0.3
+   ],
+   "id": "bell",
+   "x": {
+    "name": "The bell",
+    "look": "CLAIMED, it says on the base.",
+    "use": {
+     "label": "Ring it, and say what's been found",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "coat_grey",
+   "at": [
+    0.55,
+    0.0,
+    0.9
+   ],
+   "rot": 10.0,
+   "id": "the_coat",
+   "x": {
+    "name": "The grey overcoat",
+    "fixed": true,
+    "look": "On a stand by itself. It hangs as though there's still somebody in a hurry to get out of it. It isn't Mr Dray's.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.5,
+       0.05
+      ],
+      "r": 0.16,
+      "note": "t_nametape"
+     }
+    ],
+    "open": {
+     "label": "Feel along the lining",
+     "note": "t_memo"
+    }
+   }
+  },
+  {
+   "m": "label_fan",
+   "at": [
+    -1.5,
+    1.02,
+    -0.35
+   ],
+   "rot": 10.0,
+   "id": "labels",
+   "x": {
+    "name": "Five luggage labels",
+    "look": "Laid out in a row, face down. Someone thought that was only polite.",
+    "details": [
+     {
+      "at": [
+       -0.04,
+       0.005,
+       0.0
+      ],
+      "r": 0.07,
+      "note": "t_fare"
+     },
+     {
+      "at": [
+       0.1,
+       0.005,
+       0.0
+      ],
+      "r": 0.07,
+      "note": "t_fifth"
+     }
+    ]
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    -0.8,
+    1.02,
+    -0.3
+   ],
+   "rot": -8.0,
+   "s": 0.5,
+   "id": "dray_ticket",
+   "x": {
+    "name": "Mr Dray's ticket",
+    "look": "Number 2207. It's been read by somebody who reads everything.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "t_ticket"
+     }
+    ]
+   }
+  },
+  {
+   "m": "speaking_tube",
+   "at": [
+    -2.75,
+    0.9,
+    -2.95
+   ],
+   "id": "tube",
+   "x": {
+    "name": "A speaking tube",
+    "fixed": true,
+    "look": "Brass, with a whistle in it. The whistle's been taken out, and wrapped in a handkerchief.",
+    "use": {
+     "label": "Put an ear to it",
+     "do": [
+      "note t_tube"
+     ],
+     "show_when": "!note:t_tube"
+    }
+   }
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    -4.4,
+    0.0,
+    1.2
+   ],
+   "rot": 90.0,
+   "id": "shelf_labels",
+   "x": {
+    "name": "The shelves",
+    "fixed": true,
+    "look": "Everything's got a label. Everything's got a date. She's dusted the harp.",
+    "details": [
+     {
+      "at": [
+       0.4,
+       1.2,
+       0.2
+      ],
+      "r": 0.8,
+      "note": "t_hand"
+     }
+    ]
+   }
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    -4.4,
+    0.0,
+    -1.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    0.6,
+    0.0,
+    -2.85
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.3,
+    0.0,
+    -2.0
+   ],
+   "rot": 200.0
+  },
+  {
+   "m": "boot_built",
+   "at": [
+    1.55,
+    0.48,
+    -2.1
+   ],
+   "rot": 30.0,
+   "id": "boot",
+   "x": {
+    "name": "A boot",
+    "look": "In with the galoshes. She's put it at the front.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.06,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "t_boot"
+     }
+    ]
+   }
+  },
+  {
+   "m": "crate",
+   "at": [
+    1.55,
+    0.0,
+    -2.1
+   ]
+  },
+  {
+   "m": "umbrella_stand",
+   "at": [
+    3.9,
+    0.0,
+    -1.6
+   ]
+  },
+  {
+   "m": "umbrella_small",
+   "at": [
+    3.95,
+    0.1,
+    -1.6
+   ],
+   "id": "old_umbrella",
+   "x": {
+    "name": "A small green umbrella",
+    "look": "It's got a bent rib. I know that rib. I sat on it.",
+    "open": {
+     "label": "Shake it out",
+     "note": "g_slip"
+    }
+   }
+  },
+  {
+   "m": "umbrella_big",
+   "at": [
+    3.85,
+    0.1,
+    -1.55
+   ],
+   "rz": 8.0
+  },
+  {
+   "m": "satchel",
+   "at": [
+    2.6,
+    0.0,
+    -2.5
+   ],
+   "rot": 30.0
+  },
+  {
+   "m": "handbag",
+   "at": [
+    2.1,
+    0.0,
+    -2.7
+   ],
+   "rot": -20.0
+  }
+ ],
+ "people": [
+  {
+   "who": "fray",
+   "pose": "clasp",
+   "at": [
+    -1.7,
+    0,
+    -1.5
+   ],
+   "look_at_player": true,
+   "yaw": 10.0,
+   "details": {
+    "hand_r": {
+     "say": "Ink on the first two fingers, and a dent in the third where the pen goes."
+    },
+    "head": {
+     "say": "She watches mouths. No. She watches what happens just after."
+    }
+   }
+  },
+  {
+   "who": "dray",
+   "pose": "clasp",
+   "at": [
+    2.2,
+    0,
+    0.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_l": {
+     "say": "One glove. The other's behind the counter, in tissue paper."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -2.6,
+    0,
+    1.9
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_r": {
+     "say": "She's trying on a glove. It's hers."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Umbrellas, mostly. And a harp. And one glass eye, looking for its owner."
+ ],
+ "name": "The lost property office",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   3.4,
+   0,
+   2.2
+  ],
+  "yaw": 55.0
+ },
+ "spawns": {
+  "tram_waiting": {
+   "at": [
+    3.6,
+    0,
+    1.9
+   ],
+   "yaw": 70.0
+  }
+ }
+}

@@ -1,0 +1,529 @@
+{
+ "fipps": {
+  "nerve": 99,
+  "open": [
+   "fipps: I don't know any of you. ... Sorry. Was that all right? I mean, I don't. I don't know any of you."
+  ],
+  "again": [
+   "fipps: Is there any more of the egg ones?"
+  ],
+  "topics": [
+   {
+    "id": "name",
+    "ask": "What's your name?",
+    "lines": [
+     {
+      "t": "fipps: I'd rather not say. It's in my... I'd rather not say.",
+      "tell": "eyes_away",
+      "lie": 0.3
+     }
+    ],
+    "press": {
+     "charm": {
+      "lines": [
+       {
+        "t": "fipps: Denis. Fipps. Were you *in*? Tuesday? There were eleven people in, I thought one of them might've been you.",
+        "do": [
+         "set fipps_name"
+        ]
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "That entrance. The pause before you sat down.",
+      "lines": [
+       {
+        "t": "fipps: Oh, you *noticed*. Thank you. I nearly cut it. Denis Fipps. How d'you do.",
+        "tell": "smile_late",
+        "do": [
+         "set fipps_name"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "job",
+    "ask": "Who hired you?",
+    "lines": [
+     {
+      "t": "fipps: It came in the post. Five guineas, half up front. I thought it was one of those modern things.",
+      "do": [
+       "set fipps_hired"
+      ]
+     },
+     "fipps: They all *cried*, when I came in. I thought, they're very good."
+    ]
+   },
+   {
+    "id": "sign",
+    "ask": "Have you signed the book?",
+    "lines": [
+     {
+      "t": "fipps: Not yet. The gentleman in the good coat keeps asking. I said I like to find the character first.",
+      "tell": "smile_late",
+      "do": [
+       "set fipps_waits"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wife",
+    "ask": "That's his widow, over there.",
+    "lines": [
+     {
+      "t": "fipps: She's not in the company?",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "fipps: She touched my face. She said, \"Oh, you're not.\" And she thanked me for coming. That's *real*?",
+      "tell": "swallow",
+      "do": [
+       "set fipps_knows"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "swap",
+    "ask": "Would you do one more performance?",
+    "when": [
+     "fipps_knows",
+     "believe:actor"
+    ],
+    "lines": [
+     "fipps: What's my motivation?",
+     "silas: He's alive, he's remembered everything, and he's looking at the man in the good coat.",
+     {
+      "t": "fipps: Oh, I can do *that*.",
+      "do": [
+       "set fipps_plays",
+       "method bluff 1"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "fipps: You're very kind. Are you a producer?"
+   ],
+   "provoke": [
+    "fipps: I've had worse. In Harrow."
+   ],
+   "flatter": [
+    "fipps: One does what one can with the material."
+   ],
+   "silence": [
+    "fipps: ... Line?"
+   ],
+   "lie": [
+    "fipps: Is that in the script?"
+   ]
+  },
+  "show": {
+   "n_playbill": {
+    "lines": [
+     "fipps: Second *Gentleman*. I've two lines, and they cut one."
+    ]
+   },
+   "n_oil": {
+    "lines": [
+     "fipps: I don't want to be him any more, please."
+    ]
+   },
+   "n_open": {
+    "lines": [
+     "fipps: I don't want to be him any more, please."
+    ]
+   },
+   "*": {
+    "lines": [
+     "fipps: Is that a prop?"
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "imogen": {
+  "nerve": 99,
+  "open": [
+   "imogen: Imogen Penhale. I've been a widow for seven years, and married again for about a minute and a half."
+  ],
+  "again": [
+   "imogen: I'd finally bought a black that fits."
+  ],
+  "topics": [
+   {
+    "id": "him",
+    "ask": "You knew it wasn't Alaric?",
+    "lines": [
+     "imogen: Alaric had a cold nose. Always. I put my hand on that man's face and I thought, oh, you poor thing, you're warm."
+    ]
+   },
+   {
+    "id": "boat",
+    "ask": "Tell me about the night he was lost.",
+    "lines": [
+     {
+      "t": "imogen: He went to see Mr Crake about the trust. Mr Crake says he sailed afterwards. But I went down in the morning, and the dinghy was there. Tied up.",
+      "jot": "n_dinghy"
+     },
+     {
+      "t": "imogen: Mr Crake was very patient. He explained that I was upset. I was. That's not a sort of *eyesight*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "open_it",
+    "ask": "May I open the coffin?",
+    "when": {
+     "any": [
+      "note:n_trestle",
+      "note:n_lime",
+      "note:n_bearers"
+     ]
+    },
+    "lines": [
+     {
+      "t": "imogen: It's empty. It says so on the...",
+      "tell": "breath_hold"
+     },
+     "imogen: It isn't, is it. I watched them carry it.",
+     {
+      "t": "imogen: Yes. Please. I'd like somebody to have asked.",
+      "do": [
+       "set imogen_yes",
+       "time 6"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "new",
+    "ask": "Is there somebody new?",
+    "lines": [
+     {
+      "t": "imogen: Mr Tibbs. He's in hats. He's waiting outside with an umbrella. He says he'll wait as long as it takes. He's *got* a cold nose.",
+      "tell": "smile_late"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "imogen: That's a nice thing to say at a funeral. If that's what this is."
+   ],
+   "provoke": [
+    "imogen: I've been pitied by experts. You can't touch me."
+   ],
+   "flatter": [
+    "imogen: It's the veil."
+   ],
+   "silence": [
+    "imogen: He hummed. I'd forgotten that. When he shaved."
+   ],
+   "lie": [
+    "imogen: People have been so careful what they tell me. I'd know that tone anywhere."
+   ]
+  },
+  "show": {
+   "n_open": {
+    "lines": [
+     {
+      "t": "imogen: Is it the yellow one? ... Then he's been here. The whole time, he's been *here*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "imogen: I'm afraid Mr Crake dealt with all that."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "gwen": {
+  "nerve": 99,
+  "open": [
+   "gwen: Gwendolen Penhale. The sister. I've got one good ear, one good hip, and no patience."
+  ],
+  "again": [
+   "gwen: He was always late. I didn't think he'd overdo it."
+  ],
+  "topics": [
+   {
+    "id": "him",
+    "ask": "Is that your brother?",
+    "lines": [
+     "gwen: My brother couldn't hold a tune. That one did a *descant*."
+    ]
+   },
+   {
+    "id": "bearers",
+    "ask": "How did the carrying go?",
+    "lines": [
+     {
+      "t": "gwen: Shocking. They put him down twice on the path. Six grown men, for an empty box. I said, what have you got in there, his conscience?",
+      "jot": "n_bearers"
+     }
+    ]
+   },
+   {
+    "id": "oilskin",
+    "ask": "Crake says he was wearing a yellow oilskin.",
+    "lines": [
+     {
+      "t": "gwen: The yellow one? He'd only bought it that afternoon. He rang me up about it. He was going to show me at breakfast.",
+      "jot": "n_shop"
+     },
+     {
+      "t": "gwen: Nobody'd seen it.",
+      "tell": "breath_hold"
+     },
+     "silas: No.",
+     "gwen: Then how did Tobit know it was yellow?"
+    ]
+   },
+   {
+    "id": "crake",
+    "ask": "How long has Mr Crake looked after things?",
+    "lines": [
+     {
+      "t": "gwen: Since Father. He sends me a ham at Christmas. It's been getting smaller.",
+      "tell": "eyes_away"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "gwen: Get on with it."
+   ],
+   "provoke": [
+    "gwen: Oh, *good*. Somebody awake."
+   ],
+   "flatter": [
+    "gwen: I'm seventy-four and I'm wearing a curtain."
+   ],
+   "silence": [
+    "gwen: Other ear."
+   ],
+   "lie": [
+    "gwen: Rubbish."
+   ]
+  },
+  "show": {
+   "n_trust": {
+    "lines": [
+     "gwen: Forty pounds? That's not a trust. That's a ham."
+    ]
+   },
+   "*": {
+    "lines": [
+     "gwen: Speak up, and hold it further off."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "crake": {
+  "nerve": 8,
+  "open": [
+   "crake: Tobit Crake, of Crake and Crake. The family's solicitor. It's a miracle, isn't it? One doesn't like to use the word on a weekday."
+  ],
+  "again": [
+   "crake: If you could encourage him to sign the book. It'd mean a great deal to the family."
+  ],
+  "topics": [
+   {
+    "id": "miracle",
+    "ask": "You're sure that's Alaric?",
+    "lines": [
+     {
+      "t": "crake: I'd know him anywhere. The chin.",
+      "tell": "smile_late",
+      "lie": 0.5
+     },
+     "silas: His wife doesn't.",
+     {
+      "t": "crake: Grief is a kind of fog.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "night",
+    "ask": "When did you last see him?",
+    "lines": [
+     {
+      "t": "crake: That night. He took the dinghy out at nine, in his yellow oilskin. I waved. It's all in the inquest.",
+      "jot": "n_oil",
+      "lie": 0.7
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "crake: I've often thought about that wave.",
+        "tell": "swallow"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "book",
+    "ask": "Why does it matter if he signs?",
+    "lines": [
+     {
+      "t": "crake: Closure.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "box",
+    "ask": "What's in the coffin?",
+    "lines": [
+     {
+      "t": "crake: Nothing. That's rather the point of it.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "Alaric's remembered something. He'd like to tell you himself.",
+    "when": "fipps_plays",
+    "do": [
+     "say crake told_alive"
+    ],
+    "lines": [
+     "fipps: Tobit. ... You didn't wave.",
+     {
+      "t": "crake: ...",
+      "tell": "breath_hold"
+     },
+     "fipps: I had my back to you.",
+     {
+      "t": "crake: You were *dead*. I stood there an hour. I put the *lime* on. You were dead!",
+      "tell": "lean_back",
+      "do": [
+       "set crake_broke"
+      ]
+     },
+     "fipps: ... Was that all right?"
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "crake: How kind. I'll make a note of it. Six and eightpence."
+   ],
+   "provoke": [
+    "crake: That's actionable."
+   ],
+   "flatter": [
+    "crake: We've always tried to give satisfaction."
+   ],
+   "silence": [
+    "crake: Quite. A moment's reflection."
+   ],
+   "lie": [
+    "crake: Without prejudice, I don't believe you."
+   ]
+  },
+  "show": {
+   "n_type": {
+    "lines": [
+     {
+      "t": "crake: Half the machines in Vesper chip an e.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "n_letter": {
+    "lines": [
+     {
+      "t": "crake: Half the machines in Vesper chip an e.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "n_trust": {
+    "lines": [
+     {
+      "t": "crake: Markets, Mr Crane.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "crake: I should want that notarised."
+    ]
+   }
+  },
+  "lawyer": "I am a solicitor, Mr Crane. I shall retain myself."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: There's a dead man having a sandwich. I've been to livelier funerals, but not by much."
+  ],
+  "again": [
+   "inez: The vicar's asked if he should finish. I said give it ten minutes."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     "inez: I think a man who's come back from the dead would ask for a drink. That one asked where he should stand."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I'd like to say a few words.",
+    "lines": [
+     "inez: Lectern's free. It's that or the hymn."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Flowers only."
+   ],
+   "provoke": [
+    "inez: There's a hole outside with your name on it."
+   ],
+   "flatter": [
+    "inez: I'd like that read out at mine."
+   ],
+   "silence": [
+    "inez: That's respectful. For you."
+   ],
+   "lie": [
+    "inez: He was a good man, a kind man, and other things people say."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: He's not taking it with him."
+    ]
+   }
+  }
+ }
+}

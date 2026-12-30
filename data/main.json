@@ -8,7 +8,8 @@
     "z_photo_ferry",
     "z_chair",
     "h_chair",
-    "z_odile"
+    "z_odile",
+    "g_ear"
    ],
    "true": true
   },
@@ -63,7 +64,9 @@
     "z_photo_ferry",
     "z_file",
     "g_c212",
-    "g_poole"
+    "g_poole",
+    "g_slip",
+    "g_fund"
    ],
    "true": true
   }
@@ -103,6 +106,26 @@
    "id": "berth",
    "label": "Vesper Central. The sleeper's one over",
    "blurb": "Ten got on. Eleven got off. The railway would like it to be a miscount."
+  },
+  {
+   "id": "exhibits",
+   "label": "The County Court. A juror's sent a note",
+   "blurb": "\"I am sorry to be a nuisance. That is my knife.\" The judge would like it settled before supper."
+  },
+  {
+   "id": "by_hand",
+   "label": "Dead letters. Six parcels, one hand",
+   "blurb": "Six strangers. Rook's underlined \"strangers\", and put a question mark after it."
+  },
+  {
+   "id": "regrets",
+   "label": "St Osyth's. The deceased has arrived",
+   "blurb": "He's eating the sandwiches. The vicar would like to know whether to go on."
+  },
+  {
+   "id": "pockets",
+   "label": "Mercer Street. Somebody else's coat",
+   "blurb": "Five pockets, five confessions. One of them's bad."
   }
  ],
  "radio": [

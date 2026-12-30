@@ -1,0 +1,336 @@
+{
+ "env": {
+  "sky": "#5a6a74",
+  "ambient": "#5e6058",
+  "ambient_energy": 0.5,
+  "fog": 0.022,
+  "fog_color": "#c6c0a8",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    8.0,
+    5.0
+   ],
+   "h": 3.4,
+   "wall": "tile_white",
+   "floor": "tile_floor",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "w",
+     "x": 1.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_office",
+     "x_": {
+      "name": "The lost property door",
+      "use": {
+       "label": "Go back to lost property",
+       "do": [
+        "goto lost_office",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "s",
+     "x": -0.4,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    },
+    {
+     "side": "s",
+     "x": 2.4,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -0.4,
+    1.9060000000000001,
+    5.0
+   ],
+   "to": [
+    -0.24,
+    0.2,
+    -0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    2.4,
+    1.9060000000000001,
+    5.0
+   ],
+   "to": [
+    1.44,
+    0.2,
+    -0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.6,
+    0.2
+   ],
+   "color": "#ffb46b",
+   "energy": 4.5,
+   "range": 7.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.0,
+    1.8,
+    -1.2
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    3.4,
+    0.2
+   ]
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    -0.6,
+    2.1,
+    -2.44
+   ],
+   "s": 1.5,
+   "clock": true
+  },
+  {
+   "m": "grille_brass",
+   "at": [
+    -0.6,
+    1.45,
+    -2.47
+   ],
+   "id": "grille",
+   "x": {
+    "name": "A brass grille",
+    "fixed": true,
+    "look": "It's for ventilation, I suppose. It's just at the height of a seated man's mouth, if he looked up.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.09,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "t_grille"
+     }
+    ]
+   }
+  },
+  {
+   "m": "pew",
+   "at": [
+    -0.6,
+    0.0,
+    -2.0
+   ]
+  },
+  {
+   "m": "pew",
+   "at": [
+    2.6,
+    0.0,
+    -2.0
+   ]
+  },
+  {
+   "m": "frame_big",
+   "at": [
+    1.2,
+    1.4,
+    -2.46
+   ],
+   "id": "staff_photo",
+   "x": {
+    "name": "The staff photograph",
+    "fixed": true,
+    "look": "MERCER STREET DEPOT, all ranks. Everybody's level. It's been taken by somebody tidy.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.25,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "t_photo"
+     }
+    ]
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    3.2,
+    0.0,
+    0.6
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "clip_paper",
+   "at": [
+    3.2,
+    0.758,
+    0.4
+   ],
+   "rot": -80.0,
+   "id": "accident",
+   "x": {
+    "name": "The accident report",
+    "look": "One page. Most men get two.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "t_report"
+     }
+    ]
+   }
+  },
+  {
+   "m": "ledger",
+   "at": [
+    3.2,
+    0.757,
+    0.95
+   ],
+   "rot": -100.0
+  },
+  {
+   "m": "bin",
+   "at": [
+    -3.6,
+    0.0,
+    -1.9
+   ]
+  },
+  {
+   "m": "umbrella_big",
+   "at": [
+    -3.4,
+    0.0,
+    -2.2
+   ],
+   "rz": -6.0
+  }
+ ],
+ "people": [
+  {
+   "who": "thorne",
+   "pose": "clasp",
+   "at": [
+    1.8,
+    0,
+    0.9
+   ],
+   "look_at_player": true,
+   "yaw": -50.0,
+   "details": {
+    "head": {
+     "say": "He's got a face arranged for condolences. It's been arranged since the 9th."
+    },
+    "feet": {
+     "note": "t_button"
+    }
+   },
+   "pocket": {
+    "say": "A receipt for a motor-car, paid in cash. August.",
+    "do": [
+     "act pickpocket",
+     "method breakin 1",
+     "set thorne_picked"
+    ],
+    "caught": "thorne: Constable! Oh, you *are* the..."
+   }
+  },
+  {
+   "who": "nan",
+   "pose": "cross",
+   "at": [
+    -1.6,
+    0,
+    0.7
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_r": {
+     "say": "Copper-green fingertips. She counts in her sleep, I expect."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: A bench, a clock, and a good echo. I'd confess to something here myself."
+ ],
+ "name": "The waiting room, Mercer Street",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   -2.6,
+   0,
+   1.2
+  ],
+  "yaw": -70.0
+ }
+}

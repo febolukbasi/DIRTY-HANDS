@@ -1,0 +1,632 @@
+{
+ "notes": {
+  "n_order": "Order of service. \"The coffin is empty, the sea having kept its own.\"",
+  "n_trestle": "The trestles under the coffin are bowed. You don't bow oak with an empty box.",
+  "n_bearers": "Miss Penhale says the bearers had to put him down twice on the path.",
+  "n_lime": "White powder along the seam of the coffin. Quicklime. Somebody's worried about the smell.",
+  "n_open": "It isn't empty. A man in a yellow oilskin, seven years dead, with a hole in the back of his head.",
+  "n_letter": "Instructions, typed. \"Sit at the front. Say you know nobody. Sign the book A. Penhale, as per sample. Five guineas.\" Every e is chipped.",
+  "n_spirit": "Spirit gum along his hairline, and a scar on his chin that's come up at one corner.",
+  "n_playbill": "A playbill in his hat: \"Denis Fipps, as Second Gentleman.\"",
+  "n_book": "The book of condolence. There's a carbon under the first page, and under the carbon, a deed: \"I, Alaric Penhale, being alive, release my trustee from all account.\"",
+  "n_trust": "Penhale Trust. Sixty-one thousand pounds, seven years ago. This morning, forty.",
+  "n_type": "Mr Crake typed the eulogy himself. Every e is chipped.",
+  "n_oil": "Crake told the inquest: \"He took the dinghy out at nine, in his yellow oilskin. I waved.\"",
+  "n_shop": "Miss Penhale: \"The oilskin? He'd only bought it that afternoon. He was going to show me at breakfast.\"",
+  "n_dinghy": "Imogen Penhale found the dinghy the next day, still tied up. Mr Crake told her she was mistaken, on account of grief."
+ },
+ "conclusions": [
+  {
+   "id": "actor",
+   "question": "man",
+   "statement": "He's not Alaric Penhale. He's an actor, and nobody's told him what the play is.",
+   "from": [
+    "n_letter",
+    "n_spirit",
+    "n_playbill"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "amnesia",
+   "question": "man",
+   "statement": "He's Alaric, and he's lost his memory. It was the sea that did it.",
+   "from": [
+    "n_order",
+    "n_dinghy"
+   ]
+  },
+  {
+   "id": "sign",
+   "question": "why",
+   "statement": "He's here for one signature. A living man can forgive his trustee. A dead man's money gets counted.",
+   "from": [
+    "n_book",
+    "n_trust",
+    "n_letter"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "inherit",
+   "question": "why",
+   "statement": "It's the family. They want him alive so that they can go on spending.",
+   "from": [
+    "n_order",
+    "n_trust"
+   ]
+  },
+  {
+   "id": "inside",
+   "question": "coffin",
+   "statement": "Alaric never went to sea. He's in the box, and Crake put him in it.",
+   "from": [
+    "n_trestle",
+    "n_bearers",
+    "n_lime",
+    "n_open",
+    "n_oil",
+    "n_shop",
+    "n_dinghy"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "ballast",
+   "question": "coffin",
+   "statement": "They've put sandbags in, so it'd feel respectful.",
+   "from": [
+    "n_trestle",
+    "n_bearers",
+    "n_order"
+   ]
+  }
+ ],
+ "hints": {
+  "man": [
+   "inez: Look at his chin. No, closer. I'll distract him.",
+   "inez: He says he doesn't know anyone. I think that's the only true thing I've heard all day."
+  ],
+  "why": [
+   "inez: Who loses if Alaric's dead? Who loses if he's not?",
+   "inez: There's a lot of book for one signature."
+  ],
+  "coffin": [
+   "inez: Empty, it says here. Have you ever carried an empty box?",
+   "inez: You could ask her if you can open it. People forget you can ask."
+  ],
+  "none": [
+   "inez: Start with him. He's eaten nine sandwiches."
+  ]
+ },
+ "report": {
+  "actor": "inez: Second Gentleman. I saw that. He was good.",
+  "amnesia": "inez: He knows all the hymns. He doesn't know his wife. I've met men like that, but they weren't ill.",
+  "sign": "inez: So he's alive till the ink's dry.",
+  "inherit": "inez: The widow's got a job in a hat shop. If she's spending it, it isn't on hats.",
+  "inside": "inez: At his own funeral. He's the only one who turned up as himself.",
+  "ballast": "inez: Nobody puts sandbags in a yellow coat."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "SOLICITOR HELD: \"EMPTY\" COFFIN WAS NOT",
+   "press": "Mr Tobit Crake was charged yesterday with the murder of Mr Alaric Penhale, at Mr Penhale's funeral, which was then resumed. The part of the deceased was played by Mr Denis Fipps, who has had several offers. Mrs Penhale is to marry a Mr Tibbs, in hats.",
+   "line": "At St Osyth's he gave a dead man the last word.",
+   "after": [
+    "add k_standing 1",
+    "set k_fipps_friend"
+   ]
+  },
+  "collapse": {
+   "title": "FUNERAL CONCLUDED",
+   "press": "Mr Tobit Crake has forgiven the police for a misunderstanding at a private service. Mr Alaric Penhale is believed to be travelling.",
+   "line": "At St Osyth's he was sure of everything except how to say it.",
+   "after": [
+    "add k_standing -1",
+    "set k_crake_free"
+   ]
+  },
+  "wrong": {
+   "title": "ARREST AT GRAVESIDE",
+   "press": "A mourner was taken into custody yesterday at the funeral of Mr Alaric Penhale. The interment went ahead. Mr T. Crake said a few words, and sent in his account.",
+   "line": "At St Osyth's he buried the evidence, with flowers.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_crake_free"
+   ]
+  },
+  "open": {
+   "title": "MIRACLE AT ST OSYTH'S",
+   "press": "Mr Alaric Penhale, returned from the sea after seven years, signed the visitors' book and left before the tea. He has not been seen since. His family are \"getting used to it\".",
+   "line": "At St Osyth's he took a sandwich, and went home.",
+   "after": [
+    "set k_crake_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Regrets Only",
+ "subtitle": "St Osyth's, a private chapel",
+ "clock": "14:25",
+ "card": "Alaric Penhale was lost at sea seven years ago, and today they buried an empty coffin. Halfway through the second hymn he walked in, sat at the front, and said he'd never met any of them.",
+ "start_scene": "chapel",
+ "recon": {
+  "scene": "chapel",
+  "truth": {
+   "who": "crake",
+   "door": "shore",
+   "weapon": "behind",
+   "after": "box"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who killed Alaric?",
+    "options": [
+     [
+      "imogen",
+      "His wife"
+     ],
+     [
+      "gwen",
+      "His sister"
+     ],
+     [
+      "crake",
+      "Mr Crake"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Where did he die?",
+    "options": [
+     [
+      "sea",
+      "At sea"
+     ],
+     [
+      "shore",
+      "Ashore, before he ever sailed"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "How?",
+    "options": [
+     [
+      "drown",
+      "Drowned"
+     ],
+     [
+      "behind",
+      "Hit from behind"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "Where's he been since?",
+    "options": [
+     [
+      "lost",
+      "Lost at sea"
+     ],
+     [
+      "walked",
+      "Wandering, with no memory"
+     ],
+     [
+      "box",
+      "Under lime. Now he's in that box"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "imogen"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "The widow does it. Then she goes to work in a hat shop for seven years, and gets nothing. Somebody else has got a pencil cross waiting."
+   },
+   {
+    "when": {
+     "who": "gwen"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "The sister does it, and goes home to a smaller ham every Christmas. It isn't her the deed lets off."
+   },
+   {
+    "when": {
+     "door": "sea"
+    },
+    "beat": 0,
+    "show": "coffin",
+    "text": "The figure rows away into the dark. Behind it the dinghy's still tied up, and the trestles are still bending."
+   },
+   {
+    "when": {
+     "weapon": "drown"
+    },
+    "beat": 1,
+    "show": "coffin",
+    "text": "He goes under. Drowned men don't come back in a dry oilskin, and nobody limes them."
+   },
+   {
+    "when": {
+     "after": "lost"
+    },
+    "beat": 2,
+    "show": "path",
+    "text": "Lost at sea. Six men pick up nothing at all, and have to put it down twice."
+   },
+   {
+    "when": {
+     "after": "walked"
+    },
+    "beat": 2,
+    "show": "hat",
+    "text": "He wanders for seven years with no memory, and it all comes back to him as two lines in the second act."
+   }
+  ],
+  "paths": {
+   "sea": [
+    [
+     0.0,
+     0,
+     4.6
+    ],
+    [
+     0.0,
+     0,
+     1.0
+    ],
+    [
+     0.5,
+     0,
+     -1.9
+    ]
+   ],
+   "shore": [
+    [
+     0.0,
+     0,
+     4.6
+    ],
+    [
+     0.0,
+     0,
+     1.0
+    ],
+    [
+     0.5,
+     0,
+     -1.9
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "imogen": "clasp",
+   "gwen": "cross",
+   "crake": "clasp"
+  },
+  "sounds": {
+   "box": "put_down",
+   "lost": "open",
+   "walked": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -1.9,
+     1.8,
+     -2.0
+    ],
+    "look": [
+     0.2,
+     1.1,
+     1.0
+    ]
+   },
+   {
+    "cam": [
+     -1.4,
+     1.6,
+     -0.9
+    ],
+    "look": [
+     0.4,
+     1.1,
+     -2.2
+    ]
+   },
+   {
+    "cam": [
+     1.9,
+     1.9,
+     -1.4
+    ],
+    "look": [
+     0,
+     0.8,
+     -3.2
+    ]
+   }
+  ],
+  "marks": {
+   "coffin": [
+    [
+     1.3,
+     1.6,
+     -1.7
+    ],
+    [
+     0,
+     0.6,
+     -3.2
+    ]
+   ],
+   "book": [
+    [
+     3.0,
+     1.5,
+     0.6
+    ],
+    [
+     3.9,
+     0.75,
+     0.6
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1.6,
+     1.2
+    ],
+    [
+     0,
+     0.7,
+     -3.2
+    ]
+   ],
+   "hat": [
+    [
+     -0.9,
+     1.2,
+     0.2
+    ],
+    [
+     -1.4,
+     0.5,
+     -0.65
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. A man in a new yellow coat turns round to look at the weather. Seven years later somebody holds the door for him, very politely, and hands out the hymn sheets.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "chapel",
+  "accusable": [
+   [
+    "crake",
+    "Tobit Crake"
+   ],
+   [
+    "fipps",
+    "The man who says he's nobody"
+   ],
+   [
+    "imogen",
+    "Imogen Penhale"
+   ],
+   [
+    "gwen",
+    "Gwendolen Penhale"
+   ],
+   [
+    "nobody",
+    "\"He was a good man.\""
+   ]
+  ],
+  "charge": {
+   "crake": {
+    "elements": [
+     "body",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "body",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "n_x_body",
+    "name": "Alaric Penhale, in a yellow oilskin",
+    "against": [
+     "crake",
+     "imogen",
+     "gwen",
+     "fipps"
+    ],
+    "proves": [
+     "body"
+    ],
+    "when": "note:n_open",
+    "tainted_when": [
+     "act:opened_coffin",
+     "!imogen_yes"
+    ],
+    "challenge": {
+     "q": "Desecration! On whose authority did you open that coffin?",
+     "truth": "\"Mine.\" There's a silence. Imogen Penhale looks at the box, and then at me. \"You could have asked,\" she says. Rook has to let it go, and it goes.",
+     "lie": "\"The screws were loose.\" It passes. It's a stone floor, and it echoes.",
+     "caught": "\"They weren't,\" says Gwendolen. \"I tightened them myself, he hated a draught.\"",
+     "caught_when": "note:n_bearers"
+    }
+   },
+   {
+    "id": "n_x_weight",
+    "name": "Bowed oak, six sore shoulders, and quicklime",
+    "against": [
+     "crake"
+    ],
+    "proves": [
+     "body"
+    ],
+    "when": [
+     "note:n_trestle",
+     "note:n_lime",
+     "note:n_bearers"
+    ]
+   },
+   {
+    "id": "n_x_yellow",
+    "name": "\"He took the dinghy out, in his yellow oilskin\"",
+    "against": [
+     "crake"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": [
+     "note:n_oil",
+     "note:n_shop"
+    ]
+   },
+   {
+    "id": "n_x_boat",
+    "name": "A dinghy that never left",
+    "against": [
+     "crake"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": [
+     "note:n_dinghy",
+     "note:n_oil"
+    ]
+   },
+   {
+    "id": "n_x_said",
+    "name": "\"You were dead. I put the lime on.\"",
+    "against": [
+     "crake"
+    ],
+    "proves": [
+     "hand",
+     "body"
+    ],
+    "when": "crake_broke"
+   },
+   {
+    "id": "n_x_type",
+    "name": "A chipped e, twice, and five guineas",
+    "against": [
+     "crake"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": [
+     "note:n_type",
+     "note:n_letter"
+    ]
+   },
+   {
+    "id": "n_x_book",
+    "name": "A deed under a carbon under a kindness",
+    "against": [
+     "crake"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:n_book"
+   },
+   {
+    "id": "n_x_fraud",
+    "name": "A false chin and a stage name",
+    "against": [
+     "fipps"
+    ],
+    "proves": [
+     "body",
+     "motive"
+    ],
+    "when": {
+     "any": [
+      "note:n_spirit",
+      "note:n_playbill"
+     ]
+    }
+   },
+   {
+    "id": "n_x_trust",
+    "name": "Sixty-one thousand pounds, less sixty thousand nine hundred and sixty",
+    "against": [
+     "crake",
+     "imogen",
+     "gwen"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:n_trust",
+    "tainted_when": "act:picked_case",
+    "challenge": {
+     "q": "My case was locked. Those papers are privileged.",
+     "truth": "\"It's not much of a lock.\" He's right, though, and the papers go back in the case.",
+     "lie": "\"You'd left it open.\" It passes, under the eye of the bird.",
+     "caught": "\"He never leaves it open,\" says Gwendolen. \"He takes it into the *lavatory*.\"",
+     "caught_when": "case_open"
+    }
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "crake",
+  "words": {
+   "ask": "The brass bird looks past me. Everybody stands up, out of habit, and then sits down again. \"Dearly beloved,\" says Rook, very quietly. \"Get on with it.\"",
+   "wait": "Not yet.",
+   "put": "What do you tell the mourners?",
+   "done": "Here ends the lesson.",
+   "cross": "Mr Crake folds his hands, and looks sadly at %s.\\n\\n\"%s\"",
+   "lie": "Lie, in church"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_crake 8"
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "env": {
+  "sky": "#5a6a76",
+  "ambient": "#5c5a56",
+  "ambient_energy": 0.5,
+  "fog": 0.026,
+  "fog_color": "#c4bea8",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    9.4,
+    11.4
+   ],
+   "h": 5.6,
+   "wall": "stone_wet",
+   "floor": "concrete",
+   "ceil": "wood_dark",
+   "trim": false,
+   "open": [
+    {
+     "side": "w",
+     "x": -2.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_vestry",
+     "x_": {
+      "name": "The vestry door",
+      "use": {
+       "label": "Go through to the vestry",
+       "do": [
+        "goto vestry",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "e",
+     "x": -2.4,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 1.7,
+     "fill": "window_tall"
+    },
+    {
+     "side": "e",
+     "x": 1.4,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 1.7,
+     "fill": "window_tall"
+    },
+    {
+     "side": "w",
+     "x": 1.6,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 1.7,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    7.2,
+    2.8903999999999996,
+    -2.4
+   ],
+   "to": [
+    -0.6,
+    0.2,
+    -1.44
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    7.2,
+    2.8903999999999996,
+    1.4
+   ],
+   "to": [
+    -0.6,
+    0.2,
+    0.84
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    -7.2,
+    2.8903999999999996,
+    1.6
+   ],
+   "to": [
+    0.6,
+    0.2,
+    0.96
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    3.6,
+    -2.6
+   ],
+   "color": "#ffb46b",
+   "energy": 6.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    3.6,
+    2.4
+   ],
+   "color": "#ffb46b",
+   "energy": 4.5,
+   "range": 8.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.2,
+    2.0,
+    -4.0
+   ],
+   "color": "#ffb060",
+   "energy": 2.4,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.2,
+    2.0,
+    -4.0
+   ],
+   "color": "#ffb060",
+   "energy": 2.4,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    5.6,
+    -2.6
+   ],
+   "s": 1.3
+  },
+  {
+   "m": "coffin",
+   "at": [
+    0.0,
+    0.0,
+    -3.2
+   ],
+   "id": "coffin",
+   "x": {
+    "name": "The coffin",
+    "fixed": true,
+    "look": "ALARIC JOHN PENHALE. LOST AT SEA. The brass is new, and so are the screws.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.3
+      ],
+      "r": 0.5,
+      "note": "n_trestle"
+     },
+     {
+      "at": [
+       0.6,
+       0.95,
+       0.3
+      ],
+      "r": 0.4,
+      "note": "n_lime"
+     }
+    ],
+    "smell": {
+     "say": "Lilies. Chalk. And something the lilies are for."
+    },
+    "use": {
+     "label": "Take out the screws",
+     "say": "silas: Eight of them, and they're only finger-tight at the end. I'm sorry, Mr Penhale. I'd have written you something better.",
+     "do": [
+      "note n_open",
+      "act opened_coffin",
+      "time 5"
+     ],
+     "show_when": [
+      "!note:n_open",
+      {
+       "any": [
+        "note:n_lime",
+        "!note:n_open"
+       ]
+      },
+      {
+       "any": [
+        "note:n_trestle",
+        "!note:n_open"
+       ]
+      },
+      "note:n_bearers"
+     ]
+    }
+   }
+  },
+  {
+   "m": "wreath",
+   "at": [
+    -1.35,
+    0.0,
+    -3.6
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "wreath",
+   "at": [
+    1.35,
+    0.0,
+    -3.7
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "plant",
+   "at": [
+    -2.6,
+    0.0,
+    -4.8
+   ],
+   "s": 1.4
+  },
+  {
+   "m": "plant",
+   "at": [
+    2.6,
+    0.0,
+    -4.8
+   ],
+   "s": 1.4
+  },
+  {
+   "m": "lectern",
+   "at": [
+    2.6,
+    0.0,
+    -2.7
+   ],
+   "rot": -25.0,
+   "id": "lectern",
+   "x": {
+    "name": "The lectern",
+    "fixed": true,
+    "look": "A brass bird holding up a Bible, looking as if it's heard it before.",
+    "use": {
+     "label": "Say a few words",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    1.6,
+    0.47,
+    1.25
+   ],
+   "rot": 10.0,
+   "s": 0.8,
+   "id": "order",
+   "x": {
+    "name": "An order of service",
+    "look": "Black edges, good card. The second hymn's \"Eternal Father, Strong to Save\". It hadn't been.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "n_order"
+     }
+    ]
+   }
+  },
+  {
+   "m": "pew",
+   "at": [
+    1.9,
+    0.0,
+    -0.6
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    1.9,
+    0.0,
+    1.3
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    1.9,
+    0.0,
+    2.6
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.9,
+    0.0,
+    -0.6
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.9,
+    0.0,
+    1.3
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.9,
+    0.0,
+    2.6
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "side_table",
+   "at": [
+    3.9,
+    0.0,
+    0.6
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "guest_book",
+   "at": [
+    3.9,
+    0.69,
+    0.6
+   ],
+   "rot": -90.0,
+   "id": "condolences",
+   "x": {
+    "name": "The book of condolence",
+    "look": "Open at the first page. There's a pencil cross where he's meant to sign.",
+    "open": {
+     "label": "Lift the page",
+     "note": "n_book"
+    }
+   }
+  },
+  {
+   "m": "biscuit_plate",
+   "at": [
+    -3.9,
+    0.69,
+    3.0
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "side_table",
+   "at": [
+    -3.9,
+    0.0,
+    3.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "hat",
+   "at": [
+    -1.4,
+    0.47,
+    -0.65
+   ],
+   "id": "his_hat",
+   "x": {
+    "name": "His hat",
+    "look": "It says WARDROBE inside.",
+    "open": {
+     "label": "Look in the lining",
+     "note": "n_playbill"
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "fipps",
+   "pose": "clasp",
+   "at": [
+    -0.6,
+    0,
+    -1.7
+   ],
+   "look_at_player": true,
+   "yaw": 10.0,
+   "details": {
+    "head": {
+     "note": "n_spirit"
+    },
+    "hand_r": {
+     "say": "Greasepaint, in the creases. He's had other hands than these."
+    }
+   },
+   "pocket": {
+    "say": "A typed letter, folded small.",
+    "do": [
+     "act pickpocket"
+    ],
+    "caught": "fipps: Oh! Sorry. Is that in the scene?",
+    "note": "n_letter"
+   }
+  },
+  {
+   "who": "imogen",
+   "pose": "clasp",
+   "at": [
+    2.9,
+    0,
+    -1.6
+   ],
+   "look_at_player": true,
+   "yaw": -30.0,
+   "details": {
+    "head": {
+     "say": "A veil, pushed back. She stopped needing it halfway up the aisle."
+    },
+    "hand_l": {
+     "say": "Two rings, one on each hand. She doesn't know which one's lying."
+    }
+   }
+  },
+  {
+   "who": "gwen",
+   "pose": "cross",
+   "at": [
+    -3.0,
+    0,
+    0.4
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "head": {
+     "say": "The hearing aid's switched off. She did it during the sermon."
+    }
+   }
+  },
+  {
+   "who": "crake",
+   "pose": "clasp",
+   "at": [
+    3.5,
+    0,
+    2.4
+   ],
+   "look_at_player": true,
+   "yaw": -50.0,
+   "details": {
+    "head": {
+     "say": "He's smiling at everyone. It arrives a bit after his face does."
+    },
+    "hand_r": {
+     "say": "There are little white burns across the knuckles. Lime does that, if you don't wear gloves."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -0.9,
+    0,
+    3.4
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "head": {
+     "say": "She's got a lily pinned on. She doesn't know who did it."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: The flowers say REST IN PEACE. He's on his ninth sandwich."
+ ],
+ "name": "The Penhale chapel, St Osyth's",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "parlor",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   4.4
+  ],
+  "yaw": 0.0
+ },
+ "spawns": {
+  "vestry": {
+   "at": [
+    -3.6,
+    0,
+    -1.6
+   ],
+   "yaw": -60.0
+  }
+ }
+}

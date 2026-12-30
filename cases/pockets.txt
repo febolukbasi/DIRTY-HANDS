@@ -1,0 +1,372 @@
+# SPOILERS. Miss Fray, the clerk, who can't speak, hears the waiting room through a speaking tube. She wrote what she overheard and put it in the dead inspector's coat. Thorne pushed Gage down the depot stairs. His account ("two at a time") can't be true of a man with one short leg.
+@case
+title: The Lost Property Office
+subtitle: Vesper Tramways, Mercer Street
+clock: 10:15
+start: lost_office
+card: A man went to collect his overcoat, and was given somebody else's. There was a confession in every pocket. None of them was his.
+@notes
+t_ticket: Mr Dray's ticket: "One brown overcoat, gent's." The coat he was given is grey, and two sizes too big.
+t_pockets: Five pockets, five confessions, five different people. They're all on the backs of luggage labels, in one handwriting.
+t_hand: The labels on the shelves are in the same hand as the confessions. The g has a tail like a cat's.
+t_tube: There's a speaking tube by the clerk's stool. Put your ear to it and you're sitting in the waiting room.
+t_grille: Under the waiting room clock there's a brass grille. It's been polished. Nobody polishes a grille.
+t_fare: The third label. "I short the box on Sundays. It's only for the boy's shoes."
+t_fifth: The fifth label's in quotation marks, and it's written out twice. "He missed his footing. He always took them two at a time."
+t_thorne: Superintendent Thorne, about the dead inspector: "He missed his footing. He always took them two at a time."
+t_again: Thorne said it again. Same words, same breath in the middle. Nobody remembers things that neatly. They learn them.
+t_boot: One boot, left, with a sole three inches thick. "Found on depot stairs, the 9th."
+t_photo: Staff photograph. Inspector Gage is at the end, on a stick, with one foot up on a box to make him level.
+t_report: The accident report, signed B. Thorne. "Deceased was in the habit of hurrying."
+t_nametape: Sewn into the collar of the grey coat: N. GAGE. The top button's been torn off, and taken some cloth with it.
+t_button: A grey horn button, in the turn-up of Thorne's trousers. He hasn't noticed it.
+t_memo: In the lining of the coat, in pencil: "Number 14. New brake blocks signed for. None fitted. Ask B.T. where the money is."
+g_slip: An umbrella, handed in two years ago. There's a slip in the folds. "Records request: Harrow Ferry inquest, p. 212. D. Crane. 11 October."
+@concl
+clerk | wrote | *! | t_hand t_tube t_grille t_pockets | Miss Fray wrote them. She hears what's said in the waiting room, and she can't say it herself.
+owners | wrote | | t_pockets t_fare t_fifth | Five guilty people have been using that coat as a confessional.
+pushed | fell | *! | t_boot t_photo t_report t_thorne | Gage had one leg three inches shorter than the other. He never took a stair two at a time in his life.
+slipped | fell | | t_report t_photo | A lame man, a wet staircase. It was an accident.
+thorne | who | *! | t_again t_fifth t_button t_memo t_nametape | Thorne pushed him, over the brake money, and then sat out there practising how to be sorry.
+nan | who | | t_fare t_nametape t_fifth | Nan Pitkin did it. Gage had found out about the fare box.
+@hints
+wrote: Five confessions and one pen.;;She's been there eleven years. Has anyone ever asked her anything?
+fell: What was he like on stairs? Somebody must've seen him.;;There's a shelf of boots behind you. They come in twos, mostly.
+who: Ask the same question twice. It's rude, but it's cheap.
+none: It's a coat. Start with whose.
+@report
+clerk: I asked her a question and she wrote me an answer. It was a better one than I usually get.
+owners: What, they queue?
+pushed: Two at a time. He'd have had to sit down for each one.
+slipped: Then what's his boot doing at the *top*?
+thorne: He rehearsed. On a bench. Under a clock.
+nan: One and nine, on Sundays. She's kept count so that she can pay it back.
+@talk fray nerve=99 nolawyer
+> open
+silas: (She holds up a label. It says: "Miss O. Fray. I don't speak. I can hear perfectly well. Please don't shout.") {narr}
+> again
+silas: (She's already got a clean label out.) {narr}
+> ask coat | Did you give Mr Dray the wrong coat?
+silas: (She writes: "I gave him *a* coat.") {narr}
+silas: On purpose?
+silas: (She looks at me for some time. She writes: "He says thank you. Most don't.") {narr} {do set fray_choice}
+> ask tube | How long have you been able to hear them?
+silas: (She writes: "Eleven years." She turns the label over. "People tell a clock anything.") {narr} {do set fray_tube}
+> ask police | Why didn't you go to the police? | when: believe:clerk / fray_tube
+silas: (She writes: "I did. Twice. The sergeant said to come back with someone who could talk.") {narr} {do set fray_police}
+silas: I'm sorry.
+silas: (She writes: "You came.") {narr}
+> ask man | Whose voice was the fifth one? | when: note:t_fifth
+silas: (She writes nothing. She takes a deep breath, and lets it out in the middle. Twice, exactly the same.) {narr} {do set fray_voice}
+> ask umbrella | That umbrella. Who handed it in? | when: note:g_slip
+silas: (She writes for a long while.) {narr}
+silas: ("Tram 9, the Friday. She'd left it in a hurry. She came in on the Saturday to ask, and I was at lunch. I've been in at lunch ever since.") {narr} {do set fray_della}
+> ask court | Would you say it to a room, if they'd wait while you wrote? | when: believe:clerk
+silas: (She thinks about it. She puts on her hat.) {narr} {do set fray_witness}
+> fallback charm
+silas: (She writes: "You'd be surprised how often I hear that one. It's about Tuesdays.") {narr}
+> fallback provoke
+silas: (She writes: "No need to shout," and underlines it.) {narr}
+> fallback flatter
+silas: (She straightens her pencils.) {narr}
+> fallback silence
+silas: (We get on very well, for a bit.) {narr}
+> fallback lie
+silas: (She taps her ear, and shakes her head.) {narr}
+> show t_fifth
+silas: (She nods. She holds up two fingers. Twice.) {narr}
+> show *
+silas: (She reaches for a label and ties it on.) {narr}
+@talk dray nerve=99 nolawyer
+> open
+dray: Lambert Dray. I only wanted my coat. I taught Latin for forty years, and I never read anything as bad as that.
+> again
+dray: I do still need a coat.
+> ask pockets | What did you find?
+dray: Labels. One in each pocket. A lady who's fond of her sister's husband. A man who voted twice. Someone fiddling the fares. {jot t_pockets}
+dray: I marked one, I'm afraid. It's habit. He'd split an infinitive.
+> ask odd | Did any of them seem different?
+dray: The last. The rest are sorry. That one's only *tidy*. And it's in inverted commas. One doesn't quote oneself. {do set dray_quote}
+> ask clerk | Do you know Miss Fray?
+dray: I lose a glove most weeks. {tell smile_late} One has to talk to somebody.
+silas: She doesn't talk.
+dray: No. It's very restful. {tell eyes_away} She has a beautiful g.
+> fallback charm
+dray: Bene dictum.
+> fallback provoke
+dray: I've had chalk thrown at me by viscounts.
+> fallback flatter
+dray: Seven out of ten.
+> fallback silence
+dray: (He waits, like a man with thirty years of waiting for hands to go up.)
+> fallback lie
+dray: See me afterwards.
+> show t_nametape
+dray: Gage? The inspector? I used to give him my seat. He never would take it. {tell breath_hold}
+> show *
+dray: Nil. I'm so sorry.
+@talk nan nerve=9
+> open
+nan: Nan Pitkin, conductress, number 14. If you're not travelling you'll have to stand over there.
+> again
+nan: Hold tight.
+> ask gage | What was Inspector Gage like?
+nan: Strict. Fair. He'd get on at Mercer Street and it'd take him the whole stop to climb up. You weren't to help. {tell breath_hold}
+> ask stairs | Did he hurry on stairs?
+nan: *Hurry?* He'd that boot. He'd do one, and have a think, and do the other. {do set nan_stairs}
+> ask fares | Somebody's been shorting the fare box on Sundays. | when: note:t_fare
+nan: ... Who said? {tell swallow}
+>> silence
+nan: One and nine. It's the boy's shoes. I've wrote it all down, I'm going to put it back. {tell breath_hold} {do set nan_fare}
+>> charm
+nan: One and nine, Sundays. Mr Gage knew. He said he'd not seen anything, and he'd not see it till Christmas. {do set nan_fare}
+> ask brakes | Is there anything wrong with the 14? | when: note:t_memo
+nan: She doesn't stop. She sort of *considers* it. I told Mr Thorne. He said new blocks went on in August. {tell lean_forward} {do set nan_brakes}
+> fallback charm
+nan: Fares, please.
+> fallback provoke
+nan: I've put bigger than you off at the lights.
+> fallback flatter
+nan: It's the hat.
+> fallback silence
+nan: Ding ding.
+> fallback lie
+nan: That's not valid on this route.
+> show t_boot
+nan: That's his. He'd two pair, he had them made. He'd not go to the *door* without it. {tell swallow}
+> show *
+nan: Hand it in, love. That's what it's for.
+@talk thorne nerve=8 lawyer="The Company has a solicitor for this sort of thing. I'll have him sent up."
+> open
+thorne: Basil Thorne, Superintendent. I understand there's been a muddle with a coat.
+> again
+thorne: We do have trams to run.
+> ask gage | Tell me about Inspector Gage.
+thorne: A tragedy. He missed his footing. He always took them two at a time. {jot t_thorne} {lie .6}
+>> silence
+thorne: As I say. {tell swallow}
+> ask again | Sorry, how did he come to fall? | when: note:t_thorne
+thorne: He missed his footing. He always took them two at a time. {jot t_again} {tell hand_still} {lie .8}
+silas: That's very well put.
+thorne: ... One finds the words. {tell eyes_away}
+> ask coat | Whose coat is it?
+thorne: I couldn't say. It ought to be burned. {tell swallow} I mean, it's in a shocking state.
+> ask brakes | Who signs for the brake blocks?
+thorne: I do. They were fitted in August. {tell eyes_away} {lie .7} It's all in order.
+> ask trap | You were heard practising it. | when: believe:clerk; note:t_fifth | do: method bluff 1; say thorne told_heard
+thorne: By whom? There was nobody there. I *looked*. {tell breath_hold}
+silas: Looked where?
+thorne: In the... I sat under the clock and there wasn't a soul. {tell lean_back} One's allowed to *practise*, isn't one? One's allowed to be nervous? {do set thorne_told}
+> fallback charm
+thorne: Put it in writing to the Company.
+> fallback provoke
+thorne: I don't care for your tone. Nor would the Board.
+> fallback flatter
+thorne: We're very proud of our punctuality.
+> fallback silence
+thorne: That's the 10.22. Two minutes late. {tell eyes_away}
+> fallback lie
+thorne: I find that hard to credit.
+> show t_boot
+thorne: People leave all sorts. {tell breath_hold} {lie .7}
+> show t_memo
+thorne: The man was a fantasist. {tell swallow} {lie .8}
+> show *
+thorne: Miss Fray will give you a receipt.
+@talk inez
+> open
+inez: One coat, five confessions. I've arrested one of them already. He voted twice.
+> again
+inez: I handed in a glove here in March. She's still got it. She's *mended* it.
+> ask view | What do you think?
+inez: Four of them made me feel sorry. One of them made me feel I was being told something.
+> ask end | I want everybody in here, and I want them quiet.
+inez: Bell on the counter. She rings it when a thing's been claimed.
+> fallback charm
+inez: I'll put you on a shelf.
+> fallback provoke
+inez: Mind the doors.
+> fallback flatter
+inez: Finders keepers.
+> fallback silence
+inez: She does it better.
+> fallback lie
+inez: Have you got a ticket for that?
+> show *
+inez: Who'd lose *that*?
+@person fray Ottoline Fray |  | clasp
+{"sex":"f","h":1.64,"skin":"#dab49e","age":0.6,"width":0.9,"cheek":1.08,"nose":1.08,"hair":"topbun","hair_c":"#8e8272","brow_thick":0.3,"iris":"#4e6e6a","curl":0.55,"outfit":{"kind":"dress","color":"#4a5a4a","length":0.3,"legs":"#2a2c28","shoes":"#2a2622","collar_c":"#d4cebc"}}
+(She tilts her head, to give me the light.);;(She takes out a label, and thinks better of it.);;(She looks back. She's better at this than I am.)
+@person dray Lambert Dray | tenor_soft | clasp
+{"sex":"m","h":1.7,"skin":"#d8b09a","age":0.8,"width":0.92,"jaw":0.9,"nose":1.18,"hair":"short","hair_c":"#dcd8ce","brow_thick":0.7,"iris":"#5a6e80","curl":0.55,"knuckle":0.6,"outfit":{"kind":"jacket","color":"#5e5644","legs":"#3c3a34","shirt":"#d2ccba","tie":"#3a4a3a","buttons":3}}
+Yes? You at the back?;;I've been stared at by whole forms.;;Chalk, I expect. It never quite comes off.
+@person nan Nan Pitkin | alto_tired | cross
+{"sex":"f","h":1.66,"skin":"#9a6e58","age":0.3,"width":0.96,"jaw":0.98,"cheek":1.08,"nose":1.0,"lips":1.1,"hair":"bob","hair_c":"#1e1816","brow_thick":0.45,"iris":"#3e2e22","curl":0.5,"hat":"cap_fireman","outfit":{"kind":"jacket","color":"#24324e","legs":"#20242e","shirt":"#c4c0b4","tie":"#20242e","buttons":4}}
+Room for one more on top.;;What? Is it my cap?;;Move along inside.
+@person thorne Basil Thorne | bass_plum | clasp
+{"sex":"m","h":1.83,"skin":"#d6a78f","age":0.52,"width":1.06,"jaw":1.1,"chin":1.05,"nose":1.05,"fat":0.3,"ruddy":1.3,"hair":"slick","hair_c":"#4c4238","brow_thick":0.5,"iris":"#5a625e","curl":0.4,"build":1.08,"outfit":{"kind":"coat","color":"#202a3a","legs":"#1e2430","shirt":"#d8d4c8","tie":"#6a2a2a","length":0.32}}
+Is there a complaint?;;I've a meeting at eleven.;;I'd rather you addressed me, not my chin.
+@scene lost_office
+name The lost property office
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 3.4,2.2,55
+from tram_waiting 3.6,1.9,70
+enter silas: Umbrellas, mostly. And a harp. And one glass eye, looking for its owner.
+env sky=#5a6a74 ambient=#645a48 ambient_energy=0.55 fog=0.018 fog_color=#c8b690 exposure=1.05
+room 0,0 9.4x6.2 h=3.2 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_mid
+open n 2.8 fill=window_factory
+open e 1.8 fill=door id=to_waiting
+ name The waiting room door
+ use Go through to the waiting room | do: goto tram_waiting; time 1 | sound: open
+lamp 0,2.4,0.4 e=4.5 r=8
+lamp -3.4,2.0,-1.4 e=2.4 r=5
+lamp_ceiling 0,3.2,0.4
+counter -0.8,0,-0.4
+bell_counter -0.1,1.02,-0.3 id=bell
+ name The bell
+ look CLAIMED, it says on the base.
+ hearing Ring it, and say what's been found
+coat_grey 0.55,0,0.9 rot=10 id=the_coat
+ name The grey overcoat
+ fixed
+ look On a stand by itself. It hangs as though there's still somebody in a hurry to get out of it. It isn't Mr Dray's.
+ d 0,1.5,0.05,0.16 note t_nametape
+ open Feel along the lining | note t_memo
+label_fan -1.5,1.02,-0.35 rot=10 id=labels
+ name Five luggage labels
+ look Laid out in a row, face down. Someone thought that was only polite.
+ d -0.04,0.005,0,0.07 note t_fare
+ d 0.1,0.005,0,0.07 note t_fifth
+paper_sheet -0.8,1.02,-0.3 rot=-8 s=0.5 id=dray_ticket
+ name Mr Dray's ticket
+ look Number 2207. It's been read by somebody who reads everything.
+ d 0,0,0,0.2 note t_ticket
+speaking_tube -2.75,0.9,-2.95 id=tube
+ name A speaking tube
+ fixed
+ look Brass, with a whistle in it. The whistle's been taken out, and wrapped in a handkerchief.
+ use Put an ear to it | do: note t_tube | when: !note:t_tube
+shelf_parcels -4.4,0,1.2 rot=90 id=shelf_labels
+ name The shelves
+ fixed
+ look Everything's got a label. Everything's got a date. She's dusted the harp.
+ d 0.4,1.2,0.2,0.8 note t_hand
+shelf_parcels -4.4,0,-1.0 rot=90
+shelf_parcels 0.6,0,-2.85
+bentwood_chair -2.3,0,-2.0 rot=200
+boot_built 1.55,0.48,-2.1 rot=30 id=boot
+ name A boot
+ look In with the galoshes. She's put it at the front.
+ d 0,0.06,0,0.2 note t_boot
+crate 1.55,0,-2.1
+umbrella_stand 3.9,0,-1.6
+umbrella_small 3.95,0.1,-1.6 id=old_umbrella
+ name A small green umbrella
+ look It's got a bent rib. I know that rib. I sat on it.
+ open Shake it out | note g_slip
+umbrella_big 3.85,0.1,-1.55 rz=8
+satchel 2.6,0,-2.5 rot=30
+handbag 2.1,0,-2.7 rot=-20
+person fray clasp -1.7,-1.5 yaw=10
+ hand_r Ink on the first two fingers, and a dent in the third where the pen goes.
+ head She watches mouths. No. She watches what happens just after.
+person dray clasp 2.2,0.6 yaw=20
+ hand_l One glove. The other's behind the counter, in tissue paper.
+person inez pockets -2.6,1.9 yaw=60
+ hand_r She's trying on a glove. It's hers.
+@scene tram_waiting
+name The waiting room, Mercer Street
+ambience rain_window
+music parlor
+floor_sound stone
+spawn -2.6,1.2,-70
+enter silas: A bench, a clock, and a good echo. I'd confess to something here myself.
+env sky=#5a6a74 ambient=#5e6058 ambient_energy=0.5 fog=0.022 fog_color=#c6c0a8 exposure=1.05
+room 0,0 8x5 h=3.4 wall=tile_white floor=tile_floor ceil=plaster_cream dado=wood_dark
+open w 1.2 fill=door id=to_office
+ name The lost property door
+ use Go back to lost property | do: goto lost_office; time 1 | sound: open
+open s -0.4 fill=window_factory
+open s 2.4 fill=window_factory
+lamp 0,2.6,0.2 e=4.5 r=7.5
+lamp 3.0,1.8,-1.2 e=1.8 r=4
+lamp_ceiling 0,3.4,0.2
+wall_clock -0.6,2.1,-2.44 s=1.5 clock=true
+grille_brass -0.6,1.45,-2.47 id=grille
+ name A brass grille
+ fixed
+ look It's for ventilation, I suppose. It's just at the height of a seated man's mouth, if he looked up.
+ d 0,0.09,0,0.25 note t_grille
+pew -0.6,0,-2.0
+pew 2.6,0,-2.0
+frame_big 1.2,1.4,-2.46 id=staff_photo
+ name The staff photograph
+ fixed
+ look MERCER STREET DEPOT, all ranks. Everybody's level. It's been taken by somebody tidy.
+ d 0,0.25,0,0.4 note t_photo
+desk 3.2,0,0.6 rot=-90
+clip_paper 3.2,0.758,0.4 rot=-80 id=accident
+ name The accident report
+ look One page. Most men get two.
+ d 0,0,0,0.25 note t_report
+ledger 3.2,0.757,0.95 rot=-100
+bin -3.6,0,-1.9
+umbrella_big -3.4,0,-2.2 rz=-6
+person thorne clasp 1.8,0.9 yaw=-50
+ head He's got a face arranged for condolences. It's been arranged since the 9th.
+ feet note t_button
+ pocket A receipt for a motor-car, paid in cash. August. | do: act pickpocket; method breakin 1; set thorne_picked | caught: thorne: Constable! Oh, you *are* the...
+person nan cross -1.6,0.7 yaw=60
+ hand_r Copper-green fingertips. She counts in her sleep, I expect.
+@recon
+{"scene":"tram_waiting","truth":{"who":"thorne","door":"slow","weapon":"push","after":"rehearse"},"slots":[
+{"id":"who","ask":"Who was on the stairs with him?","options":[["nobody","Nobody"],["nan","Nan Pitkin"],["thorne","Mr Thorne"]]},
+{"id":"door","ask":"How was Gage taking them?","options":[["two","Two at a time"],["slow","One at a time, with a rest"]]},
+{"id":"weapon","ask":"What happened?","options":[["slip","He slipped"],["push","He was pushed, and he grabbed something"]]},
+{"id":"after","ask":"And afterwards?","options":[["ran","They ran"],["tell","They told somebody"],["rehearse","They came in here and practised"]]}],
+"misfits":[
+{"when":{"door":"two"},"beat":0,"show":"photo","text":"The figure goes at the stairs two at a time. In the photograph, a man on a stick is standing on a box. He watches himself do it. He looks impressed."},
+{"when":{"who":"nobody"},"beat":1,"show":"bench","text":"He falls by himself. And then a button comes off by itself, and gets into another man's trousers."},
+{"when":{"who":"nan"},"beat":1,"show":"bench","text":"Nan's arm goes up. Then it takes his elbow, and he tells her not to help. She'd nothing to fear from him till Christmas."},
+{"when":{"weapon":"slip"},"beat":1,"show":"report","text":"He slips. The coat goes down the stairs with all its buttons on, and the report's perfectly true. It would be the first one."},
+{"when":{"after":"ran"},"beat":2,"show":"bench","text":"They run. The bench is empty, and the clock hears nothing at all. So who's Miss Fray quoting?"},
+{"when":{"after":"tell"},"beat":2,"show":"report","text":"They tell somebody. It'd have come out wrong, with bits missing, the way it does. This came out finished."}],
+"paths":{"two":[[-3.2,0,1.2],[-1.4,0,0.2],[-0.4,0,-1.1]],"slow":[[-3.2,0,1.2],[-1.4,0,0.2],[-0.4,0,-1.1]]},
+"figures":{"nobody":"thorne"},"poses":{"nan":"cross","thorne":"clasp"},"sounds":{"rehearse":"put_down","ran":"open","tell":"open"},
+"beats":[{"cam":[1.9,1.7,1.4],"look":[-1.4,1.0,0.0]},{"cam":[1.2,1.6,0.2],"look":[-0.4,1.1,-1.1]},{"cam":[0.9,1.5,0.3],"look":[-0.6,1.5,-2.2]}],
+"marks":{"photo":[[1.2,1.6,-1.2],[1.2,1.65,-2.46]],"bench":[[0.4,1.4,-0.4],[-0.6,0.8,-2.0]],"report":[[2.4,1.5,0.5],[3.2,0.76,0.4]]},
+"fits":{"text":"Nothing argues. The figure sits down under the clock, and moves its lips. It takes a breath in the middle. Then it does it again. Behind the wall, somebody picks up a pen.","do":["set recon_fits"]}}
+@hearing lost_office
+guilty thorne
+words ask | It's a small bell, but they all come. Thorne stands nearest the door. Miss Fray lays out five labels in a row, and one clean one. "Right," says Rook. "What's been found?"
+words wait | Not yet.
+words put | What do you tell them?
+words done | Claimed.
+words cross | Mr Thorne clears his throat, takes a breath in the middle, and looks at %s.\n\n"%s"
+words lie | Lie, in front of Miss Fray
+accuse thorne | Superintendent Thorne
+accuse nan | Nan Pitkin
+accuse fray | Miss Fray
+accuse nobody | "Unclaimed."
+charge thorne | murder presence motive | clean | collapse
+charge * | presence motive | wrong | open
+nocharge open
+x t_x_boot | A boot with a three-inch sole, and a man who "always hurried" | thorne | murder | when: note:t_boot; note:t_thorne
+x t_x_photo | The staff photograph, and the accident report | thorne | murder | when: note:t_photo; note:t_report
+x t_x_button | A grey horn button, and the coat it's from | thorne | presence | when: note:t_button; note:t_nametape
+x t_x_twice | The same sentence, three times | thorne | presence | when: note:t_fifth; note:t_again
+x t_x_fray | Miss Fray, who'd like to say something | thorne | presence murder | when: fray_witness
+x t_x_memo | "Ask B.T. where the money is" | thorne | motive | when: note:t_memo
+x t_x_nan | Number 14 doesn't stop. She considers it | thorne | motive | when: nan_brakes
+x t_x_car | A motor-car, paid for in cash | thorne | motive | when: thorne_picked | tainted: act:pickpocket
+q And how did you come by a receipt from *my pocket*? | "Out of your pocket." Even Miss Fray winces. Rook hands it back to him between two fingers. | "It was handed in." Miss Fray writes something on a label, turns it over, and says nothing, which is the only thing she could do. | "I'd have given you a ticket for it," says the label that Miss Fray holds up. She's written it very small.
+caught fray_choice
+x t_x_fare | One and nine, on Sundays | nan | motive presence | when: note:t_fare
+x t_x_labels | Five confessions in Miss Fray's handwriting | fray | motive presence | when: note:t_hand
+@outcomes
+clean | TRAMWAYS CHIEF CHARGED WITH INSPECTOR'S MURDER | Mr Basil Thorne was charged yesterday with the murder of Inspector Noel Gage. The number 14 has been withdrawn, and will be stopped. The principal witness, Miss Ottoline Fray, gave her evidence in writing. The court waited. | In the lost property office he returned something to its owner. | after: add k_standing 1; set k_fray_friend
+collapse | TRAMWAYS CHIEF "UNDERSTANDING" | Mr Basil Thorne, released yesterday, bears no ill will. The lost property office at Mercer Street is to close, for economy. | In the lost property office he had the right coat, and couldn't prove whose. | after: add k_standing -1; set k_thorne_free
+wrong | TRAMWAYS EMPLOYEE HELD | An employee of Vesper Tramways has been charged in the matter of Inspector Gage. "He missed his footing," said Mr B. Thorne. "He always took them two at a time." | In the lost property office he picked up the wrong thing, and left with it. | after: set k_wrong_jailed; set k_thorne_free
+open | COAT UNCLAIMED | A grey overcoat remains at the Mercer Street lost property office. The clerk has asked that anybody with information should write. | In the lost property office he took his hat. | after: set k_thorne_free

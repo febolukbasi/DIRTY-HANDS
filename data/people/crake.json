@@ -1,0 +1,35 @@
+{
+ "name": "Tobit Crake",
+ "voice": "bass_plum",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.74,
+  "skin": "#d4aa94",
+  "age": 0.65,
+  "width": 1.04,
+  "jaw": 0.98,
+  "nose": 1.05,
+  "fat": 0.35,
+  "hair": "short",
+  "hair_c": "#9a948a",
+  "brow_thick": 0.35,
+  "iris": "#6a6a60",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#1c1c20",
+   "legs": "#1e1e22",
+   "shirt": "#dcd8cc",
+   "tie": "#2a2a30",
+   "length": 0.42
+  }
+ },
+ "noticed": [
+  "A sad day. A happy day. One hardly knows how to bill for it.",
+  "My condolences. To whomever.",
+  "Mr Crane?"
+ ]
+}

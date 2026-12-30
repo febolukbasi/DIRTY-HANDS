@@ -1,0 +1,35 @@
+{
+ "name": "Gwendolen Penhale",
+ "voice": "alto_smoke",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.56,
+  "skin": "#d0a890",
+  "age": 0.95,
+  "width": 0.98,
+  "jaw": 1.08,
+  "nose": 1.25,
+  "hair": "topbun",
+  "hair_c": "#cdc8be",
+  "brow_thick": 0.5,
+  "iris": "#5a6a7a",
+  "curl": 0.65,
+  "knuckle": 0.8,
+  "outfit": {
+   "kind": "dress",
+   "color": "#2e2438",
+   "length": 0.24,
+   "legs": "#201c26",
+   "shoes": "#1c1a1e",
+   "collar_c": "#8a8296"
+  }
+ },
+ "noticed": [
+  "What are *you* gawping at?",
+  "I had my portrait done once. He charged by the chin.",
+  "Well?"
+ ]
+}

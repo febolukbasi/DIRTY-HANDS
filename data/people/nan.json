@@ -1,0 +1,37 @@
+{
+ "name": "Nan Pitkin",
+ "voice": "alto_tired",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.66,
+  "skin": "#9a6e58",
+  "age": 0.3,
+  "width": 0.96,
+  "jaw": 0.98,
+  "cheek": 1.08,
+  "nose": 1.0,
+  "lips": 1.1,
+  "hair": "bob",
+  "hair_c": "#1e1816",
+  "brow_thick": 0.45,
+  "iris": "#3e2e22",
+  "curl": 0.5,
+  "hat": "cap_fireman",
+  "outfit": {
+   "kind": "jacket",
+   "color": "#24324e",
+   "legs": "#20242e",
+   "shirt": "#c4c0b4",
+   "tie": "#20242e",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "Room for one more on top.",
+  "What? Is it my cap?",
+  "Move along inside."
+ ]
+}
