@@ -17,6 +17,8 @@ func _init(npc_: String, case_: Dictionary, st_: StateData) -> void:
 	case = case_
 	st = st_
 	d = case_.get("talk", {}).get(npc_, {})
+	if not st.vars.has("nerve_" + npc):
+		st.vars["nerve_" + npc] = float(d.get("nerve", 99))
 
 
 func open() -> Array[Dictionary]:

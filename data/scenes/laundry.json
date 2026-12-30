@@ -25,8 +25,8 @@
  {"type": "omni", "at": [-7.4, 2.1, 0.2], "color": "#ffc07f", "energy": 2.6, "range": 6, "shadow": true},
  {"type": "neon", "at": [-6.5, 2.4, -4.1], "color": "#ff2f42", "energy": 4.0, "range": 6, "shadow": false},
  {"type": "window", "at": [-1.0, 7.5, -8.5], "to": [-0.6, 0.5, 0.4], "color": "#86aec6", "energy": 9, "angle": 24, "range": 17, "shadow": true},
- {"type": "omni", "at": [2.6, 2.75, 4.35], "color": "#ffb86e", "energy": 2.4, "range": 6, "shadow": true},
- {"type": "spot", "at": [-9.5, 6.4, 5.4], "to": [-3.5, 0, 7.6], "color": "#9cc0d4", "energy": 11, "angle": 42, "range": 15, "shadow": true},
+ {"type": "omni", "at": [2.6, 2.75, 4.35], "color": "#ffb86e", "energy": 5.5, "range": 9, "shadow": true},
+ {"type": "spot", "at": [-9.5, 6.4, 5.4], "to": [-3.5, 0, 7.6], "color": "#9cc0d4", "energy": 30, "angle": 48, "range": 18, "shadow": true},
  {"type": "omni", "at": [2.4, 4.7, -1.8], "color": "#93b4c6", "energy": 0.9, "range": 4, "shadow": true}
 ],
 "rain": {"at": [-1.5, 6.5, 6.94], "size": [19, 6]},

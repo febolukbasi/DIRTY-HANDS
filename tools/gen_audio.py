@@ -112,6 +112,7 @@ A=dict(
  urgent=lambda:song('urgent',132,16,[(36,'m7'),(36,'m6'),(41,'m7'),(43,'7')],None,'piano',13,True,urgent=True),
  obituary=lambda:song('obituary',50,8,[(41,'M7'),(40,'h'),(38,'m7'),(43,'7')],None,'piano',17,False),
  court=lambda:song('court',72,16,[(43,'m7'),(36,'7'),(41,'M7'),(46,'7')],None,'piano',19,False),
+ tide=lambda:song('tide',76,16,[(38,'m6'),(38,'m7'),(43,'h'),(45,'7')],None,'vibes',23,True),
  shots=shots,sea=sea,clock=clock,rw=lambda:rain('window'),rs=lambda:rain('street'),rr=lambda:rain('roof'),neon=lambda:hum('neon',100),fridge=lambda:hum('cold_hum',50,1),boiler=lambda:hum('boiler',37,2))
 def go(k): A[k](); return k
 if __name__=='__main__':

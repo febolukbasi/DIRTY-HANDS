@@ -14,7 +14,7 @@ var playing: bool = false
 var cam_from: Transform3D
 var cam_to: Transform3D
 var t: float = 0.0
-var pressing: bool = false
+var opened_book: int = -9
 
 
 func _ready() -> void:
@@ -58,6 +58,11 @@ func start(who: String) -> void:
 
 func _process(dt: float) -> void:
 	if npc == "":
+		return
+	if game.notebook.root.visible:
+		opened_book = Engine.get_process_frames()
+		return
+	if Engine.get_process_frames() <= opened_book + 1:
 		return
 	t = minf(1.0, t + dt * 1.5)
 	var k: float = t * t * (3.0 - 2.0 * t)

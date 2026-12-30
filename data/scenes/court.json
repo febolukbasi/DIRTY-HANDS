@@ -2,12 +2,12 @@
 "name": "Courtroom Two", "ambience": ["rain_window", "clock"], "music": "court", "floor_sound": "wood",
 "spawn": {"at": [0.4, 0, 3.6], "yaw": 0},
 "on_enter": ["inez: Whatever you're going to say, say it as if somebody were writing it down."],
-"env": {"sky": "#4a5c66", "ambient": "#4a5860", "ambient_energy": 0.4, "fog": 0.026, "fog_color": "#a7b6bc", "exposure": 1.05},
+"env": {"sky": "#4a5c66", "ambient": "#4a5860", "ambient_energy": 0.6, "fog": 0.026, "fog_color": "#a7b6bc", "exposure": 1.05},
 "rooms": [{"at": [0, 0], "size": [10, 9], "h": 5, "wall": "plaster_cream", "floor": "floor_wood", "ceil": "plaster_cream", "dado": "wood_dark", "open": [{"side": "w", "x": -2.2, "w": 1.3, "h": 1.92, "y": 1.7, "fill": "window_tall"}, {"side": "w", "x": 0.4, "w": 1.3, "h": 1.92, "y": 1.7, "fill": "window_tall"}, {"side": "w", "x": 3.0, "w": 1.3, "h": 1.92, "y": 1.7, "fill": "window_tall"}, {"side": "s", "x": 0, "w": 1.0, "h": 2.1, "y": 0, "fill": "door"}]}],
 "blocks": [{"mat": "wood_dark", "at": [0, 0.15, -3.6], "size": [5.4, 0.3, 1.8]}],
 "lights": [
  {"type": "window", "at": [-9.0, 5.4, -2.2], "to": [-0.5, 0.4, -1.6], "color": "#b9cdd6", "energy": 11, "angle": 18, "range": 16, "shadow": true}, {"type": "window", "at": [-9.0, 5.4, 0.4], "to": [0, 0.2, 1.0], "color": "#b9cdd6", "energy": 11, "angle": 18, "range": 16, "shadow": true},
- {"type": "omni", "at": [1.0, 2.0, -3.1], "color": "#ffc07f", "energy": 1.5, "range": 4, "shadow": true}, {"type": "omni", "at": [0, 3.6, 0.5], "color": "#ffd9a8", "energy": 1.6, "range": 8, "shadow": false}],
+ {"type": "omni", "at": [1.0, 2.0, -3.1], "color": "#ffc07f", "energy": 1.5, "range": 4, "shadow": true}, {"type": "omni", "at": [0, 3.6, 0.5], "color": "#ffd9a8", "energy": 3.2, "range": 9, "shadow": false}],
 "props": [
  {"m": "bench_judge", "at": [0, 0, -2.75]}, {"m": "lamp_table", "at": [1.0, 1.3, -2.9], "lit": true}, {"m": "book_stack", "at": [-0.9, 1.3, -2.8], "rot": 20}, {"m": "witness_box", "at": [2.7, 0, -1.7], "rot": -30}, {"m": "flag", "at": [-3.6, 0, -3.8]}, {"m": "wall_clock", "at": [0, 3.6, -4.45], "clock": true, "id": "c_clock"},
  {"m": "picture_frame", "at": [2.9, 2.4, -4.46], "s": 1.5, "paint": "harbor"},

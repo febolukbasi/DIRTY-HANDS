@@ -8,6 +8,7 @@ var bg: ColorRect
 var glass: ColorRect
 var body: Control
 var back: Callable = Callable()
+var opened: int = 0
 
 
 func _ready() -> void:
@@ -31,7 +32,7 @@ func _ready() -> void:
 
 
 func _process(_dt: float) -> void:
-	if root.visible and back.is_valid() and Input.is_action_just_pressed("cancel"):
+	if root.visible and Engine.get_process_frames() > opened and back.is_valid() and Input.is_action_just_pressed("cancel"):
 		var b: Callable = back
 		back = Callable()
 		b.call_deferred()
@@ -45,6 +46,7 @@ func close() -> void:
 
 func _page(shade: float, title_glass: bool = false) -> void:
 	Look.clear(body)
+	opened = Engine.get_process_frames()
 	root.visible = true
 	bg.color.a = shade
 	glass.visible = title_glass
@@ -138,6 +140,12 @@ func pause() -> void:
 			if State.load_game(_latest()):
 				recap(), "type", Look.PAPER))
 	v.add_child(Look.choice("Options", 42, options.bind(pause), "type", Look.PAPER))
+	v.add_child(Look.choice("Measure this room (12 seconds)", 42, func() -> void:
+		_resume()
+		game.set_mode(Game.Mode.CUT)
+		var r: String = await game.perf.benchmark()
+		game.set_mode(Game.Mode.WALK)
+		game.hud.hint.text = r, "type", Look.PAPER))
 	v.add_child(Look.choice("Leave to the title", 42, title, "type", Look.PAPER))
 	var help: Label = Look.label("\n" + Controls.help(), 21, "type", Color(Look.PAPER, 0.6), 1500)
 	v.add_child(help)

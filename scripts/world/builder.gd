@@ -42,7 +42,7 @@ func build(d: Dictionary, st: StateData) -> Node3D:
 		person.setup(p)
 		root.add_child(person)
 		person.position = v3(p["at"])
-		person.rotation.y = deg_to_rad(p.get("yaw", 0.0))
+		person.rotation = Vector3(deg_to_rad(p.get("rx", 0.0)), deg_to_rad(p.get("yaw", 0.0)), 0.0)
 		person.refresh(st)
 		people[p["who"]] = person
 	for pr: Dictionary in d.get("probes", _auto_probes(d)):

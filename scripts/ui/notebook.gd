@@ -10,6 +10,7 @@ var picked: Array[String] = []
 var showing: bool = false
 var head: Label
 var scroll: ScrollContainer
+var opened: int = 0
 
 
 func _ready() -> void:
@@ -61,6 +62,7 @@ func open(show_mode: bool = false) -> void:
 	if not showing:
 		game.set_mode(Game.Mode.PAGE)
 	root.visible = true
+	opened = Engine.get_process_frames()
 	Sound.play("page")
 	_fill()
 	Look.grab_first.call_deferred(left)
@@ -74,7 +76,7 @@ func close() -> void:
 
 
 func _process(_dt: float) -> void:
-	if root.visible and (Input.is_action_just_pressed("cancel") or Input.is_action_just_pressed("notebook")):
+	if root.visible and Engine.get_process_frames() > opened and (Input.is_action_just_pressed("cancel") or Input.is_action_just_pressed("notebook")):
 		get_viewport().set_input_as_handled()
 		close.call_deferred()
 

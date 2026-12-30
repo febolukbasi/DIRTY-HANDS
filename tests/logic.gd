@@ -18,6 +18,9 @@ func _ready() -> void:
 		clues(id)
 		play(id)
 	saves()
+	ok(Perf.next_scale(0.67, 0.67, 22.0, 16.6) < 0.67, "slow frames lower the 3D size")
+	ok(Perf.next_scale(0.5, 0.67, 8.0, 16.6) > 0.5, "fast frames raise it")
+	ok(Perf.next_scale(0.5, 0.67, 40.0, 16.6) >= 0.5, "never below half")
 	print("LOGIC ", "FAILED %d" % fails if fails > 0 else "PASSED")
 	get_tree().quit(1 if fails > 0 else 0)
 
@@ -49,6 +52,11 @@ func sanity(id: String) -> void:
 		for p: Dictionary in d.get("people", []):
 			ok(DB.people.has(p["who"]), "%s: person %s" % [s, p["who"]])
 			ok(ResourceLoader.exists("res://assets/models/people/%s_%s.glb" % [p["who"], p["pose"]]), "%s: pose %s" % [p["who"], p["pose"]])
+	# Someone whose words can end the story must never be able to stop talking.
+	for w: String in c.get("talk", {}):
+		var v: Dictionary = c["talk"][w]
+		if "\"outcome " in JSON.stringify(v) and not v.get("no_lawyer", false):
+			ok(false, "%s: %s can end the case but may ask for a lawyer" % [id, w])
 	for k: Dictionary in c.get("conclusions", []):
 		for n: String in k["from"]:
 			ok(c["notes"].has(n), "%s: conclusion %s uses unknown note %s" % [id, k["id"], n])

@@ -13,6 +13,7 @@ var hands: Hands
 var talk_ui: TalkUI
 var notebook: Notebook
 var pages: Pages
+var perf: Perf
 var clock_acc: float = 0.0
 var time: float = 0.0
 var focus_left: float = 1.0
@@ -46,6 +47,9 @@ func _ready() -> void:
 	pages = Pages.new()
 	pages.game = self
 	add_child(pages)
+	perf = Perf.new()
+	perf.game = self
+	add_child(perf)
 	Settings.changed.connect(func() -> void:
 		player.fov_goal = Settings.g("fov")
 		if builder != null:
@@ -135,6 +139,7 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	Sound.music(d.get("music", ""))
 	busy = false
 	set_mode(Mode.WALK)
+	await _warm()
 	hud.hint.text = Controls.help() if st().case_id == "opening" and scene == case()["start_scene"] and st().notes.is_empty() else ""
 	await hud.fade_to(0.0, 1.2)
 	if d.has("on_enter") and not st().flags.has("entered_" + scene):
@@ -146,6 +151,19 @@ func enter(scene: String, keep_place: bool = false) -> void:
 		var p: Person = builder.people[who]
 		if p.visible and p.data.get("auto_talk_start", false) and not st().flags.has("met_" + who):
 			talk_ui.start(who)
+
+
+## Looks once in every direction behind the black, so nothing has to be prepared while the player watches.
+func _warm() -> void:
+	if DisplayServer.get_name() == "headless":
+		return
+	var y: float = player.yaw
+	for i: int in 8:
+		player.yaw = y + TAU * i / 8.0
+		player._aim()
+		await get_tree().process_frame
+	player.yaw = y
+	player._aim()
 
 
 func _on_cue(c: String) -> void:
@@ -281,7 +299,7 @@ func aimed() -> Dictionary:
 func _walk(real: float) -> void:
 	var a: Dictionary = aimed()
 	hud.touchable = not a.is_empty()
-	if Input.is_action_just_pressed("cancel"):
+	if Input.is_action_just_pressed("pause"):
 		pages.pause()
 	elif Input.is_action_just_pressed("notebook"):
 		notebook.open()

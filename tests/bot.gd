@@ -37,6 +37,10 @@ func run(case_id: String, n: int, notes: Dictionary) -> String:
 			step(i)
 		else:
 			hear()
+	for i: int in 200:
+		if st.outcome != "" or not st.flags.has("edmund_out"):
+			break
+		talk("edmund")
 	# Whatever is left undone, the clock or the courtroom ends it.
 	if st.outcome == "" and c.has("deadline"):
 		st.clock = Rules.parse_time(c["deadline"]["time"])

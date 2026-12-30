@@ -154,7 +154,7 @@ func _shards() -> void:
 	var p: CPUParticles3D = CPUParticles3D.new()
 	var b: BoxMesh = BoxMesh.new()
 	b.size = Vector3(0.022, 0.016, 0.003)
-	b.material = Mats.surface("glass", false, false)
+	b.material = Mats.surface("glass_clear", false, false)
 	p.mesh = b
 	p.amount = 90
 	p.one_shot = true

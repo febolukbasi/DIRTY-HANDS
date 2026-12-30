@@ -1,0 +1,293 @@
+extends Node
+## Plays the real game through its real screens, without a picture:
+## godot --headless --fixed-fps 60 --path . res://tests/drive.tscn -- part=opening|laundry|morgue|court
+
+var g: Game
+var fails: int = 0
+var part: String = "opening"
+
+
+func ok(c: bool, what: String) -> void:
+	print("ok    " if c else "FAIL  ", what)
+	if not c:
+		fails += 1
+
+
+func frames(n: int) -> void:
+	for i: int in n:
+		await get_tree().process_frame
+
+
+func until(f: Callable, what: String, limit: int = 3000) -> void:
+	for i: int in limit:
+		if f.call():
+			return
+		await get_tree().process_frame
+	ok(false, "waited too long for: " + what)
+
+
+func press(a: String) -> void:
+	Input.action_press(a)
+	await frames(2)
+	Input.action_release(a)
+	await frames(2)
+
+
+func buttons(n: Node) -> Array[Button]:
+	var out: Array[Button] = []
+	for b: Node in n.find_children("*", "Button", true, false):
+		if (b as Button).is_visible_in_tree():
+			out.append(b as Button)
+	return out
+
+
+func click(n: Node, text: String) -> bool:
+	for b: Button in buttons(n):
+		if text in b.text:
+			b.pressed.emit()
+			await frames(3)
+			return true
+	ok(false, "no button '%s' among %s" % [text, buttons(n).map(func(b: Button) -> String: return b.text)])
+	return false
+
+
+func _ready() -> void:
+	for s: String in OS.get_cmdline_user_args():
+		if s.begins_with("part="):
+			part = s.substr(5)
+	g = (load("res://scenes/main.tscn") as PackedScene).instantiate() as Game
+	add_child(g)
+	await frames(3)
+	await call(part)
+	print("DRIVE ", part, " ", "FAILED %d" % fails if fails > 0 else "PASSED")
+	get_tree().quit(1 if fails > 0 else 0)
+
+
+func walking() -> bool:
+	return g.mode == Game.Mode.WALK and not g.busy and g.hud.fade.color.a < 0.05
+
+
+## Says everything there is to say to someone, one topic at a time.
+func chat(who: String) -> void:
+	g.talk_ui.start(who)
+	await frames(3)
+	var said: int = 0
+	for i: int in 4000:
+		if g.talk_ui.npc == "":
+			break
+		if g.talk_ui.playing:
+			await press("touch")
+			continue
+		var b: Array[Button] = buttons(g.talk_ui.list)
+		if said >= 24 or b.size() <= 1:
+			await press("cancel")
+			break
+		said += 1
+		b[randi() % (b.size() - 1)].pressed.emit()
+		await frames(2)
+		if g.notebook.root.visible:
+			buttons(g.notebook.left)[0].pressed.emit()
+			await frames(2)
+	await frames(3)
+	ok(g.talk_ui.npc == "", "talked to %s (%d exchanges)" % [who, said])
+
+
+## Picks up every object in the room and tries everything its card offers except the ones named.
+func rummage(skip: Array) -> void:
+	var n: int = 0
+	for id: String in g.builder.props:
+		var p: Prop = g.builder.props[id]
+		if not p.usable() or skip.has(id):
+			continue
+		g.hands.pick(p)
+		await frames(25)
+		ok(g.mode == Game.Mode.HOLD, "holding " + id) if g.mode != Game.Mode.HOLD else null
+		for d: Dictionary in p.info.get("details", []):
+			g.jot_prop(p, p.model.global_transform * Builder.v3(d["at"]))
+			await frames(1)
+		for b: Button in buttons(g.hands.list):
+			if is_instance_valid(b) and (b.text.begins_with("Smell") or b.text.begins_with("Open") or b.text.begins_with("Look") or b.text.begins_with("Lift the") or b.text.begins_with("Read")):
+				b.pressed.emit()
+				await frames(2)
+		if g.hands.held != null:
+			g.hands.drop()
+		await frames(25)
+		ok(p.data.has("take") or p.transform.is_equal_approx(p.home), "%s went back where it was" % id) if not p.transform.is_equal_approx(p.home) else null
+		n += 1
+	ok(n > 0, "handled %d objects" % n)
+
+
+func link(a: String, b: String) -> void:
+	g.notebook.open()
+	await frames(2)
+	for k: String in [a, b]:
+		g.notebook._tick(k)
+		await frames(1)
+	var r: Array[Button] = buttons(g.notebook.right)
+	ok(r.size() > 0, "%s and %s suggest something" % [a, b])
+	if r.size() > 0:
+		r[0].pressed.emit()
+	await frames(2)
+	g.notebook.close()
+	await frames(2)
+
+
+func opening() -> void:
+	await click(g.pages.body, "Begin")
+	await until(walking, "the parlor")
+	ok(State.data.scene_id == "parlor", "the game starts in the parlor")
+	await rummage([])
+	await chat("vera")
+	await press("notebook")
+	ok(g.notebook.root.visible, "the notebook opens")
+	await press("cancel")
+	await frames(3)
+	ok(g.mode == Game.Mode.WALK, "and closes")
+	await press("pause")
+	ok(g.pages.root.visible, "pause opens")
+	await click(g.pages.body, "Options")
+	for o: Array in Pages.OPTIONS:
+		if o[0] in ["fullscreen", "vsync"]:
+			continue
+		await click(g.pages.body, str(o[1]) + ":")
+	await click(g.pages.body, "Done")
+	await click(g.pages.body, "Save")
+	await until(walking, "play after saving")
+	var before: int = State.data.notes.size()
+	ok(State.load_game("manual"), "the save loads")
+	g.resume()
+	await until(walking, "play after loading")
+	ok(State.data.notes.size() == before, "notes survive a save")
+	State.apply(["set knows_pier"])
+	g.pages.travel()
+	await click(g.pages.body, "Pier Nine")
+	await until(walking, "the boathouse")
+	g.hands.pick(g.builder.props["crowbar"])
+	await click(g.hands.list, "Pocket")
+	g.hands.pick(g.builder.props["padlock"])
+	for i: int in 4:
+		await click(g.hands.list, "Lever")
+	await frames(5)
+	ok(State.data.flags.has("hatch_open"), "the padlock gives")
+	g.hands.pick(g.builder.props["hatch"])
+	await click(g.hands.list, "Lift")
+	await until(func() -> bool: return State.data.flags.has("edmund_out"), "the hatch")
+	if g.talk_ui.npc == "":
+		await frames(5)
+		g.talk_ui.start("edmund")
+	for i: int in 600:
+		if State.data.outcome != "":
+			break
+		if g.talk_ui.playing:
+			await press("touch")
+		elif g.talk_ui.npc != "":
+			var b: Array = buttons(g.talk_ui.list).filter(func(x: Button) -> bool: return not x.text.begins_with("Show") and not x.text.begins_with("That's all"))
+			if b.is_empty():
+				await press("cancel")
+			else:
+				b.pick_random().pressed.emit()
+			await frames(2)
+		else:
+			await frames(3)
+			if State.data.outcome == "":
+				g.talk_ui.start("edmund")
+	ok(State.data.outcome == "saved", "the best ending of the opening plays")
+	await until(func() -> bool: return buttons(g.pages.body).size() > 0 and g.pages.root.visible, "the newspaper")
+	await click(g.pages.body, "Turn the page")
+	await click(g.pages.body, "Go on")
+	await until(walking, "the next case")
+	ok(State.data.case_id == "house_arrest", "the first full case follows")
+
+
+func to_case(scene: String, setup: Array) -> void:
+	State.new_game()
+	State.data.begin_case("house_arrest", DB.cases["house_arrest"])
+	g._connect()
+	State.apply(setup)
+	g.pages.close()
+	g.enter(scene)
+	await until(walking, scene)
+
+
+func laundry() -> void:
+	await to_case("laundry", [])
+	await rummage(["street_door", "car"])
+	for who: String in ["nell", "teddy", "gus", "iris", "pell"]:
+		await chat(who)
+	State.apply(["item screwdriver", "item crowbar"])
+	var car: Prop = g.builder.props["car"]
+	g.hands.pick(car)
+	await frames(5)
+	g.hands.apart.aimed_part = "door_fr"
+	await click(g.hands.list, "Undo its screws")
+	ok(State.data.items.has("ledger"), "the car gives something up")
+	for k: String in car.info["parts"]:
+		for n: int in 4:
+			if not g.hands.apart.is_off(k):
+				g.hands.apart.aimed_part = k
+				g.hands.last_point = g.hands.apart.node(k).global_position
+				await click(g.hands.list, "Hit it")
+	ok((car.info["parts"] as Dictionary).keys().all(func(k: String) -> bool: return State.data.flags.has("off_car_" + k)), "every panel and pane comes off")
+	g.hands.drop()
+	await frames(30)
+	var th: Array = [["who", "stranger"], ["door", "pipe"], ["hand", "right"], ["weapon", "fist"], ["when", "ten"], ["after", "ran"]]
+	for x: Array in th:
+		g.pages.theory[x[0]] = x[1]
+	g.pages.reconstruct()
+	await frames(2)
+	await click(g.pages.body, "Show me")
+	await until(walking, "a staged theory", 9000)
+	ok(not State.data.flags.has("recon_fits"), "a bad theory doesn't fit")
+	ok(g.builder.people["nell"].visible, "everyone is back afterwards")
+	State.apply(["set body_moved"])
+	g.after_change()
+	g.pages.travel()
+	await click(g.pages.body, "The morgue")
+	await until(walking, "the morgue")
+
+
+func morgue() -> void:
+	await to_case("morgue", ["clear at_laundry", "set body_moved"])
+	await rummage(["way_out", "saw"])
+	await chat("bunny")
+	State.apply(["clear strap_open", "clear strap_gone", "clear hold", "set bunny_away"])
+	g.after_change()
+	g.hands.pick(g.builder.props["saw"])
+	await click(g.hands.list, "Pocket")
+	g.hands.pick(g.builder.props["strap_on"])
+	await click(g.hands.list, "The saw")
+	ok(g.mode == Game.Mode.WORK, "sawing begins")
+	for i: int in 60:
+		if g.hands.work == null:
+			break
+		(g.hands.work as SawWork).side = 1.0 if i % 2 == 0 else -1.0
+		await frames(22)
+	ok(State.data.flags.has("sawed"), "sawing ends")
+	await frames(30)
+	ok(not (g.builder.people["gideon"].find_child("mesh_foot_l", true, false) as Node3D).visible, "the foot is gone")
+	ok(g.builder.props["foot"].visible, "and is somewhere else")
+	await rummage(["way_out"])
+
+
+func court() -> void:
+	await to_case("court", ["note h_treats", "note h_dog", "note h_blood", "note h_log", "note h_wound", "note h_void", "note h_draft", "set sawed"])
+	await rummage(["docket"])
+	await chat("poole")
+	g.hands.pick(g.builder.props["docket"])
+	await click(g.hands.list, "Begin")
+	await click(g.pages.body, "Iris")
+	for i: int in g.pages.court.available().size():
+		buttons(g.pages.body)[i].pressed.emit()
+		await frames(2)
+	await click(g.pages.body, "That's the case")
+	for i: int in 12:
+		if State.data.outcome != "":
+			break
+		buttons(g.pages.body)[0].pressed.emit()
+		await frames(3)
+	ok(State.data.outcome == "clean", "an honest hearing holds")
+	await until(func() -> bool: return g.pages.root.visible and buttons(g.pages.body).size() > 0, "the newspaper")
+	await click(g.pages.body, "Turn the page")
+	await click(g.pages.body, "Go on")
+	await frames(10)
+	ok(g.pages.root.visible, "the credits")
