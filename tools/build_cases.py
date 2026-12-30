@@ -161,7 +161,7 @@ def compile(path):
         k,_,a=h.partition(' ')
         if k=='case':
             for l in ls:
-                x,_,v=l.partition(': '); c[x]=effs(v) if x=='begin' else [y.strip().split(',') for y in v.split(';')] if x=='contradictions' else num(v) if x=='hub' else v
+                x,_,v=l.partition(': '); c[x]=effs(v) if x=='begin' else [y.strip().split(',') for y in v.split(';')] if x=='contradictions' else num(v) if x=='hub' else {'slow':num(v),'fast':num(v)} if x=='rate' else v
             c['start_scene']=c.pop('start')
         elif k=='notes': c['notes'].update({l.split(': ',1)[0]:l.split(': ',1)[1] for l in ls})
         elif k=='concl':

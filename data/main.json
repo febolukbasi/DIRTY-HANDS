@@ -71,6 +71,11 @@
    "id": "ninth_time",
    "label": "The Alhambra. Drowned, in front of an audience",
    "blurb": "A magician. He'd done it eight times. Rook has underlined \"eight\"."
+  },
+  {
+   "id": "dead_by_eight",
+   "label": "Larch Close. The victim rang it in himself",
+   "blurb": "He's still there. He says to come before eight."
   }
  ],
  "radio": [

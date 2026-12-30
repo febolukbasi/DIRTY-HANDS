@@ -1,0 +1,34 @@
+{
+ "name": "Coral Tull",
+ "voice": "alto_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.6,
+  "skin": "#d9ac94",
+  "age": 0.4,
+  "width": 0.95,
+  "cheek": 1.1,
+  "lips": 1.05,
+  "hair": "bob",
+  "hair_c": "#7a4a2a",
+  "brow_thick": 0.25,
+  "iris": "#50633f",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "dress",
+   "color": "#6a7a58",
+   "apron": "#c9bfa6",
+   "length": 0.42,
+   "legs": "#c9a48c",
+   "shoes": "#3d322a"
+  }
+ },
+ "noticed": [
+  "Is it burning?",
+  "Have I got it on inside out?",
+  "Oh, don't."
+ ]
+}

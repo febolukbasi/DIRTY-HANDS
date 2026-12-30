@@ -1,0 +1,467 @@
+{
+ "tull": {
+  "nerve": 99,
+  "open": [
+   "tull: You'll be the consultant. Sit. I've been murdered, and I'd like it done properly.",
+   "silas: You seem very well on it.",
+   {
+    "t": "tull: It takes about four hours. I've asked.",
+    "tell": "swallow"
+   }
+  ],
+  "again": [
+   "tull: Is that the time? It's holding up rather well."
+  ],
+  "topics": [
+   {
+    "id": "who",
+    "ask": "Who did it, Mr Tull?",
+    "lines": [
+     {
+      "t": "tull: It was the chemist. He looked me in the eye and he passed me the cup.",
+      "jot": "t_twice",
+      "lie": 0.5
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "tull: It was the chemist. He looked me in the eye and he passed me the cup.",
+        "tell": "hand_still"
+       }
+      ]
+     },
+     "charm": {
+      "lines": [
+       {
+        "t": "tull: I'm not a vindictive man. I only want him hanged.",
+        "tell": "eyes_away"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "what",
+    "ask": "What did he give you?",
+    "lines": [
+     {
+      "t": "tull: How should I know? I'm the victim.",
+      "tell": "breath_hold",
+      "lie": 0.6
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "You know how long it takes, but not what it is.",
+      "lines": [
+       {
+        "t": "tull: One hears things. Four hours is... one hears four hours.",
+        "tell": "swallow"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "tea",
+    "ask": "Tell me about the tea.",
+    "lines": [
+     {
+      "t": "tull: Four o'clock. Two cups and the good pot. Coral poured, he carried. No sugar. I've not had sugar for four years, it's the one thing I've achieved.",
+      "do": [
+       "set tull_nosugar"
+      ],
+      "if": "!tull_nosugar"
+     },
+     {
+      "t": "tull: I've told you about the tea. I'd rather not think about the tea.",
+      "if": "tull_nosugar"
+     }
+    ]
+   },
+   {
+    "id": "wife",
+    "ask": "And your wife?",
+    "lines": [
+     {
+      "t": "tull: She'll be well looked after. I'd increased the... she'll be well looked after.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ]
+   },
+   {
+    "id": "save",
+    "ask": "There's still time. Tell me what it was, and they can treat it.",
+    "when": [
+     "believe:himself",
+     "!tull_told"
+    ],
+    "lines": [
+     {
+      "t": "tull: If I tell you what it was, I'll have to tell you how I know.",
+      "tell": "breath_hold"
+     }
+    ],
+    "press": {
+     "silence": {
+      "when": "believe:own_cup",
+      "lines": [
+       "tull: ...",
+       {
+        "t": "tull: She takes three sugars. She always leaves the last inch. I was reading the paper. I just put my hand out.",
+        "tell": "swallow"
+       },
+       {
+        "t": "tull: Thallium. It's thallium. It's very stupid, isn't it? I'd like to go to the hospital now, please.",
+        "do": [
+         "set tull_told",
+         "method patient 2",
+         "outcome saved"
+        ]
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "You did the sum beautifully. You only got the cup wrong.",
+      "when": [
+       "believe:own_cup",
+       "note:t_dose"
+      ],
+      "lines": [
+       {
+        "t": "tull: ... It was a good sum.",
+        "tell": "lean_forward"
+       },
+       {
+        "t": "tull: Thallium. Nine stone two. Nobody's ever checked my working before.",
+        "do": [
+         "set tull_told",
+         "method charm 1",
+         "outcome saved"
+        ]
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "Then sit there and die of it. Hugh Penrose will bring lilies.",
+      "lines": [
+       {
+        "t": "tull: He'll hang! I've got it in type!",
+        "tell": "lean_forward",
+        "do": [
+         "set tull_angry"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "tull: I haven't the time to be liked."
+   ],
+   "provoke": [
+    "tull: You can't frighten me. It's been done."
+   ],
+   "flatter": [
+    "tull: I've always been thorough."
+   ],
+   "silence": [
+    {
+     "t": "tull: I can hear that clock, you know.",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "tull: Is that so. I wish I'd longer to look into it."
+   ]
+  },
+  "show": {
+   "t_dose": {
+    "lines": [
+     {
+      "t": "tull: That's private. That's... a man may do sums.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "t_diary": {
+    "lines": [
+     {
+      "t": "tull: That's private. That's... a man may do sums.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "t_typed": {
+    "lines": [
+     {
+      "t": "tull: I type in the mornings. It might have said anything, at a quarter past eleven.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "tull: Put it with my statement."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "coral": {
+  "nerve": 12,
+  "open": [
+   "coral: I'm ironing. He'll want a shirt, for the hospital. He won't let them take him."
+  ],
+  "again": [
+   "coral: I've done this one twice."
+  ],
+  "topics": [
+   {
+    "id": "tea",
+    "ask": "You poured.",
+    "lines": [
+     {
+      "t": "coral: Two cups. I have three sugars. He says I'm digging for gold.",
+      "jot": "t_coral_sugar"
+     },
+     "coral: The phone went and it was nobody, and when I came back he'd finished his and I'd gone off mine."
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "coral: He'd gone white. He was looking at the cup. He said, \"Did you drink any of that?\" I thought that was nice.",
+        "tell": "swallow",
+        "do": [
+         "set coral_ask"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "hugh",
+    "ask": "Mr Penrose is more than your chemist.",
+    "lines": [
+     {
+      "t": "coral: ... Since the spring.",
+      "tell": "eyes_away",
+      "jot": "t_love"
+     },
+     "coral: Ambrose found out in August. He was very decent. He bought me a coat, and he put up my insurance."
+    ]
+   },
+   {
+    "id": "house",
+    "ask": "What does he do about the house?",
+    "lines": [
+     {
+      "t": "coral: Ambrose? He's never washed a cup. There's his gloves on the line, though, look. I thought, that's a start.",
+      "jot": "t_gloves"
+     }
+    ]
+   },
+   {
+    "id": "leave",
+    "ask": "Were you going to leave him?",
+    "lines": [
+     {
+      "t": "coral: Tomorrow. I'd told Hugh. I hadn't told Ambrose.",
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "coral: Don't be kind. I'll scorch it."
+   ],
+   "provoke": [
+    "coral: Say it, then. Everyone else on the Close has."
+   ],
+   "flatter": [
+    "coral: Hugh says that."
+   ],
+   "silence": [
+    "coral: ... It's a good iron, this. He bought me it for my birthday."
+   ],
+   "lie": [
+    "coral: Did he? He never said."
+   ]
+  },
+  "show": {
+   "t_diary": {
+    "lines": [
+     {
+      "t": "coral: \"Re C.\" That's... I'm C.",
+      "tell": "breath_hold",
+      "do": [
+       "set coral_knows"
+      ]
+     },
+     "coral: He asked me if I'd drunk it. Oh. Oh, I thought that was *nice*."
+    ]
+   },
+   "*": {
+    "lines": [
+     "coral: I don't know. I just live here."
+    ]
+   }
+  }
+ },
+ "hugh": {
+  "nerve": 9,
+  "open": [
+   "hugh: Hugh Penrose. Before you ask: yes, yes, and no.",
+   "silas: I hadn't asked.",
+   "hugh: Yes I'm the chemist, yes about Coral, and no I didn't."
+  ],
+  "again": [
+   "hugh: He's in there dying and he keeps *smiling* at me."
+  ],
+  "topics": [
+   {
+    "id": "four",
+    "ask": "You came at four o'clock.",
+    "lines": [
+     {
+      "t": "hugh: To have it out like men. He offered me a seat and I didn't take it, he offered me tea and I didn't take that. I never went near the tray.",
+      "jot": "t_hugh_tea"
+     }
+    ]
+   },
+   {
+    "id": "paste",
+    "ask": "Do you sell anything that takes four hours?",
+    "lines": [
+     {
+      "t": "hugh: Rat paste. Thallium. Every tin's signed for, and there's no Tull in the book.",
+      "jot": "t_hugh_shop"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "hugh: I was one short at the stock-take. I should have reported it. I thought it was the boy.",
+        "tell": "swallow",
+        "jot": "t_hugh_sale"
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "Then how many tins have you got?",
+      "lines": [
+       {
+        "t": "hugh: One fewer than I should! All right? And he's in the shop every Thursday, for his corn plasters!",
+        "jot": "t_hugh_sale"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "cure",
+    "ask": "If it were thallium, could you stop it?",
+    "lines": [
+     {
+      "t": "hugh: There's a blue pigment. Prussian. It binds it. But you'd need to know tonight, and he says he hasn't the least idea.",
+      "jot": "t_blue"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "hugh: I'm sorry, I'm not at my best. I'm being accused by a corpse."
+   ],
+   "provoke": [
+    "hugh: I've said no. It's the third one."
+   ],
+   "flatter": [
+    "hugh: I count pills, Mr Crane."
+   ],
+   "silence": [
+    "hugh: I do love her. I don't know if that helps or not."
+   ],
+   "lie": [
+    "hugh: That's not chemically possible."
+   ]
+  },
+  "show": {
+   "t_tin": {
+    "lines": [
+     {
+      "t": "hugh: That's my tin. That's my price on the bottom.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "hugh: I'd want that in a jar with a label."
+    ]
+   }
+  },
+  "lawyer": "I'm a pharmacist, not an idiot. I'd like a solicitor."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: I've taken a lot of statements. I've never had one offer me a biscuit."
+  ],
+  "again": [
+   "inez: Doctor's in the hall. He says it could be any of nine things and he's got room in the bag for two."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you make of him?",
+    "lines": [
+     {
+      "t": "inez: He's not frightened. I'd be frightened.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "If I've got it, where do I say it?",
+    "lines": [
+     "inez: By the clock on the dresser, in front of all of them. He'll like that. He's been watching it all night."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Not in front of the dying."
+   ],
+   "provoke": [
+    "inez: Watch the clock, not me."
+   ],
+   "flatter": [
+    "inez: Mm."
+   ],
+   "silence": [
+    "inez: ..."
+   ],
+   "lie": [
+    "inez: Try that on the kettle."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: And that goes with what?"
+    ]
+   }
+  }
+ }
+}

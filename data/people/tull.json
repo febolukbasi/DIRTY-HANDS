@@ -1,0 +1,36 @@
+{
+ "name": "Ambrose Tull",
+ "voice": "tenor_dry",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#d6bda6",
+  "age": 0.6,
+  "width": 0.92,
+  "jaw": 0.85,
+  "chin": 0.8,
+  "nose": 1.05,
+  "hair": "short",
+  "hair_c": "#6b6258",
+  "brow_thick": 0.3,
+  "iris": "#6a6a5a",
+  "curl": 0.5,
+  "build": 0.92,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#4d4a3a",
+   "legs": "#33322d",
+   "shirt": "#b8b09a",
+   "tie": "#3a4a3a",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Yes, I am a bit pale.",
+  "Quarter to, is it?",
+  "Do write that down."
+ ]
+}

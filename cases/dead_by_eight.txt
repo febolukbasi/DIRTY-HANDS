@@ -1,0 +1,322 @@
+# SPOILERS. He mixed it for his wife, picked up the wrong cup, and is using what is left of the evening to hang her lover.
+@case
+title: Dead by Eight
+subtitle: 14 Larch Close
+clock: 18:50
+start: larch_kitchen
+rate: 16
+card: A Mr Ambrose Tull has rung to report a murder. He gave his own name twice. The second time was for the victim.
+@notes
+t_cups: Two teacups on the draining board. There's lipstick on the one he says he drank from.
+t_sugar: He's taken no sugar for four years, doctor's orders. The grit in the bottom of his cup is sugar, and something that isn't.
+t_coral_sugar: Coral takes three sugars. "He says I'm digging for gold."
+t_typed: His statement, typed, signed. The date's right. The time at the top is 11.15 this morning. Tea was at four.
+t_twice: "It was the chemist. He looked me in the eye and he passed me the cup." Word for word, both times.
+t_book: "Domestic Poisons", from the library, in his name, three weeks out. It opens by itself at thallium.
+t_dose: In the margin, in pencil: a sum. Body weight over time. It isn't his weight. It's about nine stone.
+t_tin: Rat-paste tin in the shed. Fresh scrapes, level, like a man measuring.
+t_gloves: One pair of rubber gloves on the line. His. He washes nothing else, Coral says.
+t_diary: His diary. Today has a small neat cross. Tomorrow: "ring undertaker re C."
+t_love: Coral and Hugh Penrose, the chemist. Since the spring. Everyone knew but the budgie.
+t_hugh_tea: Hugh called at four, to have it out. He stood the whole time. He never went near the tray.
+t_hugh_shop: Penrose sells rat paste. The book's signed for each tin. No Tull in it this year.
+t_hugh_sale: A tin of rat paste gone from Penrose's shelf at the last stock-take.
+t_blue: The antidote's a blue pigment, says the book. Any hospital has it. If they know what to ask for.
+@concl
+own_cup | whose_cup | *! | t_cups t_sugar t_coral_sugar t_dose | He drank his wife's tea. Whatever was in it was for her.
+his_cup | whose_cup | | t_cups t_hugh_tea t_love | It was meant for him. It found him.
+himself | who_mixed | *! | t_book t_dose t_tin t_gloves t_diary | Tull measured it out himself.
+chemist | who_mixed | | t_love t_hugh_sale t_twice t_hugh_tea | The chemist did it. He had the tin, the reason and the afternoon.
+wife | who_mixed | | t_cups t_love t_coral_sugar | Coral poured.
+planned | why_call | *! | t_typed t_twice t_diary t_hugh_tea | He'd written the accusation before the tea was made. First it was her death he was going to pin on Hugh. Now it's his.
+honest | why_call | | t_typed t_love t_hugh_sale | He knew it was coming, and wrote it down while he could.
+@hints
+whose_cup: Somebody count the sugars.;;Who takes it sweet in this house?
+who_mixed: Try the shed. Men keep themselves in sheds.
+why_call: What time was tea? What time did he start typing?
+none: He says he's got till eight. I'd not waste it on the wallpaper.
+@report
+own_cup: So he's dying of clumsiness. God.
+his_cup: That's what he says too. He says it very well.
+himself: Then he knows what it is. He knows what it is, Silas, and he's not telling the ambulance.
+chemist: A chemist who poisons people. It'd save on shoe leather.
+wife: She's ironing him a shirt for the hospital. I'd be sorry if it was her.
+planned: He's not reporting a murder. He's finishing one.
+honest: Quarter past eleven, though.
+@events
+19:25 | when: !tull_told | do: set tull_weak | say: inez: His hands have started. The doctor says they can't treat it if they don't know it.
+20:00 | when: !tull_told | do: set tull_dead | say: inez: Eight o'clock. ... He looked at the clock first. Did you see that? He checked.
+@talk tull nerve=99 nolawyer
+> open
+tull: You'll be the consultant. Sit. I've been murdered, and I'd like it done properly.
+silas: You seem very well on it.
+tull: It takes about four hours. I've asked. {tell swallow}
+> again
+tull: Is that the time? It's holding up rather well.
+> ask who | Who did it, Mr Tull?
+tull: It was the chemist. He looked me in the eye and he passed me the cup. {jot t_twice} {lie .5}
+>> silence
+tull: It was the chemist. He looked me in the eye and he passed me the cup. {tell hand_still}
+>> charm
+tull: I'm not a vindictive man. I only want him hanged. {tell eyes_away}
+> ask what | What did he give you?
+tull: How should I know? I'm the victim. {tell breath_hold} {lie .6}
+>> provoke | ask: You know how long it takes, but not what it is.
+tull: One hears things. Four hours is... one hears four hours. {tell swallow}
+> ask tea | Tell me about the tea.
+tull: Four o'clock. Two cups and the good pot. Coral poured, he carried. No sugar. I've not had sugar for four years, it's the one thing I've achieved. {do set tull_nosugar} {if !tull_nosugar}
+tull: I've told you about the tea. I'd rather not think about the tea. {if tull_nosugar}
+> ask wife | And your wife?
+tull: She'll be well looked after. I'd increased the... she'll be well looked after. {tell eyes_away} {lie .4}
+> ask save | There's still time. Tell me what it was, and they can treat it. | when: believe:himself; !tull_told
+tull: If I tell you what it was, I'll have to tell you how I know. {tell breath_hold}
+>> silence | when: believe:own_cup
+tull: ...
+tull: She takes three sugars. She always leaves the last inch. I was reading the paper. I just put my hand out. {tell swallow}
+tull: Thallium. It's thallium. It's very stupid, isn't it? I'd like to go to the hospital now, please. {do set tull_told; method patient 2; outcome saved}
+>> flatter | ask: You did the sum beautifully. You only got the cup wrong. | when: believe:own_cup; note:t_dose
+tull: ... It was a good sum. {tell lean_forward}
+tull: Thallium. Nine stone two. Nobody's ever checked my working before. {do set tull_told; method charm 1; outcome saved}
+>> provoke | ask: Then sit there and die of it. Hugh Penrose will bring lilies.
+tull: He'll hang! I've got it in type! {tell lean_forward} {do set tull_angry}
+> fallback charm
+tull: I haven't the time to be liked.
+> fallback provoke
+tull: You can't frighten me. It's been done.
+> fallback flatter
+tull: I've always been thorough.
+> fallback silence
+tull: I can hear that clock, you know. {tell eyes_away}
+> fallback lie
+tull: Is that so. I wish I'd longer to look into it.
+> show t_dose t_diary
+tull: That's private. That's... a man may do sums. {tell breath_hold}
+> show t_typed
+tull: I type in the mornings. It might have said anything, at a quarter past eleven. {tell swallow}
+> show *
+tull: Put it with my statement.
+@talk coral nerve=12
+> open
+coral: I'm ironing. He'll want a shirt, for the hospital. He won't let them take him.
+> again
+coral: I've done this one twice.
+> ask tea | You poured.
+coral: Two cups. I have three sugars. He says I'm digging for gold. {jot t_coral_sugar}
+coral: The phone went and it was nobody, and when I came back he'd finished his and I'd gone off mine.
+>> silence
+coral: He'd gone white. He was looking at the cup. He said, "Did you drink any of that?" I thought that was nice. {tell swallow} {do set coral_ask}
+> ask hugh | Mr Penrose is more than your chemist.
+coral: ... Since the spring. {tell eyes_away} {jot t_love}
+coral: Ambrose found out in August. He was very decent. He bought me a coat, and he put up my insurance.
+> ask house | What does he do about the house?
+coral: Ambrose? He's never washed a cup. There's his gloves on the line, though, look. I thought, that's a start. {jot t_gloves}
+> ask leave | Were you going to leave him?
+coral: Tomorrow. I'd told Hugh. I hadn't told Ambrose. {tell breath_hold}
+> fallback charm
+coral: Don't be kind. I'll scorch it.
+> fallback provoke
+coral: Say it, then. Everyone else on the Close has.
+> fallback flatter
+coral: Hugh says that.
+> fallback silence
+coral: ... It's a good iron, this. He bought me it for my birthday.
+> fallback lie
+coral: Did he? He never said.
+> show t_diary
+coral: "Re C." That's... I'm C. {tell breath_hold} {do set coral_knows}
+coral: He asked me if I'd drunk it. Oh. Oh, I thought that was *nice*.
+> show *
+coral: I don't know. I just live here.
+@talk hugh nerve=9 lawyer="I'm a pharmacist, not an idiot. I'd like a solicitor."
+> open
+hugh: Hugh Penrose. Before you ask: yes, yes, and no.
+silas: I hadn't asked.
+hugh: Yes I'm the chemist, yes about Coral, and no I didn't.
+> again
+hugh: He's in there dying and he keeps *smiling* at me.
+> ask four | You came at four o'clock.
+hugh: To have it out like men. He offered me a seat and I didn't take it, he offered me tea and I didn't take that. I never went near the tray. {jot t_hugh_tea}
+> ask paste | Do you sell anything that takes four hours?
+hugh: Rat paste. Thallium. Every tin's signed for, and there's no Tull in the book. {jot t_hugh_shop}
+>> silence
+hugh: I was one short at the stock-take. I should have reported it. I thought it was the boy. {tell swallow} {jot t_hugh_sale}
+>> provoke | ask: Then how many tins have you got?
+hugh: One fewer than I should! All right? And he's in the shop every Thursday, for his corn plasters! {jot t_hugh_sale}
+> ask cure | If it were thallium, could you stop it?
+hugh: There's a blue pigment. Prussian. It binds it. But you'd need to know tonight, and he says he hasn't the least idea. {jot t_blue}
+> fallback charm
+hugh: I'm sorry, I'm not at my best. I'm being accused by a corpse.
+> fallback provoke
+hugh: I've said no. It's the third one.
+> fallback flatter
+hugh: I count pills, Mr Crane.
+> fallback silence
+hugh: I do love her. I don't know if that helps or not.
+> fallback lie
+hugh: That's not chemically possible.
+> show t_tin
+hugh: That's my tin. That's my price on the bottom. {tell breath_hold}
+> show *
+hugh: I'd want that in a jar with a label.
+@talk inez
+> open
+inez: I've taken a lot of statements. I've never had one offer me a biscuit.
+> again
+inez: Doctor's in the hall. He says it could be any of nine things and he's got room in the bag for two.
+> ask view | What do you make of him?
+inez: He's not frightened. I'd be frightened. {tell eyes_away}
+> ask end | If I've got it, where do I say it?
+inez: By the clock on the dresser, in front of all of them. He'll like that. He's been watching it all night.
+> fallback charm
+inez: Not in front of the dying.
+> fallback provoke
+inez: Watch the clock, not me.
+> fallback flatter
+inez: Mm.
+> fallback silence
+inez: ...
+> fallback lie
+inez: Try that on the kettle.
+> show *
+inez: And that goes with what?
+@person tull Ambrose Tull | tenor_dry | sit
+{"sex":"m","h":1.72,"skin":"#d6bda6","age":0.6,"width":0.92,"jaw":0.85,"chin":0.8,"nose":1.05,"hair":"short","hair_c":"#6b6258","brow_thick":0.3,"iris":"#6a6a5a","curl":0.5,"build":0.92,"outfit":{"kind":"jacket","color":"#4d4a3a","legs":"#33322d","shirt":"#b8b09a","tie":"#3a4a3a","buttons":3}}
+Yes, I am a bit pale.;;Quarter to, is it?;;Do write that down.
+@person tull_late Ambrose Tull |  | stand
+{"sex":"m","h":1.72,"skin":"#b8b4a4","dead":true,"age":0.6,"width":0.92,"jaw":0.85,"chin":0.8,"nose":1.05,"hair":"short","hair_c":"#6b6258","brow_thick":0.3,"iris":"#6a6a5a","curl":0.5,"build":0.92,"outfit":{"kind":"jacket","color":"#4d4a3a","legs":"#33322d","shirt":"#b8b09a","tie":"#3a4a3a","buttons":3}}
+@person coral Coral Tull | alto_soft | clasp
+{"sex":"f","h":1.6,"skin":"#d9ac94","age":0.4,"width":0.95,"cheek":1.1,"lips":1.05,"hair":"bob","hair_c":"#7a4a2a","brow_thick":0.25,"iris":"#50633f","curl":0.6,"outfit":{"kind":"dress","color":"#6a7a58","apron":"#c9bfa6","length":0.42,"legs":"#c9a48c","shoes":"#3d322a"}}
+Is it burning?;;Have I got it on inside out?;;Oh, don't.
+@person hugh Hugh Penrose | tenor_quick | cross
+{"sex":"m","h":1.82,"skin":"#c99b80","age":0.35,"width":0.95,"jaw":1.0,"nose":1.05,"hair":"short","hair_c":"#4a3020","brow_thick":0.4,"iris":"#4c5f70","curl":0.45,"outfit":{"kind":"coat","color":"#4a4f58","legs":"#2c2e33","shirt":"#c4c0b4","tie":"#5a2f2f","length":0.35}}
+I've said no.;;It's only camphor.;;Are you a doctor?
+@scene larch_kitchen
+name 14 Larch Close, the kitchen
+ambience rain_window clock
+music parlor
+floor_sound stone
+spawn 2.3,1.9,45
+enter silas: The victim's put the kettle on.
+env sky=#1c2730 ambient=#46525a ambient_energy=0.4 fog=0.016 fog_color=#b0b4a8 exposure=1.05
+room 0,0 6.4x5.2 h=2.7 wall=plaster_cream floor=tile_floor ceil=plaster_cream dado=wood_pale
+open n 0.4 fill=window_tall y=0.95 h=1.5
+open e 1.4 fill=door id=to_shed
+ name The back door
+ use Go out to the shed | do: goto larch_shed; time 1
+open w 1.5 fill=door id=hall
+ name The hall door
+ fixed
+ look A doctor's in the hall, being kept there.
+lamp 0,2.3,0.4 e=3.0 r=7 c=#ffd6a0
+lamp -2.7,1.6,-1.9 e=1.6
+lamp_ceiling 0,2.7,0.4
+desk 0,0,0.3 rot=0 id=table
+chair_wood 0,0,-0.45
+sink 2.3,0,-2.25
+kettle 1.35,0.86,-2.3 id=kettle
+workbench 1.3,0,-2.25
+teacup 1.0,0.86,-2.1 rot=40 id=cup_his
+ name The cup he drank from
+ look He's put it to one side, like a man keeping a receipt.
+ d 0.03,0.05,0.0,0.03 note t_cups
+ d 0,0.01,0,0.03 note t_sugar
+ smell Tea, sugar. Nothing else. That's the trouble with it.
+teacup 0.72,0.86,-2.3 rot=-20 id=cup_hers
+ name The other cup
+ look Full. Cold. No sugar in it at all.
+teapot 0.45,0.86,-2.2 rot=200
+paper_sheet 0.25,0.758,0.4 rot=12 id=statement
+ name His statement
+ look Typed, signed, witnessed by a budgerigar.
+ text at=0,0.002,0 flat=true size=4 font=type | STATEMENT OF A. TULL (DECEASED)\n\n11.15 a.m.\n\nIT WAS THE CHEMIST. HE LOOKED ME\nIN THE EYE AND HE PASSED ME\nTHE CUP.
+ d 0,0,0,0.25 note t_typed
+biscuit_plate -0.35,0.757,0.35
+wall_clock 3.17,2.0,-0.4 rot=-90 clock=true id=k_clock
+ name The kitchen clock
+ fixed
+ look He's turned his chair to see it.
+ hearing Call them in and say what happened here
+bookshelf -3.0,0,-0.7 rot=90
+book_stack -2.9,1.02,-0.45 rot=70 id=library
+ name Library books
+ look "Your Allotment". "The Married Man's Tax". "Domestic Poisons".
+ d 0,0.03,0,0.2 note t_book
+ open Let it fall open | note t_dose
+satchel -2.7,0,0.5 rot=40 id=diary
+ name His briefcase
+ look Sandwich box, umbrella, a diary with a pencil on a string.
+ open Read the diary | note t_diary
+sheet_line -1.2,0,2.1 rot=0 s=0.7
+radio -2.2,0.0,-2.2
+person tull sit 0.0,-0.42 yaw=0
+ when !tull_dead
+ head He's combed his hair for this.
+ hand_l A pencil callus, and under one fingernail something grey. He sees me see it, and folds his hands.
+ hand_r The hand's steady. It's only his cup that isn't.
+person tull_late stand 0.0,0.78,0.92 rx=-90 yaw=90 look_at_player=false
+ when tull_dead
+ head Eight o'clock exactly. He never had a chance to be late.
+ hand_l Something grey under the nail. Paste.
+person coral clasp -1.5,1.3 yaw=120
+ head Lipstick, a bit of it missing. She bites it.
+ hand_l She's ironing with her wedding ring on the ironing board beside her, out of the way of the steam.
+person inez pockets 2.6,-0.9 yaw=-70
+ head She's looking at the clock, and hating that she is.
+@scene larch_shed
+name 14 Larch Close, the shed
+ambience rain_roof
+music parlor
+spawn 0.9,1.3,30
+env sky=#121a20 ambient=#39434a ambient_energy=0.36 fog=0.03 fog_color=#9aa8a8 exposure=1.05
+room 0,0 4.2x3.6 h=2.4 wall=wood_wall floor=concrete ceil=wood_dark
+open s 0.9 fill=door id=to_kitchen
+ name The garden path
+ use Go back in | do: goto larch_kitchen; time 1
+open n 0.6 fill=window_factory y=1.1 w=1.2 h=0.9
+lamp -0.6,2.0,0.2 e=2.6 r=5
+workbench -1.0,0,-1.45
+tin_paste -1.2,0.86,-1.4 rot=15 id=tin
+ name A tin
+ look RAT PASTE. There's a picture of a rat on it, looking as if it's heard.
+ d 0,0.07,0,0.07 note t_tin
+ smell Nothing. It says on the label that it smells of nothing, as if that were a selling point.
+ open Look on the bottom: A price sticker, half scraped off. PENR.
+gloves_x -0.5,0.86,-1.35 rot=-30 id=gloves
+ name Rubber gloves
+ look Damp. Turned the right way out again, finger by finger.
+ d 0,0,0,0.15 note t_gloves
+crate 1.5,0,-1.2 rot=8
+crowbar 1.5,0.42,-1.2 rot=40
+barrel -1.7,0,0.9
+rope_coil 1.6,0,0.2
+person hugh cross 1.1,-0.1 yaw=-20
+ head He's bitten the inside of his cheek. He's trying not to say something twice.
+ hand_l Clean, dry, cracked at the knuckles. A man who washes for a living.
+ chest Lilies, in his buttonhole. No. A sprig of something. Coral's garden.
+@hearing larch_kitchen
+guilty tull
+words ask | They stand round the kitchen table. The clock is very loud. "Go on," says Rook.
+words wait | Not yet.
+words put | What do you put on the table, next to the biscuits?
+words done | That's how it was.
+words cross | Hugh Penrose looks at %s.\n\n"%s"
+words lie | Lie to all of them
+accuse tull | Ambrose Tull
+accuse hugh | Hugh Penrose
+accuse coral | Coral Tull
+accuse nobody | Say nothing. Let the statement stand
+charge tull | means intent | clean | collapse
+charge * | means | wrong | wrong
+nocharge collapse
+x e_cup | The cup with her lipstick and her sugar in it | tull | intent | when: note:t_cups; note:t_sugar
+x e_sum | A sum in the margin, for somebody of nine stone | tull | intent means | when: note:t_dose
+x e_diary | "Ring undertaker re C." | tull | intent | when: note:t_diary
+x e_tin | The tin, the scrapes, the gloves | tull hugh | means | when: note:t_tin
+x e_typed | An accusation typed before the tea was poured | tull | intent | when: note:t_typed
+x e_stock | Penrose's missing tin | hugh coral | means | when: note:t_hugh_sale
+x e_love | Coral and Hugh | hugh coral | means | when: note:t_love
+@outcomes
+saved | VICTIM CHARGED | Mr Ambrose Tull, 52, who on Thursday reported his own murder, is recovering at St Brannock's and has been charged with attempting somebody else's. Mrs Tull has not visited. She sent a shirt. | At Larch Close he talked a dying man into living, for the inconvenience of it. | after: add k_standing 1; set k_coral_friend; set k_tull_alive
+clean | A MURDER, WRONGLY ADDRESSED | An inquest found that Mr Ambrose Tull died of a poison he had prepared for his wife. The jury asked whether there was a verdict for that. The coroner said he would look. | At Larch Close he counted the sugars. | after: set k_coral_friend
+collapse | "HE LOOKED ME IN THE EYE" | The last statement of Mr Ambrose Tull was read to the court on Friday. A chemist, Mr H. Penrose, is in custody. Mr Tull's prose was described as "admirably clear." | At Larch Close he knew, and could not make them see it, and a dead man won on points. | after: set k_penrose_jailed; set k_wrong_jailed
+wrong | DEAD MAN NAMES KILLER, IS BELIEVED | A person well known to the late Mr Ambrose Tull has been charged with his murder. Mr Tull had foreseen it. He had, in a sense, seen to it. | At Larch Close he took dictation from a murderer. | after: set k_penrose_jailed; set k_wrong_jailed

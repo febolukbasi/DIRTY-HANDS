@@ -226,7 +226,7 @@ water_cabinet -0.6,0,-1.6 id=cabinet
  d 0,2.04,0.6,0.18 note m_wax
  d 0,0.4,0,0.6 Still a hand's depth of water. The rest went down the trap and into the orchestra.
  smell Cold iron, greasepaint. And church. | note m_wax
-puddle -0.2,0.005,0.2 s=1.6
+puddle 0.9,0.005,-0.6 s=0.7
 picture_frame 5.47,1.7,-1.2 rot=-90 s=1.6 id=poster
  name A framed poster
  fixed
@@ -268,8 +268,9 @@ room 0,0 6x5 h=2.7 wall=wallpaper_red floor=floor_wood ceil=plaster_cream dado=w
 open s 1.9 fill=door id=to_stage
  name The stairs up
  use Go back up to the stage | do: goto stage; time 1
-lamp -0.6,1.7,-2.1 e=2.8 r=4.5
-lamp 2.5,1.5,-1.9 e=1.8
+lamp -0.6,1.75,-1.9 e=2.6 r=5
+lamp 2.5,1.5,-1.9 e=2.2
+lamp 0.2,2.4,2.1 e=2.4 r=6 shadow=false c=#ffd2a0
 workbench -0.6,0,-2.15
 mirror -0.6,1.5,-2.47 id=glass
  name His mirror

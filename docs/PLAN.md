@@ -34,3 +34,10 @@ Rendered: scripted camera shots through software Vulkan, inspected by eye.
 - Radio that reports and gossips about what the player did.
 - Side obituaries: short, optional portraits of strangers, solved by noticing.
 - "Previously" recap when a save is loaded.
+
+## Where to pick up (saved 30 Dec)
+- Done: opening, House Arrest, apartment, evidence wall, station, file tray, wireless, growing obituary, The Ninth Time.
+- In progress: Dead by Eight is written (`cases/dead_by_eight.txt`). Check `tests/run.sh` and look at its rooms before calling it done.
+- New cases are one text file each in `cases/`, compiled by `tools/build_cases.py`. Then run `gen_models.py` / `gen_people.py` for new names, `godot --headless --import`, `tests/run.sh`. Add the case to `tray` in `data/main.json`.
+- Next: the other ten smaller cases, four lesser killers, eight chapters, joining route, endings, open city.
+- Commit and push after every case, and at least every 30 minutes (player's request).

@@ -493,6 +493,13 @@ def stepladder(m):
 def music_stand_x(m):
     m.box('iron',0,0,0,3.4,.2,.08,.01)
     for i in range(9): m.box('bulb',-1.5+i*.375,-.01,.08,.07,.07,.08,.03).box('brass',-1.5+i*.375,.08,.05,.16,.012,.16,.004)
+@model
+def tin_paste(m): m.box('enamel_red',0,0,0,.09,.09,.07,.02).box('steel',0,0,.068,.092,.092,.012,.006).box('paper',0,-.046,.015,.06,.003,.04,0)
+@model
+def gloves_x(m):
+    for s in(-1,1):
+        m.box('enamel_red',s*.07,0,0,.09,.16,.02,.01,rz=s*8)
+        for i in range(4): m.box('enamel_red',s*.07-.033+i*.022,.115,.0,.018,.08,.017,.007,rz=s*4)
 # --- morgue / court
 @model
 def slab_table(m):

@@ -1,0 +1,333 @@
+{
+ "notes": {
+  "t_cups": "Two teacups on the draining board. There's lipstick on the one he says he drank from.",
+  "t_sugar": "He's taken no sugar for four years, doctor's orders. The grit in the bottom of his cup is sugar, and something that isn't.",
+  "t_coral_sugar": "Coral takes three sugars. \"He says I'm digging for gold.\"",
+  "t_typed": "His statement, typed, signed. The date's right. The time at the top is 11.15 this morning. Tea was at four.",
+  "t_twice": "\"It was the chemist. He looked me in the eye and he passed me the cup.\" Word for word, both times.",
+  "t_book": "\"Domestic Poisons\", from the library, in his name, three weeks out. It opens by itself at thallium.",
+  "t_dose": "In the margin, in pencil: a sum. Body weight over time. It isn't his weight. It's about nine stone.",
+  "t_tin": "Rat-paste tin in the shed. Fresh scrapes, level, like a man measuring.",
+  "t_gloves": "One pair of rubber gloves on the line. His. He washes nothing else, Coral says.",
+  "t_diary": "His diary. Today has a small neat cross. Tomorrow: \"ring undertaker re C.\"",
+  "t_love": "Coral and Hugh Penrose, the chemist. Since the spring. Everyone knew but the budgie.",
+  "t_hugh_tea": "Hugh called at four, to have it out. He stood the whole time. He never went near the tray.",
+  "t_hugh_shop": "Penrose sells rat paste. The book's signed for each tin. No Tull in it this year.",
+  "t_hugh_sale": "A tin of rat paste gone from Penrose's shelf at the last stock-take.",
+  "t_blue": "The antidote's a blue pigment, says the book. Any hospital has it. If they know what to ask for."
+ },
+ "conclusions": [
+  {
+   "id": "own_cup",
+   "question": "whose_cup",
+   "statement": "He drank his wife's tea. Whatever was in it was for her.",
+   "from": [
+    "t_cups",
+    "t_sugar",
+    "t_coral_sugar",
+    "t_dose"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "his_cup",
+   "question": "whose_cup",
+   "statement": "It was meant for him. It found him.",
+   "from": [
+    "t_cups",
+    "t_hugh_tea",
+    "t_love"
+   ]
+  },
+  {
+   "id": "himself",
+   "question": "who_mixed",
+   "statement": "Tull measured it out himself.",
+   "from": [
+    "t_book",
+    "t_dose",
+    "t_tin",
+    "t_gloves",
+    "t_diary"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "chemist",
+   "question": "who_mixed",
+   "statement": "The chemist did it. He had the tin, the reason and the afternoon.",
+   "from": [
+    "t_love",
+    "t_hugh_sale",
+    "t_twice",
+    "t_hugh_tea"
+   ]
+  },
+  {
+   "id": "wife",
+   "question": "who_mixed",
+   "statement": "Coral poured.",
+   "from": [
+    "t_cups",
+    "t_love",
+    "t_coral_sugar"
+   ]
+  },
+  {
+   "id": "planned",
+   "question": "why_call",
+   "statement": "He'd written the accusation before the tea was made. First it was her death he was going to pin on Hugh. Now it's his.",
+   "from": [
+    "t_typed",
+    "t_twice",
+    "t_diary",
+    "t_hugh_tea"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "honest",
+   "question": "why_call",
+   "statement": "He knew it was coming, and wrote it down while he could.",
+   "from": [
+    "t_typed",
+    "t_love",
+    "t_hugh_sale"
+   ]
+  }
+ ],
+ "hints": {
+  "whose_cup": [
+   "inez: Somebody count the sugars.",
+   "inez: Who takes it sweet in this house?"
+  ],
+  "who_mixed": [
+   "inez: Try the shed. Men keep themselves in sheds."
+  ],
+  "why_call": [
+   "inez: What time was tea? What time did he start typing?"
+  ],
+  "none": [
+   "inez: He says he's got till eight. I'd not waste it on the wallpaper."
+  ]
+ },
+ "report": {
+  "own_cup": "inez: So he's dying of clumsiness. God.",
+  "his_cup": "inez: That's what he says too. He says it very well.",
+  "himself": "inez: Then he knows what it is. He knows what it is, Silas, and he's not telling the ambulance.",
+  "chemist": "inez: A chemist who poisons people. It'd save on shoe leather.",
+  "wife": "inez: She's ironing him a shirt for the hospital. I'd be sorry if it was her.",
+  "planned": "inez: He's not reporting a murder. He's finishing one.",
+  "honest": "inez: Quarter past eleven, though."
+ },
+ "outcomes": {
+  "saved": {
+   "title": "VICTIM CHARGED",
+   "press": "Mr Ambrose Tull, 52, who on Thursday reported his own murder, is recovering at St Brannock's and has been charged with attempting somebody else's. Mrs Tull has not visited. She sent a shirt.",
+   "line": "At Larch Close he talked a dying man into living, for the inconvenience of it.",
+   "after": [
+    "add k_standing 1",
+    "set k_coral_friend",
+    "set k_tull_alive"
+   ]
+  },
+  "clean": {
+   "title": "A MURDER, WRONGLY ADDRESSED",
+   "press": "An inquest found that Mr Ambrose Tull died of a poison he had prepared for his wife. The jury asked whether there was a verdict for that. The coroner said he would look.",
+   "line": "At Larch Close he counted the sugars.",
+   "after": [
+    "set k_coral_friend"
+   ]
+  },
+  "collapse": {
+   "title": "\"HE LOOKED ME IN THE EYE\"",
+   "press": "The last statement of Mr Ambrose Tull was read to the court on Friday. A chemist, Mr H. Penrose, is in custody. Mr Tull's prose was described as \"admirably clear.\"",
+   "line": "At Larch Close he knew, and could not make them see it, and a dead man won on points.",
+   "after": [
+    "set k_penrose_jailed",
+    "set k_wrong_jailed"
+   ]
+  },
+  "wrong": {
+   "title": "DEAD MAN NAMES KILLER, IS BELIEVED",
+   "press": "A person well known to the late Mr Ambrose Tull has been charged with his murder. Mr Tull had foreseen it. He had, in a sense, seen to it.",
+   "line": "At Larch Close he took dictation from a murderer.",
+   "after": [
+    "set k_penrose_jailed",
+    "set k_wrong_jailed"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [
+  {
+   "at": "19:25",
+   "when": "!tull_told",
+   "do": [
+    "set tull_weak"
+   ],
+   "say": "inez: His hands have started. The doctor says they can't treat it if they don't know it."
+  },
+  {
+   "at": "20:00",
+   "when": "!tull_told",
+   "do": [
+    "set tull_dead"
+   ],
+   "say": "inez: Eight o'clock. ... He looked at the clock first. Did you see that? He checked."
+  }
+ ],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 16.0,
+  "fast": 16.0
+ },
+ "title": "Dead by Eight",
+ "subtitle": "14 Larch Close",
+ "clock": "18:50",
+ "card": "A Mr Ambrose Tull has rung to report a murder. He gave his own name twice. The second time was for the victim.",
+ "start_scene": "larch_kitchen",
+ "hearing": {
+  "scene": "larch_kitchen",
+  "accusable": [
+   [
+    "tull",
+    "Ambrose Tull"
+   ],
+   [
+    "hugh",
+    "Hugh Penrose"
+   ],
+   [
+    "coral",
+    "Coral Tull"
+   ],
+   [
+    "nobody",
+    "Say nothing. Let the statement stand"
+   ]
+  ],
+  "charge": {
+   "tull": {
+    "elements": [
+     "means",
+     "intent"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "means"
+    ],
+    "held": "wrong",
+    "dismissed": "wrong"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "e_cup",
+    "name": "The cup with her lipstick and her sugar in it",
+    "against": [
+     "tull"
+    ],
+    "proves": [
+     "intent"
+    ],
+    "when": [
+     "note:t_cups",
+     "note:t_sugar"
+    ]
+   },
+   {
+    "id": "e_sum",
+    "name": "A sum in the margin, for somebody of nine stone",
+    "against": [
+     "tull"
+    ],
+    "proves": [
+     "intent",
+     "means"
+    ],
+    "when": "note:t_dose"
+   },
+   {
+    "id": "e_diary",
+    "name": "\"Ring undertaker re C.\"",
+    "against": [
+     "tull"
+    ],
+    "proves": [
+     "intent"
+    ],
+    "when": "note:t_diary"
+   },
+   {
+    "id": "e_tin",
+    "name": "The tin, the scrapes, the gloves",
+    "against": [
+     "tull",
+     "hugh"
+    ],
+    "proves": [
+     "means"
+    ],
+    "when": "note:t_tin"
+   },
+   {
+    "id": "e_typed",
+    "name": "An accusation typed before the tea was poured",
+    "against": [
+     "tull"
+    ],
+    "proves": [
+     "intent"
+    ],
+    "when": "note:t_typed"
+   },
+   {
+    "id": "e_stock",
+    "name": "Penrose's missing tin",
+    "against": [
+     "hugh",
+     "coral"
+    ],
+    "proves": [
+     "means"
+    ],
+    "when": "note:t_hugh_sale"
+   },
+   {
+    "id": "e_love",
+    "name": "Coral and Hugh",
+    "against": [
+     "hugh",
+     "coral"
+    ],
+    "proves": [
+     "means"
+    ],
+    "when": "note:t_love"
+   }
+  ],
+  "no_charge": "collapse",
+  "guilty": "tull",
+  "words": {
+   "ask": "They stand round the kitchen table. The clock is very loud. \"Go on,\" says Rook.",
+   "wait": "Not yet.",
+   "put": "What do you put on the table, next to the biscuits?",
+   "done": "That's how it was.",
+   "cross": "Hugh Penrose looks at %s.\\n\\n\"%s\"",
+   "lie": "Lie to all of them"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_hugh 9",
+  "add nerve_coral 12"
+ ]
+}

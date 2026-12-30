@@ -1,0 +1,466 @@
+{
+ "env": {
+  "sky": "#1c2730",
+  "ambient": "#46525a",
+  "ambient_energy": 0.4,
+  "fog": 0.016,
+  "fog_color": "#b0b4a8",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    6.4,
+    5.2
+   ],
+   "h": 2.7,
+   "wall": "plaster_cream",
+   "floor": "tile_floor",
+   "ceil": "plaster_cream",
+   "dado": "wood_pale",
+   "open": [
+    {
+     "side": "n",
+     "x": 0.4,
+     "w": 1.3,
+     "h": 1.5,
+     "y": 0.95,
+     "fill": "window_tall"
+    },
+    {
+     "side": "e",
+     "x": 1.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_shed",
+     "x_": {
+      "name": "The back door",
+      "use": {
+       "label": "Go out to the shed",
+       "do": [
+        "goto larch_shed",
+        "time 1"
+       ]
+      }
+     }
+    },
+    {
+     "side": "w",
+     "x": 1.5,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "hall",
+     "x_": {
+      "name": "The hall door",
+      "fixed": true,
+      "look": "A doctor's in the hall, being kept there."
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    0.4,
+    1.88,
+    -5.1
+   ],
+   "to": [
+    0.24,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.3,
+    0.4
+   ],
+   "color": "#ffd6a0",
+   "energy": 3.0,
+   "range": 7.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.7,
+    1.6,
+    -1.9
+   ],
+   "color": "#ffb46b",
+   "energy": 1.6,
+   "range": 5,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    2.7,
+    0.4
+   ]
+  },
+  {
+   "m": "desk",
+   "at": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "rot": 0.0,
+   "id": "table"
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    0.0,
+    0.0,
+    -0.45
+   ]
+  },
+  {
+   "m": "sink",
+   "at": [
+    2.3,
+    0.0,
+    -2.25
+   ]
+  },
+  {
+   "m": "kettle",
+   "at": [
+    1.35,
+    0.86,
+    -2.3
+   ],
+   "id": "kettle"
+  },
+  {
+   "m": "workbench",
+   "at": [
+    1.3,
+    0.0,
+    -2.25
+   ]
+  },
+  {
+   "m": "teacup",
+   "at": [
+    1.0,
+    0.86,
+    -2.1
+   ],
+   "rot": 40.0,
+   "id": "cup_his",
+   "x": {
+    "name": "The cup he drank from",
+    "look": "He's put it to one side, like a man keeping a receipt.",
+    "details": [
+     {
+      "at": [
+       0.03,
+       0.05,
+       0.0
+      ],
+      "r": 0.03,
+      "note": "t_cups"
+     },
+     {
+      "at": [
+       0.0,
+       0.01,
+       0.0
+      ],
+      "r": 0.03,
+      "note": "t_sugar"
+     }
+    ],
+    "smell": {
+     "say": "Tea, sugar. Nothing else. That's the trouble with it."
+    }
+   }
+  },
+  {
+   "m": "teacup",
+   "at": [
+    0.72,
+    0.86,
+    -2.3
+   ],
+   "rot": -20.0,
+   "id": "cup_hers",
+   "x": {
+    "name": "The other cup",
+    "look": "Full. Cold. No sugar in it at all."
+   }
+  },
+  {
+   "m": "teapot",
+   "at": [
+    0.45,
+    0.86,
+    -2.2
+   ],
+   "rot": 200.0
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    0.25,
+    0.758,
+    0.4
+   ],
+   "rot": 12.0,
+   "id": "statement",
+   "x": {
+    "name": "His statement",
+    "look": "Typed, signed, witnessed by a budgerigar.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "t_typed"
+     }
+    ]
+   },
+   "text": [
+    {
+     "at": [
+      0.0,
+      0.002,
+      0.0
+     ],
+     "flat": true,
+     "size": 4.0,
+     "font": "type",
+     "str": "STATEMENT OF A. TULL (DECEASED)\n\n11.15 a.m.\n\nIT WAS THE CHEMIST. HE LOOKED ME\nIN THE EYE AND HE PASSED ME\nTHE CUP."
+    }
+   ]
+  },
+  {
+   "m": "biscuit_plate",
+   "at": [
+    -0.35,
+    0.757,
+    0.35
+   ]
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    3.17,
+    2.0,
+    -0.4
+   ],
+   "rot": -90.0,
+   "clock": true,
+   "id": "k_clock",
+   "x": {
+    "name": "The kitchen clock",
+    "fixed": true,
+    "look": "He's turned his chair to see it.",
+    "use": {
+     "label": "Call them in and say what happened here",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    -3.0,
+    0.0,
+    -0.7
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "book_stack",
+   "at": [
+    -2.9,
+    1.02,
+    -0.45
+   ],
+   "rot": 70.0,
+   "id": "library",
+   "x": {
+    "name": "Library books",
+    "look": "\"Your Allotment\". \"The Married Man's Tax\". \"Domestic Poisons\".",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "t_book"
+     }
+    ],
+    "open": {
+     "label": "Let it fall open",
+     "note": "t_dose"
+    }
+   }
+  },
+  {
+   "m": "satchel",
+   "at": [
+    -2.7,
+    0.0,
+    0.5
+   ],
+   "rot": 40.0,
+   "id": "diary",
+   "x": {
+    "name": "His briefcase",
+    "look": "Sandwich box, umbrella, a diary with a pencil on a string.",
+    "open": {
+     "label": "Read the diary",
+     "note": "t_diary"
+    }
+   }
+  },
+  {
+   "m": "sheet_line",
+   "at": [
+    -1.2,
+    0.0,
+    2.1
+   ],
+   "rot": 0.0,
+   "s": 0.7
+  },
+  {
+   "m": "radio",
+   "at": [
+    -2.2,
+    0.0,
+    -2.2
+   ]
+  }
+ ],
+ "people": [
+  {
+   "who": "tull",
+   "pose": "sit",
+   "at": [
+    0.0,
+    0,
+    -0.42
+   ],
+   "look_at_player": true,
+   "yaw": 0.0,
+   "details": {
+    "head": {
+     "say": "He's combed his hair for this."
+    },
+    "hand_l": {
+     "say": "A pencil callus, and under one fingernail something grey. He sees me see it, and folds his hands."
+    },
+    "hand_r": {
+     "say": "The hand's steady. It's only his cup that isn't."
+    }
+   },
+   "when": "!tull_dead"
+  },
+  {
+   "who": "tull_late",
+   "pose": "stand",
+   "at": [
+    0.0,
+    0.78,
+    0.92
+   ],
+   "look_at_player": false,
+   "rx": -90.0,
+   "yaw": 90.0,
+   "details": {
+    "head": {
+     "say": "Eight o'clock exactly. He never had a chance to be late."
+    },
+    "hand_l": {
+     "say": "Something grey under the nail. Paste."
+    }
+   },
+   "when": "tull_dead"
+  },
+  {
+   "who": "coral",
+   "pose": "clasp",
+   "at": [
+    -1.5,
+    0,
+    1.3
+   ],
+   "look_at_player": true,
+   "yaw": 120.0,
+   "details": {
+    "head": {
+     "say": "Lipstick, a bit of it missing. She bites it."
+    },
+    "hand_l": {
+     "say": "She's ironing with her wedding ring on the ironing board beside her, out of the way of the steam."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    2.6,
+    0,
+    -0.9
+   ],
+   "look_at_player": true,
+   "yaw": -70.0,
+   "details": {
+    "head": {
+     "say": "She's looking at the clock, and hating that she is."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: The victim's put the kettle on."
+ ],
+ "name": "14 Larch Close, the kitchen",
+ "ambience": [
+  "rain_window",
+  "clock"
+ ],
+ "music": "parlor",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   2.3,
+   0,
+   1.9
+  ],
+  "yaw": 45.0
+ }
+}
