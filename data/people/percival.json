@@ -1,0 +1,36 @@
+{
+ "name": "Percival Thrupp",
+ "voice": "",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.76,
+  "skin": "#c6b8aa",
+  "age": 0.75,
+  "width": 1.05,
+  "nose": 1.2,
+  "fat": 0.4,
+  "hair": "short",
+  "hair_c": "#d8d4ca",
+  "brow_thick": 0.5,
+  "iris": "#5a5a5a",
+  "dead": true,
+  "wound": true,
+  "curl": 0.5,
+  "outfit": {
+   "kind": "coat",
+   "color": "#b8b4ac",
+   "legs": "#aaa69e",
+   "shirt": "#d8d2c6",
+   "tie": "#a8a29a",
+   "length": 0.3
+  }
+ },
+ "noticed": [
+  "Yes?",
+  "Still me.",
+  "..."
+ ]
+}

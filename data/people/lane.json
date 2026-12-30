@@ -1,0 +1,35 @@
+{
+ "name": "Mr Lane",
+ "voice": "tenor_neat",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.75,
+  "skin": "#d9b09a",
+  "age": 0.38,
+  "width": 0.95,
+  "jaw": 0.95,
+  "chin": 0.9,
+  "nose": 1.08,
+  "hair": "slick",
+  "hair_c": "#4a3828",
+  "brow_thick": 0.35,
+  "iris": "#6a6a5a",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#6a6252",
+   "legs": "#1a1e28",
+   "shirt": "#c8c2b2",
+   "tie": "#5a4a3a",
+   "length": 0.35
+  }
+ },
+ "noticed": [
+  "Is there a delay?",
+  "Stand clear, plea... excuse me.",
+  "I've one of those faces."
+ ]
+}

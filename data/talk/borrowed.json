@@ -1,0 +1,552 @@
+{
+ "hector": {
+  "nerve": 99,
+  "open": [
+   "hector: Sir Hector Thrupp. I'm the murderer. You may put the cuffs on, I've moved my watch."
+  ],
+  "again": [
+   "hector: I'm still the murderer. Is there a form?"
+  ],
+  "topics": [
+   {
+    "id": "how",
+    "ask": "How did you do it?",
+    "lines": [
+     {
+      "t": "hector: I struck him with a candlestick and pushed him in through the side. He was my brother. We'd never got on.",
+      "jot": "b_hector",
+      "tell": "swallow",
+      "lie": 0.5
+     },
+     "silas: Which side?",
+     "hector: The... near side."
+    ]
+   },
+   {
+    "id": "lad",
+    "ask": "Who are you worried about?",
+    "lines": [
+     {
+      "t": "hector: Nobody. Has anyone spoken to the baker's boy? He ought to be sent home. He looks tired.",
+      "tell": "eyes_away",
+      "jot": "b_two"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "hector: There was a girl, before I was married. In a teashop. There was a basket.",
+        "tell": "breath_hold",
+        "do": [
+         "set hector_kit"
+        ]
+       }
+      ]
+     },
+     "charm": {
+      "lines": [
+       {
+        "t": "hector: He's got my mother's hands. You'll have seen. He does those roses.",
+        "do": [
+         "set hector_kit"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "safe",
+    "ask": "I don't think the lad did it.",
+    "do": [
+     "say hector told_hector_kit"
+    ],
+    "lines": [
+     {
+      "t": "hector: You don't? ... Then who the devil have I been confessing for?",
+      "tell": "lean_back",
+      "do": [
+       "set hector_recants"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "percival",
+    "ask": "What was your brother like at lunch?",
+    "lines": [
+     {
+      "t": "hector: He told a story about a pudding. Percival always told a story about a pudding. This one had a corpse in it.",
+      "jot": "b_pudding"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "hector: I'm a murderer, sir. One doesn't charm murderers."
+   ],
+   "provoke": [
+    "hector: Quite right. I'm a beast. Write it down."
+   ],
+   "flatter": [
+    "hector: Steady on."
+   ],
+   "silence": [
+    "hector: ... Do you want it louder?"
+   ],
+   "lie": [
+    "hector: I dare say. I did that as well."
+   ]
+  },
+  "show": {
+   "b_photo": {
+    "lines": [
+     {
+      "t": "hector: That's a different twenty to two.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_sticks": {
+    "lines": [
+     {
+      "t": "hector: I put it back. I *lit* it, and I put it back.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "hector: Yes. That was me."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "winifred": {
+  "nerve": 99,
+  "open": [
+   "winifred: Winifred Loame. Mother of the bride. I did it, and I'd like it noted that I did it before Hector."
+  ],
+  "again": [
+   "winifred: Has he said it was a candlestick? It was a *vase*."
+  ],
+  "topics": [
+   {
+    "id": "how",
+    "ask": "Go on, then. How?",
+    "lines": [
+     {
+      "t": "winifred: I hit him with a vase and pushed him in through the side. He'd been rude about the sherry.",
+      "jot": "b_wini",
+      "lie": 0.5,
+      "tell": "hand_still"
+     },
+     "silas: Where's the vase?",
+     "winifred: I arranged some flowers in it."
+    ]
+   },
+   {
+    "id": "lad",
+    "ask": "What's your interest in the baker's lad?",
+    "lines": [
+     {
+      "t": "winifred: I haven't one. Has he eaten?",
+      "tell": "eyes_away",
+      "jot": "b_two"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "winifred: I was twenty. My father had a very big house, and it had a back door.",
+        "tell": "swallow",
+        "do": [
+         "set wini_kit"
+        ]
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "You've been watching him all day. You're a very good mother.",
+      "lines": [
+       {
+        "t": "winifred: ... I've had one go at it, that everyone knows about.",
+        "tell": "breath_hold",
+        "do": [
+         "set wini_kit"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "safe",
+    "ask": "I don't believe Kit did this.",
+    "do": [
+     "say winifred told_wini_kit"
+    ],
+    "lines": [
+     {
+      "t": "winifred: Then I needn't have... Oh, how *annoying*. In this hat.",
+      "tell": "lean_back",
+      "do": [
+       "set wini_recants"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sixpence",
+    "ask": "He's got half a sixpence.",
+    "when": "note:b_kit",
+    "lines": [
+     {
+      "t": "winifred: Half a... no. I left a christening spoon.",
+      "tell": "swallow"
+     },
+     {
+      "t": "winifred: It wasn't a sixpence. It was a spoon. Oh. Oh, then he isn't.",
+      "do": [
+       "set wini_not"
+      ]
+     },
+     "winifred: Don't tell him. He's only just been nice to me."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "winifred: I'm confessing, dear. Do keep up."
+   ],
+   "provoke": [
+    "winifred: I've organised a wedding. You can't hurt me."
+   ],
+   "flatter": [
+    "winifred: It's the hat."
+   ],
+   "silence": [
+    "winifred: Is that supposed to be frightening? I've met the groom's side."
+   ],
+   "lie": [
+    "winifred: How interesting. Do they do that in prison?"
+   ]
+  },
+  "show": {
+   "b_photo": {
+    "lines": [
+     "winifred: That could be anyone in that hat.",
+     "silas: Nobody else could be in that hat."
+    ]
+   },
+   "*": {
+    "lines": [
+     "winifred: Mine. Guilty. Next."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "kit": {
+  "nerve": 99,
+  "open": [
+   "kit: Kit Fennel. I do the roses. I did the... I did the outside. I don't know who did the inside."
+  ],
+  "again": [
+   "kit: They've both been ever so kind. I don't know what I've done."
+  ],
+  "topics": [
+   {
+    "id": "inside",
+    "ask": "What do you mean, the inside?",
+    "lines": [
+     {
+      "t": "kit: The seams. There's shells on the inside, and they're still soft. You'd never do that. Nobody'd ever *see* it.",
+      "jot": "b_inside"
+     },
+     "kit: They're good, though. They're better than mine."
+    ]
+   },
+   {
+    "id": "you",
+    "ask": "Who are your people, Kit?",
+    "lines": [
+     {
+      "t": "kit: Haven't any. I was left on a baker's step, in a flour basket. I've got half a sixpence. Mrs Quince took me on when I was fourteen.",
+      "jot": "b_kit"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "kit: She taught me shells.",
+        "tell": "breath_hold",
+        "do": [
+         "set kit_shells"
+        ]
+       },
+       "kit: I didn't say that. I didn't mean it to be anything."
+      ]
+     }
+    }
+   },
+   {
+    "id": "confess",
+    "ask": "Two people have confessed to murder on your account.",
+    "lines": [
+     {
+      "t": "kit: On my... why would they do that?",
+      "tell": "swallow"
+     },
+     "kit: Nobody's ever even come to a school play."
+    ]
+   },
+   {
+    "id": "hatch",
+    "ask": "Who works the lights in the cake?",
+    "lines": [
+     {
+      "t": "kit: Me. You get under the table, there's a hatch. It was my idea.",
+      "jot": "b_hatch"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "kit: Thank you. Do you want a sandwich?"
+   ],
+   "provoke": [
+    "kit: I'm sorry. I'm not sure what for."
+   ],
+   "flatter": [
+    "kit: It's only sugar."
+   ],
+   "silence": [
+    "kit: ... I could do you one without crusts."
+   ],
+   "lie": [
+    "kit: Did she? She never said."
+   ]
+  },
+  "show": {
+   "b_nozzle": {
+    "lines": [
+     {
+      "t": "kit: That's a number three. That's... mine are fours.",
+      "tell": "swallow",
+      "do": [
+       "set kit_shells"
+      ]
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "kit: I'd have to ask Mrs Quince."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "adela": {
+  "nerve": 9,
+  "open": [
+   "adela: Adela Quince. Quince and Company. There isn't any company. I've two hundred covers going cold."
+  ],
+  "again": [
+   "adela: Unless you're going to carry something, mind."
+  ],
+  "topics": [
+   {
+    "id": "one_forty",
+    "ask": "Where were you at twenty to two?",
+    "lines": [
+     {
+      "t": "adela: In my kitchen. Where else would I be? On my own, with a sauce. You can't leave a sauce.",
+      "tell": "hand_still",
+      "lie": 0.4
+     }
+    ]
+   },
+   {
+    "id": "percival",
+    "ask": "Did you know the dead man?",
+    "lines": [
+     {
+      "t": "adela: I know what he sent back.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "adela: He came through to give his compliments. On the pudding. They do.",
+        "tell": "swallow",
+        "do": [
+         "set adela_met"
+        ]
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "He said he'd tasted it before.",
+      "lines": [
+       {
+        "t": "adela: It's a *lemon pudding*. Everyone's had it before.",
+        "tell": "lean_forward",
+        "do": [
+         "set adela_met"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "kit",
+    "ask": "Tell me about Kit.",
+    "lines": [
+     {
+      "t": "adela: He's the best hand with sugar I've ever seen. He'll have my name over the door one day.",
+      "tell": "smile_late"
+     },
+     "adela: I never had any. You know. He'll do."
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "They're taking Kit in. He's got the bag, the pin and the key.",
+    "when": "believe:cook",
+    "do": [
+     "method bluff 1",
+     "say adela told_kit_taken"
+    ],
+    "lines": [
+     {
+      "t": "adela: They're what? No. He was out the front, doing the lights. He never came near.",
+      "tell": "breath_hold"
+     },
+     "silas: How do you know he never came near?",
+     {
+      "t": "adela: Because I was...",
+      "tell": "swallow"
+     },
+     {
+      "t": "adela: Get your hands off him. Tell them to get their hands off him. It was me. I'd do it again. No. I wouldn't. He was going to tell the *bride*.",
+      "do": [
+       "set adela_told"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "adela: I've no time for that. Hold this."
+   ],
+   "provoke": [
+    "adela: I've been shouted at by French people."
+   ],
+   "flatter": [
+    "adela: It wants another egg."
+   ],
+   "silence": [
+    "adela: If you're waiting for a plate, there's a queue."
+   ],
+   "lie": [
+    "adela: Well, there you are, then."
+   ]
+  },
+  "show": {
+   "b_spoon": {
+    "lines": [
+     {
+      "t": "adela: That's a serving spoon. B for \"big\".",
+      "tell": "breath_hold",
+      "lie": 0.8
+     }
+    ]
+   },
+   "b_knees": {
+    "lines": [
+     {
+      "t": "adela: I dropped something.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_nozzle": {
+    "lines": [
+     {
+      "t": "adela: I dropped something.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "adela: Not on the clean side."
+    ]
+   }
+  },
+  "lawyer": "I'll say no more without somebody in a wig."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: I've two murderers and I don't believe either of them. The bride wants to know if she can have the top tier."
+  ],
+  "again": [
+   "inez: Pell's arrested the best man. I've un-arrested him."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you make of it?",
+    "lines": [
+     "inez: One of them says a candlestick, the other says a vase. And they both keep asking has the boy had his tea."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want to say it in front of everyone.",
+    "lines": [
+     "inez: Tap a glass. It's a wedding. They'll all go quiet and look at you, it's a reflex."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Always a bridesmaid."
+   ],
+   "provoke": [
+    "inez: I will put you in that cake."
+   ],
+   "flatter": [
+    "inez: You didn't see me in the hat."
+   ],
+   "silence": [
+    "inez: Is there any of that ham?"
+   ],
+   "lie": [
+    "inez: And do you take this woman?"
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Something old. What's it go with?"
+    ]
+   }
+  }
+ }
+}

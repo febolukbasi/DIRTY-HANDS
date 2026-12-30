@@ -579,6 +579,64 @@ def hallam_front(m):
 def gong_x(m):
     for x in(-.42,.42): m.box('wood_dark',x,0,0,.06,.3,.06,.01).box('wood_dark',x,0,.05,.06,.06,1.15,.01)
     m.box('wood_dark',0,0,1.18,1.0,.07,.07,.01).cyl('brass',0,0,.68,.3,.03,ax='y').cyl('brass',0,-.02,.68,.08,.05,ax='y').box('rope',-.18,0,.95,.012,.012,.24,0).box('rope',.18,0,.95,.012,.012,.24,0)
+@model
+def wedding_cake(m):
+    m.lathe('linen',[(0,.76),(.98,.76),(1.0,.74),(1.03,.4),(1.1,.01),(1.08,0)],seg=40)
+    z=.77
+    for r,h,n in((.8,.78,26),(.52,.42,18),(.32,.36,12)):
+        m.lathe('ivory',[(0,z),(r,z),(r,z+h-.03),(r-.03,z+h),(0,z+h)],seg=44)
+        for i in range(n):
+            a=i/n*6.283; m.ball('ivory',math.cos(a)*r,math.sin(a)*r,z+.03,.045,.045,.04,8); m.ball('biscuit_pink' if i%2 else 'ivory',math.cos(a)*(r-.03),math.sin(a)*(r-.03),z+h+.01,.04,.04,.035,8)
+        z+=h
+    m.box('ink',-.02,0,z,.07,.06,.17,.02).ball('skin_dead',-.02,0,z+.2,.028,.028,.032,8).box('linen',.07,0,z,.1,.09,.15,.03).ball('skin_dead',.07,0,z+.18,.026,.026,.03,8)
+    m.box('soot',0,-.79,.98,.5,.05,.44,.02).box('ivory',.3,-.88,.8,.22,.16,.05,.01,rz=20).box('ivory',-.33,-.86,.79,.18,.14,.07,.01,rz=-30)
+@model
+def banquet_table(m):
+    m.box('linen',0,0,.02,3.2,.86,.74,.02).box('linen',0,0,.755,3.26,.92,.02,.005)
+    for i in range(8):
+        x=-1.4+i*.4; m.lathe('silver',[(0,.775),(.055,.775),(.05,.79),(.014,.81),(.018,.95),(.03,.97),(0,.97)],x,.1*(-1)**i,0,seg=12).cyl('wax',x,.1*(-1)**i,.97,.011,.09+.02*(i%3))
+        m.cyl('china',x,-.28,.777,.1,.012)
+@model
+def wine_glass(m): m.lathe('glass_clear',[(0,0),(.034,0),(.034,.004),(.005,.01),(.005,.08),(.03,.11),(.036,.15),(.03,.19),(.028,.19),(.034,.15),(0,.1)],seg=20).box('silver',.07,0,0,.016,.15,.005,.002)
+@model
+def marble_pin(m): m.cyl('marble',0,0,.035,.034,.3,ax='x').cyl('wood_pale',.2,0,.035,.014,.1,ax='x').cyl('wood_pale',-.2,0,.035,.014,.1,ax='x')
+@model
+def knife_roll(m):
+    m.box('canvas_paint',0,0,0,.5,.34,.012,.004).box('canvas_paint',.2,0,.012,.09,.3,.012,.003)
+    for i in range(6): m.box('wood_dark',-.2+i*.06,-.1,.012,.022,.11,.016,.004).box('steel',-.2+i*.06,.05,.013,.024,.19,.003,0)
+@model
+def sleeping_car(m):
+    m.box('paint_green',0,0,1.0,15,2.9,2.3,.05).box('soot',0,0,3.3,15.1,3.0,.35,.15).box('brass',0,-1.47,1.75,15,.02,.05,0).box('brass',0,-1.47,3.05,15,.02,.04,0).box('iron',0,0,.65,14.6,2.4,.35,.02)
+    for i in range(9):
+        x=-6.6+i*1.65
+        if abs(x-.8)>.7: m.box('window_lit' if i%3!=1 else 'window_dark',x,-1.462,1.95,1.0,.02,.85,0).box('wood_dark',x,-1.47,1.88,1.12,.03,.07,.005).box('wood_dark',x,-1.47,2.8,1.12,.03,.07,.005)
+    for x in(-5.6,-4.2,4.2,5.6): m.cyl('iron',x,-1.0,.45,.45,.12,ax='y')
+@model
+def engine_tender(m):
+    m.box('iron',0,0,.75,5.4,2.6,.3,.02).box('paint_green',0,-1.25,1.05,5.2,.1,1.3,.02).box('paint_green',0,1.25,1.05,5.2,.1,1.3,.02).box('paint_green',2.6,0,1.05,.1,2.6,1.3,.02).box('paint_green',-2.6,0,1.05,.1,2.6,1.0,.02).box('brass',0,-1.31,1.3,4.8,.02,.04,0).box('brass',0,-1.31,2.1,4.8,.02,.04,0)
+    r=random.Random(7)
+    for i in range(150):
+        x=r.uniform(-2.4,2.4); y=r.uniform(-1.1,1.1); h=1.75+.42*math.exp(-((x-.4)/1.1)**2)-.1*abs(y); m.box('soot' if i%3 else 'ink',x,y,h-.1,r.uniform(.16,.36),r.uniform(.16,.34),r.uniform(.14,.28),.03,rx=r.uniform(-40,40),ry=r.uniform(-40,40),rz=r.uniform(0,90))
+    for x in(-1.8,0,1.8): m.cyl('iron',x,-1.15,.5,.5,.12,ax='y')
+    m.cyl('iron',5.2,0,1.9,.85,3.6,ax='x').box('paint_green',3.0,0,1.0,1.1,2.6,2.3,.04).box('soot',3.0,0,3.3,1.4,2.8,.12,.04).box('window_lit',3.0,-1.31,2.2,.6,.02,.6,0).box('iron',4.8,0,.75,4.4,2.4,.3,.02).cyl('iron',6.4,0,2.9,.22,.7).cyl('brass',4.9,0,2.85,.24,.35)
+    for x in(3.4,4.8,6.2): m.cyl('enamel_red',x,-1.15,.62,.62,.12,ax='y')
+@model
+def ash_pan(m):
+    m.box('iron_rust',0,0,0,1.0,.7,.04,.01).box('iron_rust',0,-.35,0,1.0,.03,.12,0).box('iron_rust',0,.35,0,1.0,.03,.12,0); r=random.Random(3)
+    for i in range(40): m.box('soot' if i%2 else 'stone_wet',r.uniform(-.42,.42),r.uniform(-.28,.28),.03,.09,.08,.05,.01,rz=r.uniform(0,90),rx=r.uniform(-30,30))
+    for i in range(6): m.cyl('brass',-.1+.05*i,.03*(-1)**i-.05,.09,.012,.006)
+    m.box('ember',.2,.1,.05,.08,.07,.04,.01)
+def _berth(m,neat):
+    m.box('wood_dark',0,0,0,1.96,.86,.42,.02).box('linen',0,0,.42,1.9,.8,.12,.04).box('wood_dark',0,.05,1.45,1.96,.7,.08,.02).box('linen',0,.05,1.53,1.9,.66,.1,.04)
+    m.soft('linen',-.72,.0,.54,.36,.6,.12)
+    if neat: m.box('wool_navy',.2,0,.535,1.36,.82,.035,.012).box('linen',-.44,0,.56,.16,.82,.02,.006)
+    else: m.soft('wool_navy',.35,-.1,.52,1.0,.7,.26,puff=.5,noise=.05).soft('linen',-.1,-.3,.5,.6,.4,.18,puff=.5,noise=.05)
+@model
+def berth_bed(m): _berth(m,False)
+@model
+def berth_neat(m): _berth(m,True)
+@model
+def mail_sack(m): m.soft('canvas_paint',0,0,0,.52,.42,.66,puff=.4,noise=.02).soft('canvas_paint',0,0,.62,.2,.18,.2,puff=.3,noise=.02).cyl('steel',0,0,.64,.09,.03).box('enamel_red',.08,-.08,.6,.03,.02,.05,.004).box('ink',0,-.215,.25,.3,.006,.05,0)
 # --- morgue / court
 @model
 def slab_table(m):

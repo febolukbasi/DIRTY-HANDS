@@ -1,0 +1,35 @@
+{
+ "name": "Kit Fennel",
+ "voice": "tenor_young",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.74,
+  "skin": "#ddb8a0",
+  "age": 0.0,
+  "width": 0.9,
+  "jaw": 0.85,
+  "chin": 0.85,
+  "nose": 0.95,
+  "freckles": 0.6,
+  "hair": "curls",
+  "hair_c": "#b08a50",
+  "brow_thick": 0.3,
+  "iris": "#6a8a7a",
+  "curl": 0.5,
+  "build": 0.88,
+  "outfit": {
+   "kind": "shirt",
+   "color": "#d0cabb",
+   "legs": "#3a3a40",
+   "collar": true
+  }
+ },
+ "noticed": [
+  "Have I got icing on me?",
+  "Sorry. I'm in the way, aren't I?",
+  "What?"
+ ]
+}

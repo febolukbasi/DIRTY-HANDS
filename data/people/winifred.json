@@ -1,0 +1,34 @@
+{
+ "name": "Winifred Loame",
+ "voice": "alto_grand",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.64,
+  "skin": "#dfb49c",
+  "age": 0.62,
+  "width": 1.0,
+  "cheek": 1.15,
+  "lips": 1.0,
+  "hair": "topbun",
+  "hair_c": "#9a7a54",
+  "brow_thick": 0.2,
+  "iris": "#5a6a8a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#6a5a86",
+   "length": 0.25,
+   "legs": "#3a3440",
+   "shoes": "#4a3a5a",
+   "collar_c": "#d8d0dc"
+  }
+ },
+ "noticed": [
+  "It's *meant* to be this big.",
+  "Yes. The hat.",
+  "Do I look like a murderess? Good."
+ ]
+}

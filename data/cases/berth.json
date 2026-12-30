@@ -1,0 +1,637 @@
+{
+ "notes": {
+  "r_count": "Ten tickets in the conductor's wallet. Eleven passengers off the train.",
+  "r_ticket": "Mr Lane, berth eleven, says the conductor kept his ticket.",
+  "r_star": "Tickets punched before Harrow have a star. After Harrow, a cross. Two punches, so two conductors.",
+  "r_change": "Crew sheet. Harrow Junction, ten past two: \"Oakes off, Strake on.\" Strake's signed. Oakes hasn't.",
+  "r_neck": "A pale line round the back of Mr Lane's neck, where a whistle cord goes.",
+  "r_legs": "Mrs Firth saw Mr Lane come down the corridor at sixty miles an hour with a full cup. He never touched the rail.",
+  "r_minutes": "Mr Lane: \"We were four minutes down at Harrow.\" Nobody had asked him.",
+  "r_bed": "Berth eleven's been made up, with the corners folded railway fashion. The other ten look as if there's been a fight.",
+  "r_coal": "The coal's heaped up at the front of the tender. A fireman digs from the front. It ought to be a hole.",
+  "r_cap": "A conductor's cap, under the coal. \"B. OAKES\" in the lining. There's more than a cap.",
+  "r_jem": "Jem Rudge was asleep in the van from Harrow to the bridge. \"The conductor said he'd mind the fire for me. Decent of him.\"",
+  "r_buttons": "Brass buttons in the ash pan. V.C.R. Somebody's burned a uniform.",
+  "r_dust": "Mr Lane's hands are scrubbed pink. There's coal dust in his ears.",
+  "r_mail": "The registered mail sack's been opened, and wired shut again by somebody who's done it often.",
+  "r_note": "Oakes's notebook: \"Mail short again. Always L.S. nights. Will put it to him at Harrow.\"",
+  "r_tweedy": "The Reverend Tweedy was in the corridor at half past two with a bag that moved."
+ },
+ "conclusions": [
+  {
+   "id": "conductor",
+   "question": "eleven",
+   "statement": "Mr Lane isn't a passenger. He's the second conductor, without his uniform.",
+   "from": [
+    "r_neck",
+    "r_legs",
+    "r_minutes",
+    "r_bed",
+    "r_dust",
+    "r_star"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "dodger",
+   "question": "eleven",
+   "statement": "Mr Lane's a fare-dodger, and he picked a bad night for it.",
+   "from": [
+    "r_ticket",
+    "r_count",
+    "r_bed"
+   ]
+  },
+  {
+   "id": "coal",
+   "question": "oakes",
+   "statement": "Oakes never got off at Harrow. He's under the coal.",
+   "from": [
+    "r_change",
+    "r_coal",
+    "r_cap",
+    "r_jem"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "home",
+   "question": "oakes",
+   "statement": "Oakes got off at Harrow, went home, and forgot to sign.",
+   "from": [
+    "r_change",
+    "r_star",
+    "r_count"
+   ]
+  },
+  {
+   "id": "mail",
+   "question": "motive",
+   "statement": "Strake had been robbing the mail. Oakes told him so at Harrow, and Strake burned what he'd been wearing.",
+   "from": [
+    "r_mail",
+    "r_note",
+    "r_buttons",
+    "r_star"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "vicar",
+   "question": "motive",
+   "statement": "The Reverend's got the registered mail in that bag.",
+   "from": [
+    "r_tweedy",
+    "r_mail",
+    "r_coal"
+   ]
+  }
+ ],
+ "hints": {
+  "eleven": [
+   "inez: One of those people's been on a lot of trains.",
+   "inez: Watch how they stand when it jolts."
+  ],
+  "oakes": [
+   "inez: Who got off at Harrow? Who says so?"
+  ],
+  "motive": [
+   "inez: What's a night train carry, besides people?"
+  ],
+  "none": [
+   "inez: Start by counting. Then count again, and look at who's helping."
+  ]
+ },
+ "report": {
+  "conductor": "inez: So nobody saw the conductor leave, because he's stood there holding a suitcase.",
+  "dodger": "inez: I've known men do worse for eleven shillings.",
+  "coal": "inez: ... I'll get a shovel. No. I'll get a constable, and *he'll* get a shovel.",
+  "home": "inez: I rang his wife. She's got his breakfast on.",
+  "mail": "inez: Letters. He'd have got eighteen months for letters.",
+  "vicar": "inez: I've looked in the bag. I'm not going to tell you. I want you to have it fresh."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "CONDUCTOR FOUND AMONG PASSENGERS",
+   "press": "Mr Lionel Strake, 36, relief conductor on the Vesper sleeper, was yesterday charged with the murder of Mr Abraham Oakes, 58, whom he had relieved. Mr Oakes's daughter will be married on Saturday as arranged. The footplate crew will walk her in.",
+   "line": "At Vesper Central he counted the passengers, and then counted who was counting.",
+   "after": [
+    "add k_standing 1",
+    "set k_jem_friend"
+   ]
+  },
+  "collapse": {
+   "title": "\"LANE\" CATCHES CONNECTION",
+   "press": "A passenger detained at Vesper Central was allowed to proceed yesterday for want of evidence. He knew the platform.",
+   "line": "At Vesper Central he knew his man, and watched him board.",
+   "after": [
+    "add k_standing -1",
+    "set k_strake_free"
+   ]
+  },
+  "wrong": {
+   "title": "SLEEPER: MAN CHARGED",
+   "press": "A man has been charged in connection with events on the Vesper sleeper. The company regrets that it is one conductor short. It believes that it is only one.",
+   "line": "At Vesper Central he arrested somebody who had a ticket.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_strake_free"
+   ]
+  },
+  "open": {
+   "title": "SLEEPER ARRIVES EARLY",
+   "press": "The night sleeper reached Vesper on Thursday with a full complement and one over. The company has put it down to popularity.",
+   "line": "At Vesper Central he put it down to arithmetic.",
+   "after": [
+    "set k_strake_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Berth Eleven",
+ "subtitle": "Vesper Central, platform two",
+ "clock": "6:50",
+ "card": "The night sleeper left with ten passengers. It has arrived with eleven, and nobody on it will admit to being the other one.",
+ "start_scene": "platform",
+ "recon": {
+  "scene": "platform",
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who did it?",
+    "options": [
+     [
+      "tweedy",
+      "The Reverend"
+     ],
+     [
+      "jem",
+      "Jem Rudge"
+     ],
+     [
+      "lane",
+      "Mr Lane"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Where did Oakes end up?",
+    "options": [
+     [
+      "harrow",
+      "Off, at Harrow"
+     ],
+     [
+      "bank",
+      "Thrown from the train"
+     ],
+     [
+      "coal",
+      "Under the coal"
+     ]
+    ]
+   },
+   {
+    "id": "as",
+    "ask": "Dressed as what?",
+    "options": [
+     [
+      "passenger",
+      "A passenger"
+     ],
+     [
+      "uniform",
+      "A conductor"
+     ],
+     [
+      "crew",
+      "A fireman"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And then?",
+    "options": [
+     [
+      "bed",
+      "Went back to bed"
+     ],
+     [
+      "burn",
+      "Burned the uniform and took berth eleven"
+     ],
+     [
+      "ran",
+      "Jumped off at the bridge"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "harrow"
+    },
+    "beat": 0,
+    "show": "tender",
+    "text": "Oakes steps down at Harrow in his shirtsleeves, in November, and walks away from his coat, his wife and his signature. The coal heaps itself up for no reason."
+   },
+   {
+    "when": {
+     "door": "bank"
+    },
+    "beat": 0,
+    "show": "tender",
+    "text": "Something goes over the side into the dark. In the tender, the coal's still piled up at the wrong end."
+   },
+   {
+    "when": {
+     "who": "tweedy"
+    },
+    "beat": 1,
+    "show": "bag",
+    "text": "The Reverend lifts the shovel. He puts down the bag to do it. By the time he looks round, Ezekiel has got as far as the door. He'd never have left him."
+   },
+   {
+    "when": {
+     "who": "jem"
+    },
+    "beat": 1,
+    "show": "tender",
+    "text": "Jem buries him. Then, at the bridge, he goes back to the same heap and starts digging. He'd have known where not to."
+   },
+   {
+    "when": {
+     "as": "passenger"
+    },
+    "beat": 1,
+    "show": "tender",
+    "text": "A man in a good overcoat walks through to the engine. The driver turns round and asks him what he thinks he's doing. That didn't happen."
+   },
+   {
+    "when": {
+     "who": "lane",
+     "as": "crew"
+    },
+    "beat": 1,
+    "show": "tender",
+    "text": "A fireman. But the fireman's asleep in the van, and it's a conductor who's told him to be."
+   },
+   {
+    "when": {
+     "after": "bed"
+    },
+    "beat": 2,
+    "show": "ash",
+    "text": "He goes to bed. In the ash pan six brass buttons are sitting in the clinker, and nobody's put them there."
+   },
+   {
+    "when": {
+     "after": "ran"
+    },
+    "beat": 2,
+    "show": "count",
+    "text": "He jumps. The train comes in with ten passengers, and we're all at home having breakfast."
+   }
+  ],
+  "paths": {
+   "harrow": [
+    [
+     2.0,
+     0,
+     0.4
+    ],
+    [
+     4.4,
+     0,
+     0.2
+    ],
+    [
+     6.4,
+     0,
+     -0.6
+    ]
+   ],
+   "bank": [
+    [
+     2.0,
+     0,
+     0.4
+    ],
+    [
+     4.4,
+     0,
+     0.2
+    ],
+    [
+     6.4,
+     0,
+     -0.6
+    ]
+   ],
+   "coal": [
+    [
+     2.0,
+     0,
+     0.4
+    ],
+    [
+     4.4,
+     0,
+     0.2
+    ],
+    [
+     6.8,
+     0,
+     -0.7
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "tweedy": "clasp",
+   "jem": "cross",
+   "lane": "stand"
+  },
+  "sounds": {
+   "burn": "steam",
+   "bed": "open",
+   "ran": "knock_pipe"
+  },
+  "beats": [
+   {
+    "cam": [
+     2.4,
+     1.7,
+     3.6
+    ],
+    "look": [
+     6.2,
+     1.2,
+     -0.8
+    ]
+   },
+   {
+    "cam": [
+     9.0,
+     1.8,
+     2.2
+    ],
+    "look": [
+     6.8,
+     1.5,
+     -1.2
+    ]
+   },
+   {
+    "cam": [
+     11.8,
+     1.5,
+     1.4
+    ],
+    "look": [
+     9.4,
+     0.6,
+     -1.2
+    ]
+   }
+  ],
+  "marks": {
+   "tender": [
+    [
+     6.4,
+     2.7,
+     1.6
+    ],
+    [
+     7.6,
+     2.2,
+     -2.6
+    ]
+   ],
+   "bag": [
+    [
+     -0.6,
+     1.3,
+     3.2
+    ],
+    [
+     -1.6,
+     0.2,
+     2.0
+    ]
+   ],
+   "ash": [
+    [
+     10.2,
+     1.1,
+     0.2
+    ],
+    [
+     10.4,
+     0.05,
+     -1.1
+    ]
+   ],
+   "count": [
+    [
+     7.0,
+     1.8,
+     3.8
+    ],
+    [
+     -2.0,
+     1.2,
+     0.6
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. A conductor walks forward with a shovel, and a passenger walks back with a cup of tea. It's the same walk. He doesn't touch the rail.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "platform",
+  "accusable": [
+   [
+    "lane",
+    "Mr Lane, berth eleven"
+   ],
+   [
+    "jem",
+    "Jem Rudge"
+   ],
+   [
+    "tweedy",
+    "The Reverend Tweedy"
+   ],
+   [
+    "nobody",
+    "Nobody. It's a miscount"
+   ]
+  ],
+  "charge": {
+   "lane": {
+    "elements": [
+     "identity",
+     "body",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "body",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "r_x_walk",
+    "name": "A full cup, and a man who never touched the rail",
+    "against": [
+     "lane"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": [
+     "note:r_legs",
+     "note:r_neck"
+    ]
+   },
+   {
+    "id": "r_x_slip",
+    "name": "What a glove salesman knows about signals",
+    "against": [
+     "lane"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": "lane_slip"
+   },
+   {
+    "id": "r_x_jem",
+    "name": "\"What's he doing in a hat?\"",
+    "against": [
+     "lane"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": "jem_ident"
+   },
+   {
+    "id": "r_x_tune",
+    "name": "\"Abide With Me\", flat",
+    "against": [
+     "lane"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": "tweedy_ident"
+   },
+   {
+    "id": "r_x_cap",
+    "name": "Abraham Oakes, and where he was",
+    "against": [
+     "lane",
+     "jem",
+     "tweedy"
+    ],
+    "proves": [
+     "body"
+    ],
+    "when": "note:r_cap"
+   },
+   {
+    "id": "r_x_sheet",
+    "name": "One signature missing at Harrow, and a coat on a hook",
+    "against": [
+     "lane",
+     "jem"
+    ],
+    "proves": [
+     "body"
+    ],
+    "when": [
+     "note:r_change",
+     "note:r_note"
+    ]
+   },
+   {
+    "id": "r_x_note",
+    "name": "\"Always L.S. nights\"",
+    "against": [
+     "lane"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:r_note"
+   },
+   {
+    "id": "r_x_mail",
+    "name": "A mail sack, wired by an expert",
+    "against": [
+     "lane",
+     "jem",
+     "tweedy"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:r_mail"
+   },
+   {
+    "id": "r_x_buttons",
+    "name": "Six brass buttons",
+    "against": [
+     "lane"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:r_buttons"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "lane",
+  "words": {
+   "ask": "The bell stops everyone in the middle of what they were complaining about. \"Right,\" says Rook. \"Which one of you isn't here?\"",
+   "wait": "Not yet.",
+   "put": "What do you tell the platform?",
+   "done": "All change, please.",
+   "cross": "Mr Lane sets down his case, squarely, behind the yellow line. He looks at %s.\\n\\n\"%s\"",
+   "lie": "Lie, on the record"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_jem 8",
+  "add nerve_tweedy 9",
+  "add nerve_firth 9",
+  "add nerve_lane 8"
+ ]
+}

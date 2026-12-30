@@ -1,0 +1,378 @@
+# SPOILERS. Mr Lane is Strake, the relief conductor, out of his burned uniform. The man he relieved is under the coal.
+@case
+title: Berth Eleven
+subtitle: Vesper Central, platform two
+clock: 6:50
+start: platform
+card: The night sleeper left with ten passengers. It has arrived with eleven, and nobody on it will admit to being the other one.
+@notes
+r_count: Ten tickets in the conductor's wallet. Eleven passengers off the train.
+r_ticket: Mr Lane, berth eleven, says the conductor kept his ticket.
+r_star: Tickets punched before Harrow have a star. After Harrow, a cross. Two punches, so two conductors.
+r_change: Crew sheet. Harrow Junction, ten past two: "Oakes off, Strake on." Strake's signed. Oakes hasn't.
+r_neck: A pale line round the back of Mr Lane's neck, where a whistle cord goes.
+r_legs: Mrs Firth saw Mr Lane come down the corridor at sixty miles an hour with a full cup. He never touched the rail.
+r_minutes: Mr Lane: "We were four minutes down at Harrow." Nobody had asked him.
+r_bed: Berth eleven's been made up, with the corners folded railway fashion. The other ten look as if there's been a fight.
+r_coal: The coal's heaped up at the front of the tender. A fireman digs from the front. It ought to be a hole.
+r_cap: A conductor's cap, under the coal. "B. OAKES" in the lining. There's more than a cap.
+r_jem: Jem Rudge was asleep in the van from Harrow to the bridge. "The conductor said he'd mind the fire for me. Decent of him."
+r_buttons: Brass buttons in the ash pan. V.C.R. Somebody's burned a uniform.
+r_dust: Mr Lane's hands are scrubbed pink. There's coal dust in his ears.
+r_mail: The registered mail sack's been opened, and wired shut again by somebody who's done it often.
+r_note: Oakes's notebook: "Mail short again. Always L.S. nights. Will put it to him at Harrow."
+r_tweedy: The Reverend Tweedy was in the corridor at half past two with a bag that moved.
+@concl
+conductor | eleven | *! | r_neck r_legs r_minutes r_bed r_dust r_star | Mr Lane isn't a passenger. He's the second conductor, without his uniform.
+dodger | eleven | | r_ticket r_count r_bed | Mr Lane's a fare-dodger, and he picked a bad night for it.
+coal | oakes | *! | r_change r_coal r_cap r_jem | Oakes never got off at Harrow. He's under the coal.
+home | oakes | | r_change r_star r_count | Oakes got off at Harrow, went home, and forgot to sign.
+mail | motive | *! | r_mail r_note r_buttons r_star | Strake had been robbing the mail. Oakes told him so at Harrow, and Strake burned what he'd been wearing.
+vicar | motive | | r_tweedy r_mail r_coal | The Reverend's got the registered mail in that bag.
+@hints
+eleven: One of those people's been on a lot of trains.;;Watch how they stand when it jolts.
+oakes: Who got off at Harrow? Who says so?
+motive: What's a night train carry, besides people?
+none: Start by counting. Then count again, and look at who's helping.
+@report
+conductor: So nobody saw the conductor leave, because he's stood there holding a suitcase.
+dodger: I've known men do worse for eleven shillings.
+coal: ... I'll get a shovel. No. I'll get a constable, and *he'll* get a shovel.
+home: I rang his wife. She's got his breakfast on.
+mail: Letters. He'd have got eighteen months for letters.
+vicar: I've looked in the bag. I'm not going to tell you. I want you to have it fresh.
+@talk lane nerve=8 lawyer="I believe I'm entitled to a solicitor. I believe it's on the back of the ticket."
+> open
+lane: Lane. Commercial traveller. I really must be getting on.
+silas: What do you travel in?
+lane: Trains. ... Ladies' gloves. {tell swallow}
+> again
+lane: Is this going to take long? There's a connection at 7.14.
+> ask ticket | May I see your ticket?
+lane: The conductor kept it. They do, on the sleeper. {jot r_ticket} {tell eyes_away} {lie .4}
+>> silence
+lane: You'd have to ask him. He got off at Harrow. {tell breath_hold}
+> ask night | How was your night?
+lane: Quite comfortable. We were four minutes down at Harrow, and we made it up on the bank. {jot r_minutes}
+silas: Did we.
+lane: One notices. {tell swallow}
+> ask conductor | What was the conductor like?
+lane: Which one? {tell breath_hold}
+lane: I mean, was there more than one? I was asleep. {lie .7} {tell eyes_away}
+> ask gloves | What size am I? | when: believe:conductor
+lane: I beg your pardon?
+silas: In gloves. You're in ladies' gloves. What size is Sergeant Rook?
+lane: ... Medium. {tell swallow} {do set lane_gloves}
+> ask trap | The guard's blown for the 7.14 and the starter's still at red. | when: believe:conductor | do: method bluff 1
+lane: He can't, he'll foul the... {tell lean_forward}
+lane: He'll... I read a good deal. About trains. {tell breath_hold} {do set lane_slip}
+> fallback charm
+lane: Very good of you. Is that my train?
+> fallback provoke
+lane: I shall write to the company.
+> fallback flatter
+lane: One tries to keep neat.
+> fallback silence
+lane: (He looks at the platform clock, and then at where his watch isn't.) {if !lane_watch} {do set lane_watch}
+lane: Eleven minutes.
+> fallback lie
+lane: Really? That's not in the timetable.
+> show r_buttons
+lane: Buttons. I couldn't say. Gloves are more my... {tell swallow}
+> show r_neck
+lane: I burn easily. {tell hand_still} {lie .6}
+> show *
+lane: You want Lost Property.
+@talk firth nerve=9
+> open
+firth: Odette Firth. I write crime novels. I'd like to say straight away that this isn't one of mine. Mine have a butler.
+> again
+firth: Have you got to the bit with the timetable?
+> ask night | Did you sleep?
+firth: Never do. I leave my door on the hook and I watch. It's not nosiness, it's tax-deductible.
+firth: Mr Lane went by about three with a full cup of tea. Sixty miles an hour, over the points. He never touched the rail. I thought: sailor. {jot r_legs}
+> ask vicar | Anyone else about?
+firth: The Reverend, half past two, with a bag. The bag moved. I've written it down in case it's a plot. {jot r_tweedy}
+> ask conductors | Did you see the conductor change over?
+firth: I heard it. Two men in the vestibule at Harrow. One of them said, "Not again, Lionel." Then the whistle, and then only one pair of feet. {do set firth_heard}
+>> flatter | ask: You ought to be doing my job.
+firth: I'd be dreadful. I always want it to be the nice one. {tell smile_late}
+> fallback charm
+firth: Oh, that's good. Say it again, I'll use it.
+> fallback provoke
+firth: Darling, I've had reviews.
+> fallback flatter
+firth: Which one have you read? ... No. I thought not.
+> fallback silence
+firth: Chapter end. Very effective.
+> fallback lie
+firth: Now *that* I don't believe, and I wrote "The Severed Aunt".
+> show *
+firth: Don't tell me. No, do. No, don't.
+@talk tweedy nerve=9
+> open
+tweedy: Alban Tweedy. St Osyth's. I've done nothing wrong. I've done something *slightly* wrong.
+> again
+tweedy: I've been praying it's not about the bag.
+> ask bag | What's in the bag?
+tweedy: Vestments. {tell eyes_away} {lie .6}
+>> silence
+tweedy: His name's Ezekiel. He's a tortoise. They wanted a *dog fare*. {tell swallow} {do set tortoise}
+>> charm
+tweedy: He's a tortoise. He's ninety. He gets low if he's left. {tell breath_hold} {do set tortoise}
+> ask night | You were in the corridor at half past two.
+tweedy: He likes a turn after midnight. We met the conductor coming back from the engine end. Black as your hat. He said, "Mind your robes, Father." I'm not a Father. {do set tweedy_saw}
+> ask know | Would you know that conductor again? | when: tweedy_saw
+tweedy: I only saw the uniform. That's a dreadful thing to say about a man, isn't it? One sees the uniform.
+tweedy: He whistled, though. Through his teeth. "Abide With Me". Rather flat. {do set tweedy_tune}
+> ask whistle | Listen to Mr Lane for a moment. | when: tweedy_tune; believe:conductor
+tweedy: ... Oh, my goodness. That's flat. {do set tweedy_ident} {tell breath_hold}
+> fallback charm
+tweedy: Bless you.
+> fallback provoke
+tweedy: I forgive you. It's a reflex.
+> fallback flatter
+tweedy: Oh, it's only a small parish.
+> fallback silence
+tweedy: ... He likes lettuce.
+> fallback lie
+tweedy: I'd rather you didn't tell me that. I'd have to do something about it.
+> show *
+tweedy: Is it evidence? Should I not be touching it?
+@talk jem nerve=8
+> open
+jem: Jem Rudge. Fireman. If it's about the smoke, that's what it does.
+> again
+jem: I'm on again at eight.
+> ask fire | You had the fire all night?
+jem: Course I did. {tell eyes_away} {lie .5}
+>> silence
+jem: ... All bar Harrow to the bridge. I had my head down in the van. The conductor said he'd mind it for me. Decent of him. {jot r_jem}
+>> provoke | ask: Your driver says otherwise.
+jem: He'd not. He'd... All right. I was asleep. The conductor offered. {jot r_jem}
+> ask which | Which conductor?
+jem: Strake. Lionel. The new one. Whistles.
+jem: I came back and the coal'd been moved about. I thought, he's keen. {do set jem_moved}
+> ask oakes | And Oakes?
+jem: Bram? Went off at Harrow, didn't he? He'd usually shout up. He's got a daughter getting married. He'd usually shout up. {tell breath_hold}
+> ask know_strake | Can you see Strake here now? | when: believe:conductor
+jem: No, he'll be... Hang on. {tell lean_forward}
+jem: What's he doing in a *hat*? {do set jem_ident}
+> fallback charm
+jem: You want to stand on that side, it's warmer.
+> fallback provoke
+jem: I've a shovel, mate.
+> fallback flatter
+jem: It's only digging.
+> fallback silence
+jem: She ticks when she cools. Hear that?
+> fallback lie
+jem: News to me.
+> show r_cap
+jem: That's Bram's. {tell breath_hold} Where was that? ... I've been stood on him. I've been stood on him since Harrow.
+> show *
+jem: Not mine. Mine'd be dirtier.
+@talk inez
+> open
+inez: Ten tickets, eleven people. I've counted them four times. I've started counting myself.
+> again
+inez: They all want their breakfast. So do I.
+> ask view | What do you think?
+inez: Everyone's cross. One of them's helping. He told a porter where to put the steps.
+> ask end | I want all of them where I can see them.
+inez: Station bell, on the lamp post. Ring it and they'll stand still. They think it means something.
+> fallback charm
+inez: Mind the gap.
+> fallback provoke
+inez: I'll put you on the 7.14.
+> fallback flatter
+inez: First class, that.
+> fallback silence
+inez: That's not steam. That's my breath.
+> fallback lie
+inez: And I'm the Flying Scotswoman.
+> show *
+inez: And where does that change?
+@person lane Mr Lane | tenor_neat | stand
+{"sex":"m","h":1.75,"skin":"#d9b09a","age":0.38,"width":0.95,"jaw":0.95,"chin":0.9,"nose":1.08,"hair":"slick","hair_c":"#4a3828","brow_thick":0.35,"iris":"#6a6a5a","curl":0.4,"outfit":{"kind":"coat","color":"#6a6252","legs":"#1a1e28","shirt":"#c8c2b2","tie":"#5a4a3a","length":0.35}}
+Is there a delay?;;Stand clear, plea... excuse me.;;I've one of those faces.
+@person firth Odette Firth | alto_smoke | cross
+{"sex":"f","h":1.72,"skin":"#c99a80","age":0.58,"width":0.95,"cheek":1.15,"nose":1.15,"lips":1.05,"hair":"bob","hair_c":"#3a2a26","brow_thick":0.35,"iris":"#5a7a6a","curl":0.55,"outfit":{"kind":"coat","color":"#2f5a52","length":0.42,"legs":"#2a2628","shirt":"#c8b890"}}
+Do I look like a suspect? Say yes.;;I'm studying you too, you know.;;Which eye?
+@person tweedy Reverend Alban Tweedy | tenor_soft | clasp
+{"sex":"m","h":1.68,"skin":"#dcb49e","age":0.7,"width":1.0,"jaw":0.85,"chin":0.8,"nose":1.05,"fat":0.35,"ruddy":1.2,"hair":"short","hair_c":"#cfcabe","brow_thick":0.4,"iris":"#6a86a0","curl":0.6,"outfit":{"kind":"coat","color":"#17181b","length":0.35,"legs":"#17181b","shirt":"#17181b"}}
+Oh dear. Is it lettuce?;;I'm told I look guilty. It's the eyebrows.;;Peace be... yes?
+@person jem Jem Rudge | bass_gravel | cross
+{"sex":"m","h":1.79,"skin":"#8f6a56","age":0.4,"width":1.05,"jaw":1.1,"nose":1.1,"stubble":0.9,"hair":"short","hair_c":"#1f1a18","brow_thick":0.6,"iris":"#4a3a2a","curl":0.7,"build":1.15,"knuckle":0.7,"outfit":{"kind":"jacket","color":"#26282c","legs":"#24262a","shirt":"#5a5a58","buttons":3}}
+It's soot.;;Want some? There's plenty.;;What?
+@scene platform
+name Vesper Central, platform two
+ambience rain_roof
+music night
+floor_sound stone
+spawn 6.6,3.4,60
+from sleeper -4.4,0.3,180
+enter silas: Steam, wet wool, and eleven people being patient at each other.
+env sky=#54636e ambient=#5e6c74 ambient_energy=0.7 fog=0.036 fog_color=#b4bec2 exposure=1.05
+rain 0,6.6,-6.0,30,4
+room 0,0 30x11 h=6.4 wall=brick floor=concrete wet_floor=true trim=false skip=n
+block iron 0,6.3,1.6 30,0.2,7.4
+block iron -9,3.1,1.0 0.22,6.2,0.22
+block iron -3,3.1,1.0 0.22,6.2,0.22
+block iron 3,3.1,1.0 0.22,6.2,0.22
+block iron 9,3.1,1.0 0.22,6.2,0.22
+block brick 0,3,-9.5 30,7,0.4
+sleeping_car -5.2,0,-3.0 id=sleeper_out
+ name The night sleeper
+ fixed
+ look VESPER COAST RAILWAY, in gold, on a green that used to be proud of itself.
+door -4.4,0.22,-1.52 id=carriage_door
+ name The carriage door
+ fixed
+ look Still warm inside. It smells of blankets.
+ use Step up into the sleeper | do: goto sleeper; time 1 | sound: open
+engine_tender 7.6,0,-3.0 id=tender
+ name The tender
+ fixed
+ look Coal, up to the top board. After a hundred and ninety miles.
+ d 0.2,2.2,0.6,1.3 note r_coal
+ use Climb up and dig: It takes four minutes. Then it's a cap, and then it isn't a cap. | when: !note:r_cap; note:r_coal | do: note r_cap; time 4; act dug_the_coal
+ash_pan 10.4,0.02,-1.1 rot=20 id=ash
+ name The ash pan
+ look Raked out on the platform, still ticking.
+ d 0,0.06,0,0.5 note r_buttons
+ smell Clinker. And burnt wool, which isn't fuel.
+lamp -9,4.4,1.4 e=6 r=9
+lamp -1.0,4.4,1.8 e=6 r=9
+lamp 6.4,4.4,1.8 e=6 r=9
+lamp 11.5,3.6,0.4 e=4 r=7 c=#ff9a5a
+street_lamp 5.0,0,2.6 id=bell_post
+ name The station bell
+ fixed
+ look It hangs off the lamp post, on a chain worn thin by people who enjoy it.
+ hearing Ring it, and say who doesn't belong
+pew -8.4,0,4.4 rot=180
+pew 0.2,0,4.4 rot=180
+trunk_box 2.0,0,2.2 rot=20
+satchel -1.6,0,2.0 rot=-40 id=tortoise_bag
+ name The Reverend's bag
+ look It's moving, but not very fast.
+ open Have a look: A tortoise. He looks at me as if I'd interrupted a sermon.
+crate 12.6,0,3.6 rot=10
+wall_clock 0,3.6,5.36 rot=180 s=2 clock=true
+person lane stand 2.8,0.2 yaw=30
+ head note r_neck
+ hand_l note r_dust
+ chest The coat's a good one. The initials in the lining aren't L.
+ feet Railway boots, blacked. He's got ladies' gloves in the case and railway boots on his feet.
+person firth cross -3.0,2.4 yaw=60
+ hand_r A notebook. She's drawn all of us. She's been kind to me and accurate about Rook.
+person tweedy clasp -0.6,1.2 yaw=30
+ head He keeps glancing at his bag, and then at heaven, and then at his bag.
+person jem cross 9.2,0.6 yaw=-40
+ head White rings where his goggles go. He looks permanently astonished.
+person inez pockets 5.4,0.8 yaw=30
+ head She's moving her lips. ... Nine, ten, eleven.
+@scene sleeper
+name The night sleeper
+ambience rain_roof
+music night
+spawn 5.4,0.75,85
+enter silas: Ten doors, and then one more.
+env sky=#54636e ambient=#524c44 ambient_energy=0.5 fog=0.018 fog_color=#c8b89c exposure=1.05
+room 0,0 13x3.2 h=2.5 wall=wood_mid floor=rug ceil=plaster_cream dado=wood_dark trim=true
+open e 0.8 fill=door id=off
+ name The way out
+ use Step down to the platform | do: goto platform; time 1 | sound: open
+open s -4.0 fill=window_factory y=0.95 h=1.1
+open s -0.6 fill=window_factory y=0.95 h=1.1
+open s 2.8 fill=window_factory y=0.95 h=1.1
+lamp 3.6,2.2,0.4 e=2.0 r=4.5
+lamp 0,2.2,0.4 e=2.0 r=4.5
+lamp -3.8,2.2,0.2 e=2.4 r=4.5
+berth_bed 3.6,0,-1.05
+berth_bed 1.2,0,-1.05
+berth_bed -1.2,0,-1.05 id=berth_ten
+ name Berth ten
+ fixed
+ look Blankets everywhere. Someone's fought this bed, and lost.
+berth_neat -4.4,0,-1.05 id=berth_eleven
+ name Berth eleven
+ fixed
+ look The only tidy thing on the train.
+ d 0,0.6,0.1,0.9 note r_bed
+block wood_dark 2.4,1.25,-1.05 0.06,2.5,1.1
+block wood_dark 0,1.25,-1.05 0.06,2.5,1.1
+block wood_dark -2.6,1.25,-1.05 0.06,2.5,1.1
+desk -5.8,0,0.5 rot=90
+satchel -5.8,0.757,0.8 rot=70 id=wallet
+ name The conductor's wallet
+ look Leather, long as a loaf. Tickets, crew sheet, a pencil.
+ open Count the tickets | note r_count
+paper_sheet -5.75,0.758,0.45 rot=80 id=punched
+ name Used tickets
+ look Ten little pasteboards, all with a hole in.
+ d 0,0,0,0.25 note r_star
+clip_paper -5.8,0.758,0.1 rot=100 id=sheet
+ name The crew sheet
+ look Ruled by someone who likes ruling.
+ d 0,0,0,0.25 note r_change
+mail_sack -3.2,0,0.95 rot=20 id=mailbag
+ name A mail sack
+ fixed
+ look REGISTERED. It sags where it shouldn't.
+ d 0,0.7,0,0.4 note r_mail
+overcoat 6.1,0,-1.0 rot=-90 id=oakes_coat
+ name A railway greatcoat
+ look On its hook. It's November. Nobody walks home from Harrow without his coat.
+ open Go through the pockets | note r_note
+teacup 0.4,0.92,1.3 rot=20
+@recon
+{"scene":"platform","slots":[
+{"id":"who","ask":"Who did it?","options":[["tweedy","The Reverend"],["jem","Jem Rudge"],["lane","Mr Lane"]]},
+{"id":"door","ask":"Where did Oakes end up?","options":[["harrow","Off, at Harrow"],["bank","Thrown from the train"],["coal","Under the coal"]]},
+{"id":"as","ask":"Dressed as what?","options":[["passenger","A passenger"],["uniform","A conductor"],["crew","A fireman"]]},
+{"id":"after","ask":"And then?","options":[["bed","Went back to bed"],["burn","Burned the uniform and took berth eleven"],["ran","Jumped off at the bridge"]]}],
+"misfits":[
+{"when":{"door":"harrow"},"beat":0,"show":"tender","text":"Oakes steps down at Harrow in his shirtsleeves, in November, and walks away from his coat, his wife and his signature. The coal heaps itself up for no reason."},
+{"when":{"door":"bank"},"beat":0,"show":"tender","text":"Something goes over the side into the dark. In the tender, the coal's still piled up at the wrong end."},
+{"when":{"who":"tweedy"},"beat":1,"show":"bag","text":"The Reverend lifts the shovel. He puts down the bag to do it. By the time he looks round, Ezekiel has got as far as the door. He'd never have left him."},
+{"when":{"who":"jem"},"beat":1,"show":"tender","text":"Jem buries him. Then, at the bridge, he goes back to the same heap and starts digging. He'd have known where not to."},
+{"when":{"as":"passenger"},"beat":1,"show":"tender","text":"A man in a good overcoat walks through to the engine. The driver turns round and asks him what he thinks he's doing. That didn't happen."},
+{"when":{"who":"lane","as":"crew"},"beat":1,"show":"tender","text":"A fireman. But the fireman's asleep in the van, and it's a conductor who's told him to be."},
+{"when":{"after":"bed"},"beat":2,"show":"ash","text":"He goes to bed. In the ash pan six brass buttons are sitting in the clinker, and nobody's put them there."},
+{"when":{"after":"ran"},"beat":2,"show":"count","text":"He jumps. The train comes in with ten passengers, and we're all at home having breakfast."}],
+"paths":{"harrow":[[2.0,0,0.4],[4.4,0,0.2],[6.4,0,-0.6]],"bank":[[2.0,0,0.4],[4.4,0,0.2],[6.4,0,-0.6]],"coal":[[2.0,0,0.4],[4.4,0,0.2],[6.8,0,-0.7]]},
+"figures":{},"poses":{"tweedy":"clasp","jem":"cross","lane":"stand"},"sounds":{"burn":"steam","bed":"open","ran":"knock_pipe"},
+"beats":[{"cam":[2.4,1.7,3.6],"look":[6.2,1.2,-0.8]},{"cam":[9.0,1.8,2.2],"look":[6.8,1.5,-1.2]},{"cam":[11.8,1.5,1.4],"look":[9.4,0.6,-1.2]}],
+"marks":{"tender":[[6.4,2.7,1.6],[7.6,2.2,-2.6]],"bag":[[-0.6,1.3,3.2],[-1.6,0.2,2.0]],"ash":[[10.2,1.1,0.2],[10.4,0.05,-1.1]],"count":[[7.0,1.8,3.8],[-2.0,1.2,0.6]]},
+"fits":{"text":"Nothing argues. A conductor walks forward with a shovel, and a passenger walks back with a cup of tea. It's the same walk. He doesn't touch the rail.","do":["set recon_fits"]}}
+@hearing platform
+guilty lane
+words ask | The bell stops everyone in the middle of what they were complaining about. "Right," says Rook. "Which one of you isn't here?"
+words wait | Not yet.
+words put | What do you tell the platform?
+words done | All change, please.
+words cross | Mr Lane sets down his case, squarely, behind the yellow line. He looks at %s.\n\n"%s"
+words lie | Lie, on the record
+accuse lane | Mr Lane, berth eleven
+accuse jem | Jem Rudge
+accuse tweedy | The Reverend Tweedy
+accuse nobody | Nobody. It's a miscount
+charge lane | identity body motive | clean | collapse
+charge * | body motive | wrong | open
+nocharge open
+x r_x_walk | A full cup, and a man who never touched the rail | lane | identity | when: note:r_legs; note:r_neck
+x r_x_slip | What a glove salesman knows about signals | lane | identity | when: lane_slip
+x r_x_jem | "What's he doing in a hat?" | lane | identity | when: jem_ident
+x r_x_tune | "Abide With Me", flat | lane | identity | when: tweedy_ident
+x r_x_cap | Abraham Oakes, and where he was | lane jem tweedy | body | when: note:r_cap
+x r_x_sheet | One signature missing at Harrow, and a coat on a hook | lane jem | body | when: note:r_change; note:r_note
+x r_x_note | "Always L.S. nights" | lane | motive | when: note:r_note
+x r_x_mail | A mail sack, wired by an expert | lane jem tweedy | motive | when: note:r_mail
+x r_x_buttons | Six brass buttons | lane | motive | when: note:r_buttons
+@outcomes
+clean | CONDUCTOR FOUND AMONG PASSENGERS | Mr Lionel Strake, 36, relief conductor on the Vesper sleeper, was yesterday charged with the murder of Mr Abraham Oakes, 58, whom he had relieved. Mr Oakes's daughter will be married on Saturday as arranged. The footplate crew will walk her in. | At Vesper Central he counted the passengers, and then counted who was counting. | after: add k_standing 1; set k_jem_friend
+collapse | "LANE" CATCHES CONNECTION | A passenger detained at Vesper Central was allowed to proceed yesterday for want of evidence. He knew the platform. | At Vesper Central he knew his man, and watched him board. | after: add k_standing -1; set k_strake_free
+wrong | SLEEPER: MAN CHARGED | A man has been charged in connection with events on the Vesper sleeper. The company regrets that it is one conductor short. It believes that it is only one. | At Vesper Central he arrested somebody who had a ticket. | after: set k_wrong_jailed; set k_strake_free
+open | SLEEPER ARRIVES EARLY | The night sleeper reached Vesper on Thursday with a full complement and one over. The company has put it down to popularity. | At Vesper Central he put it down to arithmetic. | after: set k_strake_free

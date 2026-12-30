@@ -1,0 +1,686 @@
+{
+ "notes": {
+  "b_outside": "The outside of the cake was piped yesterday, and it's hard as plaster. Nobody's touched it, bar the sword.",
+  "b_inside": "The seams are piped on the inside as well. Neat little shells. Those are still soft.",
+  "b_hatch": "There's a hatch in the table under the cake, for the lad who works the fairy lights. The cloth goes right to the floor.",
+  "b_knees": "Icing sugar on the caterer's knees. You ice a cake standing up.",
+  "b_nozzle": "A piping bag, pushed to the bottom of the kitchen bin. Number three nozzle. It makes shells.",
+  "b_wound": "A round dent over his ear, long and even. There's flour in it.",
+  "b_pin": "A marble rolling pin, scrubbed. It's the only clean thing in that kitchen.",
+  "b_hector": "Sir Hector: \"I struck him with a candlestick and pushed him in through the side.\"",
+  "b_wini": "Mrs Loame: \"I hit him with a vase and pushed him in through the side.\"",
+  "b_sticks": "Eight candlesticks on the top table, wax run down all of them and set. None's been lifted.",
+  "b_photo": "The wedding group, taken at twenty to two. Sir Hector's in it. So is Mrs Loame. They're not looking at each other.",
+  "b_card": "In his waistcoat, a menu card, pencilled: \"1.40, kitchen. Ask her about Miss Bellweather.\"",
+  "b_pudding": "Uncle Percival told the whole table about the Bellweather house. A lemon pudding, an old lady dead by morning, and a cook who left with the spoons.",
+  "b_spoon": "One silver spoon in the caterer's knife roll. It's engraved with a B.",
+  "b_refs": "Her references. Five households, one handwriting.",
+  "b_kit": "Kit Fennel, nineteen. Left on a baker's step in a flour basket, with half a sixpence.",
+  "b_two": "They each asked me about the baker's lad before they asked about the dead man."
+ },
+ "conclusions": [
+  {
+   "id": "below",
+   "question": "cake",
+   "statement": "He was put in from underneath, and sealed up from the inside by somebody who then left by the hatch.",
+   "from": [
+    "b_outside",
+    "b_inside",
+    "b_hatch",
+    "b_knees",
+    "b_nozzle"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "side",
+   "question": "cake",
+   "statement": "He was pushed in through the side, and iced over.",
+   "from": [
+    "b_hector",
+    "b_wini",
+    "b_outside"
+   ]
+  },
+  {
+   "id": "shield",
+   "question": "confess",
+   "statement": "They're both lying. Each of them thinks Kit did it, and each of them thinks he's theirs.",
+   "from": [
+    "b_hector",
+    "b_wini",
+    "b_two",
+    "b_kit",
+    "b_photo",
+    "b_sticks"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "one_true",
+   "question": "confess",
+   "statement": "One of them's telling the truth, and the other's showing off.",
+   "from": [
+    "b_hector",
+    "b_wini",
+    "b_wound"
+   ]
+  },
+  {
+   "id": "cook",
+   "question": "who",
+   "statement": "The caterer was the Bellweather cook, and he knew her by her pudding.",
+   "from": [
+    "b_pudding",
+    "b_spoon",
+    "b_refs",
+    "b_pin",
+    "b_card",
+    "b_knees"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "kit",
+   "question": "who",
+   "statement": "The lad did it. He's got the bag, the pin and the key to the kitchen.",
+   "from": [
+    "b_kit",
+    "b_pin",
+    "b_two",
+    "b_nozzle"
+   ]
+  }
+ ],
+ "hints": {
+  "cake": [
+   "inez: How do you ice the inside of a thing?",
+   "inez: Lift the tablecloth. Somebody has to say it."
+  ],
+  "confess": [
+   "inez: Two confessions, and they've made the same mistake.",
+   "inez: Who are they both looking at?"
+  ],
+  "who": [
+   "inez: What did the uncle talk about at lunch? Everyone remembers. He was that kind of uncle."
+  ],
+  "none": [
+   "inez: I've had no lunch and I'm looking at a cake I can't eat. Hurry up."
+  ]
+ },
+ "report": {
+  "below": "inez: Under the table. In a wedding. On her knees, with a piping bag. I've got to admire the finish.",
+  "side": "inez: They both say so. That's what bothers me.",
+  "shield": "inez: So he's got no parents, or he's got four.",
+  "one_true": "inez: I'll toss a coin. Hector's heads.",
+  "cook": "inez: Killed for remembering a pudding. My mother'd understand.",
+  "kit": "inez: He made me a sandwich, Silas. He cut the crusts off."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "CATERER HELD: CAKE \"IRREPLACEABLE\"",
+   "press": "Mrs Adela Quince was charged yesterday with the murder of Mr Percival Thrupp, and is to be asked about a Miss Bellweather. Two confessions were withdrawn. Mr Kit Fennel, 19, who has no family, has been invited to Sunday lunch by two of them.",
+   "line": "At the Corinthian Rooms he looked at a cake from underneath.",
+   "after": [
+    "add k_standing 1",
+    "set k_kit_friend"
+   ]
+  },
+  "collapse": {
+   "title": "WEDDING MURDER: CASE CRUMBLES",
+   "press": "Mrs Adela Quince was released last night. She has sent the family her bill.",
+   "line": "At the Corinthian Rooms he knew the recipe, and couldn't make it stand up.",
+   "after": [
+    "add k_standing -1",
+    "set k_quince_free"
+   ]
+  },
+  "wrong": {
+   "title": "ARREST AT WEDDING",
+   "press": "A person has been charged with the murder of Mr Percival Thrupp. The caterer, Mrs A. Quince, supplied sandwiches to the police, and was thanked.",
+   "line": "At the Corinthian Rooms he took somebody's word for it, and there were plenty to choose from.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_quince_free"
+   ]
+  },
+  "open": {
+   "title": "BRIDE AND GROOM \"VERY HAPPY, CONSIDERING\"",
+   "press": "Two confessions to the murder of Mr Percival Thrupp have been declined by the police as \"contradictory and rather sweet.\" The matter remains open. So does the cake.",
+   "line": "At the Corinthian Rooms he raised his glass, and said nothing.",
+   "after": [
+    "set k_quince_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [
+  [
+   "told_hector_kit",
+   "told_wini_kit",
+   "Kit"
+  ]
+ ],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Something Borrowed",
+ "subtitle": "The Corinthian Rooms",
+ "clock": "16:10",
+ "card": "The bride and groom cut the cake together. It was the groom's uncle. Since then, two people have confessed, and neither of them is pleased about the other.",
+ "start_scene": "ballroom",
+ "recon": {
+  "scene": "ballroom",
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who did it?",
+    "options": [
+     [
+      "hector",
+      "Sir Hector"
+     ],
+     [
+      "winifred",
+      "Mrs Loame"
+     ],
+     [
+      "kit",
+      "Kit"
+     ],
+     [
+      "adela",
+      "Mrs Quince"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did he get into the cake?",
+    "options": [
+     [
+      "side",
+      "Through the side"
+     ],
+     [
+      "top",
+      "In at the top"
+     ],
+     [
+      "under",
+      "From under the table"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "Hit with what?",
+    "options": [
+     [
+      "stick",
+      "A candlestick"
+     ],
+     [
+      "vase",
+      "A vase"
+     ],
+     [
+      "pin",
+      "The rolling pin"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And then?",
+    "options": [
+     [
+      "outside",
+      "Iced it over from outside"
+     ],
+     [
+      "inside",
+      "Piped it from inside, and climbed out below"
+     ],
+     [
+      "ran",
+      "Ran"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "side"
+    },
+    "beat": 0,
+    "show": "cake",
+    "text": "The figure shoves. The side of the cake goes in like a plate, and every one of Kit's roses goes with it. They're all still there."
+   },
+   {
+    "when": {
+     "door": "top"
+    },
+    "beat": 0,
+    "show": "top",
+    "text": "The figure climbs on a chair with twelve stone of uncle. The sugar bride and groom look up. They haven't moved."
+   },
+   {
+    "when": {
+     "who": [
+      "hector",
+      "winifred"
+     ]
+    },
+    "beat": 1,
+    "show": "group",
+    "text": "The arm goes up. On the top table a photograph says that at twenty to two this person was in the garden, saying cheese."
+   },
+   {
+    "when": {
+     "weapon": "stick"
+    },
+    "beat": 1,
+    "show": "sticks",
+    "text": "The candlestick comes off the table, and leaves a ring of torn wax behind it. There isn't one."
+   },
+   {
+    "when": {
+     "weapon": "vase"
+    },
+    "beat": 1,
+    "show": "wound",
+    "text": "The vase breaks. There's flour in the wound, and no china."
+   },
+   {
+    "when": {
+     "who": "kit"
+    },
+    "beat": 2,
+    "show": "shells",
+    "text": "Kit pipes the seam. His shells come out a size too big. He uses a four."
+   },
+   {
+    "when": {
+     "after": "outside"
+    },
+    "beat": 2,
+    "show": "cake",
+    "text": "Fresh icing, over yesterday's. It's still wet when the bride picks up the sword. The outside was dry as a tombstone."
+   },
+   {
+    "when": {
+     "after": "ran"
+    },
+    "beat": 2,
+    "show": "shells",
+    "text": "The figure runs. The seams gape, and Uncle Percival's elbow comes out during the soup."
+   }
+  ],
+  "paths": {
+   "side": [
+    [
+     -5.6,
+     0,
+     1.6
+    ],
+    [
+     -3.0,
+     0,
+     1.4
+    ],
+    [
+     -1.2,
+     0,
+     0.8
+    ]
+   ],
+   "top": [
+    [
+     -5.6,
+     0,
+     1.6
+    ],
+    [
+     -3.0,
+     0,
+     1.4
+    ],
+    [
+     -1.0,
+     0,
+     0.8
+    ]
+   ],
+   "under": [
+    [
+     -5.6,
+     0,
+     1.6
+    ],
+    [
+     -3.4,
+     0,
+     0.6
+    ],
+    [
+     -2.5,
+     0,
+     -0.4
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "hector": "cross",
+   "winifred": "clasp",
+   "kit": "clasp",
+   "adela": "cross"
+  },
+  "sounds": {
+   "inside": "wet",
+   "outside": "wet",
+   "ran": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     2.4,
+     1.7,
+     2.6
+    ],
+    "look": [
+     -2.4,
+     1.0,
+     0.2
+    ]
+   },
+   {
+    "cam": [
+     0.8,
+     1.6,
+     1.8
+    ],
+    "look": [
+     -1.8,
+     1.1,
+     0.0
+    ]
+   },
+   {
+    "cam": [
+     0.9,
+     1.1,
+     1.4
+    ],
+    "look": [
+     -1.2,
+     0.8,
+     -0.5
+    ]
+   }
+  ],
+  "marks": {
+   "cake": [
+    [
+     0.6,
+     1.5,
+     1.0
+    ],
+    [
+     -1.2,
+     1.1,
+     -0.4
+    ]
+   ],
+   "top": [
+    [
+     0.2,
+     2.1,
+     0.9
+    ],
+    [
+     -1.2,
+     2.3,
+     -0.8
+    ]
+   ],
+   "group": [
+    [
+     3.2,
+     1.4,
+     -1.9
+    ],
+    [
+     3.6,
+     0.85,
+     -2.8
+    ]
+   ],
+   "sticks": [
+    [
+     2.6,
+     1.5,
+     -1.5
+    ],
+    [
+     2.6,
+     0.95,
+     -3.0
+    ]
+   ],
+   "wound": [
+    [
+     0.9,
+     1.1,
+     1.2
+    ],
+    [
+     0.3,
+     0.2,
+     1.7
+    ]
+   ],
+   "shells": [
+    [
+     -0.9,
+     1.3,
+     0.7
+    ],
+    [
+     -1.2,
+     1.05,
+     -0.2
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. The cloth lifts and drops. For ten minutes the cake shakes very slightly, as if it were laughing, and then somebody comes out on her knees and goes back to her sauce.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "ballroom",
+  "accusable": [
+   [
+    "adela",
+    "Adela Quince"
+   ],
+   [
+    "kit",
+    "Kit Fennel"
+   ],
+   [
+    "hector",
+    "Sir Hector Thrupp"
+   ],
+   [
+    "winifred",
+    "Winifred Loame"
+   ],
+   [
+    "nobody",
+    "\"To the bride and groom.\""
+   ]
+  ],
+  "charge": {
+   "adela": {
+    "elements": [
+     "method",
+     "means",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "method",
+     "means"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "b_x_cake",
+    "name": "A cake iced from the inside, and a hatch",
+    "against": [
+     "adela",
+     "kit"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": [
+     "note:b_inside",
+     "note:b_hatch"
+    ]
+   },
+   {
+    "id": "b_x_knees",
+    "name": "Icing sugar on a pair of knees",
+    "against": [
+     "adela"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": "note:b_knees"
+   },
+   {
+    "id": "b_x_say",
+    "name": "What Sir Hector and Mrs Loame say they did",
+    "against": [
+     "hector",
+     "winifred"
+    ],
+    "proves": [
+     "method",
+     "means"
+    ],
+    "when": {
+     "any": [
+      "note:b_hector",
+      "note:b_wini"
+     ]
+    }
+   },
+   {
+    "id": "b_x_pin",
+    "name": "The one clean rolling pin",
+    "against": [
+     "adela",
+     "kit"
+    ],
+    "proves": [
+     "means"
+    ],
+    "when": "note:b_pin"
+   },
+   {
+    "id": "b_x_bag",
+    "name": "A number three nozzle",
+    "against": [
+     "adela"
+    ],
+    "proves": [
+     "means"
+    ],
+    "when": [
+     "note:b_nozzle",
+     "kit_shells"
+    ]
+   },
+   {
+    "id": "b_x_tell",
+    "name": "\"It was me. He was going to tell the bride.\"",
+    "against": [
+     "adela"
+    ],
+    "proves": [
+     "means",
+     "motive"
+    ],
+    "when": "adela_told"
+   },
+   {
+    "id": "b_x_pudding",
+    "name": "Miss Bellweather's pudding, and Miss Bellweather's spoon",
+    "against": [
+     "adela"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": [
+     "note:b_pudding",
+     "note:b_spoon"
+    ],
+    "tainted_when": "act:searched_quince",
+    "challenge": {
+     "q": "Who said you could go through my knives?",
+     "truth": "\"Nobody. I unbuttoned it myself.\" Rook looks at the spoon as if it had just been rude to her. It's out.",
+     "lie": "\"It was on the side.\" A good many people here have lost spoons today. It passes.",
+     "caught": "\"It was buttoned,\" says Kit, very quietly. \"She always buttons it.\" He looks as though he'd give anything not to have said it.",
+     "caught_when": "kit_shells"
+    }
+   },
+   {
+    "id": "b_x_card",
+    "name": "\"1.40, kitchen. Ask her about Miss Bellweather.\"",
+    "against": [
+     "adela"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:b_card"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "adela",
+  "words": {
+   "ask": "The spoon on the glass. Two hundred people turn round and get ready to be charmed. \"This had better be the speech,\" says Rook.",
+   "wait": "Not yet.",
+   "put": "What do you tell the wedding?",
+   "done": "Ladies and gentlemen, that's the toast.",
+   "cross": "Mrs Quince wipes her hands, and points at %s.\\n\\n\"%s\"",
+   "lie": "Lie, in front of the bride"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_adela 9"
+ ]
+}

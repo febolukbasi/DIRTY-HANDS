@@ -1,0 +1,36 @@
+{
+ "name": "Reverend Alban Tweedy",
+ "voice": "tenor_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.68,
+  "skin": "#dcb49e",
+  "age": 0.7,
+  "width": 1.0,
+  "jaw": 0.85,
+  "chin": 0.8,
+  "nose": 1.05,
+  "fat": 0.35,
+  "ruddy": 1.2,
+  "hair": "short",
+  "hair_c": "#cfcabe",
+  "brow_thick": 0.4,
+  "iris": "#6a86a0",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "coat",
+   "color": "#17181b",
+   "length": 0.35,
+   "legs": "#17181b",
+   "shirt": "#17181b"
+  }
+ },
+ "noticed": [
+  "Oh dear. Is it lettuce?",
+  "I'm told I look guilty. It's the eyebrows.",
+  "Peace be... yes?"
+ ]
+}

@@ -57,7 +57,7 @@ func run() -> void:
 					tw.parallel().tween_callback(Sound.step.bind("stone")).set_delay(s * 0.44)
 				await tw.finished
 		elif b == 1:
-			var i: int = ghost.bones["arm_l" if theory["hand"] == "left" else "arm_r"]
+			var i: int = ghost.bones["arm_l" if theory.get("hand", "right") == "left" else "arm_r"]
 			var rest: Quaternion = ghost.skel.get_bone_pose_rotation(i)
 			var up: Quaternion = rest * Quaternion(Vector3.RIGHT, -2.1)
 			var tw: Tween = create_tween()
@@ -68,10 +68,9 @@ func run() -> void:
 			Sound.play("put_down", 2.0, 0.6)
 			game.player.shake = 0.5
 		else:
-			if theory["after"] == "warm":
-				Sound.play("steam")
-			elif theory["after"] == "search":
-				Sound.play("open", 0.0)
+			var noise: String = (recon.get("sounds", {"warm": "steam", "search": "open"}) as Dictionary).get(theory.get("after", ""), "")
+			if noise != "":
+				Sound.play(noise)
 			await get_tree().create_timer(1.2, false).timeout
 		var stuck: bool = false
 		for m: Dictionary in bad:

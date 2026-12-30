@@ -1,0 +1,34 @@
+{
+ "name": "Odette Firth",
+ "voice": "alto_smoke",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.72,
+  "skin": "#c99a80",
+  "age": 0.58,
+  "width": 0.95,
+  "cheek": 1.15,
+  "nose": 1.15,
+  "lips": 1.05,
+  "hair": "bob",
+  "hair_c": "#3a2a26",
+  "brow_thick": 0.35,
+  "iris": "#5a7a6a",
+  "curl": 0.55,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2f5a52",
+   "length": 0.42,
+   "legs": "#2a2628",
+   "shirt": "#c8b890"
+  }
+ },
+ "noticed": [
+  "Do I look like a suspect? Say yes.",
+  "I'm studying you too, you know.",
+  "Which eye?"
+ ]
+}

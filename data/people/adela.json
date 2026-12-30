@@ -1,0 +1,38 @@
+{
+ "name": "Adela Quince",
+ "voice": "alto_tired",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.67,
+  "skin": "#c8957c",
+  "age": 0.65,
+  "width": 1.04,
+  "jaw": 1.05,
+  "nose": 1.05,
+  "ruddy": 1.4,
+  "fat": 0.2,
+  "hair": "bob",
+  "hair_c": "#6a625a",
+  "brow_thick": 0.4,
+  "iris": "#4a4438",
+  "curl": 0.55,
+  "knuckle": 0.6,
+  "build": 1.08,
+  "outfit": {
+   "kind": "dress",
+   "color": "#4a4f55",
+   "apron": "#d6d0c0",
+   "length": 0.36,
+   "legs": "#2e2c2e",
+   "shoes": "#1f1d1c"
+  }
+ },
+ "noticed": [
+  "You'll have to stand somewhere else.",
+  "It's flour. It's a kitchen.",
+  "Hungry?"
+ ]
+}

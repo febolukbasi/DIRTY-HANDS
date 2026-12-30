@@ -1,0 +1,36 @@
+{
+ "name": "Jem Rudge",
+ "voice": "bass_gravel",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.79,
+  "skin": "#8f6a56",
+  "age": 0.4,
+  "width": 1.05,
+  "jaw": 1.1,
+  "nose": 1.1,
+  "stubble": 0.9,
+  "hair": "short",
+  "hair_c": "#1f1a18",
+  "brow_thick": 0.6,
+  "iris": "#4a3a2a",
+  "curl": 0.7,
+  "build": 1.15,
+  "knuckle": 0.7,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#26282c",
+   "legs": "#24262a",
+   "shirt": "#5a5a58",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "It's soot.",
+  "Want some? There's plenty.",
+  "What?"
+ ]
+}

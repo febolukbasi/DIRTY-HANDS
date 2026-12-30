@@ -1,0 +1,346 @@
+{
+ "env": {
+  "sky": "#5a6a74",
+  "ambient": "#5a625e",
+  "ambient_energy": 0.5,
+  "fog": 0.02,
+  "fog_color": "#d0d0c4",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.6,
+    5.4
+   ],
+   "h": 3.1,
+   "wall": "tile_white",
+   "floor": "tile_floor",
+   "ceil": "plaster_cream",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_ballroom",
+     "x_": {
+      "name": "The service door",
+      "use": {
+       "label": "Go back to the ballroom",
+       "do": [
+        "goto ballroom",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": -1.6,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -1.6,
+    1.9060000000000001,
+    -5.2
+   ],
+   "to": [
+    -0.96,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -0.6,
+    2.5,
+    0.0
+   ],
+   "color": "#ffb46b",
+   "energy": 3.6,
+   "range": 7.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.6,
+    1.8,
+    -1.8
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 5,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    -0.6,
+    3.1,
+    0.0
+   ]
+  },
+  {
+   "m": "workbench",
+   "at": [
+    -0.8,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "m": "workbench",
+   "at": [
+    1.4,
+    0.0,
+    -2.3
+   ]
+  },
+  {
+   "m": "sink",
+   "at": [
+    -2.6,
+    0.0,
+    -2.35
+   ]
+  },
+  {
+   "m": "marble_pin",
+   "at": [
+    -0.4,
+    0.86,
+    -0.1
+   ],
+   "rot": 20.0,
+   "id": "pin",
+   "x": {
+    "name": "A rolling pin",
+    "look": "Marble. It weighs about what an argument weighs.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "b_pin"
+     }
+    ],
+    "smell": {
+     "say": "Carbolic. In a kitchen that smells of butter."
+    }
+   }
+  },
+  {
+   "m": "knife_roll",
+   "at": [
+    1.5,
+    0.86,
+    -2.25
+   ],
+   "rot": -8.0,
+   "id": "roll",
+   "x": {
+    "name": "Her knives",
+    "look": "Canvas roll, nine knives, one pocket buttoned.",
+    "open": {
+     "label": "Unbutton the pocket",
+     "note": "b_spoon",
+     "do": [
+      "act searched_quince"
+     ]
+    }
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    2.0,
+    0.862,
+    -2.2
+   ],
+   "rot": 14.0,
+   "id": "refs",
+   "x": {
+    "name": "Her references",
+    "look": "Glowing. All of them. In exactly the same way.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "b_refs"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bin",
+   "at": [
+    -1.9,
+    0.0,
+    1.8
+   ],
+   "id": "kitchen_bin",
+   "x": {
+    "name": "The bin",
+    "fixed": true,
+    "look": "Peelings, eggshells, a lot of eggshells.",
+    "open": {
+     "label": "Dig",
+     "note": "b_nozzle"
+    }
+   }
+  },
+  {
+   "m": "boiler",
+   "at": [
+    -3.2,
+    0.0,
+    0.6
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    3.1,
+    0.0,
+    -0.4
+   ],
+   "rot": 8.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    0.6,
+    0.0,
+    2.2
+   ],
+   "rot": -12.0
+  },
+  {
+   "m": "sheet_line",
+   "at": [
+    -0.4,
+    0.0,
+    2.35
+   ],
+   "s": 0.6
+  },
+  {
+   "m": "kettle",
+   "at": [
+    0.9,
+    0.86,
+    -2.3
+   ]
+  },
+  {
+   "m": "teacup",
+   "at": [
+    -1.3,
+    0.86,
+    -0.2
+   ],
+   "rot": 30.0
+  }
+ ],
+ "people": [
+  {
+   "who": "adela",
+   "pose": "cross",
+   "at": [
+    -2.0,
+    0,
+    0.9
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {
+    "head": {
+     "say": "She's looking at the clock and the door and the boy. In that order, round and round."
+    },
+    "hand_r": {
+     "say": "Strong. There's forty years of dough in that wrist."
+    },
+    "feet": {
+     "note": "b_knees"
+    }
+   },
+   "pocket": {
+    "say": "A caterer's pencil, and a photograph of Kit at fourteen, holding up a loaf.",
+    "do": [
+     "act pickpocket",
+     "method breakin 1",
+     "set adela_picked"
+    ],
+    "caught": "adela: You'll lose that hand. I've the knives for it."
+   }
+  },
+  {
+   "who": "kit",
+   "pose": "clasp",
+   "at": [
+    1.2,
+    0,
+    0.4
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "head": {
+     "say": "Flour in his eyebrows. He's the only one here who's cried for Uncle Percival."
+    },
+    "hand_l": {
+     "say": "Burns, little ones, sugar. He hides them. He thinks they're clumsy."
+    }
+   }
+  }
+ ],
+ "on_enter": [],
+ "name": "The Corinthian Rooms, the kitchen",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "parlor",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   2.6,
+   0,
+   1.7
+  ],
+  "yaw": 55.0
+ }
+}

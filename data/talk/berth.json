@@ -1,0 +1,510 @@
+{
+ "lane": {
+  "nerve": 8,
+  "open": [
+   "lane: Lane. Commercial traveller. I really must be getting on.",
+   "silas: What do you travel in?",
+   {
+    "t": "lane: Trains. ... Ladies' gloves.",
+    "tell": "swallow"
+   }
+  ],
+  "again": [
+   "lane: Is this going to take long? There's a connection at 7.14."
+  ],
+  "topics": [
+   {
+    "id": "ticket",
+    "ask": "May I see your ticket?",
+    "lines": [
+     {
+      "t": "lane: The conductor kept it. They do, on the sleeper.",
+      "jot": "r_ticket",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "lane: You'd have to ask him. He got off at Harrow.",
+        "tell": "breath_hold"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "night",
+    "ask": "How was your night?",
+    "lines": [
+     {
+      "t": "lane: Quite comfortable. We were four minutes down at Harrow, and we made it up on the bank.",
+      "jot": "r_minutes"
+     },
+     "silas: Did we.",
+     {
+      "t": "lane: One notices.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "conductor",
+    "ask": "What was the conductor like?",
+    "lines": [
+     {
+      "t": "lane: Which one?",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "lane: I mean, was there more than one? I was asleep.",
+      "lie": 0.7,
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "gloves",
+    "ask": "What size am I?",
+    "when": "believe:conductor",
+    "lines": [
+     "lane: I beg your pardon?",
+     "silas: In gloves. You're in ladies' gloves. What size is Sergeant Rook?",
+     {
+      "t": "lane: ... Medium.",
+      "tell": "swallow",
+      "do": [
+       "set lane_gloves"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "The guard's blown for the 7.14 and the starter's still at red.",
+    "when": "believe:conductor",
+    "do": [
+     "method bluff 1"
+    ],
+    "lines": [
+     {
+      "t": "lane: He can't, he'll foul the...",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "lane: He'll... I read a good deal. About trains.",
+      "tell": "breath_hold",
+      "do": [
+       "set lane_slip"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "lane: Very good of you. Is that my train?"
+   ],
+   "provoke": [
+    "lane: I shall write to the company."
+   ],
+   "flatter": [
+    "lane: One tries to keep neat."
+   ],
+   "silence": [
+    {
+     "t": "lane: (He looks at the platform clock, and then at where his watch isn't.)",
+     "if": "!lane_watch",
+     "do": [
+      "set lane_watch"
+     ]
+    },
+    "lane: Eleven minutes."
+   ],
+   "lie": [
+    "lane: Really? That's not in the timetable."
+   ]
+  },
+  "show": {
+   "r_buttons": {
+    "lines": [
+     {
+      "t": "lane: Buttons. I couldn't say. Gloves are more my...",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_neck": {
+    "lines": [
+     {
+      "t": "lane: I burn easily.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "lane: You want Lost Property."
+    ]
+   }
+  },
+  "lawyer": "I believe I'm entitled to a solicitor. I believe it's on the back of the ticket."
+ },
+ "firth": {
+  "nerve": 9,
+  "open": [
+   "firth: Odette Firth. I write crime novels. I'd like to say straight away that this isn't one of mine. Mine have a butler."
+  ],
+  "again": [
+   "firth: Have you got to the bit with the timetable?"
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "Did you sleep?",
+    "lines": [
+     "firth: Never do. I leave my door on the hook and I watch. It's not nosiness, it's tax-deductible.",
+     {
+      "t": "firth: Mr Lane went by about three with a full cup of tea. Sixty miles an hour, over the points. He never touched the rail. I thought: sailor.",
+      "jot": "r_legs"
+     }
+    ]
+   },
+   {
+    "id": "vicar",
+    "ask": "Anyone else about?",
+    "lines": [
+     {
+      "t": "firth: The Reverend, half past two, with a bag. The bag moved. I've written it down in case it's a plot.",
+      "jot": "r_tweedy"
+     }
+    ]
+   },
+   {
+    "id": "conductors",
+    "ask": "Did you see the conductor change over?",
+    "lines": [
+     {
+      "t": "firth: I heard it. Two men in the vestibule at Harrow. One of them said, \"Not again, Lionel.\" Then the whistle, and then only one pair of feet.",
+      "do": [
+       "set firth_heard"
+      ]
+     }
+    ],
+    "press": {
+     "flatter": {
+      "ask": "You ought to be doing my job.",
+      "lines": [
+       {
+        "t": "firth: I'd be dreadful. I always want it to be the nice one.",
+        "tell": "smile_late"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "firth: Oh, that's good. Say it again, I'll use it."
+   ],
+   "provoke": [
+    "firth: Darling, I've had reviews."
+   ],
+   "flatter": [
+    "firth: Which one have you read? ... No. I thought not."
+   ],
+   "silence": [
+    "firth: Chapter end. Very effective."
+   ],
+   "lie": [
+    "firth: Now *that* I don't believe, and I wrote \"The Severed Aunt\"."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "firth: Don't tell me. No, do. No, don't."
+    ]
+   }
+  }
+ },
+ "tweedy": {
+  "nerve": 9,
+  "open": [
+   "tweedy: Alban Tweedy. St Osyth's. I've done nothing wrong. I've done something *slightly* wrong."
+  ],
+  "again": [
+   "tweedy: I've been praying it's not about the bag."
+  ],
+  "topics": [
+   {
+    "id": "bag",
+    "ask": "What's in the bag?",
+    "lines": [
+     {
+      "t": "tweedy: Vestments.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "tweedy: His name's Ezekiel. He's a tortoise. They wanted a *dog fare*.",
+        "tell": "swallow",
+        "do": [
+         "set tortoise"
+        ]
+       }
+      ]
+     },
+     "charm": {
+      "lines": [
+       {
+        "t": "tweedy: He's a tortoise. He's ninety. He gets low if he's left.",
+        "tell": "breath_hold",
+        "do": [
+         "set tortoise"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "night",
+    "ask": "You were in the corridor at half past two.",
+    "lines": [
+     {
+      "t": "tweedy: He likes a turn after midnight. We met the conductor coming back from the engine end. Black as your hat. He said, \"Mind your robes, Father.\" I'm not a Father.",
+      "do": [
+       "set tweedy_saw"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "know",
+    "ask": "Would you know that conductor again?",
+    "when": "tweedy_saw",
+    "lines": [
+     "tweedy: I only saw the uniform. That's a dreadful thing to say about a man, isn't it? One sees the uniform.",
+     {
+      "t": "tweedy: He whistled, though. Through his teeth. \"Abide With Me\". Rather flat.",
+      "do": [
+       "set tweedy_tune"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "whistle",
+    "ask": "Listen to Mr Lane for a moment.",
+    "when": [
+     "tweedy_tune",
+     "believe:conductor"
+    ],
+    "lines": [
+     {
+      "t": "tweedy: ... Oh, my goodness. That's flat.",
+      "do": [
+       "set tweedy_ident"
+      ],
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "tweedy: Bless you."
+   ],
+   "provoke": [
+    "tweedy: I forgive you. It's a reflex."
+   ],
+   "flatter": [
+    "tweedy: Oh, it's only a small parish."
+   ],
+   "silence": [
+    "tweedy: ... He likes lettuce."
+   ],
+   "lie": [
+    "tweedy: I'd rather you didn't tell me that. I'd have to do something about it."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "tweedy: Is it evidence? Should I not be touching it?"
+    ]
+   }
+  }
+ },
+ "jem": {
+  "nerve": 8,
+  "open": [
+   "jem: Jem Rudge. Fireman. If it's about the smoke, that's what it does."
+  ],
+  "again": [
+   "jem: I'm on again at eight."
+  ],
+  "topics": [
+   {
+    "id": "fire",
+    "ask": "You had the fire all night?",
+    "lines": [
+     {
+      "t": "jem: Course I did.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "jem: ... All bar Harrow to the bridge. I had my head down in the van. The conductor said he'd mind it for me. Decent of him.",
+        "jot": "r_jem"
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "Your driver says otherwise.",
+      "lines": [
+       {
+        "t": "jem: He'd not. He'd... All right. I was asleep. The conductor offered.",
+        "jot": "r_jem"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "which",
+    "ask": "Which conductor?",
+    "lines": [
+     "jem: Strake. Lionel. The new one. Whistles.",
+     {
+      "t": "jem: I came back and the coal'd been moved about. I thought, he's keen.",
+      "do": [
+       "set jem_moved"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "oakes",
+    "ask": "And Oakes?",
+    "lines": [
+     {
+      "t": "jem: Bram? Went off at Harrow, didn't he? He'd usually shout up. He's got a daughter getting married. He'd usually shout up.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "know_strake",
+    "ask": "Can you see Strake here now?",
+    "when": "believe:conductor",
+    "lines": [
+     {
+      "t": "jem: No, he'll be... Hang on.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "jem: What's he doing in a *hat*?",
+      "do": [
+       "set jem_ident"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "jem: You want to stand on that side, it's warmer."
+   ],
+   "provoke": [
+    "jem: I've a shovel, mate."
+   ],
+   "flatter": [
+    "jem: It's only digging."
+   ],
+   "silence": [
+    "jem: She ticks when she cools. Hear that?"
+   ],
+   "lie": [
+    "jem: News to me."
+   ]
+  },
+  "show": {
+   "r_cap": {
+    "lines": [
+     {
+      "t": "jem: That's Bram's. Where was that? ... I've been stood on him. I've been stood on him since Harrow.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "jem: Not mine. Mine'd be dirtier."
+    ]
+   }
+  }
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Ten tickets, eleven people. I've counted them four times. I've started counting myself."
+  ],
+  "again": [
+   "inez: They all want their breakfast. So do I."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     "inez: Everyone's cross. One of them's helping. He told a porter where to put the steps."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want all of them where I can see them.",
+    "lines": [
+     "inez: Station bell, on the lamp post. Ring it and they'll stand still. They think it means something."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Mind the gap."
+   ],
+   "provoke": [
+    "inez: I'll put you on the 7.14."
+   ],
+   "flatter": [
+    "inez: First class, that."
+   ],
+   "silence": [
+    "inez: That's not steam. That's my breath."
+   ],
+   "lie": [
+    "inez: And I'm the Flying Scotswoman."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: And where does that change?"
+    ]
+   }
+  }
+ }
+}

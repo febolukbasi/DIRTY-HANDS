@@ -93,6 +93,16 @@
    "id": "one_more",
    "label": "Hallam House. Missing: one loaf",
    "blurb": "Rook has written WHY US across the top. It's a fair question."
+  },
+  {
+   "id": "borrowed",
+   "label": "The Corinthian Rooms. A cake, and an uncle",
+   "blurb": "Two confessions already. Rook has written \"too many\" on the file."
+  },
+  {
+   "id": "berth",
+   "label": "Vesper Central. The sleeper's one over",
+   "blurb": "Ten got on. Eleven got off. The railway would like it to be a miscount."
   }
  ],
  "radio": [

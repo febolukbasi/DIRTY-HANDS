@@ -1,0 +1,384 @@
+# SPOILERS. The caterer did it. Two families confess because each thinks the baker's lad is theirs. He is nobody's, and it's the first time anyone has claimed him.
+@case
+title: Something Borrowed
+subtitle: The Corinthian Rooms
+clock: 16:10
+start: ballroom
+card: The bride and groom cut the cake together. It was the groom's uncle. Since then, two people have confessed, and neither of them is pleased about the other.
+contradictions: told_hector_kit,told_wini_kit,Kit
+@notes
+b_outside: The outside of the cake was piped yesterday, and it's hard as plaster. Nobody's touched it, bar the sword.
+b_inside: The seams are piped on the inside as well. Neat little shells. Those are still soft.
+b_hatch: There's a hatch in the table under the cake, for the lad who works the fairy lights. The cloth goes right to the floor.
+b_knees: Icing sugar on the caterer's knees. You ice a cake standing up.
+b_nozzle: A piping bag, pushed to the bottom of the kitchen bin. Number three nozzle. It makes shells.
+b_wound: A round dent over his ear, long and even. There's flour in it.
+b_pin: A marble rolling pin, scrubbed. It's the only clean thing in that kitchen.
+b_hector: Sir Hector: "I struck him with a candlestick and pushed him in through the side."
+b_wini: Mrs Loame: "I hit him with a vase and pushed him in through the side."
+b_sticks: Eight candlesticks on the top table, wax run down all of them and set. None's been lifted.
+b_photo: The wedding group, taken at twenty to two. Sir Hector's in it. So is Mrs Loame. They're not looking at each other.
+b_card: In his waistcoat, a menu card, pencilled: "1.40, kitchen. Ask her about Miss Bellweather."
+b_pudding: Uncle Percival told the whole table about the Bellweather house. A lemon pudding, an old lady dead by morning, and a cook who left with the spoons.
+b_spoon: One silver spoon in the caterer's knife roll. It's engraved with a B.
+b_refs: Her references. Five households, one handwriting.
+b_kit: Kit Fennel, nineteen. Left on a baker's step in a flour basket, with half a sixpence.
+b_two: They each asked me about the baker's lad before they asked about the dead man.
+@concl
+below | cake | *! | b_outside b_inside b_hatch b_knees b_nozzle | He was put in from underneath, and sealed up from the inside by somebody who then left by the hatch.
+side | cake | | b_hector b_wini b_outside | He was pushed in through the side, and iced over.
+shield | confess | *! | b_hector b_wini b_two b_kit b_photo b_sticks | They're both lying. Each of them thinks Kit did it, and each of them thinks he's theirs.
+one_true | confess | | b_hector b_wini b_wound | One of them's telling the truth, and the other's showing off.
+cook | who | *! | b_pudding b_spoon b_refs b_pin b_card b_knees | The caterer was the Bellweather cook, and he knew her by her pudding.
+kit | who | | b_kit b_pin b_two b_nozzle | The lad did it. He's got the bag, the pin and the key to the kitchen.
+@hints
+cake: How do you ice the inside of a thing?;;Lift the tablecloth. Somebody has to say it.
+confess: Two confessions, and they've made the same mistake.;;Who are they both looking at?
+who: What did the uncle talk about at lunch? Everyone remembers. He was that kind of uncle.
+none: I've had no lunch and I'm looking at a cake I can't eat. Hurry up.
+@report
+below: Under the table. In a wedding. On her knees, with a piping bag. I've got to admire the finish.
+side: They both say so. That's what bothers me.
+shield: So he's got no parents, or he's got four.
+one_true: I'll toss a coin. Hector's heads.
+cook: Killed for remembering a pudding. My mother'd understand.
+kit: He made me a sandwich, Silas. He cut the crusts off.
+@talk hector nerve=99 nolawyer
+> open
+hector: Sir Hector Thrupp. I'm the murderer. You may put the cuffs on, I've moved my watch.
+> again
+hector: I'm still the murderer. Is there a form?
+> ask how | How did you do it?
+hector: I struck him with a candlestick and pushed him in through the side. He was my brother. We'd never got on. {jot b_hector} {tell swallow} {lie .5}
+silas: Which side?
+hector: The... near side.
+> ask lad | Who are you worried about?
+hector: Nobody. Has anyone spoken to the baker's boy? He ought to be sent home. He looks tired. {tell eyes_away} {jot b_two}
+>> silence
+hector: There was a girl, before I was married. In a teashop. There was a basket. {tell breath_hold} {do set hector_kit}
+>> charm
+hector: He's got my mother's hands. You'll have seen. He does those roses. {do set hector_kit}
+> ask safe | I don't think the lad did it. | do: say hector told_hector_kit
+hector: You don't? ... Then who the devil have I been confessing for? {tell lean_back} {do set hector_recants}
+> ask percival | What was your brother like at lunch?
+hector: He told a story about a pudding. Percival always told a story about a pudding. This one had a corpse in it. {jot b_pudding}
+> fallback charm
+hector: I'm a murderer, sir. One doesn't charm murderers.
+> fallback provoke
+hector: Quite right. I'm a beast. Write it down.
+> fallback flatter
+hector: Steady on.
+> fallback silence
+hector: ... Do you want it louder?
+> fallback lie
+hector: I dare say. I did that as well.
+> show b_photo
+hector: That's a different twenty to two. {tell swallow}
+> show b_sticks
+hector: I put it back. I *lit* it, and I put it back. {tell breath_hold} {lie .7}
+> show *
+hector: Yes. That was me.
+@talk winifred nerve=99 nolawyer
+> open
+winifred: Winifred Loame. Mother of the bride. I did it, and I'd like it noted that I did it before Hector.
+> again
+winifred: Has he said it was a candlestick? It was a *vase*.
+> ask how | Go on, then. How?
+winifred: I hit him with a vase and pushed him in through the side. He'd been rude about the sherry. {jot b_wini} {lie .5} {tell hand_still}
+silas: Where's the vase?
+winifred: I arranged some flowers in it.
+> ask lad | What's your interest in the baker's lad?
+winifred: I haven't one. Has he eaten? {tell eyes_away} {jot b_two}
+>> silence
+winifred: I was twenty. My father had a very big house, and it had a back door. {tell swallow} {do set wini_kit}
+>> flatter | ask: You've been watching him all day. You're a very good mother.
+winifred: ... I've had one go at it, that everyone knows about. {tell breath_hold} {do set wini_kit}
+> ask safe | I don't believe Kit did this. | do: say winifred told_wini_kit
+winifred: Then I needn't have... Oh, how *annoying*. In this hat. {tell lean_back} {do set wini_recants}
+> ask sixpence | He's got half a sixpence. | when: note:b_kit
+winifred: Half a... no. I left a christening spoon. {tell swallow}
+winifred: It wasn't a sixpence. It was a spoon. Oh. Oh, then he isn't. {do set wini_not}
+winifred: Don't tell him. He's only just been nice to me.
+> fallback charm
+winifred: I'm confessing, dear. Do keep up.
+> fallback provoke
+winifred: I've organised a wedding. You can't hurt me.
+> fallback flatter
+winifred: It's the hat.
+> fallback silence
+winifred: Is that supposed to be frightening? I've met the groom's side.
+> fallback lie
+winifred: How interesting. Do they do that in prison?
+> show b_photo
+winifred: That could be anyone in that hat.
+silas: Nobody else could be in that hat.
+> show *
+winifred: Mine. Guilty. Next.
+@talk kit nerve=99 nolawyer
+> open
+kit: Kit Fennel. I do the roses. I did the... I did the outside. I don't know who did the inside.
+> again
+kit: They've both been ever so kind. I don't know what I've done.
+> ask inside | What do you mean, the inside?
+kit: The seams. There's shells on the inside, and they're still soft. You'd never do that. Nobody'd ever *see* it. {jot b_inside}
+kit: They're good, though. They're better than mine.
+> ask you | Who are your people, Kit?
+kit: Haven't any. I was left on a baker's step, in a flour basket. I've got half a sixpence. Mrs Quince took me on when I was fourteen. {jot b_kit}
+>> silence
+kit: She taught me shells. {tell breath_hold} {do set kit_shells}
+kit: I didn't say that. I didn't mean it to be anything.
+> ask confess | Two people have confessed to murder on your account.
+kit: On my... why would they do that? {tell swallow}
+kit: Nobody's ever even come to a school play.
+> ask hatch | Who works the lights in the cake?
+kit: Me. You get under the table, there's a hatch. It was my idea. {jot b_hatch}
+> fallback charm
+kit: Thank you. Do you want a sandwich?
+> fallback provoke
+kit: I'm sorry. I'm not sure what for.
+> fallback flatter
+kit: It's only sugar.
+> fallback silence
+kit: ... I could do you one without crusts.
+> fallback lie
+kit: Did she? She never said.
+> show b_nozzle
+kit: That's a number three. That's... mine are fours. {tell swallow} {do set kit_shells}
+> show *
+kit: I'd have to ask Mrs Quince.
+@talk adela nerve=9 lawyer="I'll say no more without somebody in a wig."
+> open
+adela: Adela Quince. Quince and Company. There isn't any company. I've two hundred covers going cold.
+> again
+adela: Unless you're going to carry something, mind.
+> ask one_forty | Where were you at twenty to two?
+adela: In my kitchen. Where else would I be? On my own, with a sauce. You can't leave a sauce. {tell hand_still} {lie .4}
+> ask percival | Did you know the dead man?
+adela: I know what he sent back. {tell eyes_away} {lie .6}
+>> silence
+adela: He came through to give his compliments. On the pudding. They do. {tell swallow} {do set adela_met}
+>> provoke | ask: He said he'd tasted it before.
+adela: It's a *lemon pudding*. Everyone's had it before. {tell lean_forward} {do set adela_met}
+> ask kit | Tell me about Kit.
+adela: He's the best hand with sugar I've ever seen. He'll have my name over the door one day. {tell smile_late}
+adela: I never had any. You know. He'll do.
+> ask trap | They're taking Kit in. He's got the bag, the pin and the key. | when: believe:cook | do: method bluff 1; say adela told_kit_taken
+adela: They're what? No. He was out the front, doing the lights. He never came near. {tell breath_hold}
+silas: How do you know he never came near?
+adela: Because I was... {tell swallow}
+adela: Get your hands off him. Tell them to get their hands off him. It was me. I'd do it again. No. I wouldn't. He was going to tell the *bride*. {do set adela_told}
+> fallback charm
+adela: I've no time for that. Hold this.
+> fallback provoke
+adela: I've been shouted at by French people.
+> fallback flatter
+adela: It wants another egg.
+> fallback silence
+adela: If you're waiting for a plate, there's a queue.
+> fallback lie
+adela: Well, there you are, then.
+> show b_spoon
+adela: That's a serving spoon. B for "big". {tell breath_hold} {lie .8}
+> show b_knees b_nozzle
+adela: I dropped something. {tell swallow}
+> show *
+adela: Not on the clean side.
+@talk inez
+> open
+inez: I've two murderers and I don't believe either of them. The bride wants to know if she can have the top tier.
+> again
+inez: Pell's arrested the best man. I've un-arrested him.
+> ask view | What do you make of it?
+inez: One of them says a candlestick, the other says a vase. And they both keep asking has the boy had his tea.
+> ask end | I want to say it in front of everyone.
+inez: Tap a glass. It's a wedding. They'll all go quiet and look at you, it's a reflex.
+> fallback charm
+inez: Always a bridesmaid.
+> fallback provoke
+inez: I will put you in that cake.
+> fallback flatter
+inez: You didn't see me in the hat.
+> fallback silence
+inez: Is there any of that ham?
+> fallback lie
+inez: And do you take this woman?
+> show *
+inez: Something old. What's it go with?
+@person hector Sir Hector Thrupp | bass_plum | cross
+{"sex":"m","h":1.8,"skin":"#d59c82","age":0.8,"width":1.08,"jaw":1.05,"nose":1.2,"fat":0.4,"ruddy":1.5,"hair":"short","hair_c":"#c9c4b8","brow_thick":0.6,"iris":"#5a7080","curl":0.5,"build":1.1,"outfit":{"kind":"coat","color":"#26282e","legs":"#5a5c62","shirt":"#d6d0c2","tie":"#8a8f9a","length":0.3}}
+Is it the medal?;;Take the profile. It's the good one.;;I'm confessing, sir, not posing.
+@person winifred Winifred Loame | alto_grand | clasp
+{"sex":"f","h":1.64,"skin":"#dfb49c","age":0.62,"width":1.0,"cheek":1.15,"lips":1.0,"hair":"topbun","hair_c":"#9a7a54","brow_thick":0.2,"iris":"#5a6a8a","curl":0.5,"outfit":{"kind":"dress","color":"#6a5a86","length":0.25,"legs":"#3a3440","shoes":"#4a3a5a","collar_c":"#d8d0dc"}}
+It's *meant* to be this big.;;Yes. The hat.;;Do I look like a murderess? Good.
+@person kit Kit Fennel | tenor_young | clasp
+{"sex":"m","h":1.74,"skin":"#ddb8a0","age":0.0,"width":0.9,"jaw":0.85,"chin":0.85,"nose":0.95,"freckles":0.6,"hair":"curls","hair_c":"#b08a50","brow_thick":0.3,"iris":"#6a8a7a","curl":0.5,"build":0.88,"outfit":{"kind":"shirt","color":"#d0cabb","legs":"#3a3a40","collar":true}}
+Have I got icing on me?;;Sorry. I'm in the way, aren't I?;;What?
+@person adela Adela Quince | alto_tired | cross
+{"sex":"f","h":1.67,"skin":"#c8957c","age":0.65,"width":1.04,"jaw":1.05,"nose":1.05,"ruddy":1.4,"fat":0.2,"hair":"bob","hair_c":"#6a625a","brow_thick":0.4,"iris":"#4a4438","curl":0.55,"knuckle":0.6,"build":1.08,"outfit":{"kind":"dress","color":"#4a4f55","apron":"#d6d0c0","length":0.36,"legs":"#2e2c2e","shoes":"#1f1d1c"}}
+You'll have to stand somewhere else.;;It's flour. It's a kitchen.;;Hungry?
+@person percival Percival Thrupp |  | stand
+{"sex":"m","h":1.76,"skin":"#c6b8aa","age":0.75,"width":1.05,"nose":1.2,"fat":0.4,"hair":"short","hair_c":"#d8d4ca","brow_thick":0.5,"iris":"#5a5a5a","dead":true,"wound":true,"curl":0.5,"outfit":{"kind":"coat","color":"#b8b4ac","legs":"#aaa69e","shirt":"#d8d2c6","tie":"#a8a29a","length":0.3}}
+@scene ballroom
+name The Corinthian Rooms, the ballroom
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 4.2,3.0,50
+enter silas: Two hundred guests, one cake, and a very long silence with a string quartet in it.
+env sky=#6a7a84 ambient=#5e625e ambient_energy=0.5 fog=0.018 fog_color=#d0c8b8 exposure=1.05
+room 0,0 13x9 h=4.6 wall=plaster_blue floor=floor_wood ceil=plaster_cream dado=wood_pale
+open n -4.2 fill=window_tall
+open n 0 fill=window_tall
+open n 4.2 fill=window_tall
+open w 1.6 fill=door id=to_kitchen
+ name The service door
+ use Go through to the kitchen | do: goto corinthian_kitchen; time 1 | sound: open
+lamp 0,3.4,0.4 e=5 r=11 c=#ffdca8
+lamp -4.4,2.2,1.0 e=2.4 r=6
+lamp 4.6,2.2,-1.6 e=2.4 r=6
+lamp_ceiling 0,4.6,0.4 s=1.4
+wedding_cake -1.2,0,-0.8 id=cake
+ name The cake
+ fixed
+ look Five foot of it, on a table. There's a hole in the bottom tier, sword-shaped and then uncle-shaped.
+ d 0.7,1.1,0.4,0.6 note b_outside
+ d 0,1.05,0.75,0.35 note b_inside
+ d 0,0.3,0.8,0.5 note b_hatch
+ smell Almonds, sugar, sherry. The sherry's him.
+banquet_table 2.6,0,-3.0 id=top_table
+ name The top table
+ fixed
+ look Name cards, candles, and one untouched lemon pudding at Uncle Percival's place.
+ d 0,1.0,0,1.3 note b_sticks
+wine_glass 1.5,0.78,-2.7 id=glass
+ name A glass and a spoon
+ look It's what they're for.
+ hearing Tap the glass, and say who did it
+photo_frame 3.6,0.78,-2.8 rot=20 id=group
+ name The wedding group
+ look Still damp from the bath. The photographer's written the time on the back.
+ open Turn it over | note b_photo
+bentwood_chair 1.6,0,-3.9
+bentwood_chair 2.6,0,-3.9
+bentwood_chair 3.6,0,-3.9
+banquet_table -4.6,0,2.9 rot=0
+bentwood_chair -5.4,0,3.8 rot=180
+bentwood_chair -4.2,0,3.8 rot=170
+bentwood_chair 5.2,0,1.4 rot=-70
+plant -5.8,0,-3.8 s=1.6
+plant 5.8,0,-3.8 s=1.6
+rug_big 0.4,0,1.2 s=1.6
+crumbs -0.9,0.004,0.5 rot=30
+person percival stand 0.3,0.09,1.7 rx=-90 yaw=30 look_at_player=false
+ head note b_wound
+ chest note b_card
+ hand_l Marzipan, under the nails. He'd come round for a moment. I wish I hadn't looked.
+person hector cross 3.4,0.4 yaw=-60
+ head He's got his chin up for the photographs.
+ hand_r Clean. Not a mark. He's never lifted a candlestick in his life; he's got people.
+person winifred clasp -3.4,-2.0 yaw=50
+ head The hat has a bird on it. The bird looks sorry.
+ hand_l White gloves, and still white.
+person inez pockets 4.6,-1.6 yaw=-40
+ head There's confetti in her hair. Nobody's been brave enough.
+@scene corinthian_kitchen
+name The Corinthian Rooms, the kitchen
+ambience rain_roof
+music parlor
+floor_sound stone
+spawn 2.6,1.7,55
+env sky=#5a6a74 ambient=#5a625e ambient_energy=0.5 fog=0.02 fog_color=#d0d0c4 exposure=1.05
+room 0,0 7.6x5.4 h=3.1 wall=tile_white floor=tile_floor ceil=plaster_cream
+open e 1.4 fill=door id=to_ballroom
+ name The service door
+ use Go back to the ballroom | do: goto ballroom; time 1 | sound: open
+open n -1.6 fill=window_factory
+lamp -0.6,2.5,0 e=3.6 r=7
+lamp 2.6,1.8,-1.8 e=1.8
+lamp_ceiling -0.6,3.1,0
+workbench -0.8,0,-0.1
+workbench 1.4,0,-2.3
+sink -2.6,0,-2.35
+marble_pin -0.4,0.86,-0.1 rot=20 id=pin
+ name A rolling pin
+ look Marble. It weighs about what an argument weighs.
+ d 0,0,0,0.3 note b_pin
+ smell Carbolic. In a kitchen that smells of butter.
+knife_roll 1.5,0.86,-2.25 rot=-8 id=roll
+ name Her knives
+ look Canvas roll, nine knives, one pocket buttoned.
+ open Unbutton the pocket | note b_spoon | do: act searched_quince
+paper_sheet 2.0,0.862,-2.2 rot=14 id=refs
+ name Her references
+ look Glowing. All of them. In exactly the same way.
+ d 0,0,0,0.25 note b_refs
+bin -1.9,0,1.8 id=kitchen_bin
+ name The bin
+ fixed
+ look Peelings, eggshells, a lot of eggshells.
+ open Dig | note b_nozzle
+boiler -3.2,0,0.6 rot=90
+crate 3.1,0,-0.4 rot=8
+crate 0.6,0,2.2 rot=-12
+sheet_line -0.4,0,2.35 s=0.6
+kettle 0.9,0.86,-2.3
+teacup -1.3,0.86,-0.2 rot=30
+person adela cross -2.0,0.9 yaw=70
+ head She's looking at the clock and the door and the boy. In that order, round and round.
+ hand_r Strong. There's forty years of dough in that wrist.
+ feet note b_knees
+ pocket A caterer's pencil, and a photograph of Kit at fourteen, holding up a loaf. | do: act pickpocket; method breakin 1; set adela_picked | caught: adela: You'll lose that hand. I've the knives for it.
+person kit clasp 1.2,0.4 yaw=30
+ head Flour in his eyebrows. He's the only one here who's cried for Uncle Percival.
+ hand_l Burns, little ones, sugar. He hides them. He thinks they're clumsy.
+@recon
+{"scene":"ballroom","slots":[
+{"id":"who","ask":"Who did it?","options":[["hector","Sir Hector"],["winifred","Mrs Loame"],["kit","Kit"],["adela","Mrs Quince"]]},
+{"id":"door","ask":"How did he get into the cake?","options":[["side","Through the side"],["top","In at the top"],["under","From under the table"]]},
+{"id":"weapon","ask":"Hit with what?","options":[["stick","A candlestick"],["vase","A vase"],["pin","The rolling pin"]]},
+{"id":"after","ask":"And then?","options":[["outside","Iced it over from outside"],["inside","Piped it from inside, and climbed out below"],["ran","Ran"]]}],
+"misfits":[
+{"when":{"door":"side"},"beat":0,"show":"cake","text":"The figure shoves. The side of the cake goes in like a plate, and every one of Kit's roses goes with it. They're all still there."},
+{"when":{"door":"top"},"beat":0,"show":"top","text":"The figure climbs on a chair with twelve stone of uncle. The sugar bride and groom look up. They haven't moved."},
+{"when":{"who":["hector","winifred"]},"beat":1,"show":"group","text":"The arm goes up. On the top table a photograph says that at twenty to two this person was in the garden, saying cheese."},
+{"when":{"weapon":"stick"},"beat":1,"show":"sticks","text":"The candlestick comes off the table, and leaves a ring of torn wax behind it. There isn't one."},
+{"when":{"weapon":"vase"},"beat":1,"show":"wound","text":"The vase breaks. There's flour in the wound, and no china."},
+{"when":{"who":"kit"},"beat":2,"show":"shells","text":"Kit pipes the seam. His shells come out a size too big. He uses a four."},
+{"when":{"after":"outside"},"beat":2,"show":"cake","text":"Fresh icing, over yesterday's. It's still wet when the bride picks up the sword. The outside was dry as a tombstone."},
+{"when":{"after":"ran"},"beat":2,"show":"shells","text":"The figure runs. The seams gape, and Uncle Percival's elbow comes out during the soup."}],
+"paths":{"side":[[-5.6,0,1.6],[-3.0,0,1.4],[-1.2,0,0.8]],"top":[[-5.6,0,1.6],[-3.0,0,1.4],[-1.0,0,0.8]],"under":[[-5.6,0,1.6],[-3.4,0,0.6],[-2.5,0,-0.4]]},
+"figures":{},"poses":{"hector":"cross","winifred":"clasp","kit":"clasp","adela":"cross"},"sounds":{"inside":"wet","outside":"wet","ran":"open"},
+"beats":[{"cam":[2.4,1.7,2.6],"look":[-2.4,1.0,0.2]},{"cam":[0.8,1.6,1.8],"look":[-1.8,1.1,0.0]},{"cam":[0.9,1.1,1.4],"look":[-1.2,0.8,-0.5]}],
+"marks":{"cake":[[0.6,1.5,1.0],[-1.2,1.1,-0.4]],"top":[[0.2,2.1,0.9],[-1.2,2.3,-0.8]],"group":[[3.2,1.4,-1.9],[3.6,0.85,-2.8]],"sticks":[[2.6,1.5,-1.5],[2.6,0.95,-3.0]],"wound":[[0.9,1.1,1.2],[0.3,0.2,1.7]],"shells":[[-0.9,1.3,0.7],[-1.2,1.05,-0.2]]},
+"fits":{"text":"Nothing argues. The cloth lifts and drops. For ten minutes the cake shakes very slightly, as if it were laughing, and then somebody comes out on her knees and goes back to her sauce.","do":["set recon_fits"]}}
+@hearing ballroom
+guilty adela
+words ask | The spoon on the glass. Two hundred people turn round and get ready to be charmed. "This had better be the speech," says Rook.
+words wait | Not yet.
+words put | What do you tell the wedding?
+words done | Ladies and gentlemen, that's the toast.
+words cross | Mrs Quince wipes her hands, and points at %s.\n\n"%s"
+words lie | Lie, in front of the bride
+accuse adela | Adela Quince
+accuse kit | Kit Fennel
+accuse hector | Sir Hector Thrupp
+accuse winifred | Winifred Loame
+accuse nobody | "To the bride and groom."
+charge adela | method means motive | clean | collapse
+charge * | method means | wrong | open
+nocharge open
+x b_x_cake | A cake iced from the inside, and a hatch | adela kit | method | when: note:b_inside; note:b_hatch
+x b_x_knees | Icing sugar on a pair of knees | adela | method | when: note:b_knees
+x b_x_say | What Sir Hector and Mrs Loame say they did | hector winifred | method means | when: note:b_hector / note:b_wini
+x b_x_pin | The one clean rolling pin | adela kit | means | when: note:b_pin
+x b_x_bag | A number three nozzle | adela | means | when: note:b_nozzle; kit_shells
+x b_x_tell | "It was me. He was going to tell the bride." | adela | means motive | when: adela_told
+x b_x_pudding | Miss Bellweather's pudding, and Miss Bellweather's spoon | adela | motive | when: note:b_pudding; note:b_spoon | tainted: act:searched_quince
+q Who said you could go through my knives? | "Nobody. I unbuttoned it myself." Rook looks at the spoon as if it had just been rude to her. It's out. | "It was on the side." A good many people here have lost spoons today. It passes. | "It was buttoned," says Kit, very quietly. "She always buttons it." He looks as though he'd give anything not to have said it.
+caught kit_shells
+x b_x_card | "1.40, kitchen. Ask her about Miss Bellweather." | adela | motive | when: note:b_card
+@outcomes
+clean | CATERER HELD: CAKE "IRREPLACEABLE" | Mrs Adela Quince was charged yesterday with the murder of Mr Percival Thrupp, and is to be asked about a Miss Bellweather. Two confessions were withdrawn. Mr Kit Fennel, 19, who has no family, has been invited to Sunday lunch by two of them. | At the Corinthian Rooms he looked at a cake from underneath. | after: add k_standing 1; set k_kit_friend
+collapse | WEDDING MURDER: CASE CRUMBLES | Mrs Adela Quince was released last night. She has sent the family her bill. | At the Corinthian Rooms he knew the recipe, and couldn't make it stand up. | after: add k_standing -1; set k_quince_free
+wrong | ARREST AT WEDDING | A person has been charged with the murder of Mr Percival Thrupp. The caterer, Mrs A. Quince, supplied sandwiches to the police, and was thanked. | At the Corinthian Rooms he took somebody's word for it, and there were plenty to choose from. | after: set k_wrong_jailed; set k_quince_free
+open | BRIDE AND GROOM "VERY HAPPY, CONSIDERING" | Two confessions to the murder of Mr Percival Thrupp have been declined by the police as "contradictory and rather sweet." The matter remains open. So does the cake. | At the Corinthian Rooms he raised his glass, and said nothing. | after: set k_quince_free

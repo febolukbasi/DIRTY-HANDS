@@ -1,0 +1,477 @@
+{
+ "env": {
+  "sky": "#54636e",
+  "ambient": "#5e6c74",
+  "ambient_energy": 0.7,
+  "fog": 0.036,
+  "fog_color": "#b4bec2",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    30.0,
+    11.0
+   ],
+   "h": 6.4,
+   "wall": "brick",
+   "floor": "concrete",
+   "wet_floor": true,
+   "trim": false,
+   "skip": [
+    "n"
+   ],
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -9.0,
+    4.4,
+    1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 6.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.0,
+    4.4,
+    1.8
+   ],
+   "color": "#ffb46b",
+   "energy": 6.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    6.4,
+    4.4,
+    1.8
+   ],
+   "color": "#ffb46b",
+   "energy": 6.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    11.5,
+    3.6,
+    0.4
+   ],
+   "color": "#ff9a5a",
+   "energy": 4.0,
+   "range": 7.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "sleeping_car",
+   "at": [
+    -5.2,
+    0.0,
+    -3.0
+   ],
+   "id": "sleeper_out",
+   "x": {
+    "name": "The night sleeper",
+    "fixed": true,
+    "look": "VESPER COAST RAILWAY, in gold, on a green that used to be proud of itself."
+   }
+  },
+  {
+   "m": "door",
+   "at": [
+    -4.4,
+    0.22,
+    -1.52
+   ],
+   "id": "carriage_door",
+   "x": {
+    "name": "The carriage door",
+    "fixed": true,
+    "look": "Still warm inside. It smells of blankets.",
+    "use": {
+     "label": "Step up into the sleeper",
+     "do": [
+      "goto sleeper",
+      "time 1"
+     ],
+     "sound": "open"
+    }
+   }
+  },
+  {
+   "m": "engine_tender",
+   "at": [
+    7.6,
+    0.0,
+    -3.0
+   ],
+   "id": "tender",
+   "x": {
+    "name": "The tender",
+    "fixed": true,
+    "look": "Coal, up to the top board. After a hundred and ninety miles.",
+    "details": [
+     {
+      "at": [
+       0.2,
+       2.2,
+       0.6
+      ],
+      "r": 1.3,
+      "note": "r_coal"
+     }
+    ],
+    "use": {
+     "label": "Climb up and dig",
+     "say": "silas: It takes four minutes. Then it's a cap, and then it isn't a cap.",
+     "do": [
+      "note r_cap",
+      "time 4",
+      "act dug_the_coal"
+     ],
+     "show_when": [
+      "!note:r_cap",
+      "note:r_coal"
+     ]
+    }
+   }
+  },
+  {
+   "m": "ash_pan",
+   "at": [
+    10.4,
+    0.02,
+    -1.1
+   ],
+   "rot": 20.0,
+   "id": "ash",
+   "x": {
+    "name": "The ash pan",
+    "look": "Raked out on the platform, still ticking.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.06,
+       0.0
+      ],
+      "r": 0.5,
+      "note": "r_buttons"
+     }
+    ],
+    "smell": {
+     "say": "Clinker. And burnt wool, which isn't fuel."
+    }
+   }
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    5.0,
+    0.0,
+    2.6
+   ],
+   "id": "bell_post",
+   "x": {
+    "name": "The station bell",
+    "fixed": true,
+    "look": "It hangs off the lamp post, on a chain worn thin by people who enjoy it.",
+    "use": {
+     "label": "Ring it, and say who doesn't belong",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "pew",
+   "at": [
+    -8.4,
+    0.0,
+    4.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    0.2,
+    0.0,
+    4.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "trunk_box",
+   "at": [
+    2.0,
+    0.0,
+    2.2
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "satchel",
+   "at": [
+    -1.6,
+    0.0,
+    2.0
+   ],
+   "rot": -40.0,
+   "id": "tortoise_bag",
+   "x": {
+    "name": "The Reverend's bag",
+    "look": "It's moving, but not very fast.",
+    "open": {
+     "label": "Have a look",
+     "say": "A tortoise. He looks at me as if I'd interrupted a sermon."
+    }
+   }
+  },
+  {
+   "m": "crate",
+   "at": [
+    12.6,
+    0.0,
+    3.6
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    0.0,
+    3.6,
+    5.36
+   ],
+   "rot": 180.0,
+   "s": 2.0,
+   "clock": true
+  }
+ ],
+ "people": [
+  {
+   "who": "lane",
+   "pose": "stand",
+   "at": [
+    2.8,
+    0,
+    0.2
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "head": {
+     "note": "r_neck"
+    },
+    "hand_l": {
+     "note": "r_dust"
+    },
+    "chest": {
+     "say": "The coat's a good one. The initials in the lining aren't L."
+    },
+    "feet": {
+     "say": "Railway boots, blacked. He's got ladies' gloves in the case and railway boots on his feet."
+    }
+   }
+  },
+  {
+   "who": "firth",
+   "pose": "cross",
+   "at": [
+    -3.0,
+    0,
+    2.4
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_r": {
+     "say": "A notebook. She's drawn all of us. She's been kind to me and accurate about Rook."
+    }
+   }
+  },
+  {
+   "who": "tweedy",
+   "pose": "clasp",
+   "at": [
+    -0.6,
+    0,
+    1.2
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "head": {
+     "say": "He keeps glancing at his bag, and then at heaven, and then at his bag."
+    }
+   }
+  },
+  {
+   "who": "jem",
+   "pose": "cross",
+   "at": [
+    9.2,
+    0,
+    0.6
+   ],
+   "look_at_player": true,
+   "yaw": -40.0,
+   "details": {
+    "head": {
+     "say": "White rings where his goggles go. He looks permanently astonished."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    5.4,
+    0,
+    0.8
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "head": {
+     "say": "She's moving her lips. ... Nine, ten, eleven."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Steam, wet wool, and eleven people being patient at each other."
+ ],
+ "name": "Vesper Central, platform two",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "night",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   6.6,
+   0,
+   3.4
+  ],
+  "yaw": 60.0
+ },
+ "spawns": {
+  "sleeper": {
+   "at": [
+    -4.4,
+    0,
+    0.3
+   ],
+   "yaw": 180.0
+  }
+ },
+ "rain": {
+  "at": [
+   0.0,
+   6.6,
+   -6.0
+  ],
+  "size": [
+   30.0,
+   4.0
+  ]
+ },
+ "blocks": [
+  {
+   "mat": "iron",
+   "at": [
+    0.0,
+    6.3,
+    1.6
+   ],
+   "size": [
+    30.0,
+    0.2,
+    7.4
+   ]
+  },
+  {
+   "mat": "iron",
+   "at": [
+    -9.0,
+    3.1,
+    1.0
+   ],
+   "size": [
+    0.22,
+    6.2,
+    0.22
+   ]
+  },
+  {
+   "mat": "iron",
+   "at": [
+    -3.0,
+    3.1,
+    1.0
+   ],
+   "size": [
+    0.22,
+    6.2,
+    0.22
+   ]
+  },
+  {
+   "mat": "iron",
+   "at": [
+    3.0,
+    3.1,
+    1.0
+   ],
+   "size": [
+    0.22,
+    6.2,
+    0.22
+   ]
+  },
+  {
+   "mat": "iron",
+   "at": [
+    9.0,
+    3.1,
+    1.0
+   ],
+   "size": [
+    0.22,
+    6.2,
+    0.22
+   ]
+  },
+  {
+   "mat": "brick",
+   "at": [
+    0.0,
+    3.0,
+    -9.5
+   ],
+   "size": [
+    30.0,
+    7.0,
+    0.4
+   ]
+  }
+ ]
+}
