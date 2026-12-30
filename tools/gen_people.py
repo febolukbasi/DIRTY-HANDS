@@ -28,6 +28,20 @@ def deci(v,f,k):
     bpy.data.objects.remove(ob); return a.reshape(-1,3),t.reshape(-1,3)
 def mesh(D,lo,s,k=.3):
     v,f,n,_=marching_cubes(D,0,spacing=(s,)*3); a,b,c=v[f[:,0]],v[f[:,1]],v[f[:,2]]; f=f if np.einsum('ij,ij->i',a,np.cross(b,c)).sum()>0 else f[:,::-1]; return deci((v+np.array(lo)).astype(F),f,k)  # outward winding
+def crisp(v,f,paint,n=3):
+    """Splits edges that cross a colour border, so a collar has an edge instead of teeth."""
+    for _ in range(n):
+        c=paint(v); e=np.concatenate([f[:,[0,1]],f[:,[1,2]],f[:,[2,0]]]); es=np.sort(e,1); u,inv=np.unique(es,axis=0,return_inverse=True); inv=inv.reshape(-1)
+        cut=(np.abs(c[u[:,0]]-c[u[:,1]]).max(1)>.03)&(np.linalg.norm(v[u[:,0]]-v[u[:,1]],axis=1)>.0018); idx=np.full(len(u),-1); idx[cut]=len(v)+np.arange(cut.sum()); v=np.concatenate([v,(v[u[cut,0]]+v[u[cut,1]])/2]).astype(F)
+        m=idx[inv].reshape(3,-1).T; out=[]
+        for k in range(8):
+            sel=((m>=0)@np.array([1,2,4]))==k; t=f[sel]; q=m[sel]
+            if not len(t): continue
+            A,B,C=t.T; x,y,z=q.T
+            tri={0:[(A,B,C)],1:[(A,x,C),(x,B,C)],2:[(A,B,y),(A,y,C)],4:[(A,B,z),(z,B,C)],3:[(A,x,C),(x,y,C),(x,B,y)],6:[(A,B,z),(z,B,y),(z,y,C)],5:[(A,x,z),(x,B,z),(z,B,C)],7:[(A,x,z),(x,B,y),(z,y,C),(x,y,z)]}[k]
+            out+= [np.stack(w,1) for w in tri]
+        f=np.concatenate(out)
+    return v,f
 def norms(v,f):
     n=np.zeros_like(v);a=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]])
     for i in range(3): np.add.at(n,f[:,i],a)
@@ -221,20 +235,24 @@ def body(L,pname):
     if jac: top=top+.014*ss(-.004,.006,(xv-np.abs(x)))*fr*(y>yb)*(y<nk[1]+.02)-.006*lap; seam=fr&(np.abs(x-.004)<.004)&(y<=yb); top=np.where(seam,top+.006,top)
     col_r=np.linalg.norm(np.stack([x-nk[0],(z-nk[2])*1.0],-1),axis=-1); collar=np.maximum(np.abs(col_r-.068)-.008,np.abs(y-(nk[1]+.012)-(.0-.25*(z-nk[2])))-.026); top=np.minimum(top,collar) if o.get('collar',True) else top
     out=[]
-    v,f=mesh(top,lo,st); c=np.tile(hexc(o['color']),(len(v),1)); X,Y_,Z=v.T; shirt=hexc(o.get('shirt','#b9b2a0'))
-    fr=(Z>ch[2]+.02);xv=np.maximum(0,(Y_-yb))*.42; inV=fr&(Y_>yb)&(np.abs(X)<xv)
-    cr=np.hypot(X-nk[0],Z-nk[2]); isc=(cr<.079)&(Y_>nk[1]-.03)
-    if jac:
-        c[inV]=shirt; c[isc]=shirt
-        if 'tie' in o: c[inV&(np.abs(X)<.014+.05*np.clip(nk[1]-.03-Y_,0,.22))]=hexc(o['tie']); c[isc&(np.abs(X)<.017)&(Z>nk[2]+.05)]=hexc(o['tie'])
-        for i in range(o.get('buttons',2)): c[((X-.02)**2+(Y_-(yb-.03-i*.1))**2<.0085**2)&fr]=hexc(o.get('button_c','#0c0b0a'))
-    elif 'collar_c' in o: c[isc]=hexc(o['collar_c'])
-    if kind=='apron' or 'apron' in o: m=(Z>.0)&(np.abs(X)<.15+.05*(Y_<pel[1]))&(Y_<ch[1]+.06); c[m]=hexc(o.get('apron','#b8b09c'))
-    if kind=='vest': m=np.minimum(np.linalg.norm(v-S['sh_l'],axis=1),np.linalg.norm(v-S['sh_r'],axis=1))
-    if o.get('tie') and not jac: c[fr&(np.abs(X)<.014+.05*np.clip(nk[1]-.03-Y_,0,.3))&(Y_>ch[1]-.16)&(Y_<nk[1])]=hexc(o['tie'])
-    if 'vest_c' in o:
-        dv=np.minimum.reduce([np.abs(X)]); arm=np.minimum.reduce([cap(v,S['sh_'+q],S['el_'+q],.0) for q in'lr']+[cap(v,S['el_'+q],S['wr_'+q],.0) for q in'lr']); c[(arm>.085)&~(inV)&(Y_>pel[1]-.06)&(Y_<nk[1]-.03)]=hexc(o['vest_c'])
-    if o.get('hem_wet'): w=ss(ln+.2,ln+.02,Y_)[:,None]; c=c*(1-.6*w)
+    v,f=mesh(top,lo,st)
+    def paint(v):
+        c=np.tile(hexc(o['color']),(len(v),1)); X,Y_,Z=v.T; shirt=hexc(o.get('shirt','#b9b2a0'))
+        fr=(Z>ch[2]+.02);xv=np.maximum(0,(Y_-yb))*.42; inV=fr&(Y_>yb)&(np.abs(X)<xv)
+        cr=np.hypot(X-nk[0],Z-nk[2]); isc=(cr<.079)&(Y_>nk[1]-.03)
+        if jac:
+            c[inV]=shirt; c[isc]=shirt
+            if 'tie' in o: c[inV&(np.abs(X)<.014+.05*np.clip(nk[1]-.03-Y_,0,.22))]=hexc(o['tie']); c[isc&(np.abs(X)<.017)&(Z>nk[2]+.05)]=hexc(o['tie'])
+            for i in range(o.get('buttons',2)): c[((X-.02)**2+(Y_-(yb-.03-i*.1))**2<.0085**2)&fr]=hexc(o.get('button_c','#0c0b0a'))
+        elif 'collar_c' in o: c[isc]=hexc(o['collar_c'])
+        if kind=='apron' or 'apron' in o: m=(Z>.0)&(np.abs(X)<.15+.05*(Y_<pel[1]))&(Y_<ch[1]+.06); c[m]=hexc(o.get('apron','#b8b09c'))
+        if kind=='vest': m=np.minimum(np.linalg.norm(v-S['sh_l'],axis=1),np.linalg.norm(v-S['sh_r'],axis=1))
+        if o.get('tie') and not jac: c[fr&(np.abs(X)<.014+.05*np.clip(nk[1]-.03-Y_,0,.3))&(Y_>ch[1]-.16)&(Y_<nk[1])]=hexc(o['tie'])
+        if 'vest_c' in o:
+            dv=np.minimum.reduce([np.abs(X)]); arm=np.minimum.reduce([cap(v,S['sh_'+q],S['el_'+q],.0) for q in'lr']+[cap(v,S['el_'+q],S['wr_'+q],.0) for q in'lr']); c[(arm>.085)&~(inV)&(Y_>pel[1]-.06)&(Y_<nk[1]-.03)]=hexc(o['vest_c'])
+        if o.get('hem_wet'): w=ss(ln+.2,ln+.02,Y_)[:,None]; c=c*(1-.6*w)
+        return c
+    v,f=crisp(v,f,paint); c=paint(v)
     out.append(('cloth',v,f,c))
     if kind not in('dress','robe') or not sit:
         lg=legs+(rd**1.5)*(.004+.008*np.exp(-(jd/.09)**2))*2; lo2=lo.copy(); m=int(max(2,(pel[1]+.06-lo[1])/st)); v,f=mesh(lg[:,:m,:],lo,st); lc=hexc(o.get('legs','#1a1b1e')) if not o.get('bare_legs') else hexc(L['skin']); out.append(('cloth' if not o.get('bare_legs') else 'skin',v,f,np.tile(lc,(len(v),1))))

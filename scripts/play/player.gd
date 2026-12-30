@@ -23,7 +23,7 @@ var speed_scale: float = 1.0
 
 func _ready() -> void:
 	collision_layer = 4
-	collision_mask = 1
+	collision_mask = 9
 	var cs: CollisionShape3D = CollisionShape3D.new()
 	var c: CapsuleShape3D = CapsuleShape3D.new()
 	c.radius = 0.24

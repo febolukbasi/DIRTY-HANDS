@@ -137,9 +137,10 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	player.fov_goal = Settings.g("fov")
 	Sound.ambience(d.get("ambience", []))
 	Sound.music(d.get("music", ""))
+	mode = Mode.CUT
+	await _warm()
 	busy = false
 	set_mode(Mode.WALK)
-	await _warm()
 	hud.hint.text = Controls.help() if st().case_id == "opening" and scene == case()["start_scene"] and st().notes.is_empty() else ""
 	await hud.fade_to(0.0, 1.2)
 	if d.has("on_enter") and not st().flags.has("entered_" + scene):
@@ -292,8 +293,29 @@ func aimed() -> Dictionary:
 		if p.usable():
 			return {"prop": p, "point": player.ray.get_collision_point()}
 	if c.has_meta("person"):
+		# Something worn by the dead lies inside the area for studying them: look through to it.
+		if (c.get_meta("person") as Person).dead:
+			var o: Vector3 = player.ray.global_position
+			var q: PhysicsRayQueryParameters3D = PhysicsRayQueryParameters3D.create(o, player.ray.to_global(player.ray.target_position), 2)
+			var skip: Array[RID] = []
+			for i: int in 3:
+				skip.append((c as CollisionObject3D).get_rid())
+				q.exclude = skip
+				var h: Dictionary = get_world_3d().direct_space_state.intersect_ray(q)
+				if h.is_empty():
+					break
+				c = h["collider"]
+				if c.has_meta("prop") and (c.get_meta("prop") as Prop).usable() and (c.get_meta("prop") as Prop).size.length() < 0.5:
+					return {"prop": c.get_meta("prop"), "point": h["position"]}
+				if not c.has_meta("person"):
+					break
+			c = player.ray.get_collider()
 		return {"person": c.get_meta("person"), "region": c.get_meta("region"), "point": player.ray.get_collision_point()}
 	return {}
+
+
+func hands_centre(p: Prop) -> Vector3:
+	return Hands.centre_of(p)
 
 
 func _walk(real: float) -> void:

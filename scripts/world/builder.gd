@@ -417,9 +417,24 @@ func _body(node: Prop, box: AABB, p: Dictionary) -> void:
 			sb.add_child(cs)
 			sb.set_meta("prop", node)
 			mi.add_child(sb)
+	if p.get("aim", false):
+		# Scattered little things get one solid pad to point at.
+		var ab: StaticBody3D = StaticBody3D.new()
+		ab.collision_layer = 2
+		ab.collision_mask = 0
+		var ac: CollisionShape3D = CollisionShape3D.new()
+		var ah: BoxShape3D = BoxShape3D.new()
+		ah.size = box.size + Vector3.ONE * 0.02
+		ac.shape = ah
+		ac.position = box.get_center()
+		ab.add_child(ac)
+		ab.set_meta("prop", node)
+		node.add_child(ab)
 	if walk or p["m"] in ["door", "door_service"]:
 		var sb: StaticBody3D = StaticBody3D.new()
 		sb.name = "Walk"
+		sb.collision_layer = 8  # stops feet, not fingers
+		sb.collision_mask = 0
 		var cs: CollisionShape3D = CollisionShape3D.new()
 		var sh: BoxShape3D = BoxShape3D.new()
 		sh.size = box.size

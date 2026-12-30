@@ -1,0 +1,70 @@
+extends Node
+## Pictures of the real game screens: res://tests/look.tscn -- --shots part=title|talk|book|court|recon out=/path
+
+var g: Game
+
+
+func snap(n: String, frames: int = 4) -> void:
+	for i: int in frames:
+		await get_tree().process_frame
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png(n)
+	print("shot ", n)
+
+
+func _ready() -> void:
+	var a: Dictionary = {}
+	for s: String in OS.get_cmdline_user_args():
+		var p: PackedStringArray = s.split("=")
+		a[p[0]] = p[1] if p.size() > 1 else ""
+	Settings.values.merge({"preset": int(a.get("preset", "0")), "fullscreen": false, "upscale": 0, "dynamic": false}, true)
+	g = (load("res://scenes/main.tscn") as PackedScene).instantiate() as Game
+	add_child(g)
+	if a["part"] == "title":
+		await snap(a["out"], 5)
+		get_tree().quit()
+		return
+	State.new_game()
+	var c: String = a.get("case", "house_arrest")
+	State.data.begin_case(c, DB.cases[c])
+	g._connect()
+	for e: String in (a.get("do", "") as String).split(",", false):
+		State.apply(e.replace("+", " "))
+	g.pages.close()
+	g.enter(a["scene"])
+	while g.busy or g.mode != Game.Mode.WALK:
+		await get_tree().process_frame
+	g.hud.fade.color.a = 0.0
+	g.hud.hint.text = ""
+	match a["part"]:
+		"talk":
+			# Stand where a player would: in front, within reach.
+			var pp: Person = g.builder.people[a["who"]]
+			g.player.place(pp.global_position + pp.global_basis.z * 1.6 + pp.global_basis.x * 0.4, 0.0)
+			g.talk_ui.start(a["who"])
+			g.talk_ui.t = 1.0
+			g.player.cam.fov = 36.0
+			g.hud.bar_amt = 1.0
+			if a.has("menu"):
+				g.talk_ui.queue.clear()
+				g.talk_ui._next()
+			g.hud.reveal = 999.0
+			await snap(a["out"], 5)
+		"book":
+			g.notebook.open()
+			for k: String in (a.get("tick", "") as String).split(",", false):
+				g.notebook._tick(k)
+			await snap(a["out"], 4)
+		"hold":
+			if a.has("from"):
+				var f: PackedFloat64Array = (a["from"] as String).split_floats(",")
+				g.player.place(Vector3(f[0], 0, f[1]), 0.0)
+				g.player.cam.look_at(g.builder.props[a["who"]].global_position)
+			g.hands.pick(g.builder.props[a["who"]])
+			g.hands.t = 1.0
+			g.hud.reveal = 999.0
+			await snap(a["out"], 5)
+		"court":
+			g.pages.hearing()
+			await snap(a["out"], 4)
+	get_tree().quit()

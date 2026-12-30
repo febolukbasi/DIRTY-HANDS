@@ -276,11 +276,15 @@ func hold_process(real: float) -> void:
 
 
 func _centre() -> Vector3:
+	return centre_of(held)
+
+
+static func centre_of(prop: Prop) -> Vector3:
 	var b: AABB = AABB()
 	var first: bool = true
-	for n: Node in held.model.find_children("*", "MeshInstance3D", true, false):
+	for n: Node in prop.model.find_children("*", "MeshInstance3D", true, false):
 		var mi: MeshInstance3D = n as MeshInstance3D
-		var a: AABB = Builder._rel(mi, held) * mi.get_aabb()
+		var a: AABB = Builder._rel(mi, prop) * mi.get_aabb()
 		b = a if first else b.merge(a)
 		first = false
 	return b.get_center()

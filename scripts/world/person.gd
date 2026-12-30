@@ -171,6 +171,7 @@ func _regions() -> void:
 		_region(at, k, defs[k][1], defs[k][2])
 	_region(self, "feet", 0.24, Vector3(0, 0.1, 0.45 if (data["pose"] as String).begins_with("sit") else 0.08))
 	var walk: StaticBody3D = StaticBody3D.new()
+	walk.collision_layer = 8
 	var cs: CollisionShape3D = CollisionShape3D.new()
 	var cap: CapsuleShape3D = CapsuleShape3D.new()
 	cap.radius = 0.28

@@ -291,3 +291,61 @@ func court() -> void:
 	await click(g.pages.body, "Go on")
 	await frames(10)
 	ok(g.pages.root.visible, "the credits")
+
+
+## Can every object and every written detail really be pointed at by someone standing in the room?
+func reach() -> void:
+	for sc: String in DB.scenes:
+		var c: String = "opening" if sc in ["parlor", "boathouse"] else "house_arrest"
+		State.new_game()
+		State.data.begin_case(c, DB.cases[c])
+		State.apply(["set edmund_out", "set iris_at_laundry"] if c == "opening" else ["set iris_at_laundry"])
+		g._connect()
+		g.pages.close()
+		g.enter(sc)
+		await until(walking, sc)
+		g.player.set_physics_process(false)
+		var bad: Array = []
+		var n: int = 0
+		for id: String in g.builder.props:
+			var p: Prop = g.builder.props[id]
+			if not p.usable():
+				continue
+			n += 1
+			if not await _can_aim(p):
+				bad.append(id)
+		ok(bad.is_empty(), "%s: %d things, unreachable: %s" % [sc, n, bad])
+
+
+func _can_aim(p: Prop) -> bool:
+	var pts: Array = [p.global_transform * g.hands_centre(p)]
+	for d: Dictionary in p.info.get("details", []):
+		pts.append(p.model.global_transform * Builder.v3(d["at"]))
+	var space: PhysicsDirectSpaceState3D = get_viewport().world_3d.direct_space_state
+	var cap: CapsuleShape3D = CapsuleShape3D.new()
+	cap.radius = 0.24
+	cap.height = 1.6
+	for q: Vector3 in pts:
+		for i: int in 16:
+			for r: float in [0.6, 1.0, 1.5, 2.1]:
+				var a: float = TAU * i / 16.0
+				var at: Vector3 = Vector3(q.x + cos(a) * r, 0, q.z + sin(a) * r)
+				var dn: Dictionary = space.intersect_ray(PhysicsRayQueryParameters3D.create(Vector3(at.x, q.y + 0.6, at.z), Vector3(at.x, q.y - 2.4, at.z), 1))
+				if dn.is_empty() or (dn["normal"] as Vector3).y < 0.7:
+					continue
+				at.y = dn["position"].y
+				var sq: PhysicsShapeQueryParameters3D = PhysicsShapeQueryParameters3D.new()
+				sq.shape = cap
+				sq.transform.origin = at + Vector3.UP * 0.9
+				sq.collision_mask = 9
+				if not space.intersect_shape(sq, 1).is_empty():
+					continue
+				g.player.global_position = at
+				for eye: float in [Player.EYE, 0.94]:
+					g.player.cam.global_position = at + Vector3.UP * eye
+					if g.player.cam.global_position.distance_to(q) < 0.05:
+						continue
+					g.player.cam.look_at(q + Vector3(0.0005, 0, 0.0003))
+					if g.aimed().get("prop") == p:
+						return true
+	return false
