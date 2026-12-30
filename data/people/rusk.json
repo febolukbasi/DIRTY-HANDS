@@ -1,0 +1,35 @@
+{
+ "name": "Sebastian Rusk",
+ "voice": "tenor_neat",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.85,
+  "skin": "#d0a088",
+  "age": 0.42,
+  "width": 0.92,
+  "jaw": 1.05,
+  "chin": 1.1,
+  "cheek": 1.15,
+  "nose": 1.12,
+  "hair": "slick",
+  "hair_c": "#2c2622",
+  "brow_thick": 0.5,
+  "iris": "#4a5e5a",
+  "curl": 0.35,
+  "outfit": {
+   "kind": "coat",
+   "color": "#121316",
+   "length": 0.4,
+   "legs": "#16171a",
+   "shirt": "#dcd8cc"
+  }
+ },
+ "noticed": [
+  "Let the record show that he stared.",
+  "My better side, I think you'll find.",
+  "Counsel is waiting."
+ ]
+}

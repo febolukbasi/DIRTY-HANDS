@@ -1,0 +1,516 @@
+{
+ "hettie": {
+  "nerve": 99,
+  "open": [
+   "hettie: Hettie Marsh, dead letters. If it can't be delivered, it comes to me. I give it a year, and then I open it."
+  ],
+  "again": [
+   "hettie: Mind the string."
+  ],
+  "topics": [
+   {
+    "id": "parcels",
+    "ask": "You took these in?",
+    "lines": [
+     {
+      "t": "hettie: I weighed them. Six, all the same. I said to myself, that's somebody who's taken trouble.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "hand",
+    "ask": "What did you think, when you heard what was in them?",
+    "lines": [
+     {
+      "t": "hettie: I thought, his poor thumb. All that ink.",
+      "jot": "y_thumb",
+      "tell": "breath_hold"
+     },
+     "silas: Whose?",
+     "hettie: Whoever's it was."
+    ]
+   },
+   {
+    "id": "evening",
+    "ask": "You do some cleaning, evenings?",
+    "lines": [
+     {
+      "t": "hettie: Offices. It's only dusting. You'd be surprised what people don't dust.",
+      "tell": "eyes_away",
+      "do": [
+       "set hettie_cleans"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "enoch",
+    "ask": "Tell me about Enoch.",
+    "when": {
+     "any": [
+      "believe:sister",
+      "note:y_photo"
+     ]
+    },
+    "lines": [
+     {
+      "t": "hettie: He was my big brother. He caught that thumb in a rope-walk when he was nine, and never made a sound, so as not to get me into trouble.",
+      "tell": "swallow"
+     },
+     {
+      "t": "hettie: He wrote every Christmas. Well. He'd get somebody to write it, and do his thumb at the bottom. Then it was only the thumb.",
+      "do": [
+       "set hettie_told"
+      ]
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       "hettie: Seven Christmases. Just a card, and the thumb. I thought he'd got shy.",
+       "hettie: I moved the jar to dust behind it."
+      ]
+     }
+    }
+   },
+   {
+    "id": "why",
+    "ask": "Why send them back? Why not the police?",
+    "when": "hettie_told",
+    "lines": [
+     {
+      "t": "hettie: I didn't want them arrested. I wanted them to open something.",
+      "do": [
+       "set hettie_why"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "hettie: You've a nice way with you. You'll have had practice."
+   ],
+   "provoke": [
+    "hettie: I've been shouted at over a postal order, dear."
+   ],
+   "flatter": [
+    "hettie: It's only sorting."
+   ],
+   "silence": [
+    "hettie: (She ties a knot, and bites off the string.)"
+   ],
+   "lie": [
+    "hettie: No, dear. I read letters for a living."
+   ]
+  },
+  "show": {
+   "y_wick": {
+    "lines": [
+     {
+      "t": "hettie: I do them for the church. It's only the mould that's different.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "y_photo": {
+    "lines": [
+     {
+      "t": "hettie: That was the toffee-apple year.",
+      "do": [
+       "set hettie_told"
+      ]
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "hettie: That's not been stamped."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "ledbetter": {
+  "nerve": 8,
+  "open": [
+   "ledbetter: Crispin Ledbetter. Pensions. I got a hand in the post and I'd like it taken back."
+  ],
+  "again": [
+   "ledbetter: We close at six. Everything I've ever said to anyone has been \"we close at six\"."
+  ],
+  "topics": [
+   {
+    "id": "others",
+    "ask": "Do you know the other five?",
+    "lines": [
+     {
+      "t": "ledbetter: Never seen them before in my life.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     },
+     "silas: Mrs Pym called you Crispin.",
+     "ledbetter: I've got a very approachable face."
+    ]
+   },
+   {
+    "id": "enoch",
+    "ask": "Who's Enoch Sallow?",
+    "lines": [
+     {
+      "t": "ledbetter: A pensioner. Very regular. Comes in Fridays.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "ledbetter: Quiet sort of man.",
+        "tell": "swallow"
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "What does he look like?",
+      "lines": [
+       {
+        "t": "ledbetter: He looks... he's got a... scar on his thumb.",
+        "tell": "breath_hold",
+        "do": [
+         "set led_thumb"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "cupboard",
+    "ask": "What do you keep in that cupboard?",
+    "lines": [
+     {
+      "t": "ledbetter: Stationery.",
+      "tell": "eyes_away",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "Mr Sallow's downstairs. He's come about his Friday.",
+    "when": "believe:stamp",
+    "do": [
+     "method bluff 1",
+     "say ledbetter told_enoch"
+    ],
+    "lines": [
+     {
+      "t": "ledbetter: He can't be.",
+      "tell": "breath_hold"
+     },
+     "silas: He's asking for you by name.",
+     {
+      "t": "ledbetter: He can't be, he's in the... I had him in the... I *dusted* round him. I said good evening to him. Every Friday, I said good evening.",
+      "tell": "lean_forward",
+      "do": [
+       "set led_told"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "ledbetter: There's a form for that."
+   ],
+   "provoke": [
+    "ledbetter: I'll have you know I've got a certificate for politeness."
+   ],
+   "flatter": [
+    {
+     "t": "ledbetter: Nineteen years without an error.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    "ledbetter: Is it six yet?"
+   ],
+   "lie": [
+    "ledbetter: I'd need to see that countersigned."
+   ]
+  },
+  "show": {
+   "y_ring": {
+    "lines": [
+     {
+      "t": "ledbetter: Ink. A big bottle of ink.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "y_split": {
+    "lines": [
+     {
+      "t": "ledbetter: That's a tea club.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "ledbetter: Wrong counter."
+    ]
+   }
+  },
+  "lawyer": "I'd like that in writing. And then I'd like a solicitor to read it to me."
+ },
+ "pym": {
+  "nerve": 9,
+  "open": [
+   "pym: Olive Pym. I let rooms. Clean ones. I opened it at breakfast, in front of the lodgers."
+  ],
+  "again": [
+   "pym: Two have given notice. One wants to know if he can have it."
+  ],
+  "topics": [
+   {
+    "id": "enoch",
+    "ask": "Did Enoch Sallow lodge with you?",
+    "lines": [
+     {
+      "t": "pym: Second floor back. No trouble at all.",
+      "tell": "eyes_away"
+     }
+    ],
+    "press": {
+     "charm": {
+      "lines": [
+       {
+        "t": "pym: He went in his chair. It was a Thursday. It seemed a shame, with Friday so close.",
+        "jot": "y_pym",
+        "tell": "swallow"
+       }
+      ]
+     },
+     "silence": {
+      "lines": [
+       {
+        "t": "pym: It was a Thursday. It seemed a shame, that's all. With Friday so close.",
+        "tell": "breath_hold",
+        "jot": "y_pym"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "whose",
+    "ask": "Whose idea was it?",
+    "when": "note:y_pym",
+    "lines": [
+     {
+      "t": "pym: Mine was only the one Friday. To pay for a stone. Then Crispin said, well, it's no different doing two.",
+      "do": [
+       "set pym_told"
+      ]
+     },
+     "pym: He never did get the stone."
+    ]
+   },
+   {
+    "id": "share",
+    "ask": "What did you do with the money?",
+    "when": "note:y_pym",
+    "lines": [
+     {
+      "t": "pym: Coal, mostly. I kept his room warm. I know. I know how it sounds.",
+      "tell": "swallow"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "pym: You'd make a lovely lodger."
+   ],
+   "provoke": [
+    "pym: I've had bailiffs with better manners."
+   ],
+   "flatter": [
+    "pym: It's only distemper and elbow."
+   ],
+   "silence": [
+    "pym: I can hear that clock in here. I couldn't, before."
+   ],
+   "lie": [
+    "pym: Is that so."
+   ]
+  },
+  "show": {
+   "y_split": {
+    "lines": [
+     "pym: Three shillings. It doesn't look like much, written down."
+    ]
+   },
+   "y_real": {
+    "lines": [
+     "pym: He used to do the crossword with that. He couldn't read it. He just liked filling it in."
+    ]
+   },
+   "*": {
+    "lines": [
+     "pym: Not in front of the lodgers."
+    ]
+   }
+  }
+ },
+ "nunn": {
+  "nerve": 8,
+  "open": [
+   "nunn: Garrick Nunn. General practitioner. I've seen a hand before, you know. I wasn't frightened. I was *annoyed*."
+  ],
+  "again": [
+   "nunn: I've a surgery at seven. Somebody's leg."
+  ],
+  "topics": [
+   {
+    "id": "real",
+    "ask": "Is it real?",
+    "lines": [
+     {
+      "t": "nunn: Male, sixty or so. Taken off after death, and rather well. An undertaker, I'd say. Kept in formalin.",
+      "do": [
+       "set nunn_expert"
+      ]
+     },
+     "silas: Taken off after death. You could tell that from across the table?",
+     {
+      "t": "nunn: ... Years of practice.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "certificate",
+    "ask": "You examined Enoch Sallow every year.",
+    "lines": [
+     {
+      "t": "nunn: I did. I certified him in unchanged health.",
+      "jot": "y_nunn",
+      "tell": "smile_late"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "Did you take his pulse?",
+      "lines": [
+       {
+        "t": "nunn: One doesn't always *find* a pulse.",
+        "tell": "eyes_away",
+        "lie": 0.5
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "know",
+    "ask": "You've all met before.",
+    "when": "believe:stamp",
+    "lines": [
+     {
+      "t": "nunn: Once a year. At Christmas. We had a sherry. Nobody ever said his name. One of us would just say, \"To absent friends.\"",
+      "do": [
+       "set nunn_told"
+      ],
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "nunn: Say \"ah\"."
+   ],
+   "provoke": [
+    "nunn: Blood pressure, Mr Crane."
+   ],
+   "flatter": [
+    "nunn: Oh, one picks it up."
+   ],
+   "silence": [
+    "nunn: That's generally how the bad news starts."
+   ],
+   "lie": [
+    "nunn: I'd want a second opinion."
+   ]
+  },
+  "show": {
+   "y_nunn": {
+    "lines": [
+     "nunn: It's perfectly accurate. He *was* unchanged."
+    ]
+   },
+   "*": {
+    "lines": [
+     "nunn: Take two and see me in the morning."
+    ]
+   }
+  },
+  "lawyer": "I shall say nothing without my union. We've got a very good union."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Six people, six hands. Pell wanted to know if anyone was missing one. He went round and *counted*."
+  ],
+  "again": [
+   "inez: The undertaker and the other two have been taken ill. Same illness. It's going round."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     "inez: They say they've never met. They came in together, sat down together, and passed the sugar without being asked."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want to give it back to whoever it belongs to.",
+    "lines": [
+     "inez: The counter bell. Ring it. They work for the Crown, they'll come."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Hands off."
+   ],
+   "provoke": [
+    "inez: I'll post you somewhere."
+   ],
+   "flatter": [
+    "inez: Second class."
+   ],
+   "silence": [
+    "inez: Yes, all right. I felt it move as well. It's the damp."
+   ],
+   "lie": [
+    "inez: Return to sender."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Put it down and wash. In that order."
+    ]
+   }
+  }
+ }
+}

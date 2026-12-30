@@ -1,0 +1,37 @@
+{
+ "name": "Crispin Ledbetter",
+ "voice": "tenor_neat",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#dcb8a4",
+  "age": 0.45,
+  "width": 0.9,
+  "jaw": 0.85,
+  "chin": 0.8,
+  "nose": 1.2,
+  "ruddy": 1.2,
+  "hair": "slick",
+  "hair_c": "#6a5038",
+  "brow_thick": 0.25,
+  "iris": "#7a7a6a",
+  "curl": 0.5,
+  "build": 0.9,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#4a4a50",
+   "legs": "#33343a",
+   "shirt": "#d2ccbe",
+   "tie": "#4c3a5e",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "We close at six.",
+  "That isn't a recognised procedure.",
+  "Position closed."
+ ]
+}

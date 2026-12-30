@@ -1,0 +1,472 @@
+{
+ "env": {
+  "sky": "#56646e",
+  "ambient": "#5c5548",
+  "ambient_energy": 0.5,
+  "fog": 0.022,
+  "fog_color": "#c0b294",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    11.6,
+    8.4
+   ],
+   "h": 5.0,
+   "wall": "plaster_cream",
+   "floor": "floor_wood",
+   "ceil": "wood_dark",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 2.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_jury",
+     "x_": {
+      "name": "The jury door",
+      "use": {
+       "label": "Go back to the jury room",
+       "do": [
+        "goto jury_room",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": -3.6,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 1.6,
+     "fill": "window_tall"
+    },
+    {
+     "side": "n",
+     "x": 3.6,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 1.6,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -3.6,
+    2.7904,
+    -6.7
+   ],
+   "to": [
+    -2.16,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    3.6,
+    2.7904,
+    -6.7
+   ],
+   "to": [
+    2.16,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    3.6,
+    0.6
+   ],
+   "color": "#ffb46b",
+   "energy": 6.0,
+   "range": 10.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.4,
+    2.0,
+    -1.2
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.0,
+    2.0,
+    0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    5.0,
+    0.6
+   ],
+   "s": 1.3
+  },
+  {
+   "m": "bench_judge",
+   "at": [
+    0.0,
+    0.0,
+    -3.3
+   ],
+   "id": "bench",
+   "x": {
+    "name": "The bench",
+    "fixed": true,
+    "look": "The gavel, a glass of water, and a very small drawing of a yacht.",
+    "use": {
+     "label": "Bang the gavel, and reopen the case",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "witness_box",
+   "at": [
+    -2.3,
+    0.0,
+    -2.0
+   ],
+   "rot": 30.0
+  },
+  {
+   "m": "stenotype",
+   "at": [
+    -3.55,
+    0.68,
+    -1.55
+   ],
+   "rot": 60.0
+  },
+  {
+   "m": "side_table",
+   "at": [
+    -3.55,
+    0.0,
+    -1.55
+   ],
+   "rot": 60.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -4.1,
+    0.0,
+    -1.9
+   ],
+   "rot": 60.0
+  },
+  {
+   "m": "floor_dots",
+   "at": [
+    -3.3,
+    0.003,
+    -1.0
+   ],
+   "id": "floor_marks",
+   "x": {
+    "name": "Marks in the floor",
+    "fixed": true,
+    "look": "Three little dents in the boards, worn smooth. Somebody's had the same spot for thirty years."
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    1.6,
+    0.0,
+    0.2
+   ]
+  },
+  {
+   "m": "knife_bone",
+   "at": [
+    1.35,
+    0.757,
+    0.2
+   ],
+   "rot": -30.0,
+   "id": "exhibit_f",
+   "x": {
+    "name": "Exhibit F",
+    "look": "Eleven days it's been called \"the weapon\". It's got a very sweet balance.",
+    "details": [
+     {
+      "at": [
+       0.03,
+       0.01,
+       0.0
+      ],
+      "r": 0.06,
+      "note": "e_nick"
+     },
+     {
+      "at": [
+       -0.05,
+       0.01,
+       0.0
+      ],
+      "r": 0.06,
+      "note": "e_mark"
+     }
+    ]
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    1.7,
+    0.758,
+    0.3
+   ],
+   "rot": 15.0,
+   "s": 0.6,
+   "id": "seal_tag",
+   "x": {
+    "name": "The exhibit label",
+    "look": "Signed, sealed, countersigned, and tea.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "e_seal"
+     }
+    ]
+   }
+  },
+  {
+   "m": "ledger",
+   "at": [
+    2.0,
+    0.757,
+    0.08
+   ],
+   "rot": 8.0,
+   "id": "pledges",
+   "x": {
+    "name": "Exhibit C, the pledge book",
+    "look": "Mott's shop, in Mott's hand. He dotted his i's with little circles. I don't trust that in a pawnbroker.",
+    "open": {
+     "label": "Read the first of the months",
+     "note": "e_pledge"
+    }
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    -1.2,
+    0.0,
+    0.9
+   ],
+   "rot": 8.0
+  },
+  {
+   "m": "brief_roll",
+   "at": [
+    -1.35,
+    0.757,
+    0.95
+   ],
+   "rot": 30.0,
+   "id": "brief",
+   "x": {
+    "name": "Mr Rusk's brief",
+    "look": "Regina v. Vance. There isn't a pencil mark on it after Tuesday.",
+    "open": {
+     "label": "Undo the tape",
+     "note": "e_brief",
+     "do": [
+      "act searched_brief"
+     ]
+    }
+   }
+  },
+  {
+   "m": "spectacles",
+   "at": [
+    -0.95,
+    0.757,
+    0.75
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    1.6,
+    0.0,
+    2.6
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.6,
+    0.0,
+    2.6
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    1.6,
+    0.0,
+    3.6
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.6,
+    0.0,
+    3.6
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "flag",
+   "at": [
+    1.95,
+    0.0,
+    -3.7
+   ]
+  }
+ ],
+ "people": [
+  {
+   "who": "poole",
+   "pose": "stand",
+   "at": [
+    -4.1,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {
+    "head": {
+     "say": "The good ear's towards me before the rest of him is."
+    },
+    "hand_r": {
+     "say": "It's resting on the machine. He takes it off when he sees me looking."
+    }
+   }
+  },
+  {
+   "who": "rusk",
+   "pose": "stand",
+   "at": [
+    -0.4,
+    0,
+    1.9
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "head": {
+     "say": "The wig's on the desk. There's a red line where it goes. He's worn it since breakfast."
+    },
+    "hand_l": {
+     "say": "Beautiful cuffs. There's a pale band on the wrist, and no watch."
+    }
+   },
+   "pocket": {
+    "say": "A pawn ticket. \"Renewed.\" Somebody's written on it, in pencil: \"and again next month\".",
+    "do": [
+     "act pickpocket",
+     "method breakin 1",
+     "set rusk_picked"
+    ],
+    "caught": "rusk: Larceny from the person. Two years. I'd ask for three."
+   }
+  },
+  {
+   "who": "dolly",
+   "pose": "clasp",
+   "at": [
+    4.2,
+    0,
+    -1.4
+   ],
+   "look_at_player": true,
+   "yaw": -40.0,
+   "details": {
+    "head": {
+     "say": "She's washed her face in cold water. She's trying to look sorry, as instructed."
+    },
+    "hand_r": {
+     "say": "There's still a brown line under the nails. They've given her a brush. It won't come out."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Courts are like theaters. You shouldn't see them with the lights off."
+ ],
+ "name": "The county court, number two",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   4.4,
+   0,
+   3.0
+  ],
+  "yaw": 60.0
+ }
+}

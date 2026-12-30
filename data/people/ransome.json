@@ -1,0 +1,37 @@
+{
+ "name": "Peg Ransome",
+ "voice": "alto_grand",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.6,
+  "skin": "#e0b098",
+  "age": 0.55,
+  "width": 1.12,
+  "jaw": 1.05,
+  "fat": 0.45,
+  "ruddy": 1.4,
+  "nose": 0.95,
+  "hair": "bob",
+  "hair_c": "#7a5236",
+  "brow_thick": 0.35,
+  "iris": "#5a5a3a",
+  "curl": 0.5,
+  "build": 1.12,
+  "hat": "hat_felt",
+  "outfit": {
+   "kind": "coat",
+   "color": "#7a3a34",
+   "length": 0.42,
+   "legs": "#2e2628",
+   "shirt": "#d8ccb4"
+  }
+ },
+ "noticed": [
+  "Medium. Pink in the middle.",
+  "I can see you doing that, you know.",
+  "Finished?"
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "env": {
+  "sky": "#5a6872",
+  "ambient": "#625a4c",
+  "ambient_energy": 0.55,
+  "fog": 0.018,
+  "fog_color": "#c8b89c",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    8.6,
+    5.6
+   ],
+   "h": 3.3,
+   "wall": "plaster_green",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "n",
+     "x": -2.2,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    },
+    {
+     "side": "n",
+     "x": 1.6,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    },
+    {
+     "side": "e",
+     "x": 1.6,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_court",
+     "x_": {
+      "name": "The door to the court",
+      "use": {
+       "label": "Go through to the court",
+       "do": [
+        "goto assize",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -2.2,
+    1.9103999999999999,
+    -5.3
+   ],
+   "to": [
+    -1.32,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    1.6,
+    1.9103999999999999,
+    -5.3
+   ],
+   "to": [
+    0.96,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -0.6,
+    2.6,
+    0.1
+   ],
+   "color": "#ffb46b",
+   "energy": 4.5,
+   "range": 8.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.0,
+    2.0,
+    -1.6
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    -0.6,
+    3.3,
+    0.1
+   ]
+  },
+  {
+   "m": "jury_table",
+   "at": [
+    -0.6,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.0,
+    0.0,
+    -0.95
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -1.1,
+    0.0,
+    -0.95
+   ],
+   "rot": 8.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.2,
+    0.0,
+    -0.95
+   ],
+   "rot": -6.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    0.8,
+    0.0,
+    -0.95
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.0,
+    0.0,
+    0.95
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -1.1,
+    0.0,
+    1.0
+   ],
+   "rot": 172.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    0.9,
+    0.0,
+    1.05
+   ],
+   "rot": 200.0
+  },
+  {
+   "m": "knife_plate",
+   "at": [
+    -1.5,
+    0.78,
+    0.12
+   ],
+   "rot": 25.0,
+   "id": "returned",
+   "x": {
+    "name": "The knife that came back",
+    "look": "Bone handle, or something that's met a bone. He's laid it on its wrapping, like a fish.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.01,
+       0.0
+      ],
+      "r": 0.14,
+      "note": "e_parcel"
+     }
+    ]
+   }
+  },
+  {
+   "m": "parcel_wrap",
+   "at": [
+    -1.15,
+    0.78,
+    0.2
+   ],
+   "rot": -14.0,
+   "id": "wrapping",
+   "x": {
+    "name": "The wrapping",
+    "look": "Brown paper, folded to be used again. Postmarked the sixteenth of May.",
+    "details": [
+     {
+      "at": [
+       0.02,
+       0.02,
+       0.02
+      ],
+      "r": 0.12,
+      "note": "e_tape"
+     }
+    ]
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    -0.75,
+    0.782,
+    0.24
+   ],
+   "rot": 12.0,
+   "s": 0.55,
+   "id": "apology",
+   "x": {
+    "name": "The apology",
+    "look": "Three words, and a good nib.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "e_sorry"
+     }
+    ]
+   }
+  },
+  {
+   "m": "ledger",
+   "at": [
+    0.5,
+    0.78,
+    0.2
+   ],
+   "rot": -20.0,
+   "id": "ransome_notes",
+   "x": {
+    "name": "Mrs Ransome's notebook",
+    "look": "It's got a kitten on it.",
+    "open": {
+     "label": "Read it",
+     "note": "e_ransome"
+    }
+   }
+  },
+  {
+   "m": "teacup",
+   "at": [
+    0.2,
+    0.78,
+    -0.2
+   ],
+   "rot": 40.0
+  },
+  {
+   "m": "teacup",
+   "at": [
+    -0.4,
+    0.78,
+    -0.25
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "biscuit_plate",
+   "at": [
+    0.9,
+    0.78,
+    -0.05
+   ]
+  },
+  {
+   "m": "coat_stand",
+   "at": [
+    3.7,
+    0.0,
+    -2.3
+   ]
+  },
+  {
+   "m": "overcoat",
+   "at": [
+    3.55,
+    0.0,
+    -2.25
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "radio",
+   "at": [
+    -3.9,
+    0.7,
+    -2.2
+   ],
+   "rot": 40.0,
+   "id": "jury_radio",
+   "x": {
+    "name": "The jury's wireless",
+    "look": "The knob's been taken off, so they can't hear about themselves."
+   }
+  },
+  {
+   "m": "side_table",
+   "at": [
+    -3.9,
+    0.0,
+    -2.2
+   ],
+   "rot": 40.0
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    -0.6,
+    2.3,
+    2.74
+   ],
+   "rot": 180.0,
+   "s": 1.2,
+   "clock": true
+  }
+ ],
+ "people": [
+  {
+   "who": "bream",
+   "pose": "clasp",
+   "at": [
+    -3.1,
+    0,
+    0.5
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {
+    "head": {
+     "say": "He's shaved twice today. There's a bit he missed both times."
+    },
+    "hand_r": {
+     "say": "Fifty years of whetstones. The thumb's nearly flat."
+    }
+   }
+  },
+  {
+   "who": "ransome",
+   "pose": "cross",
+   "at": [
+    2.2,
+    0,
+    -1.2
+   ],
+   "look_at_player": true,
+   "yaw": 40.0,
+   "details": {
+    "chest": {
+     "say": "A carving fork in her inside pocket. I don't think she knows it's there."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    2.6,
+    0,
+    0.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "head": {
+     "say": "She's reading the graffiti in the window frame. It goes back to 1871."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Twelve chairs, eleven coats already on, and one old man looking at a knife."
+ ],
+ "name": "The jury room",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   3.0,
+   0,
+   1.9
+  ],
+  "yaw": 55.0
+ }
+}

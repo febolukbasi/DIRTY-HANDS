@@ -1,0 +1,37 @@
+{
+ "name": "Walter Bream",
+ "voice": "tenor_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.66,
+  "skin": "#d8ae96",
+  "age": 0.85,
+  "width": 0.94,
+  "jaw": 0.88,
+  "chin": 0.85,
+  "nose": 1.15,
+  "hair": "short",
+  "hair_c": "#d6d2c8",
+  "brow_thick": 0.45,
+  "iris": "#6a8296",
+  "curl": 0.6,
+  "knuckle": 0.8,
+  "build": 0.92,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#5a4f3e",
+   "legs": "#3a362e",
+   "shirt": "#cfc8b4",
+   "tie": "#5a3a34",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Am I in the way?",
+  "It's a good jaw, sir. You want to look after that.",
+  "Was that a question?"
+ ]
+}

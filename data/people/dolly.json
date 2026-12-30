@@ -1,0 +1,36 @@
+{
+ "name": "Dolly Vance",
+ "voice": "alto_tired",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.63,
+  "skin": "#e2bca8",
+  "age": 0.1,
+  "width": 0.92,
+  "jaw": 0.88,
+  "chin": 0.9,
+  "nose": 0.95,
+  "freckles": 0.5,
+  "hair": "bob",
+  "hair_c": "#b0713c",
+  "brow_thick": 0.3,
+  "iris": "#6a8a96",
+  "curl": 0.55,
+  "build": 0.88,
+  "outfit": {
+   "kind": "dress",
+   "color": "#5e6a6c",
+   "length": 0.36,
+   "legs": "#2c2a2c",
+   "collar_c": "#d0ccc0"
+  }
+ },
+ "noticed": [
+  "Is there something on my face?",
+  "I'm not going to cry, if that's what it is.",
+  "Yes, sir?"
+ ]
+}

@@ -1,0 +1,404 @@
+# SPOILERS. Rusk, for the defence, killed Mott. He'd stolen Bream's knife and posted back another so it would never be reported. He described the nick two days before the seal was broken. Poole's record has it.
+@case
+title: Twelve Angry Exhibits
+subtitle: The County Court, after hours
+clock: 17:20
+start: jury_room
+card: The jury in the Mott trial went out at three. At four, juror number nine sent a note to the judge. It said: "I am sorry to be a nuisance. That is my knife."
+@notes
+e_mark: Exhibit F. Bone handle, W.B. stamped on the tang. Walter Bream made it.
+e_nick: There's a nick in the heel of Exhibit F, tight against the handle. You only see it with the wrapping off.
+e_burgled: Bream was burgled on the ninth of May. One knife went. A week later one came back in the post, so he never told anyone.
+e_parcel: The knife that came back isn't his. It's shop work, stamped SHEFFORD PLATE.
+e_tape: The parcel was tied up in pink tape. People don't own pink tape. Lawyers do.
+e_sorry: "Sorry. Wrong house." It's on thick cream paper with a ruled margin, torn off something longer.
+e_seal: The seal on Exhibit F: closed by the constable on the third of June, broken in court on Thursday.
+e_ransome: Mrs Ransome's notes. "Tues: Mr Rusk goes on about the knife. Thurs: they unwrap it at last. Smaller than I'd hoped."
+e_readback: The record, Tuesday. Mr Rusk: "Anyone might own a knife with a nick in the heel."
+e_pledge: Mott's pledge book. "S.R. One wig, one gown, one gold watch. £40." Then every month: "Pays for quiet."
+e_dolly: Dolly says Mott was expecting "the gentleman with the wig". Her barrister told her not to mention it.
+e_brief: Rusk's brief, tied in pink tape. There's a strip torn off the last page.
+g_ear: The stenographer sits to the left of the witness box, turned side-on. He gets every word with his right ear.
+@concl
+swapped | knife | *! | e_mark e_burgled e_parcel e_sorry | It's Bream's knife. Whoever took it sent him a different one, so he'd never say it was gone.
+mistaken | knife | | e_mark e_burgled e_seal | Bream's muddled. His knife came home, and he's had eleven days of courtroom sandwiches.
+early | words | *! | e_readback e_seal e_ransome e_nick | Rusk described the nick on Tuesday. Nobody could've seen it until Thursday.
+gossip | words | | e_readback e_ransome | Some constable told Rusk about the nick. Constables do.
+rusk | who | *! | e_tape e_pledge e_dolly e_brief e_sorry | Rusk killed Mott, and then took the job of defending the girl, so he could lose.
+dolly | who | | e_dolly e_pledge e_seal | Dolly did it. She was standing over him with it in her hand.
+@hints
+knife: He's got two knives, and he's only ever made one of them.;;How would you stop a man reporting a burglary?
+words: Everybody in there remembers what was said. Ask the one who wrote it down.;;When did they unwrap it?
+who: Who ties up a parcel in pink?
+none: Start with the old boy. He's been polite for eleven days, and it's killing him.
+@report
+swapped: So he gets burgled, gets an apology, and gets the wrong knife. And says thank you.
+mistaken: He made it, Silas. You'd know your own handwriting.
+early: Two days. He was so busy being clever about it.
+gossip: I asked all three constables. They thought "heel" was a boot.
+rusk: He stood up for her. Every day. In the *wig*.
+dolly: She's got blood to the elbow from trying to hold him shut.
+@talk bream nerve=99 nolawyer
+> open
+bream: Walter Bream, sir. Cutler, retired. Juror number nine. I'm not supposed to speak to you, but I'm not supposed to own the exhibits either.
+> again
+bream: I do feel I've spoiled it for everyone.
+> ask knife | You're sure it's yours?
+bream: I made it for my wife. For oysters. She'd a very particular wrist. I put my letters on the tang, where nobody'd look. {jot e_mark}
+bream: She put the nick in it herself, on our honeymoon. She thought it was a clam. {tell smile_late}
+> ask gone | How did it get out of your house?
+bream: We were burgled. Ninth of May. They took one knife. Then a week after, it came back in the post, with an apology. {jot e_burgled}
+bream: I thought, there's still some decency about. I put it in the drawer. I didn't look. You don't look, do you, when you've been given something back.
+> ask parcel | Can I see what came back?
+bream: The usher fetched it. It's there on the table. I've not touched it. I've only been *sad* at it.
+> ask verdict | How were you going to vote?
+bream: Not guilty. They've been very patient with me. Mrs Ransome's got a roast in.
+>> silence
+bream: It's eleven to one. I've never been the one before. {tell breath_hold}
+> fallback charm
+bream: That's kind. Would you like half a biscuit?
+> fallback provoke
+bream: I dare say. I've thought worse of myself since lunch.
+> fallback flatter
+bream: It's only steel, sir. It wants to be sharp.
+> fallback silence
+bream: (He straightens the pencils. They were straight.)
+> fallback lie
+bream: Did they? They never said.
+> show e_tape
+bream: Pink. I thought that was a nice touch.
+> show e_parcel
+bream: That's not mine. That's never even been *warm*. {tell breath_hold} Oh, I've had it in the drawer with hers.
+> show *
+bream: I couldn't say, sir. I only do edges.
+@talk ransome nerve=99 nolawyer
+> open
+ransome: Mrs Ransome. Forewoman. We had a verdict at twenty to four and then Mr Bream went and had a *conscience*.
+> again
+ransome: There's a joint of beef in my oven, and it's on your head.
+> ask notes | You kept notes?
+ransome: Every word that mattered. It's on the table, you can look. It's mostly about the judge's eyebrows.
+> ask rusk | What did you make of Mr Rusk?
+ransome: Lovely voice. He'd half got her off, on Tuesday. Then he sort of... stopped trying. {do set ransome_rusk}
+ransome: My husband bowls like that. When he wants to go home.
+> ask vote | You think she did it?
+ransome: I think it's Friday.
+>> provoke | ask: They hang people, Mrs Ransome.
+ransome: ... I know they do. I can read. Why d'you suppose I keep talking about the beef? {tell swallow}
+> ask unwrap | When did you first see the knife?
+ransome: Thursday. After lunch. Three days of "the weapon, the weapon", and out comes a thing for fish. {jot e_ransome}
+> fallback charm
+ransome: Save it for the gravy.
+> fallback provoke
+ransome: I've raised five. Try harder.
+> fallback flatter
+ransome: Well, somebody has to be forewoman.
+> fallback silence
+ransome: That's the oven. That's what that silence is.
+> fallback lie
+ransome: And you a consultant.
+> show e_readback
+ransome: He said that *Tuesday*? ... I was looking straight at him. I wrote down his cufflinks.
+> show *
+ransome: Is that going to take long?
+@talk dolly nerve=9
+> open
+dolly: Dolly Vance. They've told me not to say anything. They've told me that ever such a lot.
+> again
+dolly: Have they finished? Nobody comes down and says.
+> ask night | Tell me what happened.
+dolly: I came back for my umbrella. He was behind the counter. I tried to hold it shut. I didn't know you weren't to pull it out.
+> ask expect | Was Mott expecting anyone?
+dolly: The gentleman with the wig. He came first of the month. Mr Mott used to put out the good chair, and then not let him sit in it. {jot e_dolly}
+silas: You told your barrister?
+dolly: He said it'd only confuse them. He was ever so nice about it. {tell swallow}
+> ask plead | What did Mr Rusk advise?
+dolly: To say sorry. He said juries like it. I said, but I'm not. He said, well, look it. {do set dolly_sorry}
+> ask wig | Did you ever see the gentleman? | when: note:e_dolly
+dolly: Only from the back stairs. I know his cough. He'd do two little ones, like a car that won't start.
+dolly: Mr Rusk does that. {tell breath_hold} ... Lots of people do that. Don't they? {do set dolly_cough}
+> fallback charm
+dolly: You're the first one who's sat down.
+> fallback provoke
+dolly: They all say that. They say it with more buttons.
+> fallback flatter
+dolly: It's only my hair.
+> fallback silence
+dolly: I count the panels. There's sixty-four. One's been put in upside down.
+> fallback lie
+dolly: All right. If you say so.
+> show e_pledge
+dolly: That's his writing. S.R. He always laughed when he did that page.
+> show *
+dolly: I don't know, sir. I only did the dusting.
+@talk rusk nerve=8 lawyer="I am my own lawyer, Mr Crane. I'm told I'm very good."
+> open
+rusk: Sebastian Rusk, for the defence. If this is about the old gentleman, I'm delighted. A mistrial's as good as a rest.
+> again
+rusk: Still here? You must be on an hourly rate.
+> ask girl | Do you think she did it?
+rusk: One doesn't ask. It's like asking a surgeon if he likes the patient. {tell smile_late}
+>> silence
+rusk: (Two small coughs.) No. As it happens. Not that it'll help her. {tell eyes_away}
+> ask mott | Did you know Mott?
+rusk: Never met the man. Professionally or otherwise. {tell hand_still} {lie .4}
+> ask nick | What made you mention the nick in the heel? | when: note:e_readback
+rusk: Did I? One sees the exhibit, one remarks on it. {tell swallow} {lie .5}
+silas: On Tuesday.
+rusk: Was it Tuesday? They run together. {tell eyes_away} {do set rusk_tuesday}
+> ask trap | The constable's kept the wrapping. He's having it done for prints. | when: believe:early | do: method bluff 1; say rusk told_prints
+rusk: He'll find mine, naturally. I handled it on the *Thursday*, when they... {tell breath_hold}
+silas: They kept the wrapping from May, Mr Rusk. Mr Bream's parcel.
+rusk: ... I should like to sit down. In that chair, I think. I never have. {tell lean_back} {do set rusk_broke}
+> fallback charm
+rusk: Save it for the bench.
+> fallback provoke
+rusk: Objection. Sustained. You see how it's done?
+> fallback flatter
+rusk: One has a certain gift.
+> fallback silence
+rusk: I've used that. It works better in a gown.
+> fallback lie
+rusk: Leading the witness, Mr Crane.
+> show e_pledge
+rusk: S.R. Half of Vesper is S.R. {tell hand_still} {lie .7}
+> show e_tape e_brief
+rusk: Pink tape. Congratulations. You've arrested the entire Bar. {tell swallow}
+> show *
+rusk: Inadmissible. I say that in my sleep.
+@talk poole nolawyer
+> open
+poole: Mr Crane. I am correcting today's pages. Would you mind coming round to this side?
+> again
+poole: The record is open. I do not mind being asked.
+> ask tuesday | Would you read me Tuesday's cross-examination?
+poole: Certainly. Page eighty-eight. "Mr Rusk: Anyone might own a knife with a nick in the heel. The witness: (No audible response.)" {jot e_readback}
+silas: You write down when they say nothing?
+poole: It is very often the answer.
+> ask remember | Nobody else remembers him saying that.
+poole: No. They remember what he meant. It is a kindness people do one another. I am not paid to do it.
+> ask seal | When was the seal broken on Exhibit F?
+poole: Thursday, at eight minutes past two. Page one hundred and thirty-one. There was a gasp. I am not able to take down a gasp. {jot e_seal}
+> ask sit | Why do you sit side-on?
+poole: One hears better. {jot g_ear}
+> ask girl | Do you think she did it?
+poole: Nobody has asked me that in thirty-one years. {tell eyes_away}
+poole: She said "I tried to hold it shut." It is on page twelve. Nobody has mentioned it since.
+> fallback charm
+poole: That is very pleasant. Shall I take it down?
+> fallback provoke
+poole: I beg your pardon. I did not catch that. You are on my left.
+> fallback flatter
+poole: It is only typing.
+> fallback silence
+silas: (Neither of us says anything. He seems to be enjoying it.) {narr}
+> fallback lie
+poole: I see. And would you like that to be the record?
+> show *
+poole: That has a page number, I believe.
+@talk inez
+> open
+inez: A juror's recognised the murder weapon. In twenty years I've never had one *help*.
+> again
+inez: The judge has given us till supper. He's having it sent in.
+> ask view | What do you think?
+inez: Either he's a murderer who couldn't sit still, or he's the only honest man in the building. They look the same from the back.
+> ask end | I want to reopen it. Tonight, in there.
+inez: Bang the gavel. I'll fetch the judge. He'll be livid, he's on the soup.
+> fallback charm
+inez: Contempt of court, that.
+> fallback provoke
+inez: Sustained.
+> fallback flatter
+inez: Is this for the record?
+> fallback silence
+inez: Let it show that he shrugged.
+> fallback lie
+inez: On what Bible?
+> show *
+inez: Has it got a letter on it? Then put it back.
+@person bream Walter Bream | tenor_soft | clasp
+{"sex":"m","h":1.66,"skin":"#d8ae96","age":0.85,"width":0.94,"jaw":0.88,"chin":0.85,"nose":1.15,"hair":"short","hair_c":"#d6d2c8","brow_thick":0.45,"iris":"#6a8296","curl":0.6,"knuckle":0.8,"build":0.92,"outfit":{"kind":"jacket","color":"#5a4f3e","legs":"#3a362e","shirt":"#cfc8b4","tie":"#5a3a34","buttons":3}}
+Am I in the way?;;It's a good jaw, sir. You want to look after that.;;Was that a question?
+@person ransome Peg Ransome | alto_grand | cross
+{"sex":"f","h":1.6,"skin":"#e0b098","age":0.55,"width":1.12,"jaw":1.05,"fat":0.45,"ruddy":1.4,"nose":0.95,"hair":"bob","hair_c":"#7a5236","brow_thick":0.35,"iris":"#5a5a3a","curl":0.5,"build":1.12,"hat":"hat_felt","outfit":{"kind":"coat","color":"#7a3a34","length":0.42,"legs":"#2e2628","shirt":"#d8ccb4"}}
+Medium. Pink in the middle.;;I can see you doing that, you know.;;Finished?
+@person dolly Dolly Vance | alto_tired | clasp
+{"sex":"f","h":1.63,"skin":"#e2bca8","age":0.1,"width":0.92,"jaw":0.88,"chin":0.9,"nose":0.95,"freckles":0.5,"hair":"bob","hair_c":"#b0713c","brow_thick":0.3,"iris":"#6a8a96","curl":0.55,"build":0.88,"outfit":{"kind":"dress","color":"#5e6a6c","length":0.36,"legs":"#2c2a2c","collar_c":"#d0ccc0"}}
+Is there something on my face?;;I'm not going to cry, if that's what it is.;;Yes, sir?
+@person rusk Sebastian Rusk | tenor_neat | stand
+{"sex":"m","h":1.85,"skin":"#d0a088","age":0.42,"width":0.92,"jaw":1.05,"chin":1.1,"cheek":1.15,"nose":1.12,"hair":"slick","hair_c":"#2c2622","brow_thick":0.5,"iris":"#4a5e5a","curl":0.35,"outfit":{"kind":"coat","color":"#121316","length":0.4,"legs":"#16171a","shirt":"#dcd8cc"}}
+Let the record show that he stared.;;My better side, I think you'll find.;;Counsel is waiting.
+@scene jury_room
+name The jury room
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 3.0,1.9,55
+enter silas: Twelve chairs, eleven coats already on, and one old man looking at a knife.
+env sky=#5a6872 ambient=#625a4c ambient_energy=0.55 fog=0.018 fog_color=#c8b89c exposure=1.05
+room 0,0 8.6x5.6 h=3.3 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open n -2.2 fill=window_tall
+open n 1.6 fill=window_tall
+open e 1.6 fill=door id=to_court
+ name The door to the court
+ use Go through to the court | do: goto assize; time 1 | sound: open
+lamp -0.6,2.6,0.1 e=4.5 r=8
+lamp 3.0,2.0,-1.6 e=2 r=4
+lamp_ceiling -0.6,3.3,0.1
+jury_table -0.6,0,0
+bentwood_chair -2.0,0,-0.95
+bentwood_chair -1.1,0,-0.95 rot=8
+bentwood_chair -0.2,0,-0.95 rot=-6
+bentwood_chair 0.8,0,-0.95 rot=20
+bentwood_chair -2.0,0,0.95 rot=180
+bentwood_chair -1.1,0,1.0 rot=172
+bentwood_chair 0.9,0,1.05 rot=200
+knife_plate -1.5,0.78,0.12 rot=25 id=returned
+ name The knife that came back
+ look Bone handle, or something that's met a bone. He's laid it on its wrapping, like a fish.
+ d 0,0.01,0,0.14 note e_parcel
+parcel_wrap -1.15,0.78,0.2 rot=-14 id=wrapping
+ name The wrapping
+ look Brown paper, folded to be used again. Postmarked the sixteenth of May.
+ d 0.02,0.02,0.02,0.12 note e_tape
+paper_sheet -0.75,0.782,0.24 rot=12 s=0.55 id=apology
+ name The apology
+ look Three words, and a good nib.
+ d 0,0,0,0.2 note e_sorry
+ledger 0.5,0.78,0.2 rot=-20 id=ransome_notes
+ name Mrs Ransome's notebook
+ look It's got a kitten on it.
+ open Read it | note e_ransome
+teacup 0.2,0.78,-0.2 rot=40
+teacup -0.4,0.78,-0.25 rot=10
+biscuit_plate 0.9,0.78,-0.05
+coat_stand 3.7,0,-2.3
+overcoat 3.55,0,-2.25 rot=-20
+radio -3.9,0.7,-2.2 rot=40 id=jury_radio
+ name The jury's wireless
+ look The knob's been taken off, so they can't hear about themselves.
+side_table -3.9,0,-2.2 rot=40
+wall_clock -0.6,2.3,2.74 rot=180 s=1.2 clock=true
+person bream clasp -3.1,0.5 yaw=70
+ head He's shaved twice today. There's a bit he missed both times.
+ hand_r Fifty years of whetstones. The thumb's nearly flat.
+person ransome cross 2.2,-1.2 yaw=40
+ chest A carving fork in her inside pocket. I don't think she knows it's there.
+person inez pockets 2.6,0.6 yaw=20
+ head She's reading the graffiti in the window frame. It goes back to 1871.
+@scene assize
+name The county court, number two
+ambience rain_roof
+music parlor
+floor_sound wood
+spawn 4.4,3.0,60
+enter silas: Courts are like theaters. You shouldn't see them with the lights off.
+env sky=#56646e ambient=#5c5548 ambient_energy=0.5 fog=0.022 fog_color=#c0b294 exposure=1.05
+room 0,0 11.6x8.4 h=5.0 wall=plaster_cream floor=floor_wood ceil=wood_dark dado=wood_dark
+open e 2.8 fill=door id=to_jury
+ name The jury door
+ use Go back to the jury room | do: goto jury_room; time 1 | sound: open
+open n -3.6 fill=window_tall y=1.6
+open n 3.6 fill=window_tall y=1.6
+lamp 0,3.6,0.6 e=6 r=10
+lamp -3.4,2.0,-1.2 e=2.6 r=5
+lamp 3.0,2.0,0.4 e=2.6 r=5
+lamp_ceiling 0,5.0,0.6 s=1.3
+bench_judge 0,0,-3.3 id=bench
+ name The bench
+ fixed
+ look The gavel, a glass of water, and a very small drawing of a yacht.
+ hearing Bang the gavel, and reopen the case
+witness_box -2.3,0,-2.0 rot=30
+stenotype -3.55,0.68,-1.55 rot=60
+side_table -3.55,0,-1.55 rot=60
+bentwood_chair -4.1,0,-1.9 rot=60
+floor_dots -3.3,0.003,-1.0 id=floor_marks
+ name Marks in the floor
+ fixed
+ look Three little dents in the boards, worn smooth. Somebody's had the same spot for thirty years.
+desk 1.6,0,0.2
+knife_bone 1.35,0.757,0.2 rot=-30 id=exhibit_f
+ name Exhibit F
+ look Eleven days it's been called "the weapon". It's got a very sweet balance.
+ d 0.03,0.01,0,0.06 note e_nick
+ d -0.05,0.01,0,0.06 note e_mark
+paper_sheet 1.7,0.758,0.3 rot=15 s=0.6 id=seal_tag
+ name The exhibit label
+ look Signed, sealed, countersigned, and tea.
+ d 0,0,0,0.2 note e_seal
+ledger 2.0,0.757,0.08 rot=8 id=pledges
+ name Exhibit C, the pledge book
+ look Mott's shop, in Mott's hand. He dotted his i's with little circles. I don't trust that in a pawnbroker.
+ open Read the first of the months | note e_pledge
+desk -1.2,0,0.9 rot=8
+brief_roll -1.35,0.757,0.95 rot=30 id=brief
+ name Mr Rusk's brief
+ look Regina v. Vance. There isn't a pencil mark on it after Tuesday.
+ open Undo the tape | note e_brief | do: act searched_brief
+spectacles -0.95,0.757,0.75 rot=20
+pew 1.6,0,2.6 rot=180
+pew -1.6,0,2.6 rot=180
+pew 1.6,0,3.6 rot=180
+pew -1.6,0,3.6 rot=180
+flag 1.95,0,-3.7
+person poole stand -4.1,-0.6 yaw=70
+ head The good ear's towards me before the rest of him is.
+ hand_r It's resting on the machine. He takes it off when he sees me looking.
+person rusk stand -0.4,1.9 yaw=30
+ head The wig's on the desk. There's a red line where it goes. He's worn it since breakfast.
+ hand_l Beautiful cuffs. There's a pale band on the wrist, and no watch.
+ pocket A pawn ticket. "Renewed." Somebody's written on it, in pencil: "and again next month". | do: act pickpocket; method breakin 1; set rusk_picked | caught: rusk: Larceny from the person. Two years. I'd ask for three.
+person dolly clasp 4.2,-1.4 yaw=-40
+ head She's washed her face in cold water. She's trying to look sorry, as instructed.
+ hand_r There's still a brown line under the nails. They've given her a brush. It won't come out.
+@recon
+{"scene":"assize","truth":{"who":"rusk","door":"stolen","weapon":"nick","after":"defend"},"slots":[
+{"id":"who","ask":"Who killed Mott?","options":[["dolly","Dolly Vance"],["bream","Walter Bream"],["rusk","Mr Rusk"]]},
+{"id":"door","ask":"Where did the knife come from?","options":[["drawer","Bream's drawer, in Bream's hand"],["shop","Off Mott's own shelf"],["stolen","Stolen in May, and another sent back"]]},
+{"id":"weapon","ask":"Which knife?","options":[["plate","The shop-made one"],["nick","The one with the nick"]]},
+{"id":"after","ask":"And then?","options":[["sorry","Stood there and was sorry"],["home","Went home and said nothing"],["defend","Took the brief for the defence"]]}],
+"misfits":[
+{"when":{"who":"dolly"},"beat":0,"show":"book","text":"The figure comes in to dust. In the pledge book, somebody called S.R. goes on paying for quiet. She's never owned a watch in her life."},
+{"when":{"who":"bream"},"beat":0,"show":"brief","text":"An old man goes home with a clean conscience. A strip tears itself off the end of somebody else's brief, and says it's sorry."},
+{"when":{"door":"drawer"},"beat":0,"show":"exhibit","text":"The knife comes out of Bream's drawer. Then the post arrives, with a knife in it. He'd have had two."},
+{"when":{"door":"shop"},"beat":0,"show":"exhibit","text":"The figure takes a knife off Mott's shelf. There's no ticket on it. Mott would've ticketed his own mother."},
+{"when":{"weapon":"plate"},"beat":1,"show":"exhibit","text":"The arm comes down. The blade says SHEFFORD PLATE, and bends."},
+{"when":{"who":"rusk","after":"sorry"},"beat":2,"show":"dock","text":"The figure stands there, being sorry. So who's Dolly holding the door for?"},
+{"when":{"after":"home"},"beat":2,"show":"brief","text":"The figure goes home, and says nothing. But on Tuesday somebody says something. It's on page eighty-eight."}],
+"paths":{"drawer":[[4.6,0,2.0],[3.2,0,1.4],[1.9,0,1.1]],"shop":[[4.6,0,2.0],[3.2,0,1.4],[1.9,0,1.1]],"stolen":[[4.6,0,2.0],[3.2,0,1.4],[1.9,0,1.1]]},
+"figures":{},"poses":{"dolly":"clasp","bream":"clasp","rusk":"stand"},"sounds":{"defend":"open","home":"open","sorry":"put_down"},
+"beats":[{"cam":[-0.6,1.7,2.0],"look":[2.6,1.1,1.0]},{"cam":[0.4,1.5,1.9],"look":[1.8,1.2,0.7]},{"cam":[0.9,1.7,2.0],"look":[-1.2,0.8,0.6]}],
+"marks":{"exhibit":[[1.2,1.3,0.9],[1.35,0.77,0.2]],"book":[[2.0,1.3,0.75],[2.0,0.77,0.08]],"brief":[[-1.2,1.35,1.6],[-1.35,0.78,0.95]],"dock":[[2.6,1.5,-0.2],[4.2,1.3,-1.4]]},
+"fits":{"text":"Nothing argues. The figure wipes his hands, puts on a wig, and stands up in front of a girl who thanks him.","do":["set recon_fits"]}}
+@hearing assize
+guilty rusk
+words ask | The judge comes in with his napkin still on. Mr Poole flexes one hand, and rests the other. "Mr Crane," says the judge. "This had better be better than soup."
+words wait | Not yet, my lord.
+words put | What do you tell the court?
+words done | That's the case, my lord.
+words cross | Mr Rusk rises. He can't help it. He turns to look at %s.\n\n"%s"
+words lie | Lie, on the record
+accuse rusk | Mr Rusk, for the defence
+accuse dolly | Dolly Vance, as charged
+accuse bream | Juror number nine
+accuse nobody | "I'd like it to go away, my lord."
+charge rusk | knowledge weapon motive | clean | collapse
+charge * | weapon motive | wrong | open
+nocharge open
+x e_x_page | Page eighty-eight, and page one hundred and thirty-one | rusk | knowledge | when: note:e_readback; note:e_seal
+x e_x_notes | Mrs Ransome's Tuesday, and Mrs Ransome's Thursday | rusk | knowledge | when: note:e_ransome; note:e_nick
+x e_x_knives | Two knives. One of them is Mr Bream's | rusk bream | weapon | when: note:e_mark; note:e_parcel
+x e_x_tape | A parcel in pink tape, with an apology | rusk | weapon | when: note:e_tape / note:e_sorry
+x e_x_held | Exhibit F, found in her hand | dolly | weapon motive | when: note:e_mark / note:e_nick
+x e_x_pledge | S.R. pays for quiet | rusk | motive | when: note:e_pledge
+x e_x_cough | Two small coughs on the back stairs | rusk | motive | when: dolly_cough
+x e_x_brief | The last page of Mr Rusk's brief | rusk | weapon knowledge | when: note:e_brief | tainted: act:searched_brief
+q My brief is privileged, Mr Crane. Who untied it? | "I did, my lord." The judge puts down his spoon. Out it goes, and I can see him wishing it hadn't. | "It was open on the desk." It passes. Mr Poole's hands go on, evenly, taking down exactly that. | "It was tied," says Dolly. "He always does a bow." She's only trying to help.
+caught dolly_sorry
+@outcomes
+clean | COUNSEL FOR DEFENCE CHARGED | Mr Sebastian Rusk was charged last night with the murder of Mr Cyril Mott, in the court where he had been defending another for it. Miss Dorothy Vance was released. Juror number nine has asked for his knife back, "when it is convenient." | At the county court he asked what was said, instead of what was meant. | after: add k_standing 1; set k_dolly_free
+collapse | MISTRIAL IN MOTT CASE | The trial of Miss Dorothy Vance is to begin again in the spring. Mr Sebastian Rusk has kindly agreed to defend her. | At the county court he raised an objection, and was overruled. | after: add k_standing -1; set k_rusk_free
+wrong | GUILTY, AFTER ELEVEN DAYS | A verdict has been returned in the Mott case. Mr Rusk, for the defence, said that he had done everything he could. | At the county court he made it unanimous. | after: set k_wrong_jailed; set k_rusk_free
+open | JURY DISCHARGED | The Mott jury has been sent home. The forewoman, Mrs P. Ransome, described the beef as "a cinder". Miss Vance remains in custody. | At the county court he let the record speak for itself, and it had nobody to speak to. | after: set k_rusk_free

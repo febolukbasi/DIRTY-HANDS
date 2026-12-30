@@ -1,0 +1,389 @@
+# SPOILERS. Enoch Sallow's been dead seven years. Six people drew his pension with his thumb. Ledbetter kept the hand. Enoch's sister Hester, under the name Hettie Marsh, found it while cleaning and posted it back to all of them.
+@case
+title: By Hand
+subtitle: General Post Office, dead letters
+clock: 18:05
+start: dead_letters
+card: On Friday morning, six people who say they've never met were each sent a severed hand. It was the same hand.
+@notes
+y_wax: Five of the six are wax. They've all come out of one mould, down to a scar across the thumb.
+y_real: The sixth one isn't wax. It's been kept in something. It's years old.
+y_ink: Violet ink in the ridges of the thumb. Layers and layers of it, and none on the fingers.
+y_labels: Six parcel labels in one neat hand. "To one who has shaken it."
+y_wick: There's a hole down the middle of one of the wax ones, for a wick. Whoever cast these usually makes candles.
+y_thumb: Hettie Marsh, on the counter: "His poor thumb." I hadn't said anything about a thumb.
+y_photo: Behind Hettie's counter: a boy and a girl at a fair. The boy's got a bandage on his thumb. "Enoch and Het."
+y_ledger: Pension book, E. Sallow, ropeworks watchman. He couldn't write, so he gave his thumb. Three hundred and sixty Fridays, all at exactly the same angle.
+y_split: A slip in the clerk's drawer. "E.S., weekly: L. 10/-, N. 5/-, P. 3/-, and the others 2/- each."
+y_ring: In the clerk's cupboard, a clean ring in the dust, the size of a big jar. It smells of the morgue.
+y_rota: The cleaning rota. Friday evenings, pension office: H. Marsh.
+y_pym: Mrs Pym: "He went in his chair, on a Thursday. It seemed a shame, with Friday so close."
+y_nunn: Dr Nunn's certificates. Enoch Sallow, examined yearly, "in unchanged health." That's one way to put it.
+g_fund: Harrow Ferry Relief Fund, old payments. Fourteen families signed for theirs. One envelope's still here: "Wren, widow of. Returned unopened."
+@concl
+stamp | why | *! | y_ink y_ledger y_split y_pym y_nunn | Enoch Sallow's been dead for seven years, and they've been drawing his pension with his thumb.
+threat | why | | y_labels y_real y_wax | Someone's choosing victims. The hand's a warning, and these six are next.
+clerk | kept | *! | y_ring y_ink y_split y_ledger | It lived in Ledbetter's cupboard, in a jar. He was the one who used it.
+doctor | kept | | y_nunn y_real | The doctor kept it. It's a doctor's sort of souvenir.
+sister | sent | *! | y_wick y_rota y_photo y_thumb y_labels | Hettie Marsh is Enoch's sister. She found him while she was dusting.
+inside | sent | | y_labels y_split y_wax | One of the six sent them, to frighten the others into a bigger share.
+@hints
+why: Why that finger? There's four others with nothing on them.;;Somebody's been alive for longer than he should've.
+kept: You'd need a jar. Jars leave a ring.
+sent: Who makes six of something? In wax? On a post office wage?;;Who said "thumb" first?
+none: There's six hands on that table, Silas. Pick one up. I'm not going to.
+@report
+stamp: A pension. They kept a man's hand in a jar for one pound fourteen a week.
+threat: If it's a warning, it's got a lot of postage on it.
+clerk: Every Friday. He'd have had to dry it off.
+doctor: He's certified him fit for work. He'd certify the table.
+sister: ... She was dusting. God. She'd have known it anywhere.
+inside: They can't look at each other. That's not blackmail, that's shame.
+@talk hettie nerve=99 nolawyer
+> open
+hettie: Hettie Marsh, dead letters. If it can't be delivered, it comes to me. I give it a year, and then I open it.
+> again
+hettie: Mind the string.
+> ask parcels | You took these in?
+hettie: I weighed them. Six, all the same. I said to myself, that's somebody who's taken trouble. {tell hand_still}
+> ask hand | What did you think, when you heard what was in them?
+hettie: I thought, his poor thumb. All that ink. {jot y_thumb} {tell breath_hold}
+silas: Whose?
+hettie: Whoever's it was.
+> ask evening | You do some cleaning, evenings?
+hettie: Offices. It's only dusting. You'd be surprised what people don't dust. {tell eyes_away} {do set hettie_cleans}
+> ask enoch | Tell me about Enoch. | when: believe:sister / note:y_photo
+hettie: He was my big brother. He caught that thumb in a rope-walk when he was nine, and never made a sound, so as not to get me into trouble. {tell swallow}
+hettie: He wrote every Christmas. Well. He'd get somebody to write it, and do his thumb at the bottom. Then it was only the thumb. {do set hettie_told}
+>> silence
+hettie: Seven Christmases. Just a card, and the thumb. I thought he'd got shy.
+hettie: I moved the jar to dust behind it.
+> ask why | Why send them back? Why not the police? | when: hettie_told
+hettie: I didn't want them arrested. I wanted them to open something. {do set hettie_why}
+> fallback charm
+hettie: You've a nice way with you. You'll have had practice.
+> fallback provoke
+hettie: I've been shouted at over a postal order, dear.
+> fallback flatter
+hettie: It's only sorting.
+> fallback silence
+hettie: (She ties a knot, and bites off the string.)
+> fallback lie
+hettie: No, dear. I read letters for a living.
+> show y_wick
+hettie: I do them for the church. It's only the mould that's different. {tell hand_still}
+> show y_photo
+hettie: That was the toffee-apple year. {do set hettie_told}
+> show *
+hettie: That's not been stamped.
+@talk ledbetter nerve=8 lawyer="I'd like that in writing. And then I'd like a solicitor to read it to me."
+> open
+ledbetter: Crispin Ledbetter. Pensions. I got a hand in the post and I'd like it taken back.
+> again
+ledbetter: We close at six. Everything I've ever said to anyone has been "we close at six".
+> ask others | Do you know the other five?
+ledbetter: Never seen them before in my life. {tell eyes_away} {lie .4}
+silas: Mrs Pym called you Crispin.
+ledbetter: I've got a very approachable face.
+> ask enoch | Who's Enoch Sallow?
+ledbetter: A pensioner. Very regular. Comes in Fridays. {tell hand_still} {lie .6}
+>> silence
+ledbetter: Quiet sort of man. {tell swallow}
+>> provoke | ask: What does he look like?
+ledbetter: He looks... he's got a... scar on his thumb. {tell breath_hold} {do set led_thumb}
+> ask cupboard | What do you keep in that cupboard?
+ledbetter: Stationery. {tell eyes_away} {lie .7}
+> ask trap | Mr Sallow's downstairs. He's come about his Friday. | when: believe:stamp | do: method bluff 1; say ledbetter told_enoch
+ledbetter: He can't be. {tell breath_hold}
+silas: He's asking for you by name.
+ledbetter: He can't be, he's in the... I had him in the... I *dusted* round him. I said good evening to him. Every Friday, I said good evening. {tell lean_forward} {do set led_told}
+> fallback charm
+ledbetter: There's a form for that.
+> fallback provoke
+ledbetter: I'll have you know I've got a certificate for politeness.
+> fallback flatter
+ledbetter: Nineteen years without an error. {tell smile_late}
+> fallback silence
+ledbetter: Is it six yet?
+> fallback lie
+ledbetter: I'd need to see that countersigned.
+> show y_ring
+ledbetter: Ink. A big bottle of ink. {tell swallow} {lie .7}
+> show y_split
+ledbetter: That's a tea club. {tell hand_still} {lie .8}
+> show *
+ledbetter: Wrong counter.
+@talk pym nerve=9
+> open
+pym: Olive Pym. I let rooms. Clean ones. I opened it at breakfast, in front of the lodgers.
+> again
+pym: Two have given notice. One wants to know if he can have it.
+> ask enoch | Did Enoch Sallow lodge with you?
+pym: Second floor back. No trouble at all. {tell eyes_away}
+>> charm
+pym: He went in his chair. It was a Thursday. It seemed a shame, with Friday so close. {jot y_pym} {tell swallow}
+>> silence
+pym: It was a Thursday. {tell breath_hold} It seemed a shame, that's all. With Friday so close. {jot y_pym}
+> ask whose | Whose idea was it? | when: note:y_pym
+pym: Mine was only the one Friday. To pay for a stone. Then Crispin said, well, it's no different doing two. {do set pym_told}
+pym: He never did get the stone.
+> ask share | What did you do with the money? | when: note:y_pym
+pym: Coal, mostly. I kept his room warm. {tell swallow} I know. I know how it sounds.
+> fallback charm
+pym: You'd make a lovely lodger.
+> fallback provoke
+pym: I've had bailiffs with better manners.
+> fallback flatter
+pym: It's only distemper and elbow.
+> fallback silence
+pym: I can hear that clock in here. I couldn't, before.
+> fallback lie
+pym: Is that so.
+> show y_split
+pym: Three shillings. It doesn't look like much, written down.
+> show y_real
+pym: He used to do the crossword with that. He couldn't read it. He just liked filling it in.
+> show *
+pym: Not in front of the lodgers.
+@talk nunn nerve=8 lawyer="I shall say nothing without my union. We've got a very good union."
+> open
+nunn: Garrick Nunn. General practitioner. I've seen a hand before, you know. I wasn't frightened. I was *annoyed*.
+> again
+nunn: I've a surgery at seven. Somebody's leg.
+> ask real | Is it real?
+nunn: Male, sixty or so. Taken off after death, and rather well. An undertaker, I'd say. Kept in formalin. {do set nunn_expert}
+silas: Taken off after death. You could tell that from across the table?
+nunn: ... Years of practice. {tell swallow}
+> ask certificate | You examined Enoch Sallow every year.
+nunn: I did. I certified him in unchanged health. {jot y_nunn} {tell smile_late}
+>> provoke | ask: Did you take his pulse?
+nunn: One doesn't always *find* a pulse. {tell eyes_away} {lie .5}
+> ask know | You've all met before. | when: believe:stamp
+nunn: Once a year. At Christmas. We had a sherry. Nobody ever said his name. One of us would just say, "To absent friends." {do set nunn_told} {tell breath_hold}
+> fallback charm
+nunn: Say "ah".
+> fallback provoke
+nunn: Blood pressure, Mr Crane.
+> fallback flatter
+nunn: Oh, one picks it up.
+> fallback silence
+nunn: That's generally how the bad news starts.
+> fallback lie
+nunn: I'd want a second opinion.
+> show y_nunn
+nunn: It's perfectly accurate. He *was* unchanged.
+> show *
+nunn: Take two and see me in the morning.
+@talk inez
+> open
+inez: Six people, six hands. Pell wanted to know if anyone was missing one. He went round and *counted*.
+> again
+inez: The undertaker and the other two have been taken ill. Same illness. It's going round.
+> ask view | What do you think?
+inez: They say they've never met. They came in together, sat down together, and passed the sugar without being asked.
+> ask end | I want to give it back to whoever it belongs to.
+inez: The counter bell. Ring it. They work for the Crown, they'll come.
+> fallback charm
+inez: Hands off.
+> fallback provoke
+inez: I'll post you somewhere.
+> fallback flatter
+inez: Second class.
+> fallback silence
+inez: Yes, all right. I felt it move as well. It's the damp.
+> fallback lie
+inez: Return to sender.
+> show *
+inez: Put it down and wash. In that order.
+@person hettie Hettie Marsh | alto_tired | clasp
+{"sex":"f","h":1.58,"skin":"#d6ad97","age":0.72,"width":0.96,"cheek":1.05,"nose":1.05,"hair":"topbun","hair_c":"#b8b0a4","brow_thick":0.3,"iris":"#5a7a86","curl":0.6,"knuckle":0.6,"outfit":{"kind":"dress","color":"#3f4a5e","length":0.34,"legs":"#2a2a30","apron":"#8a7f6a","collar_c":"#cfc9bb"}}
+You've a smut on your chin, dear.;;I'm nobody. Look at them.;;Is it urgent, or first class?
+@person ledbetter Crispin Ledbetter | tenor_neat | clasp
+{"sex":"m","h":1.72,"skin":"#dcb8a4","age":0.45,"width":0.9,"jaw":0.85,"chin":0.8,"nose":1.2,"ruddy":1.2,"hair":"slick","hair_c":"#6a5038","brow_thick":0.25,"iris":"#7a7a6a","curl":0.5,"build":0.9,"outfit":{"kind":"jacket","color":"#4a4a50","legs":"#33343a","shirt":"#d2ccbe","tie":"#4c3a5e","buttons":3}}
+We close at six.;;That isn't a recognised procedure.;;Position closed.
+@person pym Olive Pym | alto_smoke | cross
+{"sex":"f","h":1.62,"skin":"#cfa08a","age":0.68,"width":1.06,"jaw":1.02,"nose":1.0,"fat":0.3,"hair":"bob","hair_c":"#8a7a6c","brow_thick":0.35,"iris":"#6a5a4a","curl":0.55,"outfit":{"kind":"coat","color":"#4c4236","length":0.42,"legs":"#2c2826","shirt":"#b8a88c"}}
+No gentlemen after nine.;;I've got a clean house.;;What are you looking for? Dust?
+@person nunn Dr Garrick Nunn | bass_plum | stand
+{"sex":"m","h":1.82,"skin":"#c99a82","age":0.6,"width":1.06,"jaw":1.08,"nose":1.15,"fat":0.25,"ruddy":1.6,"hair":"short","hair_c":"#8a8478","brow_thick":0.7,"iris":"#4e5a62","curl":0.45,"build":1.06,"outfit":{"kind":"coat","color":"#3c4238","length":0.38,"legs":"#2c2e2a","shirt":"#d0cab8","tie":"#6a4a2c"}}
+Looking for a rash?;;Mm. Mm-hm. And how long have you been doing that?;;Next.
+@scene dead_letters
+name The dead letter office
+ambience rain_roof
+music parlor
+floor_sound wood
+spawn 3.6,2.2,60
+enter silas: This is where Vesper keeps everything it couldn't say to the right person.
+env sky=#56656f ambient=#625a4a ambient_energy=0.55 fog=0.02 fog_color=#c8b894 exposure=1.05
+room 0,0 10x6.4 h=3.4 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open n -2.8 fill=window_factory
+open n 2.6 fill=window_factory
+open e 1.8 fill=door id=to_pensions
+ name The stairs to Pensions
+ use Go up to the pension office | do: goto pension_office; time 1 | sound: open
+lamp 0,2.6,0.4 e=5 r=8
+lamp -3.8,2.0,-0.6 e=2.6 r=5
+lamp_ceiling 0,3.4,0.4
+jury_table 0.4,0,0.2
+hand_real 0.0,0.78,0.3 rot=20 id=real_hand
+ name A hand
+ look It's darker than the others, and it doesn't shine. Everyone's sitting as far from it as the table allows.
+ d 0,0.03,0.02,0.16 note y_real
+ d 0.06,0.03,0.08,0.05 note y_ink
+ smell Formalin. The same stuff Bunny puts on her cuffs.
+hand_wax -0.55,0.78,0.35 rot=-10 id=wax_a
+ name Another hand
+ look Same size, same scar. Lighter than it ought to be.
+ d 0,0.03,0.02,0.16 note y_wax
+hand_wax 0.55,0.78,0.3 rot=8 id=wax_b
+ name A third hand
+ look It's the same hand again. I'd know it anywhere by now.
+ d 0,0.03,-0.09,0.07 note y_wick
+hand_wax 1.05,0.78,0.15 rot=30
+hand_wax -0.95,0.78,0.0 rot=60
+hand_wax 1.45,0.78,0.3 rot=-25
+parcel_wrap -0.3,0.78,-0.15 rot=10 id=labels
+ name The wrappings
+ look Six squares of brown paper, ironed.
+ d 0,0.01,0,0.15 note y_labels
+bentwood_chair -0.7,0,1.15 rot=180
+bentwood_chair 0.4,0,1.2 rot=176
+bentwood_chair 1.5,0,1.15 rot=190
+bentwood_chair -0.7,0,-0.75
+bentwood_chair 1.3,0,-0.75
+counter -3.4,0,-0.6 rot=90
+bell_counter -3.35,1.02,0.3 id=bell
+ name The counter bell
+ look RING FOR ATTENTION. Somebody's added: "you may not like it".
+ hearing Ring it, and give it back
+photo_frame -3.4,1.02,-1.25 rot=80 id=fair
+ name A photograph
+ look Seaside, forty years ago. She's holding on to his sleeve.
+ d 0,0.08,0,0.15 note y_photo
+candle_stub -3.4,1.02,-0.6
+shelf_parcels -4.7,0,-1.6 rot=90
+shelf_parcels -4.7,0,1.4 rot=90 id=undelivered
+ name Undelivered
+ fixed
+ look To Mother. To the Occupier. To the man in the green hat, Platform 4.
+shelf_parcels 0,0,-2.95
+mail_sack -2.4,0,-2.6 rot=20
+mail_sack -1.8,0,-2.7 rot=-30 s=0.9
+crate 4.3,0,-2.5 rot=12
+person hettie clasp -4.15,-0.2 yaw=90
+ hand_r There's candle wax under the nails, and string burns. She's cleaned them. Not for us.
+ head She hasn't looked at the table once.
+person pym cross 2.9,-0.6 yaw=20
+ head Powder, and then more powder. She's been crying since breakfast and thinks it doesn't show.
+person nunn stand 2.6,1.5 yaw=-30
+ head He's the only one who's standing. He's nearest the door.
+person inez pockets -1.8,1.7 yaw=40
+ hand_l Gloves. She's had them on since she got here.
+@scene pension_office
+name The pension office
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 2.4,1.6,60
+env sky=#56656f ambient=#5a5a50 ambient_energy=0.5 fog=0.018 fog_color=#c8c0a4 exposure=1.05
+room 0,0 7x5 h=3.0 wall=plaster_cream floor=floor_grey ceil=plaster_cream dado=wood_mid
+open n 1.0 fill=window_factory
+open e 1.4 fill=door id=to_letters
+ name The stairs down
+ use Go down to dead letters | do: goto dead_letters; time 1 | sound: open
+lamp -0.4,2.3,0 e=4 r=7
+lamp -2.7,1.8,-1.4 e=1.8 r=3.5
+lamp_ceiling -0.4,3.0,0
+counter -0.4,0,-0.2
+ledger 0.3,1.02,-0.2 rot=8 id=pension_book
+ name The pension book
+ look A page for each of them. Some have crosses at the bottom. One has a thumb.
+ open Turn to S | note y_ledger
+tin_paste -0.1,1.02,-0.1 id=pad
+ name The ink pad
+ look Violet. It's worn hollow in one place, just the size of a thumb.
+ smell Ink. And, underneath, something that isn't.
+desk -2.4,0,-2.0 rot=0
+paper_sheet -2.5,0.758,-1.95 rot=15 s=0.7 id=slip
+ name A slip of paper
+ look It was under the blotter. That's where people put things they'd like to be asked about.
+ d 0,0,0,0.2 note y_split
+clip_paper -2.1,0.758,-1.95 rot=-10 id=certificates
+ name Medical certificates
+ look Seven of them, one a year, clipped together.
+ d 0,0,0,0.25 note y_nunn
+cupboard_x -3.15,0,0.5 rot=90 id=cupboard
+ name The stationery cupboard
+ fixed
+ look There's a new padlock on it, and there's nothing in the building worth locking.
+ lock 3 | set cupboard_open; act picked_cupboard; method breakin 1
+ open Look inside | note y_ring | when: cupboard_open / led_told
+paper_sheet 1.2,1.5,-2.46 rx=90 id=rota
+ name The cleaning rota
+ fixed
+ look Pinned by the window. Mondays, Tuesdays, Fridays.
+ d 0,0,0,0.3 note y_rota
+trunk_box 2.7,0,-1.7 rot=-20 id=old_fund
+ name A tin trunk
+ fixed
+ look HARROW FERRY RELIEF FUND. CLOSED. It's got a kettle on it.
+ open Look through it | note g_fund
+kettle 2.7,0.5,-1.75
+wall_clock -0.4,2.2,-2.44 clock=true
+bentwood_chair -2.4,0,-1.3 rot=180
+person ledbetter clasp -0.9,-0.95 yaw=10
+ head He's looking at the clock. He's been looking at it since he was twenty.
+ hand_r Violet, right down in the cuticles.
+ pocket A small brass key, and a pair of rubber gloves. One finger's stained violet. | do: act pickpocket; method breakin 1; set cupboard_open; set led_picked | caught: ledbetter: That is Crown property! *I'm* Crown property!
+@recon
+{"scene":"pension_office","truth":{"who":"ledbetter","door":"cupboard","weapon":"stamp","after":"hettie"},"slots":[
+{"id":"who","ask":"Who kept the hand?","options":[["nunn","Dr Nunn"],["pym","Mrs Pym"],["ledbetter","Mr Ledbetter"]]},
+{"id":"door","ask":"Where?","options":[["pantry","In a pantry"],["surgery","In the surgery"],["cupboard","In that cupboard"]]},
+{"id":"weapon","ask":"What for?","options":[["keepsake","A keepsake"],["threat","To frighten people"],["stamp","To sign for the money"]]},
+{"id":"after","ask":"How did it get into the post?","options":[["same","The same person sent it"],["thief","A burglar took it"],["hettie","The cleaner found it"]]}],
+"misfits":[
+{"when":{"who":"nunn"},"beat":1,"show":"book","text":"The doctor leans over the counter. The clerk isn't there. The clerk's always there. He'd have asked him for a form."},
+{"when":{"who":"pym"},"beat":1,"show":"book","text":"Mrs Pym gets as far as the ink pad. She puts her own hand over her mouth, and goes home. That was the first Friday. It wasn't her who did the second."},
+{"when":{"door":"pantry"},"beat":0,"show":"ring","text":"Somebody carries a jar in from the street, every Friday for seven years. In the cupboard, a clean ring sits in the dust, waiting for them to notice it."},
+{"when":{"door":"surgery"},"beat":0,"show":"ring","text":"A jar crosses town in a doctor's bag. The ring in this cupboard doesn't move."},
+{"when":{"weapon":"keepsake"},"beat":1,"show":"book","text":"The figure takes out the hand, and looks at it fondly. The thumb goes on being violet. Nobody's explained the violet."},
+{"when":{"weapon":"threat"},"beat":1,"show":"book","text":"The hand's shaken at somebody. In the book, three hundred and sixty thumbs all lean the same way."},
+{"when":{"after":"same"},"beat":2,"show":"rota","text":"He makes five more out of wax, in a post office, and sends one to himself. He can't change a ribbon."},
+{"when":{"after":"thief"},"beat":2,"show":"ring","text":"A burglar breaks in. The padlock isn't scratched, the petty cash is where it was, and he's dusted."}],
+"paths":{"pantry":[[2.9,0,1.4],[1.4,0,0.9],[-0.6,0,0.9]],"surgery":[[2.9,0,1.4],[1.4,0,0.9],[-0.6,0,0.9]],"cupboard":[[-2.3,0,0.6],[-1.6,0,0.9],[-0.6,0,0.9]]},
+"figures":{},"poses":{"nunn":"stand","pym":"cross","ledbetter":"clasp"},"sounds":{"hettie":"open","same":"put_down","thief":"open"},
+"beats":[{"cam":[1.9,1.7,1.9],"look":[-1.4,1.0,0.5]},{"cam":[0.9,1.6,1.5],"look":[-0.4,1.1,0.2]},{"cam":[-0.2,1.6,1.6],"look":[-3.0,1.0,0.5]}],
+"marks":{"ring":[[-1.7,1.5,0.6],[-3.1,1.0,0.5]],"book":[[0.5,1.6,0.5],[0.3,1.03,-0.2]],"rota":[[1.2,1.6,-1.4],[1.2,1.5,-2.46]]},
+"fits":{"text":"Nothing argues. Every Friday at five to six a clerk says good evening to a jar. Then one Friday a woman comes in with a duster, and moves it to do behind.","do":["set recon_fits"]}}
+@hearing dead_letters
+guilty ledbetter
+words ask | The bell's very loud. They all look at the table, and then at each other, and it's far too late to pretend they don't know how. "Go on, then," says Rook. "Who does it belong to?"
+words wait | Not yet.
+words put | What do you tell them?
+words done | That's all. Somebody take his hand.
+words cross | Mr Ledbetter straightens his tie. He looks at %s.\n\n"%s"
+words lie | Lie, to all six of them
+accuse ledbetter | Crispin Ledbetter, who kept it
+accuse hettie | Hettie Marsh, who posted it
+accuse nunn | Dr Nunn
+accuse pym | Mrs Pym
+accuse nobody | "Return to sender."
+charge ledbetter | dead keeping money | clean | collapse
+charge * | dead money | wrong | open
+nocharge open
+x y_x_hand | One real hand, seven years old | ledbetter nunn pym hettie | dead | when: note:y_real; note:y_ink
+x y_x_pym | "It seemed a shame, with Friday so close" | ledbetter pym nunn | dead | when: note:y_pym
+x y_x_cert | "In unchanged health" | nunn ledbetter | dead | when: note:y_nunn
+x y_x_led | "Every Friday, I said good evening" | ledbetter | keeping | when: led_told
+x y_x_scar | He's never described Enoch, only his thumb | ledbetter | keeping | when: led_thumb
+x y_x_ring | A ring in the dust, in a locked cupboard | ledbetter | keeping | when: note:y_ring | tainted: act:picked_cupboard
+q That cupboard is Crown property! It was *locked*! | "It was. I'm quicker than I look." Rook shuts her eyes. She has to leave it out, and he knows it. | "It was open when I got there." Nobody argues. Six people look at the floor. | "It was locked," says Hettie. "I lock it myself, after." She says it to her lap. She doesn't tell lies, not even for this.
+caught hettie_cleans
+x y_x_book | Three hundred and sixty thumbs at one angle | ledbetter | money keeping | when: note:y_ledger
+x y_x_split | Ten shillings, five shillings, three | ledbetter nunn pym | money | when: note:y_split
+x y_x_labels | Six labels, one handwriting, and a candle mould | hettie | dead money | when: note:y_labels; note:y_wick
+@outcomes
+clean | SIX CHARGED: PENSIONER "UNCHANGED" FOR SEVEN YEARS | Mr Crispin Ledbetter, pension clerk, and five others appeared yesterday on charges concerning Mr Enoch Sallow. The police have not been able to discover who posted the parcels. Mr Sallow will be buried on Friday, complete. The six have paid for the stone. | In the dead letter office he found the right address. | after: add k_standing 1; set k_hettie_friend
+collapse | PENSION CASE DROPPED | Proceedings against a pension clerk have been withdrawn. He is back at his window. It closes at six. | In the dead letter office he had it all in his hands, and dropped it. | after: add k_standing -1; set k_ledbetter_free
+wrong | ARREST IN SEVERED HAND AFFAIR | A person has been charged in the matter of the hands. Six members of the public are said to be recovering. "One feels so unsafe," said Mr C. Ledbetter, of Pensions. | In the dead letter office he answered the letter, and shot the postman. | after: set k_wrong_jailed; set k_ledbetter_free
+open | HAND UNCLAIMED | The severed hand sent to six citizens last week has been placed on a shelf at the General Post Office, where it will be kept for a year. | In the dead letter office he left it for someone else to open. | after: set k_ledbetter_free

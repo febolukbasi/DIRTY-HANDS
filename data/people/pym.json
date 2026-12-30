@@ -1,0 +1,34 @@
+{
+ "name": "Olive Pym",
+ "voice": "alto_smoke",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.62,
+  "skin": "#cfa08a",
+  "age": 0.68,
+  "width": 1.06,
+  "jaw": 1.02,
+  "nose": 1.0,
+  "fat": 0.3,
+  "hair": "bob",
+  "hair_c": "#8a7a6c",
+  "brow_thick": 0.35,
+  "iris": "#6a5a4a",
+  "curl": 0.55,
+  "outfit": {
+   "kind": "coat",
+   "color": "#4c4236",
+   "length": 0.42,
+   "legs": "#2c2826",
+   "shirt": "#b8a88c"
+  }
+ },
+ "noticed": [
+  "No gentlemen after nine.",
+  "I've got a clean house.",
+  "What are you looking for? Dust?"
+ ]
+}

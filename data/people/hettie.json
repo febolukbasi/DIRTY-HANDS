@@ -1,0 +1,35 @@
+{
+ "name": "Hettie Marsh",
+ "voice": "alto_tired",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.58,
+  "skin": "#d6ad97",
+  "age": 0.72,
+  "width": 0.96,
+  "cheek": 1.05,
+  "nose": 1.05,
+  "hair": "topbun",
+  "hair_c": "#b8b0a4",
+  "brow_thick": 0.3,
+  "iris": "#5a7a86",
+  "curl": 0.6,
+  "knuckle": 0.6,
+  "outfit": {
+   "kind": "dress",
+   "color": "#3f4a5e",
+   "length": 0.34,
+   "legs": "#2a2a30",
+   "apron": "#8a7f6a",
+   "collar_c": "#cfc9bb"
+  }
+ },
+ "noticed": [
+  "You've a smut on your chin, dear.",
+  "I'm nobody. Look at them.",
+  "Is it urgent, or first class?"
+ ]
+}

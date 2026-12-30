@@ -1,0 +1,644 @@
+{
+ "notes": {
+  "y_wax": "Five of the six are wax. They've all come out of one mould, down to a scar across the thumb.",
+  "y_real": "The sixth one isn't wax. It's been kept in something. It's years old.",
+  "y_ink": "Violet ink in the ridges of the thumb. Layers and layers of it, and none on the fingers.",
+  "y_labels": "Six parcel labels in one neat hand. \"To one who has shaken it.\"",
+  "y_wick": "There's a hole down the middle of one of the wax ones, for a wick. Whoever cast these usually makes candles.",
+  "y_thumb": "Hettie Marsh, on the counter: \"His poor thumb.\" I hadn't said anything about a thumb.",
+  "y_photo": "Behind Hettie's counter: a boy and a girl at a fair. The boy's got a bandage on his thumb. \"Enoch and Het.\"",
+  "y_ledger": "Pension book, E. Sallow, ropeworks watchman. He couldn't write, so he gave his thumb. Three hundred and sixty Fridays, all at exactly the same angle.",
+  "y_split": "A slip in the clerk's drawer. \"E.S., weekly: L. 10/-, N. 5/-, P. 3/-, and the others 2/- each.\"",
+  "y_ring": "In the clerk's cupboard, a clean ring in the dust, the size of a big jar. It smells of the morgue.",
+  "y_rota": "The cleaning rota. Friday evenings, pension office: H. Marsh.",
+  "y_pym": "Mrs Pym: \"He went in his chair, on a Thursday. It seemed a shame, with Friday so close.\"",
+  "y_nunn": "Dr Nunn's certificates. Enoch Sallow, examined yearly, \"in unchanged health.\" That's one way to put it.",
+  "g_fund": "Harrow Ferry Relief Fund, old payments. Fourteen families signed for theirs. One envelope's still here: \"Wren, widow of. Returned unopened.\""
+ },
+ "conclusions": [
+  {
+   "id": "stamp",
+   "question": "why",
+   "statement": "Enoch Sallow's been dead for seven years, and they've been drawing his pension with his thumb.",
+   "from": [
+    "y_ink",
+    "y_ledger",
+    "y_split",
+    "y_pym",
+    "y_nunn"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "threat",
+   "question": "why",
+   "statement": "Someone's choosing victims. The hand's a warning, and these six are next.",
+   "from": [
+    "y_labels",
+    "y_real",
+    "y_wax"
+   ]
+  },
+  {
+   "id": "clerk",
+   "question": "kept",
+   "statement": "It lived in Ledbetter's cupboard, in a jar. He was the one who used it.",
+   "from": [
+    "y_ring",
+    "y_ink",
+    "y_split",
+    "y_ledger"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "doctor",
+   "question": "kept",
+   "statement": "The doctor kept it. It's a doctor's sort of souvenir.",
+   "from": [
+    "y_nunn",
+    "y_real"
+   ]
+  },
+  {
+   "id": "sister",
+   "question": "sent",
+   "statement": "Hettie Marsh is Enoch's sister. She found him while she was dusting.",
+   "from": [
+    "y_wick",
+    "y_rota",
+    "y_photo",
+    "y_thumb",
+    "y_labels"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "inside",
+   "question": "sent",
+   "statement": "One of the six sent them, to frighten the others into a bigger share.",
+   "from": [
+    "y_labels",
+    "y_split",
+    "y_wax"
+   ]
+  }
+ ],
+ "hints": {
+  "why": [
+   "inez: Why that finger? There's four others with nothing on them.",
+   "inez: Somebody's been alive for longer than he should've."
+  ],
+  "kept": [
+   "inez: You'd need a jar. Jars leave a ring."
+  ],
+  "sent": [
+   "inez: Who makes six of something? In wax? On a post office wage?",
+   "inez: Who said \"thumb\" first?"
+  ],
+  "none": [
+   "inez: There's six hands on that table, Silas. Pick one up. I'm not going to."
+  ]
+ },
+ "report": {
+  "stamp": "inez: A pension. They kept a man's hand in a jar for one pound fourteen a week.",
+  "threat": "inez: If it's a warning, it's got a lot of postage on it.",
+  "clerk": "inez: Every Friday. He'd have had to dry it off.",
+  "doctor": "inez: He's certified him fit for work. He'd certify the table.",
+  "sister": "inez: ... She was dusting. God. She'd have known it anywhere.",
+  "inside": "inez: They can't look at each other. That's not blackmail, that's shame."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "SIX CHARGED: PENSIONER \"UNCHANGED\" FOR SEVEN YEARS",
+   "press": "Mr Crispin Ledbetter, pension clerk, and five others appeared yesterday on charges concerning Mr Enoch Sallow. The police have not been able to discover who posted the parcels. Mr Sallow will be buried on Friday, complete. The six have paid for the stone.",
+   "line": "In the dead letter office he found the right address.",
+   "after": [
+    "add k_standing 1",
+    "set k_hettie_friend"
+   ]
+  },
+  "collapse": {
+   "title": "PENSION CASE DROPPED",
+   "press": "Proceedings against a pension clerk have been withdrawn. He is back at his window. It closes at six.",
+   "line": "In the dead letter office he had it all in his hands, and dropped it.",
+   "after": [
+    "add k_standing -1",
+    "set k_ledbetter_free"
+   ]
+  },
+  "wrong": {
+   "title": "ARREST IN SEVERED HAND AFFAIR",
+   "press": "A person has been charged in the matter of the hands. Six members of the public are said to be recovering. \"One feels so unsafe,\" said Mr C. Ledbetter, of Pensions.",
+   "line": "In the dead letter office he answered the letter, and shot the postman.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_ledbetter_free"
+   ]
+  },
+  "open": {
+   "title": "HAND UNCLAIMED",
+   "press": "The severed hand sent to six citizens last week has been placed on a shelf at the General Post Office, where it will be kept for a year.",
+   "line": "In the dead letter office he left it for someone else to open.",
+   "after": [
+    "set k_ledbetter_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "By Hand",
+ "subtitle": "General Post Office, dead letters",
+ "clock": "18:05",
+ "card": "On Friday morning, six people who say they've never met were each sent a severed hand. It was the same hand.",
+ "start_scene": "dead_letters",
+ "recon": {
+  "scene": "pension_office",
+  "truth": {
+   "who": "ledbetter",
+   "door": "cupboard",
+   "weapon": "stamp",
+   "after": "hettie"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who kept the hand?",
+    "options": [
+     [
+      "nunn",
+      "Dr Nunn"
+     ],
+     [
+      "pym",
+      "Mrs Pym"
+     ],
+     [
+      "ledbetter",
+      "Mr Ledbetter"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Where?",
+    "options": [
+     [
+      "pantry",
+      "In a pantry"
+     ],
+     [
+      "surgery",
+      "In the surgery"
+     ],
+     [
+      "cupboard",
+      "In that cupboard"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What for?",
+    "options": [
+     [
+      "keepsake",
+      "A keepsake"
+     ],
+     [
+      "threat",
+      "To frighten people"
+     ],
+     [
+      "stamp",
+      "To sign for the money"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "How did it get into the post?",
+    "options": [
+     [
+      "same",
+      "The same person sent it"
+     ],
+     [
+      "thief",
+      "A burglar took it"
+     ],
+     [
+      "hettie",
+      "The cleaner found it"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "nunn"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "The doctor leans over the counter. The clerk isn't there. The clerk's always there. He'd have asked him for a form."
+   },
+   {
+    "when": {
+     "who": "pym"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "Mrs Pym gets as far as the ink pad. She puts her own hand over her mouth, and goes home. That was the first Friday. It wasn't her who did the second."
+   },
+   {
+    "when": {
+     "door": "pantry"
+    },
+    "beat": 0,
+    "show": "ring",
+    "text": "Somebody carries a jar in from the street, every Friday for seven years. In the cupboard, a clean ring sits in the dust, waiting for them to notice it."
+   },
+   {
+    "when": {
+     "door": "surgery"
+    },
+    "beat": 0,
+    "show": "ring",
+    "text": "A jar crosses town in a doctor's bag. The ring in this cupboard doesn't move."
+   },
+   {
+    "when": {
+     "weapon": "keepsake"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "The figure takes out the hand, and looks at it fondly. The thumb goes on being violet. Nobody's explained the violet."
+   },
+   {
+    "when": {
+     "weapon": "threat"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "The hand's shaken at somebody. In the book, three hundred and sixty thumbs all lean the same way."
+   },
+   {
+    "when": {
+     "after": "same"
+    },
+    "beat": 2,
+    "show": "rota",
+    "text": "He makes five more out of wax, in a post office, and sends one to himself. He can't change a ribbon."
+   },
+   {
+    "when": {
+     "after": "thief"
+    },
+    "beat": 2,
+    "show": "ring",
+    "text": "A burglar breaks in. The padlock isn't scratched, the petty cash is where it was, and he's dusted."
+   }
+  ],
+  "paths": {
+   "pantry": [
+    [
+     2.9,
+     0,
+     1.4
+    ],
+    [
+     1.4,
+     0,
+     0.9
+    ],
+    [
+     -0.6,
+     0,
+     0.9
+    ]
+   ],
+   "surgery": [
+    [
+     2.9,
+     0,
+     1.4
+    ],
+    [
+     1.4,
+     0,
+     0.9
+    ],
+    [
+     -0.6,
+     0,
+     0.9
+    ]
+   ],
+   "cupboard": [
+    [
+     -2.3,
+     0,
+     0.6
+    ],
+    [
+     -1.6,
+     0,
+     0.9
+    ],
+    [
+     -0.6,
+     0,
+     0.9
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "nunn": "stand",
+   "pym": "cross",
+   "ledbetter": "clasp"
+  },
+  "sounds": {
+   "hettie": "open",
+   "same": "put_down",
+   "thief": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     1.9,
+     1.7,
+     1.9
+    ],
+    "look": [
+     -1.4,
+     1.0,
+     0.5
+    ]
+   },
+   {
+    "cam": [
+     0.9,
+     1.6,
+     1.5
+    ],
+    "look": [
+     -0.4,
+     1.1,
+     0.2
+    ]
+   },
+   {
+    "cam": [
+     -0.2,
+     1.6,
+     1.6
+    ],
+    "look": [
+     -3.0,
+     1.0,
+     0.5
+    ]
+   }
+  ],
+  "marks": {
+   "ring": [
+    [
+     -1.7,
+     1.5,
+     0.6
+    ],
+    [
+     -3.1,
+     1.0,
+     0.5
+    ]
+   ],
+   "book": [
+    [
+     0.5,
+     1.6,
+     0.5
+    ],
+    [
+     0.3,
+     1.03,
+     -0.2
+    ]
+   ],
+   "rota": [
+    [
+     1.2,
+     1.6,
+     -1.4
+    ],
+    [
+     1.2,
+     1.5,
+     -2.46
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. Every Friday at five to six a clerk says good evening to a jar. Then one Friday a woman comes in with a duster, and moves it to do behind.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "dead_letters",
+  "accusable": [
+   [
+    "ledbetter",
+    "Crispin Ledbetter, who kept it"
+   ],
+   [
+    "hettie",
+    "Hettie Marsh, who posted it"
+   ],
+   [
+    "nunn",
+    "Dr Nunn"
+   ],
+   [
+    "pym",
+    "Mrs Pym"
+   ],
+   [
+    "nobody",
+    "\"Return to sender.\""
+   ]
+  ],
+  "charge": {
+   "ledbetter": {
+    "elements": [
+     "dead",
+     "keeping",
+     "money"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "dead",
+     "money"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "y_x_hand",
+    "name": "One real hand, seven years old",
+    "against": [
+     "ledbetter",
+     "nunn",
+     "pym",
+     "hettie"
+    ],
+    "proves": [
+     "dead"
+    ],
+    "when": [
+     "note:y_real",
+     "note:y_ink"
+    ]
+   },
+   {
+    "id": "y_x_pym",
+    "name": "\"It seemed a shame, with Friday so close\"",
+    "against": [
+     "ledbetter",
+     "pym",
+     "nunn"
+    ],
+    "proves": [
+     "dead"
+    ],
+    "when": "note:y_pym"
+   },
+   {
+    "id": "y_x_cert",
+    "name": "\"In unchanged health\"",
+    "against": [
+     "nunn",
+     "ledbetter"
+    ],
+    "proves": [
+     "dead"
+    ],
+    "when": "note:y_nunn"
+   },
+   {
+    "id": "y_x_led",
+    "name": "\"Every Friday, I said good evening\"",
+    "against": [
+     "ledbetter"
+    ],
+    "proves": [
+     "keeping"
+    ],
+    "when": "led_told"
+   },
+   {
+    "id": "y_x_scar",
+    "name": "He's never described Enoch, only his thumb",
+    "against": [
+     "ledbetter"
+    ],
+    "proves": [
+     "keeping"
+    ],
+    "when": "led_thumb"
+   },
+   {
+    "id": "y_x_ring",
+    "name": "A ring in the dust, in a locked cupboard",
+    "against": [
+     "ledbetter"
+    ],
+    "proves": [
+     "keeping"
+    ],
+    "when": "note:y_ring",
+    "tainted_when": "act:picked_cupboard",
+    "challenge": {
+     "q": "That cupboard is Crown property! It was *locked*!",
+     "truth": "\"It was. I'm quicker than I look.\" Rook shuts her eyes. She has to leave it out, and he knows it.",
+     "lie": "\"It was open when I got there.\" Nobody argues. Six people look at the floor.",
+     "caught": "\"It was locked,\" says Hettie. \"I lock it myself, after.\" She says it to her lap. She doesn't tell lies, not even for this.",
+     "caught_when": "hettie_cleans"
+    }
+   },
+   {
+    "id": "y_x_book",
+    "name": "Three hundred and sixty thumbs at one angle",
+    "against": [
+     "ledbetter"
+    ],
+    "proves": [
+     "money",
+     "keeping"
+    ],
+    "when": "note:y_ledger"
+   },
+   {
+    "id": "y_x_split",
+    "name": "Ten shillings, five shillings, three",
+    "against": [
+     "ledbetter",
+     "nunn",
+     "pym"
+    ],
+    "proves": [
+     "money"
+    ],
+    "when": "note:y_split"
+   },
+   {
+    "id": "y_x_labels",
+    "name": "Six labels, one handwriting, and a candle mould",
+    "against": [
+     "hettie"
+    ],
+    "proves": [
+     "dead",
+     "money"
+    ],
+    "when": [
+     "note:y_labels",
+     "note:y_wick"
+    ]
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "ledbetter",
+  "words": {
+   "ask": "The bell's very loud. They all look at the table, and then at each other, and it's far too late to pretend they don't know how. \"Go on, then,\" says Rook. \"Who does it belong to?\"",
+   "wait": "Not yet.",
+   "put": "What do you tell them?",
+   "done": "That's all. Somebody take his hand.",
+   "cross": "Mr Ledbetter straightens his tie. He looks at %s.\\n\\n\"%s\"",
+   "lie": "Lie, to all six of them"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_nunn 8",
+  "add nerve_pym 9",
+  "add nerve_ledbetter 8"
+ ]
+}

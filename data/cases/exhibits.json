@@ -1,0 +1,633 @@
+{
+ "notes": {
+  "e_mark": "Exhibit F. Bone handle, W.B. stamped on the tang. Walter Bream made it.",
+  "e_nick": "There's a nick in the heel of Exhibit F, tight against the handle. You only see it with the wrapping off.",
+  "e_burgled": "Bream was burgled on the ninth of May. One knife went. A week later one came back in the post, so he never told anyone.",
+  "e_parcel": "The knife that came back isn't his. It's shop work, stamped SHEFFORD PLATE.",
+  "e_tape": "The parcel was tied up in pink tape. People don't own pink tape. Lawyers do.",
+  "e_sorry": "\"Sorry. Wrong house.\" It's on thick cream paper with a ruled margin, torn off something longer.",
+  "e_seal": "The seal on Exhibit F: closed by the constable on the third of June, broken in court on Thursday.",
+  "e_ransome": "Mrs Ransome's notes. \"Tues: Mr Rusk goes on about the knife. Thurs: they unwrap it at last. Smaller than I'd hoped.\"",
+  "e_readback": "The record, Tuesday. Mr Rusk: \"Anyone might own a knife with a nick in the heel.\"",
+  "e_pledge": "Mott's pledge book. \"S.R. One wig, one gown, one gold watch. £40.\" Then every month: \"Pays for quiet.\"",
+  "e_dolly": "Dolly says Mott was expecting \"the gentleman with the wig\". Her barrister told her not to mention it.",
+  "e_brief": "Rusk's brief, tied in pink tape. There's a strip torn off the last page.",
+  "g_ear": "The stenographer sits to the left of the witness box, turned side-on. He gets every word with his right ear."
+ },
+ "conclusions": [
+  {
+   "id": "swapped",
+   "question": "knife",
+   "statement": "It's Bream's knife. Whoever took it sent him a different one, so he'd never say it was gone.",
+   "from": [
+    "e_mark",
+    "e_burgled",
+    "e_parcel",
+    "e_sorry"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "mistaken",
+   "question": "knife",
+   "statement": "Bream's muddled. His knife came home, and he's had eleven days of courtroom sandwiches.",
+   "from": [
+    "e_mark",
+    "e_burgled",
+    "e_seal"
+   ]
+  },
+  {
+   "id": "early",
+   "question": "words",
+   "statement": "Rusk described the nick on Tuesday. Nobody could've seen it until Thursday.",
+   "from": [
+    "e_readback",
+    "e_seal",
+    "e_ransome",
+    "e_nick"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "gossip",
+   "question": "words",
+   "statement": "Some constable told Rusk about the nick. Constables do.",
+   "from": [
+    "e_readback",
+    "e_ransome"
+   ]
+  },
+  {
+   "id": "rusk",
+   "question": "who",
+   "statement": "Rusk killed Mott, and then took the job of defending the girl, so he could lose.",
+   "from": [
+    "e_tape",
+    "e_pledge",
+    "e_dolly",
+    "e_brief",
+    "e_sorry"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "dolly",
+   "question": "who",
+   "statement": "Dolly did it. She was standing over him with it in her hand.",
+   "from": [
+    "e_dolly",
+    "e_pledge",
+    "e_seal"
+   ]
+  }
+ ],
+ "hints": {
+  "knife": [
+   "inez: He's got two knives, and he's only ever made one of them.",
+   "inez: How would you stop a man reporting a burglary?"
+  ],
+  "words": [
+   "inez: Everybody in there remembers what was said. Ask the one who wrote it down.",
+   "inez: When did they unwrap it?"
+  ],
+  "who": [
+   "inez: Who ties up a parcel in pink?"
+  ],
+  "none": [
+   "inez: Start with the old boy. He's been polite for eleven days, and it's killing him."
+  ]
+ },
+ "report": {
+  "swapped": "inez: So he gets burgled, gets an apology, and gets the wrong knife. And says thank you.",
+  "mistaken": "inez: He made it, Silas. You'd know your own handwriting.",
+  "early": "inez: Two days. He was so busy being clever about it.",
+  "gossip": "inez: I asked all three constables. They thought \"heel\" was a boot.",
+  "rusk": "inez: He stood up for her. Every day. In the *wig*.",
+  "dolly": "inez: She's got blood to the elbow from trying to hold him shut."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "COUNSEL FOR DEFENCE CHARGED",
+   "press": "Mr Sebastian Rusk was charged last night with the murder of Mr Cyril Mott, in the court where he had been defending another for it. Miss Dorothy Vance was released. Juror number nine has asked for his knife back, \"when it is convenient.\"",
+   "line": "At the county court he asked what was said, instead of what was meant.",
+   "after": [
+    "add k_standing 1",
+    "set k_dolly_free"
+   ]
+  },
+  "collapse": {
+   "title": "MISTRIAL IN MOTT CASE",
+   "press": "The trial of Miss Dorothy Vance is to begin again in the spring. Mr Sebastian Rusk has kindly agreed to defend her.",
+   "line": "At the county court he raised an objection, and was overruled.",
+   "after": [
+    "add k_standing -1",
+    "set k_rusk_free"
+   ]
+  },
+  "wrong": {
+   "title": "GUILTY, AFTER ELEVEN DAYS",
+   "press": "A verdict has been returned in the Mott case. Mr Rusk, for the defence, said that he had done everything he could.",
+   "line": "At the county court he made it unanimous.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_rusk_free"
+   ]
+  },
+  "open": {
+   "title": "JURY DISCHARGED",
+   "press": "The Mott jury has been sent home. The forewoman, Mrs P. Ransome, described the beef as \"a cinder\". Miss Vance remains in custody.",
+   "line": "At the county court he let the record speak for itself, and it had nobody to speak to.",
+   "after": [
+    "set k_rusk_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Twelve Angry Exhibits",
+ "subtitle": "The County Court, after hours",
+ "clock": "17:20",
+ "card": "The jury in the Mott trial went out at three. At four, juror number nine sent a note to the judge. It said: \"I am sorry to be a nuisance. That is my knife.\"",
+ "start_scene": "jury_room",
+ "recon": {
+  "scene": "assize",
+  "truth": {
+   "who": "rusk",
+   "door": "stolen",
+   "weapon": "nick",
+   "after": "defend"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who killed Mott?",
+    "options": [
+     [
+      "dolly",
+      "Dolly Vance"
+     ],
+     [
+      "bream",
+      "Walter Bream"
+     ],
+     [
+      "rusk",
+      "Mr Rusk"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Where did the knife come from?",
+    "options": [
+     [
+      "drawer",
+      "Bream's drawer, in Bream's hand"
+     ],
+     [
+      "shop",
+      "Off Mott's own shelf"
+     ],
+     [
+      "stolen",
+      "Stolen in May, and another sent back"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "Which knife?",
+    "options": [
+     [
+      "plate",
+      "The shop-made one"
+     ],
+     [
+      "nick",
+      "The one with the nick"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And then?",
+    "options": [
+     [
+      "sorry",
+      "Stood there and was sorry"
+     ],
+     [
+      "home",
+      "Went home and said nothing"
+     ],
+     [
+      "defend",
+      "Took the brief for the defence"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "dolly"
+    },
+    "beat": 0,
+    "show": "book",
+    "text": "The figure comes in to dust. In the pledge book, somebody called S.R. goes on paying for quiet. She's never owned a watch in her life."
+   },
+   {
+    "when": {
+     "who": "bream"
+    },
+    "beat": 0,
+    "show": "brief",
+    "text": "An old man goes home with a clean conscience. A strip tears itself off the end of somebody else's brief, and says it's sorry."
+   },
+   {
+    "when": {
+     "door": "drawer"
+    },
+    "beat": 0,
+    "show": "exhibit",
+    "text": "The knife comes out of Bream's drawer. Then the post arrives, with a knife in it. He'd have had two."
+   },
+   {
+    "when": {
+     "door": "shop"
+    },
+    "beat": 0,
+    "show": "exhibit",
+    "text": "The figure takes a knife off Mott's shelf. There's no ticket on it. Mott would've ticketed his own mother."
+   },
+   {
+    "when": {
+     "weapon": "plate"
+    },
+    "beat": 1,
+    "show": "exhibit",
+    "text": "The arm comes down. The blade says SHEFFORD PLATE, and bends."
+   },
+   {
+    "when": {
+     "who": "rusk",
+     "after": "sorry"
+    },
+    "beat": 2,
+    "show": "dock",
+    "text": "The figure stands there, being sorry. So who's Dolly holding the door for?"
+   },
+   {
+    "when": {
+     "after": "home"
+    },
+    "beat": 2,
+    "show": "brief",
+    "text": "The figure goes home, and says nothing. But on Tuesday somebody says something. It's on page eighty-eight."
+   }
+  ],
+  "paths": {
+   "drawer": [
+    [
+     4.6,
+     0,
+     2.0
+    ],
+    [
+     3.2,
+     0,
+     1.4
+    ],
+    [
+     1.9,
+     0,
+     1.1
+    ]
+   ],
+   "shop": [
+    [
+     4.6,
+     0,
+     2.0
+    ],
+    [
+     3.2,
+     0,
+     1.4
+    ],
+    [
+     1.9,
+     0,
+     1.1
+    ]
+   ],
+   "stolen": [
+    [
+     4.6,
+     0,
+     2.0
+    ],
+    [
+     3.2,
+     0,
+     1.4
+    ],
+    [
+     1.9,
+     0,
+     1.1
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "dolly": "clasp",
+   "bream": "clasp",
+   "rusk": "stand"
+  },
+  "sounds": {
+   "defend": "open",
+   "home": "open",
+   "sorry": "put_down"
+  },
+  "beats": [
+   {
+    "cam": [
+     -0.6,
+     1.7,
+     2.0
+    ],
+    "look": [
+     2.6,
+     1.1,
+     1.0
+    ]
+   },
+   {
+    "cam": [
+     0.4,
+     1.5,
+     1.9
+    ],
+    "look": [
+     1.8,
+     1.2,
+     0.7
+    ]
+   },
+   {
+    "cam": [
+     0.9,
+     1.7,
+     2.0
+    ],
+    "look": [
+     -1.2,
+     0.8,
+     0.6
+    ]
+   }
+  ],
+  "marks": {
+   "exhibit": [
+    [
+     1.2,
+     1.3,
+     0.9
+    ],
+    [
+     1.35,
+     0.77,
+     0.2
+    ]
+   ],
+   "book": [
+    [
+     2.0,
+     1.3,
+     0.75
+    ],
+    [
+     2.0,
+     0.77,
+     0.08
+    ]
+   ],
+   "brief": [
+    [
+     -1.2,
+     1.35,
+     1.6
+    ],
+    [
+     -1.35,
+     0.78,
+     0.95
+    ]
+   ],
+   "dock": [
+    [
+     2.6,
+     1.5,
+     -0.2
+    ],
+    [
+     4.2,
+     1.3,
+     -1.4
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. The figure wipes his hands, puts on a wig, and stands up in front of a girl who thanks him.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "assize",
+  "accusable": [
+   [
+    "rusk",
+    "Mr Rusk, for the defence"
+   ],
+   [
+    "dolly",
+    "Dolly Vance, as charged"
+   ],
+   [
+    "bream",
+    "Juror number nine"
+   ],
+   [
+    "nobody",
+    "\"I'd like it to go away, my lord.\""
+   ]
+  ],
+  "charge": {
+   "rusk": {
+    "elements": [
+     "knowledge",
+     "weapon",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "weapon",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "e_x_page",
+    "name": "Page eighty-eight, and page one hundred and thirty-one",
+    "against": [
+     "rusk"
+    ],
+    "proves": [
+     "knowledge"
+    ],
+    "when": [
+     "note:e_readback",
+     "note:e_seal"
+    ]
+   },
+   {
+    "id": "e_x_notes",
+    "name": "Mrs Ransome's Tuesday, and Mrs Ransome's Thursday",
+    "against": [
+     "rusk"
+    ],
+    "proves": [
+     "knowledge"
+    ],
+    "when": [
+     "note:e_ransome",
+     "note:e_nick"
+    ]
+   },
+   {
+    "id": "e_x_knives",
+    "name": "Two knives. One of them is Mr Bream's",
+    "against": [
+     "rusk",
+     "bream"
+    ],
+    "proves": [
+     "weapon"
+    ],
+    "when": [
+     "note:e_mark",
+     "note:e_parcel"
+    ]
+   },
+   {
+    "id": "e_x_tape",
+    "name": "A parcel in pink tape, with an apology",
+    "against": [
+     "rusk"
+    ],
+    "proves": [
+     "weapon"
+    ],
+    "when": {
+     "any": [
+      "note:e_tape",
+      "note:e_sorry"
+     ]
+    }
+   },
+   {
+    "id": "e_x_held",
+    "name": "Exhibit F, found in her hand",
+    "against": [
+     "dolly"
+    ],
+    "proves": [
+     "weapon",
+     "motive"
+    ],
+    "when": {
+     "any": [
+      "note:e_mark",
+      "note:e_nick"
+     ]
+    }
+   },
+   {
+    "id": "e_x_pledge",
+    "name": "S.R. pays for quiet",
+    "against": [
+     "rusk"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:e_pledge"
+   },
+   {
+    "id": "e_x_cough",
+    "name": "Two small coughs on the back stairs",
+    "against": [
+     "rusk"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "dolly_cough"
+   },
+   {
+    "id": "e_x_brief",
+    "name": "The last page of Mr Rusk's brief",
+    "against": [
+     "rusk"
+    ],
+    "proves": [
+     "weapon",
+     "knowledge"
+    ],
+    "when": "note:e_brief",
+    "tainted_when": "act:searched_brief",
+    "challenge": {
+     "q": "My brief is privileged, Mr Crane. Who untied it?",
+     "truth": "\"I did, my lord.\" The judge puts down his spoon. Out it goes, and I can see him wishing it hadn't.",
+     "lie": "\"It was open on the desk.\" It passes. Mr Poole's hands go on, evenly, taking down exactly that.",
+     "caught": "\"It was tied,\" says Dolly. \"He always does a bow.\" She's only trying to help.",
+     "caught_when": "dolly_sorry"
+    }
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "rusk",
+  "words": {
+   "ask": "The judge comes in with his napkin still on. Mr Poole flexes one hand, and rests the other. \"Mr Crane,\" says the judge. \"This had better be better than soup.\"",
+   "wait": "Not yet, my lord.",
+   "put": "What do you tell the court?",
+   "done": "That's the case, my lord.",
+   "cross": "Mr Rusk rises. He can't help it. He turns to look at %s.\\n\\n\"%s\"",
+   "lie": "Lie, on the record"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_rusk 8",
+  "add nerve_dolly 9"
+ ]
+}

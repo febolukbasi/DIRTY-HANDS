@@ -1,0 +1,363 @@
+{
+ "env": {
+  "sky": "#56656f",
+  "ambient": "#5a5a50",
+  "ambient_energy": 0.5,
+  "fog": 0.018,
+  "fog_color": "#c8c0a4",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.0,
+    5.0
+   ],
+   "h": 3.0,
+   "wall": "plaster_cream",
+   "floor": "floor_grey",
+   "ceil": "plaster_cream",
+   "dado": "wood_mid",
+   "open": [
+    {
+     "side": "n",
+     "x": 1.0,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    },
+    {
+     "side": "e",
+     "x": 1.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_letters",
+     "x_": {
+      "name": "The stairs down",
+      "use": {
+       "label": "Go down to dead letters",
+       "do": [
+        "goto dead_letters",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    1.0,
+    1.9060000000000001,
+    -5.0
+   ],
+   "to": [
+    0.6,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -0.4,
+    2.3,
+    0.0
+   ],
+   "color": "#ffb46b",
+   "energy": 4.0,
+   "range": 7.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.7,
+    1.8,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 3.5,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    -0.4,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "m": "counter",
+   "at": [
+    -0.4,
+    0.0,
+    -0.2
+   ]
+  },
+  {
+   "m": "ledger",
+   "at": [
+    0.3,
+    1.02,
+    -0.2
+   ],
+   "rot": 8.0,
+   "id": "pension_book",
+   "x": {
+    "name": "The pension book",
+    "look": "A page for each of them. Some have crosses at the bottom. One has a thumb.",
+    "open": {
+     "label": "Turn to S",
+     "note": "y_ledger"
+    }
+   }
+  },
+  {
+   "m": "tin_paste",
+   "at": [
+    -0.1,
+    1.02,
+    -0.1
+   ],
+   "id": "pad",
+   "x": {
+    "name": "The ink pad",
+    "look": "Violet. It's worn hollow in one place, just the size of a thumb.",
+    "smell": {
+     "say": "Ink. And, underneath, something that isn't."
+    }
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    -2.4,
+    0.0,
+    -2.0
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    -2.5,
+    0.758,
+    -1.95
+   ],
+   "rot": 15.0,
+   "s": 0.7,
+   "id": "slip",
+   "x": {
+    "name": "A slip of paper",
+    "look": "It was under the blotter. That's where people put things they'd like to be asked about.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "y_split"
+     }
+    ]
+   }
+  },
+  {
+   "m": "clip_paper",
+   "at": [
+    -2.1,
+    0.758,
+    -1.95
+   ],
+   "rot": -10.0,
+   "id": "certificates",
+   "x": {
+    "name": "Medical certificates",
+    "look": "Seven of them, one a year, clipped together.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "y_nunn"
+     }
+    ]
+   }
+  },
+  {
+   "m": "cupboard_x",
+   "at": [
+    -3.15,
+    0.0,
+    0.5
+   ],
+   "rot": 90.0,
+   "id": "cupboard",
+   "x": {
+    "name": "The stationery cupboard",
+    "fixed": true,
+    "look": "There's a new padlock on it, and there's nothing in the building worth locking.",
+    "lock": {
+     "pins": 3,
+     "do": [
+      "set cupboard_open",
+      "act picked_cupboard",
+      "method breakin 1"
+     ]
+    },
+    "open": {
+     "label": "Look inside",
+     "note": "y_ring",
+     "when": {
+      "any": [
+       "cupboard_open",
+       "led_told"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    1.2,
+    1.5,
+    -2.46
+   ],
+   "rx": 90.0,
+   "id": "rota",
+   "x": {
+    "name": "The cleaning rota",
+    "fixed": true,
+    "look": "Pinned by the window. Mondays, Tuesdays, Fridays.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "y_rota"
+     }
+    ]
+   }
+  },
+  {
+   "m": "trunk_box",
+   "at": [
+    2.7,
+    0.0,
+    -1.7
+   ],
+   "rot": -20.0,
+   "id": "old_fund",
+   "x": {
+    "name": "A tin trunk",
+    "fixed": true,
+    "look": "HARROW FERRY RELIEF FUND. CLOSED. It's got a kettle on it.",
+    "open": {
+     "label": "Look through it",
+     "note": "g_fund"
+    }
+   }
+  },
+  {
+   "m": "kettle",
+   "at": [
+    2.7,
+    0.5,
+    -1.75
+   ]
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    -0.4,
+    2.2,
+    -2.44
+   ],
+   "clock": true
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.4,
+    0.0,
+    -1.3
+   ],
+   "rot": 180.0
+  }
+ ],
+ "people": [
+  {
+   "who": "ledbetter",
+   "pose": "clasp",
+   "at": [
+    -0.9,
+    0,
+    -0.95
+   ],
+   "look_at_player": true,
+   "yaw": 10.0,
+   "details": {
+    "head": {
+     "say": "He's looking at the clock. He's been looking at it since he was twenty."
+    },
+    "hand_r": {
+     "say": "Violet, right down in the cuticles."
+    }
+   },
+   "pocket": {
+    "say": "A small brass key, and a pair of rubber gloves. One finger's stained violet.",
+    "do": [
+     "act pickpocket",
+     "method breakin 1",
+     "set cupboard_open",
+     "set led_picked"
+    ],
+    "caught": "ledbetter: That is Crown property! *I'm* Crown property!"
+   }
+  }
+ ],
+ "on_enter": [],
+ "name": "The pension office",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.4,
+   0,
+   1.6
+  ],
+  "yaw": 60.0
+ }
+}

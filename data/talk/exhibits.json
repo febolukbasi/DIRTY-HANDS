@@ -1,0 +1,551 @@
+{
+ "bream": {
+  "nerve": 99,
+  "open": [
+   "bream: Walter Bream, sir. Cutler, retired. Juror number nine. I'm not supposed to speak to you, but I'm not supposed to own the exhibits either."
+  ],
+  "again": [
+   "bream: I do feel I've spoiled it for everyone."
+  ],
+  "topics": [
+   {
+    "id": "knife",
+    "ask": "You're sure it's yours?",
+    "lines": [
+     {
+      "t": "bream: I made it for my wife. For oysters. She'd a very particular wrist. I put my letters on the tang, where nobody'd look.",
+      "jot": "e_mark"
+     },
+     {
+      "t": "bream: She put the nick in it herself, on our honeymoon. She thought it was a clam.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "gone",
+    "ask": "How did it get out of your house?",
+    "lines": [
+     {
+      "t": "bream: We were burgled. Ninth of May. They took one knife. Then a week after, it came back in the post, with an apology.",
+      "jot": "e_burgled"
+     },
+     "bream: I thought, there's still some decency about. I put it in the drawer. I didn't look. You don't look, do you, when you've been given something back."
+    ]
+   },
+   {
+    "id": "parcel",
+    "ask": "Can I see what came back?",
+    "lines": [
+     "bream: The usher fetched it. It's there on the table. I've not touched it. I've only been *sad* at it."
+    ]
+   },
+   {
+    "id": "verdict",
+    "ask": "How were you going to vote?",
+    "lines": [
+     "bream: Not guilty. They've been very patient with me. Mrs Ransome's got a roast in."
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "bream: It's eleven to one. I've never been the one before.",
+        "tell": "breath_hold"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "bream: That's kind. Would you like half a biscuit?"
+   ],
+   "provoke": [
+    "bream: I dare say. I've thought worse of myself since lunch."
+   ],
+   "flatter": [
+    "bream: It's only steel, sir. It wants to be sharp."
+   ],
+   "silence": [
+    "bream: (He straightens the pencils. They were straight.)"
+   ],
+   "lie": [
+    "bream: Did they? They never said."
+   ]
+  },
+  "show": {
+   "e_tape": {
+    "lines": [
+     "bream: Pink. I thought that was a nice touch."
+    ]
+   },
+   "e_parcel": {
+    "lines": [
+     {
+      "t": "bream: That's not mine. That's never even been *warm*. Oh, I've had it in the drawer with hers.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "bream: I couldn't say, sir. I only do edges."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "ransome": {
+  "nerve": 99,
+  "open": [
+   "ransome: Mrs Ransome. Forewoman. We had a verdict at twenty to four and then Mr Bream went and had a *conscience*."
+  ],
+  "again": [
+   "ransome: There's a joint of beef in my oven, and it's on your head."
+  ],
+  "topics": [
+   {
+    "id": "notes",
+    "ask": "You kept notes?",
+    "lines": [
+     "ransome: Every word that mattered. It's on the table, you can look. It's mostly about the judge's eyebrows."
+    ]
+   },
+   {
+    "id": "rusk",
+    "ask": "What did you make of Mr Rusk?",
+    "lines": [
+     {
+      "t": "ransome: Lovely voice. He'd half got her off, on Tuesday. Then he sort of... stopped trying.",
+      "do": [
+       "set ransome_rusk"
+      ]
+     },
+     "ransome: My husband bowls like that. When he wants to go home."
+    ]
+   },
+   {
+    "id": "vote",
+    "ask": "You think she did it?",
+    "lines": [
+     "ransome: I think it's Friday."
+    ],
+    "press": {
+     "provoke": {
+      "ask": "They hang people, Mrs Ransome.",
+      "lines": [
+       {
+        "t": "ransome: ... I know they do. I can read. Why d'you suppose I keep talking about the beef?",
+        "tell": "swallow"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "unwrap",
+    "ask": "When did you first see the knife?",
+    "lines": [
+     {
+      "t": "ransome: Thursday. After lunch. Three days of \"the weapon, the weapon\", and out comes a thing for fish.",
+      "jot": "e_ransome"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "ransome: Save it for the gravy."
+   ],
+   "provoke": [
+    "ransome: I've raised five. Try harder."
+   ],
+   "flatter": [
+    "ransome: Well, somebody has to be forewoman."
+   ],
+   "silence": [
+    "ransome: That's the oven. That's what that silence is."
+   ],
+   "lie": [
+    "ransome: And you a consultant."
+   ]
+  },
+  "show": {
+   "e_readback": {
+    "lines": [
+     "ransome: He said that *Tuesday*? ... I was looking straight at him. I wrote down his cufflinks."
+    ]
+   },
+   "*": {
+    "lines": [
+     "ransome: Is that going to take long?"
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "dolly": {
+  "nerve": 9,
+  "open": [
+   "dolly: Dolly Vance. They've told me not to say anything. They've told me that ever such a lot."
+  ],
+  "again": [
+   "dolly: Have they finished? Nobody comes down and says."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "Tell me what happened.",
+    "lines": [
+     "dolly: I came back for my umbrella. He was behind the counter. I tried to hold it shut. I didn't know you weren't to pull it out."
+    ]
+   },
+   {
+    "id": "expect",
+    "ask": "Was Mott expecting anyone?",
+    "lines": [
+     {
+      "t": "dolly: The gentleman with the wig. He came first of the month. Mr Mott used to put out the good chair, and then not let him sit in it.",
+      "jot": "e_dolly"
+     },
+     "silas: You told your barrister?",
+     {
+      "t": "dolly: He said it'd only confuse them. He was ever so nice about it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "plead",
+    "ask": "What did Mr Rusk advise?",
+    "lines": [
+     {
+      "t": "dolly: To say sorry. He said juries like it. I said, but I'm not. He said, well, look it.",
+      "do": [
+       "set dolly_sorry"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wig",
+    "ask": "Did you ever see the gentleman?",
+    "when": "note:e_dolly",
+    "lines": [
+     "dolly: Only from the back stairs. I know his cough. He'd do two little ones, like a car that won't start.",
+     {
+      "t": "dolly: Mr Rusk does that. ... Lots of people do that. Don't they?",
+      "tell": "breath_hold",
+      "do": [
+       "set dolly_cough"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "dolly: You're the first one who's sat down."
+   ],
+   "provoke": [
+    "dolly: They all say that. They say it with more buttons."
+   ],
+   "flatter": [
+    "dolly: It's only my hair."
+   ],
+   "silence": [
+    "dolly: I count the panels. There's sixty-four. One's been put in upside down."
+   ],
+   "lie": [
+    "dolly: All right. If you say so."
+   ]
+  },
+  "show": {
+   "e_pledge": {
+    "lines": [
+     "dolly: That's his writing. S.R. He always laughed when he did that page."
+    ]
+   },
+   "*": {
+    "lines": [
+     "dolly: I don't know, sir. I only did the dusting."
+    ]
+   }
+  }
+ },
+ "rusk": {
+  "nerve": 8,
+  "open": [
+   "rusk: Sebastian Rusk, for the defence. If this is about the old gentleman, I'm delighted. A mistrial's as good as a rest."
+  ],
+  "again": [
+   "rusk: Still here? You must be on an hourly rate."
+  ],
+  "topics": [
+   {
+    "id": "girl",
+    "ask": "Do you think she did it?",
+    "lines": [
+     {
+      "t": "rusk: One doesn't ask. It's like asking a surgeon if he likes the patient.",
+      "tell": "smile_late"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "rusk: (Two small coughs.) No. As it happens. Not that it'll help her.",
+        "tell": "eyes_away"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "mott",
+    "ask": "Did you know Mott?",
+    "lines": [
+     {
+      "t": "rusk: Never met the man. Professionally or otherwise.",
+      "tell": "hand_still",
+      "lie": 0.4
+     }
+    ]
+   },
+   {
+    "id": "nick",
+    "ask": "What made you mention the nick in the heel?",
+    "when": "note:e_readback",
+    "lines": [
+     {
+      "t": "rusk: Did I? One sees the exhibit, one remarks on it.",
+      "tell": "swallow",
+      "lie": 0.5
+     },
+     "silas: On Tuesday.",
+     {
+      "t": "rusk: Was it Tuesday? They run together.",
+      "tell": "eyes_away",
+      "do": [
+       "set rusk_tuesday"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "The constable's kept the wrapping. He's having it done for prints.",
+    "when": "believe:early",
+    "do": [
+     "method bluff 1",
+     "say rusk told_prints"
+    ],
+    "lines": [
+     {
+      "t": "rusk: He'll find mine, naturally. I handled it on the *Thursday*, when they...",
+      "tell": "breath_hold"
+     },
+     "silas: They kept the wrapping from May, Mr Rusk. Mr Bream's parcel.",
+     {
+      "t": "rusk: ... I should like to sit down. In that chair, I think. I never have.",
+      "tell": "lean_back",
+      "do": [
+       "set rusk_broke"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "rusk: Save it for the bench."
+   ],
+   "provoke": [
+    "rusk: Objection. Sustained. You see how it's done?"
+   ],
+   "flatter": [
+    "rusk: One has a certain gift."
+   ],
+   "silence": [
+    "rusk: I've used that. It works better in a gown."
+   ],
+   "lie": [
+    "rusk: Leading the witness, Mr Crane."
+   ]
+  },
+  "show": {
+   "e_pledge": {
+    "lines": [
+     {
+      "t": "rusk: S.R. Half of Vesper is S.R.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "e_tape": {
+    "lines": [
+     {
+      "t": "rusk: Pink tape. Congratulations. You've arrested the entire Bar.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "e_brief": {
+    "lines": [
+     {
+      "t": "rusk: Pink tape. Congratulations. You've arrested the entire Bar.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "rusk: Inadmissible. I say that in my sleep."
+    ]
+   }
+  },
+  "lawyer": "I am my own lawyer, Mr Crane. I'm told I'm very good."
+ },
+ "poole": {
+  "nerve": 99,
+  "open": [
+   "poole: Mr Crane. I am correcting today's pages. Would you mind coming round to this side?"
+  ],
+  "again": [
+   "poole: The record is open. I do not mind being asked."
+  ],
+  "topics": [
+   {
+    "id": "tuesday",
+    "ask": "Would you read me Tuesday's cross-examination?",
+    "lines": [
+     {
+      "t": "poole: Certainly. Page eighty-eight. \"Mr Rusk: Anyone might own a knife with a nick in the heel. The witness: (No audible response.)\"",
+      "jot": "e_readback"
+     },
+     "silas: You write down when they say nothing?",
+     "poole: It is very often the answer."
+    ]
+   },
+   {
+    "id": "remember",
+    "ask": "Nobody else remembers him saying that.",
+    "lines": [
+     "poole: No. They remember what he meant. It is a kindness people do one another. I am not paid to do it."
+    ]
+   },
+   {
+    "id": "seal",
+    "ask": "When was the seal broken on Exhibit F?",
+    "lines": [
+     {
+      "t": "poole: Thursday, at eight minutes past two. Page one hundred and thirty-one. There was a gasp. I am not able to take down a gasp.",
+      "jot": "e_seal"
+     }
+    ]
+   },
+   {
+    "id": "sit",
+    "ask": "Why do you sit side-on?",
+    "lines": [
+     {
+      "t": "poole: One hears better.",
+      "jot": "g_ear"
+     }
+    ]
+   },
+   {
+    "id": "girl",
+    "ask": "Do you think she did it?",
+    "lines": [
+     {
+      "t": "poole: Nobody has asked me that in thirty-one years.",
+      "tell": "eyes_away"
+     },
+     "poole: She said \"I tried to hold it shut.\" It is on page twelve. Nobody has mentioned it since."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "poole: That is very pleasant. Shall I take it down?"
+   ],
+   "provoke": [
+    "poole: I beg your pardon. I did not catch that. You are on my left."
+   ],
+   "flatter": [
+    "poole: It is only typing."
+   ],
+   "silence": [
+    {
+     "t": "silas: (Neither of us says anything. He seems to be enjoying it.)",
+     "narr": true
+    }
+   ],
+   "lie": [
+    "poole: I see. And would you like that to be the record?"
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "poole: That has a page number, I believe."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: A juror's recognised the murder weapon. In twenty years I've never had one *help*."
+  ],
+  "again": [
+   "inez: The judge has given us till supper. He's having it sent in."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     "inez: Either he's a murderer who couldn't sit still, or he's the only honest man in the building. They look the same from the back."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want to reopen it. Tonight, in there.",
+    "lines": [
+     "inez: Bang the gavel. I'll fetch the judge. He'll be livid, he's on the soup."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Contempt of court, that."
+   ],
+   "provoke": [
+    "inez: Sustained."
+   ],
+   "flatter": [
+    "inez: Is this for the record?"
+   ],
+   "silence": [
+    "inez: Let it show that he shrugged."
+   ],
+   "lie": [
+    "inez: On what Bible?"
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Has it got a letter on it? Then put it back."
+    ]
+   }
+  }
+ }
+}

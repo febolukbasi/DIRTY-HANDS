@@ -1,0 +1,532 @@
+{
+ "env": {
+  "sky": "#56656f",
+  "ambient": "#625a4a",
+  "ambient_energy": 0.55,
+  "fog": 0.02,
+  "fog_color": "#c8b894",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    10.0,
+    6.4
+   ],
+   "h": 3.4,
+   "wall": "plaster_green",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "n",
+     "x": -2.8,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    },
+    {
+     "side": "n",
+     "x": 2.6,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    },
+    {
+     "side": "e",
+     "x": 1.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_pensions",
+     "x_": {
+      "name": "The stairs to Pensions",
+      "use": {
+       "label": "Go up to the pension office",
+       "do": [
+        "goto pension_office",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -2.8,
+    1.9060000000000001,
+    -5.7
+   ],
+   "to": [
+    -1.68,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    2.6,
+    1.9060000000000001,
+    -5.7
+   ],
+   "to": [
+    1.56,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.6,
+    0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 5.0,
+   "range": 8.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.8,
+    2.0,
+    -0.6
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    3.4,
+    0.4
+   ]
+  },
+  {
+   "m": "jury_table",
+   "at": [
+    0.4,
+    0.0,
+    0.2
+   ]
+  },
+  {
+   "m": "hand_real",
+   "at": [
+    0.0,
+    0.78,
+    0.3
+   ],
+   "rot": 20.0,
+   "id": "real_hand",
+   "x": {
+    "name": "A hand",
+    "look": "It's darker than the others, and it doesn't shine. Everyone's sitting as far from it as the table allows.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.02
+      ],
+      "r": 0.16,
+      "note": "y_real"
+     },
+     {
+      "at": [
+       0.06,
+       0.03,
+       0.08
+      ],
+      "r": 0.05,
+      "note": "y_ink"
+     }
+    ],
+    "smell": {
+     "say": "Formalin. The same stuff Bunny puts on her cuffs."
+    }
+   }
+  },
+  {
+   "m": "hand_wax",
+   "at": [
+    -0.55,
+    0.78,
+    0.35
+   ],
+   "rot": -10.0,
+   "id": "wax_a",
+   "x": {
+    "name": "Another hand",
+    "look": "Same size, same scar. Lighter than it ought to be.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.02
+      ],
+      "r": 0.16,
+      "note": "y_wax"
+     }
+    ]
+   }
+  },
+  {
+   "m": "hand_wax",
+   "at": [
+    0.55,
+    0.78,
+    0.3
+   ],
+   "rot": 8.0,
+   "id": "wax_b",
+   "x": {
+    "name": "A third hand",
+    "look": "It's the same hand again. I'd know it anywhere by now.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       -0.09
+      ],
+      "r": 0.07,
+      "note": "y_wick"
+     }
+    ]
+   }
+  },
+  {
+   "m": "hand_wax",
+   "at": [
+    1.05,
+    0.78,
+    0.15
+   ],
+   "rot": 30.0
+  },
+  {
+   "m": "hand_wax",
+   "at": [
+    -0.95,
+    0.78,
+    0.0
+   ],
+   "rot": 60.0
+  },
+  {
+   "m": "hand_wax",
+   "at": [
+    1.45,
+    0.78,
+    0.3
+   ],
+   "rot": -25.0
+  },
+  {
+   "m": "parcel_wrap",
+   "at": [
+    -0.3,
+    0.78,
+    -0.15
+   ],
+   "rot": 10.0,
+   "id": "labels",
+   "x": {
+    "name": "The wrappings",
+    "look": "Six squares of brown paper, ironed.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.01,
+       0.0
+      ],
+      "r": 0.15,
+      "note": "y_labels"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.7,
+    0.0,
+    1.15
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    0.4,
+    0.0,
+    1.2
+   ],
+   "rot": 176.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    1.5,
+    0.0,
+    1.15
+   ],
+   "rot": 190.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.7,
+    0.0,
+    -0.75
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    1.3,
+    0.0,
+    -0.75
+   ]
+  },
+  {
+   "m": "counter",
+   "at": [
+    -3.4,
+    0.0,
+    -0.6
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    -3.35,
+    1.02,
+    0.3
+   ],
+   "id": "bell",
+   "x": {
+    "name": "The counter bell",
+    "look": "RING FOR ATTENTION. Somebody's added: \"you may not like it\".",
+    "use": {
+     "label": "Ring it, and give it back",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "photo_frame",
+   "at": [
+    -3.4,
+    1.02,
+    -1.25
+   ],
+   "rot": 80.0,
+   "id": "fair",
+   "x": {
+    "name": "A photograph",
+    "look": "Seaside, forty years ago. She's holding on to his sleeve.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.08,
+       0.0
+      ],
+      "r": 0.15,
+      "note": "y_photo"
+     }
+    ]
+   }
+  },
+  {
+   "m": "candle_stub",
+   "at": [
+    -3.4,
+    1.02,
+    -0.6
+   ]
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    -4.7,
+    0.0,
+    -1.6
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    -4.7,
+    0.0,
+    1.4
+   ],
+   "rot": 90.0,
+   "id": "undelivered",
+   "x": {
+    "name": "Undelivered",
+    "fixed": true,
+    "look": "To Mother. To the Occupier. To the man in the green hat, Platform 4."
+   }
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    0.0,
+    0.0,
+    -2.95
+   ]
+  },
+  {
+   "m": "mail_sack",
+   "at": [
+    -2.4,
+    0.0,
+    -2.6
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "mail_sack",
+   "at": [
+    -1.8,
+    0.0,
+    -2.7
+   ],
+   "rot": -30.0,
+   "s": 0.9
+  },
+  {
+   "m": "crate",
+   "at": [
+    4.3,
+    0.0,
+    -2.5
+   ],
+   "rot": 12.0
+  }
+ ],
+ "people": [
+  {
+   "who": "hettie",
+   "pose": "clasp",
+   "at": [
+    -4.15,
+    0,
+    -0.2
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "details": {
+    "hand_r": {
+     "say": "There's candle wax under the nails, and string burns. She's cleaned them. Not for us."
+    },
+    "head": {
+     "say": "She hasn't looked at the table once."
+    }
+   }
+  },
+  {
+   "who": "pym",
+   "pose": "cross",
+   "at": [
+    2.9,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "head": {
+     "say": "Powder, and then more powder. She's been crying since breakfast and thinks it doesn't show."
+    }
+   }
+  },
+  {
+   "who": "nunn",
+   "pose": "stand",
+   "at": [
+    2.6,
+    0,
+    1.5
+   ],
+   "look_at_player": true,
+   "yaw": -30.0,
+   "details": {
+    "head": {
+     "say": "He's the only one who's standing. He's nearest the door."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -1.8,
+    0,
+    1.7
+   ],
+   "look_at_player": true,
+   "yaw": 40.0,
+   "details": {
+    "hand_l": {
+     "say": "Gloves. She's had them on since she got here."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: This is where Vesper keeps everything it couldn't say to the right person."
+ ],
+ "name": "The dead letter office",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   3.6,
+   0,
+   2.2
+  ],
+  "yaw": 60.0
+ }
+}
