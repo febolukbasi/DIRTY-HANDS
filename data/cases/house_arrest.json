@@ -1,0 +1,992 @@
+{
+ "title": "House Arrest",
+ "subtitle": "Two years later",
+ "clock": "23:55",
+ "start_scene": "laundry",
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "card": "THE PELLUCID LAUNDRY, HARBOR DISTRICT. Silas Crane no longer writes for the paper. The police pay worse, but the subjects are punctual.",
+ "begin": [
+  "add nerve_iris 8",
+  "add nerve_nell 6",
+  "add nerve_teddy 5",
+  "add nerve_gus 7",
+  "add trust_inez 3",
+  "clear body_moved"
+ ],
+ "events": [
+  {
+   "at": "24:20",
+   "do": [
+    "set body_moved",
+    "emit body_moved"
+   ],
+   "say": "inez: They're taking him to the morgue. Bunny says come by, he's got biscuits."
+  },
+  {
+   "at": "24:45",
+   "when": [
+    "!strap_open",
+    "!hold"
+   ],
+   "do": [],
+   "say": "inez: Miss Bellamy's office collects the monitor at one. Government property. If you wanted to look at it, that was a sentence with a deadline in it."
+  },
+  {
+   "at": "25:00",
+   "when": [
+    "!strap_open",
+    "!hold"
+   ],
+   "do": [
+    "set strap_gone"
+   ],
+   "say": "inez: That's one o'clock. The monitor's signed for and gone."
+  }
+ ],
+ "notes": {
+  "h_dog": "The dog didn't bark. Gus says so himself: \"Not a peep.\" She barked at me for having ankles.",
+  "h_crumbs": "Crumbs on the back step, under the lamp, mostly dry. Liver. Somebody keeps this dog sweet.",
+  "h_bolt": "Back door: no scratches, no splinters. Bolt drawn neatly, from the inside.",
+  "h_glasses": "Two glasses on Gideon's shelf that aren't dusty. One's been washed and put back wet, on the ring where a dry one lived.",
+  "h_pipe": "The drainpipe Pell is so fond of: rust unbroken, and a cobweb across the second bracket with tonight's rain in it.",
+  "h_steam": "Press valve wide open. The boiler log says it was shut down at seven. Somebody wanted it hot in here.",
+  "h_watch_stop": "Gideon's own watch: fogged on the inside, stopped at 21:16.",
+  "h_log": "Monitor print-out. 21:14, four minutes. The code is STRAP, not RANGE. It didn't lose him. It came off.",
+  "h_supper": "Bunny: supper at half past eight, chops, barely started on. He was dead inside the hour. The warmth is a lie.",
+  "h_nell_voice": "Nell heard a woman's voice in the pressing room. Quarter past nine.",
+  "h_clasp": "The strap's clasp faces in, against the other ankle. There's an old dent in the skin where it used to face out.",
+  "h_noforce": "No tool marks on the strap's lock. It was opened by someone with every right to.",
+  "h_serial": "Serial on the strap: 0417. Serial on Gideon's paperwork: 0388.",
+  "h_wound": "One blow. Right temple, from the front, swinging in from his right.",
+  "h_iron": "Six irons on the rack, handles all to the right. The little sleeve iron's handle points left. It's also the only clean one.",
+  "h_void": "Spatter on the wall with a gap in it. Whoever stood there stood close, square to him, and swung with the wrong hand.",
+  "h_wrist": "Miss Bellamy's watch is on her left wrist. The pale band is on her right.",
+  "h_plaster": "Fresh plaster on her left thumb. \"Paper cut.\" It's the ball of the thumb.",
+  "h_treats": "Miss Bellamy's coat pocket smells of liver.",
+  "h_hem": "Her coat: dry shoulders, soaked hem. She came through the back lane, where the puddles are, and under somebody's roof.",
+  "h_slip": "\"Of all the places, in the press.\" Nobody had told her where he was found.",
+  "h_blood": "Inside the band, where nobody looks: a smear of blood, and it isn't his side of the strap.",
+  "h_ledger": "Gideon's ledger. Every second Friday: I.B., 40. Eighteen months of them.",
+  "h_draft": "Carbon of Gideon's statement for tomorrow: \"I will also speak to the matter of the officer who was paid to look away.\"",
+  "h_clipboard": "Teddy: \"There's a lady with a clipboard gets the envelope. I just drive.\"",
+  "h_pawn": "Pawn ticket, tonight, 21:20. One silver tea service. Teddy was across the river.",
+  "h_grate": "Letter burnt in the office grate tonight. What's left says \"--and I shan't be here when you--\".",
+  "h_rehearsed": "Nell, twice, word for word: \"I was at the counter till ten and I heard nothing but the machines.\"",
+  "h_boiler_nell": "The steam was shut off again at five past ten. Small wet handprint on the wheel. Nell's size.",
+  "h_gin": "Gus: peppermints on top, gin underneath. He wasn't guarding anything after nine but the bottle.",
+  "h_knuckles": "Gus's knuckles are old damage. Nothing on them from this decade.",
+  "h_door_rattle": "The Halcyon's passenger door has three brass screws and one steel. It rattles like it's got something to say.",
+  "h_chair": "Drying loft. One chair, on its own, turned a little off true, facing the hatch over the press.",
+  "h_square": "Clean square in the dust on the seat. Something folded was put there, and somebody on top of it.",
+  "h_dots": "Three small dots in the dust in front of the chair. A triangle, about a foot a side.",
+  "h_transcript": "Gideon's deposition, certified copy. Twenty-five lines to the page. \"(No audible response.)\" -- eleven times. He must have been a riot.",
+  "h_lefthand": "Handed her a pen. She took it with her left."
+ },
+ "conclusions": [
+  {
+   "id": "known",
+   "question": "stranger",
+   "statement": "Nobody broke in. He was killed by someone this house is used to.",
+   "from": [
+    "h_dog",
+    "h_crumbs",
+    "h_bolt",
+    "h_glasses",
+    "h_pipe"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "mob",
+   "question": "stranger",
+   "statement": "A professional came for the witness, up and in from the lane.",
+   "from": [
+    "h_pipe",
+    "h_draft",
+    "h_steam",
+    "h_wound"
+   ]
+  },
+  {
+   "id": "early",
+   "question": "time",
+   "statement": "He was dead by a quarter past nine. The steam was there to argue.",
+   "from": [
+    "h_steam",
+    "h_watch_stop",
+    "h_log",
+    "h_supper",
+    "h_nell_voice"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "late_death",
+   "question": "time",
+   "statement": "He was still warm at midnight. He died after ten.",
+   "from": [
+    "h_steam",
+    "h_boiler_nell",
+    "h_gin",
+    "h_rehearsed"
+   ]
+  },
+  {
+   "id": "strap_opened",
+   "question": "strap",
+   "statement": "Someone took the monitor off him with a key, and put a different one back.",
+   "from": [
+    "h_clasp",
+    "h_noforce",
+    "h_serial",
+    "h_log",
+    "h_blood"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "strap_fault",
+   "question": "strap",
+   "statement": "The monitor's faulty. They all are. It hiccupped.",
+   "from": [
+    "h_log",
+    "h_noforce",
+    "h_serial"
+   ]
+  },
+  {
+   "id": "left",
+   "question": "hand",
+   "statement": "The blow was struck left-handed.",
+   "from": [
+    "h_wound",
+    "h_iron",
+    "h_void",
+    "h_clasp"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "right",
+   "question": "hand",
+   "statement": "Right-handed, from behind him.",
+   "from": [
+    "h_wound",
+    "h_void",
+    "h_knuckles"
+   ]
+  },
+  {
+   "id": "iris_here",
+   "question": "visitor",
+   "statement": "Iris Bellamy was in this building tonight before anyone sent for her.",
+   "from": [
+    "h_wrist",
+    "h_plaster",
+    "h_treats",
+    "h_hem",
+    "h_slip",
+    "h_blood",
+    "h_crumbs",
+    "h_nell_voice"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "nell_did",
+   "question": "visitor",
+   "statement": "Nell came down, shut the steam off, and stood there long enough to plan a sentence. It was Nell.",
+   "from": [
+    "h_rehearsed",
+    "h_boiler_nell",
+    "h_grate",
+    "h_nell_voice"
+   ]
+  },
+  {
+   "id": "teddy_did",
+   "question": "visitor",
+   "statement": "Teddy owed him money, and lied about the car. It was Teddy.",
+   "from": [
+    "h_pawn",
+    "h_door_rattle",
+    "h_ledger",
+    "h_clipboard"
+   ]
+  },
+  {
+   "id": "gus_did",
+   "question": "visitor",
+   "statement": "The bodyguard was the only one with the build for it. It was Gus.",
+   "from": [
+    "h_dog",
+    "h_gin",
+    "h_wound",
+    "h_knuckles",
+    "h_bolt"
+   ]
+  },
+  {
+   "id": "bribes",
+   "question": "why",
+   "statement": "He was paying his own probation officer, and tomorrow he was going to say so.",
+   "from": [
+    "h_ledger",
+    "h_draft",
+    "h_clipboard",
+    "h_serial"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "backers",
+   "question": "why",
+   "statement": "His backers couldn't afford tomorrow morning.",
+   "from": [
+    "h_draft",
+    "h_transcript",
+    "h_pipe"
+   ]
+  },
+  {
+   "id": "leaving",
+   "question": "why",
+   "statement": "Nell was leaving, and he found the letter.",
+   "from": [
+    "h_grate",
+    "h_rehearsed",
+    "h_pawn"
+   ]
+  },
+  {
+   "id": "nell_found",
+   "question": "nell",
+   "statement": "Nell found him just after ten and sat with it for an hour and a half. She thinks she knows whose voice it was. She doesn't.",
+   "from": [
+    "h_boiler_nell",
+    "h_grate",
+    "h_rehearsed",
+    "h_nell_voice"
+   ],
+   "true": true
+  },
+  {
+   "id": "sat",
+   "question": "chair",
+   "statement": "Somebody sat up there and watched the press.",
+   "from": [
+    "h_chair",
+    "h_square",
+    "h_dots"
+   ],
+   "effects": [
+    "set k_loft_chair"
+   ]
+  }
+ ],
+ "contradictions": [
+  [
+   "alive",
+   "dead",
+   "Gideon"
+  ],
+  [
+   "have_witness",
+   "no_witness",
+   "a witness"
+  ]
+ ],
+ "together": [
+  [
+   "nell",
+   "gus"
+  ],
+  [
+   "gus",
+   "teddy"
+  ],
+  [
+   "nell",
+   "teddy"
+  ]
+ ],
+ "travel": [
+  {
+   "id": "morgue",
+   "label": "The morgue, Constitution Street",
+   "when": [
+    "at_laundry",
+    "body_moved"
+   ],
+   "do": [
+    "time 6",
+    "clear at_laundry",
+    "goto morgue"
+   ],
+   "say": "Six minutes. Rook drives like someone returning a library book."
+  },
+  {
+   "id": "laundry",
+   "label": "The Pellucid Laundry",
+   "when": "!at_laundry",
+   "do": [
+    "time 6",
+    "goto laundry"
+   ],
+   "say": "Back to the harbor. The sign has lost another letter."
+  },
+  {
+   "id": "court",
+   "label": "Court. Nine o'clock. Say it out loud to a judge",
+   "confirm": "Once you're there, you argue with what you've got.",
+   "do": [
+    "clock 33:00",
+    "clear at_laundry",
+    "goto court"
+   ],
+   "say": "I slept for two hours in a chair. I checked, first, which way it was facing."
+  }
+ ],
+ "recon": {
+  "scene": "laundry",
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who came in?",
+    "options": [
+     [
+      "stranger",
+      "A hired stranger"
+     ],
+     [
+      "nell",
+      "Nell"
+     ],
+     [
+      "teddy",
+      "Teddy"
+     ],
+     [
+      "gus",
+      "Gus"
+     ],
+     [
+      "iris",
+      "Miss Bellamy"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "By which way?",
+    "options": [
+     [
+      "front",
+      "The counter"
+     ],
+     [
+      "back",
+      "The back door, let in"
+     ],
+     [
+      "pipe",
+      "The drainpipe and the loft"
+     ]
+    ]
+   },
+   {
+    "id": "hand",
+    "ask": "Which hand?",
+    "options": [
+     [
+      "left",
+      "Left"
+     ],
+     [
+      "right",
+      "Right"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "With what?",
+    "options": [
+     [
+      "sleeve",
+      "The sleeve iron"
+     ],
+     [
+      "big",
+      "One of the heavy irons"
+     ],
+     [
+      "fist",
+      "A fist"
+     ]
+    ]
+   },
+   {
+    "id": "when",
+    "ask": "When?",
+    "options": [
+     [
+      "nine",
+      "Quarter past nine"
+     ],
+     [
+      "ten",
+      "After ten"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And then?",
+    "options": [
+     [
+      "warm",
+      "Opened the steam, changed the strap"
+     ],
+     [
+      "ran",
+      "Ran. The steam was already on"
+     ],
+     [
+      "search",
+      "Searched the room for money"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "stranger"
+    },
+    "beat": 0,
+    "show": "dog",
+    "text": "In the doorway, Duchess gets up and barks her head off. Upstairs a light goes on. That didn't happen."
+   },
+   {
+    "when": {
+     "who": "nell",
+     "door": [
+      "back",
+      "pipe"
+     ]
+    },
+    "beat": 0,
+    "show": "door",
+    "text": "Nell goes out into the rain in order to come in. Her slippers, tonight, are dry."
+   },
+   {
+    "when": {
+     "who": "teddy",
+     "when": "nine"
+    },
+    "beat": 0,
+    "show": "car",
+    "text": "The car should be in the lane. There's a dry rectangle there with rain falling in it. At a quarter past nine it was across the river."
+   },
+   {
+    "when": {
+     "who": "teddy",
+     "when": "ten"
+    },
+    "beat": 1,
+    "show": "watch",
+    "text": "Teddy swings. On the dead man's wrist the watch has already been stopped for an hour."
+   },
+   {
+    "when": {
+     "who": "nell",
+     "when": "ten"
+    },
+    "beat": 1,
+    "show": "watch",
+    "text": "Nell swings. The watch on his wrist has already stopped. She's killing somebody who's been dead since the nine o'clock news."
+   },
+   {
+    "when": {
+     "who": "gus"
+    },
+    "beat": 1,
+    "show": "reach",
+    "text": "Gus's reach puts him a yard back. The gap in the spatter is much nearer, and a good deal narrower than Gus."
+   },
+   {
+    "when": {
+     "door": "pipe"
+    },
+    "beat": 0,
+    "show": "web",
+    "text": "He climbs. The cobweb across the second bracket stays exactly where it is, and passes through him."
+   },
+   {
+    "when": {
+     "door": "front"
+    },
+    "beat": 0,
+    "show": "bell",
+    "text": "The bell over the counter doesn't ring. Nell, at the counter, doesn't look up. She isn't that good an actress."
+   },
+   {
+    "when": {
+     "hand": "right"
+    },
+    "beat": 1,
+    "show": "wound",
+    "text": "The right hand comes round, and the wound opens on the other side of his head."
+   },
+   {
+    "when": {
+     "weapon": "big"
+    },
+    "beat": 1,
+    "show": "iron",
+    "text": "The heavy iron comes down. The mark it leaves is twice the size of the one he's got."
+   },
+   {
+    "when": {
+     "weapon": "fist"
+    },
+    "beat": 1,
+    "show": "wound",
+    "text": "A fist. His head snaps back. There's no corner on a fist, and there's a corner in his skull."
+   },
+   {
+    "when": {
+     "when": "ten"
+    },
+    "beat": 1,
+    "show": "watch",
+    "text": "The hands on every clock say ten. The hands on his watch say sixteen minutes past nine."
+   },
+   {
+    "when": {
+     "after": "ran"
+    },
+    "beat": 2,
+    "show": "steam",
+    "text": "The killer goes. The valve is shut, the press is cold, and by midnight so is he. He wasn't."
+   },
+   {
+    "when": {
+     "after": "search"
+    },
+    "beat": 2,
+    "show": "drawers",
+    "text": "The drawers fly open. Then, since they were never opened, they close again."
+   }
+  ],
+  "fits": {
+   "text": "Nothing argues. The steam comes up, and the figure bends at his ankle like someone tying a child's shoe. Then it leaves, and the dog watches it go, wagging.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "court",
+  "accusable": [
+   [
+    "iris",
+    "Iris Bellamy"
+   ],
+   [
+    "nell",
+    "Nell Farrow"
+   ],
+   [
+    "teddy",
+    "Teddy Marsh"
+   ],
+   [
+    "gus",
+    "Augustin Dray"
+   ],
+   [
+    "nobody",
+    "Nobody. Let Pell have his drainpipe"
+   ]
+  ],
+  "elements": {
+   "presence": "that they were there",
+   "method": "how it was done",
+   "motive": "why"
+  },
+  "charge": {
+   "iris": {
+    "elements": [
+     "presence",
+     "method",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "no_charge": "open",
+  "exhibits": [
+   {
+    "id": "x_voice",
+    "name": "Nell Farrow's statement: a woman's voice at 9.15",
+    "when": "nell_statement",
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "presence"
+    ]
+   },
+   {
+    "id": "x_dog",
+    "name": "The dog, the crumbs, and the liver in Miss Bellamy's pocket",
+    "when": [
+     "note:h_treats",
+     {
+      "any": [
+       "note:h_dog",
+       "note:h_crumbs"
+      ]
+     }
+    ],
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "tainted_when": "pocket_searched",
+    "challenge": {
+     "q": "Mr Crane. How did you come to know what was in my client's pocket?",
+     "truth": "\"I put my hand in it.\" The exhibit is struck. Someone in the gallery applauds, once.",
+     "lie": "\"She'd left the coat on a hook, and I have a nose.\" The stenographer's keys go down without a pause.",
+     "caught_when": "caught_pickpocket",
+     "caught": "\"She asked you at the time to take your hand out of her coat,\" says counsel. \"There was a police detective watching.\" Rook studies the ceiling."
+    }
+   },
+   {
+    "id": "x_strap",
+    "name": "The strap: wrong serial, and blood inside the band",
+    "when": [
+     "note:h_blood"
+    ],
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "presence",
+     "method"
+    ],
+    "tainted_when": {
+     "any": [
+      "sawed",
+      "stolen_key"
+     ]
+    },
+    "challenge": {
+     "q": "The strap was locked round the deceased's ankle until one o'clock. In what manner, Mr Crane, was it removed?",
+     "truth": "\"Downwards.\" There's a silence while the court works it out. The exhibit is struck, and a juror from the next room asks for a glass of water.",
+     "lie": "\"With the assistance of the morgue.\" It's not even a lie. It's a sort of mist.",
+     "caught_when": "bunny_saw",
+     "caught": "Counsel calls Dr Oyelaran, who has never lied in her life and doesn't start now. \"He was very neat,\" she says, warmly."
+    }
+   },
+   {
+    "id": "x_log",
+    "name": "Monitor log: STRAP, 21:14, four minutes",
+    "when": [
+     "note:h_log"
+    ],
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "method"
+    ]
+   },
+   {
+    "id": "x_hand",
+    "name": "Medical evidence: a left-handed blow with the sleeve iron",
+    "when": [
+     "note:h_wound",
+     {
+      "any": [
+       "note:h_iron",
+       "note:h_void"
+      ]
+     }
+    ],
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "method"
+    ]
+   },
+   {
+    "id": "x_ledger",
+    "name": "Gideon Farrow's ledger",
+    "when": "item:ledger",
+    "against": [
+     "iris",
+     "teddy"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "tainted_when": "taint:ledger",
+    "challenge": {
+     "q": "This book was inside the door of a motor car. Whose motor car, and who said you might open it?",
+     "truth": "\"Mrs Farrow's, and nobody.\" Struck. The judge asks whether the car is all right.",
+     "lie": "\"It was falling off.\" By the end, it certainly was.",
+     "caught_when": "car_wrecked",
+     "caught": "Counsel produces a photograph of the car. It takes the court a moment to recognise it as one."
+    }
+   },
+   {
+    "id": "x_draft",
+    "name": "Carbon of the statement Gideon meant to give",
+    "when": [
+     "note:h_draft"
+    ],
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "motive"
+    ]
+   },
+   {
+    "id": "x_teddy",
+    "name": "Teddy Marsh: the lady with the clipboard gets the envelope",
+    "when": [
+     "note:h_clipboard"
+    ],
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "motive"
+    ]
+   },
+   {
+    "id": "x_confession",
+    "name": "What Miss Bellamy said to you, with Rook in the room",
+    "when": "iris_confessed",
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "presence",
+     "method",
+     "motive"
+    ],
+    "tainted_when": "said:iris:have_witness",
+    "challenge": {
+     "q": "You told my client there was a witness. Was there?",
+     "truth": "\"There was a dog.\" Struck, with some regret, by a judge who has a dog.",
+     "lie": "\"I told her there might be.\" The stenographer types it twice as fast as you said it.",
+     "caught_when": "k_lied_on_record",
+     "caught": "\"Might be,\" repeats counsel, and reads out what you actually said."
+    }
+   },
+   {
+    "id": "x_button",
+    "name": "A coat button, found in the dead man's hand",
+    "when": "planted_button",
+    "against": [
+     "iris"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "tainted_when": "planted_button",
+    "challenge": {
+     "q": "The photographs taken at midnight show the deceased's hand open, and empty. Can you help the court with that?",
+     "truth": "\"No,\" you say, and it's the truest thing in the room. Struck. Rook has stopped looking at you.",
+     "lie": "\"Police photographs,\" you say. \"They'd miss their own feet.\" Rook writes something down.",
+     "caught_when": "inez_saw_plant",
+     "caught": "Rook stands up. She doesn't have to say much. She doesn't."
+    }
+   },
+   {
+    "id": "x_letter",
+    "name": "The letter Nell burnt",
+    "when": [
+     "note:h_grate"
+    ],
+    "against": [
+     "nell"
+    ],
+    "proves": [
+     "motive"
+    ]
+   },
+   {
+    "id": "x_wheel",
+    "name": "Nell's hand on the steam wheel",
+    "when": [
+     "note:h_boiler_nell"
+    ],
+    "against": [
+     "nell"
+    ],
+    "proves": [
+     "presence"
+    ]
+   },
+   {
+    "id": "x_rehearsed",
+    "name": "The same sentence, twice",
+    "when": [
+     "note:h_rehearsed"
+    ],
+    "against": [
+     "nell"
+    ],
+    "proves": [
+     "presence"
+    ]
+   },
+   {
+    "id": "x_pawn",
+    "name": "The pawn ticket, and what Teddy said about the car",
+    "when": [
+     "note:h_pawn"
+    ],
+    "against": [
+     "teddy"
+    ],
+    "proves": [
+     "presence"
+    ]
+   },
+   {
+    "id": "x_gin",
+    "name": "The bodyguard who heard nothing",
+    "when": [
+     "note:h_gin"
+    ],
+    "against": [
+     "gus"
+    ],
+    "proves": [
+     "presence"
+    ]
+   },
+   {
+    "id": "x_dogq",
+    "name": "The dog, who only trusts Gus",
+    "when": [
+     "note:h_dog"
+    ],
+    "against": [
+     "gus"
+    ],
+    "proves": [
+     "motive"
+    ]
+   }
+  ]
+ },
+ "outcomes": {
+  "clean": {
+   "title": "OFFICER HELD IN LAUNDRY KILLING",
+   "press": "Miss Iris Bellamy, 36, of the Probation Service, was yesterday committed for trial for the murder of Gideon Farrow. The case was presented by a consultant, Mr S. Crane, formerly of this newspaper, who is understood to have asked the court whether it did laundry.",
+   "after": [
+    "set k_iris_jailed",
+    "add k_standing 1"
+   ],
+   "line": "In the matter of the Pellucid Laundry he was right, and could prove it, and only one of those had ever come easily."
+  },
+  "collapse": {
+   "title": "LAUNDRY CASE COLLAPSES",
+   "press": "The charge against Miss Iris Bellamy was dismissed yesterday after Judge Thackeray declined to admit what he described as \"a good deal of this.\" Miss Bellamy left by a side door. She has since left by all the others.",
+   "after": [
+    "set k_iris_free",
+    "add k_standing -1"
+   ],
+   "line": "In the matter of the Pellucid Laundry he was right, which the court found interesting but insufficient."
+  },
+  "wrong": {
+   "title": "HELD FOR LAUNDRY MURDER",
+   "press": "The accused was led away yesterday saying nothing of use. The Probation Service sent flowers to the family. The card was signed by Miss I. Bellamy, in a neat left-handed slope.",
+   "after": [
+    "set k_wrong_jailed",
+    "add k_standing -1"
+   ],
+   "line": "In the matter of the Pellucid Laundry he was persuasive. A cell was found for the person he had persuaded them of."
+  },
+  "open": {
+   "title": "\"PROFESSIONAL JOB,\" SAYS PELL",
+   "press": "Consultant Mr Lucian Pell told reporters that Gideon Farrow was the victim of an underworld climber. Police are seeking a man with strong hands. The drainpipe has been taken into evidence.",
+   "after": [
+    "set k_farrow_open"
+   ],
+   "line": "In the matter of the Pellucid Laundry he allowed a drainpipe to take the blame."
+  }
+ },
+ "next": "",
+ "hints": {
+  "stranger": [
+   "inez: Ask yourself who wasn't surprised tonight. Start with anything on four legs.",
+   "inez: Doors, Silas. You always go to the people first. Look at the doors."
+  ],
+  "time": [
+   "inez: It's very warm in there, for a room that shut at seven.",
+   "inez: Bunny doesn't trust the thermometer. I'd go and have a biscuit."
+  ],
+  "strap": [
+   "inez: That monitor cost the county forty guineas. Somebody must have written down which one it was.",
+   "inez: I'd want to see the other side of that band before one."
+  ],
+  "hand": [
+   "inez: Six irons, all put away by the same tidy woman. Are they?"
+  ],
+  "visitor": [
+   "inez: You keep listening to what they say. Have a look at what they're wearing."
+  ],
+  "why": [
+   "inez: A bookmaker who didn't keep a book. Does that sound right to you?",
+   "inez: He mended something once, Teddy says. I've met Gideon. I didn't believe it either."
+  ]
+ },
+ "report": {
+  "known": "inez: Someone they knew. Good. I prefer it when it's someone they knew, there's less stairs.",
+  "mob": "inez: So Pell's right. Say it to his face, I want to watch what it does to yours.",
+  "early": "inez: Quarter past nine. Then somebody's been lying to me with a boiler.",
+  "late_death": "inez: After ten. Everybody's got somewhere to be after ten. Convenient.",
+  "strap_opened": "inez: With a key. There aren't many keys.",
+  "strap_fault": "inez: A hiccup, in the exact four minutes. All right.",
+  "left": "inez: Left-handed. That's one in ten. I can work with one in ten.",
+  "right": "inez: Right-handed. So, everyone.",
+  "iris_here": "inez: That's a county officer, Silas. If you miss, they'll take my desk away. Don't miss.",
+  "nell_did": "inez: Nell. ... I had tea with her an hour ago. She warmed the pot.",
+  "teddy_did": "inez: Teddy? He said sorry to the car.",
+  "gus_did": "inez: Gus. You'd have to wake him up first and explain it.",
+  "bribes": "inez: So everyone was selling him, and he was selling everyone. Nice trade.",
+  "backers": "inez: They'll have forty alibis and a priest. Go on.",
+  "leaving": "inez: People do leave without hitting anyone. I've done it."
+ },
+ "talk_cost": 2
+}

@@ -1,0 +1,109 @@
+{
+"title": "The Wrong Tense",
+"talk_cost": 1,
+"subtitle": "Two years ago",
+"clock": "16:20",
+"start_scene": "parlor",
+"rate": {"slow": 32, "fast": 13, "fast_when": "believe:alive"},
+"begin": ["set k_started", "add nerve_vera 6"],
+"deadline": {"time": "17:10", "scene_only": "", "do": [{"if": "edmund_out", "do": [], "else": ["outcome late"]}]},
+"card": "VESPER. OCTOBER. The Courier pays by the line, and Silas Crane is known for his restraint.",
+"notes": {
+ "v_tense": "Mrs Lisle: \"He takes two sugars.\" Takes. Not took.",
+ "v_cups": "Two cups poured. The second has two sugars and nobody.",
+ "v_coat": "His hat, his stick, his overcoat: all on the stand. Dry as sermons.",
+ "v_glasses": "His outdoor spectacles are on the piano. Left lens like a paperweight. He wouldn't find the street without them.",
+ "v_umbrella": "Two umbrellas in the stand, both wet. Mrs Lisle has not been out all day.",
+ "v_rust": "The bigger umbrella: rust on the grip, seaweed on the ferrule. Tag inside: LISLE & CO. IRONMONGERY.",
+ "v_metronome": "The metronome is still going. Forty minutes to a winding, if that. Mrs Lisle never touches it.",
+ "v_hook": "Key board by the door. Five hooks, five labels, four keys. BOATHOUSE is empty, and the brass is freshly scratched.",
+ "v_tide": "Tide table, Pier Nine. Today is ringed: high water 17:10. Flat carpenter's pencil. This is a house of fountain pens.",
+ "v_paper": "Corwin's typed facts: \"drowned THIS EVENING while walking.\" It is twenty past four.",
+ "v_photo": "Two boys at a boathouse, low water. Behind them, a stone hatch in the slip with the tide just off it. On the back: \"Eddie, Corwin, and the Oubliette.\"",
+ "v_walk": "His walk is at three. He was reported drowned on it at noon.",
+ "v_nobody": "Nobody has seen the body. Corwin said there was no need.",
+ "v_hospital": "Corwin told her he has been at St Brannock's since noon, \"seeing to things.\"",
+ "v_lease": "The boathouse lease is in Edmund's name. Corwin has asked about it twice this month.",
+ "v_envelope": "My own post. Vesper Central, today's date, no sender. Facts for an obituary. I put my cup on it."
+},
+"conclusions": [
+ {"id": "alive", "question": "status", "statement": "Edmund Lisle isn't dead yet.", "from": ["v_paper", "v_nobody", "v_coat", "v_glasses", "v_tide", "v_walk"], "true": true, "essential": true, "effects": ["set realised", "emit realise"]},
+ {"id": "drowned", "question": "status", "statement": "He went out without his things and the sea did the rest.", "from": ["v_coat", "v_glasses", "v_tide", "v_nobody"]},
+ {"id": "vera_did", "question": "status", "statement": "Mrs Lisle knows precisely where he is, because she put him there.", "from": ["v_tense", "v_cups", "v_nobody", "v_coat"]},
+ {"id": "habit", "question": "vera", "statement": "She doesn't believe it. Nobody's told her hands.", "from": ["v_tense", "v_cups"]},
+ {"id": "corwin_here", "question": "visitor", "statement": "The brother was in this room within the hour. He wasn't at any hospital.", "from": ["v_umbrella", "v_metronome", "v_hospital", "v_hook", "v_rust"], "true": true, "essential": true},
+ {"id": "lover", "question": "visitor", "statement": "Mrs Lisle has a caller she'd rather I didn't ask about.", "from": ["v_umbrella", "v_metronome", "v_cups"]},
+ {"id": "cellar", "question": "place", "statement": "The boathouse at Pier Nine. There's a cellar under the slip, and it fills.", "from": ["v_tide", "v_hook", "v_photo", "v_rust"], "true": true, "essential": true, "effects": ["set knows_pier"]},
+ {"id": "slipway", "question": "place", "statement": "The public slipway. That's where people drown in this town.", "from": ["v_tide", "v_paper", "v_photo"]},
+ {"id": "shop", "question": "place", "statement": "The ironmonger's. Corwin has him in the back among the buckets.", "from": ["v_rust", "v_umbrella", "v_lease"]},
+ {"id": "hospital", "question": "place", "statement": "St Brannock's. Somebody has mislaid a patient.", "from": ["v_hospital", "v_nobody"]}
+],
+"travel": [
+ {"id": "pier", "label": "Pier Nine, the Lisle boathouse", "when": {"any": ["knows_pier", "note:v_tide", "note:v_photo", "note:v_hook"]}, "do": ["time 7", "goto boathouse"], "say": "Seven minutes, on wet cobbles, in a Courier motor with one wiper. I counted them."},
+ {"id": "slip", "label": "The public slipway", "do": ["time 12", "set tried_slip"], "when": "!tried_slip", "say": "Gulls. A man selling whelks, who had seen nobody drown today and seemed to feel it as a slight. Twelve minutes, there and back."},
+ {"id": "shop", "label": "Lisle & Co., Ironmongery", "do": ["time 12", "set tried_shop", "note v_lease"], "when": "!tried_shop", "say": "Shut. A card in the door: BACK AT SIX. The boy at the tobacconist said Mr Corwin went out with a padlock and came back without it, and asked twice about the lease on a boathouse. Twelve minutes."},
+ {"id": "hosp", "label": "St Brannock's Hospital", "do": ["time 14", "set tried_hosp"], "when": "!tried_hosp", "say": "The sister at the desk had no Lisle, living or otherwise. No brother, either. She offered me a leaflet about grief. Fourteen minutes."},
+ {"id": "file", "label": "The Courier. File the obituary and go home", "do": ["outcome printed"], "confirm": "Four lines, a hymn number, and home by five."}
+],
+"talk": {
+ "vera": {
+  "nerve": 6,
+  "open": ["vera: Do sit, Mr Crane. Not that one, that's Edmund's. -- Well. I suppose it doesn't matter now.", "silas: I'll take the uncomfortable one. It keeps me brief.", {"t": "vera: I've poured. He takes two sugars, I don't know how you--", "jot": "v_tense", "tell": "hand_still"}, "vera: I don't know how you take it."],
+  "again": ["vera: Was there something else for the notice?"],
+  "topics": [
+   {"id": "him", "ask": "Tell me about him. Not the hymn-sheet version.", "lines": ["vera: Forty years tuning pianos. He could hear a flat third through a brick wall. He once left a wedding because of the harmonium.", "silas: His own?", "vera: ... The reception.", {"t": "vera: He's never late. That's what people don't-- He's a very punctual man.", "jot": "v_tense", "tell": "eyes_away"}],
+    "press": {"charm": {"ask": "He sounds like the sort of man who marries well.", "lines": ["vera: He proposed in B flat. He said it was the only honest key.", {"t": "vera: You're quite good at this. Do you ever get one wrong? A notice?", "do": ["set asked_wrong"]}]},
+     "silence": {"lines": ["vera: ...", "vera: I keep listening for the gate. Isn't that stupid. I keep thinking he'll be cross that I've let the tea go."]}}},
+   {"id": "wrong", "when": "asked_wrong", "ask": "Do I ever get one wrong?", "choices": [
+     {"label": "\"Once. I was tired, and a family read it aloud.\"", "lines": ["silas: Once. I was tired. A family had to read it aloud in a church.", "vera: What did you do?", "silas: I went and sat at the back.", "vera: Well. That's something."], "do": ["set k_told_vera_truth", "add warm_vera 2"]},
+     {"label": "\"Only the ages. Never the adjectives.\"", "lines": ["silas: Only the ages, Mrs Lisle. Never the adjectives.", "vera: That's a very smooth thing to say."], "do": ["set k_told_vera_joke"]},
+     {"label": "\"Never.\"", "lines": ["silas: Never.", {"t": "vera: No. I don't suppose anyone writes in to complain.", "tell": "smile_late"}], "do": ["set k_told_vera_lie"]}]},
+   {"id": "how", "ask": "How did you hear?", "lines": ["vera: Corwin telephoned. His brother. At noon, or just past. He said Edmund had gone in off the slipway on his walk.", {"t": "vera: He's been at St Brannock's since. Seeing to things. He said I wasn't to come.", "jot": "v_hospital"}],
+    "press": {"silence": {"lines": ["vera: He was very kind about it. Corwin isn't kind, as a rule. He sent me a bill once for a doorknob."]},
+     "provoke": {"ask": "You weren't curious?", "lines": [{"t": "vera: I was told to stay by the telephone, Mr Crane, and I have stayed by the telephone.", "tell": "shoulders_up"}, "vera: I haven't so much as opened the front door."]}}},
+   {"id": "seen", "ask": "Forgive me. Who identified him?", "lines": [{"t": "vera: Corwin said there was no need.", "jot": "v_nobody", "tell": "blink_fast"}, "silas: No need.", "vera: He said it was better to remember him as he-- as he is."],
+    "press": {"silence": {"lines": ["vera: You've stopped writing."]}, "charm": {"ask": "It's a form of words. I collect them.", "lines": ["vera: It did strike me as an odd one."]}}},
+   {"id": "corwin", "ask": "What sort of man is Corwin?", "lines": ["vera: He sells buckets. He's the elder. He's never forgiven Edmund for the piano, or for the boathouse, or for me, I sometimes think, but mostly for the boathouse.", {"t": "vera: The lease is in Edmund's name. Corwin's asked about it twice this month.", "jot": "v_lease"}]},
+   {"id": "today", "ask": "Has anybody called today?", "lines": [{"t": "vera: No. Nobody. I lay down at three. I may have slept, I'd taken one of my powders.", "jot": ""}, "silas: And before you lay down, the metronome was--?", "vera: Off. It's always off. I can't bear it, it's like being tutted at."],
+    "press": {"provoke": {"ask": "Then who does the other umbrella belong to?", "when": "note:v_umbrella", "lines": [{"t": "vera: What other umbrella?", "tell": "eyes_wide"}, "vera: ... That's Corwin's. He has it from the shop. But he's at the hospital."], "do": ["note v_umbrella"]}}},
+   {"id": "walk", "ask": "This walk of his. Same every day?", "lines": [{"t": "vera: Three o'clock, to the gasworks and back. You could set a clock by him. I do.", "jot": "v_walk"}, "vera: Hat, stick, the good spectacles. He'd no more go without the hat than without his legs."]},
+   {"id": "boat", "when": {"any": ["note:v_photo", "note:v_hook", "note:v_tide"]}, "ask": "Tell me about the boathouse.", "lines": ["vera: Pier Nine. It was their father's. There's a sort of cistern under the slip. The boys called it the Oubliette, they used to shut each other in for dares.", "vera: It's under water half the day. I've always hated it.", "silas: Which half?"], "do": ["set knows_pier"]},
+   {"id": "tell_alive", "when": "believe:alive", "ask": "Mrs Lisle. I don't think I can print this. I think he's alive.", "lines": [{"t": "vera: ...", "tell": "breath_hold"}, "vera: I poured him a cup of tea.", "silas: I know. Leave it where it is.", "vera: Go. Why are you still sitting there? Go."], "do": ["add warm_vera 3", "know vera alive", "set vera_told"]},
+   {"id": "accuse", "when": "believe:vera_did", "ask": "Where did you put him, Mrs Lisle?", "lines": [{"t": "vera: I beg your pardon?", "tell": "breath_hold"}, "vera: I've been a widow for four hours, and you'd like me to have been busier.", "vera: Telephone whoever it is one telephones. Go on. I'll pour you another cup while we wait."], "confirm": "Call the police on her", "do": ["set k_accused_vera", "time 25"]}
+  ],
+  "fallback": {
+   "charm": ["vera: You've a nice manner. I expect it's the work."],
+   "flatter": ["vera: Don't. I look like a wet weekend and we both know it."],
+   "provoke": [{"t": "vera: Is that a usual question?", "tell": "shoulders_up"}],
+   "silence": [{"t": "vera: The clock's very loud, isn't it. I never notice when he's in.", "jot": "v_tense"}],
+   "lie": ["silas: The paper has a policy about these things.", "vera: Does it? How dreary for you all."]
+  },
+  "show": {
+   "v_paper": {"lines": ["vera: That's what Corwin typed. He dropped it-- he sent it round. This morning.", "silas: It says \"this evening.\"", {"t": "vera: Well, he'll have meant--", "tell": "breath_hold"}, "vera: What time is it now?"]},
+   "v_metronome": {"lines": ["vera: I didn't wind it. I told you. I can't bear the thing."]},
+   "v_umbrella": {"lines": ["vera: That's Corwin's umbrella. How has it got wet in my hall, if Corwin's at the hospital?"]},
+   "v_hook": {"lines": ["vera: The boathouse key. Edmund never moves that. Nobody's been down there since the spring."], "do": ["set knows_pier"]},
+   "v_tide": {"lines": ["vera: Edmund keeps that for the ferry. But that isn't his pencil. He says pencils are for people who expect to be wrong."]},
+   "v_photo": {"lines": ["vera: The Oubliette. Corwin shut him in there an entire tide once, when he was seven. He said it was a joke. Edmund tuned pianos for forty years and he still hums when he's in a lift."], "do": ["set knows_pier"]},
+   "*": {"lines": ["vera: Yes, that's ours. Is it the sort of thing one puts in?"]}
+  }
+ },
+ "edmund": {
+  "nerve": 9,
+  "open": ["edmund: That lock is a disgrace. It's one of ours.", "silas: Mr Lisle. I'm from the Courier.", {"t": "edmund: Am I in it?", "tell": "smile_late"}, "silas: Not until tomorrow. There's been a correction."],
+  "again": ["edmund: I should like to go home now. I should like that very much."],
+  "topics": [
+   {"id": "who", "ask": "Who shut the hatch?", "lines": ["edmund: My brother. He said, \"Hold the lantern a moment, Eddie.\" Sixty years, and I held the lantern.", "edmund: I tapped on the pipe. I kept it in time. One does."], "do": ["set edmund_named"]},
+   {"id": "home", "ask": "There's a cup of tea waiting. Two sugars.", "lines": [{"t": "edmund: ... Is there? Still?", "tell": "swallow"}, "edmund: She'll have let it go cold. Good. I'll drink it cold."], "do": ["outcome saved"]}
+  ],
+  "fallback": {"charm": ["edmund: You're very cheerful for a man standing in the sea."], "flatter": ["edmund: I hit a pipe with a spoon."], "provoke": ["edmund: I'm too cold to be offended. Try again Thursday."], "silence": ["edmund: Listen. ... No, it's gone. For a while there the water was in G."], "lie": ["edmund: That isn't true, but thank you."]},
+  "show": {"*": {"lines": ["edmund: I can't see it. I haven't my glasses."]}}
+ }
+},
+"outcomes": {
+ "saved": {"title": "CORRECTION", "press": "In yesterday's evening edition the Courier did not announce the death of Mr Edmund Lisle, 63, piano tuner, of Tern Street. The Courier is happy to stand by this. Mr Corwin Lisle, ironmonger, is assisting the police.", "after": ["set k_edmund_saved", "set k_vera_friend"], "line": "He arrived at Pier Nine in time, and was insufferable about it for a day. On the second day a letter reached him that he had already been sent."},
+ "late": {"title": "LISLE, Edmund", "press": "LISLE, Edmund, 63, piano tuner, on the 13th inst., at Pier Nine, of the tide. He leaves a wife, Vera, a brother in custody, and four hundred pianos that will now go gently out of true. The writer of this notice was on his way.", "after": ["set k_edmund_dead"], "line": "He arrived at Pier Nine. He has always been careful about that verb."},
+ "printed": {"title": "LISLE, Edmund", "press": "LISLE, Edmund, 63, piano tuner, suddenly, while walking. Beloved husband of Vera. Arrangements by his brother. No flowers. -- The notice ran to four lines. At the time it was set, its subject had about half an hour to live.", "after": ["set k_edmund_dead", "set k_printed"], "line": "He filed four clean lines before five o'clock, and one of them was true."}
+},
+"next": "house_arrest"
+}
