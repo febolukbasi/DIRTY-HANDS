@@ -1,0 +1,327 @@
+{
+ "notes": {
+  "l_filling": "The Hanged Captain has a gold filling, and it's a good one. Nobody gives a dummy dental work.",
+  "l_boots": "His boots have been resoled. Twice. The other ghosts have feet of painted wood.",
+  "l_wax": "He's been waxed, over and over, by somebody careful. Under the wax there's a fingernail.",
+  "l_dummy": "The real Hanged Captain is under a tarpaulin in the workshop. Papier-mache. He looks relieved.",
+  "l_letters": "Eleven sick notes from Dickie Sands, May to October. Bad back, bad chest, bad back.",
+  "l_thursday": "Every one of them posted on a Thursday. Pay's on a Friday.",
+  "l_hand": "The sick notes slope left. Dickie's name in the workshop, cut into his own bench, slopes right.",
+  "l_wages": "Dickie's wage has been drawn every Friday since May. Signed for \"p.p. W. Tansy\".",
+  "l_sent": "Wilf's money order stubs. Four pounds a week, to a Mrs Sands, Harrow. The whole wage.",
+  "l_dust": "Every ghost on the ride's an inch deep in dust, except the Captain. He's been dusted this morning.",
+  "l_morning": "The fortune teller hears Wilf talk to someone in the ghost train, first thing, every day. \"He says good morning. He waits for a bit.\"",
+  "l_brake": "The brake rod on car three: snapped, and an old snap. There's a chit asking for a new one, refused. \"F. Gantz.\"",
+  "l_may": "The ride's been shut since the third of May. \"Mechanical\", says the sign.",
+  "l_dent": "The back of his skull's stove in, low down, in a curve. The front bumper of car three has the same curve.",
+  "l_mrs_gantz": "Mrs Gantz pays no compensation. It's painted on a board over the ticket office, in gold.",
+  "l_spanner": "A big spanner, missing from the shadow-board."
+ },
+ "conclusions": [
+  {
+   "id": "is_dickie",
+   "question": "captain",
+   "statement": "The Hanged Captain is Dickie Sands. He's been here all summer, and people have paid to scream at him.",
+   "from": [
+    "l_filling",
+    "l_boots",
+    "l_wax",
+    "l_dummy",
+    "l_dust"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "prop_man",
+   "question": "captain",
+   "statement": "Somebody bought a cheap skeleton from a medical school. It's nasty, but it isn't murder.",
+   "from": [
+    "l_filling",
+    "l_wax",
+    "l_boots"
+   ]
+  },
+  {
+   "id": "wilf_wrote",
+   "question": "letters",
+   "statement": "Wilf wrote the notes, drew the wage, and sent every penny to Dickie's mother.",
+   "from": [
+    "l_thursday",
+    "l_hand",
+    "l_wages",
+    "l_sent"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "wilf_stole",
+   "question": "letters",
+   "statement": "Wilf's been living on a dead man's wage.",
+   "from": [
+    "l_wages",
+    "l_thursday",
+    "l_letters"
+   ]
+  },
+  {
+   "id": "dickie_wrote",
+   "question": "letters",
+   "statement": "Dickie wrote them himself, and then stopped being well enough to.",
+   "from": [
+    "l_letters",
+    "l_may"
+   ]
+  },
+  {
+   "id": "brake",
+   "question": "killed",
+   "statement": "Car three killed him. The brake went, because Mrs Gantz wouldn't pay for a rod.",
+   "from": [
+    "l_brake",
+    "l_dent",
+    "l_may",
+    "l_mrs_gantz"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "spanner",
+   "question": "killed",
+   "statement": "He was hit from behind, with his own spanner.",
+   "from": [
+    "l_dent",
+    "l_spanner",
+    "l_wages"
+   ]
+  }
+ ],
+ "hints": {
+  "captain": [
+   "inez: One of those ghosts has been looked after.",
+   "inez: Whose shoes get mended?"
+  ],
+  "letters": [
+   "inez: Who does he write to? Who does he pay?"
+  ],
+  "killed": [
+   "inez: That's not a hand did that. Look at the shape."
+  ],
+  "none": [
+   "inez: Buy a ticket, Silas."
+  ]
+ },
+ "report": {
+  "is_dickie": "inez: Six hundred people a week went past him. God. Some of them'll have waved.",
+  "prop_man": "inez: I rang the medical school. They'd like it known that they count.",
+  "wilf_wrote": "inez: To his mother. Every penny. ... I'm going to stand outside a minute.",
+  "wilf_stole": "inez: Thieving off the dead. Well, he's got the face for it.",
+  "dickie_wrote": "inez: From beyond the grave, second class.",
+  "brake": "inez: So it's an accident. And then it's a cover-up. And they're two different people.",
+  "spanner": "inez: A spanner's nice and simple. I miss simple."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "PIER OWNER CHARGED OVER HANGED CAPTAIN",
+   "press": "Mrs Florence Gantz, proprietor of Merriment Pier, was yesterday charged with the manslaughter of her mechanic, Mr Richard Sands, 34, for want of nineteen shillings. Mr W. Tansy, who concealed the body, wrote to its mother and dusted it daily, was bound over, and driven home by a police officer.",
+   "line": "At Merriment Pier he was introduced to a dead man by his best friend.",
+   "after": [
+    "add k_standing 1",
+    "set k_wilf_friend"
+   ]
+  },
+  "collapse": {
+   "title": "PIER: \"AN UNFORTUNATE EXHIBIT\"",
+   "press": "No charge will be brought against Mrs Florence Gantz, who told the court that she had always thought the Captain \"very lifelike.\" The pier will reopen in spring. There will be a queue.",
+   "line": "At Merriment Pier he knew what a man was worth, and could not make the court count to nineteen.",
+   "after": [
+    "set k_gantz_free"
+   ]
+  },
+  "wrong": {
+   "title": "GHOST TRAIN KILLER HELD",
+   "press": "An employee of Merriment Pier is in custody over the death of Mr Richard Sands. Mrs F. Gantz has raised the price of the ghost train.",
+   "line": "At Merriment Pier he arrested the only person who had been kind.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_gantz_free"
+   ]
+  },
+  "open": {
+   "title": "BOY, 11, \"HAS IMAGINATION\"",
+   "press": "Police attended Merriment Pier on Tuesday after a report that a ghost had a filling. It was a dummy, they said. The boy has been spoken to.",
+   "line": "At Merriment Pier he bought a ticket, and went home.",
+   "after": [
+    "set k_gantz_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Low Season",
+ "subtitle": "Merriment Pier, closed until spring",
+ "clock": "15:10",
+ "card": "A boy broke into the ghost train for a dare. He says one of the ghosts has a filling.",
+ "start_scene": "ghost_train",
+ "hearing": {
+  "scene": "ghost_train",
+  "accusable": [
+   [
+    "gantz",
+    "Florence Gantz"
+   ],
+   [
+    "wilf",
+    "Wilf Tansy"
+   ],
+   [
+    "perdita",
+    "Madame Perdita"
+   ],
+   [
+    "nobody",
+    "It's a prop. Let the boy go home"
+   ]
+  ],
+  "charge": {
+   "gantz": {
+    "elements": [
+     "identity",
+     "cause",
+     "knew"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "identity"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "l_x_id",
+    "name": "The filling, the boots and the wax",
+    "against": [
+     "gantz",
+     "wilf"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": {
+     "count": 2,
+     "of": [
+      "note:l_filling",
+      "note:l_boots",
+      "note:l_wax",
+      "note:l_dummy"
+     ]
+    }
+   },
+   {
+    "id": "l_x_car",
+    "name": "The curve of a skull and the curve of a bumper",
+    "against": [
+     "gantz",
+     "wilf"
+    ],
+    "proves": [
+     "cause"
+    ],
+    "when": "note:l_dent"
+   },
+   {
+    "id": "l_x_chit",
+    "name": "Nineteen shillings, refused",
+    "against": [
+     "gantz"
+    ],
+    "proves": [
+     "cause",
+     "knew"
+    ],
+    "when": "note:l_brake"
+   },
+   {
+    "id": "l_x_wilf",
+    "name": "What Wilf Tansy says happened on the third of May",
+    "against": [
+     "gantz"
+    ],
+    "proves": [
+     "knew",
+     "identity"
+    ],
+    "when": "wilf_told"
+   },
+   {
+    "id": "l_x_board",
+    "name": "\"The management is not responsible\"",
+    "against": [
+     "gantz"
+    ],
+    "proves": [
+     "knew"
+    ],
+    "when": [
+     "note:l_mrs_gantz",
+     "note:l_may"
+    ]
+   },
+   {
+    "id": "l_x_wage",
+    "name": "A dead man's wage, signed for by a friend",
+    "against": [
+     "wilf"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": "note:l_wages"
+   },
+   {
+    "id": "l_x_tooth",
+    "name": "Perdita, who knew the tooth",
+    "against": [
+     "gantz",
+     "wilf",
+     "perdita"
+    ],
+    "proves": [
+     "identity"
+    ],
+    "when": [
+     "perdita_tooth",
+     "note:l_filling"
+    ]
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "gantz",
+  "words": {
+   "ask": "The lights come up on ten bad ghosts and a good one. Nobody's screaming. \"All right,\" says Rook. \"Who did this to him?\"",
+   "wait": "Not yet.",
+   "put": "What do you tell them?",
+   "done": "That's the ride.",
+   "cross": "Mrs Gantz takes hold of %s.\\n\\n\"%s\"",
+   "lie": "Lie, in front of the Captain"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_perdita 9",
+  "add nerve_gantz 8"
+ ]
+}

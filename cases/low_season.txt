@@ -1,0 +1,312 @@
+# SPOILERS. The hanged captain on the ghost train is the mechanic. The ticket man writes his sick notes, and says good morning to him.
+@case
+title: Low Season
+subtitle: Merriment Pier, closed until spring
+clock: 15:10
+start: ghost_train
+card: A boy broke into the ghost train for a dare. He says one of the ghosts has a filling.
+@notes
+l_filling: The Hanged Captain has a gold filling, and it's a good one. Nobody gives a dummy dental work.
+l_boots: His boots have been resoled. Twice. The other ghosts have feet of painted wood.
+l_wax: He's been waxed, over and over, by somebody careful. Under the wax there's a fingernail.
+l_dummy: The real Hanged Captain is under a tarpaulin in the workshop. Papier-mache. He looks relieved.
+l_letters: Eleven sick notes from Dickie Sands, May to October. Bad back, bad chest, bad back.
+l_thursday: Every one of them posted on a Thursday. Pay's on a Friday.
+l_hand: The sick notes slope left. Dickie's name in the workshop, cut into his own bench, slopes right.
+l_wages: Dickie's wage has been drawn every Friday since May. Signed for "p.p. W. Tansy".
+l_sent: Wilf's money order stubs. Four pounds a week, to a Mrs Sands, Harrow. The whole wage.
+l_dust: Every ghost on the ride's an inch deep in dust, except the Captain. He's been dusted this morning.
+l_morning: The fortune teller hears Wilf talk to someone in the ghost train, first thing, every day. "He says good morning. He waits for a bit."
+l_brake: The brake rod on car three: snapped, and an old snap. There's a chit asking for a new one, refused. "F. Gantz."
+l_may: The ride's been shut since the third of May. "Mechanical", says the sign.
+l_dent: The back of his skull's stove in, low down, in a curve. The front bumper of car three has the same curve.
+l_mrs_gantz: Mrs Gantz pays no compensation. It's painted on a board over the ticket office, in gold.
+l_spanner: A big spanner, missing from the shadow-board.
+@concl
+is_dickie | captain | *! | l_filling l_boots l_wax l_dummy l_dust | The Hanged Captain is Dickie Sands. He's been here all summer, and people have paid to scream at him.
+prop_man | captain | | l_filling l_wax l_boots | Somebody bought a cheap skeleton from a medical school. It's nasty, but it isn't murder.
+wilf_wrote | letters | *! | l_thursday l_hand l_wages l_sent | Wilf wrote the notes, drew the wage, and sent every penny to Dickie's mother.
+wilf_stole | letters | | l_wages l_thursday l_letters | Wilf's been living on a dead man's wage.
+dickie_wrote | letters | | l_letters l_may | Dickie wrote them himself, and then stopped being well enough to.
+brake | killed | *! | l_brake l_dent l_may l_mrs_gantz | Car three killed him. The brake went, because Mrs Gantz wouldn't pay for a rod.
+spanner | killed | | l_dent l_spanner l_wages | He was hit from behind, with his own spanner.
+@hints
+captain: One of those ghosts has been looked after.;;Whose shoes get mended?
+letters: Who does he write to? Who does he pay?
+killed: That's not a hand did that. Look at the shape.
+none: Buy a ticket, Silas.
+@report
+is_dickie: Six hundred people a week went past him. God. Some of them'll have waved.
+prop_man: I rang the medical school. They'd like it known that they count.
+wilf_wrote: To his mother. Every penny. ... I'm going to stand outside a minute.
+wilf_stole: Thieving off the dead. Well, he's got the face for it.
+dickie_wrote: From beyond the grave, second class.
+brake: So it's an accident. And then it's a cover-up. And they're two different people.
+spanner: A spanner's nice and simple. I miss simple.
+@talk wilf nerve=99 nolawyer
+> open
+wilf: We're closed. I'm sorry. I'd let you on, but we're closed.
+> again
+wilf: There's tea. It's only the one cup, but I don't mind.
+> ask dickie | Where's Dickie Sands?
+wilf: Off sick. It's his back. {tell swallow} {lie .3}
+wilf: He writes. He's very good about writing. {jot l_letters}
+>> silence
+wilf: Every week. {tell eyes_away}
+> ask morning | Who do you say good morning to? | when: note:l_morning
+wilf: ... You have to say good morning to people. {tell breath_hold}
+> ask money | You've drawn his wage since May. | when: note:l_wages
+wilf: I never kept it. You can look. I never kept a penny. {tell hand_still} {do set wilf_sent}
+> ask mother | You wrote to his mother. | when: believe:wilf_wrote
+wilf: She thinks he's in work. She writes back. She knitted him a... {tell swallow}
+wilf: I'm wearing it. I didn't know what else to do with it.
+> ask truth | Tell me about the third of May, Wilf. | when: believe:is_dickie
+wilf: He was under car three. I took the chock out, he'd told me to. He said, "She'll hold, Wilf." {tell breath_hold}
+wilf: Mrs Gantz said if I fetched anyone we'd lose the pier. She said put him with the others, just till morning. {do set wilf_told}
+wilf: And then in the morning there was a queue.
+>> charm
+wilf: I couldn't leave him with nobody to talk to. I do his face on Sundays.
+>> silence
+wilf: He was my best friend. He *is*. I don't know how you're supposed to say it.
+> fallback charm
+wilf: That's nice of you. People aren't, off season.
+> fallback provoke
+wilf: Yes. I expect that's right.
+> fallback flatter
+wilf: I only tear the tickets.
+> fallback silence
+wilf: You can hear the sea through the floor, if you like it quiet.
+> fallback lie
+wilf: Did he? He never said. He doesn't... he never said. {tell swallow}
+> show l_wax l_dust
+wilf: He'd hate to be dusty. {tell breath_hold} {do set wilf_slip}
+> show *
+wilf: I'd have to ask Mrs Gantz.
+@talk gantz nerve=8 lawyer="My solicitor owns a third of this pier. Talk to him."
+> open
+gantz: Florence Gantz. Prop. That's "proprietor", not what you're looking at.
+> again
+gantz: Are you buying something?
+> ask dickie | When did you last see Dickie Sands?
+gantz: May. He's malingering. I've eleven letters to prove it. {tell eyes_away} {lie .5} {jot l_letters}
+>> silence
+gantz: I'm a soft touch, that's my trouble. {tell lean_back}
+> ask ride | Why's the ghost train shut?
+gantz: Mechanical. Since the third of May. {jot l_may}
+>> provoke | ask: What's mechanical about it?
+gantz: It's got a *mechanism*. {tell swallow}
+> ask chit | He asked you for a brake rod. | when: note:l_brake
+gantz: He was always asking. He wanted nineteen shillings. For a *rod*. {tell lean_forward}
+gantz: I said when it breaks. That's when you buy one. {do set gantz_chit}
+> ask compensation | You don't pay compensation. | when: note:l_mrs_gantz
+gantz: It's on the board. They can read it on the way up.
+> ask wilf_said | Wilf's told us about that night. | when: wilf_told
+gantz: Wilf's simple. Wilf talks to the ghosts. {tell swallow} {lie .5}
+silas: One of them, yes.
+> fallback charm
+gantz: Try it on the turnstile.
+> fallback provoke
+gantz: I've thrown sailors off that end of the pier, love.
+> fallback flatter
+gantz: What do you want, a season ticket?
+> fallback silence
+gantz: I charge for loitering.
+> fallback lie
+gantz: Prove it.
+> show l_brake
+gantz: Where'd you get that? That was in his... that's pier property. {tell breath_hold}
+> show *
+gantz: Lost property's a shilling.
+@talk perdita nerve=9
+> open
+perdita: Madame Perdita. You've lost someone. A sister. ... It was in the paper, dear, I'm not a monster.
+> again
+perdita: I knew you'd be back. I'd have looked silly otherwise.
+> ask wilf | What do you see in Wilf?
+perdita: The kindest man on this pier. He goes into that ghost train every morning. He says good morning. He waits for a bit. {jot l_morning}
+perdita: I thought he was lonely. I gave him a free reading. It was all swords.
+> ask dickie | And Dickie?
+perdita: Lovely hands. Gold tooth, right here, he was ever so proud. He'd have told me, if he was poorly. {tell swallow} {do set perdita_tooth}
+> ask gantz | What about Mrs Gantz?
+perdita: She had me read the leaves the night they shut the ride. She wanted to know would it be a good summer. Her cup was shaking. {tell eyes_away}
+> fallback charm
+perdita: Cross my palm first.
+> fallback provoke
+perdita: I see a door. You're going through it.
+> fallback flatter
+perdita: You're a Scorpio or a liar.
+> fallback silence
+perdita: That's what I do, dear. You can't do it back.
+> fallback lie
+perdita: I saw that coming.
+> show *
+perdita: I'm getting nothing. It might be the damp.
+@talk inez
+> open
+inez: I used to come here as a kid. I was sick on that horse.
+> again
+inez: The boy who found it won't stop talking. His mother's thrilled.
+> ask view | What do you reckon?
+inez: Eleven ghosts. Ten of them are rubbish.
+> ask end | I'd like to tell it to all of them at once.
+inez: Then put the lights on. There's a lever in there. They can stand on the platform, where the queue goes.
+> fallback charm
+inez: You're not winning me a goldfish.
+> fallback provoke
+inez: Try the punch-machine.
+> fallback flatter
+inez: Go on the scales, they do it for a penny.
+> fallback silence
+inez: Listen to that sea.
+> fallback lie
+inez: Three tries for sixpence.
+> show *
+inez: And?
+@person wilf Wilf Tansy | tenor_soft | clasp
+{"sex":"m","h":1.7,"skin":"#d3a78e","age":0.7,"width":1.0,"jaw":0.85,"chin":0.8,"nose":1.15,"ruddy":1.1,"hair":"short","hair_c":"#b0a798","stubble":0.4,"brow_thick":0.5,"iris":"#6a8496","curl":0.6,"outfit":{"kind":"jacket","color":"#5a4c3a","legs":"#3a3630","shirt":"#7a3a34","buttons":3}}
+Oh. Hello.;;Have I got something on me?;;I don't mind.
+@person gantz Florence Gantz | alto_smoke | cross
+{"sex":"f","h":1.63,"skin":"#cf9f88","age":0.65,"width":1.1,"cheek":1.1,"jaw":1.1,"lips":1.05,"fat":0.35,"hair":"topbun","hair_c":"#a03a1a","brow_thick":0.2,"iris":"#5a6a4a","curl":0.5,"outfit":{"kind":"coat","color":"#3a4a52","length":0.4,"legs":"#2a2a2e","shirt":"#a89060"}}
+That's threepence.;;Seen enough?;;We've a mirror for that.
+@person perdita Madame Perdita | alto_low | clasp
+{"sex":"f","h":1.6,"skin":"#a9765a","age":0.55,"width":0.95,"cheek":1.15,"lips":1.1,"hair":"bob","hair_c":"#2a1f1c","brow_thick":0.45,"iris":"#3a2a1c","curl":0.6,"outfit":{"kind":"dress","color":"#3a2352","length":0.25,"legs":"#2a1f30","shoes":"#20181f"}}
+You've a long nose. It's a good sign.;;I saw you looking.;;Mind the beads.
+@person captain The Hanged Captain |  | stand
+{"sex":"m","h":1.75,"skin":"#c9b88a","age":0.6,"width":0.9,"jaw":0.95,"nose":0.9,"hair":"short","hair_c":"#2a231c","brow_thick":0.3,"iris":"#5a5a50","dead":true,"curl":0.6,"outfit":{"kind":"coat","color":"#2a3550","legs":"#4a4438","shirt":"#b5a888","length":0.4}}
+@scene ghost_train
+name The Ghost Train
+ambience sea
+music tide
+spawn 4.6,1.6,80
+enter silas: It's quite frightening. It's mostly the smell of chips.
+env sky=#1c262c ambient=#343c3a ambient_energy=0.34 fog=0.045 fog_color=#8aa89a exposure=1.05
+room 0,0 12x5 h=3.6 wall=wood_wall floor=floor_wood ceil=soot
+open e 1.4 fill=door id=to_workshop
+ name PRIVATE. STAFF AND GHOSTS ONLY
+ use Go through to the workshop | do: goto pier_workshop; time 1
+lamp 4.6,2.8,0.2 e=2.2 r=5
+lamp -1.0,2.9,0.6 e=2.4 r=6 c=#9affc0
+lamp -4.4,2.6,-0.6 e=2.2 r=5 c=#ff8a5a
+spot -1.6,3.3,1.0 -1.6,1.4,-1.5 e=7 r=5 angle=26 c=#d8ffe0
+block iron -0.6,0.03,0.9 10.5,0.06,0.07
+block iron -0.6,0.03,1.6 10.5,0.06,0.07
+ghost_car 2.4,0.06,1.25 rot=90
+ghost_car -4.6,0.06,1.25 rot=90 id=car_three
+ name Car three
+ fixed
+ look A bat on the front, smiling. One of its teeth has been chipped off, and painted in.
+ d 0,0.3,0.8,0.5 note l_dent
+picture_frame 5.97,1.9,-0.6 rot=-90 id=sign
+ name A sign
+ fixed
+ look CLOSED. MECHANICAL. 3RD MAY.
+ d 0,0,0,0.4 note l_may
+ghost_x 1.0,0,-1.7 id=ghost_a
+ name A ghost
+ fixed
+ look A bedsheet, on wire. There's a laundry mark. PELLUCID.
+ d 0,1.3,0,0.8 note l_dust
+ghost_x -3.4,0,-1.8 rot=20
+ghost_x -5.2,0,-1.5 rot=40
+cobweb 5.6,3.2,-2.3
+rope_coil 0,0,-2.2
+pew 3.0,0,-1.9
+lever_x -5.5,0,0.2 rot=90 id=lever
+ name The house lights
+ fixed
+ look A lever. SHOW / NO SHOW.
+ hearing Bring everyone in and put the lights on
+person captain stand -1.6,-1.6 yaw=0 look_at_player=false
+ head note l_filling
+ hand_l note l_wax
+ chest note l_dust
+ feet note l_boots
+person wilf clasp 0.3,-0.7 yaw=50
+ head He's looking at me and not at the Captain. It's costing him.
+ hand_r Wax under the nails, and a duster in his cuff.
+ chest A hand-knitted jersey under the jacket, two sizes too big. There's a D on it.
+person inez pockets 3.4,0.0 yaw=70
+ head She's standing well back from the bat.
+@scene pier_workshop
+name Merriment Pier, the workshop
+ambience sea
+music tide
+spawn 2.6,1.7,45
+env sky=#4a5a64 ambient=#48545a ambient_energy=0.42 fog=0.022 fog_color=#b0bcc0 exposure=1.05
+room 0,0 7x5.4 h=3.0 wall=wood_wall floor=floor_grey ceil=wood_dark
+open w 1.2 fill=door id=to_ride
+ name Back to the ride
+ use Go back to the ghosts | do: goto ghost_train; time 1
+open n -1.4 fill=window_factory
+open n 1.4 fill=window_factory
+lamp -0.4,2.4,-0.4 e=2.8 r=6
+lamp 2.8,1.7,-1.6 e=1.8
+workbench -1.2,0,-2.2 id=bench
+ name Dickie's bench
+ fixed
+ look Everything has its outline painted on the wall behind it. One outline's empty.
+ d 0,0.86,0.2,0.4 note l_hand
+ d 0,1.4,-0.2,0.5 note l_spanner
+paper_sheet -0.8,0.862,-2.1 rot=14 id=chit
+ name A chit on a nail
+ look One brake rod, car three, nineteen shillings. URGENT, underlined by a gentle person.
+ d 0,0,0,0.2 note l_brake
+desk 2.4,0,-1.4 rot=-70
+envelope 2.3,0.76,-1.2 rot=-50 id=letters
+ name A bundle of letters
+ look "Dear Mrs Gantz, it is my back again."
+ d 0,0,0,0.05 note l_letters
+ open Look at the postmarks | note l_thursday
+ledger 2.5,0.757,-1.7 rot=-80 id=wages
+ name The wage book
+ look Mrs Gantz rounds down.
+ open Find Sands | note l_wages
+picture_frame 1.2,1.8,2.67 rot=180 id=board
+ name A painted board, down for the winter
+ look THE MANAGEMENT IS NOT RESPONSIBLE. In gold.
+ d 0,0,0,0.5 note l_mrs_gantz
+trunk_box -2.9,0,-0.6 rot=90 id=wilf_box
+ name Wilf's box
+ fixed
+ look A flask, a duster, a tin of best beeswax.
+ open Look underneath | note l_sent | do: act searched_wilf
+tarp_x -2.3,0,1.9 rot=30 id=tarp
+ name Something under a tarpaulin
+ fixed
+ look Man-sized. It's that sort of day.
+ open Lift the corner | note l_dummy
+barrel 3.0,0,1.9
+crate 0.4,0,2.2 rot=15
+person gantz cross 1.2,-0.4 yaw=-60
+ head She's counting something. She's always counting something.
+ hand_l Rings, on every finger, over the gloves.
+person perdita clasp -0.6,1.2 yaw=120
+ head Cheap gold hoops, good eyes.
+ chest She's brought two flasks. The second one says WILF.
+@hearing ghost_train
+guilty gantz
+words ask | The lights come up on ten bad ghosts and a good one. Nobody's screaming. "All right," says Rook. "Who did this to him?"
+words wait | Not yet.
+words put | What do you tell them?
+words done | That's the ride.
+words cross | Mrs Gantz takes hold of %s.\n\n"%s"
+words lie | Lie, in front of the Captain
+accuse gantz | Florence Gantz
+accuse wilf | Wilf Tansy
+accuse perdita | Madame Perdita
+accuse nobody | It's a prop. Let the boy go home
+charge gantz | identity cause knew | clean | collapse
+charge * | identity | wrong | open
+nocharge open
+x l_x_id | The filling, the boots and the wax | gantz wilf | identity | when: 2 of note:l_filling,note:l_boots,note:l_wax,note:l_dummy
+x l_x_car | The curve of a skull and the curve of a bumper | gantz wilf | cause | when: note:l_dent
+x l_x_chit | Nineteen shillings, refused | gantz | cause knew | when: note:l_brake
+x l_x_wilf | What Wilf Tansy says happened on the third of May | gantz | knew identity | when: wilf_told
+x l_x_board | "The management is not responsible" | gantz | knew | when: note:l_mrs_gantz; note:l_may
+x l_x_wage | A dead man's wage, signed for by a friend | wilf | identity | when: note:l_wages
+x l_x_tooth | Perdita, who knew the tooth | gantz wilf perdita | identity | when: perdita_tooth; note:l_filling
+@outcomes
+clean | PIER OWNER CHARGED OVER HANGED CAPTAIN | Mrs Florence Gantz, proprietor of Merriment Pier, was yesterday charged with the manslaughter of her mechanic, Mr Richard Sands, 34, for want of nineteen shillings. Mr W. Tansy, who concealed the body, wrote to its mother and dusted it daily, was bound over, and driven home by a police officer. | At Merriment Pier he was introduced to a dead man by his best friend. | after: add k_standing 1; set k_wilf_friend
+collapse | PIER: "AN UNFORTUNATE EXHIBIT" | No charge will be brought against Mrs Florence Gantz, who told the court that she had always thought the Captain "very lifelike." The pier will reopen in spring. There will be a queue. | At Merriment Pier he knew what a man was worth, and could not make the court count to nineteen. | after: set k_gantz_free
+wrong | GHOST TRAIN KILLER HELD | An employee of Merriment Pier is in custody over the death of Mr Richard Sands. Mrs F. Gantz has raised the price of the ghost train. | At Merriment Pier he arrested the only person who had been kind. | after: set k_wrong_jailed; set k_gantz_free
+open | BOY, 11, "HAS IMAGINATION" | Police attended Merriment Pier on Tuesday after a report that a ghost had a filling. It was a dummy, they said. The boy has been spoken to. | At Merriment Pier he bought a ticket, and went home. | after: set k_gantz_free

@@ -1,0 +1,36 @@
+{
+ "name": "Wilf Tansy",
+ "voice": "tenor_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.7,
+  "skin": "#d3a78e",
+  "age": 0.7,
+  "width": 1.0,
+  "jaw": 0.85,
+  "chin": 0.8,
+  "nose": 1.15,
+  "ruddy": 1.1,
+  "hair": "short",
+  "hair_c": "#b0a798",
+  "stubble": 0.4,
+  "brow_thick": 0.5,
+  "iris": "#6a8496",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#5a4c3a",
+   "legs": "#3a3630",
+   "shirt": "#7a3a34",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Oh. Hello.",
+  "Have I got something on me?",
+  "I don't mind."
+ ]
+}

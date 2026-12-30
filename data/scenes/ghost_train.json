@@ -1,0 +1,361 @@
+{
+ "env": {
+  "sky": "#1c262c",
+  "ambient": "#343c3a",
+  "ambient_energy": 0.34,
+  "fog": 0.045,
+  "fog_color": "#8aa89a",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    12.0,
+    5.0
+   ],
+   "h": 3.6,
+   "wall": "wood_wall",
+   "floor": "floor_wood",
+   "ceil": "soot",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_workshop",
+     "x_": {
+      "name": "PRIVATE. STAFF AND GHOSTS ONLY",
+      "use": {
+       "label": "Go through to the workshop",
+       "do": [
+        "goto pier_workshop",
+        "time 1"
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    4.6,
+    2.8,
+    0.2
+   ],
+   "color": "#ffb46b",
+   "energy": 2.2,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.0,
+    2.9,
+    0.6
+   ],
+   "color": "#9affc0",
+   "energy": 2.4,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -4.4,
+    2.6,
+    -0.6
+   ],
+   "color": "#ff8a5a",
+   "energy": 2.2,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "spot",
+   "at": [
+    -1.6,
+    3.3,
+    1.0
+   ],
+   "to": [
+    -1.6,
+    1.4,
+    -1.5
+   ],
+   "color": "#d8ffe0",
+   "energy": 7.0,
+   "range": 5.0,
+   "angle": 26.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "ghost_car",
+   "at": [
+    2.4,
+    0.06,
+    1.25
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "ghost_car",
+   "at": [
+    -4.6,
+    0.06,
+    1.25
+   ],
+   "rot": 90.0,
+   "id": "car_three",
+   "x": {
+    "name": "Car three",
+    "fixed": true,
+    "look": "A bat on the front, smiling. One of its teeth has been chipped off, and painted in.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.8
+      ],
+      "r": 0.5,
+      "note": "l_dent"
+     }
+    ]
+   }
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    5.97,
+    1.9,
+    -0.6
+   ],
+   "rot": -90.0,
+   "id": "sign",
+   "x": {
+    "name": "A sign",
+    "fixed": true,
+    "look": "CLOSED. MECHANICAL. 3RD MAY.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "l_may"
+     }
+    ]
+   }
+  },
+  {
+   "m": "ghost_x",
+   "at": [
+    1.0,
+    0.0,
+    -1.7
+   ],
+   "id": "ghost_a",
+   "x": {
+    "name": "A ghost",
+    "fixed": true,
+    "look": "A bedsheet, on wire. There's a laundry mark. PELLUCID.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.3,
+       0.0
+      ],
+      "r": 0.8,
+      "note": "l_dust"
+     }
+    ]
+   }
+  },
+  {
+   "m": "ghost_x",
+   "at": [
+    -3.4,
+    0.0,
+    -1.8
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "ghost_x",
+   "at": [
+    -5.2,
+    0.0,
+    -1.5
+   ],
+   "rot": 40.0
+  },
+  {
+   "m": "cobweb",
+   "at": [
+    5.6,
+    3.2,
+    -2.3
+   ]
+  },
+  {
+   "m": "rope_coil",
+   "at": [
+    0.0,
+    0.0,
+    -2.2
+   ]
+  },
+  {
+   "m": "pew",
+   "at": [
+    3.0,
+    0.0,
+    -1.9
+   ]
+  },
+  {
+   "m": "lever_x",
+   "at": [
+    -5.5,
+    0.0,
+    0.2
+   ],
+   "rot": 90.0,
+   "id": "lever",
+   "x": {
+    "name": "The house lights",
+    "fixed": true,
+    "look": "A lever. SHOW / NO SHOW.",
+    "use": {
+     "label": "Bring everyone in and put the lights on",
+     "hearing": true
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "captain",
+   "pose": "stand",
+   "at": [
+    -1.6,
+    0,
+    -1.6
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "details": {
+    "head": {
+     "note": "l_filling"
+    },
+    "hand_l": {
+     "note": "l_wax"
+    },
+    "chest": {
+     "note": "l_dust"
+    },
+    "feet": {
+     "note": "l_boots"
+    }
+   }
+  },
+  {
+   "who": "wilf",
+   "pose": "clasp",
+   "at": [
+    0.3,
+    0,
+    -0.7
+   ],
+   "look_at_player": true,
+   "yaw": 50.0,
+   "details": {
+    "head": {
+     "say": "He's looking at me and not at the Captain. It's costing him."
+    },
+    "hand_r": {
+     "say": "Wax under the nails, and a duster in his cuff."
+    },
+    "chest": {
+     "say": "A hand-knitted jersey under the jacket, two sizes too big. There's a D on it."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    3.4,
+    0,
+    0.0
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {
+    "head": {
+     "say": "She's standing well back from the bat."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: It's quite frightening. It's mostly the smell of chips."
+ ],
+ "name": "The Ghost Train",
+ "ambience": [
+  "sea"
+ ],
+ "music": "tide",
+ "spawn": {
+  "at": [
+   4.6,
+   0,
+   1.6
+  ],
+  "yaw": 80.0
+ },
+ "blocks": [
+  {
+   "mat": "iron",
+   "at": [
+    -0.6,
+    0.03,
+    0.9
+   ],
+   "size": [
+    10.5,
+    0.06,
+    0.07
+   ]
+  },
+  {
+   "mat": "iron",
+   "at": [
+    -0.6,
+    0.03,
+    1.6
+   ],
+   "size": [
+    10.5,
+    0.06,
+    0.07
+   ]
+  }
+ ]
+}

@@ -83,6 +83,11 @@
    "id": "clocks",
    "label": "The Grand Hotel. The porter, and every clock",
    "blurb": "All stopped. All different. The manager would like it kept quiet, which it is."
+  },
+  {
+   "id": "low_season",
+   "label": "Merriment Pier. A ghost with a filling",
+   "blurb": "Closed for the winter. A boy got in. He's eleven, and he's very specific."
   }
  ],
  "radio": [

@@ -1,0 +1,33 @@
+{
+ "name": "Madame Perdita",
+ "voice": "alto_low",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.6,
+  "skin": "#a9765a",
+  "age": 0.55,
+  "width": 0.95,
+  "cheek": 1.15,
+  "lips": 1.1,
+  "hair": "bob",
+  "hair_c": "#2a1f1c",
+  "brow_thick": 0.45,
+  "iris": "#3a2a1c",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "dress",
+   "color": "#3a2352",
+   "length": 0.25,
+   "legs": "#2a1f30",
+   "shoes": "#20181f"
+  }
+ },
+ "noticed": [
+  "You've a long nose. It's a good sign.",
+  "I saw you looking.",
+  "Mind the beads."
+ ]
+}

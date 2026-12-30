@@ -1,0 +1,35 @@
+{
+ "name": "Florence Gantz",
+ "voice": "alto_smoke",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.63,
+  "skin": "#cf9f88",
+  "age": 0.65,
+  "width": 1.1,
+  "cheek": 1.1,
+  "jaw": 1.1,
+  "lips": 1.05,
+  "fat": 0.35,
+  "hair": "topbun",
+  "hair_c": "#a03a1a",
+  "brow_thick": 0.2,
+  "iris": "#5a6a4a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "coat",
+   "color": "#3a4a52",
+   "length": 0.4,
+   "legs": "#2a2a2e",
+   "shirt": "#a89060"
+  }
+ },
+ "noticed": [
+  "That's threepence.",
+  "Seen enough?",
+  "We've a mirror for that."
+ ]
+}

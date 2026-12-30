@@ -1,0 +1,398 @@
+{
+ "wilf": {
+  "nerve": 99,
+  "open": [
+   "wilf: We're closed. I'm sorry. I'd let you on, but we're closed."
+  ],
+  "again": [
+   "wilf: There's tea. It's only the one cup, but I don't mind."
+  ],
+  "topics": [
+   {
+    "id": "dickie",
+    "ask": "Where's Dickie Sands?",
+    "lines": [
+     {
+      "t": "wilf: Off sick. It's his back.",
+      "tell": "swallow",
+      "lie": 0.3
+     },
+     {
+      "t": "wilf: He writes. He's very good about writing.",
+      "jot": "l_letters"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "wilf: Every week.",
+        "tell": "eyes_away"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "morning",
+    "ask": "Who do you say good morning to?",
+    "when": "note:l_morning",
+    "lines": [
+     {
+      "t": "wilf: ... You have to say good morning to people.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "ask": "You've drawn his wage since May.",
+    "when": "note:l_wages",
+    "lines": [
+     {
+      "t": "wilf: I never kept it. You can look. I never kept a penny.",
+      "tell": "hand_still",
+      "do": [
+       "set wilf_sent"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mother",
+    "ask": "You wrote to his mother.",
+    "when": "believe:wilf_wrote",
+    "lines": [
+     {
+      "t": "wilf: She thinks he's in work. She writes back. She knitted him a...",
+      "tell": "swallow"
+     },
+     "wilf: I'm wearing it. I didn't know what else to do with it."
+    ]
+   },
+   {
+    "id": "truth",
+    "ask": "Tell me about the third of May, Wilf.",
+    "when": "believe:is_dickie",
+    "lines": [
+     {
+      "t": "wilf: He was under car three. I took the chock out, he'd told me to. He said, \"She'll hold, Wilf.\"",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "wilf: Mrs Gantz said if I fetched anyone we'd lose the pier. She said put him with the others, just till morning.",
+      "do": [
+       "set wilf_told"
+      ]
+     },
+     "wilf: And then in the morning there was a queue."
+    ],
+    "press": {
+     "charm": {
+      "lines": [
+       "wilf: I couldn't leave him with nobody to talk to. I do his face on Sundays."
+      ]
+     },
+     "silence": {
+      "lines": [
+       "wilf: He was my best friend. He *is*. I don't know how you're supposed to say it."
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "wilf: That's nice of you. People aren't, off season."
+   ],
+   "provoke": [
+    "wilf: Yes. I expect that's right."
+   ],
+   "flatter": [
+    "wilf: I only tear the tickets."
+   ],
+   "silence": [
+    "wilf: You can hear the sea through the floor, if you like it quiet."
+   ],
+   "lie": [
+    {
+     "t": "wilf: Did he? He never said. He doesn't... he never said.",
+     "tell": "swallow"
+    }
+   ]
+  },
+  "show": {
+   "l_wax": {
+    "lines": [
+     {
+      "t": "wilf: He'd hate to be dusty.",
+      "tell": "breath_hold",
+      "do": [
+       "set wilf_slip"
+      ]
+     }
+    ]
+   },
+   "l_dust": {
+    "lines": [
+     {
+      "t": "wilf: He'd hate to be dusty.",
+      "tell": "breath_hold",
+      "do": [
+       "set wilf_slip"
+      ]
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "wilf: I'd have to ask Mrs Gantz."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "gantz": {
+  "nerve": 8,
+  "open": [
+   "gantz: Florence Gantz. Prop. That's \"proprietor\", not what you're looking at."
+  ],
+  "again": [
+   "gantz: Are you buying something?"
+  ],
+  "topics": [
+   {
+    "id": "dickie",
+    "ask": "When did you last see Dickie Sands?",
+    "lines": [
+     {
+      "t": "gantz: May. He's malingering. I've eleven letters to prove it.",
+      "tell": "eyes_away",
+      "lie": 0.5,
+      "jot": "l_letters"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "gantz: I'm a soft touch, that's my trouble.",
+        "tell": "lean_back"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "ride",
+    "ask": "Why's the ghost train shut?",
+    "lines": [
+     {
+      "t": "gantz: Mechanical. Since the third of May.",
+      "jot": "l_may"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "What's mechanical about it?",
+      "lines": [
+       {
+        "t": "gantz: It's got a *mechanism*.",
+        "tell": "swallow"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "chit",
+    "ask": "He asked you for a brake rod.",
+    "when": "note:l_brake",
+    "lines": [
+     {
+      "t": "gantz: He was always asking. He wanted nineteen shillings. For a *rod*.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "gantz: I said when it breaks. That's when you buy one.",
+      "do": [
+       "set gantz_chit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "compensation",
+    "ask": "You don't pay compensation.",
+    "when": "note:l_mrs_gantz",
+    "lines": [
+     "gantz: It's on the board. They can read it on the way up."
+    ]
+   },
+   {
+    "id": "wilf_said",
+    "ask": "Wilf's told us about that night.",
+    "when": "wilf_told",
+    "lines": [
+     {
+      "t": "gantz: Wilf's simple. Wilf talks to the ghosts.",
+      "tell": "swallow",
+      "lie": 0.5
+     },
+     "silas: One of them, yes."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "gantz: Try it on the turnstile."
+   ],
+   "provoke": [
+    "gantz: I've thrown sailors off that end of the pier, love."
+   ],
+   "flatter": [
+    "gantz: What do you want, a season ticket?"
+   ],
+   "silence": [
+    "gantz: I charge for loitering."
+   ],
+   "lie": [
+    "gantz: Prove it."
+   ]
+  },
+  "show": {
+   "l_brake": {
+    "lines": [
+     {
+      "t": "gantz: Where'd you get that? That was in his... that's pier property.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "gantz: Lost property's a shilling."
+    ]
+   }
+  },
+  "lawyer": "My solicitor owns a third of this pier. Talk to him."
+ },
+ "perdita": {
+  "nerve": 9,
+  "open": [
+   "perdita: Madame Perdita. You've lost someone. A sister. ... It was in the paper, dear, I'm not a monster."
+  ],
+  "again": [
+   "perdita: I knew you'd be back. I'd have looked silly otherwise."
+  ],
+  "topics": [
+   {
+    "id": "wilf",
+    "ask": "What do you see in Wilf?",
+    "lines": [
+     {
+      "t": "perdita: The kindest man on this pier. He goes into that ghost train every morning. He says good morning. He waits for a bit.",
+      "jot": "l_morning"
+     },
+     "perdita: I thought he was lonely. I gave him a free reading. It was all swords."
+    ]
+   },
+   {
+    "id": "dickie",
+    "ask": "And Dickie?",
+    "lines": [
+     {
+      "t": "perdita: Lovely hands. Gold tooth, right here, he was ever so proud. He'd have told me, if he was poorly.",
+      "tell": "swallow",
+      "do": [
+       "set perdita_tooth"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gantz",
+    "ask": "What about Mrs Gantz?",
+    "lines": [
+     {
+      "t": "perdita: She had me read the leaves the night they shut the ride. She wanted to know would it be a good summer. Her cup was shaking.",
+      "tell": "eyes_away"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "perdita: Cross my palm first."
+   ],
+   "provoke": [
+    "perdita: I see a door. You're going through it."
+   ],
+   "flatter": [
+    "perdita: You're a Scorpio or a liar."
+   ],
+   "silence": [
+    "perdita: That's what I do, dear. You can't do it back."
+   ],
+   "lie": [
+    "perdita: I saw that coming."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "perdita: I'm getting nothing. It might be the damp."
+    ]
+   }
+  }
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: I used to come here as a kid. I was sick on that horse."
+  ],
+  "again": [
+   "inez: The boy who found it won't stop talking. His mother's thrilled."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you reckon?",
+    "lines": [
+     "inez: Eleven ghosts. Ten of them are rubbish."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I'd like to tell it to all of them at once.",
+    "lines": [
+     "inez: Then put the lights on. There's a lever in there. They can stand on the platform, where the queue goes."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: You're not winning me a goldfish."
+   ],
+   "provoke": [
+    "inez: Try the punch-machine."
+   ],
+   "flatter": [
+    "inez: Go on the scales, they do it for a penny."
+   ],
+   "silence": [
+    "inez: Listen to that sea."
+   ],
+   "lie": [
+    "inez: Three tries for sixpence."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: And?"
+    ]
+   }
+  }
+ }
+}
