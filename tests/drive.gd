@@ -476,6 +476,7 @@ func tour(id: String) -> void:
 	g.start_case(id)
 	var c: Dictionary = DB.cases[id]
 	await until(walking, id)
+	await staged(c)
 	for s: String in DB.scenes:
 		if not _belongs(s, id):
 			continue
@@ -494,6 +495,36 @@ func tour(id: String) -> void:
 				await chat(p["who"])
 		if State.data.outcome != "":
 			break
+
+
+## The true theory has to play out clean, every other one has to snag, and the room must come back afterwards.
+func staged(c: Dictionary) -> void:
+	var r: Dictionary = c.get("recon", {})
+	if not r.has("truth") or State.data.outcome != "":
+		return
+	var all: Array[Dictionary] = [{}]
+	for s: Dictionary in r["slots"]:
+		var more: Array[Dictionary] = []
+		for t: Dictionary in all:
+			for o: Array in s["options"]:
+				var n: Dictionary = t.duplicate()
+				n[s["id"]] = o[0]
+				more.append(n)
+		all = more
+	for t: Dictionary in all:
+		ok(Reconstruction.misfits(r, t).is_empty() == (t == r["truth"]), "theory %s" % [t])
+	if State.data.scene_id != r["scene"]:
+		g.enter(r["scene"])
+		await until(func() -> bool: return walking() and State.data.scene_id == r["scene"], "the scene to stage it in")
+	for right: bool in [false, true]:
+		g.pages.theory = (r["truth"] as Dictionary).duplicate()
+		if not right:
+			g.pages.theory["after"] = "ran"
+		g.pages.reconstruct()
+		await frames(2)
+		await click(g.pages.body, "Show me")
+		await until(walking, "a staged theory", 9000)
+		ok(State.data.flags.has("recon_fits") == right, "staged, it fits: %s" % right)
 
 
 func _belongs(s: String, id: String) -> bool:

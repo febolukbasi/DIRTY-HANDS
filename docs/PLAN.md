@@ -35,9 +35,9 @@ Rendered: scripted camera shots through software Vulkan, inspected by eye.
 - Side obituaries: short, optional portraits of strangers, solved by noticing.
 - "Previously" recap when a save is loaded.
 
-## Where to pick up (saved 30 Dec, 20:05 UTC)
-- Done: opening, six of the twelve smaller cases (House Arrest, The Ninth Time, Dead by Eight, Every Clock in the Grand, Low Season, One More Outside), apartment, wall, station, a city block, driving, pause anywhere.
+## Where to pick up (saved 30 Dec, 20:25 UTC)
+- Done: opening, eight of the twelve smaller cases (House Arrest, The Ninth Time, Dead by Eight, Every Clock in the Grand, Low Season, One More Outside, Something Borrowed, Berth Eleven), apartment, wall, station, a city block, driving, pause anywhere.
 - New cases are one text file each in `cases/`, compiled by `tools/build_cases.py`. Then run `gen_models.py` / `gen_people.py` for new names, `godot --headless --import`, `tests/run.sh`. Add the case to `tray` in `data/main.json`. `tests/run.sh` picks new cases up by itself.
-- Known gaps: the newer five cases have no staged reconstruction yet (`@recon` is supported by the compiler). `k_guest_page` and `k_chair_moved` are set in `cases/home.txt` after two and four closed cases: chapter 2 should take that over. Pictures of the staged reconstruction, newspaper, lock and saw screens have never been looked at.
-- Next: the other six smaller cases, four lesser killers, eight chapters, joining route, endings, then more city.
+- Known gaps: The Ninth Time, Dead by Eight, Every Clock, Low Season and One More Outside have no staged reconstruction yet (add `@recon` with a `truth`, as in `cases/borrowed.txt`; the tests then try every theory). `k_guest_page` and `k_chair_moved` are set in `cases/home.txt` after two and four closed cases: chapter 2 should take that over. Pictures of the staged reconstruction, newspaper, lock and saw screens have never been looked at.
+- Next: the other four smaller cases, four lesser killers, eight chapters, joining route, endings, then more city.
 - Commit and push after every case, and at least every 30 minutes (player's request).

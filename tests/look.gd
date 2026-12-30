@@ -72,6 +72,14 @@ func _ready() -> void:
 			g.hands.held = null
 			d.start(g, c2)
 			await snap(a["out"], 5)
+		"recon":
+			var sg: Stage = Stage.new()
+			sg.game = g
+			sg.theory = (g.case()["recon"]["truth"] as Dictionary).duplicate()
+			g.add_child(sg)
+			sg.run()
+			await get_tree().create_timer(float(a.get("wait", "3"))).timeout
+			await snap(a["out"], 1)
 		"pause":
 			g.menu.stop()
 			await snap(a["out"], 4)

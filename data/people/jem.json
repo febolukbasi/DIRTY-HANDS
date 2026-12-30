@@ -13,6 +13,7 @@
   "jaw": 1.1,
   "nose": 1.1,
   "stubble": 0.9,
+  "hat": "cap_fireman",
   "hair": "short",
   "hair_c": "#1f1a18",
   "brow_thick": 0.6,

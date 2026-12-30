@@ -165,6 +165,12 @@
  "start_scene": "platform",
  "recon": {
   "scene": "platform",
+  "truth": {
+   "who": "lane",
+   "door": "coal",
+   "as": "uniform",
+   "after": "burn"
+  },
   "slots": [
    {
     "id": "who",
@@ -416,8 +422,8 @@
      1.6
     ],
     [
-     7.6,
-     2.2,
+     8.2,
+     2.6,
      -2.6
     ]
    ],

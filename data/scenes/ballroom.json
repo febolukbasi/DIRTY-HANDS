@@ -18,7 +18,7 @@
     9.0
    ],
    "h": 4.6,
-   "wall": "plaster_blue",
+   "wall": "plaster_cream",
    "floor": "floor_wood",
    "ceil": "plaster_cream",
    "dado": "wood_pale",
@@ -129,12 +129,12 @@
    "type": "omni",
    "at": [
     0.0,
-    3.4,
-    0.4
+    3.2,
+    0.6
    ],
    "color": "#ffdca8",
-   "energy": 5.0,
-   "range": 11.0,
+   "energy": 8.0,
+   "range": 12.0,
    "shadow": true
   },
   {
@@ -145,7 +145,7 @@
     1.0
    ],
    "color": "#ffb46b",
-   "energy": 2.4,
+   "energy": 3.4,
    "range": 6.0,
    "shadow": true
   },
@@ -157,7 +157,7 @@
     -1.6
    ],
    "color": "#ffb46b",
-   "energy": 2.4,
+   "energy": 3.4,
    "range": 6.0,
    "shadow": true
   }

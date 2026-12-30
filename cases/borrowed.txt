@@ -208,7 +208,7 @@ inez: Something old. What's it go with?
 {"sex":"m","h":1.8,"skin":"#d59c82","age":0.8,"width":1.08,"jaw":1.05,"nose":1.2,"fat":0.4,"ruddy":1.5,"hair":"short","hair_c":"#c9c4b8","brow_thick":0.6,"iris":"#5a7080","curl":0.5,"build":1.1,"outfit":{"kind":"coat","color":"#26282e","legs":"#5a5c62","shirt":"#d6d0c2","tie":"#8a8f9a","length":0.3}}
 Is it the medal?;;Take the profile. It's the good one.;;I'm confessing, sir, not posing.
 @person winifred Winifred Loame | alto_grand | clasp
-{"sex":"f","h":1.64,"skin":"#dfb49c","age":0.62,"width":1.0,"cheek":1.15,"lips":1.0,"hair":"topbun","hair_c":"#9a7a54","brow_thick":0.2,"iris":"#5a6a8a","curl":0.5,"outfit":{"kind":"dress","color":"#6a5a86","length":0.25,"legs":"#3a3440","shoes":"#4a3a5a","collar_c":"#d8d0dc"}}
+{"sex":"f","h":1.64,"skin":"#dfb49c","age":0.62,"width":1.0,"cheek":1.15,"lips":1.0,"hat":"hat_bird","hair":"bob","hair_c":"#9a7a54","brow_thick":0.2,"iris":"#5a6a8a","curl":0.5,"outfit":{"kind":"dress","color":"#6a5a86","length":0.25,"legs":"#3a3440","shoes":"#4a3a5a","collar_c":"#d8d0dc"}}
 It's *meant* to be this big.;;Yes. The hat.;;Do I look like a murderess? Good.
 @person kit Kit Fennel | tenor_young | clasp
 {"sex":"m","h":1.74,"skin":"#ddb8a0","age":0.0,"width":0.9,"jaw":0.85,"chin":0.85,"nose":0.95,"freckles":0.6,"hair":"curls","hair_c":"#b08a50","brow_thick":0.3,"iris":"#6a8a7a","curl":0.5,"build":0.88,"outfit":{"kind":"shirt","color":"#d0cabb","legs":"#3a3a40","collar":true}}
@@ -226,16 +226,16 @@ floor_sound wood
 spawn 4.2,3.0,50
 enter silas: Two hundred guests, one cake, and a very long silence with a string quartet in it.
 env sky=#6a7a84 ambient=#5e625e ambient_energy=0.5 fog=0.018 fog_color=#d0c8b8 exposure=1.05
-room 0,0 13x9 h=4.6 wall=plaster_blue floor=floor_wood ceil=plaster_cream dado=wood_pale
+room 0,0 13x9 h=4.6 wall=plaster_cream floor=floor_wood ceil=plaster_cream dado=wood_pale
 open n -4.2 fill=window_tall
 open n 0 fill=window_tall
 open n 4.2 fill=window_tall
 open w 1.6 fill=door id=to_kitchen
  name The service door
  use Go through to the kitchen | do: goto corinthian_kitchen; time 1 | sound: open
-lamp 0,3.4,0.4 e=5 r=11 c=#ffdca8
-lamp -4.4,2.2,1.0 e=2.4 r=6
-lamp 4.6,2.2,-1.6 e=2.4 r=6
+lamp 0,3.2,0.6 e=8 r=12 c=#ffdca8
+lamp -4.4,2.2,1.0 e=3.4 r=6
+lamp 4.6,2.2,-1.6 e=3.4 r=6
 lamp_ceiling 0,4.6,0.4 s=1.4
 wedding_cake -1.2,0,-0.8 id=cake
  name The cake
@@ -332,7 +332,7 @@ person kit clasp 1.2,0.4 yaw=30
  head Flour in his eyebrows. He's the only one here who's cried for Uncle Percival.
  hand_l Burns, little ones, sugar. He hides them. He thinks they're clumsy.
 @recon
-{"scene":"ballroom","slots":[
+{"scene":"ballroom","truth":{"who":"adela","door":"under","weapon":"pin","after":"inside"},"slots":[
 {"id":"who","ask":"Who did it?","options":[["hector","Sir Hector"],["winifred","Mrs Loame"],["kit","Kit"],["adela","Mrs Quince"]]},
 {"id":"door","ask":"How did he get into the cake?","options":[["side","Through the side"],["top","In at the top"],["under","From under the table"]]},
 {"id":"weapon","ask":"Hit with what?","options":[["stick","A candlestick"],["vase","A vase"],["pin","The rolling pin"]]},
@@ -346,7 +346,7 @@ person kit clasp 1.2,0.4 yaw=30
 {"when":{"who":"kit"},"beat":2,"show":"shells","text":"Kit pipes the seam. His shells come out a size too big. He uses a four."},
 {"when":{"after":"outside"},"beat":2,"show":"cake","text":"Fresh icing, over yesterday's. It's still wet when the bride picks up the sword. The outside was dry as a tombstone."},
 {"when":{"after":"ran"},"beat":2,"show":"shells","text":"The figure runs. The seams gape, and Uncle Percival's elbow comes out during the soup."}],
-"paths":{"side":[[-5.6,0,1.6],[-3.0,0,1.4],[-1.2,0,0.8]],"top":[[-5.6,0,1.6],[-3.0,0,1.4],[-1.0,0,0.8]],"under":[[-5.6,0,1.6],[-3.4,0,0.6],[-2.5,0,-0.4]]},
+"paths":{"side":[[-5.6,0,1.6],[-3.0,0,1.4],[-1.2,0,0.8]],"top":[[-5.6,0,1.6],[-3.0,0,1.4],[-1.0,0,0.8]],"under":[[-5.6,0,1.6],[-3.4,0,1.3],[-1.9,0,0.7]]},
 "figures":{},"poses":{"hector":"cross","winifred":"clasp","kit":"clasp","adela":"cross"},"sounds":{"inside":"wet","outside":"wet","ran":"open"},
 "beats":[{"cam":[2.4,1.7,2.6],"look":[-2.4,1.0,0.2]},{"cam":[0.8,1.6,1.8],"look":[-1.8,1.1,0.0]},{"cam":[0.9,1.1,1.4],"look":[-1.2,0.8,-0.5]}],
 "marks":{"cake":[[0.6,1.5,1.0],[-1.2,1.1,-0.4]],"top":[[0.2,2.1,0.9],[-1.2,2.3,-0.8]],"group":[[3.2,1.4,-1.9],[3.6,0.85,-2.8]],"sticks":[[2.6,1.5,-1.5],[2.6,0.95,-3.0]],"wound":[[0.9,1.1,1.2],[0.3,0.2,1.7]],"shells":[[-0.9,1.3,0.7],[-1.2,1.05,-0.2]]},

@@ -13,6 +13,7 @@
   "jaw": 0.95,
   "chin": 0.9,
   "nose": 1.08,
+  "hat": "hat_felt",
   "hair": "slick",
   "hair_c": "#4a3828",
   "brow_thick": 0.35,

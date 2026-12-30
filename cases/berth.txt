@@ -194,7 +194,7 @@ inez: And I'm the Flying Scotswoman.
 > show *
 inez: And where does that change?
 @person lane Mr Lane | tenor_neat | stand
-{"sex":"m","h":1.75,"skin":"#d9b09a","age":0.38,"width":0.95,"jaw":0.95,"chin":0.9,"nose":1.08,"hair":"slick","hair_c":"#4a3828","brow_thick":0.35,"iris":"#6a6a5a","curl":0.4,"outfit":{"kind":"coat","color":"#6a6252","legs":"#1a1e28","shirt":"#c8c2b2","tie":"#5a4a3a","length":0.35}}
+{"sex":"m","h":1.75,"skin":"#d9b09a","age":0.38,"width":0.95,"jaw":0.95,"chin":0.9,"nose":1.08,"hat":"hat_felt","hair":"slick","hair_c":"#4a3828","brow_thick":0.35,"iris":"#6a6a5a","curl":0.4,"outfit":{"kind":"coat","color":"#6a6252","legs":"#1a1e28","shirt":"#c8c2b2","tie":"#5a4a3a","length":0.35}}
 Is there a delay?;;Stand clear, plea... excuse me.;;I've one of those faces.
 @person firth Odette Firth | alto_smoke | cross
 {"sex":"f","h":1.72,"skin":"#c99a80","age":0.58,"width":0.95,"cheek":1.15,"nose":1.15,"lips":1.05,"hair":"bob","hair_c":"#3a2a26","brow_thick":0.35,"iris":"#5a7a6a","curl":0.55,"outfit":{"kind":"coat","color":"#2f5a52","length":0.42,"legs":"#2a2628","shirt":"#c8b890"}}
@@ -203,7 +203,7 @@ Do I look like a suspect? Say yes.;;I'm studying you too, you know.;;Which eye?
 {"sex":"m","h":1.68,"skin":"#dcb49e","age":0.7,"width":1.0,"jaw":0.85,"chin":0.8,"nose":1.05,"fat":0.35,"ruddy":1.2,"hair":"short","hair_c":"#cfcabe","brow_thick":0.4,"iris":"#6a86a0","curl":0.6,"outfit":{"kind":"coat","color":"#17181b","length":0.35,"legs":"#17181b","shirt":"#17181b"}}
 Oh dear. Is it lettuce?;;I'm told I look guilty. It's the eyebrows.;;Peace be... yes?
 @person jem Jem Rudge | bass_gravel | cross
-{"sex":"m","h":1.79,"skin":"#8f6a56","age":0.4,"width":1.05,"jaw":1.1,"nose":1.1,"stubble":0.9,"hair":"short","hair_c":"#1f1a18","brow_thick":0.6,"iris":"#4a3a2a","curl":0.7,"build":1.15,"knuckle":0.7,"outfit":{"kind":"jacket","color":"#26282c","legs":"#24262a","shirt":"#5a5a58","buttons":3}}
+{"sex":"m","h":1.79,"skin":"#8f6a56","age":0.4,"width":1.05,"jaw":1.1,"nose":1.1,"stubble":0.9,"hat":"cap_fireman","hair":"short","hair_c":"#1f1a18","brow_thick":0.6,"iris":"#4a3a2a","curl":0.7,"build":1.15,"knuckle":0.7,"outfit":{"kind":"jacket","color":"#26282c","legs":"#24262a","shirt":"#5a5a58","buttons":3}}
 It's soot.;;Want some? There's plenty.;;What?
 @scene platform
 name Vesper Central, platform two
@@ -213,7 +213,7 @@ floor_sound stone
 spawn 6.6,3.4,60
 from sleeper -4.4,0.3,180
 enter silas: Steam, wet wool, and eleven people being patient at each other.
-env sky=#54636e ambient=#5e6c74 ambient_energy=0.7 fog=0.036 fog_color=#b4bec2 exposure=1.05
+env sky=#54636e ambient=#76828a ambient_energy=1.0 fog=0.036 fog_color=#b4bec2 exposure=1.05
 rain 0,6.6,-6.0,30,4
 room 0,0 30x11 h=6.4 wall=brick floor=concrete wet_floor=true trim=false skip=n
 block iron 0,6.3,1.6 30,0.2,7.4
@@ -221,7 +221,7 @@ block iron -9,3.1,1.0 0.22,6.2,0.22
 block iron -3,3.1,1.0 0.22,6.2,0.22
 block iron 3,3.1,1.0 0.22,6.2,0.22
 block iron 9,3.1,1.0 0.22,6.2,0.22
-block brick 0,3,-9.5 30,7,0.4
+block brick 0,2.1,-5.7 30,4.2,0.4
 sleeping_car -5.2,0,-3.0 id=sleeper_out
  name The night sleeper
  fixed
@@ -235,16 +235,17 @@ engine_tender 7.6,0,-3.0 id=tender
  name The tender
  fixed
  look Coal, up to the top board. After a hundred and ninety miles.
- d 0.2,2.2,0.6,1.3 note r_coal
+ d 0.8,2.5,0.8,1.3 note r_coal
  use Climb up and dig: It takes four minutes. Then it's a cap, and then it isn't a cap. | when: !note:r_cap; note:r_coal | do: note r_cap; time 4; act dug_the_coal
 ash_pan 10.4,0.02,-1.1 rot=20 id=ash
  name The ash pan
  look Raked out on the platform, still ticking.
  d 0,0.06,0,0.5 note r_buttons
  smell Clinker. And burnt wool, which isn't fuel.
-lamp -9,4.4,1.4 e=6 r=9
-lamp -1.0,4.4,1.8 e=6 r=9
-lamp 6.4,4.4,1.8 e=6 r=9
+lamp -9,4.4,1.4 e=13 r=11
+lamp -1.0,4.4,1.8 e=13 r=11
+lamp 6.4,4.4,1.8 e=13 r=11
+lamp 7.6,4.6,-0.6 e=9 r=6 shadow=false
 lamp 11.5,3.6,0.4 e=4 r=7 c=#ff9a5a
 street_lamp 5.0,0,2.6 id=bell_post
  name The station bell
@@ -328,7 +329,7 @@ overcoat 6.1,0,-1.0 rot=-90 id=oakes_coat
  open Go through the pockets | note r_note
 teacup 0.4,0.92,1.3 rot=20
 @recon
-{"scene":"platform","slots":[
+{"scene":"platform","truth":{"who":"lane","door":"coal","as":"uniform","after":"burn"},"slots":[
 {"id":"who","ask":"Who did it?","options":[["tweedy","The Reverend"],["jem","Jem Rudge"],["lane","Mr Lane"]]},
 {"id":"door","ask":"Where did Oakes end up?","options":[["harrow","Off, at Harrow"],["bank","Thrown from the train"],["coal","Under the coal"]]},
 {"id":"as","ask":"Dressed as what?","options":[["passenger","A passenger"],["uniform","A conductor"],["crew","A fireman"]]},
@@ -345,7 +346,7 @@ teacup 0.4,0.92,1.3 rot=20
 "paths":{"harrow":[[2.0,0,0.4],[4.4,0,0.2],[6.4,0,-0.6]],"bank":[[2.0,0,0.4],[4.4,0,0.2],[6.4,0,-0.6]],"coal":[[2.0,0,0.4],[4.4,0,0.2],[6.8,0,-0.7]]},
 "figures":{},"poses":{"tweedy":"clasp","jem":"cross","lane":"stand"},"sounds":{"burn":"steam","bed":"open","ran":"knock_pipe"},
 "beats":[{"cam":[2.4,1.7,3.6],"look":[6.2,1.2,-0.8]},{"cam":[9.0,1.8,2.2],"look":[6.8,1.5,-1.2]},{"cam":[11.8,1.5,1.4],"look":[9.4,0.6,-1.2]}],
-"marks":{"tender":[[6.4,2.7,1.6],[7.6,2.2,-2.6]],"bag":[[-0.6,1.3,3.2],[-1.6,0.2,2.0]],"ash":[[10.2,1.1,0.2],[10.4,0.05,-1.1]],"count":[[7.0,1.8,3.8],[-2.0,1.2,0.6]]},
+"marks":{"tender":[[6.4,2.7,1.6],[8.2,2.6,-2.6]],"bag":[[-0.6,1.3,3.2],[-1.6,0.2,2.0]],"ash":[[10.2,1.1,0.2],[10.4,0.05,-1.1]],"count":[[7.0,1.8,3.8],[-2.0,1.2,0.6]]},
 "fits":{"text":"Nothing argues. A conductor walks forward with a shovel, and a passenger walks back with a cup of tea. It's the same walk. He doesn't touch the rail.","do":["set recon_fits"]}}
 @hearing platform
 guilty lane

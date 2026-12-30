@@ -101,6 +101,14 @@ func _eyes() -> void:
 	var frame: Node3D = Node3D.new()
 	frame.transform = rest.affine_inverse()
 	hold.add_child(frame)
+	if look.has("hat") and not ghost:
+		var hat: Node3D = (load("res://assets/models/%s.glb" % look["hat"]) as PackedScene).instantiate() as Node3D
+		Mats.dress(hat)
+		for n: Node in hat.find_children("*", "MeshInstance3D", true, false):
+			(n as MeshInstance3D).gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+		hat.position = Builder.v3(meta["head"]) + Vector3(0, 0.075, 0.004)
+		hat.rotation_degrees = Vector3(-5, 0, 2)
+		frame.add_child(hat)
 	var hs: float = meta["hs"]
 	var er: float = meta["er"]
 	var h: Vector3 = Builder.v3(meta["head"])
