@@ -91,7 +91,7 @@ func standing(for_accused: String) -> Dictionary:
 func verdict() -> String:
 	if accused == "" or accused == "nobody":
 		return h.get("no_charge", "wrong")
-	var need: Dictionary = h["charge"].get(accused, h["charge"]["*"])
+	var need: Dictionary = h["charge"][accused] if h["charge"].has(accused) else h["charge"]["*"]
 	var got: Dictionary = standing(accused)
 	var ok: bool = credibility > 0
 	for el: String in need["elements"]:

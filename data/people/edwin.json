@@ -1,0 +1,36 @@
+{
+ "name": "Edwin Hallam",
+ "voice": "tenor_plum",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.84,
+  "skin": "#d8b098",
+  "age": 0.35,
+  "width": 1.0,
+  "jaw": 1.12,
+  "chin": 1.1,
+  "nose": 1.0,
+  "hair": "slick",
+  "hair_c": "#6a4a2a",
+  "brow_thick": 0.4,
+  "iris": "#7a8a8e",
+  "curl": 0.3,
+  "build": 1.08,
+  "outfit": {
+   "kind": "suit",
+   "color": "#3a4048",
+   "legs": "#33383f",
+   "shirt": "#d0ccc0",
+   "tie": "#4a2a38",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Something wrong?",
+  "I'd rather you looked upstairs.",
+  "People say I've a kind face."
+ ]
+}

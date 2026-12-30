@@ -1,8 +1,8 @@
 {
  "env": {
   "sky": "#1c262c",
-  "ambient": "#343c3a",
-  "ambient_energy": 0.34,
+  "ambient": "#4a5652",
+  "ambient_energy": 0.6,
   "fog": 0.045,
   "fog_color": "#8aa89a",
   "exposure": 1.05
@@ -53,8 +53,8 @@
     0.2
    ],
    "color": "#ffb46b",
-   "energy": 2.2,
-   "range": 5.0,
+   "energy": 4.0,
+   "range": 6.0,
    "shadow": true
   },
   {
@@ -64,9 +64,9 @@
     2.9,
     0.6
    ],
-   "color": "#9affc0",
-   "energy": 2.4,
-   "range": 6.0,
+   "color": "#c8ffd8",
+   "energy": 4.5,
+   "range": 7.0,
    "shadow": true
   },
   {

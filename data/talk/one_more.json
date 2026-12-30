@@ -1,0 +1,474 @@
+{
+ "hallam": {
+  "nerve": 99,
+  "open": [
+   "hallam: You're the thief man. I am Augusta Hallam. I'm eighty-one, and I'm being robbed of bread."
+  ],
+  "again": [
+   "hallam: You're still here. Do you eat much?"
+  ],
+  "topics": [
+   {
+    "id": "thief",
+    "ask": "What's been taken?",
+    "lines": [
+     {
+      "t": "hallam: Bread. Candles. One good blanket. \"The Mill on the Floss\".",
+      "tell": "eyes_away"
+     },
+     "silas: You don't seem very cross.",
+     {
+      "t": "hallam: I'm seething.",
+      "lie": 0.4
+     }
+    ]
+   },
+   {
+    "id": "who_wrote",
+    "ask": "Whose idea was it to write to us?",
+    "lines": [
+     {
+      "t": "hallam: My son's. He dictated. He's very concerned about the bread.",
+      "jot": "o_edwin_wants",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "clara",
+    "ask": "You had a daughter-in-law.",
+    "lines": [
+     {
+      "t": "hallam: Clara. She left him, two years in March. She didn't say where.",
+      "tell": "hand_still",
+      "lie": 0.5
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "hallam: I was very fond of her. I am. One is.",
+        "tell": "swallow",
+        "do": [
+         "set hallam_slip"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "know",
+    "ask": "Mrs Hallam. How many bedrooms have you?",
+    "when": "believe:room",
+    "lines": [
+     {
+      "t": "hallam: ... Four.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "hallam: Mr Crane, I'm old, and I may have miscounted. I'd take it as a very great kindness if you miscounted as well.",
+      "do": [
+       "set hallam_asked"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "hallam: My husband was charming. I had him stuffed. That's a joke."
+   ],
+   "provoke": [
+    "hallam: Young man, I buried an entire bridge club."
+   ],
+   "flatter": [
+    "hallam: Speak up. I like that one."
+   ],
+   "silence": [
+    {
+     "t": "hallam: (She lets me have it. She's got eighty years' practice.)",
+     "narr": true
+    }
+   ],
+   "lie": [
+    "hallam: How nice."
+   ]
+  },
+  "show": {
+   "o_accounts": {
+    "lines": [
+     {
+      "t": "hallam: I've a very good hand for my age.",
+      "tell": "eyes_away",
+      "lie": 0.7
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "hallam: I haven't my glasses."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "edwin": {
+  "nerve": 8,
+  "open": [
+   "edwin: Edwin Hallam. I'll be frank, it isn't about the bread. Someone's being kept in this house. Fed. I want to know who."
+  ],
+  "again": [
+   "edwin: Found anything? Heard anything? At night there's a step."
+  ],
+  "topics": [
+   {
+    "id": "why",
+    "ask": "Why do you think someone's here?",
+    "lines": [
+     "edwin: Mother's gone through eleven pounds of candles. She goes to bed at eight."
+    ]
+   },
+   {
+    "id": "clara",
+    "ask": "Is it your wife you're looking for?",
+    "lines": [
+     {
+      "t": "edwin: My wife's not well. She gets ideas. She'd be so much better at home.",
+      "tell": "lean_forward",
+      "lie": 0.5
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "edwin: I only want to talk to her. I'd never... I only ever want to *talk* to her.",
+        "tell": "hand_still"
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "What does she say, when you talk to her?",
+      "lines": [
+       {
+        "t": "edwin: She doesn't. That's what's so *damned*... Forgive me. It's been a strain.",
+        "tell": "lean_forward",
+        "do": [
+         "set edwin_temper"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "door",
+    "ask": "How did you break the door?",
+    "when": "note:o_edwin",
+    "lines": [
+     {
+      "t": "edwin: It stuck.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "lie_away",
+    "ask": "I've found where she went. Harrow. The morning boat.",
+    "when": [
+     "believe:clara",
+     "believe:hiding"
+    ],
+    "do": [
+     "method bluff 1",
+     "say edwin told_harrow",
+     "set edwin_sent"
+    ],
+    "lines": [
+     {
+      "t": "edwin: Harrow. Harrow! Who told you? No, never mind who.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "edwin: There's a boat at six. Send me your bill.",
+      "tell": "eyes_away"
+     },
+     "silas: Oh, I will."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "edwin: We understand each other, I think.",
+    "silas: I'd hate that."
+   ],
+   "provoke": [
+    "edwin: You're being paid, I take it."
+   ],
+   "flatter": [
+    "edwin: Well. One tries to do the decent thing."
+   ],
+   "silence": [
+    "edwin: You've a very unpleasant way of listening."
+   ],
+   "lie": [
+    "edwin: Is that so?"
+   ]
+  },
+  "show": {
+   "o_bruise": {
+    "lines": [
+     {
+      "t": "edwin: She bruises. She's always... she's that sort of skin.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "edwin: That's a household matter."
+    ]
+   }
+  },
+  "lawyer": "I'm a solicitor, Mr Crane. I'll be representing me."
+ },
+ "dora": {
+  "nerve": 9,
+  "open": [
+   "dora: Dora Finch. I do for Mrs Hallam. If it's the blanket, moths."
+  ],
+  "again": [
+   "dora: Mind that step, it's just been done."
+  ],
+  "topics": [
+   {
+    "id": "trays",
+    "ask": "You lay two trays.",
+    "lines": [
+     {
+      "t": "dora: I eat, don't I?",
+      "tell": "eyes_away",
+      "jot": "o_tray",
+      "lie": 0.5
+     },
+     "silas: Off the good china?",
+     "dora: ... I'm worth it."
+    ]
+   },
+   {
+    "id": "landing",
+    "ask": "Who papered the landing?",
+    "when": "note:o_paper",
+    "lines": [
+     {
+      "t": "dora: A man.",
+      "tell": "swallow"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "dora: I'm not saying it was a good man. I'm saying it was *up* by morning.",
+        "tell": "breath_hold",
+        "do": [
+         "set dora_papered"
+        ]
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "It's lovely work. The join's the only thing that gives it away.",
+      "lines": [
+       {
+        "t": "dora: I'd only the four rolls.",
+        "tell": "eyes_away",
+        "do": [
+         "set dora_papered"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "edwin",
+    "ask": "What's Mr Edwin like?",
+    "lines": [
+     {
+      "t": "dora: He's never raised his voice to me. He lowers it.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "dora: He broke a door last month. It'd got the lock on his side. You think about that.",
+      "jot": "o_edwin"
+     }
+    ]
+   },
+   {
+    "id": "safe",
+    "ask": "If there were somebody up there, I wouldn't want him to find them either.",
+    "when": "believe:hiding",
+    "lines": [
+     {
+      "t": "dora: If there were.",
+      "tell": "swallow",
+      "do": [
+       "set dora_trusts"
+      ]
+     },
+     "dora: It's the third shelf. You pull \"Sermons\". Nobody's ever pulled \"Sermons\"."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "dora: I've got a mop, sir."
+   ],
+   "provoke": [
+    "dora: I've been sacked by better."
+   ],
+   "flatter": [
+    "dora: It's only beeswax."
+   ],
+   "silence": [
+    "dora: You'll want to get on."
+   ],
+   "lie": [
+    "dora: I'm sure I couldn't say."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "dora: I'll put that back where it goes, shall I?"
+    ]
+   }
+  }
+ },
+ "clara": {
+  "nerve": 99,
+  "open": [
+   "clara: You pulled \"Sermons\". ... Did he send you?",
+   "silas: He thinks so."
+  ],
+  "again": [
+   "clara: You can sit. It's a good chair. It's the only one I've got, so I'm fond of it."
+  ],
+  "topics": [
+   {
+    "id": "all",
+    "ask": "Are you all right in here?",
+    "lines": [
+     {
+      "t": "clara: I've a window, and a fire, and a mother-in-law. I do the books. I've got the roof mended. I've never been so well.",
+      "tell": "smile_late"
+     },
+     "clara: I'm not shut in, Mr Crane. Everybody else is shut out."
+    ]
+   },
+   {
+    "id": "leave",
+    "ask": "You could leave.",
+    "lines": [
+     {
+      "t": "clara: He's a solicitor. He's got a map with pins in. He's looked in every town but this house.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "keep",
+    "ask": "What do you want me to do?",
+    "lines": [
+     {
+      "t": "clara: I'd like you to have found nothing. If that's a thing you can bear.",
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "clara: That's kind. I'd forgotten it could be just that."
+   ],
+   "provoke": [
+    "clara: No. I don't do that any more."
+   ],
+   "flatter": [
+    "clara: I've got very good at sums."
+   ],
+   "silence": [
+    "clara: It's a nice quiet, this. I picked it."
+   ],
+   "lie": [
+    "clara: You needn't. I've heard the good ones."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "clara: You can keep it. It's one less thing to dust."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: A loaf of bread. I was on a stabbing."
+  ],
+  "again": [
+   "inez: He keeps offering me sherry. He keeps watching which way I look."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     "inez: I think the old lady's lying, and the housekeeper's lying, and he's the only one who's told me what he wants. I don't like that he's the only one."
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "Where do I give them the answer?",
+    "lines": [
+     {
+      "t": "inez: Dinner gong, on the landing. Hit that and they'll all come. And Silas. Think who's listening.",
+      "do": [
+       "set inez_warned"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Save it for the sherry."
+   ],
+   "provoke": [
+    "inez: Count something."
+   ],
+   "flatter": [
+    "inez: Mm."
+   ],
+   "silence": [
+    "inez: Did you hear that? Upstairs. ... No. Nor did I."
+   ],
+   "lie": [
+    "inez: All right."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: What's that when it's at home?"
+    ]
+   }
+  }
+ }
+}

@@ -563,6 +563,22 @@ def phone_box(m):
     for x in(-.43,.43):
         for y in(-.43,.43): m.box('enamel_red',x,y,.18,.09,.09,2.05,.01)
     for i in range(4): m.box('enamel_red',-.44,0,.5+i*.45,.03,.8,.03,0).box('enamel_red',.44,0,.5+i*.45,.03,.8,.03,0)
+@model
+def hallam_front(m):
+    m.box('brick',0,.5,0,20,1.4,7,0).box('stone_wet',0,-.25,3.2,20.1,.12,.18,.02).box('stone_wet',0,-.3,6.8,20.3,.4,.3,.03).box('soot',0,.4,7.1,20.4,1.8,.5,.02)
+    def win(x,z,lit,gap):
+        m.box('window_lit' if lit else 'window_dark',x,-.21,z,1.1,.02,1.8,0).box('stone_wet',x,-.26,z-.16,1.5,.2,.14,.01).box('stone_wet',x,-.25,z+1.8,1.5,.16,.2,.01)
+        for i in(-.55,0,.55): m.box('ivory',x+i,-.24,z,.06,.05,1.8,0)
+        for i in(0,.88,1.76): m.box('ivory',x,-.24,z+i,1.1,.05,.05,0)
+        for s_ in(-1,1): m.box('velvet_green',x+s_*(.55-(.55-gap)/2),-.222,z,.55-gap,.012,1.8,0)
+    for i,x in enumerate((-7.4,-3.7,0,3.7,7.4)): win(x,3.9,i==4,.12 if i==4 else .3)
+    for x in(-3.7,0,3.7,7.4): win(x,.9,x<1,.34)
+    for k in range(60):
+        r=random.Random(k); m.box('leaf',9.3-r.random()**2*2.4,-.24,r.random()*6.2,.34,.1,.34,.05,ry=r.random()*90)
+@model
+def gong_x(m):
+    for x in(-.42,.42): m.box('wood_dark',x,0,0,.06,.3,.06,.01).box('wood_dark',x,0,.05,.06,.06,1.15,.01)
+    m.box('wood_dark',0,0,1.18,1.0,.07,.07,.01).cyl('brass',0,0,.68,.3,.03,ax='y').cyl('brass',0,-.02,.68,.08,.05,ax='y').box('rope',-.18,0,.95,.012,.012,.24,0).box('rope',.18,0,.95,.012,.012,.24,0)
 # --- morgue / court
 @model
 def slab_table(m):

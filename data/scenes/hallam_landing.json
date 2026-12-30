@@ -1,0 +1,532 @@
+{
+ "env": {
+  "sky": "#54666f",
+  "ambient": "#565e60",
+  "ambient_energy": 0.5,
+  "fog": 0.018,
+  "fog_color": "#c0b8a8",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    11.0,
+    4.6
+   ],
+   "h": 3.0,
+   "wall": "wallpaper",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "w",
+     "x": 1.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "way_down",
+     "x_": {
+      "name": "The stairs, and the garden",
+      "use": {
+       "label": "Go down and out to the lawn",
+       "do": [
+        "goto hallam_garden",
+        "time 2",
+        "set o_seen"
+       ]
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": -4.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "bed_a",
+     "x_": {
+      "name": "A bedroom",
+      "fixed": true,
+      "look": "Mrs Hallam's. Lavender, and a poker by the bed."
+     }
+    },
+    {
+     "side": "n",
+     "x": -2.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "bed_b",
+     "x_": {
+      "name": "A bedroom",
+      "fixed": true,
+      "look": "Edwin's. The lock's on the outside of the door opposite, not this one.",
+      "details": [
+       {
+        "at": [
+         0.0,
+         1.0,
+         0.0
+        ],
+        "r": 1.2,
+        "note": "o_edwin"
+       }
+      ]
+     }
+    },
+    {
+     "side": "n",
+     "x": -0.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "bed_c",
+     "x_": {
+      "name": "A spare room",
+      "fixed": true,
+      "look": "Dust sheets."
+     }
+    },
+    {
+     "side": "n",
+     "x": 1.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "bed_d",
+     "x_": {
+      "name": "Another spare room",
+      "fixed": true,
+      "look": "More dust sheets. That's four.",
+      "details": [
+       {
+        "at": [
+         0.0,
+         1.0,
+         0.0
+        ],
+        "r": 1.2,
+        "note": "o_four"
+       }
+      ]
+     }
+    },
+    {
+     "side": "s",
+     "x": -1.0,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -1.0,
+    1.9103999999999999,
+    4.8
+   ],
+   "to": [
+    -0.6,
+    0.2,
+    -0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.0,
+    2.2,
+    -0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    1.6,
+    2.2,
+    0.2
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    4.4,
+    1.6,
+    1.8
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "rug_big",
+   "at": [
+    -0.6,
+    0.0,
+    0.2
+   ],
+   "s": 1.1
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    3.6,
+    0.0,
+    -2.1
+   ],
+   "id": "case",
+   "x": {
+    "name": "A bookcase",
+    "fixed": true,
+    "look": "Sermons, mostly. It's the only clean furniture on the landing.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.6,
+       0.0
+      ],
+      "r": 0.6,
+      "note": "o_warm"
+     },
+     {
+      "at": [
+       -0.5,
+       0.1,
+       0.2
+      ],
+      "r": 0.5,
+      "note": "o_scrape"
+     }
+    ],
+    "use": {
+     "label": "Pull \"Sermons\"",
+     "say": "silas: It weighs nothing. The whole wall sighs, and lets me in.",
+     "do": [
+      "goto hallam_room",
+      "set found_clara"
+     ],
+     "show_when": {
+      "any": [
+       "dora_trusts",
+       "hallam_asked",
+       {
+        "count": 2,
+        "of": [
+         "note:o_warm",
+         "note:o_scrape",
+         "note:o_paper",
+         "note:o_four"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    4.75,
+    1.6,
+    -2.27
+   ],
+   "id": "join",
+   "x": {
+    "name": "A stretch of wallpaper",
+    "fixed": true,
+    "look": "A picture hung where nobody would hang a picture.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.6,
+      "note": "o_paper"
+     }
+    ]
+   }
+  },
+  {
+   "m": "side_table",
+   "at": [
+    0.6,
+    0.0,
+    2.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "photo_frame",
+   "at": [
+    0.6,
+    0.68,
+    2.0
+   ],
+   "rot": 170.0,
+   "id": "wedding",
+   "x": {
+    "name": "A wedding photograph",
+    "look": "Edwin's looking at the camera. Clara's looking at the door.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.1,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "o_bruise"
+     }
+    ]
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    -4.0,
+    0.0,
+    2.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "ledger",
+   "at": [
+    -4.1,
+    0.757,
+    1.95
+   ],
+   "rot": 170.0,
+   "id": "accounts",
+   "x": {
+    "name": "The household accounts",
+    "look": "Balanced to the farthing.",
+    "open": {
+     "label": "Read a page",
+     "note": "o_accounts"
+    }
+   }
+  },
+  {
+   "m": "envelope",
+   "at": [
+    -3.7,
+    0.757,
+    1.9
+   ],
+   "rot": 200.0,
+   "id": "letter",
+   "x": {
+    "name": "A letter",
+    "look": "To Edwin, from Clara. It's been read until it's soft.",
+    "open": {
+     "label": "Read it",
+     "note": "o_letter"
+    }
+   }
+  },
+  {
+   "m": "book_stack",
+   "at": [
+    -4.4,
+    0.757,
+    2.0
+   ],
+   "rot": 20.0,
+   "id": "library",
+   "x": {
+    "name": "Library books",
+    "look": "Due back Friday. They'll be back Thursday.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.1,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "o_books"
+     }
+    ]
+   }
+  },
+  {
+   "m": "trunk_box",
+   "at": [
+    5.0,
+    0.0,
+    1.0
+   ],
+   "rot": -90.0,
+   "id": "cupboard",
+   "x": {
+    "name": "A housekeeping box",
+    "fixed": true,
+    "look": "Beeswax, string, dusters.",
+    "open": {
+     "label": "Look underneath",
+     "note": "o_plaster"
+    }
+   }
+  },
+  {
+   "m": "gong_x",
+   "at": [
+    2.4,
+    0.0,
+    1.9
+   ],
+   "rot": 180.0,
+   "id": "gong",
+   "x": {
+    "name": "The dinner gong",
+    "fixed": true,
+    "look": "It's been in the family longer than the family.",
+    "use": {
+     "label": "Sound it, and give them an answer",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "armchair",
+   "at": [
+    0.0,
+    0.0,
+    1.55
+   ],
+   "rot": 160.0
+  }
+ ],
+ "people": [
+  {
+   "who": "hallam",
+   "pose": "sit",
+   "at": [
+    0.0,
+    0,
+    1.4
+   ],
+   "look_at_player": true,
+   "yaw": 160.0,
+   "details": {
+    "head": {
+     "say": "She's listening. Not to me."
+    },
+    "hand_l": {
+     "say": "They shake. She couldn't have ruled a straight line since the last king."
+    }
+   }
+  },
+  {
+   "who": "edwin",
+   "pose": "cross",
+   "at": [
+    -1.6,
+    0,
+    0.0
+   ],
+   "look_at_player": true,
+   "yaw": -90.0,
+   "details": {
+    "head": {
+     "say": "He smiles before you've finished speaking."
+    },
+    "hand_r": {
+     "say": "Skinned knuckles, going yellow. About a month."
+    },
+    "chest": {
+     "say": "A pocketbook, too thick for a man with nothing on his mind."
+    }
+   },
+   "pocket": {
+    "say": "A card. \"Discreet enquiries. Re: whereabouts of wife.\"",
+    "do": [
+     "act pickpocket",
+     "method breakin 1",
+     "set edwin_picked"
+    ],
+    "caught": "edwin: I beg your pardon? I could have you struck off, if you were on anything.",
+    "note": "o_search"
+   }
+  },
+  {
+   "who": "dora",
+   "pose": "clasp",
+   "at": [
+    2.9,
+    0,
+    0.7
+   ],
+   "look_at_player": true,
+   "yaw": -20.0,
+   "details": {
+    "head": {
+     "say": "She's standing in front of the bookcase like a woman who just happens to be standing in front of a bookcase."
+    },
+    "hand_l": {
+     "say": "Paste, in the cracks. It doesn't ever quite come out."
+    }
+   }
+  }
+ ],
+ "on_enter": [],
+ "name": "Hallam House, upstairs",
+ "ambience": [
+  "rain_window",
+  "clock"
+ ],
+ "music": "parlor",
+ "spawn": {
+  "at": [
+   -4.6,
+   0,
+   1.0
+  ],
+  "yaw": -75.0
+ },
+ "spawns": {
+  "hallam_room": {
+   "at": [
+    3.6,
+    0,
+    0.6
+   ],
+   "yaw": 60.0
+  }
+ }
+}

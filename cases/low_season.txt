@@ -179,13 +179,13 @@ ambience sea
 music tide
 spawn 4.6,1.6,80
 enter silas: It's quite frightening. It's mostly the smell of chips.
-env sky=#1c262c ambient=#343c3a ambient_energy=0.34 fog=0.045 fog_color=#8aa89a exposure=1.05
+env sky=#1c262c ambient=#4a5652 ambient_energy=0.6 fog=0.045 fog_color=#8aa89a exposure=1.05
 room 0,0 12x5 h=3.6 wall=wood_wall floor=floor_wood ceil=soot
 open e 1.4 fill=door id=to_workshop
  name PRIVATE. STAFF AND GHOSTS ONLY
  use Go through to the workshop | do: goto pier_workshop; time 1
-lamp 4.6,2.8,0.2 e=2.2 r=5
-lamp -1.0,2.9,0.6 e=2.4 r=6 c=#9affc0
+lamp 4.6,2.8,0.2 e=4 r=6
+lamp -1.0,2.9,0.6 e=4.5 r=7 c=#c8ffd8
 lamp -4.4,2.6,-0.6 e=2.2 r=5 c=#ff8a5a
 spot -1.6,3.3,1.0 -1.6,1.4,-1.5 e=7 r=5 angle=26 c=#d8ffe0
 block iron -0.6,0.03,0.9 10.5,0.06,0.07

@@ -1,0 +1,285 @@
+{
+ "notes": {
+  "o_five": "Five windows upstairs, from the lawn.",
+  "o_four": "Four doors upstairs, on the landing. I walked it twice.",
+  "o_curtain": "The fifth window's curtains are open a hand's width. They weren't, ten minutes ago.",
+  "o_paper": "On the landing, one stretch of wallpaper where the pattern doesn't meet. It's a neat job. It's been done with love.",
+  "o_warm": "The bookcase on the landing's warm at the back. Books don't have a temperature.",
+  "o_scrape": "A curve worn in the floorboards by the bookcase, a quarter of a circle.",
+  "o_tray": "Two trays laid in the kitchen passage. Mrs Hallam eats downstairs.",
+  "o_books": "Library books, returned on time, every one. Whoever takes them brings them back.",
+  "o_accounts": "The household accounts. Beautiful, and in a young hand. Mrs Hallam's hand shakes too much to sign her name.",
+  "o_letter": "Clara's letter to her husband, two years old: \"I have gone and I shall not say where.\" The address on the back is this house.",
+  "o_edwin": "Edwin Hallam broke a door last month. He says it stuck. The lock's on the outside.",
+  "o_plaster": "Dora's plastering: a trowel in the housekeeping cupboard, two years dry.",
+  "o_bruise": "A photograph of the wedding. The bride's got her gloves on indoors, and she's holding one wrist.",
+  "o_search": "Edwin has a private detective's card in his pocketbook. \"Re: whereabouts of wife.\"",
+  "o_edwin_wants": "It was Edwin who had his mother write to us."
+ },
+ "conclusions": [
+  {
+   "id": "room",
+   "question": "windows",
+   "statement": "There's a fifth room upstairs. Somebody has papered over the way in.",
+   "from": [
+    "o_five",
+    "o_four",
+    "o_paper",
+    "o_warm",
+    "o_scrape",
+    "o_curtain"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "box_room",
+   "question": "windows",
+   "statement": "A box room, boarded up for the draughts. Every house has one.",
+   "from": [
+    "o_five",
+    "o_four",
+    "o_plaster"
+   ]
+  },
+  {
+   "id": "clara",
+   "question": "who_takes",
+   "statement": "Clara Hallam never left. She's behind the bookcase, and she's running the house.",
+   "from": [
+    "o_tray",
+    "o_accounts",
+    "o_letter",
+    "o_books",
+    "o_curtain"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "dora",
+   "question": "who_takes",
+   "statement": "The housekeeper's been helping herself.",
+   "from": [
+    "o_tray",
+    "o_books",
+    "o_plaster"
+   ]
+  },
+  {
+   "id": "hiding",
+   "question": "why",
+   "statement": "She's not a prisoner. She's hiding from her husband, and he's hired us to find her.",
+   "from": [
+    "o_bruise",
+    "o_edwin",
+    "o_search",
+    "o_edwin_wants",
+    "o_letter"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "held",
+   "question": "why",
+   "statement": "They've walled her in.",
+   "from": [
+    "o_edwin",
+    "o_paper",
+    "o_plaster"
+   ]
+  }
+ ],
+ "hints": {
+  "windows": [
+   "inez: Go outside and count. Then come in and count.",
+   "inez: That bookcase is standing very comfortably."
+  ],
+  "who_takes": [
+   "inez: What sort of thief takes library books back?"
+  ],
+  "why": [
+   "inez: Who asked for us, Silas? Not who signed it. Who asked?"
+  ],
+  "none": [
+   "inez: It's a big house for a loaf of bread."
+  ]
+ },
+ "report": {
+  "room": "inez: So we're one short. Or they are.",
+  "box_room": "inez: With curtains?",
+  "clara": "inez: Then I'd go careful how loud you say that.",
+  "dora": "inez: Sixty years old and she's never pinched a teaspoon. But all right.",
+  "hiding": "inez: ... I'll go and stand by him, shall I? I'll stand quite close.",
+  "held": "inez: Then why's she got the good blanket?"
+ },
+ "outcomes": {
+  "kept": {
+   "title": "MICE",
+   "press": "Police were called to Hallam House on Wednesday in the matter of a missing loaf. They found mice. Mr Edwin Hallam has since removed to Harrow, where he is making enquiries. The household accounts remain in excellent order.",
+   "line": "At Hallam House he counted five windows, and said four.",
+   "after": [
+    "add k_standing 0",
+    "set k_clara_safe"
+   ]
+  },
+  "found": {
+   "title": "MISSING WIFE RESTORED",
+   "press": "Mrs Clara Hallam, who had been absent from her home for two years, has been found in it. Mr Edwin Hallam expressed his gratitude to the police, and asked to be left alone with his wife.",
+   "line": "At Hallam House he solved it, out loud, in front of the wrong man.",
+   "after": [
+    "set k_clara_found",
+    "set k_wrong_jailed"
+   ]
+  },
+  "dismissed": {
+   "title": "HOUSEKEEPER DISMISSED OVER BREAD",
+   "press": "Miss Dora Finch, 61, has left the service of Mrs Augusta Hallam after thirty-four years. Mr Edwin Hallam has taken over the running of the house. He has asked for a plan of it.",
+   "line": "At Hallam House he blamed the woman with the mop.",
+   "after": [
+    "set k_dora_sacked"
+   ]
+  },
+  "open": {
+   "title": "A SMALL MATTER OF BREAD",
+   "press": "No arrests have been made at Hallam House. Mr Edwin Hallam has engaged a second firm.",
+   "line": "At Hallam House he said he didn't know, and it was half a kindness.",
+   "after": [
+    "set k_clara_hunted"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "One More Outside",
+ "subtitle": "Hallam House, Upper Vesper",
+ "clock": "16:20",
+ "card": "Old Mrs Hallam wants a thief caught. Bread, candles, one good blanket, three library books. She'd like it done before supper.",
+ "start_scene": "hallam_garden",
+ "hearing": {
+  "scene": "hallam_landing",
+  "accusable": [
+   [
+    "kept",
+    "\"Mice, Mr Hallam. And you miscounted your bread.\""
+   ],
+   [
+    "clara",
+    "\"Your wife. She's behind the bookcase.\""
+   ],
+   [
+    "dora",
+    "\"Dora Finch.\""
+   ],
+   [
+    "nobody",
+    "\"I couldn't tell you.\""
+   ]
+  ],
+  "charge": {
+   "kept": {
+    "elements": [
+     "story"
+    ],
+    "held": "kept",
+    "dismissed": "open"
+   },
+   "clara": {
+    "elements": [
+     "story"
+    ],
+    "held": "found",
+    "dismissed": "found"
+   },
+   "dora": {
+    "elements": [
+     "story"
+    ],
+    "held": "dismissed",
+    "dismissed": "dismissed"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "o_x_harrow",
+    "name": "A sighting of Mrs Clara Hallam, on the Harrow boat",
+    "against": [
+     "kept",
+     "clara",
+     "dora"
+    ],
+    "proves": [
+     "story"
+    ],
+    "when": "edwin_sent"
+   },
+   {
+    "id": "o_x_mice",
+    "name": "A loaf, with some very convincing toothmarks",
+    "against": [
+     "kept",
+     "clara",
+     "dora"
+    ],
+    "proves": [
+     "story"
+    ],
+    "when": "believe:hiding"
+   },
+   {
+    "id": "o_x_books",
+    "name": "Three library books, back on time",
+    "against": [
+     "clara",
+     "dora"
+    ],
+    "proves": [
+     "story"
+    ],
+    "when": "note:o_books"
+   },
+   {
+    "id": "o_x_card",
+    "name": "His own detective's card, and what it's for",
+    "against": [
+     "kept",
+     "clara"
+    ],
+    "proves": [
+     "story"
+    ],
+    "when": "note:o_search",
+    "tainted_when": "edwin_picked",
+    "challenge": {
+     "q": "How did you come by a paper from my private pocketbook?",
+     "truth": "\"I took it. Would you like to tell the detective sergeant's superior why you're looking so hard?\" Rook moves one step nearer to him. He'd rather not.",
+     "lie": "\"It was on the stairs.\" Dora says she saw it there. Mrs Hallam says so too. It's a very united house.",
+     "caught": "\"You took it out of my coat,\" says Edwin. \"I felt you.\"",
+     "caught_when": "caught_pickpocket"
+    }
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "kept",
+  "words": {
+   "ask": "The gong goes on for a long time. They come and stand in the shiver of it. Edwin's nearest. \"Well?\" he says. \"Who is it?\"",
+   "wait": "Not yet.",
+   "put": "What do you let them hear?",
+   "done": "That's all there is.",
+   "cross": "Edwin puts his finger on %s.\\n\\n\"%s\"",
+   "lie": "Lie"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_dora 9",
+  "add nerve_edwin 8"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "Clara Hallam",
+ "voice": "alto_low",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.66,
+  "skin": "#e2c4b0",
+  "age": 0.2,
+  "width": 0.92,
+  "cheek": 1.05,
+  "lips": 1.0,
+  "hair": "bob",
+  "hair_c": "#4a2e1e",
+  "brow_thick": 0.3,
+  "iris": "#4a6050",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "dress",
+   "color": "#5a6a50",
+   "length": 0.3,
+   "legs": "#3a322c",
+   "shoes": "#2a2420"
+  }
+ },
+ "noticed": [
+  "I'm not used to it. Being looked at.",
+  "Is it ink?",
+  "Go on. I don't mind you."
+ ]
+}

@@ -88,6 +88,11 @@
    "id": "low_season",
    "label": "Merriment Pier. A ghost with a filling",
    "blurb": "Closed for the winter. A boy got in. He's eleven, and he's very specific."
+  },
+  {
+   "id": "one_more",
+   "label": "Hallam House. Missing: one loaf",
+   "blurb": "Rook has written WHY US across the top. It's a fair question."
   }
  ],
  "radio": [

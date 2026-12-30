@@ -1,0 +1,36 @@
+{
+ "name": "Augusta Hallam",
+ "voice": "alto_grand",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.58,
+  "skin": "#dcc0ae",
+  "age": 1.0,
+  "width": 0.9,
+  "nose": 1.2,
+  "cheek": 1.1,
+  "lips": 0.8,
+  "hair": "topbun",
+  "hair_c": "#d8d4ca",
+  "brow_thick": 0.18,
+  "iris": "#5a7a8a",
+  "curl": 0.7,
+  "knuckle": 0.8,
+  "outfit": {
+   "kind": "dress",
+   "color": "#22262c",
+   "length": 0.18,
+   "legs": "#1c1c20",
+   "shoes": "#141416",
+   "collar_c": "#c8c0b0"
+  }
+ },
+ "noticed": [
+  "Is it my cap?",
+  "I'm not dead. People check.",
+  "Do sit. You loom."
+ ]
+}

@@ -339,6 +339,14 @@ func reach() -> void:
 			if not p.usable():
 				continue
 			n += 1
+			if p.data.has("far"):
+				for d: Dictionary in p.info.get("details", []):
+					g.player.cam.look_at_from_position(Vector3(1.0, 1.6, 3.0), p.model.global_transform * (Builder.v3(d["at"])))
+					g.player.ray.force_update_transform()
+					var a: Dictionary = g.aimed()
+					if a.get("prop") != p or p.detail_at(p.model.global_transform.affine_inverse() * a["point"], State.data).is_empty() and not d.has("when"):
+						bad.append(id)
+				continue
 			if not await _can_aim(p):
 				bad.append(id)
 		ok(bad.is_empty(), "%s: %d things, unreachable: %s" % [sc, n, bad])

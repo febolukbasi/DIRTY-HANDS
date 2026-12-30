@@ -307,7 +307,7 @@ func _people(dt: float) -> void:
 func aimed() -> Dictionary:
 	player.ray.force_raycast_update()
 	if not player.ray.is_colliding():
-		return {}
+		return _distant()
 	var c: Object = player.ray.get_collider()
 	if c.has_meta("prop"):
 		var p: Prop = c.get_meta("prop")
@@ -332,6 +332,21 @@ func aimed() -> Dictionary:
 					break
 			c = player.ray.get_collider()
 		return {"person": c.get_meta("person"), "region": c.get_meta("region"), "point": player.ray.get_collision_point()}
+	return {}
+
+
+## House fronts and the like can be studied from across the lawn ("far": metres).
+func _distant() -> Dictionary:
+	if not builder.props.values().any(func(p: Prop) -> bool: return p.data.has("far")):
+		return {}
+	var o: Vector3 = player.ray.global_position
+	var dir: Vector3 = (player.ray.to_global(player.ray.target_position) - o).normalized()
+	var h: Dictionary = get_world_3d().direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(o, o + dir * 30.0, 3))
+	if h.is_empty() or not (h["collider"] as Object).has_meta("prop"):
+		return {}
+	var p: Prop = (h["collider"] as Object).get_meta("prop")
+	if p.usable() and p.data.has("far") and o.distance_to(h["position"]) <= float(p.data["far"]):
+		return {"prop": p, "point": h["position"]}
 	return {}
 
 

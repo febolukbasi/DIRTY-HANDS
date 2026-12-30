@@ -1,0 +1,374 @@
+# SPOILERS. Five windows outside, four rooms inside. The daughter-in-law everyone was told had left is living in the fifth, by her own choice, and runs the house from it.
+@case
+title: One More Outside
+subtitle: Hallam House, Upper Vesper
+clock: 16:20
+start: hallam_garden
+card: Old Mrs Hallam wants a thief caught. Bread, candles, one good blanket, three library books. She'd like it done before supper.
+@notes
+o_five: Five windows upstairs, from the lawn.
+o_four: Four doors upstairs, on the landing. I walked it twice.
+o_curtain: The fifth window's curtains are open a hand's width. They weren't, ten minutes ago.
+o_paper: On the landing, one stretch of wallpaper where the pattern doesn't meet. It's a neat job. It's been done with love.
+o_warm: The bookcase on the landing's warm at the back. Books don't have a temperature.
+o_scrape: A curve worn in the floorboards by the bookcase, a quarter of a circle.
+o_tray: Two trays laid in the kitchen passage. Mrs Hallam eats downstairs.
+o_books: Library books, returned on time, every one. Whoever takes them brings them back.
+o_accounts: The household accounts. Beautiful, and in a young hand. Mrs Hallam's hand shakes too much to sign her name.
+o_letter: Clara's letter to her husband, two years old: "I have gone and I shall not say where." The address on the back is this house.
+o_edwin: Edwin Hallam broke a door last month. He says it stuck. The lock's on the outside.
+o_plaster: Dora's plastering: a trowel in the housekeeping cupboard, two years dry.
+o_bruise: A photograph of the wedding. The bride's got her gloves on indoors, and she's holding one wrist.
+o_search: Edwin has a private detective's card in his pocketbook. "Re: whereabouts of wife."
+o_edwin_wants: It was Edwin who had his mother write to us.
+@concl
+room | windows | *! | o_five o_four o_paper o_warm o_scrape o_curtain | There's a fifth room upstairs. Somebody has papered over the way in.
+box_room | windows | | o_five o_four o_plaster | A box room, boarded up for the draughts. Every house has one.
+clara | who_takes | *! | o_tray o_accounts o_letter o_books o_curtain | Clara Hallam never left. She's behind the bookcase, and she's running the house.
+dora | who_takes | | o_tray o_books o_plaster | The housekeeper's been helping herself.
+hiding | why | *! | o_bruise o_edwin o_search o_edwin_wants o_letter | She's not a prisoner. She's hiding from her husband, and he's hired us to find her.
+held | why | | o_edwin o_paper o_plaster | They've walled her in.
+@hints
+windows: Go outside and count. Then come in and count.;;That bookcase is standing very comfortably.
+who_takes: What sort of thief takes library books back?
+why: Who asked for us, Silas? Not who signed it. Who asked?
+none: It's a big house for a loaf of bread.
+@report
+room: So we're one short. Or they are.
+box_room: With curtains?
+clara: Then I'd go careful how loud you say that.
+dora: Sixty years old and she's never pinched a teaspoon. But all right.
+hiding: ... I'll go and stand by him, shall I? I'll stand quite close.
+held: Then why's she got the good blanket?
+@talk hallam nerve=99 nolawyer
+> open
+hallam: You're the thief man. I am Augusta Hallam. I'm eighty-one, and I'm being robbed of bread.
+> again
+hallam: You're still here. Do you eat much?
+> ask thief | What's been taken?
+hallam: Bread. Candles. One good blanket. "The Mill on the Floss". {tell eyes_away}
+silas: You don't seem very cross.
+hallam: I'm seething. {lie .4}
+> ask who_wrote | Whose idea was it to write to us?
+hallam: My son's. He dictated. He's very concerned about the bread. {jot o_edwin_wants} {tell breath_hold}
+> ask clara | You had a daughter-in-law.
+hallam: Clara. She left him, two years in March. She didn't say where. {tell hand_still} {lie .5}
+>> silence
+hallam: I was very fond of her. I am. One is. {tell swallow} {do set hallam_slip}
+> ask know | Mrs Hallam. How many bedrooms have you? | when: believe:room
+hallam: ... Four. {tell breath_hold}
+hallam: Mr Crane, I'm old, and I may have miscounted. I'd take it as a very great kindness if you miscounted as well. {do set hallam_asked}
+> fallback charm
+hallam: My husband was charming. I had him stuffed. That's a joke.
+> fallback provoke
+hallam: Young man, I buried an entire bridge club.
+> fallback flatter
+hallam: Speak up. I like that one.
+> fallback silence
+hallam: (She lets me have it. She's got eighty years' practice.) {narr}
+> fallback lie
+hallam: How nice.
+> show o_accounts
+hallam: I've a very good hand for my age. {tell eyes_away} {lie .7}
+> show *
+hallam: I haven't my glasses.
+@talk edwin nerve=8 lawyer="I'm a solicitor, Mr Crane. I'll be representing me."
+> open
+edwin: Edwin Hallam. I'll be frank, it isn't about the bread. Someone's being kept in this house. Fed. I want to know who.
+> again
+edwin: Found anything? Heard anything? At night there's a step.
+> ask why | Why do you think someone's here?
+edwin: Mother's gone through eleven pounds of candles. She goes to bed at eight.
+> ask clara | Is it your wife you're looking for?
+edwin: My wife's not well. She gets ideas. She'd be so much better at home. {tell lean_forward} {lie .5}
+>> silence
+edwin: I only want to talk to her. I'd never... I only ever want to *talk* to her. {tell hand_still}
+>> provoke | ask: What does she say, when you talk to her?
+edwin: She doesn't. That's what's so *damned*... {tell lean_forward} Forgive me. It's been a strain. {do set edwin_temper}
+> ask door | How did you break the door? | when: note:o_edwin
+edwin: It stuck. {tell swallow} {lie .7}
+> ask lie_away | I've found where she went. Harrow. The morning boat. | when: believe:clara; believe:hiding | do: method bluff 1; say edwin told_harrow; set edwin_sent
+edwin: Harrow. Harrow! Who told you? No, never mind who. {tell lean_forward}
+edwin: There's a boat at six. Send me your bill. {tell eyes_away}
+silas: Oh, I will.
+> fallback charm
+edwin: We understand each other, I think.
+silas: I'd hate that.
+> fallback provoke
+edwin: You're being paid, I take it.
+> fallback flatter
+edwin: Well. One tries to do the decent thing.
+> fallback silence
+edwin: You've a very unpleasant way of listening.
+> fallback lie
+edwin: Is that so?
+> show o_bruise
+edwin: She bruises. She's always... she's that sort of skin. {tell breath_hold}
+> show *
+edwin: That's a household matter.
+@talk dora nerve=9
+> open
+dora: Dora Finch. I do for Mrs Hallam. If it's the blanket, moths.
+> again
+dora: Mind that step, it's just been done.
+> ask trays | You lay two trays.
+dora: I eat, don't I? {tell eyes_away} {jot o_tray} {lie .5}
+silas: Off the good china?
+dora: ... I'm worth it.
+> ask landing | Who papered the landing? | when: note:o_paper
+dora: A man. {tell swallow}
+>> silence
+dora: I'm not saying it was a good man. I'm saying it was *up* by morning. {tell breath_hold} {do set dora_papered}
+>> flatter | ask: It's lovely work. The join's the only thing that gives it away.
+dora: I'd only the four rolls. {tell eyes_away} {do set dora_papered}
+> ask edwin | What's Mr Edwin like?
+dora: He's never raised his voice to me. He lowers it. {tell hand_still}
+dora: He broke a door last month. It'd got the lock on his side. You think about that. {jot o_edwin}
+> ask safe | If there were somebody up there, I wouldn't want him to find them either. | when: believe:hiding
+dora: If there were. {tell swallow} {do set dora_trusts}
+dora: It's the third shelf. You pull "Sermons". Nobody's ever pulled "Sermons".
+> fallback charm
+dora: I've got a mop, sir.
+> fallback provoke
+dora: I've been sacked by better.
+> fallback flatter
+dora: It's only beeswax.
+> fallback silence
+dora: You'll want to get on.
+> fallback lie
+dora: I'm sure I couldn't say.
+> show *
+dora: I'll put that back where it goes, shall I?
+@talk clara nolawyer
+> open
+clara: You pulled "Sermons". ... Did he send you?
+silas: He thinks so.
+> again
+clara: You can sit. It's a good chair. It's the only one I've got, so I'm fond of it.
+> ask all | Are you all right in here?
+clara: I've a window, and a fire, and a mother-in-law. I do the books. I've got the roof mended. I've never been so well. {tell smile_late}
+clara: I'm not shut in, Mr Crane. Everybody else is shut out.
+> ask leave | You could leave.
+clara: He's a solicitor. He's got a map with pins in. He's looked in every town but this house. {tell swallow}
+> ask keep | What do you want me to do?
+clara: I'd like you to have found nothing. If that's a thing you can bear. {tell breath_hold}
+> fallback charm
+clara: That's kind. I'd forgotten it could be just that.
+> fallback provoke
+clara: No. I don't do that any more.
+> fallback flatter
+clara: I've got very good at sums.
+> fallback silence
+clara: It's a nice quiet, this. I picked it.
+> fallback lie
+clara: You needn't. I've heard the good ones.
+> show *
+clara: You can keep it. It's one less thing to dust.
+@talk inez
+> open
+inez: A loaf of bread. I was on a stabbing.
+> again
+inez: He keeps offering me sherry. He keeps watching which way I look.
+> ask view | What do you think?
+inez: I think the old lady's lying, and the housekeeper's lying, and he's the only one who's told me what he wants. I don't like that he's the only one.
+> ask end | Where do I give them the answer?
+inez: Dinner gong, on the landing. Hit that and they'll all come. And Silas. Think who's listening. {do set inez_warned}
+> fallback charm
+inez: Save it for the sherry.
+> fallback provoke
+inez: Count something.
+> fallback flatter
+inez: Mm.
+> fallback silence
+inez: Did you hear that? Upstairs. ... No. Nor did I.
+> fallback lie
+inez: All right.
+> show *
+inez: What's that when it's at home?
+@person hallam Augusta Hallam | alto_grand | sit
+{"sex":"f","h":1.58,"skin":"#dcc0ae","age":1.0,"width":0.9,"nose":1.2,"cheek":1.1,"lips":0.8,"hair":"topbun","hair_c":"#d8d4ca","brow_thick":0.18,"iris":"#5a7a8a","curl":0.7,"knuckle":0.8,"outfit":{"kind":"dress","color":"#22262c","length":0.18,"legs":"#1c1c20","shoes":"#141416","collar_c":"#c8c0b0"}}
+Is it my cap?;;I'm not dead. People check.;;Do sit. You loom.
+@person edwin Edwin Hallam | tenor_plum | cross
+{"sex":"m","h":1.84,"skin":"#d8b098","age":0.35,"width":1.0,"jaw":1.12,"chin":1.1,"nose":1.0,"hair":"slick","hair_c":"#6a4a2a","brow_thick":0.4,"iris":"#7a8a8e","curl":0.3,"build":1.08,"outfit":{"kind":"suit","color":"#3a4048","legs":"#33383f","shirt":"#d0ccc0","tie":"#4a2a38","buttons":3}}
+Something wrong?;;I'd rather you looked upstairs.;;People say I've a kind face.
+@person dora Dora Finch | alto_tired | clasp
+{"sex":"f","h":1.6,"skin":"#c99880","age":0.7,"width":1.05,"ruddy":1.3,"nose":1.05,"fat":0.25,"hair":"bob","hair_c":"#8a8478","brow_thick":0.35,"iris":"#5a4a34","curl":0.6,"knuckle":0.6,"outfit":{"kind":"dress","color":"#3c4650","apron":"#cfc8b8","length":0.3,"legs":"#2c2a2c","shoes":"#231f1c"}}
+You'll know me again.;;Have I got flour on?;;I've floors to do.
+@person clara Clara Hallam | alto_low | sit
+{"sex":"f","h":1.66,"skin":"#e2c4b0","age":0.2,"width":0.92,"cheek":1.05,"lips":1.0,"hair":"bob","hair_c":"#4a2e1e","brow_thick":0.3,"iris":"#4a6050","curl":0.6,"outfit":{"kind":"dress","color":"#5a6a50","length":0.3,"legs":"#3a322c","shoes":"#2a2420"}}
+I'm not used to it. Being looked at.;;Is it ink?;;Go on. I don't mind you.
+@scene hallam_garden
+name Hallam House, the front lawn
+ambience rain_street
+music parlor
+floor_sound wet
+spawn 0.5,5.2,0
+from hallam_landing -7.3,-4.0,180
+enter silas: A house with good posture. It's the sort of rain that's been to a decent school.
+env sky=#5a6c78 ambient=#7a8c96 ambient_energy=0.9 fog=0.02 fog_color=#a8b8c0 exposure=1.0
+rain 0,8,0,22,14
+room 0,0 22x14 h=3.2 wall=brick floor=weed wet_floor=true trim=false skip=n
+hallam_front 0,0,-6.2 id=front far=20
+ name Hallam House
+ fixed
+ look Slate, ivy, and windows. Somebody has the gutters done.
+ d 0,4.8,0.2,6.0 note o_five
+ d 7.4,4.8,0.2,1.6 note o_curtain | when: held_front / o_seen
+door -7.3,0.05,-6.02 id=front_door
+ name The front door
+ fixed
+ look The knocker's a fox. It's worn smooth, on the nose.
+ use Go in | do: goto hallam_landing; time 2 | sound: open
+block stone_wet -7.3,0.02,-1.5 1.6,0.06,9
+lamp -7.3,3.0,-4.6 e=5 r=7
+spot 7.4,8.0,4.5 2,1,-6 e=8 r=20 angle=50 c=#c8d8e4
+barrel 9.6,0,-4.8
+plant -5.4,0,-5.2 s=2.2
+plant 3.0,0,-5.2 s=2.4
+plant 5.8,0,-5.2 s=2.0
+puddle 1.6,0.006,2.0 s=1.4
+bentwood_chair 4.6,0,-1.0 rot=200 id=garden_chair
+ name A chair on the lawn
+ fixed
+ look Left out. The seat's drier than the grass. Somebody sits here, and looks up.
+person inez pockets -2.6,1.6 yaw=20
+ head She's counting under her breath. She gets to five, and frowns, and starts again.
+@scene hallam_landing
+name Hallam House, upstairs
+ambience rain_window clock
+music parlor
+spawn -4.6,1.0,-75
+from hallam_room 3.6,0.6,60
+env sky=#54666f ambient=#565e60 ambient_energy=0.5 fog=0.018 fog_color=#c0b8a8 exposure=1.05
+room 0,0 11x4.6 h=3.0 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_dark
+open w 1.2 fill=door id=way_down
+ name The stairs, and the garden
+ use Go down and out to the lawn | do: goto hallam_garden; time 2; set o_seen
+open n -4.2 fill=door id=bed_a
+ name A bedroom
+ fixed
+ look Mrs Hallam's. Lavender, and a poker by the bed.
+open n -2.2 fill=door id=bed_b
+ name A bedroom
+ fixed
+ look Edwin's. The lock's on the outside of the door opposite, not this one.
+ d 0,1.0,0,1.2 note o_edwin
+open n -0.2 fill=door id=bed_c
+ name A spare room
+ fixed
+ look Dust sheets.
+open n 1.8 fill=door id=bed_d
+ name Another spare room
+ fixed
+ look More dust sheets. That's four.
+ d 0,1.0,0,1.2 note o_four
+open s -1.0 fill=window_tall
+lamp -3.0,2.2,-0.4 e=2.6 r=5
+lamp 1.6,2.2,0.2 e=2.6 r=5
+lamp 4.4,1.6,1.8 e=1.8 r=4
+rug_big -0.6,0,0.2 s=1.1
+bookshelf 3.6,0,-2.1 id=case
+ name A bookcase
+ fixed
+ look Sermons, mostly. It's the only clean furniture on the landing.
+ d 0,1.6,0,0.6 note o_warm
+ d -0.5,0.1,0.2,0.5 note o_scrape
+ use Pull "Sermons": It weighs nothing. The whole wall sighs, and lets me in. | when: dora_trusts / hallam_asked / 2 of note:o_warm,note:o_scrape,note:o_paper,note:o_four | do: goto hallam_room; set found_clara
+picture_frame 4.75,1.6,-2.27 id=join
+ name A stretch of wallpaper
+ fixed
+ look A picture hung where nobody would hang a picture.
+ d 0,0,0,0.6 note o_paper
+side_table 0.6,0,2.0 rot=180
+photo_frame 0.6,0.68,2.0 rot=170 id=wedding
+ name A wedding photograph
+ look Edwin's looking at the camera. Clara's looking at the door.
+ d 0,0.1,0,0.2 note o_bruise
+desk -4.0,0,2.0 rot=180
+ledger -4.1,0.757,1.95 rot=170 id=accounts
+ name The household accounts
+ look Balanced to the farthing.
+ open Read a page | note o_accounts
+envelope -3.7,0.757,1.9 rot=200 id=letter
+ name A letter
+ look To Edwin, from Clara. It's been read until it's soft.
+ open Read it | note o_letter
+book_stack -4.4,0.757,2.0 rot=20 id=library
+ name Library books
+ look Due back Friday. They'll be back Thursday.
+ d 0,0.1,0,0.2 note o_books
+trunk_box 5.0,0,1.0 rot=-90 id=cupboard
+ name A housekeeping box
+ fixed
+ look Beeswax, string, dusters.
+ open Look underneath | note o_plaster
+gong_x 2.4,0,1.9 rot=180 id=gong
+ name The dinner gong
+ fixed
+ look It's been in the family longer than the family.
+ hearing Sound it, and give them an answer
+person hallam sit 0.0,1.4 yaw=160
+ head She's listening. Not to me.
+ hand_l They shake. She couldn't have ruled a straight line since the last king.
+person edwin cross -1.6,0.0 yaw=-90
+ head He smiles before you've finished speaking.
+ hand_r Skinned knuckles, going yellow. About a month.
+ chest A pocketbook, too thick for a man with nothing on his mind.
+ pocket A card. "Discreet enquiries. Re: whereabouts of wife." | note o_search | do: act pickpocket; method breakin 1; set edwin_picked | caught: edwin: I beg your pardon? I could have you struck off, if you were on anything.
+person dora clasp 2.9,0.7 yaw=-20
+ head She's standing in front of the bookcase like a woman who just happens to be standing in front of a bookcase.
+ hand_l Paste, in the cracks. It doesn't ever quite come out.
+armchair 0.0,0,1.55 rot=160
+@scene hallam_room
+name The fifth window
+ambience rain_window
+music night
+spawn 0,1.4,0
+env sky=#54666f ambient=#5c5a54 ambient_energy=0.5 fog=0.014 fog_color=#d0c0a0 exposure=1.05
+room 0,0 4.4x3.8 h=2.8 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_pale
+open s 0 fill=door id=back_out
+ name The back of a bookcase
+ use Go back out, and close it | do: goto hallam_landing
+open n 0.8 fill=window_tall
+lamp -1.5,1.6,-1.2 e=2.6
+fire 1.9,0.4,0.2 e=1.4
+fireplace 2.1,0,0.2 rot=-90
+bed_iron -1.5,0,0.6
+desk -0.9,0,-1.45
+lamp_table -1.5,0.757,-1.5 s=0.85
+ledger -0.9,0.757,-1.35 rot=10
+book_stack -0.4,0.757,-1.5 rot=-14
+plant 1.6,0,-1.5
+rug_big 0.3,0,0.3 s=0.6
+armchair 0.9,0,-0.7 rot=30
+person clara sit 0.9,-0.6 yaw=20
+ head She's cut her hair herself, with a mirror and some care.
+ hand_l Ink. No ring. There's no mark where one went, either; it's had time.
+ chest A cardigan of the old lady's.
+@hearing hallam_landing
+guilty kept
+words ask | The gong goes on for a long time. They come and stand in the shiver of it. Edwin's nearest. "Well?" he says. "Who is it?"
+words wait | Not yet.
+words put | What do you let them hear?
+words done | That's all there is.
+words cross | Edwin puts his finger on %s.\n\n"%s"
+words lie | Lie
+accuse kept | "Mice, Mr Hallam. And you miscounted your bread."
+accuse clara | "Your wife. She's behind the bookcase."
+accuse dora | "Dora Finch."
+accuse nobody | "I couldn't tell you."
+charge kept | story | kept | open
+charge clara | story | found | found
+charge dora | story | dismissed | dismissed
+nocharge open
+x o_x_harrow | A sighting of Mrs Clara Hallam, on the Harrow boat | kept clara dora | story | when: edwin_sent
+x o_x_mice | A loaf, with some very convincing toothmarks | kept clara dora | story | when: believe:hiding
+x o_x_books | Three library books, back on time | clara dora | story | when: note:o_books
+x o_x_card | His own detective's card, and what it's for | kept clara | story | when: note:o_search | tainted: edwin_picked
+q How did you come by a paper from my private pocketbook? | "I took it. Would you like to tell the detective sergeant's superior why you're looking so hard?" Rook moves one step nearer to him. He'd rather not. | "It was on the stairs." Dora says she saw it there. Mrs Hallam says so too. It's a very united house. | "You took it out of my coat," says Edwin. "I felt you."
+caught caught_pickpocket
+@outcomes
+kept | MICE | Police were called to Hallam House on Wednesday in the matter of a missing loaf. They found mice. Mr Edwin Hallam has since removed to Harrow, where he is making enquiries. The household accounts remain in excellent order. | At Hallam House he counted five windows, and said four. | after: add k_standing 0; set k_clara_safe
+found | MISSING WIFE RESTORED | Mrs Clara Hallam, who had been absent from her home for two years, has been found in it. Mr Edwin Hallam expressed his gratitude to the police, and asked to be left alone with his wife. | At Hallam House he solved it, out loud, in front of the wrong man. | after: set k_clara_found; set k_wrong_jailed
+dismissed | HOUSEKEEPER DISMISSED OVER BREAD | Miss Dora Finch, 61, has left the service of Mrs Augusta Hallam after thirty-four years. Mr Edwin Hallam has taken over the running of the house. He has asked for a plan of it. | At Hallam House he blamed the woman with the mop. | after: set k_dora_sacked
+open | A SMALL MATTER OF BREAD | No arrests have been made at Hallam House. Mr Edwin Hallam has engaged a second firm. | At Hallam House he said he didn't know, and it was half a kindness. | after: set k_clara_hunted

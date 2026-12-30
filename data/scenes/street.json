@@ -1,11 +1,11 @@
 {
  "env": {
-  "sky": "#111a21",
-  "ambient": "#34464f",
-  "ambient_energy": 0.42,
+  "sky": "#1b2932",
+  "ambient": "#4a606c",
+  "ambient_energy": 0.75,
   "fog": 0.03,
   "fog_color": "#8aa0ac",
-  "exposure": 1.12
+  "exposure": 1.2
  },
  "rooms": [
   {
@@ -34,8 +34,8 @@
     -3.5
    ],
    "color": "#ffb46b",
-   "energy": 7.0,
-   "range": 9.0,
+   "energy": 16.0,
+   "range": 13.0,
    "shadow": true
   },
   {
@@ -46,8 +46,8 @@
     -3.5
    ],
    "color": "#ffb46b",
-   "energy": 7.0,
-   "range": 9.0,
+   "energy": 16.0,
+   "range": 13.0,
    "shadow": true
   },
   {
@@ -58,8 +58,8 @@
     3.5
    ],
    "color": "#ffb46b",
-   "energy": 7.0,
-   "range": 9.0,
+   "energy": 16.0,
+   "range": 13.0,
    "shadow": true
   },
   {
@@ -70,8 +70,8 @@
     3.5
    ],
    "color": "#ffb46b",
-   "energy": 7.0,
-   "range": 9.0,
+   "energy": 16.0,
+   "range": 13.0,
    "shadow": true
   },
   {

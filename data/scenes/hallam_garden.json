@@ -1,0 +1,258 @@
+{
+ "env": {
+  "sky": "#5a6c78",
+  "ambient": "#7a8c96",
+  "ambient_energy": 0.9,
+  "fog": 0.02,
+  "fog_color": "#a8b8c0",
+  "exposure": 1.0
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    22.0,
+    14.0
+   ],
+   "h": 3.2,
+   "wall": "brick",
+   "floor": "weed",
+   "wet_floor": true,
+   "trim": false,
+   "skip": [
+    "n"
+   ],
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -7.3,
+    3.0,
+    -4.6
+   ],
+   "color": "#ffb46b",
+   "energy": 5.0,
+   "range": 7.0,
+   "shadow": true
+  },
+  {
+   "type": "spot",
+   "at": [
+    7.4,
+    8.0,
+    4.5
+   ],
+   "to": [
+    2.0,
+    1.0,
+    -6.0
+   ],
+   "color": "#c8d8e4",
+   "energy": 8.0,
+   "range": 20.0,
+   "angle": 50.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "hallam_front",
+   "at": [
+    0.0,
+    0.0,
+    -6.2
+   ],
+   "id": "front",
+   "far": 20.0,
+   "x": {
+    "name": "Hallam House",
+    "fixed": true,
+    "look": "Slate, ivy, and windows. Somebody has the gutters done.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       4.8,
+       0.2
+      ],
+      "r": 6.0,
+      "note": "o_five"
+     },
+     {
+      "at": [
+       7.4,
+       4.8,
+       0.2
+      ],
+      "r": 1.6,
+      "note": "o_curtain",
+      "when": {
+       "any": [
+        "held_front",
+        "o_seen"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "m": "door",
+   "at": [
+    -7.3,
+    0.05,
+    -6.02
+   ],
+   "id": "front_door",
+   "x": {
+    "name": "The front door",
+    "fixed": true,
+    "look": "The knocker's a fox. It's worn smooth, on the nose.",
+    "use": {
+     "label": "Go in",
+     "do": [
+      "goto hallam_landing",
+      "time 2"
+     ],
+     "sound": "open"
+    }
+   }
+  },
+  {
+   "m": "barrel",
+   "at": [
+    9.6,
+    0.0,
+    -4.8
+   ]
+  },
+  {
+   "m": "plant",
+   "at": [
+    -5.4,
+    0.0,
+    -5.2
+   ],
+   "s": 2.2
+  },
+  {
+   "m": "plant",
+   "at": [
+    3.0,
+    0.0,
+    -5.2
+   ],
+   "s": 2.4
+  },
+  {
+   "m": "plant",
+   "at": [
+    5.8,
+    0.0,
+    -5.2
+   ],
+   "s": 2.0
+  },
+  {
+   "m": "puddle",
+   "at": [
+    1.6,
+    0.006,
+    2.0
+   ],
+   "s": 1.4
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    4.6,
+    0.0,
+    -1.0
+   ],
+   "rot": 200.0,
+   "id": "garden_chair",
+   "x": {
+    "name": "A chair on the lawn",
+    "fixed": true,
+    "look": "Left out. The seat's drier than the grass. Somebody sits here, and looks up."
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -2.6,
+    0,
+    1.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "head": {
+     "say": "She's counting under her breath. She gets to five, and frowns, and starts again."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: A house with good posture. It's the sort of rain that's been to a decent school."
+ ],
+ "name": "Hallam House, the front lawn",
+ "ambience": [
+  "rain_street"
+ ],
+ "music": "parlor",
+ "floor_sound": "wet",
+ "spawn": {
+  "at": [
+   0.5,
+   0,
+   5.2
+  ],
+  "yaw": 0.0
+ },
+ "spawns": {
+  "hallam_landing": {
+   "at": [
+    -7.3,
+    0,
+    -4.0
+   ],
+   "yaw": 180.0
+  }
+ },
+ "rain": {
+  "at": [
+   0.0,
+   8.0,
+   0.0
+  ],
+  "size": [
+   22.0,
+   14.0
+  ]
+ },
+ "blocks": [
+  {
+   "mat": "stone_wet",
+   "at": [
+    -7.3,
+    0.02,
+    -1.5
+   ],
+   "size": [
+    1.6,
+    0.06,
+    9.0
+   ]
+  }
+ ]
+}

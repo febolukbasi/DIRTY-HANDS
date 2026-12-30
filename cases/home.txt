@@ -293,7 +293,7 @@ spawn -9.0,-3.4,-40
 from apartment -9.0,-3.4,-40
 from station 9.0,3.4,140
 enter silas: Four lamps, three working. The city's motto is "Enough".
-env sky=#111a21 ambient=#34464f ambient_energy=0.42 fog=0.03 fog_color=#8aa0ac exposure=1.12
+env sky=#1b2932 ambient=#4a606c ambient_energy=0.75 fog=0.03 fog_color=#8aa0ac exposure=1.2
 rain 0,9,0,42,11
 room 0,0 42x12 h=9 wall=brick floor=cobble wet_floor=true trim=false
 block stone_wet 0,0.0,-4.7 42,0.12,2.7
@@ -332,10 +332,10 @@ street_lamp -12,0.06,-3.6
 street_lamp 3.2,0.06,-3.6
 street_lamp -3.0,0.06,3.6
 street_lamp 13.6,0.06,3.6
-lamp -12,3.6,-3.5 e=7 r=9
-lamp 3.2,3.6,-3.5 e=7 r=9
-lamp -3.0,3.6,3.5 e=7 r=9
-lamp 13.6,3.6,3.5 e=7 r=9
+lamp -12,3.6,-3.5 e=16 r=13
+lamp 3.2,3.6,-3.5 e=16 r=13
+lamp -3.0,3.6,3.5 e=16 r=13
+lamp 13.6,3.6,3.5 e=16 r=13
 neon 1.0,3.0,-5.2 e=4.5 r=6 shadow=false
 lamp 11.2,3.0,5.1 e=4 r=5 c=#5a9aff shadow=false
 lamp -4.8,1.9,-5.0 e=3.5 r=5 shadow=false
