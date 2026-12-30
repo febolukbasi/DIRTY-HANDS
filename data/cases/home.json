@@ -19,6 +19,16 @@
  "outcomes": {},
  "travel": [
   {
+   "id": "street",
+   "label": "Out, on foot",
+   "do": [
+    "time 1",
+    "clear at_home",
+    "goto street"
+   ],
+   "say": "It's raining. It's Vesper. I've stopped mentioning it."
+  },
+  {
    "id": "station",
    "label": "Constitution Street police station",
    "when": "at_home",

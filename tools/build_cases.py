@@ -61,6 +61,7 @@ def scene(lines):
             if k in('name','music','floor_sound'): s[k]=rest
             elif k=='ambience': s[k]=rest.split()
             elif k=='spawn': a=vec(w[1]); s['spawn']={"at":[a[0],0,a[1]],"yaw":a[2]}
+            elif k=='from': a=vec(w[2]); s.setdefault('spawns',{})[w[1]]={"at":[a[0],0,a[1]],"yaw":a[2]}
             elif k=='enter': s['on_enter'].append(rest)
             elif k=='env': s['env'].update(kv(w[1:]))
             elif k=='rain': a=vec(w[1]); s['rain']={"at":a[:3],"size":a[3:]}

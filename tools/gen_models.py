@@ -526,6 +526,43 @@ def lever_x(m): m.box('iron',0,0,0,.24,.2,1.0,.02).box('iron',0,-.1,.92,.05,.05,
 @model
 def tarp_x(m):
     m.box('canvas_paint',0,0,0,.62,1.8,.24,.11).box('canvas_paint',0,.72,.12,.34,.36,.22,.1).box('canvas_paint',0,-.2,.14,.52,.8,.2,.09).box('leather_black',.1,-.96,.03,.1,.24,.1,.04).box('leather_black',-.1,-.96,.03,.1,.24,.1,.04)
+def house(m,w,floors,wall,trim,seed,shop=None,door=None):
+    """A street front, w metres wide. Front face at y=0, one mesh, so a whole street stays cheap."""
+    r=random.Random(seed); g=3.6; f=2.9; H=g+floors*f
+    m.box(wall,0,.8,0,w,1.6,H,0).box(trim,0,-.06,g-.18,w,.14,.2,.02).box(trim,0,-.12,H-.3,w+.1,.3,.34,.03).box('soot',0,.7,H,w,1.7,.12,0).box('stone_wet',0,-.02,0,w,.06,.5,.01)
+    n=max(2,int(w/2.1)); step=w/n
+    for fl in range(floors):
+        for i in range(n):
+            x=-w/2+step*(i+.5); z=g+fl*f+.55; lit=r.random()<.36
+            m.box('window_lit' if lit else 'window_dark',x,-.005,z,.95,.02,1.6,0).box(trim,x,-.06,z-.14,1.25,.16,.12,.01).box(trim,x,-.05,z+1.6,1.2,.12,.16,.01).box('wood_dark',x,-.03,z+.78,.95,.04,.05,0).box('wood_dark',x,-.03,z,.045,.04,1.6,0)
+            for s in(-.5,.5): m.box('wood_dark',x+s,-.03,z,.06,.05,1.6,0)
+            if lit and r.random()<.6: m.box('lace',x-.28,-.02,z,.3,.012,1.6,0)
+    if shop:
+        x0,sw=shop; m.box('wood_dark',x0,-.08,.0,sw+.3,.18,.6,.02).box('window_lit',x0,-.05,.6,sw,.03,1.9,0).box('wood_dark',x0,-.1,2.5,sw+.4,.24,.55,.03)
+        for i in range(4): m.box('wood_dark',x0-sw/2+sw*i/3,-.09,.6,.07,.08,1.9,.005)
+    if door is not None: m.box(trim,door,-.07,0,1.36,.16,2.5,.02).box('soot',door,-.13,0,1.04,.08,2.14,0).box(trim,door,-.16,2.5,1.7,.36,.14,.02)
+@model
+def house_a(m): house(m,8,3,'brick','stone_wet',3,(1.6,3.6),-2.6)
+@model
+def house_b(m): house(m,10,2,'plaster_green','plaster_cream',8,None,0)
+@model
+def house_c(m): house(m,7,4,'brick','plaster_cream',12,(-.9,3.4),2.4)
+@model
+def house_d(m): house(m,12,4,'concrete','stone_wet',21,None,0)
+@model
+def street_lamp(m): m.lathe('iron',[(0,0),(.17,0),(.17,.1),(.09,.35),(.05,.5),(.045,3.3),(.1,3.36),(0,3.4)],seg=14).lathe('bulb',[(0,3.42),(.12,3.44),(.17,3.8),(0,3.82)],seg=12).lathe('iron',[(.21,3.8),(.2,3.86),(.05,4.02),(0,4.1)],seg=12)
+@model
+def news_stand(m):
+    m.box('paint_green',0,.25,0,1.7,.1,2.2,.02).box('paint_green',0,-.1,0,1.7,.8,.85,.02).box('paint_green',0,-.2,2.15,2.0,1.3,.09,.02)
+    for x in(-.82,.82): m.box('paint_green',x,-.1,.8,.07,.8,1.4,.01)
+    for i in range(5): m.box('paper',-.62+i*.31,-.15,.86,.26,.36,.05+.02*(i%3),0,rz=(-1)**i*3)
+    for i in range(4): m.box('paper',-.56+i*.37,.19,1.2,.27,.012,.4,0)
+@model
+def phone_box(m):
+    m.box('enamel_red',0,0,0,.95,.95,.18,.01).box('enamel_red',0,0,2.2,1.0,1.0,.3,.05).box('window_lit',0,0,2.26,.6,1.02,.14,0).box('iron',0,.3,1.0,.3,.2,.45,.03)
+    for x in(-.43,.43):
+        for y in(-.43,.43): m.box('enamel_red',x,y,.18,.09,.09,2.05,.01)
+    for i in range(4): m.box('enamel_red',-.44,0,.5+i*.45,.03,.8,.03,0).box('enamel_red',.44,0,.5+i*.45,.03,.8,.03,0)
 # --- morgue / court
 @model
 def slab_table(m):

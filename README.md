@@ -19,7 +19,8 @@ A first-person detective game. Vesper, a coastal city where it rains. You are Si
 | Notebook | Tab | Y |
 | Crouch | Ctrl | B |
 | Turn an object over | hold left click or Space and move | right trigger, right stick |
-| Pause, back | Esc | Start, B |
+| Step back (put down, stop talking) | X or Backspace | B |
+| Pause, at any time, cutscenes too | Esc | Start |
 | Quick save, quick load | F5, F9 | |
 
 Nothing tells you what matters. Look closely, write it down, then tick notes against each other in the notebook. Crouching behind someone and touching them is a different sort of conversation.

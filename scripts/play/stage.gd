@@ -72,7 +72,7 @@ func run() -> void:
 				Sound.play("steam")
 			elif theory["after"] == "search":
 				Sound.play("open", 0.0)
-			await get_tree().create_timer(1.2).timeout
+			await get_tree().create_timer(1.2, false).timeout
 		var stuck: bool = false
 		for m: Dictionary in bad:
 			if int(m["beat"]) != b:

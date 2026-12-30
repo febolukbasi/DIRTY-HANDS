@@ -84,5 +84,7 @@
 "neon_red": {"color": "#ff5a62", "glow": "#ff2436", "glow_energy": 7.0},
 "silver": {"color": "#c8cdd0", "rough": 0.03, "metal": 1.0},
 "cork": {"tex": "plaster_green", "scale": 2.2, "tint": "#c08a55"},
-"yarn_red": {"color": "#8c1f1c", "rough": 0.9}
+"yarn_red": {"color": "#8c1f1c", "rough": 0.9},
+"window_dark": {"color": "#0c1318", "rough": 0.12},
+"window_lit": {"color": "#e09a4c", "glow": "#ffce91", "glow_energy": 9}
 }

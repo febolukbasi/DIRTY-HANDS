@@ -13,6 +13,7 @@ var hands: Hands
 var talk_ui: TalkUI
 var notebook: Notebook
 var pages: Pages
+var menu: PauseMenu
 var perf: Perf
 var clock_acc: float = 0.0
 var time: float = 0.0
@@ -47,6 +48,9 @@ func _ready() -> void:
 	pages = Pages.new()
 	pages.game = self
 	add_child(pages)
+	menu = PauseMenu.new()
+	menu.game = self
+	add_child(menu)
 	perf = Perf.new()
 	perf.game = self
 	add_child(perf)
@@ -66,8 +70,11 @@ func case() -> Dictionary:
 
 
 func mouse(free: bool) -> void:
-	if DisplayServer.get_name() != "headless":
-		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if free else Input.MOUSE_MODE_CAPTURED
+	var want: Input.MouseMode = Input.MOUSE_MODE_VISIBLE if free else Input.MOUSE_MODE_CAPTURED
+	if menu != null and menu.on:
+		menu.had_mouse = want
+	elif DisplayServer.get_name() != "headless":
+		Input.mouse_mode = want
 	hud.dot.visible = not free or mode == Mode.HOLD
 
 
@@ -121,6 +128,7 @@ func enter(scene: String, keep_place: bool = false) -> void:
 		remove_child(world)
 		world.queue_free()
 	st().pending_scene = ""
+	var came_from: String = st().scene_id
 	st().scene_id = scene
 	var d: Dictionary = DB.scenes[scene]
 	builder = Builder.new()
@@ -132,7 +140,8 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	if builder.props.has("wall"):
 		WallPage.dress(builder.props["wall"], st())
 	hands.arrive()
-	var sp: Dictionary = d["spawn"]
+	# Come out of the door you went in by.
+	var sp: Dictionary = (d.get("spawns", {}) as Dictionary).get(came_from, d["spawn"])
 	player.place(Builder.v3(sp["at"]), sp["yaw"])
 	if keep_place and not st().player.is_empty():
 		var p: Dictionary = st().player
@@ -226,7 +235,7 @@ func conclude() -> void:
 	mode = Mode.CUT
 	player.enabled = false
 	hands.drop(true)
-	await get_tree().create_timer(1.2, true, false, true).timeout
+	await get_tree().create_timer(1.2, false, false, true).timeout
 	await hud.fade_to(1.0, 1.6)
 	var o: Dictionary = case()["outcomes"][st().outcome]
 	State.apply(o.get("after", []))
@@ -333,14 +342,12 @@ func hands_centre(p: Prop) -> Vector3:
 func _walk(real: float) -> void:
 	var a: Dictionary = aimed()
 	hud.touchable = not a.is_empty()
-	if Input.is_action_just_pressed("pause"):
-		pages.pause()
-	elif Input.is_action_just_pressed("notebook"):
+	if Input.is_action_just_pressed("notebook"):
 		notebook.open()
 	elif Input.is_action_just_pressed("quicksave"):
 		if State.save_game("quick"):
 			hud.hint.text = "Saved."
-			get_tree().create_timer(1.5).timeout.connect(func() -> void: hud.hint.text = "")
+			get_tree().create_timer(1.5, false).timeout.connect(func() -> void: hud.hint.text = "")
 	elif Input.is_action_just_pressed("quickload") and State.load_game("quick"):
 		resume()
 	elif Input.is_action_just_pressed("touch") and not a.is_empty():

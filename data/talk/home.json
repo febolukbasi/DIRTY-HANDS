@@ -392,5 +392,111 @@
     ]
    }
   }
+ },
+ "pip": {
+  "nerve": 99,
+  "open": [
+   "pip: Courier! Late Courier! Oh, it's you. I'd give you one, but you're on page four."
+  ],
+  "again": [
+   "pip: Nothing new. It's all in here, mind, it only *feels* like nothing new."
+  ],
+  "topics": [
+   {
+    "id": "news",
+    "ask": "What are they saying?",
+    "repeat": true,
+    "lines": [
+     {
+      "t": "pip: They're saying rain.",
+      "if": "!done:house_arrest"
+     },
+     {
+      "t": "pip: They're saying that probation woman never blinked. They're saying you did.",
+      "if": "outcome:house_arrest:clean"
+     },
+     {
+      "t": "pip: They're saying you had her and you dropped her. I said, he's got a lot to carry.",
+      "if": "outcome:house_arrest:collapse"
+     },
+     {
+      "t": "pip: They're saying the wrong one's inside, over the laundry. I don't say it. I only sell it.",
+      "if": "outcome:house_arrest:wrong"
+     },
+     {
+      "t": "pip: My sister sleeps with a poker, since the drainpipe.",
+      "if": "outcome:house_arrest:open"
+     },
+     {
+      "t": "pip: Dead conjuror gets arrested. Best day I've had since the war.",
+      "if": "outcome:ninth_time:clean"
+     },
+     {
+      "t": "pip: That Pike's giving autographs. Lovely manners. Something about his ears.",
+      "if": "outcome:ninth_time:collapse"
+     },
+     {
+      "t": "pip: Chap who rang in his own murder's sitting up and taking soup. I had to read it twice.",
+      "if": "outcome:dead_by_eight:saved"
+     },
+     {
+      "t": "pip: They've put clocks on the front page, and not one of them right.",
+      "if": "done:clocks"
+     },
+     {
+      "t": "pip: Pier's opening again, come spring. I shan't go on the ghosts.",
+      "if": "done:low_season"
+     }
+    ]
+   },
+   {
+    "id": "you",
+    "ask": "How long have you had this pitch?",
+    "lines": [
+     {
+      "t": "pip: Nineteen years. First thing I ever sold was the ferry. Three editions. I was hoarse for a week, and I bought shoes.",
+      "tell": "eyes_away"
+     },
+     "pip: I've never liked those shoes."
+    ]
+   },
+   {
+    "id": "me",
+    "ask": "Anyone been asking about me?",
+    "lines": [
+     {
+      "t": "pip: Only the usual. Only someone wanted all your old notices. Back numbers. Paid by postal order, didn't leave a name. Lovely clear hand.",
+      "do": [
+       "set k_back_numbers"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "pip: Penny ha'penny, same as anyone."
+   ],
+   "provoke": [
+    "pip: Get off my kerb."
+   ],
+   "flatter": [
+    "pip: It's the voice. You're born with it."
+   ],
+   "silence": [
+    "pip: ... LATE COURIER! Sorry. It builds up."
+   ],
+   "lie": [
+    "pip: That's not what it says in here."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "pip: That's yesterday's, that."
+    ]
+   }
+  },
+  "no_lawyer": true
  }
 }

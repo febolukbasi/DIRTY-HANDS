@@ -230,7 +230,7 @@ func tell(t: String) -> void:
 		"lip_press": _pose_face({"press": 1.0}, 1.8)
 		"lean_back": lean_goal = -1.0
 		"swallow": _pose_face({"swallow": 1.0, "press": 0.3}, 0.55)
-		"smile_late": get_tree().create_timer(0.7).timeout.connect(_pose_face.bind({"smile": 0.85, "brow_up": 0.2}, 2.4))
+		"smile_late": get_tree().create_timer(0.7, false).timeout.connect(_pose_face.bind({"smile": 0.85, "brow_up": 0.2}, 2.4))
 		"worry": _pose_face({"brow_worry": 1.0}, 2.5)
 
 
@@ -238,7 +238,7 @@ func _pose_face(g: Dictionary, secs: float) -> void:
 	for k: String in g:
 		goal[k] = g[k]
 	if is_inside_tree():
-		get_tree().create_timer(secs).timeout.connect(func() -> void:
+		get_tree().create_timer(secs, false).timeout.connect(func() -> void:
 			for k: String in g:
 				goal[k] = 0.0)
 

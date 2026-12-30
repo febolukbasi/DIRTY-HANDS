@@ -1,0 +1,546 @@
+{
+ "env": {
+  "sky": "#111a21",
+  "ambient": "#34464f",
+  "ambient_energy": 0.42,
+  "fog": 0.03,
+  "fog_color": "#8aa0ac",
+  "exposure": 1.12
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    42.0,
+    12.0
+   ],
+   "h": 9.0,
+   "wall": "brick",
+   "floor": "cobble",
+   "wet_floor": true,
+   "trim": false,
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -12.0,
+    3.6,
+    -3.5
+   ],
+   "color": "#ffb46b",
+   "energy": 7.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.2,
+    3.6,
+    -3.5
+   ],
+   "color": "#ffb46b",
+   "energy": 7.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.0,
+    3.6,
+    3.5
+   ],
+   "color": "#ffb46b",
+   "energy": 7.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    13.6,
+    3.6,
+    3.5
+   ],
+   "color": "#ffb46b",
+   "energy": 7.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "neon",
+   "at": [
+    1.0,
+    3.0,
+    -5.2
+   ],
+   "color": "#ff2f42",
+   "energy": 4.5,
+   "range": 6.0,
+   "shadow": false
+  },
+  {
+   "type": "omni",
+   "at": [
+    11.2,
+    3.0,
+    5.1
+   ],
+   "color": "#5a9aff",
+   "energy": 4.0,
+   "range": 5.0,
+   "shadow": false
+  },
+  {
+   "type": "omni",
+   "at": [
+    -4.8,
+    1.9,
+    -5.0
+   ],
+   "color": "#ffb46b",
+   "energy": 3.5,
+   "range": 5.0,
+   "shadow": false
+  }
+ ],
+ "props": [
+  {
+   "m": "house_b",
+   "at": [
+    -16.0,
+    0.0,
+    -6.0
+   ]
+  },
+  {
+   "m": "house_a",
+   "at": [
+    -6.4,
+    0.0,
+    -6.0
+   ]
+  },
+  {
+   "m": "house_c",
+   "at": [
+    1.4,
+    0.0,
+    -6.0
+   ]
+  },
+  {
+   "m": "house_d",
+   "at": [
+    11.0,
+    0.0,
+    -6.0
+   ]
+  },
+  {
+   "m": "house_c",
+   "at": [
+    19.6,
+    0.0,
+    -6.0
+   ]
+  },
+  {
+   "m": "house_a",
+   "at": [
+    -17.0,
+    0.0,
+    6.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_d",
+   "at": [
+    -7.0,
+    0.0,
+    6.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_c",
+   "at": [
+    2.6,
+    0.0,
+    6.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_b",
+   "at": [
+    11.2,
+    0.0,
+    6.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_a",
+   "at": [
+    20.4,
+    0.0,
+    6.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_b",
+   "at": [
+    -21.0,
+    0.0,
+    0.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "house_b",
+   "at": [
+    21.0,
+    0.0,
+    0.0
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "door",
+   "at": [
+    -9.0,
+    0.03,
+    -5.82
+   ],
+   "id": "home_door",
+   "x": {
+    "name": "Gannet Row, number nine",
+    "fixed": true,
+    "look": "My door. Fourth bell up. The name on it's the last tenant's; I get a better class of letter.",
+    "use": {
+     "label": "Go up",
+     "do": [
+      "set at_home",
+      "time 1",
+      "goto apartment"
+     ],
+     "sound": "open"
+    }
+   }
+  },
+  {
+   "m": "door",
+   "at": [
+    11.2,
+    0.03,
+    5.82
+   ],
+   "rot": 180.0,
+   "id": "station_door",
+   "x": {
+    "name": "Constitution Street police station",
+    "fixed": true,
+    "look": "A blue lamp, and a step worn down in the middle by people changing their minds.",
+    "use": {
+     "label": "Go in",
+     "do": [
+      "time 1",
+      "goto station"
+     ],
+     "sound": "open"
+    }
+   }
+  },
+  {
+   "m": "door",
+   "at": [
+    11.0,
+    0.03,
+    -5.82
+   ],
+   "id": "grand_door",
+   "x": {
+    "name": "The Grand Hotel, side entrance",
+    "fixed": true,
+    "look": "TRADE. I've been called worse."
+   }
+  },
+  {
+   "m": "door",
+   "at": [
+    -7.0,
+    0.03,
+    5.82
+   ],
+   "rot": 180.0,
+   "id": "courier_door",
+   "x": {
+    "name": "The Vesper Courier",
+    "fixed": true,
+    "look": "Eleven years I went in by that door. They've changed the lock, which was thoughtful of them."
+   }
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    -12.0,
+    0.06,
+    -3.6
+   ]
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    3.2,
+    0.06,
+    -3.6
+   ]
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    -3.0,
+    0.06,
+    3.6
+   ]
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    13.6,
+    0.06,
+    3.6
+   ]
+  },
+  {
+   "m": "car",
+   "at": [
+    6.0,
+    0.0,
+    -2.0
+   ],
+   "rot": 90.0,
+   "id": "parked",
+   "x": {
+    "name": "A parked car",
+    "fixed": true,
+    "look": "A Halcyon Six. There's a parking ticket on it, and a second ticket on the first."
+   }
+  },
+  {
+   "m": "news_stand",
+   "at": [
+    -2.6,
+    0.06,
+    4.7
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "phone_box",
+   "at": [
+    6.6,
+    0.06,
+    4.7
+   ],
+   "rot": 180.0,
+   "id": "box",
+   "x": {
+    "name": "A telephone box",
+    "fixed": true,
+    "look": "It smells of coins and apologies.",
+    "use": {
+     "label": "Lift the receiver",
+     "say": "silas: The dialling tone. It's the only thing in Vesper that's always in.",
+     "do": [
+      "set k_boxed"
+     ],
+     "show_when": "!k_boxed"
+    }
+   }
+  },
+  {
+   "m": "bin",
+   "at": [
+    -14.2,
+    0.06,
+    -4.9
+   ]
+  },
+  {
+   "m": "bin",
+   "at": [
+    0.4,
+    0.06,
+    4.9
+   ],
+   "rot": 40.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -13.4,
+    0.06,
+    5.0
+   ],
+   "rot": 12.0
+  },
+  {
+   "m": "puddle",
+   "at": [
+    -5.0,
+    0.006,
+    0.6
+   ],
+   "s": 1.6
+  },
+  {
+   "m": "puddle",
+   "at": [
+    2.4,
+    0.006,
+    1.6
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "puddle",
+   "at": [
+    9.4,
+    0.006,
+    -0.4
+   ],
+   "s": 1.8
+  },
+  {
+   "m": "puddle",
+   "at": [
+    -12.0,
+    0.006,
+    1.2
+   ],
+   "s": 1.3
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -15.6,
+    0.06,
+    5.0
+   ],
+   "rot": 165.0,
+   "id": "street_chair",
+   "when": "k_back_numbers",
+   "x": {
+    "name": "A chair",
+    "fixed": true,
+    "look": "Somebody's thrown out a perfectly good chair. It's facing my window."
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "pip",
+   "pose": "pockets",
+   "at": [
+    -2.6,
+    0,
+    3.6
+   ],
+   "look_at_player": true,
+   "yaw": 180.0,
+   "details": {
+    "head": {
+     "say": "Weather, mostly. She's got a laugh line for every edition."
+    },
+    "hand_l": {
+     "say": "Fingerless gloves. The ink's gone into the prints; she could be booked by leaning on the desk."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Four lamps, three working. The city's motto is \"Enough\"."
+ ],
+ "name": "Constitution Street",
+ "ambience": [
+  "rain_street"
+ ],
+ "music": "night",
+ "floor_sound": "wet",
+ "spawn": {
+  "at": [
+   -9.0,
+   0,
+   -3.4
+  ],
+  "yaw": -40.0
+ },
+ "spawns": {
+  "apartment": {
+   "at": [
+    -9.0,
+    0,
+    -3.4
+   ],
+   "yaw": -40.0
+  },
+  "station": {
+   "at": [
+    9.0,
+    0,
+    3.4
+   ],
+   "yaw": 140.0
+  }
+ },
+ "rain": {
+  "at": [
+   0.0,
+   9.0,
+   0.0
+  ],
+  "size": [
+   42.0,
+   11.0
+  ]
+ },
+ "blocks": [
+  {
+   "mat": "stone_wet",
+   "at": [
+    0.0,
+    0.0,
+    -4.7
+   ],
+   "size": [
+    42.0,
+    0.12,
+    2.7
+   ]
+  },
+  {
+   "mat": "stone_wet",
+   "at": [
+    0.0,
+    0.0,
+    4.7
+   ],
+   "size": [
+    42.0,
+    0.12,
+    2.7
+   ]
+  }
+ ]
+}

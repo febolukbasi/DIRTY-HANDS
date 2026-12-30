@@ -1,0 +1,34 @@
+{
+ "name": "Pip Larder",
+ "voice": "alto_bright",
+ "poses": [
+  "pockets"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.58,
+  "skin": "#cf9c82",
+  "age": 0.6,
+  "width": 0.98,
+  "nose": 1.15,
+  "cheek": 1.1,
+  "ruddy": 1.4,
+  "hair": "bob",
+  "hair_c": "#8a6a44",
+  "brow_thick": 0.4,
+  "iris": "#4a6a5a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "coat",
+   "color": "#4a4a30",
+   "legs": "#3a3630",
+   "shirt": "#8a3a2e",
+   "length": 0.35
+  }
+ },
+ "noticed": [
+  "You buying?",
+  "I'm not in it. I just sell it.",
+  "It's the rain. My face does this."
+ ]
+}

@@ -34,7 +34,7 @@
      "x_": {
       "name": "The street",
       "use": {
-       "label": "Go",
+       "label": "Go out",
        "travel": true
       }
      }

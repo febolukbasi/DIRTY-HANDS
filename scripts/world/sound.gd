@@ -26,6 +26,17 @@ func _ready() -> void:
 	low.cutoff_hz = 20000
 	AudioServer.add_bus_effect(AudioServer.get_bus_index("FX"), low)
 	AudioServer.add_bus_effect(AudioServer.get_bus_index("Music"), low)
+	# Nothing may ever jump out louder than this, whatever happens at once.
+	var lim: AudioEffectHardLimiter = AudioEffectHardLimiter.new()
+	lim.ceiling_db = -3.0
+	AudioServer.add_bus_effect(0, lim)
+
+
+## The pause menu turns the world down, not off.
+func hush(on: bool) -> void:
+	for b: String in ["Music", "FX"]:
+		var i: int = AudioServer.get_bus_index(b)
+		AudioServer.set_bus_volume_db(i, linear_to_db(maxf(0.0001, Settings.g("vol_music" if b == "Music" else "vol_fx") * (0.35 if on else 1.0))))
 
 
 func stream(n: String) -> AudioStream:
@@ -51,6 +62,8 @@ func play(n: String, db: float = 0.0, pitch: float = 1.0, bus: String = "FX") ->
 	p.volume_db = db
 	p.pitch_scale = pitch * randf_range(0.97, 1.03)
 	p.bus = bus
+	if bus == "Voice":
+		p.process_mode = Node.PROCESS_MODE_PAUSABLE
 	add_child(p)
 	p.finished.connect(p.queue_free)
 	p.play()
@@ -138,7 +151,7 @@ func voice(who: String, text: String, secs: float) -> void:
 		var ch: String = text.substr(mini(int(i * 3.4), text.length() - 1), 1)
 		if not ch in [" ", ".", ",", "-", "?"]:
 			play("voice_%s_%d" % [bank, ch.unicode_at(0) % 6], -19.0, pitch * (1.0 + 0.05 * sin(i * 0.9)), "Voice")
-		await get_tree().create_timer(0.11 + (0.12 if ch in [".", ",", "-", "?"] else 0.0)).timeout
+		await get_tree().create_timer(0.11 + (0.12 if ch in [".", ",", "-", "?"] else 0.0), false).timeout
 
 
 func _process(dt: float) -> void:

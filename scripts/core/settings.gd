@@ -10,7 +10,7 @@ var values: Dictionary = {
 	"preset": 2, "upscale": 1, "dynamic": true, "show_fps": false, "vsync": true, "fullscreen": true, "fps_cap": 0,
 	"grain": true, "blur": true, "sway": true, "gore": 1, "text_scale": 1.0, "subtitles": true,
 	"readable_font": false, "sens": 1.0, "invert_y": false, "fov": 68.0,
-	"difficulty": 1, "vol_master": 0.9, "vol_music": 0.7, "vol_fx": 0.9, "vol_voice": 1.0, "hold_focus": true,
+	"difficulty": 1, "vol_master": 0.35, "vol_music": 0.7, "vol_fx": 0.9, "vol_voice": 1.0, "hold_focus": true,
 }
 
 
@@ -19,6 +19,9 @@ func _ready() -> void:
 	if cfg.load(PATH) == OK:
 		for k: String in values:
 			values[k] = cfg.get_value("options", k, values[k])
+		# The first version started far too loud. Anyone still on that untouched value gets the quiet one.
+		if not cfg.has_section_key("options", "quiet_start") and is_equal_approx(values["vol_master"], 0.9):
+			values["vol_master"] = 0.35
 	apply.call_deferred()
 
 
@@ -31,6 +34,7 @@ func put(k: String, v: Variant) -> void:
 	var cfg: ConfigFile = ConfigFile.new()
 	for key: String in values:
 		cfg.set_value("options", key, values[key])
+	cfg.set_value("options", "quiet_start", true)
 	cfg.save(PATH)
 	apply()
 

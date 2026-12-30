@@ -75,6 +75,7 @@ func _centre(p: Control, off: Vector2) -> void:
 
 
 func title() -> void:
+	game.mode = Game.Mode.MENU
 	_page(1.0, true)
 	game.hud.fade.color.a = 0.0
 	Sound.music("title")
@@ -123,35 +124,6 @@ func recap() -> void:
 	Look.grab_first.call_deferred(v)
 
 
-func pause() -> void:
-	game.set_mode(Game.Mode.MENU)
-	get_tree().paused = false
-	_page(0.72)
-	back = _resume
-	var v: VBoxContainer = _column(Vector2(150, 260), 500)
-	v.add_child(Look.label("Rain check", 60, "type", Look.PAPER))
-	v.add_child(Look.choice("Back", 42, _resume, "type", Look.PAPER))
-	v.add_child(Look.choice("Save", 42, func() -> void:
-		if State.save_game("manual"):
-			game.hud.hint.text = "Saved."
-		_resume(), "type", Look.PAPER))
-	if _latest() != "":
-		v.add_child(Look.choice("Load the last save", 42, func() -> void:
-			if State.load_game(_latest()):
-				recap(), "type", Look.PAPER))
-	v.add_child(Look.choice("Options", 42, options.bind(pause), "type", Look.PAPER))
-	v.add_child(Look.choice("Measure this room (12 seconds)", 42, func() -> void:
-		_resume()
-		game.set_mode(Game.Mode.CUT)
-		var r: String = await game.perf.benchmark()
-		game.set_mode(Game.Mode.WALK)
-		game.hud.hint.text = r, "type", Look.PAPER))
-	v.add_child(Look.choice("Leave to the title", 42, title, "type", Look.PAPER))
-	var help: Label = Look.label("\n" + Controls.help(), 21, "type", Color(Look.PAPER, 0.6), 1500)
-	v.add_child(help)
-	Look.grab_first.call_deferred(v)
-
-
 func _resume() -> void:
 	close()
 	game.redress()
@@ -164,7 +136,7 @@ const OPTIONS: Array = [
 	["grain", "Film grain", null], ["blur", "Depth of field", null], ["sway", "Camera movement", null], ["gore", "Gore", ["Reduced", "Full"]],
 	["text_scale", "Text size", {"Small": 0.85, "Normal": 1.0, "Large": 1.25, "Largest": 1.5}], ["readable_font", "Plain handwriting", null],
 	["difficulty", "Difficulty", ["Relaxed", "Detective", "Unforgiving"]], ["sens", "Look speed", {"Slow": 0.5, "Gentle": 0.75, "Normal": 1.0, "Quick": 1.5, "Fast": 2.0}], ["invert_y", "Invert look", null], ["fov", "Field of view", {"60": 60.0, "68": 68.0, "76": 76.0, "85": 85.0}],
-	["vol_master", "Volume", {"0": 0.0, "25": 0.25, "50": 0.5, "75": 0.75, "90": 0.9, "100": 1.0}], ["vol_music", "Music", {"0": 0.0, "35": 0.35, "70": 0.7, "100": 1.0}], ["vol_fx", "Effects", {"0": 0.0, "45": 0.45, "90": 0.9, "100": 1.0}], ["vol_voice", "Voices", {"0": 0.0, "50": 0.5, "100": 1.0}]]
+	["vol_master", "Volume", {"0": 0.0, "10": 0.1, "20": 0.2, "35": 0.35, "50": 0.5, "75": 0.75, "100": 1.0}], ["vol_music", "Music", {"0": 0.0, "35": 0.35, "70": 0.7, "100": 1.0}], ["vol_fx", "Effects", {"0": 0.0, "45": 0.45, "90": 0.9, "100": 1.0}], ["vol_voice", "Voices", {"0": 0.0, "50": 0.5, "100": 1.0}]]
 
 
 func options(ret: Callable, focus: String = "") -> void:

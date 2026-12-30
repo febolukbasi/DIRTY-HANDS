@@ -135,11 +135,35 @@ func link(a: String, b: String) -> void:
 	await frames(2)
 
 
+## Escape in the middle of whatever is going on: the clock, the speech and the fades must all stand still, then carry on.
+func freeze(what: String) -> void:
+	await press("pause")
+	ok(g.menu.on and get_tree().paused, "Escape pauses during " + what)
+	var was: Array = [g.hud.fade.color.a, g.hud.reveal, g.time, State.data.scene_id, g.mode]
+	await frames(150)
+	ok(was == [g.hud.fade.color.a, g.hud.reveal, g.time, State.data.scene_id, g.mode], "nothing moves while paused during " + what)
+	await click(g.menu.body, "Options")
+	await press("pause")
+	ok(g.menu.on, "Escape steps back out of options")
+	await press("pause")
+	ok(not g.menu.on and not get_tree().paused, "and out of the menu, during " + what)
+
+
 func opening() -> void:
+	ok(Settings.g("vol_master") <= 0.4, "the game starts quiet")
 	await click(g.pages.body, "Begin")
+	await frames(20)
+	await freeze("the opening titles")
+	await until(func() -> bool: return not g.busy and State.data.scene_id == "parlor" and g.hud.fade.color.a > 0.3, "the fade")
+	await freeze("a fade")
 	await until(walking, "the parlor")
 	ok(State.data.scene_id == "parlor", "the game starts in the parlor")
 	await rummage([])
+	g.talk_ui.start("vera")
+	await frames(12)
+	await freeze("a conversation")
+	g.talk_ui.finish()
+	await frames(5)
 	await chat("vera")
 	await press("notebook")
 	ok(g.notebook.root.visible, "the notebook opens")
@@ -147,14 +171,14 @@ func opening() -> void:
 	await frames(3)
 	ok(g.mode == Game.Mode.WALK, "and closes")
 	await press("pause")
-	ok(g.pages.root.visible, "pause opens")
-	await click(g.pages.body, "Options")
+	ok(g.menu.on and get_tree().paused, "pause opens and stops the world")
+	await click(g.menu.body, "Options")
 	for o: Array in Pages.OPTIONS:
 		if o[0] in ["fullscreen", "vsync"]:
 			continue
-		await click(g.pages.body, str(o[1]) + ":")
-	await click(g.pages.body, "Done")
-	await click(g.pages.body, "Save")
+		await click(g.menu.body, str(o[1]) + ":")
+	await click(g.menu.body, "Done")
+	await click(g.menu.body, "Save")
 	await until(walking, "play after saving")
 	var before: int = State.data.notes.size()
 	ok(State.load_game("manual"), "the save loads")
@@ -395,6 +419,15 @@ func hub() -> void:
 	await rummage(["tray"])
 	for who: String in ["inez", "holloway", "odile", "mara"]:
 		await chat(who)
+	g.enter("street")
+	await until(func() -> bool: return walking() and State.data.scene_id == "street", "the street")
+	ok(g.player.position.distance_to(Vector3(9.0, 0, 3.4)) < 1.0, "Silas comes out of the door he went in by")
+	var from: Vector3 = g.player.position
+	Input.action_press("forward")
+	await frames(90)
+	Input.action_release("forward")
+	ok(g.player.position.distance_to(from) > 1.5, "and can walk the street")
+	await chat("pip")
 	g.pages.files()
 	await frames(3)
 	ok(buttons(g.pages.body).size() >= 1, "the tray opens")

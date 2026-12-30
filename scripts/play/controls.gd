@@ -10,7 +10,7 @@ const MAP: Array = [
 	["touch", "Pick up, use, talk", [KEY_E], [JOY_BUTTON_A], []], ["jot", "Write it down", [KEY_Q], [JOY_BUTTON_X], []],
 	["focus", "Focus (hold)", [KEY_SHIFT], [], [JOY_AXIS_TRIGGER_LEFT, 1.0]], ["notebook", "Notebook", [KEY_TAB, KEY_N], [JOY_BUTTON_Y], []],
 	["crouch", "Crouch", [KEY_CTRL, KEY_C], [JOY_BUTTON_B], []], ["turn", "Turn it over (hold)", [KEY_SPACE], [], [JOY_AXIS_TRIGGER_RIGHT, 1.0]],
-	["cancel", "Back, pause", [KEY_ESCAPE], [JOY_BUTTON_START], []], ["pause", "", [KEY_ESCAPE], [JOY_BUTTON_START], []], ["quicksave", "Quick save", [KEY_F5], [], []], ["quickload", "Quick load", [KEY_F9], [], []]]
+	["cancel", "Step back", [KEY_X, KEY_BACKSPACE], [], []], ["pause", "", [KEY_ESCAPE], [JOY_BUTTON_START], []], ["quicksave", "Quick save", [KEY_F5], [], []], ["quickload", "Quick load", [KEY_F9], [], []]]
 
 
 static func install() -> void:
@@ -48,4 +48,4 @@ static func install() -> void:
 
 
 static func help() -> String:
-	return "[E / click] touch    [Q] write it down    [Shift / right mouse] focus    [Tab] notebook    [Ctrl] crouch    [Esc] pause"
+	return "[E / click] touch    [Q] write it down    [Shift / right mouse] focus    [Tab] notebook    [Ctrl] crouch    [X] step back    [Esc] pause, any time"

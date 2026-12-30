@@ -17,6 +17,7 @@ z_rota: Court agency rota. Four stenographers share the whole city between them.
 z_odile: Odile, who photographs for the police: "I never put legs in dust. I hold the camera like an adult."
 z_file: The Harrow Ferry report has a constable's signature at the bottom. A. Holloway. He's a captain now.
 @travel
+street | Out, on foot | do: time 1; clear at_home; goto street | say: It's raining. It's Vesper. I've stopped mentioning it.
 station | Constitution Street police station | when: at_home | do: time 9; clear at_home; goto station | say: Nine minutes, eight of them red lights.
 home | Home | when: !at_home | do: time 9; set at_home; goto apartment | say: Up four flights. The third-floor bulb has been out since spring, and I've grown to rely on it.
 @events
@@ -145,6 +146,42 @@ mara: I can wait. I've got a pension.
 mara: I'll print it, if you like. Then we'll both know.
 > show *
 mara: Is that a fact, or something you'd like to be one?
+@talk pip nolawyer
+> open
+pip: Courier! Late Courier! Oh, it's you. I'd give you one, but you're on page four.
+> again
+pip: Nothing new. It's all in here, mind, it only *feels* like nothing new.
+> ask news | What are they saying? | repeat
+pip: They're saying rain. {if !done:house_arrest}
+pip: They're saying that probation woman never blinked. They're saying you did. {if outcome:house_arrest:clean}
+pip: They're saying you had her and you dropped her. I said, he's got a lot to carry. {if outcome:house_arrest:collapse}
+pip: They're saying the wrong one's inside, over the laundry. I don't say it. I only sell it. {if outcome:house_arrest:wrong}
+pip: My sister sleeps with a poker, since the drainpipe. {if outcome:house_arrest:open}
+pip: Dead conjuror gets arrested. Best day I've had since the war. {if outcome:ninth_time:clean}
+pip: That Pike's giving autographs. Lovely manners. Something about his ears. {if outcome:ninth_time:collapse}
+pip: Chap who rang in his own murder's sitting up and taking soup. I had to read it twice. {if outcome:dead_by_eight:saved}
+pip: They've put clocks on the front page, and not one of them right. {if done:clocks}
+pip: Pier's opening again, come spring. I shan't go on the ghosts. {if done:low_season}
+> ask you | How long have you had this pitch?
+pip: Nineteen years. First thing I ever sold was the ferry. Three editions. I was hoarse for a week, and I bought shoes. {tell eyes_away}
+pip: I've never liked those shoes.
+> ask me | Anyone been asking about me?
+pip: Only the usual. Only someone wanted all your old notices. Back numbers. Paid by postal order, didn't leave a name. Lovely clear hand. {do set k_back_numbers}
+> fallback charm
+pip: Penny ha'penny, same as anyone.
+> fallback provoke
+pip: Get off my kerb.
+> fallback flatter
+pip: It's the voice. You're born with it.
+> fallback silence
+pip: ... LATE COURIER! Sorry. It builds up.
+> fallback lie
+pip: That's not what it says in here.
+> show *
+pip: That's yesterday's, that.
+@person pip Pip Larder | alto_bright | pockets
+{"sex":"f","h":1.58,"skin":"#cf9c82","age":0.6,"width":0.98,"nose":1.15,"cheek":1.1,"ruddy":1.4,"hair":"bob","hair_c":"#8a6a44","brow_thick":0.4,"iris":"#4a6a5a","curl":0.5,"outfit":{"kind":"coat","color":"#4a4a30","legs":"#3a3630","shirt":"#8a3a2e","length":0.35}}
+You buying?;;I'm not in it. I just sell it.;;It's the rain. My face does this.
 @person holloway Captain Arthur Holloway | bass_tired | stand
 {"sex":"m","h":1.83,"skin":"#c99a80","age":0.7,"width":1.05,"jaw":1.1,"nose":1.1,"fat":0.35,"ruddy":1.1,"hair":"short","hair_c":"#8d8880","brow_thick":0.5,"iris":"#56697a","curl":0.5,"build":1.12,"outfit":{"kind":"suit","color":"#1c2430","legs":"#1a1f28","shirt":"#c5c2b8","tie":"#3a1f22","buttons":3}}
 Is it the tie?;;You're costing me money, looking like that.;;Dismissed.
@@ -247,6 +284,86 @@ trunk_box -1.7,0,2.35 rot=180 id=notebooks
  fixed
  look My old notebooks. Everything I ever thought was worth a pencil.
  d 0,0.2,0,0.6 Every case I've closed is in here, and all the ones that closed themselves.
+@scene street
+name Constitution Street
+ambience rain_street
+music night
+floor_sound wet
+spawn -9.0,-3.4,-40
+from apartment -9.0,-3.4,-40
+from station 9.0,3.4,140
+enter silas: Four lamps, three working. The city's motto is "Enough".
+env sky=#111a21 ambient=#34464f ambient_energy=0.42 fog=0.03 fog_color=#8aa0ac exposure=1.12
+rain 0,9,0,42,11
+room 0,0 42x12 h=9 wall=brick floor=cobble wet_floor=true trim=false
+block stone_wet 0,0.0,-4.7 42,0.12,2.7
+block stone_wet 0,0.0,4.7 42,0.12,2.7
+house_b -16,0,-6
+house_a -6.4,0,-6
+house_c 1.4,0,-6
+house_d 11,0,-6
+house_c 19.6,0,-6
+house_a -17,0,6 rot=180
+house_d -7,0,6 rot=180
+house_c 2.6,0,6 rot=180
+house_b 11.2,0,6 rot=180
+house_a 20.4,0,6 rot=180
+house_b -21,0,0 rot=90
+house_b 21,0,0 rot=-90
+door -9.0,0.03,-5.82 id=home_door
+ name Gannet Row, number nine
+ fixed
+ look My door. Fourth bell up. The name on it's the last tenant's; I get a better class of letter.
+ use Go up | do: set at_home; time 1; goto apartment | sound: open
+door 11.2,0.03,5.82 rot=180 id=station_door
+ name Constitution Street police station
+ fixed
+ look A blue lamp, and a step worn down in the middle by people changing their minds.
+ use Go in | do: time 1; goto station | sound: open
+door 11,0.03,-5.82 id=grand_door
+ name The Grand Hotel, side entrance
+ fixed
+ look TRADE. I've been called worse.
+door -7,0.03,5.82 rot=180 id=courier_door
+ name The Vesper Courier
+ fixed
+ look Eleven years I went in by that door. They've changed the lock, which was thoughtful of them.
+street_lamp -12,0.06,-3.6
+street_lamp 3.2,0.06,-3.6
+street_lamp -3.0,0.06,3.6
+street_lamp 13.6,0.06,3.6
+lamp -12,3.6,-3.5 e=7 r=9
+lamp 3.2,3.6,-3.5 e=7 r=9
+lamp -3.0,3.6,3.5 e=7 r=9
+lamp 13.6,3.6,3.5 e=7 r=9
+neon 1.0,3.0,-5.2 e=4.5 r=6 shadow=false
+lamp 11.2,3.0,5.1 e=4 r=5 c=#5a9aff shadow=false
+lamp -4.8,1.9,-5.0 e=3.5 r=5 shadow=false
+car 6.0,0,-2.0 rot=90 id=parked
+ name A parked car
+ fixed
+ look A Halcyon Six. There's a parking ticket on it, and a second ticket on the first.
+news_stand -2.6,0.06,4.7 rot=180
+phone_box 6.6,0.06,4.7 rot=180 id=box
+ name A telephone box
+ fixed
+ look It smells of coins and apologies.
+ use Lift the receiver: The dialling tone. It's the only thing in Vesper that's always in. | when: !k_boxed | do: set k_boxed
+bin -14.2,0.06,-4.9
+bin 0.4,0.06,4.9 rot=40
+crate -13.4,0.06,5.0 rot=12
+puddle -5.0,0.006,0.6 s=1.6
+puddle 2.4,0.006,1.6 s=1.2
+puddle 9.4,0.006,-0.4 s=1.8
+puddle -12.0,0.006,1.2 s=1.3
+bentwood_chair -15.6,0.06,5.0 rot=165 id=street_chair
+ when k_back_numbers
+ name A chair
+ fixed
+ look Somebody's thrown out a perfectly good chair. It's facing my window.
+person pip pockets -2.6,3.6 yaw=180
+ head Weather, mostly. She's got a laugh line for every edition.
+ hand_l Fingerless gloves. The ink's gone into the prints; she could be booked by leaning on the desk.
 @scene station
 name Constitution Street
 ambience rain_window
@@ -258,7 +375,7 @@ env sky=#1a262e ambient=#3c4a50 ambient_energy=0.45 fog=0.02 fog_color=#a7b6bc e
 room 0,0 9x6.4 h=3.4 wall=plaster_green floor=tile_floor ceil=plaster_cream dado=wood_dark
 open s -3.2 fill=door id=way_out
  name The street
- travel
+ travel Go out
 open n -2.4 fill=window_factory y=1.3
 open n 0.6 fill=window_factory y=1.3
 lamp -1.4,1.5,-1.4 e=2.4
