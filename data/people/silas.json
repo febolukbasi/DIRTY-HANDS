@@ -1,0 +1,36 @@
+{
+ "name": "Silas Crane",
+ "voice": "tenor_wry",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.8,
+  "skin": "#d0a78c",
+  "age": 0.28,
+  "crook": 0,
+  "width": 0.96,
+  "jaw": 1.0,
+  "cheek": 1.0,
+  "nose": 1.0,
+  "nose_w": 0.95,
+  "lips": 1.0,
+  "ruddy": 0.3,
+  "hair": "short",
+  "hair_c": "#2e211a",
+  "part": 2.4,
+  "brow_thick": 0.36,
+  "iris": "#59707a",
+  "stubble": 0.2,
+  "curl": 0.4,
+  "outfit": {
+   "kind": "suit",
+   "color": "#1f2226",
+   "legs": "#1c1e22",
+   "shirt": "#c9c3b4",
+   "tie": "#26313a",
+   "buttons": 3
+  }
+ }
+}

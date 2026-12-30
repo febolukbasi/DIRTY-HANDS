@@ -1,0 +1,40 @@
+{
+ "name": "Augustin Dray",
+ "voice": "bass_gravel",
+ "poses": [
+  "sit_knees"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.86,
+  "skin": "#7a4f38",
+  "age": 0.8,
+  "width": 1.08,
+  "jaw": 1.18,
+  "chin": 1.1,
+  "nose": 0.95,
+  "nose_w": 1.4,
+  "brow": 1.35,
+  "neck": 1.25,
+  "fat": 0.25,
+  "ruddy": 0.3,
+  "hair": "short",
+  "hair_c": "#77726b",
+  "hairline": 8.2,
+  "stubble": 0.35,
+  "brow_thick": 0.45,
+  "brow_c": "#4a4541",
+  "iris": "#22140c",
+  "hand": 1.18,
+  "knuckle": 1.4,
+  "build": 1.14,
+  "curl": 0.8,
+  "outfit": {
+   "kind": "shirt",
+   "color": "#8b8576",
+   "vest_c": "#2e2622",
+   "legs": "#25262a",
+   "collar": true
+  }
+ }
+}

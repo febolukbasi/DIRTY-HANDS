@@ -1,0 +1,32 @@
+{
+ "name": "Edmund Lisle",
+ "voice": "tenor_dry",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.7,
+  "skin": "#d2a88c",
+  "age": 0.9,
+  "width": 0.95,
+  "jaw": 0.88,
+  "nose": 1.15,
+  "cheek": 1.05,
+  "ruddy": 0.3,
+  "hair": "sides",
+  "hair_c": "#b7b2a6",
+  "moustache": true,
+  "brow_thick": 0.5,
+  "brow_c": "#9a958b",
+  "iris": "#6b7f86",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "suit",
+   "color": "#3a332a",
+   "legs": "#2d2822",
+   "shirt": "#cfc8b4",
+   "tie": "#31404a"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Inez Rook",
+ "voice": "alto_dry",
+ "poses": [
+  "pockets"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.72,
+  "skin": "#a8714f",
+  "age": 0.35,
+  "width": 0.96,
+  "jaw": 0.95,
+  "cheek": 1.1,
+  "nose": 1.0,
+  "lips": 1.12,
+  "ruddy": 0.3,
+  "hair": "bob",
+  "hair_c": "#15100e",
+  "part": 2.6,
+  "brow_thick": 0.36,
+  "brow": 1.05,
+  "iris": "#2b1a10",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2b2f36",
+   "length": 0.45,
+   "shirt": "#8e8a80",
+   "tie": "#4a1a1c",
+   "legs": "#17181b",
+   "buttons": 3,
+   "v": 0.02
+  }
+ }
+}

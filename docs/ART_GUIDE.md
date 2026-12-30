@@ -31,7 +31,14 @@ Material names are shared by every model (`wood_dark`, `leather_ox`...), so repl
 Bevel everything (3-8 mm). Nothing perfectly aligned, except when a character would align it. Props in odd groups. Every surface has something on it that says who lives there.
 
 ## People
+**Crooked on purpose (player's direction).** Faces are carved, uneven and slightly wrong: one eye lower, nose off true, mouth a little askew.
+Rough chisel marks stay. It should be faintly creepy in lamplight, and never polished away. Each person's `look.crook` (0-1) sets how much.
+Asymmetry is character, not evidence: a clue on a face is always a *thing* (a plaster, a stain, a pale band), never a lopsided feature.
+Fix only technical faults: holes, jagged cloth edges, hair floating off the head.
+
 Heads 5% large, hands 8% large (they must be readable). Wet, highlighted eyes. Strong planes on cheek and brow. Clothes in big folds. Each person has one silhouette feature and one hand feature.
+
+**Silas is the exception (player's direction).** He is normal looking: `crook` 0, even features, clean surface. In mirrors and photographs he is the only straight line in the room.
 
 ## Camera
 FOV 68, 48 in Focus, 34 in interrogation. Two-shots off-centre. Grain 0.03, soft vignette. AgX tonemapping.
@@ -41,3 +48,11 @@ Paper, ink, typewriter and handwriting. No floating markers, no meters, no icons
 
 ## The rule of the chair
 Never frame it, never sting it with music, never comment on it first.
+
+## Performance budget (hard rule: no lag on High)
+Target: High preset, 1080p, 60 FPS on a mid-range PC, with headroom. Unverified until measured on real hardware.
+- Per view: under 1.5 M triangles after LOD, under 900 draw calls, at most 6 shadow-casting lights (nearest win).
+- People under 90 k triangles each, with automatic LOD. Props under 15 k.
+- Costly effects (SDFGI, SSIL, SSR, fog) each have their own step in the presets. Dynamic resolution steps in before frames are dropped.
+- Everything is loaded and shaders are warmed up behind the fade between scenes, never during play.
+- The menu has an FPS readout and a benchmark that writes its result to a file.

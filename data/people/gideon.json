@@ -1,0 +1,33 @@
+{
+ "name": "Gideon Farrow",
+ "voice": "",
+ "poses": [
+  "slump",
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.74,
+  "skin": "#cdb7a0",
+  "age": 0.6,
+  "width": 1.02,
+  "jaw": 1.0,
+  "fat": 0.4,
+  "nose": 1.05,
+  "hair": "slick",
+  "hair_c": "#1f1a17",
+  "stubble": 0.5,
+  "brow_thick": 0.4,
+  "iris": "#4a4a42",
+  "dead": true,
+  "wound": true,
+  "barefoot": true,
+  "curl": 0.4,
+  "outfit": {
+   "kind": "shirt",
+   "color": "#b9b1a0",
+   "legs": "#3b3a3c",
+   "collar": true
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+"name": "Pier Nine, the Lisle boathouse",
+"ambience": ["rain_roof", "sea"], "music": "tide",
+"spawn": {"at": [0, 0, 3.3], "yaw": 0},
+"env": {"sky": "#131b20", "ambient": "#2c3b45", "ambient_energy": 0.3, "fog": 0.05, "fog_color": "#6f8794", "exposure": 1.1},
+"water": {"mode": "tide", "from": -1.15, "to": 0.09, "start": "16:20", "end": "17:10", "size": [12, 12]},
+"rooms": [
+ {"at": [0, 0], "size": [7, 8.4], "h": 3.6, "wall": "wood_wall", "floor": "", "ceil": "wood_wall", "skip": ["n"], "trim": false,
+  "open": [{"side": "s", "x": 0, "w": 1.0, "h": 2.1, "y": 0, "fill": "door_service"}, {"side": "w", "x": 0.4, "w": 1.9, "h": 1.3, "y": 1.4, "fill": "window_factory"}]}
+],
+"blocks": [
+ {"mat": "stone_wet", "at": [-2.12, -0.75, 0.0], "size": [2.76, 1.5, 8.4]}, {"mat": "stone_wet", "at": [2.12, -0.75, 0], "size": [2.76, 1.5, 8.4]},
+ {"mat": "stone_wet", "at": [0, -0.75, 2.45], "size": [1.5, 1.5, 3.5]}, {"mat": "stone_wet", "at": [0, -0.75, -2.45], "size": [1.5, 1.5, 3.5]},
+ {"mat": "stone_wet", "at": [0, -2.0, 0], "size": [5, 0.4, 5]},
+ {"mat": "wood_dark", "at": [0, 3.3, -2.5], "size": [7, 0.2, 0.2]}, {"mat": "wood_dark", "at": [0, 3.3, 0], "size": [7, 0.2, 0.2]}, {"mat": "wood_dark", "at": [0, 3.3, 2.5], "size": [7, 0.2, 0.2]},
+ {"mat": "wood_dark", "at": [-3.3, 1.7, -4.1], "size": [0.24, 3.4, 0.24]}, {"mat": "wood_dark", "at": [3.3, 1.7, -4.1], "size": [0.24, 3.4, 0.24]}
+],
+"lights": [
+ {"type": "window", "at": [-0.5, 4.2, -10], "to": [0, 0, 0], "color": "#8fb3c9", "energy": 14, "angle": 32, "range": 20, "shadow": true},
+ {"type": "window", "at": [-6.5, 3.4, 0.4], "to": [0, 0, 0.2], "color": "#8fb3c9", "energy": 7, "angle": 26, "range": 12, "shadow": true},
+ {"type": "flicker", "at": [1.55, 0.72, 1.1], "color": "#ffa552", "energy": 2.4, "range": 5, "shadow": true}
+],
+"props": [
+ {"m": "hatch", "at": [0, 0, 0], "id": "hatch", "x": {"name": "The hatch", "fixed": true, "look": "Six planks, two straps, and a new padlock on a very old hasp.", "details": [{"at": [0, 0.17, 0], "r": 0.5, "say": "Someone's knocking underneath. In four-four."}, {"at": [0.3, 0.18, 0.5], "r": 0.2, "say": "Ironmonger's brass. Still has the price on."}], "use": {"label": "Lift it", "when": "hatch_open", "else_say": "silas: Locked. Of course it's locked. He sells locks.", "do": ["set edmund_out", "emit hatch_lift"]}}},
+ {"m": "padlock", "at": [0.3, 0.2, 0.56], "rx": -70, "s": 1.7, "hide_when": "hatch_open", "id": "padlock", "x": {"name": "A padlock", "look": "Lisle & Co., four pins, one and six.", "lock": {"pins": 4, "tight": 0.5, "do": ["set hatch_open", "method breakin 1", "emit unlocked"]}, "break": {"needs": "crowbar", "hits": 4, "label": "Lever it off", "do": ["set hatch_open", "set forced_hatch", "method force 1", "time 1", "emit unlocked"]}}},
+ {"m": "rowboat", "at": [-2.3, 0.02, -1.2], "rot": 8, "id": "boat", "x": {"name": "A rowing boat", "fixed": true, "look": "Called VERA. The paint's fresh every year, on the name only."}},
+ {"m": "oar", "at": [-3.2, 0.1, 1.5], "rx": -12, "rz": -5}, {"m": "oar", "at": [-3.1, 0.1, 1.75], "rx": -11, "rz": -4},
+ {"m": "crate", "at": [1.6, 0, 1.15], "rot": 12}, {"m": "crate", "at": [2.45, 0, 1.6], "rot": -20}, {"m": "crate", "at": [2.4, 0.5, 1.6], "rot": 6, "s": 0.85},
+ {"m": "lantern", "at": [1.55, 0.5, 1.1], "id": "lantern", "x": {"name": "A lantern", "look": "Lit, and set down carefully. He took it back from him first."}},
+ {"m": "crowbar", "at": [2.3, 0.94, 1.55], "rx": 88, "rot": 30, "hide_when": "item:crowbar", "id": "crowbar", "x": {"name": "A crowbar", "look": "The ironmonger's friend.", "take": ["item crowbar"]}},
+ {"m": "barrel", "at": [2.7, 0, -1.4]}, {"m": "barrel", "at": [2.3, 0, -2.1], "rot": 40}, {"m": "rope_coil", "at": [1.5, 0, -2.6]}, {"m": "rope_coil", "at": [2.7, 0.83, -1.4], "s": 0.9},
+ {"m": "umbrella_stand", "at": [3.1, 0, 2.6]},
+ {"m": "pipe_wall", "at": [1.05, -1.0, -0.72], "id": "pipe", "x": {"name": "A drain pipe", "fixed": true, "look": "Tapping. Metronome-steady, about sixty to the minute. A little slower than it was."}}
+],
+"people": [
+ {"who": "edmund", "at": [1.35, 0, 0.35], "yaw": 150, "pose": "stand", "when": "edmund_out", "wet": true, "look_at_player": true, "auto_talk": true, "details": {
+   "hand_r": {"say": "A teaspoon. He's bent it, on the pipe, keeping time."}, "head": {"say": "He's squinting at me, politely. He thinks I might be a coat."}, "feet": {"say": "Soaked to the ribs. There's a line on his waistcoat where the sea got to."}, "chest": {"say": "His tie's straight. He straightened it in the dark."}}}
+]
+}

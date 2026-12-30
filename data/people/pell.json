@@ -1,0 +1,33 @@
+{
+ "name": "Lucian Pell",
+ "voice": "tenor_smooth",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.84,
+  "skin": "#dcb8a0",
+  "age": 0.3,
+  "width": 0.94,
+  "jaw": 1.02,
+  "chin": 1.25,
+  "nose": 1.08,
+  "nose_w": 0.88,
+  "hair": "slick",
+  "hair_c": "#5a3d1e",
+  "hairline": 7.8,
+  "brow_thick": 0.34,
+  "brow_h": 0.25,
+  "iris": "#4d7a86",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "suit",
+   "color": "#5d4a35",
+   "legs": "#54432f",
+   "shirt": "#d5cfc0",
+   "tie": "#7a5a1c",
+   "buttons": 3
+  }
+ }
+}

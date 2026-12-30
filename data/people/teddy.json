@@ -1,0 +1,33 @@
+{
+ "name": "Teddy Marsh",
+ "voice": "tenor_young",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.78,
+  "skin": "#dcb096",
+  "age": 0.05,
+  "width": 0.93,
+  "jaw": 0.85,
+  "chin": 0.8,
+  "nose": 0.92,
+  "ruddy": 1.0,
+  "freckles": 0.8,
+  "hair": "curls",
+  "hair_c": "#8a4a1e",
+  "brow_thick": 0.34,
+  "brow_h": 0.2,
+  "iris": "#5c6f4a",
+  "curl": 0.35,
+  "build": 0.9,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#5a4a35",
+   "legs": "#2a2c30",
+   "shirt": "#7f8d92",
+   "buttons": 3
+  }
+ }
+}

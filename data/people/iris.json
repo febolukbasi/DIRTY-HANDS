@@ -1,0 +1,55 @@
+{
+ "name": "Iris Bellamy",
+ "voice": "alto_precise",
+ "poses": [
+  "clip"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.68,
+  "skin": "#e0bba4",
+  "age": 0.35,
+  "width": 0.92,
+  "jaw": 0.88,
+  "cheek": 1.08,
+  "nose": 1.02,
+  "nose_w": 0.82,
+  "lips": 0.9,
+  "ruddy": 0.35,
+  "lipstick": "#8a3030",
+  "hair": "waves",
+  "hair_c": "#2b1712",
+  "part": -2.4,
+  "brow_thick": 0.26,
+  "brow_h": 0.15,
+  "iris": "#5f7466",
+  "curl_r": 0.35,
+  "curl_l": [
+   0.8,
+   0.9,
+   0.9,
+   0.9
+  ],
+  "marks_l": [
+   {
+    "at": [
+     3.5,
+     -9.6,
+     3.2
+    ],
+    "r": 1.25,
+    "c": "#d9b48e"
+   }
+  ],
+  "outfit": {
+   "kind": "coat",
+   "color": "#4d3d33",
+   "length": 0.36,
+   "shirt": "#c4bba6",
+   "legs": "#241c1a",
+   "buttons": 4,
+   "hem_wet": true,
+   "v": 0.05
+  }
+ }
+}

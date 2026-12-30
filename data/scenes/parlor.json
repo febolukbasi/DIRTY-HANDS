@@ -1,0 +1,77 @@
+{
+"name": "9 Tern Street, the parlor",
+"ambience": ["rain_window", "clock"], "music": "parlor",
+"spawn": {"at": [-1.9, 0, 1.7], "yaw": -35},
+"env": {"sky": "#26343d", "ambient": "#3a4a55", "ambient_energy": 0.35, "fog": 0.022, "fog_color": "#8fa3b0", "exposure": 1.05},
+"rooms": [
+ {"at": [0, 0], "size": [6.6, 5.4], "h": 3.1, "wall": "wallpaper", "floor": "floor_wood", "ceil": "plaster_cream", "dado": "wood_dark",
+  "open": [
+   {"side": "n", "x": -1.25, "w": 1.3, "h": 1.92, "y": 0.72, "fill": "window_tall"},
+   {"side": "n", "x": 1.25, "w": 1.3, "h": 1.92, "y": 0.72, "fill": "window_tall"},
+   {"side": "s", "x": -1.9, "w": 1.0, "h": 2.1, "y": 0, "fill": "door", "id": "front_door", "x_": {"name": "The front door", "use": {"label": "Leave", "travel": true}}}
+  ]}
+],
+"lights": [
+ {"type": "window", "at": [-1.25, 1.9, -5.2], "to": [-0.7, 0.2, 0.6], "color": "#9fc0d6", "energy": 9, "angle": 27, "range": 13, "shadow": true},
+ {"type": "window", "at": [1.25, 1.9, -5.2], "to": [1.0, 0.2, 0.6], "color": "#9fc0d6", "energy": 9, "angle": 27, "range": 13, "shadow": true},
+ {"type": "omni", "at": [2.55, 1.5, -2.05], "color": "#ffb46b", "energy": 2.6, "range": 5, "shadow": true},
+ {"type": "omni", "at": [-2.75, 1.7, -1.75], "color": "#ffb46b", "energy": 1.5, "range": 4, "shadow": true},
+ {"type": "fire", "at": [2.85, 0.35, 0.2], "color": "#ff7a33", "energy": 1.7, "range": 4, "shadow": false},
+ {"type": "omni", "at": [1.72, 1.2, 2.2], "color": "#ffc07f", "energy": 0.8, "range": 3, "shadow": false}
+],
+"props": [
+ {"m": "rug_big", "at": [0.7, 0, 0.1]},
+ {"m": "curtain_rail", "at": [-1.25, 2.86, -2.56], "s": 0.72}, {"m": "curtain_rail", "at": [1.25, 2.86, -2.56], "s": 0.72},
+ {"m": "curtain", "at": [-2.12, 0.05, -2.55], "sy": 1.1}, {"m": "curtain", "at": [-0.42, 0.05, -2.55], "sy": 1.1}, {"m": "curtain", "at": [0.42, 0.05, -2.55], "sy": 1.1}, {"m": "curtain", "at": [2.12, 0.05, -2.55], "sy": 1.1},
+ {"m": "piano", "at": [-2.93, 0, 0.1], "rot": 90, "id": "piano", "x": {"name": "The piano", "fixed": true, "look": "Bechstein. In tune to the point of smugness.", "details": [
+   {"at": [0, 0.74, 0.3], "r": 0.35, "say": "Middle C is worn to the wood. He tests everything from there."}],
+   "use": {"label": "Play a note", "sound": "piano_note", "say": "silas: ... Yes. That's a piano."}}},
+ {"m": "piano_stool", "at": [-2.3, 0, 0.1], "rot": 84},
+ {"m": "metronome", "at": [-2.95, 1.285, 0.5], "rot": 74, "id": "metronome", "tick": true, "x": {"name": "A metronome", "look": "Still ticking. It's the only thing in the room that's sure of itself.", "details": [
+   {"at": [0.07, 0.06, 0.0], "r": 0.035, "note": "v_metronome"}, {"at": [0, 0.1, 0.05], "r": 0.08, "note": "v_metronome"}],
+   "smell": {"say": "Lemon oil. And, on the winding key, iron."}, "use": {"label": "Stop it", "do": ["set metronome_stopped"], "say": "silas: ... Oh, that's much worse."}}},
+ {"m": "spectacles", "at": [-2.93, 1.285, 0.14], "rot": 100, "id": "specs", "x": {"name": "Spectacles", "look": "Tortoiseshell would have been vain. Brass.", "details": [{"at": [-0.034, 0.023, 0.02], "r": 0.03, "note": "v_glasses"}, {"at": [0, 0.026, -0.06], "r": 0.05, "say": "One arm bent and bent back. He sits on them. He wears them daily, then."}], "smell": {"say": "Hair oil. Bay rum."}}},
+ {"m": "photo_frame", "at": [-2.95, 1.285, -0.35], "rot": 112, "id": "photo", "text": [{"at": [0, 0.085, 0.0035], "size": 7, "str": "", "img": "boathouse_photo", "w": 0.176, "h": 0.128}], "x": {"name": "A photograph", "look": "Two boys, one boathouse, forty shades of grey.", "details": [{"at": [0, 0.08, 0.0], "r": 0.11, "note": "v_photo"}], "open": {"label": "Turn it over", "say": "In pencil, a child's hand: \"Eddie, Corwin, and the Oubliette.\"", "note": "v_photo"}}},
+ {"m": "book_stack", "at": [-2.9, 1.285, -0.62], "rot": 80},
+ {"m": "side_table", "at": [-2.8, 0, -1.8], "rot": 90}, {"m": "lamp_table", "at": [-2.8, 0.68, -1.8], "id": "", "lit": true, "s": 1.2},
+ {"m": "plant", "at": [0, 0, -2.3], "s": 1.5},
+ {"m": "lamp_floor", "at": [2.75, 0, -2.2], "lit": true},
+ {"m": "fireplace", "at": [3.15, 0, 0.2], "rot": -90},
+ {"m": "mantel_clock", "at": [3.08, 1.13, 0.2], "rot": -90, "clock": true, "id": "mantel_clock", "x": {"name": "The mantel clock", "fixed": true, "look": "It keeps excellent time. That's going to be a pity.", "details": [{"at": [0, 0.17, 0.06], "r": 0.1, "say": "$CLOCK by the mantel. I've no reason to doubt it."}]}},
+ {"m": "teapot", "at": [3.05, 1.13, -0.42], "rot": 200, "s": 0.8},
+ {"m": "photo_frame", "at": [3.05, 1.13, 0.68], "rot": -70, "id": "wedding", "x": {"name": "A wedding photograph", "look": "She's laughing at something out of frame. He's looking at her as if she were in tune.", "details": [{"at": [0, 0.08, 0], "r": 0.11, "say": "The brother's at the edge, holding both their hats. Someone always is."}]}},
+ {"m": "picture_frame", "at": [3.24, 1.62, 0.2], "rot": -90, "paint": "sea"},
+ {"m": "picture_frame", "at": [-3.22, 1.75, 0.1], "rot": 90, "paint": "harbor"},
+ {"m": "picture_frame", "at": [0.0, 1.55, -2.65], "rot": 0, "s": 0.62, "paint": "bird"},
+ {"m": "armchair", "at": [1.75, 0, -0.95], "rot": -62},
+ {"m": "armchair", "at": [1.95, 0, 1.3], "rot": -122, "id": "his_chair", "x": {"name": "Edmund's chair", "fixed": true, "look": "The seat has a man-shaped opinion.", "details": [{"at": [-0.38, 0.62, 0.1], "r": 0.2, "say": "Right arm worn through by a tapping finger. Four to the bar."}, {"at": [0, 0.5, 0.1], "r": 0.25, "say": "Biscuit crumbs, this morning's. She hasn't swept them. She hasn't been told to, yet."}]}},
+ {"m": "tea_table", "at": [0.65, 0, 0.15], "rot": 8},
+ {"m": "teapot", "at": [0.55, 0.5, 0.0], "rot": 130},
+ {"m": "teacup", "at": [0.36, 0.5, 0.26], "rot": 40, "id": "cup_mine", "x": {"name": "Your tea", "look": "Strong enough to hold an opinion.", "smell": {"say": "Assam, and something she's not telling the Assam."}}},
+ {"m": "teacup", "at": [0.93, 0.5, 0.24], "rot": -30, "id": "cup_his", "x": {"name": "The other cup", "look": "Still hot. Nobody's touched it.", "details": [{"at": [0, 0.05, 0], "r": 0.06, "note": "v_cups"}], "smell": {"say": "Two sugars. You can smell it from here."}}},
+ {"m": "paper_sheet", "at": [0.7, 0.501, 0.28], "rot": 14, "id": "facts", "text": [{"at": [0, 0.002, 0], "flat": true, "size": 5, "font": "type", "w": 0.17, "str": "FOR THE COURIER, evening edition\n\nLISLE, Edmund. Aged 63.\nPiano tuner, of Tern Street.\nDrowned this evening while\nwalking. Body recovered.\nHusband of Vera.\nBrother of Corwin.\nNo flowers. No viewing.\n\n                      C. Lisle"}], "x": {"name": "Corwin's typed facts", "look": "Ironmonger's typing: every letter hit as if it owed him something.", "details": [{"at": [0, 0, -0.02], "r": 0.07, "note": "v_paper"}, {"at": [0, 0, 0.09], "r": 0.05, "say": "\"No viewing.\" Underlined by the ribbon, not by him. He went over it twice."}], "smell": {"say": "Machine oil. Paraffin."}}},
+ {"m": "chair_wood", "at": [-0.45, 0, 0.55], "rot": 105},
+ {"m": "satchel", "at": [-0.85, 0, 0.85], "rot": 60, "id": "satchel", "x": {"name": "Your satchel", "fixed": true, "look": "Mine. Six pencils, a pork pie, and the post.", "open": {"label": "Look at the post", "say": "One envelope, unopened. I've had my cup on it. It'll keep till tomorrow.", "note": "v_envelope", "do": ["set k_saw_envelope"]}}},
+ {"m": "coat_stand", "at": [-0.35, 0, 2.62], "rot": 180},
+ {"m": "overcoat", "at": [-0.47, 0, 2.54], "rot": 180, "id": "coat", "x": {"name": "A man's overcoat", "fixed": true, "look": "Heavy. The kind you'd miss.", "details": [{"at": [0, 1.2, 0], "r": 0.6, "note": "v_coat"}], "open": {"label": "Go through the pockets", "say": "A tuning fork, a peppermint, and a list: \"V. -- wool, stamps, say something nice.\"", "do": ["method breakin 0.5"]}}},
+ {"m": "hat", "at": [-0.02, 1.75, 2.5], "rot": 0, "rx": 65, "id": "hat", "x": {"name": "His hat", "look": "Bone dry. So was he, when he left it.", "details": [{"at": [0, 0.05, 0], "r": 0.2, "note": "v_coat"}]}},
+ {"m": "walking_stick", "at": [-0.86, 0, 2.52], "rx": 6, "id": "stick", "x": {"name": "A walking stick", "look": "Ferrule worn on the one side. He leans left.", "details": [{"at": [0, 0.5, 0], "r": 0.6, "note": "v_coat"}]}},
+ {"m": "umbrella_stand", "at": [-1.12, 0, 2.45]},
+ {"m": "umbrella_small", "at": [-1.17, 0.06, 2.45], "rx": 5, "rz": 5, "wet": true, "id": "umb_small", "x": {"name": "A lady's umbrella", "look": "Wet. Hers, by the initials.", "details": [{"at": [0, 0.3, 0], "r": 0.4, "note": "v_umbrella"}], "smell": {"say": "Rain, lavender. The drips come from the other one, onto it."}}},
+ {"m": "umbrella_big", "at": [-1.06, 0.06, 2.46], "rx": 4, "rz": -6, "wet": true, "id": "umb_big", "x": {"name": "A big black umbrella", "look": "Wetter than the other. Somebody's walked here under this.", "details": [{"at": [0.0, 0.85, 0], "r": 0.08, "note": "v_rust"}, {"at": [0.03, 0.62, 0.02], "r": 0.05, "note": "v_rust"}, {"at": [0, 0.02, 0], "r": 0.09, "note": "v_rust"}, {"at": [0, 0.35, 0], "r": 0.2, "note": "v_umbrella"}], "smell": {"say": "Paraffin, and low tide."}}},
+ {"m": "key_board", "at": [0.62, 1.4, 2.68], "rot": 180, "id": "keys", "text": [{"at": [-0.2, 0.182, 0.003], "size": 3, "font": "type", "str": "FRONT"}, {"at": [-0.1, 0.182, 0.003], "size": 3, "font": "type", "str": "COAL"}, {"at": [0, 0.182, 0.003], "size": 3, "font": "type", "str": "PIANO"}, {"at": [0.1, 0.182, 0.003], "size": 2.6, "font": "type", "str": "BOATHOUSE"}, {"at": [0.2, 0.182, 0.003], "size": 3, "font": "type", "str": "SHED"}], "x": {"name": "The key board", "fixed": true, "look": "A house that labels things. God bless them.", "details": [{"at": [0.1, 0.13, 0.02], "r": 0.05, "note": "v_hook"}, {"at": [-0.05, 0.08, 0.02], "r": 0.12, "say": "Front, coal, piano. He locks the piano."}, {"at": [0.2, 0.08, 0.02], "r": 0.045, "say": "Shed. Rusted to the hook. Nobody has wanted a rake in years."}]}},
+ {"m": "side_table", "at": [1.72, 0, 2.4], "rot": 180},
+ {"m": "telephone", "at": [1.66, 0.68, 2.42], "rot": 180, "id": "phone", "x": {"name": "The telephone", "fixed": true, "look": "She's moved the chair next to it. She's been sitting here.", "details": [{"at": [0, 0.06, 0.05], "r": 0.1, "say": "No smears on the receiver but hers. She's only been rung, not ringing."}], "use": {"label": "Ring the harbor office", "do": ["set rang_harbor"], "say": "A voice like wet gravel: \"High water at Nine? Ten past five. If you're planning on standing in it, wear a hat.\"", "note": "v_tide"}}},
+ {"m": "lamp_table", "at": [1.86, 0.68, 2.45], "lit": true, "s": 0.8},
+ {"m": "tide_table", "at": [1.72, 1.3, 2.68], "rot": 180, "id": "tides", "text": [{"at": [0, 0.2, 0.004], "size": 5.4, "font": "type", "w": 0.27, "str": "HARBOR OFFICE, VESPER\nTIDES, PIER NINE - OCTOBER\n\n 11   LOW 09.02  HIGH 15.21\n 12   LOW 09.55  HIGH 16.14\n 13   LOW 10.50  HIGH 17.10\n 14   LOW 11.48  HIGH 18.09\n 15   LOW 12.51  HIGH 19.12\n 16   LOW 13.58  HIGH 20.17"}, {"at": [0.02, 0.213, 0.0045], "ring": [0.12, 0.013]}], "x": {"name": "A tide table", "fixed": true, "look": "Harbor Office issue. Hung straight, with a spirit level, I shouldn't wonder.", "details": [{"at": [0.02, 0.21, 0], "r": 0.07, "note": "v_tide"}, {"at": [0, 0.35, 0], "r": 0.07, "say": "Pier Nine. Not the ferry pier. I'd have thought they'd want the ferry pier."}]}},
+ {"m": "bookshelf", "at": [2.72, 0, 2.52], "rot": 180, "id": "books", "x": {"name": "The bookshelf", "fixed": true, "look": "Hymnals, a history of the pianoforte in six volumes, and one novel with its spine turned in.", "details": [{"at": [0, 1.2, 0.1], "r": 0.5, "say": "The novel is \"The Duke's Surrender.\" There are two bookmarks in it. They're reading it together."}]}}
+],
+"people": [
+ {"who": "vera", "at": [1.72, 0, -0.9], "yaw": -62, "pose": "sit_low", "look_at_player": true, "details": {
+   "head": {"say": "She's put her good earrings on. For the paper. One's a clip and one isn't.", "at": ""},
+   "hand_l": {"say": "Wedding ring, loose. She's turned it so often the skin's shiny. She stopped when I looked."},
+   "hand_r": {"say": "Her hand's still round the spoon. It's stirring. There's no cup under it."},
+   "chest": {"say": "Black dress, camphor, last worn for a queen."},
+   "feet": {"say": "Slippers, dry. She hasn't been past the mat."}}}
+]
+}

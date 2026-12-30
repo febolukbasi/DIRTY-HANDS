@@ -1,0 +1,51 @@
+{
+ "name": "Vera Lisle",
+ "voice": "alto_soft",
+ "poses": [
+  "sit_low"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.63,
+  "skin": "#d9b49a",
+  "age": 0.75,
+  "width": 0.95,
+  "jaw": 0.9,
+  "lips": 0.85,
+  "nose": 0.95,
+  "nose_w": 0.85,
+  "ruddy": 0.6,
+  "hair": "bun",
+  "hair_c": "#8d857a",
+  "hairline": 7.0,
+  "brow_thick": 0.28,
+  "brow_c": "#6a5f55",
+  "iris": "#51697a",
+  "curl_r": [
+   0.9,
+   1,
+   1.1,
+   1.1
+  ],
+  "curl_l": 0.5,
+  "marks_l": [
+   {
+    "at": [
+     -0.95,
+     -11.2,
+     0
+    ],
+    "r": 0.98,
+    "c": "#a8852f"
+   }
+  ],
+  "outfit": {
+   "kind": "dress",
+   "color": "#15141a",
+   "length": 0.2,
+   "collar_c": "#cfc6b2",
+   "legs": "#2b2624",
+   "shoes": "#3b2a30"
+  }
+ }
+}

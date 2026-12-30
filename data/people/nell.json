@@ -1,0 +1,33 @@
+{
+ "name": "Nell Farrow",
+ "voice": "alto_tired",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.62,
+  "skin": "#cfa389",
+  "age": 0.5,
+  "width": 0.98,
+  "jaw": 0.95,
+  "cheek": 1.05,
+  "lips": 0.95,
+  "ruddy": 0.9,
+  "hair": "topbun",
+  "hair_c": "#6b3a1e",
+  "brow_thick": 0.32,
+  "iris": "#4c5a35",
+  "curl": 0.75,
+  "knuckle": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#4a5a62",
+   "apron": "#b5ad98",
+   "length": 0.38,
+   "legs": "#3a322d",
+   "shoes": "#59463a",
+   "collar_c": "#9aa09a"
+  }
+ }
+}

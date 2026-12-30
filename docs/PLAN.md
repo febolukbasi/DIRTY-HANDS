@@ -26,3 +26,11 @@
 ## Testing
 Headless: data validation, essential conclusions keep standing when any one clue (and any two) is removed, exhaustive/random play to prove every state reaches an outcome, and every outcome is reachable.
 Rendered: scripted camera shots through software Vulkan, inspected by eye.
+
+## Added on request
+- Silas looks normal; everyone else is slightly crooked.
+- Smooth play on High is a requirement: budgets in the art guide, dynamic resolution, FPS readout, benchmark.
+- Case replay after an ending: what you wrote down, what you walked past (never the main mystery).
+- Radio that reports and gossips about what the player did.
+- Side obituaries: short, optional portraits of strangers, solved by noticing.
+- "Previously" recap when a save is loaded.

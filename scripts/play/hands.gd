@@ -1,0 +1,327 @@
+class_name Hands
+extends Node3D
+## Everything Silas does to objects: hold, turn, open, smell, take, pick locks, break, saw, dismantle.
+
+var game: Game
+var held: Prop
+var fixed: bool = false
+var dist: float = 0.4
+var spin: Basis = Basis.IDENTITY
+var t: float = 0.0
+var from: Transform3D
+var panel: PanelContainer
+var list: VBoxContainer
+var title: Label
+var layer: CanvasLayer
+var cam_from: Transform3D
+var cam_to: Transform3D
+var compare: Prop
+var hits: Dictionary = {}
+var work: Control
+
+
+func _ready() -> void:
+	layer = CanvasLayer.new()
+	layer.layer = 6
+	add_child(layer)
+	panel = Look.paper("Card")
+	panel.set_anchors_and_offsets_preset(Control.PRESET_CENTER_RIGHT)
+	panel.visible = false
+	layer.add_child(panel)
+	var v: VBoxContainer = VBoxContainer.new()
+	v.add_theme_constant_override("separation", 4)
+	panel.add_child(v)
+	title = Look.label("", 30, "type", Look.INK, 340)
+	v.add_child(title)
+	list = VBoxContainer.new()
+	v.add_child(list)
+
+
+func arrive() -> void:
+	held = null
+	panel.visible = false
+	if State.data.flags.has("hatch_open"):
+		var h: Prop = game.builder.props.get("hatch")
+		if h != null and State.data.flags.has("edmund_out") and h.part("lid") != null:
+			h.part("lid").rotation.x = -1.7
+
+
+func pick(p: Prop) -> void:
+	held = p
+	t = 0.0
+	spin = Basis.IDENTITY
+	fixed = p.info.get("fixed", false)
+	from = p.global_transform
+	cam_from = game.player.cam.global_transform
+	var sz: float = maxf(p.size.x, maxf(p.size.y, p.size.z)) * p.model.scale.x
+	dist = clampf(sz * 1.35, 0.22, 0.85)
+	if fixed:
+		var hit: Dictionary = game.aimed()
+		var at: Vector3 = hit.get("point", p.global_position)
+		var back: Vector3 = (cam_from.origin - at).normalized()
+		cam_to = Transform3D(Basis.looking_at(-back), at + back * clampf(sz * 0.55, 0.3, 0.75))
+	game.set_mode(Game.Mode.HOLD)
+	game.hud.cursor = game.hud.dot.size / 2
+	Sound.play("pick_up", -10.0)
+	game.hud.say("silas", str(p.info.get("look", "")))
+	State.data.flags["held_" + p.id()] = true
+	_menu()
+
+
+func _menu() -> void:
+	Look.clear(list)
+	title.text = held.info.get("name", "")
+	title.add_theme_font_size_override("font_size", Look.size(28))
+	var i: Dictionary = held.info
+	if i.has("open"):
+		_verb(i["open"].get("label", "Open it"), func() -> void:
+			Sound.play("open", -6.0)
+			_result(i["open"]))
+	if i.has("smell"):
+		_verb("Smell it", func() -> void:
+			Sound.play("sniff", -6.0)
+			_result(i["smell"]))
+	if i.has("use") and Rules.check(i["use"].get("show_when"), State.data):
+		_verb(i["use"]["label"], _use)
+	if i.has("lock") and not Rules.check("item:key_" + held.id(), State.data):
+		_verb("Pick it", func() -> void: _lock(i["lock"]))
+	for b: Dictionary in ([i["break"]] if i.has("break") else []) + (i.get("work", []) as Array):
+		if Rules.check(b.get("when"), State.data) and (not b.has("needs") or State.data.items.has(b["needs"])):
+			_verb(b["label"], func() -> void: _force(b))
+	if i.has("take"):
+		_verb("Pocket it", func() -> void:
+			State.apply(i["take"])
+			if i.has("take_say"):
+				game.say_raw(i["take_say"])
+			drop()
+			game.after_change())
+	_verb("Write down what I'm looking at", _jot)
+	_verb("Put it back" if not fixed else "Step back", drop)
+	panel.visible = true
+	panel.reset_size()
+	Look.grab_first.call_deferred(list)
+	_place_panel.call_deferred()
+
+
+func _place_panel() -> void:
+	var s: Vector2 = game.hud.dot.size
+	panel.position = Vector2(s.x - panel.size.x - 60, (s.y - panel.size.y) * 0.5)
+	panel.rotation_degrees = 0.8
+
+
+func _verb(text: String, f: Callable) -> void:
+	list.add_child(Look.choice(text, 30, f, "hand", Look.INK, 340))
+
+
+func _result(d: Dictionary) -> void:
+	if d.has("say") and d.has("note"):
+		State.data.write_note(d["note"])
+		game.hud.say("silas", d["say"])
+		game.hud.write(DB.note_text(d["note"]))
+	elif d.has("say"):
+		game.hud.say("silas", d["say"])
+		State.data.jot(d["say"])
+	State.apply(d.get("do", []))
+	game.after_change()
+
+
+func _use() -> void:
+	var u: Dictionary = held.info["use"]
+	if not Rules.check(u.get("when"), State.data):
+		game.say_raw(u.get("else_say", "silas: No."))
+		return
+	if u.has("sound"):
+		Sound.play(u["sound"])
+	if u.get("travel", false):
+		drop()
+		game.pages.travel()
+		return
+	if u.has("say"):
+		game.say_raw(u["say"])
+	if u.has("note") and State.data.write_note(u["note"]):
+		game.hud.write(DB.note_text(u["note"]))
+	State.apply(u.get("do", []))
+	var scene: String = State.data.pending_scene
+	drop()
+	if scene != "":
+		game.enter(scene)
+	else:
+		game.after_change()
+
+
+func _jot() -> void:
+	var p: Vector3 = _under_cursor()
+	if p == Vector3.INF:
+		game.hud.say("silas", "I'm looking past it.")
+	else:
+		game.jot_prop(held, p)
+
+
+func _under_cursor() -> Vector3:
+	var cam: Camera3D = game.player.cam
+	var s: Vector2 = game.hud.cursor * (Vector2(cam.get_viewport().get_visible_rect().size) / game.hud.dot.size)
+	var a: Vector3 = cam.project_ray_origin(s)
+	var q: PhysicsRayQueryParameters3D = PhysicsRayQueryParameters3D.create(a, a + cam.project_ray_normal(s) * 3.0, 2)
+	q.hit_back_faces = true
+	var h: Dictionary = get_world_3d().direct_space_state.intersect_ray(q)
+	if h.is_empty() or not (h["collider"] as Object).has_meta("prop") or (h["collider"] as Object).get_meta("prop") != held:
+		return Vector3.INF
+	return h["position"]
+
+
+func _input(e: InputEvent) -> void:
+	if game == null or game.mode != Game.Mode.HOLD or held == null:
+		return
+	if e is InputEventMouseMotion:
+		var m: Vector2 = (e as InputEventMouseMotion).relative
+		if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) or Input.is_action_pressed("turn") or Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
+			spin = Basis(Vector3.UP, m.x * 0.009) * Basis(Vector3.RIGHT, m.y * 0.009) * spin
+		else:
+			game.hud.cursor = (game.hud.cursor + m).clamp(Vector2.ZERO, game.hud.dot.size)
+			if _over_panel():
+				var b: Button = _button_at(game.hud.cursor)
+				if b != null:
+					b.grab_focus()
+		get_viewport().set_input_as_handled()
+	elif e is InputEventMouseButton and (e as InputEventMouseButton).pressed:
+		match (e as InputEventMouseButton).button_index:
+			MOUSE_BUTTON_WHEEL_UP: dist = maxf(0.14, dist * 0.9)
+			MOUSE_BUTTON_WHEEL_DOWN: dist = minf(1.1, dist * 1.1)
+			MOUSE_BUTTON_LEFT:
+				var b: Button = _button_at(game.hud.cursor)
+				if b != null:
+					b.pressed.emit()
+		get_viewport().set_input_as_handled()
+
+
+func _over_panel() -> bool:
+	return panel.visible and panel.get_global_rect().has_point(game.hud.cursor)
+
+
+func _button_at(p: Vector2) -> Button:
+	for c: Node in list.get_children():
+		if (c as Button).get_global_rect().has_point(p):
+			return c as Button
+	return null
+
+
+func hold_process(real: float) -> void:
+	if held == null:
+		return
+	t = minf(1.0, t + real * 3.2)
+	var k: float = t * t * (3.0 - 2.0 * t)
+	var cam: Camera3D = game.player.cam
+	var l: Vector2 = Input.get_vector("look_left", "look_right", "look_up", "look_down")
+	spin = (Basis(Vector3.UP, l.x * real * 2.6) * Basis(Vector3.RIGHT, l.y * real * 2.6) * spin).orthonormalized()
+	var mv: Vector2 = Input.get_vector("left", "right", "forward", "back")
+	game.hud.cursor = (game.hud.cursor + mv * real * 620.0).clamp(Vector2.ZERO, game.hud.dot.size)
+	game.hud.touchable = _under_cursor() != Vector3.INF
+	if fixed:
+		var tilt: Basis = Basis(Vector3.UP, (0.5 - game.hud.cursor.x / game.hud.dot.size.x) * 0.5) * Basis(Vector3.RIGHT, (0.5 - game.hud.cursor.y / game.hud.dot.size.y) * 0.35)
+		var goal: Transform3D = Transform3D(cam_to.basis * tilt, cam_to.origin)
+		cam.global_transform = cam_from.interpolate_with(goal, k)
+		game.player.dof(cam_to.origin.distance_to(from.origin) * k)
+	else:
+		var c: Transform3D = cam.global_transform
+		var face: Basis = Basis.looking_at(c.basis.z, Vector3.UP).rotated(Vector3.UP, PI) if absf(c.basis.z.y) < 0.95 else c.basis
+		var flat: bool = held.size.y < minf(held.size.x, held.size.z) * 0.35
+		var pose: Basis = c.basis * spin * (Basis(Vector3.RIGHT, 1.15) if flat else Basis.IDENTITY)
+		var mid: Vector3 = pose * _centre()
+		var goal: Transform3D = Transform3D(pose, c * Vector3(-0.1 * dist, -0.02, -dist) - mid)
+		held.global_transform = from.interpolate_with(goal, k)
+		game.player.dof(dist * k)
+	if Input.is_action_just_pressed("jot"):
+		_jot()
+	elif Input.is_action_just_pressed("cancel") or Input.is_action_just_pressed("notebook"):
+		drop()
+
+
+func _centre() -> Vector3:
+	var b: AABB = AABB()
+	var first: bool = true
+	for n: Node in held.model.find_children("*", "MeshInstance3D", true, false):
+		var mi: MeshInstance3D = n as MeshInstance3D
+		var a: AABB = Builder._rel(mi, held) * mi.get_aabb()
+		b = a if first else b.merge(a)
+		first = false
+	return b.get_center()
+
+
+func drop(quiet: bool = false) -> void:
+	if held == null:
+		return
+	var p: Prop = held
+	held = null
+	panel.visible = false
+	game.player.dof(0.0)
+	var cam: Camera3D = game.player.cam
+	if fixed:
+		var tw: Tween = create_tween()
+		tw.tween_property(cam, "transform", Transform3D(Basis(Vector3.RIGHT, game.player.pitch), Vector3(0, cam.position.y if absf(cam.position.y - 1.3) < 0.6 else 1.66, 0)), 0.3)
+	elif quiet:
+		p.transform = p.home
+	else:
+		var tw: Tween = create_tween()
+		tw.set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_SINE)
+		tw.tween_property(p, "transform", p.home, 0.35)
+		tw.tween_callback(Sound.play.bind("put_down", -12.0))
+	if not quiet:
+		game.set_mode(Game.Mode.WALK)
+
+
+func cue(_c: String) -> void:
+	pass
+
+
+# --- slower work
+
+func _lock(l: Dictionary) -> void:
+	panel.visible = false
+	game.set_mode(Game.Mode.WORK)
+	var lp: LockPick = LockPick.new()
+	lp.setup(l, game)
+	work = lp
+	layer.add_child(lp)
+	lp.done.connect(func(ok: bool) -> void:
+		lp.queue_free()
+		work = null
+		if ok:
+			State.apply(l["do"])
+		if held != null:
+			drop()
+		game.set_mode(Game.Mode.WALK)
+		game.after_change())
+
+
+func _force(b: Dictionary) -> void:
+	var key: String = held.id() + str(b["label"])
+	hits[key] = int(hits.get(key, 0)) + 1
+	Sound.play(b.get("sound", "metal_hit"))
+	game.player.shake = 1.0
+	State.data.vars["clock_frac"] = 0.0
+	var need: int = b.get("hits", 3)
+	if not fixed:
+		var kick: Tween = create_tween()
+		kick.tween_property(held.model, "rotation", Vector3(randf_range(-0.2, 0.2), randf_range(-0.3, 0.3), 0), 0.05)
+		kick.tween_property(held.model, "rotation", Vector3.ZERO, 0.25)
+	if hits[key] < need:
+		if b.has("each"):
+			game.say_raw(b["each"][(int(hits[key]) - 1) % (b["each"] as Array).size()])
+		return
+	hits.erase(key)
+	State.apply(b.get("do", []))
+	if b.has("say"):
+		game.say_raw(b["say"])
+	drop()
+	game.after_change()
+
+
+func lift_hatch() -> void:
+	var h: Prop = game.builder.props.get("hatch")
+	if h == null:
+		return
+	Sound.play("hatch")
+	game.player.shake = 0.6
+	var tw: Tween = create_tween()
+	tw.set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	tw.tween_property(h.part("lid"), "rotation:x", -1.7, 1.3)

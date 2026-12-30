@@ -1,0 +1,30 @@
+{
+ "name": "Judge Amory Thackeray",
+ "voice": "bass_dry",
+ "poses": [
+  "type"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.8,
+  "skin": "#d8a48c",
+  "age": 1.0,
+  "width": 1.04,
+  "jaw": 1.08,
+  "fat": 0.5,
+  "nose": 1.2,
+  "nose_w": 1.2,
+  "ruddy": 1.2,
+  "hair": "sides",
+  "hair_c": "#cfcabd",
+  "brow_thick": 0.62,
+  "brow_c": "#c0bbae",
+  "iris": "#4f5f6d",
+  "outfit": {
+   "kind": "robe",
+   "color": "#0f0e12",
+   "length": 0.2,
+   "collar_c": "#d8d2c2"
+  }
+ }
+}
