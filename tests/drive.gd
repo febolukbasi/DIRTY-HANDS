@@ -436,6 +436,28 @@ func hub() -> void:
 	Input.action_release("forward")
 	ok(g.player.position.distance_to(from) > 1.5, "and can walk the street")
 	await chat("pip")
+	var mc: Prop = g.builder.props["my_car"]
+	var stood: Vector3 = mc.global_position
+	g.hands.pick(mc)
+	await frames(25)
+	await click(g.hands.list, "Get in")
+	ok(g.mode == Game.Mode.DRIVE, "Silas gets in the car")
+	Input.action_press("forward")
+	await frames(120)
+	ok(mc.global_position.distance_to(stood) > 5.0, "and drives it (%.1f m)" % mc.global_position.distance_to(stood))
+	await freeze("a drive")
+	await frames(900)
+	Input.action_release("forward")
+	ok(absf(mc.global_position.x) < 50.0 and mc.global_position.z > -49.0 and mc.global_position.z < 5.5, "no wall lets it through")
+	Input.action_press("back")
+	await frames(60)
+	Input.action_release("back")
+	await until(func() -> bool:
+		var dr: Drive = g.world.find_children("*", "Drive", true, false)[0] as Drive
+		return absf(dr.speed) < 0.2, "the car to stop")
+	await press("touch")
+	await frames(5)
+	ok(g.mode == Game.Mode.WALK and g.player.position.distance_to(mc.global_position) < 2.5, "and gets out beside it")
 	g.pages.files()
 	await frames(3)
 	ok(buttons(g.pages.body).size() >= 1, "the tray opens")

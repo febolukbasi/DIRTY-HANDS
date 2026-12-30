@@ -170,6 +170,13 @@ func _use() -> void:
 			drop()
 			game.pages.call(page)
 			return
+	if u.get("drive", false):
+		var c: Prop = held
+		drop(true)
+		var d: Drive = Drive.new()
+		game.world.add_child(d)
+		d.start(game, c)
+		return
 	if u.get("hearing", false):
 		drop()
 		game.pages.hearing()

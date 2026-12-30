@@ -19,7 +19,7 @@
    ],
    "h": 3.2,
    "wall": "brick",
-   "floor": "weed",
+   "floor": "lawn",
    "wet_floor": true,
    "trim": false,
    "skip": [
@@ -158,15 +158,6 @@
     -5.2
    ],
    "s": 2.0
-  },
-  {
-   "m": "puddle",
-   "at": [
-    1.6,
-    0.006,
-    2.0
-   ],
-   "s": 1.4
   },
   {
    "m": "bentwood_chair",

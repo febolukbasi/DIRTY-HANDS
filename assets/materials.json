@@ -86,5 +86,6 @@
 "cork": {"tex": "plaster_green", "scale": 2.2, "tint": "#c08a55"},
 "yarn_red": {"color": "#8c1f1c", "rough": 0.9},
 "window_dark": {"color": "#0c1318", "rough": 0.12},
-"window_lit": {"color": "#c98a45", "rough": 0.6, "glow": "#ff9d4a", "glow_energy": 0.85}
+"window_lit": {"color": "#c98a45", "rough": 0.6, "glow": "#ff9d4a", "glow_energy": 0.85},
+"lawn": {"tex": "plaster_green", "scale": 1.1, "tint": "#5f7a48"}
 }

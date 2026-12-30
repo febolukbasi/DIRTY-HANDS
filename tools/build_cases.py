@@ -64,7 +64,7 @@ def scene(lines):
             elif k=='from': a=vec(w[2]); s.setdefault('spawns',{})[w[1]]={"at":[a[0],0,a[1]],"yaw":a[2]}
             elif k=='enter': s['on_enter'].append(rest)
             elif k=='env': s['env'].update(kv(w[1:]))
-            elif k=='rain': a=vec(w[1]); s['rain']={"at":a[:3],"size":a[3:]}
+            elif k=='rain': a=vec(w[1]); s['rain']={"at":a[:3],"size":a[3:],**kv(w[2:])}
             elif k=='room':
                 a=vec(w[1]);z=vec(w[2].replace('x',',')); r={"at":a,"size":z,**kv(w[3:]),"open":[]}
                 if 'skip' in r: r['skip']=r['skip'].split(',')
@@ -114,7 +114,7 @@ def scene(lines):
                 if 'when' in a: a['show_when']=a.pop('when')
                 if a.get('say') and not re.match(r'^[a-z_]+: ',a['say']): a['say']='silas: '+a['say']
                 x['use']=a
-            elif k in('travel','hearing','wall','radio','files','obituary'): x['use']={"label":rest or {'travel':'Go','hearing':'Begin the hearing','wall':'Stand in front of it','radio':'Turn it on','files':'Look through the files','obituary':'Read it'}[k],k:True}
+            elif k in('drive','travel','hearing','wall','radio','files','obituary'): x['use']={"label":rest or {'drive':'Get in','travel':'Go','hearing':'Begin the hearing','wall':'Stand in front of it','radio':'Turn it on','files':'Look through the files','obituary':'Read it'}[k],k:True}
             elif k=='take': p=flds(rest); x['take']=effs(p[0]); x.update({'take_say':'silas: '+p[1]} if len(p)>1 and p[1] else {})
             elif k=='lock': p=flds(rest); x['lock']={"pins":int(p[0]),"do":effs(p[1])}
             elif k in('break','work'):

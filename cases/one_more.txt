@@ -207,7 +207,7 @@ from hallam_landing -7.3,-4.0,180
 enter silas: A house with good posture. It's the sort of rain that's been to a decent school.
 env sky=#5a6c78 ambient=#7a8c96 ambient_energy=0.9 fog=0.02 fog_color=#a8b8c0 exposure=1.0
 rain 0,8,0,22,14
-room 0,0 22x14 h=3.2 wall=brick floor=weed wet_floor=true trim=false skip=n
+room 0,0 22x14 h=3.2 wall=brick floor=lawn wet_floor=true trim=false skip=n
 hallam_front 0,0,-6.2 id=front far=20
  name Hallam House
  fixed
@@ -226,7 +226,6 @@ barrel 9.6,0,-4.8
 plant -5.4,0,-5.2 s=2.2
 plant 3.0,0,-5.2 s=2.4
 plant 5.8,0,-5.2 s=2.0
-puddle 1.6,0.006,2.0 s=1.4
 bentwood_chair 4.6,0,-1.0 rot=200 id=garden_chair
  name A chair on the lawn
  fixed

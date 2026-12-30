@@ -2,7 +2,7 @@ class_name Game
 extends Node3D
 ## The conductor. One mode at a time; every screen returns here.
 
-enum Mode { MENU, WALK, HOLD, TALK, PAGE, WORK, CUT }
+enum Mode { MENU, WALK, HOLD, TALK, PAGE, WORK, CUT, DRIVE }
 
 var mode: Mode = Mode.MENU
 var builder: Builder
@@ -139,6 +139,11 @@ func enter(scene: String, keep_place: bool = false) -> void:
 			st().flags["k_touched_%d" % st().outcomes.size()] = true
 	if builder.props.has("wall"):
 		WallPage.dress(builder.props["wall"], st())
+	if builder.props.has("my_car") and st().flags.has("k_car_moved"):
+		var mc: Prop = builder.props["my_car"]
+		mc.position = Vector3(st().num("k_car_x"), mc.position.y, st().num("k_car_z"))
+		mc.rotation.y = st().num("k_car_yaw")
+		mc.home = mc.transform
 	hands.arrive()
 	# Come out of the door you went in by.
 	var sp: Dictionary = (d.get("spawns", {}) as Dictionary).get(came_from, d["spawn"])
@@ -265,6 +270,7 @@ func _process(dt: float) -> void:
 	if builder == null or busy:
 		return
 	builder.tick(time, st())
+	builder.follow(player.cam.global_position)
 	_clock(dt)
 	_people(dt)
 	match mode:

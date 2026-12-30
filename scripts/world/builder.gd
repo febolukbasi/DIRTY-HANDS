@@ -9,6 +9,7 @@ var props: Dictionary = {}
 var people: Dictionary = {}
 var env: Environment
 var sun: DirectionalLight3D
+var showers: Array[GPUParticles3D] = []
 var flickers: Array[Light3D] = []
 var water: MeshInstance3D
 var data: Dictionary
@@ -269,6 +270,15 @@ func _rain(r: Dictionary) -> void:
 		p.position = top if kind == 0 else Vector3(top.x, 0.02, top.z)
 		p.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		root.add_child(p)
+		if r.get("follow", false):
+			showers.append(p)
+
+
+## A big place only needs rain where Silas is.
+func follow(eye: Vector3) -> void:
+	for p: GPUParticles3D in showers:
+		p.position.x = eye.x
+		p.position.z = eye.z
 
 
 func _light(l: Dictionary) -> void:

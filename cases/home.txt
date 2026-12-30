@@ -294,10 +294,16 @@ from apartment -9.0,-3.4,-40
 from station 9.0,3.4,140
 enter silas: Four lamps, three working. The city's motto is "Enough".
 env sky=#1b2932 ambient=#4a606c ambient_energy=0.75 fog=0.03 fog_color=#8aa0ac exposure=1.2
-rain 0,9,0,42,11
-room 0,0 42x12 h=9 wall=brick floor=cobble wet_floor=true trim=false
-block stone_wet 0,0.0,-4.7 42,0.12,2.7
-block stone_wet 0,0.0,4.7 42,0.12,2.7
+rain 0,9,0,26,20 follow=true
+room 0,-22 102x56 h=9 wall=brick floor=cobble wet_floor=true trim=false
+block stone_wet 0,0,-4.7 80,0.12,2.7
+block stone_wet 0,0,4.7 102,0.12,2.7
+block stone_wet 0,0,-39.3 80,0.12,2.7
+block stone_wet 0,0,-48.7 102,0.12,2.7
+block stone_wet -40.3,0,-22 2.7,0.12,32
+block stone_wet 40.3,0,-22 2.7,0.12,32
+block stone_wet -49.7,0,-22 2.7,0.12,50.7
+block stone_wet 49.7,0,-22 2.7,0.12,50.7
 house_b -16,0,-6
 house_a -6.4,0,-6
 house_c 1.4,0,-6
@@ -308,8 +314,92 @@ house_d -7,0,6 rot=180
 house_c 2.6,0,6 rot=180
 house_b 11.2,0,6 rot=180
 house_a 20.4,0,6 rot=180
-house_b -21,0,0 rot=90
-house_b 21,0,0 rot=-90
+house_a -35,0,-6 rot=0
+house_b -26,0,-6 rot=0
+house_a 27.1,0,-6 rot=0
+house_a 35.1,0,-6 rot=0
+house_d -45,0,6 rot=180
+house_b -34,0,6 rot=180
+house_a -25,0,6 rot=180
+house_d 30.4,0,6 rot=180
+house_a 40.4,0,6 rot=180
+house_c 47.9,0,6 rot=180
+house_d -33,0,-38 rot=180
+house_b -22,0,-38 rot=180
+house_d -11,0,-38 rot=180
+house_a -1,0,-38 rot=180
+house_d 9,0,-38 rot=180
+house_b 20,0,-38 rot=180
+house_a 29,0,-38 rot=180
+house_c 36.5,0,-38 rot=180
+house_b -46,0,-50 rot=0
+house_d -35,0,-50 rot=0
+house_a -25,0,-50 rot=0
+house_d -15,0,-50 rot=0
+house_c -5.5,0,-50 rot=0
+house_d 4,0,-50 rot=0
+house_b 15,0,-50 rot=0
+house_a 24,0,-50 rot=0
+house_d 34,0,-50 rot=0
+house_d 46,0,-50 rot=0
+house_d -39,0,-32 rot=-90
+house_d -39,0,-20 rot=-90
+house_a -39,0,-10 rot=-90
+house_a 39,0,-34 rot=90
+house_d 39,0,-24 rot=90
+house_d 39,0,-12 rot=90
+house_d -51,0,-44 rot=90
+house_b -51,0,-33 rot=90
+house_d -51,0,-22 rot=90
+house_b -51,0,-11 rot=90
+house_d -51,0,0 rot=90
+house_b 51,0,-45 rot=-90
+house_d 51,0,-34 rot=-90
+house_b 51,0,-23 rot=-90
+house_d 51,0,-12 rot=-90
+house_d 51,0,0 rot=-90
+street_lamp -30,0.06,-3.6
+lamp -30,3.6,-3.6 e=16 r=13 shadow=false
+street_lamp 24,0.06,3.6
+lamp 24,3.6,3.6 e=16 r=13 shadow=false
+street_lamp 36,0.06,-3.6
+lamp 36,3.6,-3.6 e=16 r=13 shadow=false
+street_lamp -42,0.06,-14
+lamp -42,3.6,-14 e=16 r=13 shadow=false
+street_lamp -48,0.06,-30
+lamp -48,3.6,-30 e=16 r=13 shadow=false
+street_lamp 42,0.06,-30
+lamp 42,3.6,-30 e=16 r=13 shadow=false
+street_lamp 48,0.06,-14
+lamp 48,3.6,-14 e=16 r=13 shadow=false
+street_lamp -30,0.06,-40.4
+lamp -30,3.6,-40.4 e=16 r=13 shadow=false
+street_lamp -12,0.06,-47.6
+lamp -12,3.6,-47.6 e=16 r=13 shadow=false
+street_lamp 8,0.06,-40.4
+lamp 8,3.6,-40.4 e=16 r=13 shadow=false
+street_lamp 28,0.06,-47.6
+lamp 28,3.6,-47.6 e=16 r=13 shadow=false
+puddle -24,0.006,1 s=1.5
+puddle 28,0.006,-1 s=1.7
+puddle -45,0.006,-20 s=1.6
+puddle 45,0.006,-26 s=1.4
+puddle -6,0.006,-44 s=1.9
+puddle 20,0.006,-43 s=1.5
+bin -34,0.06,-5
+bin 40,0.06,-47
+crate -47,0.06,-10 rot=30
+phone_box -22,0.06,-48.6 rot=0
+car -20,0,-46.2 rot=-90
+car 41.6,0,-20 rot=0
+door -34,0.03,-49.82 id=alhambra
+ name The Alhambra, stage door
+ fixed
+ look Bill posted: OZIMUND, crossed out. TONIGHT, crossed out.
+door 11.6,0.03,-49.82 id=court_door
+ name The county court, side door
+ fixed
+ look Shut. Justice keeps office hours.
 door -9.0,0.03,-5.82 id=home_door
  name Gannet Row, number nine
  fixed
@@ -339,10 +429,11 @@ lamp 13.6,3.6,3.5 e=16 r=13
 neon 1.0,3.0,-5.2 e=4.5 r=6 shadow=false
 lamp 11.2,3.0,5.1 e=4 r=5 c=#5a9aff shadow=false
 lamp -4.8,1.9,-5.0 e=3.5 r=5 shadow=false
-car 6.0,0,-2.0 rot=90 id=parked
- name A parked car
+car 6.0,0,-1.9 rot=-90 id=my_car
+ name A Halcyon Six
  fixed
- look A Halcyon Six. There's a parking ticket on it, and a second ticket on the first.
+ look The department lends it to me. It's how they say they don't want me on the tram.
+ drive Get in
 news_stand -2.6,0.06,4.7 rot=180
 phone_box 6.6,0.06,4.7 rot=180 id=box
  name A telephone box
