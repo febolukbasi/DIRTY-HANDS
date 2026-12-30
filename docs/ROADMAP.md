@@ -1,0 +1,86 @@
+# Roadmap (spoiler-free)
+Written 30 Dec 2026. Nothing here is built. **Wait for the player's "go" before starting any of it.**
+Read this and "Where to pick up" in `PLAN.md`; that is enough to start. Solutions are in `SPOILERS.md`.
+Times are my own working time, and are estimates.
+
+## Order of work
+Commit and push after every numbered item. Each one leaves the game playable, so it is safe to stop after any.
+
+| # | Item | Time | Done when |
+|---|---|---|---|
+| 1 | Measure and slim (O1, O2, O3 below) | 30 min | smaller models, same look in before/after pictures |
+| 2 | Lesser killer: Mr. Tuesday | 25 min | every outcome reached, only the true theory fits |
+| 3 | The Tailor | 25 min | same |
+| 4 | The Landlord | 25 min | same |
+| 5 | The Understudy (last: it leans on the main case) | 25 min | same |
+| 6 | Main chapters 1-4 | 1 h | each can be finished or failed, and the story goes on |
+| 7 | The offer and the double life | 45 min | refuse, accept and pretend all play through |
+| 8 | Main chapters 5-8 | 1 h | all three routes reach the last chapter |
+| 9 | Endings and Silas's final obituary | 45 min | the test robot reaches every ending |
+| 10 | City: driving to cases, traffic, routines, day/night, weather | 1 h | a drive across town without a loading stall |
+| 11 | Staging for the five older cases | 30 min | every theory tried, only the true one fits |
+| 12 | Better textures if the hosts get allowed, Windows build, polish | 30 min | build made; player tests it |
+| 13 | Extra cases 13-24 and the ideas below | 6 h | one at a time |
+
+The offer (7) sits between the chapters because chapters 5-8 depend on the answer.
+
+## Working faster
+- Write two cases at a time, then do models, people, import and tests once for both.
+- Design on paper first: culprit, three clues per conclusion, `@recon` truth and misfits. Then write the case file in one go.
+- Reuse rooms and props before modelling new ones; aim for at most 8 new models a case.
+- While writing, test only the case in hand; run the full `tests/run.sh` before each commit.
+- Pictures: one job at a time, four views a job, new rooms only.
+- Main chapters should use the same case file format. Extend the compiler once, at item 6, not per chapter.
+
+## Optimization
+Known from the code: SDFGI, occluders, a visibility range and automatic resolution scaling exist. There is no
+MultiMesh, no threaded loading and no baked light. `assets/models` is 292 MB.
+Frame rate has never been measured on a real graphics card, so the order below is a guess until the player runs
+"Measure this room" in the laundry, the street and the train platform.
+
+- **O1. Slim the models.** Find the biggest files; cut triangles nobody can see, and share repeated parts. Keep faces and examinable objects detailed.
+- **O2. Lighter distant versions** of people and large props; check that Godot's automatic LOD is on for every import.
+- **O3. Load in the background** during the title card, so changing place never freezes.
+- **O4. Draw repeats together** (MultiMesh): windows, bricks, chairs, bottles, parcels, street furniture.
+- **O5. Shadow budget:** only the few lamps nearest the player cast shadows; the rest fade theirs out.
+- **O6. Warm up shaders** behind the title card, so the first look at rain or glass doesn't stutter.
+- **O7. Baked light** for indoor rooms whose lamps never change; SDFGI stays for the street. Try one room, compare, then decide.
+- **O8. City in blocks:** load the next block while driving, drop the one behind, simple fronts for far streets.
+- **O9. Sleep what is out of sight:** faces, breathing, cloth and routines update rarely when unseen.
+- **O10. Rain by quality level:** drops, ripples and reflections each get their own cheaper Low and Medium version.
+- **O11. A frame budget test:** count triangles, lights and draw calls per scene, and fail the tests if a scene goes over.
+
+## New ideas
+Marked S (under 20 min), M (up to an hour), L (more).
+
+**Being Silas**
+- S: *First impressions.* Write a one-line obituary for anyone you meet. The game keeps it, and it can look foolish later.
+- S: *Say it wrong on purpose.* State a false detail and see who corrects you.
+- M: *Coat pockets.* What you carry is real and limited, and people can notice a bulge or a smell.
+- M: *Case files you wrote yourself.* Court reads out your own notebook wording.
+
+**A city that remembers**
+- S: *Letters page.* Readers write to the paper about your last case, and some are wrong in useful ways.
+- S: *Tab at the cafe.* The owner's mood, prices and gossip follow your reputation.
+- M: *Favours.* People you helped, or ruined, turn up in later cases as witnesses.
+- M: *Rook's own notebook.* You can sneak a look at what she has written about you. She may know you did.
+- M: *The rival's column.* He solves your open cases in print, almost correctly.
+
+**Unease**
+- S: *One thing moved.* Rarely, one object at home is not where you left it, and nothing says so.
+- S: *Wrong number.* The phone rings at home; what you hear depends on how you work.
+- M: *Quiet nights.* A night with no case, only the apartment, the rain and your own bad ideas.
+
+**Comfort and replay**
+- S: *Story so far.* A short recap in Silas's voice when you load an old save.
+- S: *Photo mode*, usable while paused.
+- M: *Cold case mode.* Replay a finished case with no hints and a stricter court.
+- L: *Case-maker guide*, so the player can write a case in one text file.
+
+First picks, for most effect per hour: first impressions, say it wrong on purpose, letters page, one thing moved, story so far.
+
+## Needed from the player
+- "Measure this room" on High in three places: the laundry, the street and the train platform. Also the graphics card's name.
+- One small case timed, with a note on whether it felt fair.
+- Whether the car, lock picking and starting volume feel right.
+- Later, a yes to allowing the free asset sites, for better textures and sounds.
