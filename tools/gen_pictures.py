@@ -33,3 +33,10 @@ for x,h,s in((180,190,1.),(275,232,1.2)):
 d.line([(255,340),(205,372)],fill=54,width=14)
 im=im.filter(ImageFilter.GaussianBlur(1.6)); a=np.asarray(im,float)+np.random.default_rng(1).normal(0,9,(H,W)); yy,xx=np.mgrid[0:H,0:W]; a*=1-.35*(((xx/W-.5)**2+(yy/H-.5)**2)*2)
 c=np.stack([a*1.02,a*.95,a*.82],2); c[:26]=c[-26:]=[214,204,182]; c[:,:26]=c[:,-26:]=[214,204,182]; save(Image.fromarray(np.clip(c,0,255).astype(np.uint8)),'boathouse_photo')
+# the inquest photograph: eleven in their good coats, and one at a small machine
+im=Image.new('L',(W,H),120); d=ImageDraw.Draw(im); d.rectangle([0,0,W,300],fill=96); [d.line([(x,0),(x,300)],fill=84,width=3) for x in range(0,W,64)]; d.rectangle([0,430,W,H],fill=66)
+for i in range(11):
+    back=i%2; x=70+i*52; y=250-back*46; d.polygon([(x-30,y+190),(x-24,y+44),(x+24,y+44),(x+30,y+190)],fill=38+back*10); d.ellipse([x-16,y,x+16,y+42],fill=188-back*14); d.pieslice([x-18,y-6,x+18,y+32],180,360,fill=40+(i*17)%50)
+x=694; d.polygon([(x-32,470),(x-22,330),(x+22,330),(x+34,470)],fill=50); d.ellipse([x-22,284,x+10,328],fill=190); d.pieslice([x-24,278,x+12,316],180,360,fill=60); d.rectangle([x-62,398,x-22,414],fill=24); [d.line([(x-42,414),(x-42+k,486)],fill=24,width=3) for k in(-22,0,22)]
+im=im.filter(ImageFilter.GaussianBlur(1.8)); a=np.asarray(im,float)+np.random.default_rng(2).normal(0,9,(H,W)); yy,xx=np.mgrid[0:H,0:W]; a*=1-.35*(((xx/W-.5)**2+(yy/H-.5)**2)*2)
+c=np.stack([a*1.02,a*.95,a*.82],2); c[:26]=c[-26:]=[214,204,182]; c[:,:26]=c[:,-26:]=[214,204,182]; save(Image.fromarray(np.clip(c,0,255).astype(np.uint8)),'ferry')

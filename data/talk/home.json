@@ -1,0 +1,396 @@
+{
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: You look like somebody's idea of a warning."
+  ],
+  "again": [
+   "inez: Still here. So am I. Draw your own conclusions.",
+   "inez: There's coffee. I wouldn't."
+  ],
+  "topics": [
+   {
+    "id": "work",
+    "ask": "What have you got for me?",
+    "repeat": true,
+    "lines": [
+     "inez: Same tray as always. Top of my desk. Take one, sign nothing."
+    ]
+   },
+   {
+    "id": "laundry_c",
+    "ask": "About the laundry.",
+    "when": "outcome:house_arrest:clean",
+    "lines": [
+     "inez: She asked for a pen when they booked her. Left hand. The sergeant nearly wept.",
+     "inez: That was good work. Don't make me say it again, I haven't the face for it."
+    ]
+   },
+   {
+    "id": "laundry_x",
+    "ask": "About the laundry.",
+    "when": "outcome:house_arrest:collapse",
+    "lines": [
+     "inez: You had her. You had her, and you'd got her the way you get everything.",
+     "silas: Quickly.",
+     "inez: Through a window."
+    ]
+   },
+   {
+    "id": "laundry_w",
+    "ask": "About the laundry.",
+    "when": "outcome:house_arrest:wrong",
+    "lines": [
+     "inez: I read the file again last night. I wish I hadn't. You were very sure, Silas."
+    ]
+   },
+   {
+    "id": "laundry_o",
+    "ask": "About the laundry.",
+    "when": "outcome:house_arrest:open",
+    "lines": [
+     "inez: The drainpipe's in the evidence room. It's got a tag. I have to walk past it."
+    ]
+   },
+   {
+    "id": "sister",
+    "ask": "Has anybody ever reopened Della's file?",
+    "when": "!k_asked_file",
+    "lines": [
+     {
+      "t": "inez: ... It isn't closed. It's just in a drawer that sticks.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "inez: I'll have a word with the drawer.",
+      "do": [
+       "set k_asked_file"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dots",
+    "ask": "Three dots in a triangle, in dust. Whose tripod do we use?",
+    "when": [
+     "k_loft_chair",
+     "!k_dots_asked"
+    ],
+    "lines": [
+     {
+      "t": "inez: Ask Odile. She's the one with the camera. She'll be insulted, so stand back.",
+      "do": [
+       "set k_dots_asked"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "notebook",
+    "ask": "What's in the other notebook?",
+    "when": {
+     "any": [
+      "k_owes_inez",
+      "k_wrong_jailed",
+      "k_lied_on_record"
+     ]
+    },
+    "lines": [
+     {
+      "t": "inez: Shopping.",
+      "tell": "hand_still",
+      "lie": 0.6
+     },
+     "silas: It has my name on it.",
+     {
+      "t": "inez: You're on the list.",
+      "do": [
+       "set k_seen_inez_file"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: That works on widows."
+   ],
+   "provoke": [
+    "inez: I've two brothers. You'll have to do better."
+   ],
+   "flatter": [
+    "inez: Write it down and put it in my file."
+   ],
+   "silence": [
+    "inez: I like this one. Do more of this one."
+   ],
+   "lie": [
+    {
+     "t": "inez: Mm-hm.",
+     "tell": "eyes_away"
+    }
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: I've seen it. I was standing behind you when you wrote it down."
+    ]
+   }
+  }
+ },
+ "holloway": {
+  "nerve": 99,
+  "open": [
+   "holloway: Mr Crane. My favourite expense.",
+   "silas: Captain. You're looking well governed."
+  ],
+  "again": [
+   "holloway: If it's about money, I'm out. If it's about the mayor, I'm very out."
+  ],
+  "topics": [
+   {
+    "id": "job",
+    "ask": "What does the mayor want this week?",
+    "lines": [
+     "holloway: Quiet. He'd like less murder, or failing that, less newspaper.",
+     "holloway: I've eleven detectives, nine cars and a roof. You're standing under the good part of the roof."
+    ]
+   },
+   {
+    "id": "ferry",
+    "ask": "You were a constable at the Harrow Ferry inquest.",
+    "when": {
+     "any": [
+      "note:z_file",
+      "k_know_file"
+     ]
+    },
+    "lines": [
+     {
+      "t": "holloway: ... Everybody was a constable once.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "holloway: I signed what I was handed. I was twenty-four. There were fourteen coffins in the drill hall and somebody had to hold the door.",
+      "tell": "swallow"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "holloway: The company had lawyers. We had a sergeant with a cold. It's nineteen years, Crane. Let it be nineteen years.",
+        "do": [
+         "set k_holloway_ferry"
+        ]
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "And you've been holding the door ever since.",
+      "lines": [
+       {
+        "t": "holloway: Get out of my office. Shut it after you. Yes. Very good.",
+        "tell": "lean_back",
+        "do": [
+         "set k_holloway_cross"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "holloway: Save it for the jury."
+   ],
+   "provoke": [
+    "holloway: I'm shouted at by professionals."
+   ],
+   "flatter": [
+    "holloway: Is this about the parking?"
+   ],
+   "silence": [
+    "holloway: If you're waiting for the roof, it's Thursday it comes in."
+   ],
+   "lie": [
+    "holloway: I'd like to believe that. I'd like that very much. It's restful."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "holloway: Put it in a report. Then lose the report."
+    ]
+   }
+  }
+ },
+ "odile": {
+  "nerve": 99,
+  "open": [
+   "odile: Don't stand there, you're in the light. You're always in the light."
+  ],
+  "again": [
+   "odile: Mm? I'm drying a stabbing. Be quick."
+  ],
+  "topics": [
+   {
+    "id": "work",
+    "ask": "You photograph all of them?",
+    "lines": [
+     "odile: Every one. They hold very still, it's a pleasure. It's the constables who blur."
+    ]
+   },
+   {
+    "id": "tripod",
+    "ask": "Do you use a tripod?",
+    "when": {
+     "any": [
+      "k_loft_chair",
+      "k_dots_asked"
+     ]
+    },
+    "lines": [
+     {
+      "t": "odile: In dust? I never put legs in dust. I hold the camera like an adult.",
+      "jot": "z_odile"
+     },
+     "odile: Somebody's been filing those marks as mine. For years. I've written to say so. I get a very nice card back."
+    ]
+   },
+   {
+    "id": "chair",
+    "ask": "The chairs, in the Guest photographs. Are they all the same?",
+    "when": "note:z_odile",
+    "lines": [
+     {
+      "t": "odile: All different chairs. All the same angle. I thought it was my lens. I had the lens checked.",
+      "do": [
+       "set k_chair_angle"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "odile: Left a bit. No, your whole self."
+   ],
+   "provoke": [
+    "odile: I've had better from a corpse."
+   ],
+   "flatter": [
+    "odile: Yes, I am. Mind the tray."
+   ],
+   "silence": [
+    "odile: Good. Hold that."
+   ],
+   "lie": [
+    "odile: You should have seen your pupils. Beautiful."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "odile: I took that one. You've got your thumb on it."
+    ]
+   }
+  }
+ },
+ "mara": {
+  "nerve": 99,
+  "open": [
+   "mara: Silas Crane. \"He is known for his restraint.\" I used to sit across from you. I had to move my desk.",
+   "silas: Mara Quill. You coined him.",
+   "mara: The Guest. Yes. Eleven at night, six words short of a headline. I've regretted the capital letters."
+  ],
+  "again": [
+   "mara: On the record, off the record, or do you want a biscuit?"
+  ],
+  "topics": [
+   {
+    "id": "know",
+    "ask": "You know more than you print.",
+    "lines": [
+     "mara: Everybody does, dear. It's what the rest of the page is for."
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "mara: Things come in the post. Typed. Lovely clean copy, no covering note. I've stopped asking who loves me.",
+        "do": [
+         "set k_mara_post"
+        ]
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "You always got there first. I only got there prettier.",
+      "lines": [
+       {
+        "t": "mara: Ha. ... I get things posted to me. Transcripts. From closed rooms. I print the half I can stand up.",
+        "do": [
+         "set k_mara_post"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "see_post",
+    "ask": "May I see one?",
+    "when": "k_mara_post",
+    "lines": [
+     {
+      "t": "mara: You may see one line, from the door. \"(No audible response.)\" There's a lot of that. Whoever types it leaves the silences in.",
+      "do": [
+       "set k_mara_style"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "me",
+    "ask": "What are you writing about me?",
+    "lines": [
+     {
+      "t": "mara: That depends what you do next, doesn't it.",
+      "if": "!k_wrong_jailed"
+     },
+     {
+      "t": "mara: I'm writing to the person you put away. They write back. It's a very good hand.",
+      "if": "k_wrong_jailed"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "mara: I taught you that one."
+   ],
+   "provoke": [
+    "mara: Quote me that when you're sober."
+   ],
+   "flatter": [
+    "mara: Go on. Slower."
+   ],
+   "silence": [
+    "mara: I can wait. I've got a pension."
+   ],
+   "lie": [
+    "mara: I'll print it, if you like. Then we'll both know."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "mara: Is that a fact, or something you'd like to be one?"
+    ]
+   }
+  }
+ }
+}

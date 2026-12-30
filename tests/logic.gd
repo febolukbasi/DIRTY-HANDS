@@ -15,6 +15,8 @@ func ok(c: bool, what: String) -> void:
 func _ready() -> void:
 	for id: String in DB.cases:
 		sanity(id)
+		if DB.cases[id].get("hub", false):
+			continue
 		clues(id)
 		play(id)
 	saves()

@@ -1,0 +1,323 @@
+# The place between cases: Silas's rooms and the station. No outcome of its own.
+@case
+title: Between
+subtitle: Vesper
+clock: 19:10
+start: apartment
+card: Home. The kettle, the wall, the rain. Not necessarily in that order.
+hub: true
+begin: set at_home
+@notes
+z_ring: A coffee ring on an old brown envelope, and a postmark under it. The 13th.
+z_date: The envelope's date stamp from the Courier's own post room: received 13 October, 8.40 in the morning.
+z_facts: Inside, one typed sheet. Her name, her age, what she was fond of. Whoever wrote it spelled everything correctly.
+z_chair: My own chair. I leave it square to the table. It isn't square to the table.
+z_photo_ferry: Harbor office print: the Harrow Ferry inquest. Eleven witnesses in their good coats, and a man at a little machine with his head on one side.
+z_rota: Court agency rota. Four stenographers share the whole city between them.
+z_odile: Odile, who photographs for the police: "I never put legs in dust. I hold the camera like an adult."
+z_file: The Harrow Ferry report has a constable's signature at the bottom. A. Holloway. He's a captain now.
+@travel
+station | Constitution Street police station | when: at_home | do: time 9; clear at_home; goto station | say: Nine minutes, eight of them red lights.
+home | Home | when: !at_home | do: time 9; set at_home; goto apartment | say: Up four flights. The third-floor bulb has been out since spring, and I've grown to rely on it.
+@events
+19:10 | when: k_guest_page; !k_chair_moved | do: set k_chair_moved
+@hints
+none: Go home, Silas.
+@talk inez
+> open
+inez: You look like somebody's idea of a warning.
+> again
+inez: Still here. So am I. Draw your own conclusions.
+inez: There's coffee. I wouldn't.
+> ask work | What have you got for me? | repeat
+inez: Same tray as always. Top of my desk. Take one, sign nothing.
+> ask laundry_c | About the laundry. | when: outcome:house_arrest:clean
+inez: She asked for a pen when they booked her. Left hand. The sergeant nearly wept.
+inez: That was good work. Don't make me say it again, I haven't the face for it.
+> ask laundry_x | About the laundry. | when: outcome:house_arrest:collapse
+inez: You had her. You had her, and you'd got her the way you get everything.
+silas: Quickly.
+inez: Through a window.
+> ask laundry_w | About the laundry. | when: outcome:house_arrest:wrong
+inez: I read the file again last night. I wish I hadn't. You were very sure, Silas.
+> ask laundry_o | About the laundry. | when: outcome:house_arrest:open
+inez: The drainpipe's in the evidence room. It's got a tag. I have to walk past it.
+> ask sister | Has anybody ever reopened Della's file? | when: !k_asked_file
+inez: ... It isn't closed. It's just in a drawer that sticks. {tell eyes_away}
+inez: I'll have a word with the drawer. {do set k_asked_file}
+> ask dots | Three dots in a triangle, in dust. Whose tripod do we use? | when: k_loft_chair; !k_dots_asked
+inez: Ask Odile. She's the one with the camera. She'll be insulted, so stand back. {do set k_dots_asked}
+> ask notebook | What's in the other notebook? | when: k_owes_inez / k_wrong_jailed / k_lied_on_record
+inez: Shopping. {tell hand_still} {lie .6}
+silas: It has my name on it.
+inez: You're on the list. {do set k_seen_inez_file}
+> fallback charm
+inez: That works on widows.
+> fallback provoke
+inez: I've two brothers. You'll have to do better.
+> fallback flatter
+inez: Write it down and put it in my file.
+> fallback silence
+inez: I like this one. Do more of this one.
+> fallback lie
+inez: Mm-hm. {tell eyes_away}
+> show *
+inez: I've seen it. I was standing behind you when you wrote it down.
+@talk holloway
+> open
+holloway: Mr Crane. My favourite expense.
+silas: Captain. You're looking well governed.
+> again
+holloway: If it's about money, I'm out. If it's about the mayor, I'm very out.
+> ask job | What does the mayor want this week?
+holloway: Quiet. He'd like less murder, or failing that, less newspaper.
+holloway: I've eleven detectives, nine cars and a roof. You're standing under the good part of the roof.
+> ask ferry | You were a constable at the Harrow Ferry inquest. | when: note:z_file / k_know_file
+holloway: ... Everybody was a constable once. {tell breath_hold}
+holloway: I signed what I was handed. I was twenty-four. There were fourteen coffins in the drill hall and somebody had to hold the door. {tell swallow}
+>> silence
+holloway: The company had lawyers. We had a sergeant with a cold. It's nineteen years, Crane. Let it be nineteen years. {do set k_holloway_ferry}
+>> provoke | ask: And you've been holding the door ever since.
+holloway: Get out of my office. Shut it after you. Yes. Very good. {tell lean_back} {do set k_holloway_cross}
+> fallback charm
+holloway: Save it for the jury.
+> fallback provoke
+holloway: I'm shouted at by professionals.
+> fallback flatter
+holloway: Is this about the parking?
+> fallback silence
+holloway: If you're waiting for the roof, it's Thursday it comes in.
+> fallback lie
+holloway: I'd like to believe that. I'd like that very much. It's restful.
+> show *
+holloway: Put it in a report. Then lose the report.
+@talk odile
+> open
+odile: Don't stand there, you're in the light. You're always in the light.
+> again
+odile: Mm? I'm drying a stabbing. Be quick.
+> ask work | You photograph all of them?
+odile: Every one. They hold very still, it's a pleasure. It's the constables who blur.
+> ask tripod | Do you use a tripod? | when: k_loft_chair / k_dots_asked
+odile: In dust? I never put legs in dust. I hold the camera like an adult. {jot z_odile}
+odile: Somebody's been filing those marks as mine. For years. I've written to say so. I get a very nice card back.
+> ask chair | The chairs, in the Guest photographs. Are they all the same? | when: note:z_odile
+odile: All different chairs. All the same angle. I thought it was my lens. I had the lens checked. {do set k_chair_angle}
+> fallback charm
+odile: Left a bit. No, your whole self.
+> fallback provoke
+odile: I've had better from a corpse.
+> fallback flatter
+odile: Yes, I am. Mind the tray.
+> fallback silence
+odile: Good. Hold that.
+> fallback lie
+odile: You should have seen your pupils. Beautiful.
+> show *
+odile: I took that one. You've got your thumb on it.
+@talk mara
+> open
+mara: Silas Crane. "He is known for his restraint." I used to sit across from you. I had to move my desk.
+silas: Mara Quill. You coined him.
+mara: The Guest. Yes. Eleven at night, six words short of a headline. I've regretted the capital letters.
+> again
+mara: On the record, off the record, or do you want a biscuit?
+> ask know | You know more than you print.
+mara: Everybody does, dear. It's what the rest of the page is for.
+>> silence
+mara: Things come in the post. Typed. Lovely clean copy, no covering note. I've stopped asking who loves me. {do set k_mara_post}
+>> flatter | ask: You always got there first. I only got there prettier.
+mara: Ha. ... I get things posted to me. Transcripts. From closed rooms. I print the half I can stand up. {do set k_mara_post}
+> ask see_post | May I see one? | when: k_mara_post
+mara: You may see one line, from the door. "(No audible response.)" There's a lot of that. Whoever types it leaves the silences in. {do set k_mara_style}
+> ask me | What are you writing about me?
+mara: That depends what you do next, doesn't it. {if !k_wrong_jailed}
+mara: I'm writing to the person you put away. They write back. It's a very good hand. {if k_wrong_jailed}
+> fallback charm
+mara: I taught you that one.
+> fallback provoke
+mara: Quote me that when you're sober.
+> fallback flatter
+mara: Go on. Slower.
+> fallback silence
+mara: I can wait. I've got a pension.
+> fallback lie
+mara: I'll print it, if you like. Then we'll both know.
+> show *
+mara: Is that a fact, or something you'd like to be one?
+@person holloway Captain Arthur Holloway | bass_tired | stand
+{"sex":"m","h":1.83,"skin":"#c99a80","age":0.7,"width":1.05,"jaw":1.1,"nose":1.1,"fat":0.35,"ruddy":1.1,"hair":"short","hair_c":"#8d8880","brow_thick":0.5,"iris":"#56697a","curl":0.5,"build":1.12,"outfit":{"kind":"suit","color":"#1c2430","legs":"#1a1f28","shirt":"#c5c2b8","tie":"#3a1f22","buttons":3}}
+Is it the tie?;;You're costing me money, looking like that.;;Dismissed.
+@person odile Odile Marchetti | alto_brisk | cross
+{"sex":"f","h":1.66,"skin":"#b98766","age":0.45,"width":0.95,"cheek":1.15,"nose":1.15,"hair":"bob","hair_c":"#15110f","brow_thick":0.5,"iris":"#3b2a1c","curl":0.5,"outfit":{"kind":"jacket","color":"#3a3f36","legs":"#22252a","shirt":"#8b8f88","buttons":3}}
+Hold still. No, you.;;Now you know how they feel.;;Your left eye's lower.
+@person mara Mara Quill | alto_smoke | cross
+{"sex":"f","h":1.7,"skin":"#d6ab92","age":0.62,"width":0.96,"cheek":1.1,"lips":1.1,"hair":"bob","hair_c":"#b9b3a8","brow_thick":0.3,"iris":"#5a6b52","curl":0.6,"outfit":{"kind":"coat","color":"#5b2f34","legs":"#26222a","shirt":"#bdb5a4","length":0.42}}
+I charge for that.;;Looking for a quote?;;I'd describe you as "peering".
+@scene apartment
+name Silas's rooms, Gannet Row
+ambience rain_window clock
+music night
+spawn 1.6,2.0,28
+enter silas: Four flights. Nobody's ever burgled me twice.
+env sky=#1a262e ambient=#36454f ambient_energy=0.36 fog=0.02 fog_color=#8fa3b0 exposure=1.05
+room 0,0 7x5.6 h=2.9 wall=plaster_blue floor=floor_wood ceil=plaster_cream dado=wood_dark
+open s 1.9 fill=door id=out
+ name The door
+ travel Go out
+open n 0.9 fill=window_tall
+open n 2.5 fill=window_tall
+lamp -2.9,1.35,1.2 e=2.6
+lamp 2.9,1.5,-1.9 e=2.2
+lamp -0.8,2.1,-1.6 e=1.6 r=3.5
+neon 1.7,2.4,-3.6 e=2.4 r=5 shadow=false
+spot -1.4,2.7,-1.2 -1.55,1.4,-2.77 e=5 r=4 angle=38 c=#ffc98a
+rug_big 0.4,0,0.4
+corkboard -1.55,1.0,-2.77 id=wall
+ name The wall
+ fixed
+ look Cork, string, and other people's worst days. My landlady thinks it's a hobby.
+ wall
+bentwood_chair -0.35,0,0.35 rot=88 id=my_chair
+ hide_when k_chair_moved
+ name My chair
+ look Square to the table. I like one thing in my life to be.
+bentwood_chair -0.55,0,0.2 rot=73 id=my_chair2
+ when k_chair_moved
+ name My chair
+ look My chair.
+ d 0,0.4,0,0.6 note z_chair | do: set k_noticed_chair
+tea_table 0.55,0,0.35 rot=2
+paper_sheet 0.5,0.501,0.3 rot=8 id=obit
+ when k_guest_page
+ name A typed sheet
+ look It was under the door. It's about me. It isn't finished.
+ obituary Read it
+teacup 0.85,0.5,0.45 rot=30 id=cup
+ name Last night's cup
+ look Cold. There's a ring under it. There's always a ring under it.
+workbench 2.7,0,-0.4 rot=-90
+kettle 2.7,0.86,0.1 rot=30 id=kettle
+ name The kettle
+ look It whistles in B flat. A piano tuner told me that.
+telephone 2.75,0.86,-0.8 rot=-90 id=phone
+ name The telephone
+ look It rings twice when it's Rook, and all night when it isn't.
+ use Ring Rook: inez: Files are on my desk. I'm not reading them to you. | when: !k_rang_inez | do: set k_rang_inez
+lamp_floor 2.95,0,-2.15
+bed_iron -2.5,0,1.7 rot=90
+side_table -3.15,0,0.6 rot=90
+lamp_table -3.15,0.68,0.6
+bookshelf -3.2,0,-0.9 rot=90 id=books
+ name Books
+ look Nine hundred lives, abridged. I wrote four hundred of the endings.
+ fixed
+ d 0,1.2,0,0.5 A gap on the third shelf, the width of one scrapbook. I know where it is. I just don't look at it.
+satchel 3.0,0,1.5 rot=-70 id=old_satchel
+ name An old satchel
+ look From the paper. I ought to throw it out.
+ open Go through it: silas: One envelope. Brown. I've moved house twice and it's come with me both times. | do: set k_found_envelope
+envelope 2.65,0.875,0.45 rot=-80 id=envelope
+ when k_found_envelope
+ name The envelope
+ look I know what it is.
+ d 0.03,0.0,0.02,0.05 note z_ring | do: set k_env_ring
+ d -0.05,0.0,-0.03,0.05 note z_date | do: set k_env_date
+ open Take out what's in it: Her name, spelled correctly. Her age. What she was fond of. | note z_facts | do: set k_env_facts
+radio 2.75,0.86,-1.25 rot=-90 id=wireless
+ name The wireless
+ look It gets the shipping forecast and, on clear nights, bad news.
+ radio Turn it on
+coat_stand 3.05,0,2.4
+book_stack -1.0,0,-1.1 rot=30
+book_stack 0.95,0.5,0.15 rot=-20
+gin_bottle 2.75,0.86,0.75
+tumbler 2.62,0.86,0.62
+armchair -1.9,0,-1.6 rot=60
+overcoat 3.0,0,2.32 rot=180
+hat 3.2,1.75,2.4
+mirror 1.0,1.25,2.79 rot=180 id=mirror
+ name The mirror
+ fixed
+ look A perfectly ordinary face. People tell it things.
+plant -0.1,0,-2.4
+picture_frame -3.47,1.7,1.9 rot=90 paint=harbor
+trunk_box -1.7,0,2.35 rot=180 id=notebooks
+ name A tin trunk
+ fixed
+ look My old notebooks. Everything I ever thought was worth a pencil.
+ d 0,0.2,0,0.6 Every case I've closed is in here, and all the ones that closed themselves.
+@scene station
+name Constitution Street
+ambience rain_window
+music court
+floor_sound stone
+spawn -3.2,2.4,-50
+enter silas: It smells of wet wool and carbon paper. It's the closest thing I have to a club.
+env sky=#1a262e ambient=#3c4a50 ambient_energy=0.45 fog=0.02 fog_color=#a7b6bc exposure=1.05
+room 0,0 9x6.4 h=3.4 wall=plaster_green floor=tile_floor ceil=plaster_cream dado=wood_dark
+open s -3.2 fill=door id=way_out
+ name The street
+ travel
+open n -2.4 fill=window_factory y=1.3
+open n 0.6 fill=window_factory y=1.3
+lamp -1.4,1.5,-1.4 e=2.4
+lamp 2.9,1.5,-1.9 e=2.0
+lamp -3.4,1.5,0.7 e=1.8
+lamp 0.3,2.9,1.2 e=2.6 r=7 c=#ffd9a8 shadow=false
+desk -1.4,0,-1.2 rot=0
+lamp_table -0.95,0.757,-1.35 s=0.85
+chair_wood -1.4,0,-1.95
+tray_files -1.7,0.757,-1.15 id=tray
+ name Rook's tray
+ look Everything Vesper would rather not deal with, in date order.
+ files Look through the files
+desk 2.8,0,-1.6 rot=-20
+lamp_table 3.2,0.757,-1.85 s=0.85
+paper_sheet 2.6,0.758,-1.45 rot=-10 id=rota
+ name A court agency rota
+ look Who types for whom, and when. Dull as a wet Sunday, which is what makes it restful.
+ text at=0,0.002,0 flat=true size=4 font=type | CITY COURTS AGENCY\nSTENOGRAPHERS ON CALL\n\nMON  BEECH / POOLE\nTUE  AMES / DUNNE\nWED  POOLE / AMES\nTHU  BEECH / DUNNE\nFRI  POOLE\n\nALL STATEMENTS TO BE\nTAKEN DOWN IN FULL
+ d 0,0,0,0.2 note z_rota | do: set k_rota
+bookshelf 4.2,0,0.6 rot=-90
+bookshelf 4.2,0,1.7 rot=-90 id=cabinet
+ name Closed files
+ fixed
+ look Alphabetical, by who'd be embarrassed.
+ d 0,1.0,0,0.7 Harrow Ferry, volume two of three. One and three are signed out to nobody.
+ lock 5 | set k_know_file; note z_file; method breakin 1; act broke_station_cabinet
+picture_frame 0.6,1.75,3.17 rot=180 s=1.4 paint=ferry id=ferry_print
+ name A framed photograph
+ fixed
+ look The Harrow Ferry inquest. On loan from the harbor office, and never given back.
+ d 0,0.3,0,0.5 note z_photo_ferry | do: set k_ferry_photo
+pew -0.6,0,2.6 rot=180
+desk -3.5,0,0.4 rot=90
+lamp_table -3.6,0.757,0.8 s=0.85
+telephone -3.5,0.757,0.1 rot=90
+chair_wood -4.1,0,0.4 rot=90
+book_stack -1.0,0.757,-0.95 rot=15
+teacup -1.15,0.757,-0.95 rot=40
+coat_stand 3.9,0,2.7
+overcoat 3.9,0,2.62 rot=180
+plant -4.0,0,-2.7
+lamp_ceiling 0.3,3.4,1.2
+picture_frame -4.47,1.6,1.5 rot=90 paint=sea
+bin 1.6,0,2.8
+flag 4.0,0,-2.7
+wall_clock -4.46,2.4,-0.6 rot=90 clock=true id=s_clock
+ name The clock
+ fixed
+ look Police time. Eight minutes behind everyone else, and sure of itself.
+person inez pockets -0.35,-0.9 yaw=20
+ head She's cut her own fringe again. It's level. It's always level.
+ chest Two notebooks, one coat. I'd only ever give a person like that one lie at a time.
+person holloway stand 2.75,-2.3 yaw=-10
+ head He shaves twice a day. The second time is for the mayor.
+ hand_l A signet ring turned inward. He doesn't want whoever gave it to him to see where he is.
+ chest A stain on the tie, in the shape of lunch at his desk.
+person odile cross 2.4,1.3 yaw=-110
+ hand_r Silver nitrate. Black to the second knuckle, and she's proud of it.
+person mara cross -1.9,2.2 yaw=70
+ head She's put her glasses in her hair and is about to look for them.
+ hand_l Ink, still. Everyone else has gone over to ribbon.

@@ -1,0 +1,37 @@
+{
+ "name": "Captain Arthur Holloway",
+ "voice": "bass_tired",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.83,
+  "skin": "#c99a80",
+  "age": 0.7,
+  "width": 1.05,
+  "jaw": 1.1,
+  "nose": 1.1,
+  "fat": 0.35,
+  "ruddy": 1.1,
+  "hair": "short",
+  "hair_c": "#8d8880",
+  "brow_thick": 0.5,
+  "iris": "#56697a",
+  "curl": 0.5,
+  "build": 1.12,
+  "outfit": {
+   "kind": "suit",
+   "color": "#1c2430",
+   "legs": "#1a1f28",
+   "shirt": "#c5c2b8",
+   "tie": "#3a1f22",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Is it the tie?",
+  "You're costing me money, looking like that.",
+  "Dismissed."
+ ]
+}

@@ -58,7 +58,10 @@ func _ready() -> void:
 	g = (load("res://scenes/main.tscn") as PackedScene).instantiate() as Game
 	add_child(g)
 	await frames(3)
-	await call(part)
+	if DB.cases.has(part) and part not in ["opening"]:
+		await tour(part)
+	else:
+		await call(part)
 	print("DRIVE ", part, " ", "FAILED %d" % fails if fails > 0 else "PASSED")
 	get_tree().quit(1 if fails > 0 else 0)
 
@@ -106,7 +109,7 @@ func rummage(skip: Array) -> void:
 			g.jot_prop(p, p.model.global_transform * Builder.v3(d["at"]))
 			await frames(1)
 		for b: Button in buttons(g.hands.list):
-			if is_instance_valid(b) and (b.text.begins_with("Smell") or b.text.begins_with("Open") or b.text.begins_with("Look") or b.text.begins_with("Lift the") or b.text.begins_with("Read")):
+			if is_instance_valid(b) and (b.text.begins_with("Smell") or b.text.begins_with("Open") or b.text.begins_with("Look") or b.text.begins_with("Lift the") or b.text.begins_with("Read") or b.text.begins_with("Go through") or b.text.begins_with("Take out")):
 				b.pressed.emit()
 				await frames(2)
 		if g.hands.held != null:
@@ -349,3 +352,83 @@ func _can_aim(p: Prop) -> bool:
 					if g.aimed().get("prop") == p:
 						return true
 	return false
+
+
+## Silas's rooms and the station: travel, the wall, the wireless, the tray.
+func hub() -> void:
+	State.new_game()
+	State.data.outcomes["opening"] = "late"
+	for n: String in ["h_chair", "h_dots", "h_square"]:
+		State.data.archive[n] = "house_arrest"
+	State.apply(["set k_guest_page", "act pickpocket"])
+	g.pages.close()
+	g.start_case("home")
+	await until(walking, "the apartment")
+	ok(State.data.scene_id == "apartment", "between cases Silas is at home")
+	await rummage(["wall", "obit", "wireless", "phone"])
+	ok(State.data.notes.has("z_ring") and State.data.notes.has("z_facts"), "the old envelope can be read")
+	g.pages.wall()
+	await frames(3)
+	for t: String in ["Three small dots", "Clean square", "Drying loft"]:
+		await click(g.pages.body, t)
+	ok(WallPage.cards(State.data).size() == 3, "three cards are pinned")
+	var w: WallPage = g.pages.body.find_children("*", "WallPage", true, false)[0] as WallPage
+	w._choose("h_dots")
+	w._choose("h_chair")
+	await frames(3)
+	ok((State.data.wall["strings"] as Array).size() == 1 and buttons(w.slip).size() >= 2, "string between two cards suggests something")
+	buttons(w.slip)[0].pressed.emit()
+	ok(State.data.wall_beliefs().size() == 1, "and Silas can believe it")
+	var before: Dictionary = WallPage.cards(State.data).duplicate(true)
+	ok(WallPage.disturb(State.data) and WallPage.cards(State.data) != before and WallPage.cards(State.data).size() == 3, "someone can move the cards without taking any")
+	await click(g.pages.body, "Step back")
+	ok(g.builder.props["wall"].get_node("Cards").get_child_count() == 4, "the wall in the room shows the same cards and string")
+	g.pages.obituary()
+	await frames(3)
+	ok(Pages.life_so_far(State.data).size() >= 2, "the obituary knows what Silas did")
+	await click(g.pages.body, "Put it down")
+	g.pages.radio()
+	ok(walking(), "the wireless leaves you standing where you were")
+	State.apply(["clear at_home"])
+	g.enter("station")
+	await until(func() -> bool: return walking() and State.data.scene_id == "station", "the station")
+	await rummage(["tray"])
+	for who: String in ["inez", "holloway", "odile", "mara"]:
+		await chat(who)
+	g.pages.files()
+	await frames(3)
+	ok(buttons(g.pages.body).size() >= 1, "the tray opens")
+	await click(g.pages.body, "Not tonight")
+	ok(State.data.outcome == "", "home has no ending of its own")
+
+
+## Any case built from cases/*.txt: every room loads, every object and person answers.
+func tour(id: String) -> void:
+	State.new_game()
+	g.pages.close()
+	g.start_case(id)
+	var c: Dictionary = DB.cases[id]
+	await until(walking, id)
+	for s: String in DB.scenes:
+		if not _belongs(s, id):
+			continue
+		if State.data.scene_id != s:
+			g.enter(s)
+			await until(func() -> bool: return walking() and State.data.scene_id == s, s)
+		var skip: Array = []
+		for k: String in g.builder.props:
+			var u: Dictionary = (g.builder.props[k] as Prop).info.get("use", {})
+			if not u.is_empty():
+				skip.append(k)
+		if g.builder.props.size() > skip.size():
+			await rummage(skip)
+		for p: Dictionary in DB.scenes[s].get("people", []):
+			if c.get("talk", {}).has(p["who"]) and State.check(p.get("when")) and State.data.outcome == "":
+				await chat(p["who"])
+		if State.data.outcome != "":
+			break
+
+
+func _belongs(s: String, id: String) -> bool:
+	var c: Dictionary = DB.cases[id]
+	return c["start_scene"] == s or ("goto " + s + "\"") in JSON.stringify([c, DB.scenes.get(c["start_scene"], {})])

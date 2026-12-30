@@ -1,0 +1,33 @@
+{
+ "name": "Mara Quill",
+ "voice": "alto_smoke",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.7,
+  "skin": "#d6ab92",
+  "age": 0.62,
+  "width": 0.96,
+  "cheek": 1.1,
+  "lips": 1.1,
+  "hair": "bob",
+  "hair_c": "#b9b3a8",
+  "brow_thick": 0.3,
+  "iris": "#5a6b52",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "coat",
+   "color": "#5b2f34",
+   "legs": "#26222a",
+   "shirt": "#bdb5a4",
+   "length": 0.42
+  }
+ },
+ "noticed": [
+  "I charge for that.",
+  "Looking for a quote?",
+  "I'd describe you as \"peering\"."
+ ]
+}

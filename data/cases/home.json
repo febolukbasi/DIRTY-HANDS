@@ -1,0 +1,71 @@
+{
+ "notes": {
+  "z_ring": "A coffee ring on an old brown envelope, and a postmark under it. The 13th.",
+  "z_date": "The envelope's date stamp from the Courier's own post room: received 13 October, 8.40 in the morning.",
+  "z_facts": "Inside, one typed sheet. Her name, her age, what she was fond of. Whoever wrote it spelled everything correctly.",
+  "z_chair": "My own chair. I leave it square to the table. It isn't square to the table.",
+  "z_photo_ferry": "Harbor office print: the Harrow Ferry inquest. Eleven witnesses in their good coats, and a man at a little machine with his head on one side.",
+  "z_rota": "Court agency rota. Four stenographers share the whole city between them.",
+  "z_odile": "Odile, who photographs for the police: \"I never put legs in dust. I hold the camera like an adult.\"",
+  "z_file": "The Harrow Ferry report has a constable's signature at the bottom. A. Holloway. He's a captain now."
+ },
+ "conclusions": [],
+ "hints": {
+  "none": [
+   "inez: Go home, Silas."
+  ]
+ },
+ "report": {},
+ "outcomes": {},
+ "travel": [
+  {
+   "id": "station",
+   "label": "Constitution Street police station",
+   "when": "at_home",
+   "do": [
+    "time 9",
+    "clear at_home",
+    "goto station"
+   ],
+   "say": "Nine minutes, eight of them red lights."
+  },
+  {
+   "id": "home",
+   "label": "Home",
+   "when": "!at_home",
+   "do": [
+    "time 9",
+    "set at_home",
+    "goto apartment"
+   ],
+   "say": "Up four flights. The third-floor bulb has been out since spring, and I've grown to rely on it."
+  }
+ ],
+ "events": [
+  {
+   "at": "19:10",
+   "when": [
+    "k_guest_page",
+    "!k_chair_moved"
+   ],
+   "do": [
+    "set k_chair_moved"
+   ]
+  }
+ ],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Between",
+ "subtitle": "Vesper",
+ "clock": "19:10",
+ "card": "Home. The kettle, the wall, the rain. Not necessarily in that order.",
+ "hub": true,
+ "begin": [
+  "set at_home"
+ ],
+ "start_scene": "apartment"
+}

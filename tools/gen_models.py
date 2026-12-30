@@ -457,6 +457,17 @@ def rubber_hose(m): m.tube('rubber',[(.12*math.cos(i*.5)*(1-.01*i),.12*math.sin(
 def mirror(m):
     m.box('silver',0,0,0,.5,.01,.7,0)
     for x,z,w,h in((0,-.03,.58,.05),(0,.68,.58,.05),(-.265,0,.05,.7),(.265,0,.05,.7)): m.box('wood_dark',x,-.005,z,w,.03,h,.006)
+@model
+def corkboard(m):
+    m.box('cork',0,0,0,1.8,.03,1.15,0)
+    for x,z,w,h in((0,-.03,1.88,.05),(0,1.13,1.88,.05),(-.92,0,.05,1.13),(.92,0,.05,1.13)): m.box('wood_mid',x,-.006,z,w,.045,h,.006)
+@model
+def trunk_box(m): m.box('enamel_green',0,0,0,.9,.5,.36,.03).box('enamel_green',0,0,.365,.92,.52,.1,.04).box('brass',0,-.262,.3,.09,.012,.09,.003).box('leather_brown',-.3,-.256,.0,.04,.012,.46,.002).box('leather_brown',.3,-.256,.0,.04,.012,.46,.002)
+@model
+def tray_files(m):
+    m.box('wood_dark',0,0,0,.36,.27,.012,.002)
+    for y in(-.135,.135): m.box('wood_dark',0,y,0,.36,.012,.07,.002)
+    for i in range(6): m.box('parcel' if i%2 else 'paper_dark',.004*(-1)**i,0,.012+i*.011,.3,.225,.01,0,rz=(-1)**i*2)
 # --- morgue / court
 @model
 def slab_table(m):

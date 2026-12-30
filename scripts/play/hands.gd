@@ -165,6 +165,11 @@ func _use() -> void:
 	if u.get("travel", false):
 		_travel()
 		return
+	for page: String in ["wall", "files", "radio", "obituary"]:
+		if u.get(page, false):
+			drop()
+			game.pages.call(page)
+			return
 	if u.get("hearing", false):
 		drop()
 		game.pages.hearing()

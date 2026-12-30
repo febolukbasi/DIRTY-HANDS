@@ -154,6 +154,7 @@ func pause() -> void:
 
 func _resume() -> void:
 	close()
+	game.redress()
 	game.set_mode(Game.Mode.WALK)
 
 
@@ -303,6 +304,81 @@ func body_acts(a: Dictionary) -> bool:
 	return true
 
 
+# --- between cases
+
+func wall() -> void:
+	game.set_mode(Game.Mode.PAGE)
+	_page(1.0)
+	back = _resume
+	var w: WallPage = WallPage.new()
+	w.game = game
+	body.add_child(w)
+
+
+func files() -> void:
+	game.set_mode(Game.Mode.PAGE)
+	_page(0.5)
+	back = _resume
+	var v: VBoxContainer = _column(Vector2.ZERO, 820, true)
+	v.add_child(Look.label("Rook's tray", 26, "type", Look.FADED))
+	var n: int = 0
+	for f: Dictionary in DB.main.get("tray", []):
+		if State.data.outcomes.has(f["id"]) or not DB.cases.has(f["id"]) or not State.check(f.get("when")):
+			continue
+		n += 1
+		v.add_child(Look.choice(f["label"], 36, func() -> void:
+			_resume()
+			State.apply(["case " + str(f["id"])])
+			game.after_change(), "hand", Look.INK, 800))
+		v.add_child(Look.label("      " + str(f["blurb"]), 25, "hand", Look.FADED, 780))
+		if n >= 6:
+			break
+	if n == 0:
+		v.add_child(Look.label("Empty. It won't last.", 34, "hand", Look.FADED))
+	v.add_child(Look.choice("Not tonight.", 30, _resume, "hand", Look.FADED))
+	Look.grab_first.call_deferred(v)
+
+
+## The wireless reports what Silas did, as far as anybody knows.
+func radio() -> void:
+	var st: StateData = State.data
+	var fresh: Array = (DB.main.get("radio", []) as Array).filter(func(r: Dictionary) -> bool: return State.check(r.get("when")) and not st.flags.has("k_heard_%d" % hash(r["t"])))
+	if fresh.is_empty():
+		game.hud.say("", "Shipping forecast. Gannet, Harrow, Outer Vesper: rain, then rain. Poor, becoming poor.")
+		return
+	st.flags["k_heard_%d" % hash(fresh[0]["t"])] = true
+	Sound.play("creak", -20.0, 2.0)
+	game.hud.say("", fresh[0]["t"])
+
+
+## Two registers, and only what could be known: words said on a record, and acts somebody logged or saw.
+static func life_so_far(st: StateData) -> Array[String]:
+	var out: Array[String] = []
+	for l: Dictionary in DB.main.get("obituary", []):
+		if Rules.check(l.get("when"), st):
+			out.append(l["t"])
+	for c: String in st.outcomes:
+		var o: Dictionary = DB.cases.get(c, {}).get("outcomes", {}).get(st.outcomes[c], {})
+		if o.has("line"):
+			out.append(o["line"])
+	return out
+
+
+func obituary() -> void:
+	game.set_mode(Game.Mode.PAGE)
+	_page(0.6)
+	back = _resume
+	State.apply(["set k_read_obituary"])
+	var v: VBoxContainer = _column(Vector2.ZERO, 860, true)
+	v.add_child(Look.label("CRANE, Silas.", 34, "type"))
+	var ls: Array[String] = life_so_far(State.data)
+	for i: int in range(maxi(0, ls.size() - 9), ls.size()):
+		v.add_child(Look.label(ls[i], 25, "type", Look.INK, 840))
+	v.add_child(Look.label("He is survived by", 25, "type", Look.INK))
+	v.add_child(Look.choice("Put it down", 30, _resume, "hand", Look.RED))
+	Look.grab_first.call_deferred(v)
+
+
 # --- reconstruction
 
 var theory: Dictionary = {}
@@ -353,6 +429,11 @@ func hearing() -> void:
 	_accuse()
 
 
+## A case may end somewhere other than a courtroom, with its own words for it.
+func _word(key: String, normal: String) -> String:
+	return court.h.get("words", {}).get(key, normal)
+
+
 func _court_page(line: String) -> VBoxContainer:
 	_page(0.28)
 	var v: VBoxContainer = _column(Vector2(330, 0), 780, true)
@@ -363,7 +444,7 @@ func _court_page(line: String) -> VBoxContainer:
 
 func _accuse() -> void:
 	back = _resume
-	var v: VBoxContainer = _court_page("\"Mr Crane,\" says the judge. \"Whom are we here about?\"")
+	var v: VBoxContainer = _court_page(_word("ask", "\"Mr Crane,\" says the judge. \"Whom are we here about?\""))
 	for a: Array in game.case()["hearing"]["accusable"]:
 		v.add_child(Look.choice(a[1], 34, func() -> void:
 			court.accused = a[0]
@@ -371,13 +452,13 @@ func _accuse() -> void:
 				_verdict()
 			else:
 				_exhibits(""), "hand", Look.INK, 760))
-	v.add_child(Look.choice("A moment, your honour.", 28, _resume, "hand", Look.FADED))
+	v.add_child(Look.choice(_word("wait", "A moment, your honour."), 28, _resume, "hand", Look.FADED))
 	Look.grab_first.call_deferred(v)
 
 
 func _exhibits(focus: String) -> void:
 	back = _accuse
-	var v: VBoxContainer = _court_page("What goes in front of the court. Anything you put in, counsel may ask how you got.")
+	var v: VBoxContainer = _court_page(_word("put", "What goes in front of the court. Anything you put in, counsel may ask how you got."))
 	var target: Button = null
 	for e: Dictionary in court.available():
 		var on: bool = court.submitted.has(e["id"])
@@ -390,7 +471,7 @@ func _exhibits(focus: String) -> void:
 		v.add_child(b)
 		if e["id"] == focus:
 			target = b
-	v.add_child(Look.choice("That's the case, your honour.", 32, func() -> void: _cross(0), "type", Look.INK))
+	v.add_child(Look.choice(_word("done", "That's the case, your honour."), 32, func() -> void: _cross(0), "type", Look.INK))
 	if target != null:
 		target.grab_focus.call_deferred()
 	else:
@@ -404,8 +485,8 @@ func _cross(i: int) -> void:
 		_verdict()
 		return
 	var e: Dictionary = court.exhibit(ch[i])
-	var v: VBoxContainer = _court_page("Counsel rises, holding %s as if it might drip.\n\n\"%s\"" % [(e["name"] as String).left(1).to_lower() + (e["name"] as String).substr(1), e["challenge"]["q"]])
-	for a: Array in [["truth", "Tell the truth"], ["lie", "Lie, under oath"], ["deflect", "Make them laugh"]]:
+	var v: VBoxContainer = _court_page(_word("cross", "Counsel rises, holding %s as if it might drip.\n\n\"%s\"") % [(e["name"] as String).left(1).to_lower() + (e["name"] as String).substr(1), e["challenge"]["q"]])
+	for a: Array in [["truth", "Tell the truth"], ["lie", _word("lie", "Lie, under oath")], ["deflect", "Make them laugh"]]:
 		v.add_child(Look.choice(a[1], 34, func() -> void:
 			var r: String = court.answer(ch[i], a[0])
 			var w: VBoxContainer = _court_page(r)

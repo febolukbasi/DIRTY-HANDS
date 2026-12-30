@@ -36,6 +36,9 @@ var pending_case: String = ""
 var player: Dictionary = {}
 var props: Dictionary = {}
 var wall: Dictionary = {}
+## Every note ever written: id -> case. Free jottings keep their own text.
+var archive: Dictionary = {}
+var old_words: Dictionary = {}
 
 
 func num(k: String) -> float:
@@ -114,10 +117,28 @@ func finish(o: String) -> void:
 		return
 	outcome = o
 	outcomes[case_id] = o
+	keep_notes()
 	finished.emit(o)
 
 
+func keep_notes() -> void:
+	for id: String in notes:
+		var k: String = id
+		if jottings.has(id):
+			k = "%s/%s" % [case_id, id]
+			old_words[k] = jottings[id]
+		archive[k] = case_id
+
+
+## What the wall has led Silas to believe about the larger story. Survives every case.
+func wall_beliefs() -> Dictionary:
+	if not wall.has("beliefs"):
+		wall["beliefs"] = {}
+	return wall["beliefs"]
+
+
 func begin_case(id: String, data: Dictionary) -> void:
+	keep_notes()
 	case_id = id
 	outcome = ""
 	pending_case = ""
@@ -142,7 +163,7 @@ func begin_case(id: String, data: Dictionary) -> void:
 
 const FIELDS: PackedStringArray = ["case_id", "scene_id", "clock", "flags", "vars", "notes", "jottings", "beliefs",
 	"changed_mind", "items", "knowledge", "claims", "acts", "method", "outcomes", "outcome", "pending_scene",
-	"pending_case", "player", "props", "wall"]
+	"pending_case", "player", "props", "wall", "archive", "old_words"]
 
 
 func to_dict() -> Dictionary:

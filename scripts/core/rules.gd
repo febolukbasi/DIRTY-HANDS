@@ -59,6 +59,10 @@ static func check(cond: Variant, st: StateData) -> bool:
 			"note": return st.notes.has(p[1])
 			"believe": return st.believes(p[1])
 			"item": return st.items.has(p[1])
+			"wall": return st.wall_beliefs().values().has(p[1])
+			"done": return st.outcomes.has(p[1])
+			"arch": return st.archive.has(p[1]) or st.notes.has(p[1])
+			"act": return st.acts.has(p[1])
 			"clean": return st.items.get(p[1], "") == "clean"
 			"taint": return st.items.get(p[1], "") == "tainted"
 			"knows": return st.knows(p[1], p[2])

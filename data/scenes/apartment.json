@@ -1,0 +1,617 @@
+{
+ "env": {
+  "sky": "#1a262e",
+  "ambient": "#36454f",
+  "ambient_energy": 0.36,
+  "fog": 0.02,
+  "fog_color": "#8fa3b0",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.0,
+    5.6
+   ],
+   "h": 2.9,
+   "wall": "plaster_blue",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "s",
+     "x": 1.9,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "out",
+     "x_": {
+      "name": "The door",
+      "use": {
+       "label": "Go out",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": 0.9,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    },
+    {
+     "side": "n",
+     "x": 2.5,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    0.9,
+    1.9103999999999999,
+    -5.3
+   ],
+   "to": [
+    0.54,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    2.5,
+    1.9103999999999999,
+    -5.3
+   ],
+   "to": [
+    1.5,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.9,
+    1.35,
+    1.2
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.9,
+    1.5,
+    -1.9
+   ],
+   "color": "#ffb46b",
+   "energy": 2.2,
+   "range": 5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -0.8,
+    2.1,
+    -1.6
+   ],
+   "color": "#ffb46b",
+   "energy": 1.6,
+   "range": 3.5,
+   "shadow": true
+  },
+  {
+   "type": "neon",
+   "at": [
+    1.7,
+    2.4,
+    -3.6
+   ],
+   "color": "#ff2f42",
+   "energy": 2.4,
+   "range": 5.0,
+   "shadow": false
+  },
+  {
+   "type": "spot",
+   "at": [
+    -1.4,
+    2.7,
+    -1.2
+   ],
+   "to": [
+    -1.55,
+    1.4,
+    -2.77
+   ],
+   "color": "#ffc98a",
+   "energy": 5.0,
+   "range": 4.0,
+   "angle": 38.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "rug_big",
+   "at": [
+    0.4,
+    0.0,
+    0.4
+   ]
+  },
+  {
+   "m": "corkboard",
+   "at": [
+    -1.55,
+    1.0,
+    -2.77
+   ],
+   "id": "wall",
+   "x": {
+    "name": "The wall",
+    "fixed": true,
+    "look": "Cork, string, and other people's worst days. My landlady thinks it's a hobby.",
+    "use": {
+     "label": "Stand in front of it",
+     "wall": true
+    }
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.35,
+    0.0,
+    0.35
+   ],
+   "rot": 88.0,
+   "id": "my_chair",
+   "hide_when": "k_chair_moved",
+   "x": {
+    "name": "My chair",
+    "look": "Square to the table. I like one thing in my life to be."
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.55,
+    0.0,
+    0.2
+   ],
+   "rot": 73.0,
+   "id": "my_chair2",
+   "when": "k_chair_moved",
+   "x": {
+    "name": "My chair",
+    "look": "My chair.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.4,
+       0.0
+      ],
+      "r": 0.6,
+      "note": "z_chair",
+      "do": [
+       "set k_noticed_chair"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    0.55,
+    0.0,
+    0.35
+   ],
+   "rot": 2.0
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    0.5,
+    0.501,
+    0.3
+   ],
+   "rot": 8.0,
+   "id": "obit",
+   "when": "k_guest_page",
+   "x": {
+    "name": "A typed sheet",
+    "look": "It was under the door. It's about me. It isn't finished.",
+    "use": {
+     "label": "Read it",
+     "obituary": true
+    }
+   }
+  },
+  {
+   "m": "teacup",
+   "at": [
+    0.85,
+    0.5,
+    0.45
+   ],
+   "rot": 30.0,
+   "id": "cup",
+   "x": {
+    "name": "Last night's cup",
+    "look": "Cold. There's a ring under it. There's always a ring under it."
+   }
+  },
+  {
+   "m": "workbench",
+   "at": [
+    2.7,
+    0.0,
+    -0.4
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "kettle",
+   "at": [
+    2.7,
+    0.86,
+    0.1
+   ],
+   "rot": 30.0,
+   "id": "kettle",
+   "x": {
+    "name": "The kettle",
+    "look": "It whistles in B flat. A piano tuner told me that."
+   }
+  },
+  {
+   "m": "telephone",
+   "at": [
+    2.75,
+    0.86,
+    -0.8
+   ],
+   "rot": -90.0,
+   "id": "phone",
+   "x": {
+    "name": "The telephone",
+    "look": "It rings twice when it's Rook, and all night when it isn't.",
+    "use": {
+     "label": "Ring Rook",
+     "say": "inez: Files are on my desk. I'm not reading them to you.",
+     "do": [
+      "set k_rang_inez"
+     ],
+     "show_when": "!k_rang_inez"
+    }
+   }
+  },
+  {
+   "m": "lamp_floor",
+   "at": [
+    2.95,
+    0.0,
+    -2.15
+   ]
+  },
+  {
+   "m": "bed_iron",
+   "at": [
+    -2.5,
+    0.0,
+    1.7
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "side_table",
+   "at": [
+    -3.15,
+    0.0,
+    0.6
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "lamp_table",
+   "at": [
+    -3.15,
+    0.68,
+    0.6
+   ]
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    -3.2,
+    0.0,
+    -0.9
+   ],
+   "rot": 90.0,
+   "id": "books",
+   "x": {
+    "name": "Books",
+    "look": "Nine hundred lives, abridged. I wrote four hundred of the endings.",
+    "fixed": true,
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.2,
+       0.0
+      ],
+      "r": 0.5,
+      "say": "A gap on the third shelf, the width of one scrapbook. I know where it is. I just don't look at it."
+     }
+    ]
+   }
+  },
+  {
+   "m": "satchel",
+   "at": [
+    3.0,
+    0.0,
+    1.5
+   ],
+   "rot": -70.0,
+   "id": "old_satchel",
+   "x": {
+    "name": "An old satchel",
+    "look": "From the paper. I ought to throw it out.",
+    "open": {
+     "label": "Go through it",
+     "say": "silas: One envelope. Brown. I've moved house twice and it's come with me both times.",
+     "do": [
+      "set k_found_envelope"
+     ]
+    }
+   }
+  },
+  {
+   "m": "envelope",
+   "at": [
+    2.65,
+    0.875,
+    0.45
+   ],
+   "rot": -80.0,
+   "id": "envelope",
+   "when": "k_found_envelope",
+   "x": {
+    "name": "The envelope",
+    "look": "I know what it is.",
+    "details": [
+     {
+      "at": [
+       0.03,
+       0.0,
+       0.02
+      ],
+      "r": 0.05,
+      "note": "z_ring",
+      "do": [
+       "set k_env_ring"
+      ]
+     },
+     {
+      "at": [
+       -0.05,
+       0.0,
+       -0.03
+      ],
+      "r": 0.05,
+      "note": "z_date",
+      "do": [
+       "set k_env_date"
+      ]
+     }
+    ],
+    "open": {
+     "label": "Take out what's in it",
+     "say": "Her name, spelled correctly. Her age. What she was fond of.",
+     "note": "z_facts",
+     "do": [
+      "set k_env_facts"
+     ]
+    }
+   }
+  },
+  {
+   "m": "radio",
+   "at": [
+    2.75,
+    0.86,
+    -1.25
+   ],
+   "rot": -90.0,
+   "id": "wireless",
+   "x": {
+    "name": "The wireless",
+    "look": "It gets the shipping forecast and, on clear nights, bad news.",
+    "use": {
+     "label": "Turn it on",
+     "radio": true
+    }
+   }
+  },
+  {
+   "m": "coat_stand",
+   "at": [
+    3.05,
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "m": "book_stack",
+   "at": [
+    -1.0,
+    0.0,
+    -1.1
+   ],
+   "rot": 30.0
+  },
+  {
+   "m": "book_stack",
+   "at": [
+    0.95,
+    0.5,
+    0.15
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "gin_bottle",
+   "at": [
+    2.75,
+    0.86,
+    0.75
+   ]
+  },
+  {
+   "m": "tumbler",
+   "at": [
+    2.62,
+    0.86,
+    0.62
+   ]
+  },
+  {
+   "m": "armchair",
+   "at": [
+    -1.9,
+    0.0,
+    -1.6
+   ],
+   "rot": 60.0
+  },
+  {
+   "m": "overcoat",
+   "at": [
+    3.0,
+    0.0,
+    2.32
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "hat",
+   "at": [
+    3.2,
+    1.75,
+    2.4
+   ]
+  },
+  {
+   "m": "mirror",
+   "at": [
+    1.0,
+    1.25,
+    2.79
+   ],
+   "rot": 180.0,
+   "id": "mirror",
+   "x": {
+    "name": "The mirror",
+    "fixed": true,
+    "look": "A perfectly ordinary face. People tell it things."
+   }
+  },
+  {
+   "m": "plant",
+   "at": [
+    -0.1,
+    0.0,
+    -2.4
+   ]
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    -3.47,
+    1.7,
+    1.9
+   ],
+   "rot": 90.0,
+   "paint": "harbor"
+  },
+  {
+   "m": "trunk_box",
+   "at": [
+    -1.7,
+    0.0,
+    2.35
+   ],
+   "rot": 180.0,
+   "id": "notebooks",
+   "x": {
+    "name": "A tin trunk",
+    "fixed": true,
+    "look": "My old notebooks. Everything I ever thought was worth a pencil.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.2,
+       0.0
+      ],
+      "r": 0.6,
+      "say": "Every case I've closed is in here, and all the ones that closed themselves."
+     }
+    ]
+   }
+  }
+ ],
+ "people": [],
+ "on_enter": [
+  "silas: Four flights. Nobody's ever burgled me twice."
+ ],
+ "name": "Silas's rooms, Gannet Row",
+ "ambience": [
+  "rain_window",
+  "clock"
+ ],
+ "music": "night",
+ "spawn": {
+  "at": [
+   1.6,
+   0,
+   2.0
+  ],
+  "yaw": 28.0
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "name": "Odile Marchetti",
+ "voice": "alto_brisk",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.66,
+  "skin": "#b98766",
+  "age": 0.45,
+  "width": 0.95,
+  "cheek": 1.15,
+  "nose": 1.15,
+  "hair": "bob",
+  "hair_c": "#15110f",
+  "brow_thick": 0.5,
+  "iris": "#3b2a1c",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#3a3f36",
+   "legs": "#22252a",
+   "shirt": "#8b8f88",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Hold still. No, you.",
+  "Now you know how they feel.",
+  "Your left eye's lower."
+ ]
+}

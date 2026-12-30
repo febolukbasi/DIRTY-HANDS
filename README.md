@@ -2,7 +2,7 @@
 
 A first-person detective game. Vesper, a coastal city where it rains. You are Silas Crane, who used to write obituaries.
 
-**This file has no spoilers. `SPOILERS.md`, `data/` and `tests/` do. Don't open them if you mean to play.**
+**This file has no spoilers. `SPOILERS.md`, `cases/`, `data/` and `tests/` do. Don't open them if you mean to play.**
 
 ## Play it
 1. Install **Godot 4.8 stable** (built and tested with `4.8.stable.official.6b1d9928d`, standard version, not .NET).

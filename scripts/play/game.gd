@@ -126,6 +126,11 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	builder = Builder.new()
 	world = builder.build(d, st())
 	add_child(world)
+	if scene == "apartment" and st().flags.has("k_guest_page") and st().outcomes.size() % 3 == 0 and not st().flags.has("k_touched_%d" % st().outcomes.size()):
+		if WallPage.disturb(st()):
+			st().flags["k_touched_%d" % st().outcomes.size()] = true
+	if builder.props.has("wall"):
+		WallPage.dress(builder.props["wall"], st())
 	hands.arrive()
 	var sp: Dictionary = d["spawn"]
 	player.place(Builder.v3(sp["at"]), sp["yaw"])
@@ -207,6 +212,11 @@ func _events() -> void:
 			return
 		st().flags["deadline_done"] = true
 		State.apply(dl["do"])
+	if st().pending_case != "" and not ending and mode in [Mode.WALK, Mode.HOLD, Mode.WORK]:
+		var n: String = st().pending_case
+		st().pending_case = ""
+		start_case(n)
+		return
 	if st().outcome != "" and not ending and mode in [Mode.WALK, Mode.HOLD, Mode.WORK]:
 		conclude()
 
@@ -230,6 +240,8 @@ func next_case() -> void:
 	ending = false
 	var o: Dictionary = case()["outcomes"][st().outcome]
 	var n: String = o.get("next", case().get("next", ""))
+	if n == "":
+		n = "home"
 	if n != "" and DB.cases.has(n):
 		start_case(n)
 	else:
@@ -472,6 +484,12 @@ func _noticed(p: Person) -> void:
 	st().vars["noticed_" + p.who] = n + 1
 	st().vars["warm_" + p.who] = st().num("warm_" + p.who) - 0.5
 	hud.say(p.who, DB.people[p.who].get("noticed", ["Is there something on my face?", "You're doing it again.", "..."])[mini(n, 2)])
+
+
+## The wall in the room follows the wall on the page.
+func redress() -> void:
+	if builder != null and builder.props.has("wall"):
+		WallPage.dress(builder.props["wall"], st())
 
 
 func _floor_kind() -> String:

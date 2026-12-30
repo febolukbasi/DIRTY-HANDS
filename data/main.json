@@ -1,0 +1,137 @@
+{
+ "conclusions": [
+  {
+   "id": "m_listens",
+   "question": "m_how",
+   "statement": "He isn't watching them. He's listening. It's always the same ear.",
+   "from": [
+    "z_photo_ferry",
+    "z_chair",
+    "h_chair",
+    "z_odile"
+   ],
+   "true": true
+  },
+  {
+   "id": "m_watches",
+   "question": "m_how",
+   "statement": "He likes to watch. The angle's for the view.",
+   "from": [
+    "h_chair",
+    "h_square",
+    "z_chair"
+   ]
+  },
+  {
+   "id": "m_steno",
+   "question": "m_mark",
+   "statement": "Three rubber feet, a foot apart. It isn't a camera. It's a stenotype.",
+   "from": [
+    "h_dots",
+    "z_odile",
+    "z_photo_ferry"
+   ],
+   "true": true,
+   "min": 2
+  },
+  {
+   "id": "m_camera",
+   "question": "m_mark",
+   "statement": "He photographs them. He brings a tripod.",
+   "from": [
+    "h_dots",
+    "h_chair",
+    "h_square"
+   ]
+  },
+  {
+   "id": "m_record",
+   "question": "m_words",
+   "statement": "Whoever writes these has read what was said in closed rooms, silences and all.",
+   "from": [
+    "h_transcript",
+    "z_rota",
+    "z_photo_ferry"
+   ],
+   "true": true
+  },
+  {
+   "id": "m_ferry",
+   "question": "m_why",
+   "statement": "It starts with the Harrow Ferry.",
+   "from": [
+    "z_photo_ferry",
+    "z_file"
+   ],
+   "true": true
+  }
+ ],
+ "tray": [],
+ "radio": [
+  {
+   "when": "outcome:opening:saved",
+   "t": "...and a listener on Tern Street writes to say that her piano has never been better, and would we please play less of the other thing."
+  },
+  {
+   "when": "outcome:opening:late",
+   "t": "...two years ago this month the harbor lost Mr Edmund Lisle, who tuned half the pianos you'll hear tonight. You may notice."
+  },
+  {
+   "when": "outcome:opening:printed",
+   "t": "...Lisle and Company, Ironmongers, now at Pier Nine. If it locks, it's a Lisle."
+  },
+  {
+   "when": "outcome:house_arrest:clean",
+   "t": "...the Probation Service has announced an inquiry into the Probation Service. It is expected to find in favour."
+  },
+  {
+   "when": "outcome:house_arrest:collapse",
+   "t": "...a police consultant was described by Judge Thackeray as \"a draught.\" The consultant was unavailable. He was in the corridor."
+  },
+  {
+   "when": "outcome:house_arrest:wrong",
+   "t": "...and flowers continue to arrive at the Pellucid Laundry. They are, says the florist, very neatly addressed."
+  },
+  {
+   "when": "outcome:house_arrest:open",
+   "t": "...householders are advised to check their drainpipes. Mr Lucian Pell will be with us at nine to describe one."
+  },
+  {
+   "when": "act:wrecked_car",
+   "t": "...owners of the Halcyon Six are assured by the makers that the doors do not normally do that."
+  },
+  {
+   "when": "act:sawed_foot",
+   "t": "...a spokesman for the city morgue said that all of the deceased were accounted for, and then, after a pause, that nearly all of all of them were."
+  }
+ ],
+ "obituary": [
+  {
+   "t": "Silas Crane, formerly of the Vesper Courier, who was able to describe anybody."
+  },
+  {
+   "when": "act:pickpocket",
+   "t": "He had light fingers and did not always give things back."
+  },
+  {
+   "when": "act:sawed_foot",
+   "t": "He once left a mourning room with more of the deceased than he had been shown."
+  },
+  {
+   "when": "act:planted_button",
+   "t": "He gave a dead man something to hold."
+  },
+  {
+   "when": "act:wrecked_car",
+   "t": "He took a motor car to pieces in the rain, looking for a book, and did not put it back."
+  },
+  {
+   "when": "k_lied_on_record>=1",
+   "t": "Sworn, he said what was useful. It was taken down."
+  },
+  {
+   "when": "k_honest_on_record>=1",
+   "t": "Sworn, he was once heard to tell the truth when it cost him. That was taken down as well."
+  }
+ ]
+}
