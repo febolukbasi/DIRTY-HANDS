@@ -1,0 +1,36 @@
+{
+ "name": "Cornelius Hale",
+ "voice": "bass_plum",
+ "poses": [
+  "pockets"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.75,
+  "skin": "#d0a088",
+  "age": 0.62,
+  "width": 1.08,
+  "jaw": 1.1,
+  "cheek": 1.0,
+  "nose": 1.14,
+  "fat": 0.3,
+  "hair": "sides",
+  "hair_c": "#6a6058",
+  "brow_thick": 0.6,
+  "iris": "#5a5a4a",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#3c3830",
+   "length": 0.36,
+   "legs": "#32302a",
+   "shirt": "#c8c0ac",
+   "tie": "#4a3a30"
+  }
+ },
+ "noticed": [
+  "It's swelling. It's nothing.",
+  "We weren't alike. Everybody says it.",
+  "I've the house. That's what people say to me now."
+ ]
+}

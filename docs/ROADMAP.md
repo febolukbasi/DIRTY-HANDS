@@ -37,7 +37,7 @@ Build in this order, once items 1-12 are closed. Test, commit and push after eve
 | C5 | Say it wrong on purpose, and see who corrects you | 25 min | done |
 | C6 | Cases 13 and 14: The Understain, Dead Air | 24 min | done |
 | C7 | Cases 15 and 16: The Twelve O'Clock Widow, A Good Address | 24 min | done |
-| C8 | Cases 17 and 18: Second Helping, The Quiet Carriage of Bees | 24 min | half |
+| C8 | Cases 17 and 18: Second Helping, The Quiet Carriage of Bees | 24 min | done |
 | C9 | Cases 19 and 20: Lot 19, The Man Who Won Twice | 24 min | to do |
 | C10 | Cases 21 and 22: Fog Signal, Understudies' Night | 24 min | to do |
 | C11 | Cases 23 and 24: Paid in Full, Last Orders | 24 min | to do |

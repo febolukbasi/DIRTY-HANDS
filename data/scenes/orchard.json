@@ -1,0 +1,482 @@
+{
+ "env": {
+  "sky": "#9aa6b0",
+  "ambient": "#8c9684",
+  "ambient_energy": 1.5,
+  "fog": 0.01,
+  "fog_color": "#c8ccbc",
+  "exposure": 1.2
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    44.0,
+    40.0
+   ],
+   "h": 9.0,
+   "wall": "weed",
+   "floor": "lawn",
+   "trim": false,
+   "skip": [
+    "n",
+    "e",
+    "w"
+   ],
+   "open": [
+    {
+     "side": "s",
+     "x": -5.6,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door_service",
+     "id": "to_shed",
+     "x_": {
+      "name": "The shed",
+      "use": {
+       "label": "Go to the shed",
+       "do": [
+        "goto hale_shed",
+        "time 2"
+       ],
+       "sound": "open"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    6.0,
+    0.0
+   ],
+   "color": "#f0e8d0",
+   "energy": 3.0,
+   "range": 26.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    4.0,
+    3.2,
+    4.0
+   ],
+   "color": "#ffe4b8",
+   "energy": 1.6,
+   "range": 14.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "bee_column",
+   "at": [
+    2.0,
+    0.0,
+    1.0
+   ],
+   "id": "cloud",
+   "x": {
+    "name": "The bees",
+    "fixed": true,
+    "look": "They're not flying anywhere. They're standing. Every one of them is facing the same way, at nothing, four feet off the ground.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.2,
+       0.0
+      ],
+      "r": 0.9,
+      "note": "b_cloud"
+     }
+    ],
+    "use": {
+     "label": "Have Fipps light the smoker, and bring everybody up",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "hive_stand",
+   "at": [
+    2.0,
+    0.01,
+    1.0
+   ],
+   "id": "oldstand",
+   "aim": true,
+   "x": {
+    "name": "Four old flagstones",
+    "look": "Sunk level with the grass, with forty years of moss in the joints. There's nothing on them, and the grass round them is a different green.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.5,
+      "note": "b_stand"
+     },
+     {
+      "at": [
+       0.3,
+       0.0,
+       0.4
+      ],
+      "r": 0.5,
+      "note": "b_turf"
+     }
+    ],
+    "use": {
+     "label": "Lift the turf",
+     "do": [
+      "set dug",
+      "note b_depth",
+      "time 45",
+      "act dug_orchard"
+     ],
+     "sound": "wet",
+     "say": "silas: Fipps brings the smoke at dusk, and they go down like a sigh, and they sit on his hat and his hands and his ears. Then we take the turf up, and eleven inches of loose soil, and there he is, with his veil still on.",
+     "show_when": [
+      "bees_moveable",
+      "!dug"
+     ]
+    }
+   }
+  },
+  {
+   "m": "hive_box",
+   "at": [
+    -6.4,
+    0.0,
+    -1.0
+   ],
+   "rot": 14.0,
+   "id": "hives",
+   "x": {
+    "name": "The hives",
+    "look": "Five of them, in a row by the hedge, on stands you could still smell the mortar on. There's nobody at the doors.",
+    "details": [
+     {
+      "at": [
+       -0.1,
+       0.1,
+       0.35
+      ],
+      "r": 0.4,
+      "note": "b_moved"
+     }
+    ]
+   }
+  },
+  {
+   "m": "d_tree",
+   "at": [
+    -6.2,
+    0.0,
+    -4.4
+   ]
+  },
+  {
+   "m": "d_tree",
+   "at": [
+    -10.6,
+    0.0,
+    -7.0
+   ],
+   "s": 1.3
+  },
+  {
+   "m": "d_tree",
+   "at": [
+    9.4,
+    0.0,
+    -7.6
+   ],
+   "s": 1.1
+  },
+  {
+   "m": "d_tree",
+   "at": [
+    -13.0,
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "m": "d_tree",
+   "at": [
+    12.0,
+    0.0,
+    5.0
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "d_tree_b",
+   "at": [
+    -8.0,
+    0.0,
+    8.4
+   ]
+  },
+  {
+   "m": "d_tree_b",
+   "at": [
+    7.0,
+    0.0,
+    10.0
+   ],
+   "s": 1.3
+  },
+  {
+   "m": "d_tree",
+   "at": [
+    0.5,
+    0.0,
+    -8.6
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "d_tree",
+   "at": [
+    -2.6,
+    0.0,
+    -5.2
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "d_tree",
+   "at": [
+    5.4,
+    0.0,
+    -4.0
+   ]
+  },
+  {
+   "m": "d_tree_b",
+   "at": [
+    9.6,
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "m": "d_tree_b",
+   "at": [
+    -7.4,
+    0.0,
+    6.2
+   ],
+   "s": 1.1
+  },
+  {
+   "m": "d_hedgebits",
+   "at": [
+    7.6,
+    0.0,
+    0.0
+   ],
+   "rot": -90.0,
+   "s": 1.4
+  },
+  {
+   "m": "d_hedgebits",
+   "at": [
+    7.6,
+    0.0,
+    3.4
+   ],
+   "rot": -90.0,
+   "s": 1.4
+  },
+  {
+   "m": "d_leaves",
+   "at": [
+    1.0,
+    0.004,
+    -2.4
+   ],
+   "s": 1.4
+  },
+  {
+   "m": "d_leaves",
+   "at": [
+    -3.0,
+    0.004,
+    3.0
+   ]
+  },
+  {
+   "m": "smoker_x",
+   "at": [
+    7.9,
+    0.0,
+    2.0
+   ],
+   "rot": -80.0,
+   "id": "smoker",
+   "x": {
+    "name": "A bee smoker, cold",
+    "look": "It's been lit and left, on the wrong side of the hedge, where there's nothing to do. There's a heap of spent cardboard by it, and the grass is pressed flat.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.2,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "g_smoker"
+     }
+    ]
+   }
+  },
+  {
+   "m": "d_bench",
+   "at": [
+    -4.0,
+    0.0,
+    4.6
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "d_pail_sand",
+   "at": [
+    4.6,
+    0.0,
+    -1.6
+   ]
+  },
+  {
+   "m": "signpost",
+   "at": [
+    -7.0,
+    0.0,
+    5.4
+   ],
+   "rot": 30.0
+  }
+ ],
+ "people": [
+  {
+   "who": "fipps",
+   "pose": "stand",
+   "at": [
+    0.4,
+    0,
+    2.6
+   ],
+   "look_at_player": true,
+   "yaw": -10.0,
+   "details": {
+    "hand_r": {
+     "say": "Forty years of stings. The skin's like a glove that's been left in the rain."
+    },
+    "head": {
+     "say": "He's got three on his hat, and he knows it."
+    }
+   }
+  },
+  {
+   "who": "corn",
+   "pose": "pockets",
+   "at": [
+    -1.6,
+    0,
+    3.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_r": {
+     "note": "b_hands"
+    },
+    "head": {
+     "say": "The swelling's down, but one eyelid's still half shut, and he keeps touching it."
+    }
+   },
+   "pocket": {
+    "say": "A surveyor's notice, folded in four.",
+    "do": [
+     "act pickpocket"
+    ],
+    "caught": "corn: In my *coat*? In the middle of a field?",
+    "note": "b_notice"
+   }
+  },
+  {
+   "who": "lyle",
+   "pose": "clasp",
+   "at": [
+    3.4,
+    0,
+    4.4
+   ],
+   "look_at_player": true,
+   "yaw": -40.0,
+   "details": {
+    "hand_l": {
+     "say": "A long envelope, held in both hands, like a hymn book."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -2.4,
+    0,
+    5.2
+   ],
+   "look_at_player": true,
+   "yaw": -10.0,
+   "details": {
+    "head": {
+     "say": "She's standing perfectly still. She's better at this than I am."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Four days they've been doing it. A column of bees standing in the air over a patch of grass, like a man waiting for a door to open."
+ ],
+ "name": "Hale's orchard, Candle Hill",
+ "ambience": [
+  "sea"
+ ],
+ "music": "obituary",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   6.6
+  ],
+  "yaw": 180.0
+ },
+ "spawns": {
+  "hale_shed": {
+   "at": [
+    2.4,
+    0,
+    -3.6
+   ],
+   "yaw": 0.0
+  }
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "env": {
+  "sky": "#8a94a0",
+  "ambient": "#5e5a4c",
+  "ambient_energy": 0.5,
+  "fog": 0.016,
+  "fog_color": "#c4b088",
+  "exposure": 1.0
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    5.4,
+    4.4
+   ],
+   "h": 2.6,
+   "wall": "wood_wall",
+   "floor": "floor_wood",
+   "ceil": "wood_dark",
+   "open": [
+    {
+     "side": "n",
+     "x": 0.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_orchard",
+     "x_": {
+      "name": "The door",
+      "use": {
+       "label": "Go out to the orchard",
+       "do": [
+        "goto orchard",
+        "time 2"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "e",
+     "x": 0.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "window_painted"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    5.2,
+    1.302,
+    0.4
+   ],
+   "to": [
+    -0.6,
+    0.2,
+    0.24
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.1,
+    0.0
+   ],
+   "color": "#ffe0b0",
+   "energy": 3.0,
+   "range": 6.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    2.6,
+    0.0
+   ]
+  },
+  {
+   "m": "workbench",
+   "at": [
+    -1.6,
+    0.0,
+    -1.6
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "d_tools",
+   "at": [
+    -2.6,
+    1.5,
+    -0.4
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "d_tin",
+   "at": [
+    -1.2,
+    0.87,
+    -1.7
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "knife_roll",
+   "at": [
+    -1.9,
+    0.87,
+    -1.5
+   ],
+   "rot": -10.0
+  },
+  {
+   "m": "veil_hat",
+   "at": [
+    1.9,
+    1.5,
+    -1.9
+   ],
+   "rot": -20.0,
+   "id": "veil",
+   "x": {
+    "name": "A veil and gloves, on a nail",
+    "look": "His brother's. The hat's a size too big and it's been stuffed with newspaper to fit.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.1,
+       0.0
+      ],
+      "r": 0.35,
+      "note": "b_veil"
+     }
+    ]
+   }
+  },
+  {
+   "m": "boot_built",
+   "at": [
+    2.2,
+    0.0,
+    1.4
+   ],
+   "rot": -50.0,
+   "id": "boots",
+   "x": {
+    "name": "A pair of boots",
+    "look": "Scrubbed, and put at the back, behind the sacks. Four days, and they're still damp inside.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.1,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "b_boots"
+     }
+    ]
+   }
+  },
+  {
+   "m": "saw",
+   "at": [
+    2.4,
+    1.2,
+    -0.2
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "spade_x",
+   "at": [
+    -2.4,
+    0.0,
+    1.5
+   ],
+   "rot": 70.0,
+   "id": "spade",
+   "x": {
+    "name": "A spade",
+    "look": "The blade's been washed and dried and put up. Nobody washes a spade.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.7,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "b_spade"
+     }
+    ]
+   }
+  },
+  {
+   "m": "d_sacks",
+   "at": [
+    1.0,
+    0.0,
+    1.9
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -0.4,
+    0.0,
+    1.6
+   ],
+   "rot": -12.0
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    -2.5,
+    1.7,
+    1.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "d_oilcan",
+   "at": [
+    0.6,
+    0.87,
+    -1.5
+   ],
+   "rot": 40.0
+  },
+  {
+   "m": "ledger",
+   "at": [
+    0.0,
+    0.87,
+    -1.75
+   ],
+   "rot": -8.0,
+   "id": "beebook",
+   "x": {
+    "name": "The bee book",
+    "look": "Forty years of weather, and swarms, and what the queens were like. The last entry's Sunday: \"Fed. Quiet. C. up again about the field.\""
+   }
+  },
+  {
+   "m": "d_candle",
+   "at": [
+    1.4,
+    0.87,
+    -1.9
+   ]
+  }
+ ],
+ "people": [],
+ "on_enter": [
+  "silas: Smoke, wax, old sacks and sugar. If a church smelled like this, I'd go."
+ ],
+ "name": "Hale's, the bee shed",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "night",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   2.6
+  ],
+  "yaw": 180.0
+ }
+}

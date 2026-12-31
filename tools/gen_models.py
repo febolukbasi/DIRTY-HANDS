@@ -1519,5 +1519,39 @@ def cart_track(m):
         m.tube('soot',[(x+(.05*math.sin(i*.5) if x<0 else 0),-1.1+i*.11,0) for i in range(21)],.03,5)
         for i in range(10): m.box('soot',x+.07+(.05*math.sin(i)),-1.0+i*.22,.0,.05,.16,.1,.01,rz=8*math.sin(i*2))
 
+@model
+def bee_column(m):
+    r=random.Random(11)
+    for i in range(420):
+        t=r.uniform(0,1); a=r.uniform(0,6.283); rad=(.16+.55*t)*math.sqrt(r.uniform(0,1)); z=.3+t*1.7
+        m.at(rad*math.cos(a),rad*math.sin(a),z,rz=r.uniform(0,360),rx=r.uniform(-40,40)).box('soot',0,0,0,.022,.009,.009,0).box('bark',.012,0,0,.012,.008,.008,0)
+    m.at()
+@model
+def hive_stand(m):
+    for x,y in((-.3,-.3),(.3,-.3),(-.3,.3),(.3,.3)): m.box('stone_wet',x,y,0,.34,.34,.05,.012)
+    m.box('weed',0,0,.002,.9,.9,.006,0)
+@model
+def hive_box(m):
+    for x in(-1.0,0,1.0):
+        for k,(h,c) in enumerate(((.26,'wood_pale'),(.24,'wood_mid'))):
+            m.box(c,x,0,.26+k*.26,.46,.42,h,.01)
+        m.box('wood_pale',x,0,.0,.5,.46,.26,.012).box('iron',x,0,.78,.52,.48,.03,.006).slab('wood_dark',[(-.26,0),(.26,0),(0,.1)],.5,x,0,.81,.006,'xz').box('ink',x,-.232,.5,.07,.004,.05,0)
+        m.box('wood_dark',x,-.21,.1,.3,.02,.02,.004)
+@model
+def smoker_x(m):
+    m.lathe('steel',[(0,0),(.07,0),(.07,.2),(.055,.23),(.04,.27),(.028,.3),(0,.3)],seg=20).lathe('steel',[(0,.3),(.03,.3),(.012,.38),(0,.38)],seg=14)
+    m.soft('leather_brown',-.09,0,.14,.05,.07,.09).tube('steel',[(-.07,0,.05),(-.12,0,.16),(-.07,0,.26)],.006,8).box('soot',.12,0,.01,.1,.09,.05,.01).box('soot',.2,.03,.008,.07,.06,.03,.008,rz=20)
+@model
+def veil_hat(m):
+    m.lathe('linen',[(0,0),(.26,.02),(.17,.05),(.16,.2),(.0,.22)],seg=24).tube('web',ring(.165,26,.02),.004,5,True).tube('web',ring(.175,26,-.3),.004,5,True)
+    for i in range(26): a=i*6.283/26; m.tube('web',[(.165*math.cos(a),.165*math.sin(a),.02),(.175*math.cos(a),.175*math.sin(a),-.3)],.0025,4)
+    m.soft('leather_brown',.2,-.06,-.34,.1,.04,.12).soft('leather_brown',.2,.06,-.34,.1,.04,.12)
+@model
+def spade_x(m):
+    m.tube('wood_mid',[(0,0,.1),(0,0,1.0)],.019,8).slab('steel',[(-.11,0),(.11,0),(.115,.2),(.08,.26),(-.08,.26),(-.115,.2)],.004,0,0,.0,.002,'xz')
+    m.tube('steel',[(0,0,.08),(0,0,.3)],.014,8).slab('wood_mid',[(-.055,1.0),(.055,1.0),(.055,1.1),(-.055,1.1)],.016,0,0,0,.004,'xz').tube('wood_mid',[(-.05,0,1.04),(.05,0,1.04)],.012,6)
+@model
+def d_candle(m): m.cyl('wax',0,0,0,.019,.11,seg=14).tube('ink',[(0,0,.11),(0,0,.125)],.0025,4).lathe('brass',[(0,0),(.07,0),(.075,.012),(.03,.016),(.028,.03),(0,.03)],0,0,-.005,seg=18)
+
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)

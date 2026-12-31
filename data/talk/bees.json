@@ -1,0 +1,421 @@
+{
+ "fipps": {
+  "nerve": 99,
+  "open": [
+   "fipps: Fipps. I do the bees for three parishes. You'll want to stand still.",
+   "silas: Why?",
+   "fipps: You're flapping. They don't mind what you *are*. They mind what you're *doing*."
+  ],
+  "again": [
+   "fipps: They're quieter now. It's the cold. Or it's you."
+  ],
+  "topics": [
+   {
+    "id": "cloud",
+    "ask": "Why are they doing that?",
+    "lines": [
+     {
+      "t": "fipps: Because that's where their door is. You can carry a hive to the moon, they'll come back to the spot. They'll hang there till they drop, and then the next lot'll hang there.",
+      "jot": "b_home"
+     }
+    ]
+   },
+   {
+    "id": "moved",
+    "ask": "When were they moved?",
+    "lines": [
+     {
+      "t": "fipps: Not by me. And not at a decent hour, neither. You move bees at dusk, when they're all in and they've had a smoke.",
+      "tell": "lean_forward",
+      "jot": "b_dusk"
+     },
+     "fipps: Whoever did this did it with them *out*, or near enough. He'll know about it. He'll have a face on him like a pudding."
+    ]
+   },
+   {
+    "id": "stands",
+    "ask": "And these stands?",
+    "lines": [
+     {
+      "t": "fipps: Them's new. I'd have charged him for the mortar. Them old flags by the trees, that's where they've stood forty year.",
+      "jot": "b_moved"
+     }
+    ]
+   },
+   {
+    "id": "ambrose",
+    "ask": "Tell me about Mr Hale.",
+    "lines": [
+     {
+      "t": "fipps: He talked to them. He told them when his mother died, that's the way of it, you *tell* the bees.",
+      "tell": "swallow"
+     },
+     "fipps: Nobody's told them about him. I've not had the heart, and anyway they know."
+    ]
+   },
+   {
+    "id": "near",
+    "ask": "Can we get to the ground under them?",
+    "lines": [
+     {
+      "t": "fipps: Give me till dusk and a smoker and I'll move them for you. And I'll want it in writing that it was asked for.",
+      "do": [
+       "set bees_moveable"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "fipps: Save it for them. They like a low voice."
+   ],
+   "provoke": [
+    "fipps: I've been stung four thousand times. You'll have to do better."
+   ],
+   "flatter": [
+    "fipps: It's not a gift. It's just not being in a hurry."
+   ],
+   "silence": [
+    "fipps: ... That's it. That's exactly it. You'd do."
+   ],
+   "lie": [
+    "fipps: You've gone all flappy again."
+   ]
+  },
+  "show": {
+   "b_veil": {
+    "lines": [
+     {
+      "t": "fipps: Forty holes. He's had his hands in among them, in the dark, and they've had him.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "fipps: I'd not know. I only do the bees."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "corn": {
+  "nerve": 8,
+  "open": [
+   "corn: Cornelius Hale. I'm the brother. I've been expecting somebody with a face like that."
+  ],
+  "again": [
+   "corn: Are they still at it? They've been at it four days."
+  ],
+  "topics": [
+   {
+    "id": "ambrose",
+    "ask": "When did you last see him?",
+    "lines": [
+     {
+      "t": "corn: Sunday, after his tea. He went out to the hives, as he always did, and he's not been in since.",
+      "tell": "hand_still",
+      "lie": 0.5
+     }
+    ]
+   },
+   {
+    "id": "told",
+    "ask": "You didn't report him missing.",
+    "lines": [
+     {
+      "t": "corn: He goes off. He went to Wales once for a fortnight, over a queen.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "hives",
+    "ask": "Who moved the hives?",
+    "lines": [
+     {
+      "t": "corn: They've not been moved.",
+      "tell": "swallow",
+      "lie": 0.8
+     },
+     "silas: There are five stands by the hedge with wet mortar in them.",
+     "corn: ... He must have had it done. He never told me anything."
+    ]
+   },
+   {
+    "id": "hands",
+    "ask": "What's happened to your hands?",
+    "lines": [
+     {
+      "t": "corn: Wasps. There's a nest in the loft, I've been at it all week.",
+      "tell": "hand_still",
+      "lie": 0.7,
+      "jot": "b_hands"
+     }
+    ]
+   },
+   {
+    "id": "will",
+    "ask": "He's left the land to the county.",
+    "lines": [
+     {
+      "t": "corn: For *bees*. Four hundred years, and it goes to the bees. I get the house, and I can sit in it and watch them.",
+      "tell": "lean_forward"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "You'd sell it tomorrow if you could.",
+      "lines": [
+       {
+        "t": "corn: It's dying! There's no apples in it, there's no money in it, there's nothing in it but him in a veil talking to a box! I'd fourteen houses on paper and he laughed at me! He *laughed*!",
+        "tell": "lean_forward",
+        "do": [
+         "set corn_cross"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "notice",
+    "ask": "Fourteen houses, subject to title.",
+    "when": "note:b_notice",
+    "lines": [
+     {
+      "t": "corn: A man's allowed to ask.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "corn: Don't. My brother was the charming one. Look where it's got him."
+   ],
+   "provoke": [
+    "corn: Say it again. Go on. I've not been shouted at since Sunday."
+   ],
+   "flatter": [
+    "corn: I'm the one that did the books. Nobody ever thanked me for the books."
+   ],
+   "silence": [
+    {
+     "t": "corn: ... Can you hear them? I can hear them in the *house*.",
+     "tell": "worry"
+    }
+   ],
+   "lie": [
+    "corn: We're a family of liars. Ours are better."
+   ]
+  },
+  "show": {
+   "b_boots": {
+    "lines": [
+     {
+      "t": "corn: Everybody's got clay on their boots. It's an orchard.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_spade": {
+    "lines": [
+     {
+      "t": "corn: I turned the vegetable bed.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "corn: That's his. It'll all be his. None of it's mine but the roof."
+    ]
+   }
+  },
+  "lawyer": "I'll have Mr Lyle. He's the family's. He did the will.",
+  "wrong": {
+   "b_moved": {
+    "lines": [
+     "silas: So they were shifted on Sunday night, in the dark, with a lamp.",
+     {
+      "t": "corn: Monday.",
+      "tell": "hand_still"
+     },
+     "silas: Monday?",
+     {
+      "t": "corn: I mean, I'd not know. I was in bed.",
+      "jot": "b_said",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   }
+  }
+ },
+ "lyle": {
+  "nerve": 99,
+  "open": [
+   "lyle: Lyle, of Lyle and Pound. I've brought the will. I've had it in my coat since Tuesday, hoping."
+  ],
+  "again": [
+   "lyle: He made it four years ago. He read it out loud to me twice, and then he laughed."
+  ],
+  "topics": [
+   {
+    "id": "will",
+    "ask": "What does it say?",
+    "lines": [
+     {
+      "t": "lyle: Everything to the county, for bees, in perpetuity. The house to his brother.",
+      "jot": "b_will"
+     },
+     "lyle: There's a sentence in it that I advised him to take out. He wouldn't. \"Which he has always wanted, and none of the land, which he wants more.\""
+    ]
+   },
+   {
+    "id": "brother",
+    "ask": "How did Cornelius take it?",
+    "lines": [
+     {
+      "t": "lyle: He came to my office in August and asked whether a will could be upset if the land were already built on.",
+      "tell": "eyes_away"
+     },
+     "silas: And what did you tell him?",
+     {
+      "t": "lyle: I told him to go home.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "title",
+    "ask": "What's \"subject to title\" mean?",
+    "lines": [
+     "lyle: It means a man has drawn fourteen houses on land he doesn't own, and expects to."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "lyle: I charge for that."
+   ],
+   "provoke": [
+    "lyle: I'm a country solicitor. I've been shouted at over a *hedge* for nine years."
+   ],
+   "flatter": [
+    "lyle: It's a very small practice."
+   ],
+   "silence": [
+    "lyle: (He looks at the bees, and waits with you. He's good at waiting.)"
+   ],
+   "lie": [
+    "lyle: I'd want that in writing."
+   ]
+  },
+  "show": {
+   "b_notice": {
+    "lines": [
+     {
+      "t": "lyle: That's a fortnight before he died. I'd like to sit down.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "lyle: I'd not be able to act on that."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: A missing man, a hedge, and forty thousand witnesses.",
+   "silas: Will they talk?",
+   "inez: They've been shouting since Monday. Nobody's listened."
+  ],
+  "again": [
+   "inez: Fipps says that if I stand still he'll vouch for me."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What have we got?",
+    "lines": [
+     "inez: Ambrose Hale, sixty-one, kept bees and twelve acres. Last seen Sunday teatime. Brother reported nothing. The woman at the post office reported the bees."
+    ]
+   },
+   {
+    "id": "dig",
+    "ask": "Can we dig?",
+    "lines": [
+     {
+      "t": "inez: Not while they're up. Fipps says at dusk, with smoke, and he'll want a note signed.",
+      "jot": "b_cloud"
+     }
+    ]
+   },
+   {
+    "id": "bunny",
+    "ask": "What does Bunny say?",
+    "when": "note:b_depth",
+    "lines": [
+     {
+      "t": "inez: Back of the head, with something with an edge. Sunday night. And forty-one stings, most of them after.",
+      "jot": "b_sting"
+     }
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I'd like everyone at the old stand.",
+    "lines": [
+     "inez: Fipps has got a smoker. Light it, and they'll come down, and then we'll all have to look at it."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Don't flap."
+   ],
+   "provoke": [
+    "inez: There's a man here with forty thousand friends. Behave."
+   ],
+   "flatter": [
+    "inez: Keep it for the queen."
+   ],
+   "silence": [
+    "inez: Listen to that."
+   ],
+   "lie": [
+    "inez: They'd know."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Put it in the bag. Slowly. *Slowly*."
+    ]
+   }
+  }
+ }
+}

@@ -250,6 +250,11 @@
    "id": "second_helping",
    "label": "Vane's. The Guild dinner",
    "blurb": "Eleven in hospital, one in the mortuary, and the review's already at the printer's."
+  },
+  {
+   "id": "bees",
+   "label": "Candle Hill. A missing beekeeper",
+   "blurb": "Reported by the post office, on account of the bees. Rook's written \"not a joke\"."
   }
  ],
  "radio": [
@@ -697,6 +702,11 @@
    "case": "second_helping",
    "t": "I have eaten at Vane's eleven times on Mr Scald's recommendation. I should like to know, now, what I was eating.",
    "by": "\"SUBSCRIBER\", The Crescent"
+  },
+  {
+   "case": "bees",
+   "t": "Your correspondent says the bees \"stood guard\". They did nothing of the sort. They were going home. It is we who were slow.",
+   "by": "J. Fipps, Candle Hill"
   }
  ]
 }

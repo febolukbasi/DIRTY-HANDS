@@ -1,0 +1,617 @@
+{
+ "notes": {
+  "b_cloud": "The bees are hanging in a column over a bare patch of grass, forty yards from the hives. They've been at it since Monday. Nobody can get near.",
+  "b_stand": "Under the column there's a frame of four old flagstones, sunk level with the grass. It's a hive stand. There's nothing on it.",
+  "b_moved": "There are four more of those stands, by the hedge, with the hives on them. Those stands are new. The mortar's got this week's rain in it, and no moss.",
+  "b_dusk": "\"You move bees at dusk,\" says the bee man, \"when they're all in. Anybody who keeps bees knows it. Anybody who doesn't gets stung till he's twice his size.\"",
+  "b_home": "\"They fly home to the *place*, not the box. You move a hive a yard, they'll stand in the air where it was, till they drop.\"",
+  "b_turf": "The turf over the old stand's been lifted and put back. It's a neat job. The pieces don't quite meet, and the grass is a shade yellow.",
+  "b_depth": "Under the turf: eleven inches of loose soil, then him. Somebody dug it in a hurry, in the dark, and filled it in very carefully.",
+  "b_sting": "Forty-one stings on the body, all on the hands and the face. Bunny says that most of them were after he died. \"They were cross, dear boy. They were terribly cross.\"",
+  "b_will": "The will, with Lyle the solicitor. Everything to the county, \"for bees\", with one line: \"My brother is to have the house, which he has always wanted, and none of the land, which he wants more.\"",
+  "b_notice": "A surveyor's notice, folded in Cornelius's coat. \"Candle Hill: outline consent, 14 houses, subject to title.\" It's dated a fortnight before Ambrose died.",
+  "b_veil": "Cornelius's veil and gloves, hung up in the shed. The gloves are stung through in forty places, and the veil's torn where it meets the hat.",
+  "b_hands": "Cornelius's hands and neck. The swelling's gone down, but the little scars are still there. He says it was the wasps in the loft.",
+  "b_boots": "A pair of boots at the back of the shed, scrubbed, still damp inside after four days. There's orchard clay in the welts, and the welts have been got at with a nail.",
+  "b_spade": "The spade's been washed. The handle hasn't. There's clay in the grain, and a thumbprint of it where you'd grip to dig and not to lift.",
+  "b_said": "I said the hives had been shifted on Sunday night. \"Monday,\" said Cornelius. \"I mean, I'd not know. I was in bed.\" Nobody had told him there'd been a night in it at all.",
+  "g_smoker": "A bee smoker, cold, on the far side of the hedge, where nobody works. The grass there is pressed flat in one place, in a shape I keep seeing, and a little heap of spent cardboard beside it, as if somebody sat and kept it going for a long time."
+ },
+ "conclusions": [
+  {
+   "id": "over",
+   "question": "bees",
+   "statement": "The hives have been moved. The bees are standing where their front door used to be.",
+   "from": [
+    "b_cloud",
+    "b_stand",
+    "b_moved",
+    "b_home"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "swarm",
+   "question": "bees",
+   "statement": "They've swarmed. It's the season, or the weather, or somebody's upset them.",
+   "from": [
+    "b_cloud",
+    "b_sting"
+   ]
+  },
+  {
+   "id": "under",
+   "question": "where",
+   "statement": "He's under the old hive stand. They've been standing over him all week.",
+   "from": [
+    "b_turf",
+    "b_depth",
+    "b_stand",
+    "b_cloud"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "away",
+   "question": "where",
+   "statement": "He's gone off, as his brother says, and he'll be back when the money's settled.",
+   "from": [
+    "b_will",
+    "b_notice"
+   ]
+  },
+  {
+   "id": "corn",
+   "question": "who",
+   "statement": "Cornelius. He moved them in the dark, without knowing you don't, and they let him know.",
+   "from": [
+    "b_veil",
+    "b_hands",
+    "b_boots",
+    "b_spade",
+    "b_notice",
+    "b_said"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "beeman",
+   "question": "who",
+   "statement": "Fipps the bee man moved them. He's the only one who'd dare.",
+   "from": [
+    "b_dusk",
+    "b_moved"
+   ]
+  }
+ ],
+ "hints": {
+  "bees": [
+   "inez: Ask Mr Fipps why a bee stands in the air over nothing.",
+   "inez: Look at what's under them, and then at what the hives are standing on now."
+  ],
+  "where": [
+   "inez: That patch of grass is a different color. It's been rolled, and it's still wrong.",
+   "inez: If you wanted to hide turned earth in an orchard, what could you put over it that nobody would walk through?"
+  ],
+  "who": [
+   "inez: Whoever moved those hives did it at the wrong time of day. Look at who's been crying and who's been swelling.",
+   "inez: There's a spade in that shed that's cleaner than the man who washed it."
+  ],
+  "none": [
+   "inez: Stand still and watch them. Then look down at what they're standing over."
+  ]
+ },
+ "report": {
+  "over": "inez: Forty yards, and they've all come back to the doorstep.",
+  "swarm": "inez: In November? They'd want a cardigan.",
+  "under": "inez: Four days. Forty thousand of them, holding the place.",
+  "away": "inez: With his coat on the peg and his tea things washed up.",
+  "corn": "inez: They told us. They've been telling us since Monday.",
+  "beeman": "inez: He talks to them. He'd not bury a man under one."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "BROTHER CHARGED: BEES KEPT WATCH FOR FOUR DAYS",
+   "press": "Mr Cornelius Hale was charged yesterday with the murder of his brother Ambrose at Candle Hill. The twelve acres pass to the county. Mr J. Fipps has agreed to keep the bees, and has asked that the old stand be left where it is.",
+   "line": "On Candle Hill he stood still long enough.",
+   "after": [
+    "add k_standing 1",
+    "set k_bees_county"
+   ]
+  },
+  "collapse": {
+   "title": "NO CHARGE AT CANDLE HILL",
+   "press": "The case against Mr Cornelius Hale has been dropped. He has applied again for outline consent for fourteen houses. The bees are said to have moved on.",
+   "line": "On Candle Hill he dug too soon.",
+   "after": [
+    "add k_standing -1",
+    "set k_corn_free"
+   ]
+  },
+  "wrong": {
+   "title": "ARREST IN ORCHARD DEATH",
+   "press": "A man has been charged over the death of Mr Ambrose Hale. Mr C. Hale, the brother, said that he had always had his suspicions, and that the land would now be put to proper use.",
+   "line": "On Candle Hill he blamed the beekeeper.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_corn_free"
+   ]
+  },
+  "open": {
+   "title": "MISSING MAN FOUND AT CANDLE HILL",
+   "press": "The body of Mr Ambrose Hale was recovered from his own orchard on Thursday. No charge has been brought. His bees have been removed to another parish, where they are reported to be unsettled.",
+   "line": "On Candle Hill he left them standing.",
+   "after": [
+    "set k_corn_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Quiet Carriage of Bees",
+ "subtitle": "Hale's orchard, Candle Hill",
+ "clock": "16:50",
+ "card": "Mr Ambrose Hale has been missing since Sunday, and his bees won't go home. They hang in the air over nothing at all, forty yards from their hives, and they've done it for four days.",
+ "start_scene": "orchard",
+ "recon": {
+  "scene": "orchard",
+  "truth": {
+   "who": "corn",
+   "door": "night",
+   "weapon": "spade",
+   "after": "hives"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who did it?",
+    "options": [
+     [
+      "fipps",
+      "Josiah Fipps"
+     ],
+     [
+      "lyle",
+      "Mr Lyle"
+     ],
+     [
+      "corn",
+      "Cornelius Hale"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "When?",
+    "options": [
+     [
+      "dusk",
+      "At dusk, properly"
+     ],
+     [
+      "night",
+      "In the dark, hours after"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "With what?",
+    "options": [
+     [
+      "sting",
+      "The bees did it"
+     ],
+     [
+      "spade",
+      "The edge of a spade"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And afterwards?",
+    "options": [
+     [
+      "hives",
+      "He moved the hives over the digging"
+     ],
+     [
+      "left",
+      "He left it, and hoped"
+     ],
+     [
+      "bees",
+      "He let the bees out, to keep people off"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "fipps"
+    },
+    "beat": 1,
+    "show": "hives",
+    "text": "Fipps moves them. At the wrong time of day. With his hands bare. The man's been keeping bees for forty years and his face is the only one on this hill that isn't swollen."
+   },
+   {
+    "when": {
+     "who": "lyle"
+    },
+    "beat": 1,
+    "show": "stand",
+    "text": "Mr Lyle digs an eleven-inch grave and lays five hives on new mortar, in the dark, in those shoes."
+   },
+   {
+    "when": {
+     "door": "dusk"
+    },
+    "beat": 0,
+    "show": "hives",
+    "text": "He does it at dusk, when they're all in and quiet. Then why are there forty holes in his gloves, and why has he a face like a pudding?"
+   },
+   {
+    "when": {
+     "weapon": "sting"
+    },
+    "beat": 1,
+    "show": "stand",
+    "text": "The bees kill him. Then they bury him, eleven inches down, and put the turf back the right way up."
+   },
+   {
+    "when": {
+     "after": "left"
+    },
+    "beat": 2,
+    "show": "stand",
+    "text": "He leaves it. And five hives walk forty yards to the hedge by themselves, onto stands that somebody mixed mortar for."
+   },
+   {
+    "when": {
+     "after": "bees"
+    },
+    "beat": 2,
+    "show": "cloud",
+    "text": "He lets them out to keep us off. They don't go where he wants. They go where their door was, which is the one place he needed nobody to look at."
+   }
+  ],
+  "paths": {
+   "dusk": [
+    [
+     -4.0,
+     0,
+     4.0
+    ],
+    [
+     -1.0,
+     0,
+     2.6
+    ],
+    [
+     1.6,
+     0,
+     1.4
+    ]
+   ],
+   "night": [
+    [
+     -4.0,
+     0,
+     4.0
+    ],
+    [
+     -1.0,
+     0,
+     2.6
+    ],
+    [
+     1.6,
+     0,
+     1.4
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "fipps": "stand",
+   "lyle": "clasp",
+   "corn": "pockets"
+  },
+  "sounds": {
+   "hives": "metal_hit",
+   "left": "creak",
+   "bees": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -2.6,
+     1.8,
+     4.4
+    ],
+    "look": [
+     1.4,
+     1.0,
+     1.2
+    ]
+   },
+   {
+    "cam": [
+     0.6,
+     1.6,
+     2.6
+    ],
+    "look": [
+     2.0,
+     0.9,
+     0.9
+    ]
+   },
+   {
+    "cam": [
+     4.2,
+     2.0,
+     3.0
+    ],
+    "look": [
+     -2.0,
+     1.4,
+     0.6
+    ]
+   }
+  ],
+  "marks": {
+   "hives": [
+    [
+     -3.4,
+     1.4,
+     1.2
+    ],
+    [
+     -5.6,
+     0.5,
+     1.4
+    ]
+   ],
+   "stand": [
+    [
+     1.6,
+     1.0,
+     1.6
+    ],
+    [
+     2.0,
+     0.05,
+     1.0
+    ]
+   ],
+   "cloud": [
+    [
+     2.0,
+     2.4,
+     1.0
+    ],
+    [
+     2.0,
+     1.2,
+     1.0
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. He waits till it's properly dark, which is his whole mistake. He digs, and he puts the turf back like a man making a bed. Then he carries them over one at a time, in the dark, with his hands in among them, and they go with him all the way.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "orchard",
+  "accusable": [
+   [
+    "corn",
+    "Cornelius Hale"
+   ],
+   [
+    "fipps",
+    "Josiah Fipps"
+   ],
+   [
+    "lyle",
+    "Mr Lyle"
+   ],
+   [
+    "nobody",
+    "\"He'll come back.\""
+   ]
+  ],
+  "charge": {
+   "corn": {
+    "elements": [
+     "over",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "over",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "b_x_home",
+    "name": "Bees stand where the door was",
+    "against": [
+     "corn",
+     "fipps"
+    ],
+    "proves": [
+     "over"
+    ],
+    "when": [
+     "note:b_home",
+     "note:b_cloud"
+    ]
+   },
+   {
+    "id": "b_x_moved",
+    "name": "Five stands, and this week's mortar",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "over"
+    ],
+    "when": "note:b_moved"
+   },
+   {
+    "id": "b_x_turf",
+    "name": "Turf lifted, and put back a shade yellow",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "over"
+    ],
+    "when": "note:b_turf"
+   },
+   {
+    "id": "b_x_dusk",
+    "name": "You move bees at dusk",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": [
+     "note:b_dusk",
+     "note:b_veil"
+    ]
+   },
+   {
+    "id": "b_x_hands",
+    "name": "A face like a pudding, and forty holes in a glove",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": [
+     "note:b_hands",
+     "note:b_veil"
+    ]
+   },
+   {
+    "id": "b_x_boots",
+    "name": "Damp boots, four days on, with the welts picked out",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:b_boots"
+   },
+   {
+    "id": "b_x_spade",
+    "name": "A washed blade, and a handle full of clay",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:b_spade"
+   },
+   {
+    "id": "b_x_said",
+    "name": "\"Monday. I mean, I'd not know.\"",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:b_said"
+   },
+   {
+    "id": "b_x_will",
+    "name": "The land to the county, for bees",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:b_will"
+   },
+   {
+    "id": "b_x_only",
+    "name": "The one man on the hill who could move five hives",
+    "against": [
+     "fipps"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": [
+     "note:b_dusk",
+     "note:b_moved"
+    ]
+   },
+   {
+    "id": "b_x_notice",
+    "name": "Fourteen houses, subject to title",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:b_notice",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "That was in my coat pocket, in a field.",
+     "truth": "\"I took it.\" Lyle looks at his shoes. The notice goes back, and the bench has heard it, which is something and not enough.",
+     "lie": "\"He dropped it.\" It passes. Fipps says nothing, and keeps on with the smoke.",
+     "caught": "\"He never dropped it,\" says Lyle. \"He showed it to me in August and he put it back in that pocket.\"",
+     "caught_when": "note:b_dusk"
+    }
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "corn",
+  "words": {
+   "ask": "Fipps lights the smoker, and they come down out of the air in a long grey rope, and settle, and the hill goes quiet. Everybody looks at the grass. There's nothing there to see, which is the point.",
+   "wait": "Not yet.",
+   "put": "What do you put to them?",
+   "done": "That's all of it.",
+   "cross": "Fipps passes %s along, holding it by the corner, with a bee on his thumb.\\n\\n\"%s\"",
+   "lie": "Lie, in the open air"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_corn 8"
+ ]
+}

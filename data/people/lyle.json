@@ -1,0 +1,36 @@
+{
+ "name": "Mr Lyle",
+ "voice": "tenor_dry",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.68,
+  "skin": "#d8b49e",
+  "age": 0.5,
+  "width": 0.9,
+  "jaw": 0.94,
+  "nose": 1.04,
+  "cheek": 1.02,
+  "hair": "short",
+  "hair_c": "#4a443c",
+  "brow_thick": 0.4,
+  "iris": "#4a5a62",
+  "curl": 0.35,
+  "glasses": true,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2e3038",
+   "length": 0.34,
+   "legs": "#2a2c32",
+   "shirt": "#d6d0c0",
+   "tie": "#3a4a52"
+  }
+ },
+ "noticed": [
+  "I'm not dressed for a field.",
+  "I've the will here. I've had it here all week.",
+  "Do they go for grey?"
+ ]
+}
