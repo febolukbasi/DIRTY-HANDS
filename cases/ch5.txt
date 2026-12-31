@@ -1,0 +1,230 @@
+# SPOILERS. MAIN CHAPTER 5: THE OFFER. On the table at home there's a transcript of a conversation that hasn't happened yet: Silas and The Guest, on the Harrow pier, at eleven tonight. It's accurate. He's invited to come and have it.
+# The game never asks whether he means it. Only what he does counts: burn it (refuse), tell Inez, go to the pier and sit. Going without telling her = k_joined. Telling her and going = k_joined + k_told_inez. He's never seen there. There's a chair, and a stack of cards, and somebody a long way down the pier with an umbrella.
+@case
+title: The Offer
+subtitle: Chapter five. A conversation at eleven
+clock: 20:30
+begin: set at_home5
+start: offer_flat
+card: I'd left my chair square to the table. There was some paper on it. It was typed, and set out like a transcript, with the date at the top. It was today's date. The time was eleven o'clock, and it was only half past eight.
+@notes
+of_script: A transcript of a conversation between me and *him*, on the Harrow pier, at eleven tonight. It hasn't happened. I'd have said every word of it.
+of_offer: Page two. "THE GUEST: You listen, Mr Crane. There are only two of us who do. I should like to be read by somebody. MR CRANE: (No audible response.)"
+of_blank: On page three, the answers have been left blank. He's left the right amount of room for them.
+of_lock: The lock hasn't been touched. My spare key's on its nail. It's been hung up the other way round.
+of_cup: My cup's been washed. The kettle's been filled, for one.
+of_della: Page two, near the bottom. "THE GUEST: She was not frightened. I should like you to have that. She corrected my spelling." 
+of_inez_script: Rook says that he's got it all right but for one thing. "You'd have made a joke by now. He's left out the joke."
+of_cards: A stack of typed cards, tied up with string, on the other chair. He won't talk to me. He's written it all down, in case he forgot.
+of_figure: Somebody's standing at the far end of the pier, in a hat, in the rain. He's got his head a bit on one side. He's too far off to be anybody.
+of_wreath: Fourteen names on the ferry memorial. Someone's scratched in a fifteenth, very neatly. T. WREN.
+@concl
+invite | what | *! | of_script of_offer of_cards of_blank | It's a job. He wants somebody to check his work.
+threat | what | | of_script of_lock | It's a threat. He's showing me that he can get in.
+lonely | why5 | *! | of_offer of_cup of_figure of_della | He's lonely. God help us both. He's washed up my cup.
+trap | why5 | | of_lock of_figure | It's a trap, and I'm supposed to be clever enough to walk into it.
+@hints
+what: If I'd got this through the door, I'd think that he wanted something.;;Read me the bit where you don't say anything.
+why5: He filled your kettle. Who does that?
+none: You don't have to decide it out loud.
+@report
+invite: And you're thinking about it. No. Don't tell me. You're thinking about it.
+threat: He's had two years to hurt you. He's done the *washing-up*.
+lonely: I'd worked that out about one of you.
+trap: Then it's a very comfortable one. I'd check it for biscuits.
+@travel
+home5 | Home | when: !at_home5 | do: time 14; set at_home5; clear at_pier; clear at_rook; goto offer_flat | say: The third-floor bulb's been replaced. I don't like it.
+rook | Rook's flat, Cooper Street | when: !at_rook | do: time 14; set at_rook; clear at_pier; clear at_home5; goto rook_flat | say: There's a light on. She's got a bed, a mangle, and one good chair.
+pier | The Harrow pier | when: !at_pier; note:of_script | do: time 24; set at_pier; clear at_home5; clear at_rook; goto harrow_pier | say: The last tram stops half a mile short. The driver asks if I'm all right for getting back.
+@talk inez nolawyer
+> open
+inez: It's nine o'clock at night. You've got your "nothing's wrong" face on. Come in.
+> again
+inez: Are you still here, or are you back?
+> ask nothing | I only wanted to see a light on.
+inez: Well. It's on. {tell breath_hold} It's fourpence an hour.
+silas: She moved a pile of washing off the good chair, and she waited. {narr}
+> ask show | (The transcript's in my inside pocket.) | when: note:of_script
+> choice Put it on the table.
+inez: ... (She reads it. She reads it the way that she reads everything, with one finger.) {narr} {jot of_inez_script}
+inez: You're going to go. {tell swallow} Don't say that you're not. It says here that you do.
+silas: If I go, I'll have to *mean* it. He'd know. You'll have to see me mean it.
+inez: Then I'll want a word. Something that he can't type. {tell eyes_away} If you're still you, you'll ask me about the mangle. {do set told_rook; set k_told_inez; add k_inez_trust 1}
+> choice Ask if she's got anything to eat.
+inez: There's an egg. {tell worry}
+silas: I had the egg. I kept my coat on. She looked at the coat. {narr} {do set hid_from_rook; set k_hid_offer; add k_lies_to_inez 1}
+> ask stop | You could stop me. | when: told_rook
+inez: I could. I've got handcuffs, and I've got a mangle. {tell smile_late}
+inez: Two years, Silas. Nobody's ever been closer to him than you'll be tonight. I hate it. *Go*. {do set rook_go}
+> ask follow | You won't follow me. | when: told_rook
+inez: No. {tell hand_still} {lie .6} Of course not.
+> fallback charm
+inez: You do that when you're frightened.
+> fallback provoke
+inez: You can go home, if you're going to be like that.
+> fallback flatter
+inez: It's a dressing gown.
+> fallback silence
+inez: (She does some of the ironing.)
+> fallback lie
+inez: If you like.
+> show of_della
+inez: "She corrected my spelling." {tell breath_hold} Oh, Silas. He's kept that for two years, and he thinks it's a *present*.
+> show of_lock
+inez: He hung it the wrong way round so that you'd know. {tell worry} It's manners. God.
+> show *
+inez: Is that a thing? Everything's a thing.
+@person nobody Somebody |  | stand
+{"sex":"m","h":1.74,"skin":"#c8a894","age":0.6,"width":0.96,"hair":"short","hair_c":"#6a665e","brow_thick":0.4,"iris":"#5a5a54","curl":0.45,"hat":"hat_felt","outfit":{"kind":"coat","color":"#26282a","length":0.3,"legs":"#1e2022","shirt":"#8a8880"}}
+...;;...;;...
+@scene offer_flat
+name Home
+ambience rain_window
+floor_sound wood
+spawn 1.6,2.0,28
+enter silas: My chair isn't square to the table. I stand in the door with my hat on, and I listen, and there's nobody here. There's been somebody here who *listened*.
+env sky=#10161c ambient=#4a4a50 ambient_energy=0.48 fog=0.016 fog_color=#8c98a0 exposure=1.04 moon=#7f9ab0
+room 0,0 7.0x5.6 h=2.9 wall=plaster_blue floor=floor_wood ceil=plaster_cream dado=wood_dark
+open s 1.9 fill=door id=offer_out
+ name The door
+ travel Go out
+open n 0.9 fill=window_tall
+open n 2.5 fill=window_tall
+lamp -2.9,1.35,1.2 e=2.4
+lamp 2.9,1.5,-1.9 e=2.0
+neon 1.7,2.4,-3.6 e=2.4 r=5 shadow=false
+rug_big 0.4,0,0.4
+corkboard -1.55,1.0,-2.77 id=board
+ name The wall
+ fixed
+ look Nothing's been taken. One bit of string's been tied again. It's a better knot.
+bentwood_chair -0.35,0,0.35 rot=105 id=chair
+ name My chair
+ look It's fifteen degrees out. He sat in it. It's still got the shape of somebody being patient.
+tea_table 0.55,0,0.35
+clip_paper 0.5,0.501,0.3 rot=-85 id=script
+ name Three typed pages
+ look It's got a cover sheet. "In the matter of Crane. Harrow Pier, 11.00 p.m."
+ d 0,0.0,-0.08,0.12 note of_script
+ d 0,0.0,0.02,0.12 note of_offer
+ d 0.05,0.0,0.1,0.1 note of_della
+ open Turn to page three | note of_blank
+teacup 0.85,0.5,0.45 id=cup
+ name My cup
+ look It's clean. It hasn't been clean since the spring.
+ d 0,0.04,0,0.12 note of_cup
+fireplace -3.3,0,0.0 rot=90 id=fire
+ name The fire
+ fixed
+ look He's laid it. He hasn't lit it.
+ use Burn all three pages | when: note:of_script | do: set burned; act burned_offer; outcome refused | say: It takes three matches. Page two goes last. I read it while it goes, and then nobody's got it but him.
+workbench 2.75,0,-0.4 rot=-90 s=0.9
+kettle 2.7,0.86,0.1 id=kettle
+ name The kettle
+ look It's full. It's full enough for one.
+ smell It smells of tea. I look for the other smell, and I look for a good long time.
+picture_frame 2.9,1.6,1.5 rot=-90 s=0.4 id=key
+ name The spare key, on its nail
+ look I hang it with the teeth to the left.
+ d 0,0,0,0.4 note of_lock
+bed_iron -2.3,0,2.0 rot=90
+bookshelf -3.2,0,-1.9 rot=90
+lamp_floor -2.9,0,1.2
+telephone 2.75,0.86,-0.8 rot=-90 id=phone
+ name The telephone
+ look I could ring her. I pick it up, and I hear how quiet the line is, and I think about who else is good at listening. I put it down.
+@scene rook_flat
+name Cooper Street
+ambience rain_window
+floor_sound wood
+spawn 1.9,1.6,40
+enter silas: It's one room, and there's a mangle in it. There's a file on the table, and she shuts it when I come in. She doesn't shut it quickly.
+env sky=#12161a ambient=#5a4c3c ambient_energy=0.5 fog=0.014 fog_color=#c09a68 exposure=1.05
+room 0,0 5.4x4.6 h=2.7 wall=plaster_cream floor=floor_wood ceil=plaster_cream dado=wood_dark
+open s 1.7 fill=door id=rook_out
+ name The landing
+ travel Go
+open n 0.9 fill=window_tall
+lamp -1.8,1.5,-1.4 e=2.6 r=4.5
+lamp 1.0,2.1,0.0 e=1.8 r=4
+lamp_ceiling 1.0,2.7,0.0
+bed_iron -1.9,0,0.9
+steam_press 2.0,0,-1.6 rot=-25 s=0.7 id=mangle
+ name The mangle
+ fixed
+ look It's enormous. It came with the flat. She's told me that it couldn't be got out, and that it's a sort of lodger.
+tea_table -0.2,0,-0.2
+folder_x -0.2,0.501,-0.2 rot=12 id=file
+ name A file, shut
+ look There's a name on it. She's put her cup on the name. Two years ago I put a cup on something, too.
+armchair -1.1,0,-1.3 rot=35
+sheet_line 0.6,0,-1.9 s=0.6
+picture_frame -2.66,1.5,-0.3 rot=90 s=0.6 id=photo
+ name A photograph
+ look It's a police football team. She's the goalkeeper. She's the only one who's looking at the ball.
+person inez pockets 0.6,-0.7 yaw=20
+@scene harrow_pier
+name The Harrow pier, 11.00 p.m.
+ambience rain_street sea
+floor_sound wood
+spawn 0.0,7.4,0
+enter silas: It's all as he wrote it. The rain, and the one lamp. Two chairs. I've come in on my line.
+env sky=#1e2c38 ambient=#7088a0 ambient_energy=1.0 fog=0.02 fog_color=#6c7e8a exposure=1.06
+rain 0,7,0,12,20
+room 0,0 4.4x18 h=3 wall=wood_dark floor=wood_mid wet_floor=true trim=false skip=n,s,e,w
+lantern 1.7,0,8.2 id=pier_out
+ name The way back
+ fixed
+ look It's for people coming home.
+ travel Walk back
+water at=0,-1.6,0 size=80,80 from=0
+block wood_mid 0,-0.12,0 4.4,0.2,18
+block wood_dark 0,0.5,-9 4.4,1.0,0.1
+block wood_dark 0,0.02,9 4.4,0.04,0.2
+block wood_dark -2.15,0.45,0 0.08,0.08,18
+block wood_dark 2.15,0.45,0 0.08,0.08,18
+block wood_dark -2.15,0.2,-8.9 0.14,1.2,0.14
+block wood_dark 2.15,0.2,-8.9 0.14,1.2,0.14
+block wood_dark -2.15,0.2,-4 0.14,1.2,0.14
+block wood_dark 2.15,0.2,-4 0.14,1.2,0.14
+block wood_dark -2.15,0.2,1 0.14,1.2,0.14
+block wood_dark 2.15,0.2,1 0.14,1.2,0.14
+block wood_dark -2.15,0.2,6 0.14,1.2,0.14
+block wood_dark 2.15,0.2,6 0.14,1.2,0.14
+street_lamp -1.7,0,0.4
+spot -1.4,3.6,0.4 0.3,0,-0.6 e=10 r=8 angle=44 c=#ffc98a
+lamp 0.4,1.6,7.8 e=1.0 r=4
+spot 5,9,-13 0,0,-5 e=14 r=26 angle=42 c=#9fc0d6
+lamp 0.9,2.4,-7.4 e=1.0 r=4 c=#9fb8c8
+wreath -1.95,0.7,3.0 rot=90 id=memorial
+ name The ferry memorial
+ fixed
+ look There are fourteen names on a brass plate. The wreath's new.
+ d 0,0,0,0.6 note of_wreath
+bentwood_chair 0.5,0,-0.4 rot=0 id=mine
+ when !told_rook
+ name A chair, facing the sea
+ look It's dry. Somebody's only just taken a coat off it. It's square to the boards. That one's for me.
+ use Sit down | when: note:of_cards; !told_rook | do: set k_joined; act sat_with_guest; outcome sat | say: I sit down. The boards creak, a long way behind me. "MR CRANE sits." I say, "Go on, then." That isn't what it says in the script.
+bentwood_chair 0.5,0,-0.4 rot=0 id=mine2
+ when told_rook
+ name A chair, facing the sea
+ look It's dry. Somebody's only just taken a coat off it. It's square to the boards. That one's for me.
+ use Sit down | when: note:of_cards; told_rook | do: set k_joined; act sat_with_guest; outcome told | say: I sit down. The boards creak, a long way behind me. "MR CRANE sits." I say, "Go on, then." That isn't what it says in the script.
+bentwood_chair -0.5,0,-0.55 rot=15 id=his
+ name The other chair
+ fixed
+ look It's fifteen degrees out.
+drawer_box -0.5,0.46,-0.55 s=0.35 rot=15 id=cards
+ name A stack of cards
+ look It's typed, all of it. "There will be three pieces of dictation. You need not say that you agree. I should prefer it if you did not say anything. You will only have to do them."
+ d 0,0.1,0,0.5 note of_cards
+person nobody stand 0.1,-8.2 yaw=165 look_at_player=false still=true
+ head note of_figure
+@deadline
+23:59 | outcome stayed
+@outcomes
+sat | A QUIET NIGHT | Nothing was reported from the harbor last night. A chair was found on the Harrow pier this morning, and handed in. | He was asked to sit down, and he sat. | after: set k_ch5
+told | A QUIET NIGHT | Nothing was reported from the harbor last night. A policewoman walked home along the front at two in the morning, without an umbrella. | He was asked to sit down, and he sat. He had told one other person. | after: set k_ch5
+refused | SMALL FIRE, UPPER FLOOR | A resident reported a smell of burning paper last night. There was no damage. | He was made an offer, and he burned it. He'd read it first. | after: set k_ch5; set k_refused
+stayed | A QUIET NIGHT | Nothing was reported from the harbor last night. | He was expected at eleven. Somebody waited for him in the rain until ten past, and wrote down the time. | after: set k_ch5; set k_refused

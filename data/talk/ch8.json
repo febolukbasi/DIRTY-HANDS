@@ -1,0 +1,449 @@
+{
+ "inez": {
+  "nerve": 99,
+  "open": [
+   {
+    "t": "inez: Well. Here we are. I've been coming to this pier for two years, and I never once looked in the window.",
+    "tell": "breath_hold"
+   }
+  ],
+  "again": [
+   "inez: It's still raining. You're still here."
+  ],
+  "topics": [
+   {
+    "id": "file8",
+    "ask": "You've got a folder with you.",
+    "when": "proven>=5",
+    "choices": [
+     {
+      "label": "Hold out my hands.",
+      "lines": [
+       {
+        "t": "inez: ... Oh, you *sod*. You might have run. I'd have let you get as far as the tram.",
+        "tell": "breath_hold"
+       },
+       {
+        "t": "silas: She didn't use the handcuffs. She held on to my sleeve, like you would with a child on a quay.",
+        "narr": true,
+        "do": [
+         "outcome people"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Ten minutes. Then I'm yours.",
+      "when": {
+       "any": [
+        "k_told_envelope",
+        "k_told_inez"
+       ]
+      },
+      "lines": [
+       {
+        "t": "inez: You told me the truth, once, when it cost you. So. Ten minutes. I'll count them.",
+        "tell": "swallow",
+        "do": [
+         "set rook_waits"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "in8",
+    "ask": "I'm going in by myself.",
+    "when": "k_knows",
+    "lines": [
+     {
+      "t": "inez: I know. I'm going to stand here. If you want me, make a joke. A bad one. I'll hear it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "who8",
+    "ask": "It's over. They've got him.",
+    "when": "k_wrong_guest",
+    "lines": [
+     {
+      "t": "inez: That's what it says. So why've you brought me out here?",
+      "tell": "worry"
+     },
+     {
+      "t": "silas: I'd wanted to see the hall with nothing in it. There were two chairs in it. I didn't tell her.",
+      "narr": true,
+      "do": [
+       "add k_lies_to_inez 1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "none8",
+    "ask": "I haven't got a name, Inez.",
+    "when": [
+     "!k_knows",
+     "!k_wrong_guest"
+    ],
+    "lines": [
+     {
+      "t": "inez: No. Nor have I. Go home, Silas. We'll do it tomorrow.",
+      "tell": "swallow"
+     },
+     {
+      "t": "silas: We both knew what tomorrow was.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "thanks",
+    "ask": "Thank you.",
+    "lines": [
+     "inez: What for?",
+     {
+      "t": "silas: I couldn't think how to put it. I've done four thousand obituaries.",
+      "narr": true
+     },
+     {
+      "t": "inez: Yes. All right. You too.",
+      "tell": "smile_late"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Later."
+   ],
+   "provoke": [
+    "inez: Save it for him."
+   ],
+   "flatter": [
+    "inez: It's a *sou'wester*."
+   ],
+   "silence": [
+    "inez: Mm."
+   ],
+   "lie": [
+    "inez: You needn't do that any more."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: I believe you."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "poole": {
+  "nerve": 99,
+  "open": [
+   "poole: Mr Crane. Thank you for being punctual. Would you come round to this side? ... No. I suppose that you know about that."
+  ],
+  "again": [
+   "poole: There is no hurry. It is the last boat."
+  ],
+  "topics": [
+   {
+    "id": "why8",
+    "ask": "You typed it. \"It was Wren who tied the gates.\"",
+    "lines": [
+     {
+      "t": "poole: A hundred and eighty words a minute. I was forty-two, and he was my father. He looked at me while they said it. He thought that I might stop.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "poole: I did not stop. I have the roll. There is not one error in it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "della8",
+    "ask": "Tell me about Della.",
+    "lines": [
+     {
+      "t": "poole: She came up the stairs with her carbon, and she was so pleased. She asked me what had really been said. Nobody had ever asked me that. I told her. And then she said, \"We must put it *right*.\"",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "poole: She meant to call the eleven. In a court. They would only have sworn to it again. There were four of them left whom I had not yet heard.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "silas: So it was the *order* she'd have spoiled.",
+      "narr": true
+     },
+     {
+      "t": "poole: She was the only one who was innocent. I put that down. It is in the record.",
+      "do": [
+       "set heard_della"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sent",
+    "ask": "You sent me the envelope.",
+    "when": "heard_della",
+    "lines": [
+     {
+      "t": "poole: I sent it on the thirteenth. It gave you a day. I believed that you were the only man in the city who read things.",
+      "tell": "hand_still",
+      "do": [
+       "set heard_sent"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "certify",
+    "ask": "It's finished, Mr Poole. I've got the rota, and the soil, and your own rolls.",
+    "choices": [
+     {
+      "label": "Read him the proofs, in order, and open the door.",
+      "lines": [
+       {
+        "t": "silas: I read them out. He corrected a date.",
+        "narr": true
+       },
+       {
+        "t": "poole: That is accurate. And were they properly obtained? I ask because I shall be asked.",
+        "tell": "breath_hold"
+       },
+       {
+        "t": "silas: I thought about that. I thought about each of them.",
+        "narr": true
+       },
+       {
+        "t": "poole: Then you had better call the sergeant. I shall want my hat.",
+        "do": [
+         "set arrest_him"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Give him the page, and wait.",
+      "lines": [
+       {
+        "t": "poole: You have a very good silence. I have always said so.",
+        "tell": "smile_late"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "take_him",
+    "ask": "(Make a bad joke, loudly.)",
+    "when": [
+     "arrest_him",
+     "clean_file"
+    ],
+    "lines": [
+     {
+      "t": "silas: Why did the stenographer cross the road?",
+      "narr": true
+     },
+     "inez: (From the porch.) Oh, for God's *sake*.",
+     {
+      "t": "poole: To hear the other side. That is not in any of the transcripts.",
+      "tell": "smile_late",
+      "do": [
+       "outcome certified"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "take_weak",
+    "ask": "(Call Rook in.)",
+    "when": [
+     "arrest_him",
+     "!clean_file"
+    ],
+    "lines": [
+     {
+      "t": "poole: You will find that some of it was not properly come by, Mr Crane. I am sorry. I shall be asked, and I shall have to say.",
+      "tell": "eyes_away",
+      "do": [
+       "outcome insufficient"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "I've brought you my dictation.",
+    "when": [
+     "k_joined",
+     "k_told_inez"
+    ],
+    "choices": [
+     {
+      "label": "Let him take it down. Rook's behind the door.",
+      "lines": [
+       {
+        "t": "silas: I talked. He typed. Every time that he stopped I said a thing that wasn't true, and I watched his face.",
+        "narr": true,
+        "do": [
+         "set trap_sprung"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "trap_good",
+    "ask": "(He's stopped typing.)",
+    "when": [
+     "trap_sprung",
+     "k_slips<2"
+    ],
+    "lines": [
+     {
+      "t": "poole: You told *her*. When?",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "silas: Before I came to the pier. I asked her about her mangle.",
+      "narr": true
+     },
+     {
+      "t": "poole: I had it down as small talk. I had it down as *small talk*.",
+      "tell": "swallow",
+      "do": [
+       "outcome hostile"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "trap_bad",
+    "ask": "(He hasn't stopped typing.)",
+    "when": [
+     "trap_sprung",
+     "k_slips>=2"
+    ],
+    "lines": [
+     {
+      "t": "poole: \"I'm sorry for your loss, Mrs Lisle. When did he pass?\" That is what you said on the first day. Shall I go on? I have it all. You put the chair back, Mr Crane. You always put the chair back.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "poole: I knew on the pier. I had hoped to be mistaken. I so seldom am.",
+      "do": [
+       "outcome readback"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "correct",
+    "ask": "I'd like to correct a statement. Mine.",
+    "when": [
+     {
+      "count": 2,
+      "of": [
+       "arch:z_ring",
+       "arch:z_date",
+       "arch:z_facts"
+      ]
+     },
+     "heard_sent",
+     "!k_lied_della",
+     "k_told_vera_truth",
+     "!k_killed_moll"
+    ],
+    "lines": [
+     {
+      "t": "silas: It came on the thirteenth. It was addressed to me, and I knew that it was facts for a notice, because you get to know the weight. I was tired. I put my cup on it. I thought, \"Whoever it is, they'll still be dead in the morning.\"",
+      "narr": true
+     },
+     {
+      "t": "silas: I've told it as the fourteenth, ever since. To everybody. I even told it to *you*.",
+      "narr": true
+     },
+     {
+      "t": "poole: (He's typing. He's stopped. He's looking at the paper as if it was written in another language.)",
+      "narr": true
+     },
+     {
+      "t": "poole: That is... Nobody was making you say that.",
+      "tell": "breath_hold"
+     },
+     "silas: No.",
+     {
+      "t": "poole: Nobody has ever... Would you... I wonder if you would take mine. I have it threaded. I do not think that I can do it with this hand.",
+      "tell": "swallow",
+      "do": [
+       "outcome correction"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "leave8",
+    "ask": "I've got nothing to ask you.",
+    "lines": [
+     {
+      "t": "poole: No further questions. Then I shall tidy up. Good night, Mr Crane. Mind the step.",
+      "tell": "eyes_away",
+      "do": [
+       "outcome no_further"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "poole: That will read very well."
+   ],
+   "provoke": [
+    "poole: I beg your pardon? ... No. I heard you. I only wished to hear it again."
+   ],
+   "flatter": [
+    "poole: One does one's best."
+   ],
+   "silence": [
+    "poole: (No audible response.)"
+   ],
+   "lie": [
+    "poole: I shall put it down. I always have."
+   ]
+  },
+  "show": {
+   "hl_page": {
+    "lines": [
+     {
+      "t": "poole: I could not think of the last line. I have done fourteen of them, and I have never been able to think of the last line. It is your trade. It is not mine.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "hl_gates": {
+    "lines": [
+     {
+      "t": "poole: It is a very small lock. I ask people to look at it, sometimes. They say, \"Is that all?\"",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "poole: Yes. That is correct."
+    ]
+   }
+  },
+  "no_lawyer": true
+ }
+}

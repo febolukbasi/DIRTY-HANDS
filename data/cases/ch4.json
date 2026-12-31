@@ -1,0 +1,652 @@
+{
+ "notes": {
+  "wh_chair": "The client's chair has been moved. It's turned by about fifteen degrees, and the left leg's forward. It's the same as at Mrs Pask's.",
+  "wh_porter": "The night porter heard Mr Strake talking from nine till after ten. He only heard the one voice. Now and then it stopped, and it started again louder, as if he'd been asked to repeat something.",
+  "wh_statement": "Strake's own handwriting, three pages of it. \"I now wish to correct the record.\" It stops in the middle of a word.",
+  "wh_glass": "There's a second whisky glass, washed, and upside down on a clean handkerchief. The whisky smells of green stalks.",
+  "wh_dictating": "The office dictating machine's been switched off, and the wax cylinder's been taken away. He's left the box, with the lid back on.",
+  "wh_neat": "It's how I'd have done it. Whoever did this to the boy has gone through my own methods, one at a time, and picked out my favourite.",
+  "wh_tam_home": "Tam Fisk was at the Palais until eleven, dancing with somebody's aunt. She's kept his bow tie.",
+  "wh_tam_hand": "Tam's right hand's in a splint. He broke it on Sunday, on a goalpost. He can't lift a decanter.",
+  "wh_tam_told": "A clerk in a grey hat stopped Tam on the stairs, at noon. He \"couldn't have been nicer\". Tam can't think of a single thing about his face.",
+  "wh_tam_row": "Tam had been told on Friday that he'd be let go. He'd said, in front of nine people, that he'd *see* to Mr Strake.",
+  "wh_pell_tip": "Lucian Pell got an unsigned note, typed: \"Consider the boy.\" He's framed it.",
+  "wh_page": "The page on the chair. \"He says that everybody has one honest hand.\" I did say that. I've said it once in my life, and it was in court.",
+  "wh_sixpence": "Pell reads all my hearings. \"They sell them at the agency, Crane. Sixpence a page. You're very popular.\"",
+  "wh_stamp": "There's a stamp on the back of the page, very faint. COPY 4 OF 4. Court transcripts are typed in fours.",
+  "wh_dots": "Three dots in the ash that's been spilt by the hearth, in a triangle. They're a foot apart. There's a police card by them again.",
+  "wh_gun": "There's something waiting for me in the bottom drawer. It's a glass of barley water, on a doily, and a card. \"Mind the step.\""
+ },
+ "conclusions": [
+  {
+   "id": "visit",
+   "question": "did",
+   "statement": "It's him. He sat there for an hour, and he let Strake talk himself out, and he made him say the unclear bits again.",
+   "from": [
+    "wh_chair",
+    "wh_porter",
+    "wh_statement",
+    "wh_dictating"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "quarrel",
+   "question": "did",
+   "statement": "There was a quarrel, and it got out of hand.",
+   "from": [
+    "wh_tam_row",
+    "wh_statement"
+   ]
+  },
+  {
+   "id": "framed",
+   "question": "boy",
+   "statement": "The boy's been arranged. Somebody's laid him out for me, like a place at a table.",
+   "from": [
+    "wh_neat",
+    "wh_tam_home",
+    "wh_tam_hand",
+    "wh_tam_told"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "boy",
+   "question": "boy",
+   "statement": "It's the boy. He said that he would, and he did.",
+   "from": [
+    "wh_tam_row",
+    "wh_pell_tip"
+   ]
+  },
+  {
+   "id": "court",
+   "question": "knows",
+   "statement": "He knows how I work, because he's read it. It's in the transcripts. Every trick that I've ever explained to a judge, I've explained to him.",
+   "from": [
+    "wh_page",
+    "wh_stamp",
+    "wh_sixpence",
+    "wh_neat"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "wires",
+   "question": "knows",
+   "statement": "He's listening to us. There's a microphone somewhere.",
+   "from": [
+    "wh_page",
+    "wh_dictating"
+   ]
+  },
+  {
+   "id": "pell",
+   "question": "knows",
+   "statement": "It's Pell. He's read every word of me.",
+   "from": [
+    "wh_sixpence",
+    "wh_pell_tip"
+   ]
+  }
+ ],
+ "hints": {
+  "did": [
+   "inez: An hour, and only the one voice. Did he talk to himself?",
+   "inez: He was asked to repeat things. By somebody who minded."
+  ],
+  "boy": [
+   "inez: It's a lovely case, isn't it? Who does it remind you of?",
+   "inez: Look at his hand, Silas. Then look at the decanter."
+  ],
+  "knows": [
+   "inez: When did you say that? I've known you for two years, and I've never heard it.",
+   "inez: Who was in the room, when you said it?"
+  ],
+  "none": [
+   "inez: Eat something. Then think."
+  ]
+ },
+ "report": {
+  "visit": "inez: An hour. And he never once called the porter.",
+  "quarrel": "inez: Then who washed up?",
+  "framed": "inez: I thought so too. I didn't like to say it. It was so... *you*.",
+  "boy": "inez: He cried when I took his bootlaces.",
+  "court": "inez: Then it's anybody with sixpence. That's half the city. Your *mother* could... I'm sorry. ... Stop explaining things to judges.",
+  "wires": "inez: I had the skirting off at the station. There's mice. They're not very interested.",
+  "pell": "inez: I'd love it to be Pell. I'd love it so much that I don't trust it."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "OFFICE BOY FREED IN STRAKE MURDER",
+   "press": "Thomas Fisk, 18, was released last night. The magistrate was told that the evidence against him had been \"arranged\". Mr Strake's own confession will be read to the ferry inquiry.",
+   "line": "He was given a boy with a bow on, and he sent it back. After that he was careful what he said aloud.",
+   "after": [
+    "set k_ch4",
+    "add k_standing 1",
+    "set k_tam_free",
+    "add k_main_clean 1"
+   ]
+  },
+  "collapse": {
+   "title": "\"THE GUEST\" THEORY FAILS AGAIN",
+   "press": "A magistrate has said that he can't remand a chair. Thomas Fisk, 18, was sent home for want of a bucket to keep him on.",
+   "line": "They laughed, and it's in the transcript. Somebody'll have paid sixpence for it.",
+   "after": [
+    "set k_ch4",
+    "add k_standing -1",
+    "set k_tam_free"
+   ]
+  },
+  "wrong": {
+   "title": "A CHARGE IN THE STRAKE MURDER",
+   "press": "A person's been committed for trial over the death of Mr Aubrey Strake. The evidence was described as \"a model of its kind\".",
+   "line": "It was a model of his kind. He signed for it.",
+   "after": [
+    "set k_ch4",
+    "set k_wrong_jailed",
+    "set k_tam_jailed"
+   ]
+  },
+  "open": {
+   "title": "STRAKE: NO CHARGE",
+   "press": "The police are keeping an open mind about the death of Mr Aubrey Strake. A young man's still helping them.",
+   "line": "He said nothing, for once, and it was entered as nothing.",
+   "after": [
+    "set k_ch4"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "strake",
+   "label": "Strake and Partners, the Exchange",
+   "when": "!at_strake",
+   "do": [
+    "time 9",
+    "set at_strake",
+    "clear at_cells",
+    "goto strake_dead"
+   ],
+   "say": "Somebody's shut the gates on the model ship."
+  },
+  {
+   "id": "cells",
+   "label": "The cells, Constitution Street",
+   "when": "!at_cells",
+   "do": [
+    "time 9",
+    "set at_cells",
+    "clear at_strake",
+    "goto cells"
+   ],
+   "say": "It smells of carbolic, and of people being sorry."
+  }
+ ],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "What the Room Heard",
+ "subtitle": "Chapter four. Mr Strake is available to correct his statement",
+ "clock": "08:50",
+ "begin": [
+  "add nerve_pell 9",
+  "add nerve_tam 8",
+  "set at_strake",
+  "habit"
+ ],
+ "card": "Aubrey Strake's appointment book had nothing in it for nine o'clock, in his best handwriting. By half past ten he'd said more than he had in nineteen years, and there was nobody left to bill for it.",
+ "start_scene": "strake_dead",
+ "recon": {
+  "scene": "strake_dead",
+  "truth": {
+   "who": "guest",
+   "door": "front",
+   "weapon": "glass",
+   "after": "listen"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who was the visitor?",
+    "options": [
+     [
+      "tam",
+      "Tam Fisk"
+     ],
+     [
+      "pell",
+      "Lucian Pell"
+     ],
+     [
+      "guest",
+      "A clerk in a grey hat"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did they get in?",
+    "options": [
+     [
+      "back",
+      "Up the back stairs"
+     ],
+     [
+      "front",
+      "Past the porter. They signed the book"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What did it?",
+    "options": [
+     [
+      "blow",
+      "A blow, in a temper"
+     ],
+     [
+      "glass",
+      "Something in the whisky"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And the hour in between?",
+    "options": [
+     [
+      "search",
+      "They went through the papers"
+     ],
+     [
+      "listen",
+      "They let him talk"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "back"
+    },
+    "beat": 0,
+    "show": "head",
+    "text": "The figure comes up the back stairs. Down in the hall a pen moves by itself, and it writes, very nicely, *The Court*."
+   },
+   {
+    "when": {
+     "who": "tam"
+    },
+    "beat": 1,
+    "show": "hand",
+    "text": "Tam picks up the decanter. He can't. It's a big decanter, and it's a broken hand. He says sorry to it."
+   },
+   {
+    "when": {
+     "who": "pell"
+    },
+    "beat": 0,
+    "show": "head",
+    "text": "Pell sits down opposite Strake, and he's asked to listen for an hour. He lasts forty seconds."
+   },
+   {
+    "when": {
+     "weapon": "blow"
+    },
+    "beat": 1,
+    "show": "hand",
+    "text": "The blow lands. Strake goes over. But he's still sitting there, with his pen in his hand, and not a hair's out of place."
+   },
+   {
+    "when": {
+     "after": "search"
+    },
+    "beat": 2,
+    "show": "chair",
+    "text": "The drawers fly open. In the hall, the porter turns over. He'd have heard that. What he heard was one man, talking."
+   }
+  ],
+  "paths": {
+   "back": [
+    [
+     -3.0,
+     0,
+     2.2
+    ],
+    [
+     -1.6,
+     0,
+     1.6
+    ],
+    [
+     0.0,
+     0,
+     0.8
+    ]
+   ],
+   "front": [
+    [
+     3.0,
+     0,
+     1.7
+    ],
+    [
+     1.4,
+     0,
+     1.3
+    ],
+    [
+     0.0,
+     0,
+     0.8
+    ]
+   ]
+  },
+  "figures": {
+   "guest": "nunn"
+  },
+  "poses": {
+   "tam": "clasp",
+   "pell": "cross",
+   "guest": "stand"
+  },
+  "sounds": {
+   "listen": "put_down",
+   "search": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -2.4,
+     1.7,
+     2.0
+    ],
+    "look": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "cam": [
+     1.8,
+     1.6,
+     0.6
+    ],
+    "look": [
+     -0.1,
+     0.9,
+     -1.2
+    ]
+   },
+   {
+    "cam": [
+     1.6,
+     1.4,
+     1.8
+    ],
+    "look": [
+     -0.1,
+     0.6,
+     -0.4
+    ]
+   }
+  ],
+  "marks": {
+   "head": [
+    [
+     0.6,
+     1.6,
+     0.8
+    ],
+    [
+     0.0,
+     1.4,
+     0.6
+    ]
+   ],
+   "hand": [
+    [
+     0.5,
+     1.3,
+     -0.7
+    ],
+    [
+     0.2,
+     0.85,
+     -1.25
+    ]
+   ],
+   "chair": [
+    [
+     0.6,
+     0.9,
+     0.5
+    ],
+    [
+     -0.05,
+     0.5,
+     0.2
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. He brings in his own chair. He asks for a correction, and he's ever so sorry to be a nuisance. Strake pours. He thinks that he's going to win. He talks, and he talks, and each time that he slides past something he's asked, quite politely, to say it again. It takes an hour to get to the truth, and by then he can't feel his hands.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "cells",
+  "accusable": [
+   [
+    "guest",
+    "A person unknown. \"The Guest.\""
+   ],
+   [
+    "tam",
+    "Tam Fisk"
+   ],
+   [
+    "pell",
+    "Lucian Pell"
+   ],
+   [
+    "nobody",
+    "\"Not yet proved.\""
+   ]
+  ],
+  "charge": {
+   "guest": {
+    "elements": [
+     "murder",
+     "presence",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "wh_x_porter",
+    "name": "An hour, and one voice",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "note:wh_porter"
+   },
+   {
+    "id": "wh_x_book",
+    "name": "A visitor who said \"do not\"",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "porter_donot"
+   },
+   {
+    "id": "wh_x_chair",
+    "name": "Fifteen degrees, both times",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "presence",
+     "murder"
+    ],
+    "when": "note:wh_chair"
+   },
+   {
+    "id": "wh_x_glass",
+    "name": "A garden, in the whisky",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": "note:wh_glass"
+   },
+   {
+    "id": "wh_x_statement",
+    "name": "\"I now wish to correct the record\"",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:wh_statement"
+   },
+   {
+    "id": "wh_x_page",
+    "name": "A thing that I'd only said in court",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": [
+     "note:wh_page",
+     "note:wh_stamp"
+    ]
+   },
+   {
+    "id": "wh_x_coach",
+    "name": "\"Count to three\"",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "motive",
+     "murder"
+    ],
+    "when": "tam_coached"
+   },
+   {
+    "id": "wh_x_hand",
+    "name": "A broken hand, and a heavy decanter",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": "note:wh_tam_hand"
+   },
+   {
+    "id": "wh_x_row",
+    "name": "\"I'll *see* to him\"",
+    "against": [
+     "tam"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": "note:wh_tam_row"
+   },
+   {
+    "id": "wh_x_tip",
+    "name": "\"Consider the boy\"",
+    "against": [
+     "tam",
+     "pell"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": "note:wh_pell_tip"
+   },
+   {
+    "id": "wh_x_safe",
+    "name": "What was in the safe",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:wh_gun",
+    "tainted_when": "act:forced_strake",
+    "challenge": {
+     "q": "Did you open that safe, Mr Crane?",
+     "truth": "\"Yes,\" I say, \"and he knew that I would.\" The magistrate says that it's a pity. The machine takes down *a pity*.",
+     "lie": "\"It was open.\" \"There are scratches on it,\" says Pell, from the back, being helpful. \"They go from left to right. That's page sixty-one.\"",
+     "caught": "\"He did,\" says Rook. \"He's got a face for it.\""
+    }
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "guest",
+  "words": {
+   "ask": "The magistrate's sat down on a bucket. \"I've got a boy, a threat, and a tidy pile of evidence,\" he says. \"I don't see why I've been got up.\" On my right there's a sound like somebody turning over in bed. It's Mr Poole's machine. I've begun to choose my words.",
+   "wait": "Not yet.",
+   "put": "What do you put in front of him?",
+   "done": "That's all.",
+   "cross": "The magistrate looks at the boy, and then at %s.\\n\\n\"%s\"",
+   "lie": "Give him a better answer"
+  },
+  "in_place": true
+ },
+ "seeds": [
+  [
+   "method breakin 5"
+  ],
+  [
+   "method plant 6"
+  ],
+  [
+   "method bluff 8"
+  ]
+ ]
+}

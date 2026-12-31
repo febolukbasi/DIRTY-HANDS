@@ -22,7 +22,7 @@ def opts(ps):
     o={}
     for p in ps:
         if not p: continue
-        m=re.match(r'^(when|do|ask|repeat|hint|report|confirm|claim|say|tainted|caught|after|next|sound|else|needs|hits|label|seen|clear)(?::\s*(.*))?$',p,re.S)
+        m=re.match(r'^(when|do|ask|repeat|hint|report|confirm|claim|say|tainted|caught|after|next|sound|else|needs|hits|label|seen|clear|epitaph)(?::\s*(.*))?$',p,re.S)
         if not m: die(f'bad option "{p}"')
         k,v=m[1],m[2] or ''
         o[k]=cond(v) if k in('when','tainted','caught') else effs(v) if k in('do','after') else True if k in('repeat','hint','report') else int(v) if k=='hits' else v
@@ -200,6 +200,7 @@ def compile(path):
                 elif w=='caught': H['exhibits'][-1]['challenge']['caught_when']=cond(r)
             if 'words' in H: H['in_place']=True
             c['hearing']=H
+        elif k=='seeds': c['seeds']=[effs(l) for l in ls]
         elif k=='chess': c['chess']=json.loads('\n'.join(ls))
         elif k=='recon': c['recon']=json.loads('\n'.join(ls))
         else: die('unknown section '+k)

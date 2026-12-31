@@ -1,0 +1,477 @@
+{
+ "env": {
+  "sky": "#1e2c38",
+  "ambient": "#7088a0",
+  "ambient_energy": 1.0,
+  "fog": 0.02,
+  "fog_color": "#6c7e8a",
+  "exposure": 1.06
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    4.4,
+    18.0
+   ],
+   "h": 3.0,
+   "wall": "wood_dark",
+   "floor": "wood_mid",
+   "wet_floor": true,
+   "trim": false,
+   "skip": [
+    "n",
+    "s",
+    "e",
+    "w"
+   ],
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "spot",
+   "at": [
+    -1.4,
+    3.6,
+    0.4
+   ],
+   "to": [
+    0.3,
+    0.0,
+    -0.6
+   ],
+   "color": "#ffc98a",
+   "energy": 10.0,
+   "range": 8.0,
+   "angle": 44.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.4,
+    1.6,
+    7.8
+   ],
+   "color": "#ffb46b",
+   "energy": 1.0,
+   "range": 4.0,
+   "shadow": true
+  },
+  {
+   "type": "spot",
+   "at": [
+    5.0,
+    9.0,
+    -13.0
+   ],
+   "to": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "color": "#9fc0d6",
+   "energy": 14.0,
+   "range": 26.0,
+   "angle": 42.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.9,
+    2.4,
+    -7.4
+   ],
+   "color": "#9fb8c8",
+   "energy": 1.0,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lantern",
+   "at": [
+    1.7,
+    0.0,
+    8.2
+   ],
+   "id": "pier_out",
+   "x": {
+    "name": "The way back",
+    "fixed": true,
+    "look": "It's for people coming home.",
+    "use": {
+     "label": "Walk back",
+     "travel": true
+    }
+   }
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    -1.7,
+    0.0,
+    0.4
+   ]
+  },
+  {
+   "m": "wreath",
+   "at": [
+    -1.95,
+    0.7,
+    3.0
+   ],
+   "rot": 90.0,
+   "id": "memorial",
+   "x": {
+    "name": "The ferry memorial",
+    "fixed": true,
+    "look": "There are fourteen names on a brass plate. The wreath's new.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.6,
+      "note": "of_wreath"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    0.5,
+    0.0,
+    -0.4
+   ],
+   "rot": 0.0,
+   "id": "mine",
+   "when": "!told_rook",
+   "x": {
+    "name": "A chair, facing the sea",
+    "look": "It's dry. Somebody's only just taken a coat off it. It's square to the boards. That one's for me.",
+    "use": {
+     "label": "Sit down",
+     "do": [
+      "set k_joined",
+      "act sat_with_guest",
+      "outcome sat"
+     ],
+     "say": "silas: I sit down. The boards creak, a long way behind me. \"MR CRANE sits.\" I say, \"Go on, then.\" That isn't what it says in the script.",
+     "show_when": [
+      "note:of_cards",
+      "!told_rook"
+     ]
+    }
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    0.5,
+    0.0,
+    -0.4
+   ],
+   "rot": 0.0,
+   "id": "mine2",
+   "when": "told_rook",
+   "x": {
+    "name": "A chair, facing the sea",
+    "look": "It's dry. Somebody's only just taken a coat off it. It's square to the boards. That one's for me.",
+    "use": {
+     "label": "Sit down",
+     "do": [
+      "set k_joined",
+      "act sat_with_guest",
+      "outcome told"
+     ],
+     "say": "silas: I sit down. The boards creak, a long way behind me. \"MR CRANE sits.\" I say, \"Go on, then.\" That isn't what it says in the script.",
+     "show_when": [
+      "note:of_cards",
+      "told_rook"
+     ]
+    }
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.5,
+    0.0,
+    -0.55
+   ],
+   "rot": 15.0,
+   "id": "his",
+   "x": {
+    "name": "The other chair",
+    "fixed": true,
+    "look": "It's fifteen degrees out."
+   }
+  },
+  {
+   "m": "drawer_box",
+   "at": [
+    -0.5,
+    0.46,
+    -0.55
+   ],
+   "s": 0.35,
+   "rot": 15.0,
+   "id": "cards",
+   "x": {
+    "name": "A stack of cards",
+    "look": "It's typed, all of it. \"There will be three pieces of dictation. You need not say that you agree. I should prefer it if you did not say anything. You will only have to do them.\"",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.1,
+       0.0
+      ],
+      "r": 0.5,
+      "note": "of_cards"
+     }
+    ]
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "nobody",
+   "pose": "stand",
+   "at": [
+    0.1,
+    0,
+    -8.2
+   ],
+   "look_at_player": false,
+   "yaw": 165.0,
+   "still": true,
+   "details": {
+    "head": {
+     "note": "of_figure"
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: It's all as he wrote it. The rain, and the one lamp. Two chairs. I've come in on my line."
+ ],
+ "name": "The Harrow pier, 11.00 p.m.",
+ "ambience": [
+  "rain_street",
+  "sea"
+ ],
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   7.4
+  ],
+  "yaw": 0.0
+ },
+ "rain": {
+  "at": [
+   0.0,
+   7.0,
+   0.0
+  ],
+  "size": [
+   12.0,
+   20.0
+  ]
+ },
+ "water": {
+  "at": [
+   0.0,
+   -1.6,
+   0.0
+  ],
+  "size": [
+   80.0,
+   80.0
+  ],
+  "from": 0.0
+ },
+ "blocks": [
+  {
+   "mat": "wood_mid",
+   "at": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "size": [
+    4.4,
+    0.2,
+    18.0
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    0.0,
+    0.5,
+    -9.0
+   ],
+   "size": [
+    4.4,
+    1.0,
+    0.1
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    0.0,
+    0.02,
+    9.0
+   ],
+   "size": [
+    4.4,
+    0.04,
+    0.2
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    -2.15,
+    0.45,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.08,
+    18.0
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    2.15,
+    0.45,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.08,
+    18.0
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    -2.15,
+    0.2,
+    -8.9
+   ],
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    2.15,
+    0.2,
+    -8.9
+   ],
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    -2.15,
+    0.2,
+    -4.0
+   ],
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    2.15,
+    0.2,
+    -4.0
+   ],
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    -2.15,
+    0.2,
+    1.0
+   ],
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    2.15,
+    0.2,
+    1.0
+   ],
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    -2.15,
+    0.2,
+    6.0
+   ],
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    2.15,
+    0.2,
+    6.0
+   ],
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ]
+  }
+ ]
+}

@@ -89,7 +89,7 @@ func play(id: String) -> void:
 	var c: Dictionary = DB.cases[id]
 	var seen: Dictionary = {}
 	var notes: Dictionary = {}
-	var runs: int = 400
+	var runs: int = 400 if (c["outcomes"] as Dictionary).size() < 8 else 1600
 	for r: int in runs:
 		seed(r * 7919 + 13)
 		var o: String = Bot.new().run(id, r, notes)

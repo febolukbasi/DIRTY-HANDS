@@ -42,7 +42,27 @@ var old_words: Dictionary = {}
 
 
 func num(k: String) -> float:
+	if k == "proven":
+		# What Rook could show a magistrate: acts somebody saw, and lies told where they were written down.
+		return float(acts.values().count(true)) + num("k_lied_on_record") + num("k_lies_to_inez")
 	return float(vars.get(k, 0.0))
+
+
+## How Silas mostly gets his way. Whoever is watching him would know.
+func habit() -> String:
+	var best: String = "watch"
+	var most: float = 2.0
+	for k: Array in [["plant", ["plant"]], ["bluff", ["bluff", "lie"]], ["breakin", ["breakin", "cruelty"]]]:
+		var n: float = 0.0
+		for m: String in k[1]:
+			n += float(method.get(m, 0.0))
+		for a: String in acts:
+			if k[0] == "plant" and "plant" in a:
+				n += 3.0
+		if n > most:
+			most = n
+			best = k[0]
+	return best
 
 
 func write_note(id: String) -> bool:

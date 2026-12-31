@@ -269,7 +269,7 @@ Eyes. Tongue. Good.;;You're underweight, and you're staring.;;I've seen better c
 ...;;...;;...
 @scene blue_room
 name Number nine, Fennel Street
-ambience room_tone
+ambience cold_hum
 music parlor
 floor_sound wood
 spawn 2.1,1.9,45
@@ -391,7 +391,7 @@ person lunn cross -2.5,1.0 yaw=70
  chest There's a watch pinned on upside down, so that only she can read it.
 @scene silas_room
 name Tarn Row, the end house
-ambience room_tone
+ambience cold_hum
 floor_sound wood
 spawn 1.9,1.7,45
 enter silas: SILAS, it says on the door, in chalk. It isn't my mother's writing. It's a very good try.
@@ -447,7 +447,7 @@ bentwood_chair -1.6,0,0.3 rot=60
 {"when":{"after":"ran"},"beat":2,"show":"cup","text":"The door shuts. The cup's still half full, and she's sitting up, and she's noticed the ceiling. Nobody's there to tell her to drink it all."},
 {"when":{"after":"rob"},"beat":2,"show":"rabbit","text":"The figure opens her handbag. It's got one and ninepence in it. It must have spent more than that on the rabbit."}],
 "paths":{"drag":[[2.3,0,1.7],[1.5,0,0.8],[1.2,0,-0.6]],"asked":[[2.3,0,1.7],[1.5,0,0.8],[1.2,0,-0.6]]},
-"figures":{},"poses":{"acre":"clasp","hobb":"stand","lunn":"cross"},"sounds":{"stay":"put_down","rob":"paper","ran":"open"},
+"figures":{},"poses":{"acre":"clasp","hobb":"stand","lunn":"cross"},"sounds":{"stay":"put_down","rob":"page","ran":"open"},
 "beats":[{"cam":[-2.1,1.8,2.0],"look":[1.2,1.0,0.2]},{"cam":[-1.6,1.8,0.9],"look":[0.6,0.9,-1.0]},{"cam":[2.2,1.8,0.9],"look":[0.0,0.9,-1.4]}],
 "marks":{"boats":[[-0.6,1.7,-1.4],[-2.0,1.3,-2.67]],"body":[[-0.4,1.5,-0.6],[0.2,0.9,-1.3]],"window":[[1.6,1.9,-1.6],[2.2,1.7,-2.6]],"cup":[[-0.4,1.4,-1.4],[-0.95,0.93,-2.05]],"rabbit":[[0.9,1.4,-1.0],[0.62,0.95,-1.75]]},
 "fits":{"text":"Nothing argues. She comes in by herself, holding on to the figure's arm. She stops in the doorway. Then she laughs, and runs, as well as she can, and gets in with her shoes on. The figure takes them off for her. It sits by the bed, and it stays there a good while after there's any need to.","do":["set recon_fits"]}}

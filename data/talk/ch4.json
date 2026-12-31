@@ -1,0 +1,480 @@
+{
+ "tam": {
+  "nerve": 8,
+  "open": [
+   "tam: Tam Fisk. I'm the... I *was* the junior. I make the tea, and I sharpen things."
+  ],
+  "again": [
+   "tam: Is it better or worse?"
+  ],
+  "topics": [
+   {
+    "id": "friday",
+    "ask": "You said you'd see to him.",
+    "lines": [
+     {
+      "t": "tam: I said it on the stairs! I say all *sorts* on the stairs! I meant his pencils!",
+      "tell": "shoulders_up",
+      "jot": "wh_tam_row"
+     }
+    ]
+   },
+   {
+    "id": "last",
+    "ask": "Where were you, last night?",
+    "lines": [
+     {
+      "t": "tam: At the Palais. I'm not any good. There's a lady called Mrs Dunphy, who doesn't mind. I left her my tie.",
+      "tell": "swallow",
+      "jot": "wh_tam_home"
+     }
+    ]
+   },
+   {
+    "id": "hand",
+    "ask": "What have you done to your hand?",
+    "lines": [
+     {
+      "t": "tam: Goalpost. On Sunday. It's my pouring hand. I've been making the tea left-handed. Mr Strake said that it tasted *socialist*.",
+      "tell": "eyes_away",
+      "jot": "wh_tam_hand"
+     }
+    ]
+   },
+   {
+    "id": "stairs",
+    "ask": "Did you talk to anybody yesterday?",
+    "lines": [
+     {
+      "t": "tam: Only a clerk, from the court. He asked if I was the young man who'd had the bad news. He was so *nice* about it. He gave me a peppermint.",
+      "tell": "breath_hold",
+      "jot": "wh_tam_told"
+     },
+     "silas: What did he look like?",
+     {
+      "t": "tam: Like... It's awful. I'm looking at him, in my head, and there's just a hat.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "told",
+    "ask": "Did he tell you to do anything?",
+    "when": "note:wh_tam_told",
+    "lines": [
+     {
+      "t": "tam: He said to go on just as I was. He said if anybody asked me about it, I ought to look them straight in the eye, and count to three before I answered. He said that people trust it.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "silas: They don't. I've told a judge so. I've told *four* judges.",
+      "narr": true,
+      "do": [
+       "set tam_coached"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "tam: You're nicer than the other one. The one with the *scarf*."
+   ],
+   "provoke": [
+    "tam: I didn't! I didn't, I *didn't*!"
+   ],
+   "flatter": [
+    "tam: I got a B for shorthand."
+   ],
+   "silence": [
+    "tam: (He looks me straight in the eye. I can see his lips. One. Two. Three.)"
+   ],
+   "lie": [
+    "tam: Is that good? You said it as if it was good."
+   ]
+  },
+  "show": {
+   "wh_statement": {
+    "lines": [
+     {
+      "t": "tam: He never wrote *anything* down. He used to say, \"A pen's a witness.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "tam: I don't know, sir. I only do pencils."
+    ]
+   }
+  },
+  "lawyer": "Mr Strake was my lawyer."
+ },
+ "porter": {
+  "nerve": 99,
+  "open": [
+   "porter: Gus Orrin. Nights. I'm generally asleep, but I'm asleep with one ear."
+  ],
+  "again": [
+   "porter: I've been up for nineteen hours. I can see round corners."
+  ],
+  "topics": [
+   {
+    "id": "heard",
+    "ask": "What did you hear?",
+    "lines": [
+     {
+      "t": "porter: Himself, talking. Nine till past ten. I thought it was the machine that he shouts at. He'd stop, and then he'd say the same thing again, louder. Like you would with an auntie.",
+      "jot": "wh_porter",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "came",
+    "ask": "Who came in?",
+    "lines": [
+     {
+      "t": "porter: A clerk. Papers. He signed the book. He said, \"Do not get up.\"",
+      "tell": "eyes_away"
+     },
+     "silas: *Do not*, or *don't*?",
+     {
+      "t": "porter: ... Do *not*. It's funny, that. It's how my old teacher talked.",
+      "tell": "breath_hold",
+      "do": [
+       "set porter_donot"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sign",
+    "ask": "What did he sign?",
+    "lines": [
+     "porter: It just says \"The Court\". It's a very nice hand."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "porter: Have a mint. He left me one."
+   ],
+   "provoke": [
+    "porter: I'm too tired to be cross."
+   ],
+   "flatter": [
+    "porter: I used to do days."
+   ],
+   "silence": [
+    "porter: ...Mm? No. I'm here."
+   ],
+   "lie": [
+    "porter: You don't say."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "porter: I only do the door."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "pell": {
+  "nerve": 9,
+  "open": [
+   "pell: It's the boy, Crane. I had it by breakfast."
+  ],
+  "again": [
+   "pell: Shall I go through it again, slowly?"
+  ],
+  "topics": [
+   {
+    "id": "how",
+    "ask": "How did you get to the boy?",
+    "lines": [
+     {
+      "t": "pell: Observation. One learns a certain amount from you, I'll be frank. One improves on it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "tip",
+    "ask": "Did anybody help?",
+    "lines": [
+     {
+      "t": "pell: I receive a great deal of post.",
+      "tell": "eyes_away"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "pell: ... There was a *note*. It's unsigned. \"Consider the boy.\" It was beautifully typed. I took it for a colleague.",
+        "tell": "swallow",
+        "jot": "wh_pell_tip"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "learn",
+    "ask": "How do you learn it from me? You're never there.",
+    "lines": [
+     {
+      "t": "pell: The transcripts! I've a complete set. You explain it all so *clearly*. The honest hand. The three seconds. The pick in the hat. I'm surprised that you let them print it.",
+      "jot": "wh_sixpence",
+      "tell": "lean_back"
+     },
+     {
+      "t": "silas: I'm surprised that I never thought about who was reading it.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "who",
+    "ask": "Who else buys them?",
+    "when": "note:wh_sixpence",
+    "lines": [
+     {
+      "t": "pell: Oh, law students. Lonely people. There's a list at the agency. I'm on it eleven times.",
+      "tell": "eyes_away"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "pell: You're being civil. You've got nothing."
+   ],
+   "provoke": [
+    "pell: Temper. That's page forty of the Cross hearing."
+   ],
+   "flatter": [
+    "pell: Well, *quite*."
+   ],
+   "silence": [
+    {
+     "t": "pell: I know this one. I'm not to fill it. ...It's just that I think it's rather *obvious*, and I don't see why... damn.",
+     "tell": "swallow"
+    }
+   ],
+   "lie": [
+    "pell: You touched your ear. No? You ought to. You told a judge that people do."
+   ]
+  },
+  "show": {
+   "wh_tam_hand": {
+    "lines": [
+     {
+      "t": "pell: He might have used the *other*... Damn. Damn. It was such a nice clean line.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "pell: Page twelve. I've read it."
+    ]
+   }
+  },
+  "lawyer": "I shall ring the Attorney General. He'll know who it is."
+ },
+ "poole": {
+  "nerve": 99,
+  "open": [
+   "poole: Mr Crane. I am to take the remand. They have put me beside the drain."
+  ],
+  "again": [
+   "poole: The boy has asked for some water. I have seen to it."
+  ],
+  "topics": [
+   {
+    "id": "boy",
+    "ask": "What do you think of the boy?",
+    "lines": [
+     {
+      "t": "poole: He is very young. He has said \"sir\" to the door. One hopes that somebody will be careful with him.",
+      "tell": "eyes_away"
+     },
+     "poole: I should say that somebody *is* being. You are here."
+    ]
+   },
+   {
+    "id": "copies",
+    "ask": "Who buys the transcripts of my hearings?",
+    "when": {
+     "any": [
+      "note:wh_sixpence",
+      "note:wh_stamp"
+     ]
+    },
+    "lines": [
+     {
+      "t": "poole: Anybody who asks. They are typed in fours. One for the judge, one for the file, and two for the public. You do very well. Better than the murders.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "read",
+    "ask": "Do *you* read them?",
+    "lines": [
+     {
+      "t": "poole: I write them, Mr Crane. I should think that it is the same thing. One would have to be fond of it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "strake",
+    "ask": "Did you like Strake?",
+    "lines": [
+     "poole: I beg your pardon?",
+     {
+      "t": "silas: I moved round. I'm getting used to it.",
+      "narr": true
+     },
+     "poole: He said \"strike that\" a great deal. One does not, of course. One writes down, \"strike that.\""
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "poole: You have used that one before. In April."
+   ],
+   "provoke": [
+    "poole: The boy can hear you, Mr Crane."
+   ],
+   "flatter": [
+    "poole: It is a hundred and eighty words a minute. It is only a knack."
+   ],
+   "silence": [
+    "poole: I shall put a dash."
+   ],
+   "lie": [
+    "poole: I shall put it down as it was said."
+   ]
+  },
+  "show": {
+   "wh_page": {
+    "lines": [
+     {
+      "t": "poole: \"Everybody has one honest hand.\" The fourteenth of the month. You had been asked about a glove. It got a laugh.",
+      "tell": "hand_still"
+     },
+     "silas: You remember that?",
+     "poole: I remember all of it. It is not a gift that one would choose."
+    ]
+   },
+   "*": {
+    "lines": [
+     "poole: It ought to have a number."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: They've got a boy in the cells, and they've got evidence, and it's *good*. That's what's wrong with it."
+  ],
+  "again": [
+   "inez: Well?"
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     {
+      "t": "inez: Somebody's sent us a present. It's got a bow on it. I don't open things with bows.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "mine",
+    "ask": "It's how I'd have done it.",
+    "when": "note:wh_neat",
+    "lines": [
+     {
+      "t": "inez: I know. I've watched you do it. I had to go and check where you were last night.",
+      "tell": "breath_hold"
+     },
+     "silas: Where was I?",
+     {
+      "t": "inez: Asleep in a chair, with your mouth open. I stood on the landing for an hour.",
+      "do": [
+       "set k_inez_checked"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "stop",
+    "ask": "He reads what I say in court.",
+    "when": "believe:court",
+    "lines": [
+     {
+      "t": "inez: Then we could *tell* him something. If you ever wanted to say a thing to him. You'd only have to swear to it.",
+      "tell": "smile_late",
+      "do": [
+       "set k_idea_record"
+      ]
+     },
+     {
+      "t": "silas: She'd said it as a joke. I don't think that either of us laughed.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "Let's have the remand.",
+    "lines": [
+     "inez: The magistrate's sitting on an upturned bucket. He'll take whatever's quickest. The book's by the cell door."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: I was up all night."
+   ],
+   "provoke": [
+    "inez: Not in front of the boy."
+   ],
+   "flatter": [
+    "inez: I'm wearing odd shoes. You're the only one who's *noticed*, and you've not said."
+   ],
+   "silence": [
+    "inez: Mm."
+   ],
+   "lie": [
+    "inez: No."
+   ]
+  },
+  "show": {
+   "wh_tam_told": {
+    "lines": [
+     {
+      "t": "inez: \"Just a hat.\" Fourteen witnesses in two years, and that's the best description that I've had.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "inez: Put it on the pile."
+    ]
+   }
+  }
+ }
+}

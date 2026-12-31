@@ -1,0 +1,289 @@
+{
+ "env": {
+  "sky": "#6a7c88",
+  "ambient": "#6e6a5e",
+  "ambient_energy": 0.62,
+  "fog": 0.02,
+  "fog_color": "#c0b49a",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.6,
+    6.6
+   ],
+   "h": 4.2,
+   "wall": "plaster_cream",
+   "floor": "tile_floor",
+   "ceil": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 2.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "church_out",
+     "x_": {
+      "name": "The porch",
+      "use": {
+       "label": "Go out",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": -1.6,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    },
+    {
+     "side": "n",
+     "x": 1.6,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -1.6,
+    1.9103999999999999,
+    -5.8
+   ],
+   "to": [
+    -0.96,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 10.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    1.6,
+    1.9103999999999999,
+    -5.8
+   ],
+   "to": [
+    0.96,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 10.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.8,
+    1.6,
+    -2.2
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    1.2,
+    2.6,
+    0.2
+   ],
+   "color": "#ffb46b",
+   "energy": 3.0,
+   "range": 7.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.6,
+    2.6,
+    1.6
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 6.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "candle_ring",
+   "at": [
+    0.0,
+    0.0,
+    -2.6
+   ]
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.4,
+    0.0,
+    0.4
+   ]
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.4,
+    0.0,
+    1.6
+   ]
+  },
+  {
+   "m": "pew",
+   "at": [
+    1.6,
+    0.0,
+    0.4
+   ]
+  },
+  {
+   "m": "lectern",
+   "at": [
+    0.0,
+    0.0,
+    -1.6
+   ]
+  },
+  {
+   "m": "guest_book",
+   "at": [
+    0.0,
+    1.08,
+    -1.6
+   ],
+   "id": "register",
+   "x": {
+    "name": "The parish register",
+    "look": "It's births, marriages and deaths, all in the one book. It saves carrying.",
+    "open": {
+     "label": "Find WREN, marriages",
+     "note": "cl_marriage"
+    }
+   }
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    -3.76,
+    1.5,
+    -1.0
+   ],
+   "rot": 90.0,
+   "id": "photo",
+   "x": {
+    "name": "The inquest photograph",
+    "look": "It's a better print than the harbor office's. You can see all of the faces.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.6,
+      "note": "cl_inquest"
+     }
+    ]
+   }
+  },
+  {
+   "m": "wreath",
+   "at": [
+    3.7,
+    1.4,
+    -0.6
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    3.0,
+    0.0,
+    0.2
+   ],
+   "rot": -75.0,
+   "id": "spare",
+   "x": {
+    "name": "A chair at the end of the pew",
+    "fixed": true,
+    "look": "It's for whoever's late."
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "ada",
+   "pose": "clasp",
+   "at": [
+    -2.6,
+    0,
+    -0.8
+   ],
+   "look_at_player": true,
+   "yaw": 50.0,
+   "details": {
+    "hand_r": {
+     "say": "It's a gravedigger's hand. It's very gentle with the candles."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.6,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": 40.0,
+   "details": {}
+  }
+ ],
+ "on_enter": [
+  "silas: There's a model of a boat hanging from the roof, for luck. It isn't the Harrow Ferry. Somebody's asked for that one to be taken down."
+ ],
+ "name": "St Brannock's, by the harbor",
+ "ambience": [
+  "rain_window",
+  "sea"
+ ],
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   2.9,
+   0,
+   2.4
+  ],
+  "yaw": 45.0
+ }
+}

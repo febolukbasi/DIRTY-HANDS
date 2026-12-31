@@ -1,0 +1,36 @@
+{
+ "name": "Biddy Crewe",
+ "voice": "alto_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.62,
+  "skin": "#cf9c82",
+  "age": 0.7,
+  "width": 1.02,
+  "cheek": 1.0,
+  "nose": 1.15,
+  "lips": 0.9,
+  "hair": "short",
+  "hair_c": "#a8a49a",
+  "brow_thick": 0.5,
+  "iris": "#5e6e7a",
+  "curl": 0.6,
+  "knuckle": 0.6,
+  "build": 1.05,
+  "outfit": {
+   "kind": "coat",
+   "color": "#3a4438",
+   "length": 0.34,
+   "legs": "#2a2a26",
+   "shirt": "#b4ac98"
+  }
+ },
+ "noticed": [
+  "It's soil. It's always soil.",
+  "I'm measuring you. Sorry. It's a habit.",
+  "Mm?"
+ ]
+}

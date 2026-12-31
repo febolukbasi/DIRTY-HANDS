@@ -1,0 +1,35 @@
+{
+ "name": "Tam Fisk",
+ "voice": "tenor_smooth",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#e0b8a0",
+  "age": 0.12,
+  "width": 0.9,
+  "jaw": 0.92,
+  "nose": 1.06,
+  "lips": 1.05,
+  "ears": 1.2,
+  "hair": "short",
+  "hair_c": "#8a5a34",
+  "brow_thick": 0.5,
+  "iris": "#6a7c5a",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "shirt",
+   "color": "#d0ccc0",
+   "legs": "#3a3a40",
+   "waistcoat": "#4a4a44",
+   "tie": "#7a3a34"
+  }
+ },
+ "noticed": [
+  "Is it on my face?",
+  "Mum says that I've got a guilty face. I was born with it.",
+  "Sir?"
+ ]
+}

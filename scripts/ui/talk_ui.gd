@@ -139,6 +139,8 @@ func _menu() -> void:
 		for tp: Dictionary in talk.topics():
 			if tp.has("choices"):
 				for i: int in (tp["choices"] as Array).size():
+					if not State.check(tp["choices"][i].get("when")):
+						continue
 					list.add_child(Look.choice(tp["choices"][i]["label"], 29, func() -> void: _play(talk.ask(tp["id"], i)), "hand", Look.INK, w))
 				list.add_child(_rule())
 				continue

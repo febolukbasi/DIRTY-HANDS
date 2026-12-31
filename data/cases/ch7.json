@@ -1,0 +1,274 @@
+{
+ "notes": {
+  "cl_rota": "The agency's rota. Four stenographers. On every night that there's been a chair, three of them were working. It was the same one who wasn't.",
+  "cl_four": "Transcripts are typed in fours. For my hearings, somebody's been signing for the fourth copy. It's never been sold.",
+  "cl_donot": "The rule sheet, over the kettle. \"Reporters do not contract. Reporters do not interpret. Reporters are not present.\"",
+  "cl_ear": "There's a card on the agency's wall. \"MR POOLE sits to the witness's LEFT. Do not move his chair.\"",
+  "cl_cushion": "His case, in the cupboard. There's a tripod in it, with three little feet, and there's garden soil on one of them. The cushion's got yellow pollen on it.",
+  "cl_marriage": "The parish register. Tobias Wren, deckhand, to Ada Poole, spinster. One son. Ansel.",
+  "cl_inquest": "The inquest photograph, a bigger print. The man at the machine's looking at one of the witnesses. It's Tobias Wren. He's got the same chin.",
+  "cl_paper": "Nine years of a stenographer's rolls, tied up and labelled. They're not hearings. \"PASK, H. STRAKE, A.\" They go back to seventeen years ago. He'd never destroy a record.",
+  "cl_212": "Page 212, the original. He's had it framed. It's on the wall on the right-hand side of the bed, where he'd see it.",
+  "cl_mine": "My obituary of Tobias Wren, cut out of the *Courier*. It's been folded and unfolded so often that it's come apart along the lines, and it's been mended with stamp paper.",
+  "cl_tremor": "His letters, over ten years. The signature gets smaller every year, and this spring it's begun to shake.",
+  "cl_blank": "There's one roll with no writing on it. The label says \"POOLE, A.\"",
+  "cl_pell_alibi": "Lucian Pell was on the wireless, the night that Mrs Pask died. He was wrong about something, live, for forty minutes.",
+  "cl_holl_alibi": "Captain Holloway goes to the ferry memorial, every year, on the night. The sexton's seen him do it. He was there when Strake died."
+ },
+ "conclusions": [
+  {
+   "id": "poole",
+   "question": "name",
+   "statement": "It's Ansel Poole. He was in the room. He was in *all* of the rooms.",
+   "from": [
+    "cl_rota",
+    "cl_ear",
+    "cl_cushion",
+    "cl_paper",
+    "cl_four"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "pell7",
+   "question": "name",
+   "statement": "It's Lucian Pell. He's got every word I've ever said.",
+   "from": [
+    "cl_four",
+    "cl_donot"
+   ]
+  },
+  {
+   "id": "holl7",
+   "question": "name",
+   "statement": "It's Holloway. He held the door for it.",
+   "from": [
+    "cl_inquest",
+    "cl_212"
+   ]
+  },
+  {
+   "id": "son",
+   "question": "why7",
+   "statement": "Tobias Wren was his father. He'd typed it. He sat there, and he typed the sentence that hanged him, and he didn't make a single mistake.",
+   "from": [
+    "cl_marriage",
+    "cl_inquest",
+    "cl_mine",
+    "cl_212"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "mad",
+   "question": "why7",
+   "statement": "There's no reason. He just likes it.",
+   "from": [
+    "cl_paper",
+    "cl_donot"
+   ]
+  },
+  {
+   "id": "wants7",
+   "question": "need",
+   "statement": "His hand's going, and there's a blank roll with his name on it. He wants somebody to take *his*.",
+   "from": [
+    "cl_blank",
+    "cl_tremor",
+    "cl_mine",
+    "cl_paper"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "stop7",
+   "question": "need",
+   "statement": "He's getting old. He'll stop by himself.",
+   "from": [
+    "cl_tremor",
+    "cl_rota"
+   ]
+  }
+ ],
+ "hints": {
+  "name": [
+   "inez: Don't look for who's strange. Look for who's *there*.",
+   "inez: Who's got a chair with a name on it?"
+  ],
+  "why7": [
+   "inez: Read me the marriage lines again.",
+   "inez: How old would the son have been?"
+  ],
+  "need": [
+   "inez: Why would a man keep a blank one?"
+  ],
+  "none": [
+   "inez: I'm not going to say anything. I'm going to stand here, and not say it."
+  ]
+ },
+ "report": {
+  "poole": "inez: ... He gets me a chair. Every time. I've been in that courtroom for eleven years, and he always gets me a *chair*.",
+  "pell7": "inez: I'd need a bigger cell.",
+  "holl7": "inez: He's weak. He isn't patient.",
+  "son": "inez: Oh, God. He typed it. He'd have been *in the room*.",
+  "mad": "inez: No. There's always something. You taught me that. You were insufferable about it.",
+  "wants7": "inez: He picked you before he picked any of the others, didn't he? He picked you when you were twenty-three.",
+  "stop7": "inez: They don't."
+ },
+ "outcomes": {
+  "told": {
+   "title": "NOTHING TO REPORT",
+   "press": "A spokesman for the police said that there was nothing to report. He was asked twice.",
+   "line": "He knew a name, and he told one person, and she didn't write it down.",
+   "after": [
+    "set k_ch7",
+    "set k_knows"
+   ]
+  },
+  "alone": {
+   "title": "NOTHING TO REPORT",
+   "press": "A spokesman for the police said that there was nothing to report.",
+   "line": "He knew a name, and he kept it. He was getting good at that.",
+   "after": [
+    "set k_ch7",
+    "set k_knows",
+    "set k_alone"
+   ]
+  },
+  "printed": {
+   "title": "WE NAME THE GUEST",
+   "press": "The *Courier* can reveal the name of the man who's sat with fourteen people. Most of our readers have met him. None of them will remember.",
+   "line": "He gave it to the newspaper. It's what he'd have done when he was twenty-three.",
+   "after": [
+    "set k_ch7",
+    "set k_knows",
+    "set k_printed_name"
+   ]
+  },
+  "wrong": {
+   "title": "\"THE GUEST\" ARRESTED",
+   "press": "A well-known figure was arrested last night in connection with fourteen murders. A stenographer took down the charge.",
+   "line": "He named a man. It was taken down exactly as he said it.",
+   "after": [
+    "set k_ch7",
+    "set k_wrong_guest",
+    "set k_wrong_jailed"
+   ]
+  },
+  "open": {
+   "title": "FOURTEEN CHAIRS, NO NAME",
+   "press": "The police say that they have no name. They've been saying it for two years.",
+   "line": "He'd had it in his hand all day. He'd thought that it was a page with nothing on it.",
+   "after": [
+    "set k_ch7"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "agency",
+   "label": "The Vesper Shorthand Agency",
+   "when": "!at_agency",
+   "do": [
+    "time 10",
+    "set at_agency",
+    "clear at_hotel7",
+    "clear at_church",
+    "goto agency"
+   ],
+   "say": "It's four flights up, over a wig shop. There's a sound like rain on a tin roof. It's typing."
+  },
+  {
+   "id": "hotel7",
+   "label": "The Hotel Grand, room six",
+   "when": [
+    "!at_hotel7",
+    {
+     "any": [
+      "note:cl_rota",
+      "note:cl_ear"
+     ]
+    }
+   ],
+   "do": [
+    "time 10",
+    "set at_hotel7",
+    "clear at_agency",
+    "clear at_church",
+    "goto room_six"
+   ],
+   "say": "The clock outside room six still says twelve minutes past two. I look at my watch, and I look at the door. He's in court till five."
+  },
+  {
+   "id": "church",
+   "label": "St Brannock's, for the register",
+   "when": "!at_church",
+   "do": [
+    "time 10",
+    "set at_church",
+    "clear at_agency",
+    "clear at_hotel7",
+    "goto parish_room"
+   ],
+   "say": "It's the fishermen's church. They've got a list by the door, and it's mostly full."
+  }
+ ],
+ "events": [
+  {
+   "at": "17:00",
+   "when": {
+    "any": [
+     "named_pell",
+     "named_holl"
+    ]
+   },
+   "do": [
+    "outcome wrong"
+   ]
+  },
+  {
+   "at": "17:00",
+   "when": "k_told_inez_name",
+   "do": [
+    "outcome told"
+   ]
+  },
+  {
+   "at": "17:00",
+   "when": "k_told_mara",
+   "do": [
+    "outcome printed"
+   ]
+  },
+  {
+   "at": "17:00",
+   "when": "believe:poole",
+   "do": [
+    "outcome alone"
+   ]
+  }
+ ],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Off the Record",
+ "subtitle": "Chapter seven. Four people in a city",
+ "clock": "09:30",
+ "begin": [
+  "set at_agency"
+ ],
+ "card": "There was somebody who'd been in every room. He'd been there before I came in, and he'd been there when I left. I'd told him how to spell my name.",
+ "start_scene": "agency",
+ "deadline": {
+  "time": "17:01",
+  "do": [
+   "outcome open"
+  ]
+ }
+}

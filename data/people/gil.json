@@ -1,0 +1,35 @@
+{
+ "name": "Gil Sallow",
+ "voice": "tenor_smooth",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.7,
+  "skin": "#d8a88e",
+  "age": 0.42,
+  "width": 0.92,
+  "jaw": 0.94,
+  "nose": 1.2,
+  "ears": 1.25,
+  "hair": "slick",
+  "hair_c": "#3a3028",
+  "brow_thick": 0.6,
+  "iris": "#5a6a4a",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "suit",
+   "color": "#5a5a3a",
+   "legs": "#4a4634",
+   "shirt": "#d8c8a0",
+   "tie": "#7a2f2a",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "I've got an honest face. It's just the rest of me.",
+  "Do I owe you?",
+  "Don't look at me, look at the *pennies*."
+ ]
+}

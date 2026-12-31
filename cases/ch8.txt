@@ -1,0 +1,297 @@
+# SPOILERS. MAIN CHAPTER 8: THE ACCURATE OBITUARY. The disused ferry hall, on Harrow pier. All the endings.
+# certified (four clean proofs, and Rook told), insufficient (arrest with less), killed, framed, joined, hostile (fooled him: under 2 slips), readback (he knew: 2+ slips), wrong_party, people (Rook's file has 5 provable things), correction (hidden: the envelope found, never lied about Della, truthful to Vera in the opening, Moll not killed), no_further.
+# Nothing in the game says which is which, or that there's a hidden one.
+@case
+title: The Accurate Obituary
+subtitle: Chapter eight. The ferry hall
+clock: 21:00
+begin: set at_porch
+start: hall_porch
+card: The Harrow Ferry hasn't run for nineteen years. The hall's still there. It's got benches in it for two hundred, and a clock, and a sign that says PLEASE HAVE THE CORRECT STATEMENT READY. No. Fare. It says *fare*.
+@notes
+hl_two: There are two chairs. One's been turned, about fifteen degrees. The other's been left for me, and it's square.
+hl_rolls: All the rolls are here, on the ticket counter. They're in order. He's brought the whole archive to meet me.
+hl_blank: The blank roll's on the machine. POOLE, A. It's threaded, and ready.
+hl_gates: The gates are still on the wall, where the inquest hung them up as an exhibit. Nobody ever came for them. The lock's about as big as a matchbox.
+hl_hand: He's holding his right wrist with his left hand. He isn't hiding it any more.
+hl_page: My page is on the counter. It's got everything in it. It stops at the word "and".
+hl_home: My chair's been moved. It's about fifteen degrees. They've locked up the wrong man, and I'm the only one who's been told.
+hl_paper: Nineteen years of the *Courier* under the sink. A line in the small notices. POOLE, Ansel, court reporter. After a short illness. No flowers.
+@travel
+porch | The porch | when: at_hall | do: set at_porch; clear at_hall; goto hall_porch | say: Outside, it's only raining.
+home8 | Home | when: at_porch; k_wrong_guest / !k_knows | do: clear at_porch; set at_home8; time 24; goto last_flat | say: I walk. It takes an hour. Nobody asks me anything.
+@talk inez nolawyer
+> open
+inez: Well. Here we are. {tell breath_hold} I've been coming to this pier for two years, and I never once looked in the window.
+> again
+inez: It's still raining. You're still here.
+> ask file8 | You've got a folder with you. | when: proven>=5
+inez: It's yours. {tell swallow} There's a safe in it, and a locked door, and some things that you swore to. I didn't go looking. People kept *telling* me.
+inez: I've been carrying it since the spring. I thought that I might drop it in the harbor. {tell eyes_away} Look, there's the harbor.
+> choice Hold out my hands.
+inez: ... Oh, you *sod*. {tell breath_hold} You might have run. I'd have let you get as far as the tram.
+silas: She didn't use the handcuffs. She held on to my sleeve, like you would with a child on a quay. {narr} {do outcome people}
+> choice Ten minutes. Then I'm yours. | when: k_told_envelope / k_told_inez
+inez: You told me the truth, once, when it cost you. {tell swallow} So. Ten minutes. I'll count them. {do set rook_waits}
+> ask in8 | I'm going in by myself. | when: k_knows
+inez: I know. I'm going to stand here. {tell eyes_away} If you want me, make a joke. A bad one. I'll hear it.
+> ask who8 | It's over. They've got him. | when: k_wrong_guest
+inez: That's what it says. {tell worry} So why've you brought me out here?
+silas: I'd wanted to see the hall with nothing in it. There were two chairs in it. I didn't tell her. {narr} {do add k_lies_to_inez 1}
+> ask none8 | I haven't got a name, Inez. | when: !k_knows; !k_wrong_guest
+inez: No. {tell swallow} Nor have I. Go home, Silas. We'll do it tomorrow.
+silas: We both knew what tomorrow was. {narr}
+> ask thanks | Thank you.
+inez: What for?
+silas: I couldn't think how to put it. I've done four thousand obituaries. {narr}
+inez: Yes. All right. {tell smile_late} You too.
+> fallback charm
+inez: Later.
+> fallback provoke
+inez: Save it for him.
+> fallback flatter
+inez: It's a *sou'wester*.
+> fallback silence
+inez: Mm.
+> fallback lie
+inez: You needn't do that any more.
+> show *
+inez: I believe you.
+@talk poole nolawyer
+> open
+poole: Mr Crane. Thank you for being punctual. Would you come round to this side? ... No. I suppose that you know about that.
+> again
+poole: There is no hurry. It is the last boat.
+> ask why8 | You typed it. "It was Wren who tied the gates."
+poole: A hundred and eighty words a minute. {tell breath_hold} I was forty-two, and he was my father. He looked at me while they said it. He thought that I might stop.
+poole: I did not stop. I have the roll. There is not one error in it. {tell swallow}
+> ask della8 | Tell me about Della.
+poole: She came up the stairs with her carbon, and she was so pleased. {tell eyes_away} She asked me what had really been said. Nobody had ever asked me that. I told her. And then she said, "We must put it *right*."
+poole: She meant to call the eleven. In a court. They would only have sworn to it again. {tell breath_hold} There were four of them left whom I had not yet heard.
+silas: So it was the *order* she'd have spoiled. {narr}
+poole: She was the only one who was innocent. I put that down. It is in the record. {do set heard_della}
+> ask sent | You sent me the envelope. | when: heard_della
+poole: I sent it on the thirteenth. It gave you a day. {tell hand_still} I believed that you were the only man in the city who read things. {do set heard_sent}
+> ask certify | It's finished, Mr Poole. I've got the rota, and the soil, and your own rolls.
+> choice Read him the proofs, in order, and open the door.
+silas: I read them out. He corrected a date. {narr}
+poole: That is accurate. {tell breath_hold} And were they properly obtained? I ask because I shall be asked.
+silas: I thought about that. I thought about each of them. {narr}
+poole: Then you had better call the sergeant. I shall want my hat. {do set arrest_him}
+> choice Give him the page, and wait.
+poole: You have a very good silence. {tell smile_late} I have always said so.
+> ask take_him | (Make a bad joke, loudly.) | when: arrest_him; clean_file
+silas: Why did the stenographer cross the road? {narr}
+inez: (From the porch.) Oh, for God's *sake*.
+poole: To hear the other side. {tell smile_late} That is not in any of the transcripts. {do outcome certified}
+> ask take_weak | (Call Rook in.) | when: arrest_him; !clean_file
+poole: You will find that some of it was not properly come by, Mr Crane. {tell eyes_away} I am sorry. I shall be asked, and I shall have to say. {do outcome insufficient}
+> ask trap | I've brought you my dictation. | when: k_joined; k_told_inez
+> choice Let him take it down. Rook's behind the door.
+silas: I talked. He typed. Every time that he stopped I said a thing that wasn't true, and I watched his face. {narr} {do set trap_sprung}
+> ask trap_good | (He's stopped typing.) | when: trap_sprung; k_slips<2
+poole: You told *her*. {tell breath_hold} When?
+silas: Before I came to the pier. I asked her about her mangle. {narr}
+poole: I had it down as small talk. {tell swallow} I had it down as *small talk*. {do outcome hostile}
+> ask trap_bad | (He hasn't stopped typing.) | when: trap_sprung; k_slips>=2
+poole: "I'm sorry for your loss, Mrs Lisle. When did he pass?" {tell smile_late} That is what you said on the first day. Shall I go on? I have it all. You put the chair back, Mr Crane. You always put the chair back.
+poole: I knew on the pier. I had hoped to be mistaken. I so seldom am. {do outcome readback}
+> ask correct | I'd like to correct a statement. Mine. | when: 2 of arch:z_ring,arch:z_date,arch:z_facts; heard_sent; !k_lied_della; k_told_vera_truth; !k_killed_moll
+silas: It came on the thirteenth. It was addressed to me, and I knew that it was facts for a notice, because you get to know the weight. I was tired. I put my cup on it. I thought, "Whoever it is, they'll still be dead in the morning." {narr}
+silas: I've told it as the fourteenth, ever since. To everybody. I even told it to *you*. {narr}
+poole: (He's typing. He's stopped. He's looking at the paper as if it was written in another language.) {narr}
+poole: That is... {tell breath_hold} Nobody was making you say that.
+silas: No.
+poole: Nobody has ever... {tell swallow} Would you... I wonder if you would take mine. I have it threaded. I do not think that I can do it with this hand. {do outcome correction}
+> ask leave8 | I've got nothing to ask you.
+poole: No further questions. {tell eyes_away} Then I shall tidy up. Good night, Mr Crane. Mind the step. {do outcome no_further}
+> fallback charm
+poole: That will read very well.
+> fallback provoke
+poole: I beg your pardon? ... No. I heard you. I only wished to hear it again.
+> fallback flatter
+poole: One does one's best.
+> fallback silence
+poole: (No audible response.)
+> fallback lie
+poole: I shall put it down. I always have.
+> show hl_page
+poole: I could not think of the last line. {tell breath_hold} I have done fourteen of them, and I have never been able to think of the last line. It is your trade. It is not mine.
+> show hl_gates
+poole: It is a very small lock. {tell swallow} I ask people to look at it, sometimes. They say, "Is that all?"
+> show *
+poole: Yes. That is correct.
+@scene hall_porch
+name The Harrow pier, landward end
+ambience rain_street sea
+floor_sound wood
+spawn 2.4,2.6,40
+enter silas: There's a light on in the ferry hall. There's been no electricity in it since I was twenty-three.
+env sky=#1a2630 ambient=#6a8096 ambient_energy=0.85 fog=0.022 fog_color=#70828e exposure=1.05
+rain 0,7,0,14,12
+room 0,0 9x8 h=3.4 wall=wood_wall floor=wood_mid wet_floor=true trim=false skip=s,e,w
+open n 0.0 fill=door id=hall_door
+ name The ferry hall
+ use Go in | when: k_knows; proven<5 / rook_waits | do: set at_hall; clear at_porch; goto ferry_hall; time 2 | sound: open
+water at=0,-1.6,0 size=80,80 from=0
+block wood_dark -4.4,0.45,0 0.08,0.08,8
+block wood_dark 4.4,0.45,0 0.08,0.08,8
+block wood_dark 0,0.5,4 9,1.0,0.1
+street_lamp -3.4,0,1.6
+spot -3.1,3.6,1.6 -0.6,0,-0.6 e=10 r=9 angle=46 c=#ffc98a
+lamp 0.0,2.9,-3.4 e=2.6 r=5
+spot 7,9,9 0,1,-3 e=9 r=24 angle=40 c=#9fc0d6
+lantern 3.8,0,3.0 id=porch_out
+ name The way back
+ fixed
+ look It's for people coming home.
+ travel Walk back
+frame_big 2.4,1.8,-3.92 s=0.5 id=sign
+ name A notice
+ fixed
+ look HARROW FERRY. ADULTS 4D. It's got fourteen little crosses on it, in pencil.
+bentwood_chair -2.6,0,-2.9 rot=30 id=outchair
+ when k_wrong_guest
+ name A chair, by the door
+ look It's dry. It's been out here for less than five minutes.
+person inez pockets 1.0,-1.6 yaw=20
+ hand_r She's got a whistle in it. I didn't know that she still carried one.
+@scene ferry_hall
+name The ferry hall
+ambience rain_roof sea
+floor_sound wood
+spawn 0.0,4.6,0
+enter silas: He's got his back to me. He's straightening a pencil. "Mr Crane," he says, before I've shut the door. It's my step. He's typed it often enough.
+env sky=#141c22 ambient=#56606a ambient_energy=0.5 fog=0.026 fog_color=#a89878 exposure=1.05
+room 0,0 10x10 h=5.0 wall=wood_wall floor=floor_wood ceil=soot dado=wood_dark
+open s 0.0 fill=door id=hall_out
+ name The porch
+ travel Go out
+open n -2.8 fill=window_factory light=5
+open n 2.8 fill=window_factory light=5
+open w -1.0 fill=window_factory light=4
+lamp 0.0,2.7,-1.0 e=4.2 r=7
+lamp_ceiling 0.0,3.4,-1.0
+lamp -3.6,1.6,-3.2 e=1.8 r=4
+lamp 3.4,1.6,1.8 e=1.4 r=4
+pew -3.4,0,1.4
+pew -3.4,0,2.8
+pew 3.4,0,1.4
+pew 3.4,0,2.8
+counter 3.0,0,-3.6
+shelf_parcels -3.0,0,-4.6 id=rolls
+ name The rolls
+ fixed
+ look There's seventeen years of them. Each has got a label, and a black ribbon. He's a much better archivist than the city is.
+ d 0,1.0,0.2,0.8 note hl_rolls
+clip_paper 2.6,1.0,-3.4 rot=8 id=mypage
+ name My obituary
+ look It's three pages long. I'd have cut it.
+ d 0,0,0,0.3 note hl_page
+railing 0.0,1.2,-4.85 s=0.8 id=gates
+ name The gates
+ fixed
+ look EXHIBIT 9. They come up to about my chest.
+ d 0,0.5,0,1.0 note hl_gates
+long_clock 4.6,0,-1.6 rot=-90 id=hallclock
+ name The hall clock
+ fixed
+ look It says twelve minutes past two. So does the one outside his room. It's when the bell went.
+bentwood_chair -0.75,0,-1.35 rot=15 id=his
+ name His chair
+ fixed
+ look It's fifteen degrees out. It always was. It's so that he could *hear*.
+ d 0,0.5,0,0.4 note hl_two
+bentwood_chair 0.75,0,-0.6 rot=195 id=mine
+ name The other chair
+ look It's square to nothing in particular. It's been dusted.
+ use Turn it fifteen degrees, and sit down beside him | when: k_joined; k_killed_moll | do: act sat_beside; outcome joined | say: I turn it, so that my good side's towards the door. He's got two pencils. He gives me the sharper one. Downstairs, somebody's ringing the bell. "That will be the four o'clock," says Mr Poole.
+stenotype -0.2,0,-1.75 id=steno
+ name His machine
+ fixed
+ look It's oiled. It's got a hundred and forty thousand hours in it.
+ d 0,0.9,0,0.3 note hl_blank
+satchel 1.9,1.0,-3.5 rot=20 id=hiscase
+ name His case
+ look It's open. He's never had anything to hide. Nobody ever asked.
+ use Slip Harbin Sloane's cigarette case in, under the cushion | when: k_sloane | do: act planted_sloane; method plant 3; outcome framed | say: I'd had it in my pocket since the Sloane house. I hadn't asked myself why. It goes in without a sound. "That is not mine," says Mr Poole. And then he sees it, and he looks at me as if I'd misspelled my own name.
+oar 4.7,0,-3.2 rx=-8 rot=-80 id=boathook
+ name An oar
+ look It's off the *Harrow*. It's heavier than you'd think. They'd have needed two men for it.
+ use Pick it up, and use it | do: act killed_guest; method cruelty 9; outcome killed | say: He hears me. He's got one good ear, and it's this one. He doesn't get up. He turns his head, so as to catch it. He says, "Mr Crane, would you kindly say what you are d
+person poole stand -0.35,-2.35 yaw=12 still=true
+ hand_r note hl_hand
+ chest His tie's straight. I can think of a great deal to say about him now, and it doesn't help.
+@scene last_flat
+name Home
+ambience rain_window
+floor_sound wood
+spawn 1.6,2.0,28
+enter silas: The bulb on the third floor's gone again. I'm glad. I come up the last flight by feel.
+env sky=#10161c ambient=#4a4a50 ambient_energy=0.48 fog=0.016 fog_color=#8c98a0 exposure=1.04 moon=#7f9ab0
+room 0,0 7.0x5.6 h=2.9 wall=plaster_blue floor=floor_wood ceil=plaster_cream dado=wood_dark
+open s 1.9 fill=door id=last_out
+ name The door
+ fixed
+ look I've only just come in.
+open n 0.9 fill=window_tall
+open n 2.5 fill=window_tall
+lamp -2.9,1.35,1.2 e=2.4
+lamp 2.9,1.5,-1.9 e=1.8
+neon 1.7,2.4,-3.6 e=2.4 r=5 shadow=false
+rug_big 0.4,0,0.4
+corkboard -1.55,1.0,-2.77 id=board
+ name The wall
+ fixed
+ look There's string on it, going everywhere. It all goes somewhere. I only had to follow it with my finger.
+tea_table 0.55,0,0.35
+bentwood_chair -0.35,0,0.35 rot=105 id=chair
+ when k_wrong_guest
+ name My chair
+ look I left it square to the table.
+ d 0,0.5,0,0.45 note hl_home
+ use Sit down in it, and wait | when: note:hl_home | do: outcome wrong_party | say: I sit. It's still warm. On the table there's a sheet of paper, and it's got one line on it, and it's about somebody I'd sent to prison. There's a step on the stairs. It's very even. It's never once missed the one that creaks.
+bentwood_chair -0.35,0,0.35 rot=90 id=chair9
+ when !k_wrong_guest
+ name My chair
+ look It's square to the table. It's been square to the table for years.
+paper_sheet 0.5,0.501,0.3 rot=-85 id=smalls
+ when !k_wrong_guest
+ name Tomorrow's notices
+ look The *Courier* took me back, in the end. I do four a day. I never fill the chair.
+ d 0,0,0,0.25 note hl_paper
+ use Write it up | when: note:hl_paper | do: set k_years; outcome no_further | say: "Ansel Poole, court reporter. He was in every room." I look at that. I'd only meant to be kind. I look at it, and I put down the pen, and I count the rooms.
+bookshelf -3.2,0,-1.9 rot=90
+bed_iron -2.3,0,2.0 rot=90
+lamp_floor -2.9,0,1.2
+workbench 2.75,0,-0.4 rot=-90 s=0.9
+kettle 2.7,0.86,0.1
+@events
+21:00 | when: 4 of arch:cl_rota,arch:cl_cushion,arch:cl_paper,arch:cl_marriage,arch:cl_212; !act:forced_agency; !act:forced_room_six; k_told_inez_name | do: set clean_file
+@deadline
+23:59 | outcome no_further
+@seeds
+set k_knows
+set k_joined
+set k_told_inez
+set k_killed_moll
+set k_wrong_guest
+set k_told_vera_truth; set k_told_envelope; note z_ring; note z_date
+set k_sloane
+set k_told_inez_name
+add k_lied_on_record 5
+add k_slips 2
+note cl_rota; note cl_marriage; note cl_212
+note cl_cushion; note cl_paper
+@outcomes
+certified | THE STENOGRAPHER | Ansel Poole, 61, a court reporter, was convicted yesterday of fourteen murders. The evidence took nine days to read. The defence did not dispute a word of it. Asked if he had anything to say, he told the judge that it was already down. | He proved it, line by line, and he got nothing in it by a side door. It is the only thing of his that's ever been certified. | after: set k_ending | epitaph: He is survived by a policewoman, by the truth, and by a pencil with teeth marks in it.
+insufficient | POOLE TRIAL COLLAPSES | A court reporter has been released, after a judge ruled that much of the evidence against him couldn't be heard. He thanked the court. He's understood to have gone back to work. | He had the right man, and he couldn't show how he'd come by him. | after: set k_ending | epitaph: He is survived by the man he caught, who took down the verdict.
+killed | MAN FOUND IN FERRY HALL | The body of a man of about sixty was found yesterday in the old ferry hall. A sergeant at the scene said that nobody seemed to know much about him. | He finished it himself. The last sentence was | after: set k_ending | epitaph: There is no more. He was the only one left who could have typed it.
+framed | COURT REPORTER HANGS FOR SLOANE | Ansel Poole was sentenced yesterday for the murder of Harbin Sloane, a critic. He told the court that he'd never have used an adverb. | He put a true man away with a false thing. The man was flattered, for about a minute. | after: set k_ending | epitaph: Fourteen families have asked who did it. He tells them that he doesn't know. It has been taken down.
+joined | A QUIET WINTER | Nothing was reported from the harbor. A Mrs Rook, of Cooper Street, is asking for news of a friend. Two chairs were found. | He sat down. He is a very good listener. Everybody says so, at first. | after: set k_ending | epitaph: He is not survived by anybody. There were two chairs, and they were both empty, and they were both facing you.
+hostile | "I HAD IT DOWN AS SMALL TALK" | A court reporter was arrested last night in the old ferry hall, in the middle of a sentence. The police had been behind the door for forty minutes. The sergeant has asked for a new mangle. | He lied to one man for a month, and he told one woman the truth, and he never once mixed them up. | after: set k_ending | epitaph: He is survived by Sergeant Inez Rook, who'd have known.
+readback | CONSULTANT MISSING | Mr Silas Crane hasn't been seen since Thursday. A transcript was handed in at the front desk. It runs to four hundred pages, and it's thought to be complete. | He was read back to himself, from the first day, without one mistake. He'd been much funnier than he'd thought. | after: set k_ending | epitaph: He put the chair back. He always put the chair back.
+wrong_party | FOURTEEN, AND ONE | A chair has been found in a flat on the fourth floor. The man in prison was asked about it. He said that he'd *told* them. | He accused a man, and he went home, and somebody had been in to correct him. | after: set k_ending | epitaph: He is survived by an innocent man, who'll be let out on Monday.
+people | THE PEOPLE v. CRANE | Silas Crane, formerly of this newspaper, was charged yesterday on eleven counts. Sergeant I. Rook gave evidence for two hours. She was asked if she'd like a chair, and she said that she'd stand. | He was caught by the only person who'd ever really looked at him. She did it by the book. He'd taught her the other way, and she hadn't used it. | after: set k_ending | epitaph: He is survived by Sergeant Rook, who visits. Somewhere behind her in the courtroom, a small machine was taking it all down.
+correction | CORRECTION | On 14 October two years ago, this newspaper said that Mr S. Crane had received certain facts that morning. He'd received them the day before. We're asked to say that he's sorry. In other news, a court reporter gave himself up at Constitution Street, and asked if somebody would take down his statement. | He said one true thing that nobody was making him say, and it was enough. | after: set k_ending | epitaph: He is survived by his sister, Della Crane, who found the page. The above is accurate. S.C.
+no_further | THE CHAIRS STOP | It's now a year since the last chair. The police say that the file's still open. A sergeant looks at it on Thursdays. | He had no further questions. | after: set k_ending | epitaph: He is survived by one question, and he thought of it on the stairs.

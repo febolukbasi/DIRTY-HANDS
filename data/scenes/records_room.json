@@ -427,7 +427,7 @@
  ],
  "name": "Records, lower ground floor",
  "ambience": [
-  "room_tone"
+  "cold_hum"
  ],
  "floor_sound": "stone",
  "spawn": {

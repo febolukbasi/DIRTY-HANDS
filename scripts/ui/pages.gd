@@ -234,7 +234,38 @@ func after_page() -> void:
 	for c: Dictionary in game.case().get("conclusions", []):
 		if st.believes(c["id"]):
 			v.add_child(Look.label(("I thought: " if c.get("true", false) else "I thought, and I was wrong: ") + c["statement"], 29, "hand", Color("#27384a") if c.get("true", false) else Look.RED, 880))
-	v.add_child(Look.choice("Go on", 36, game.next_case, "type"))
+	var over: bool = game.case()["outcomes"][st.outcome].has("epitaph")
+	v.add_child(Look.choice("Go on", 36, last_obituary if over else game.next_case, "type"))
+	Look.grab_first.call_deferred(v)
+
+
+## The end: the whole notice, and every line of it is something the player did.
+func last_obituary() -> void:
+	_page(1.0)
+	var st: StateData = State.data
+	var o: Dictionary = game.case()["outcomes"][st.outcome]
+	State.apply(["set k_the_end"])
+	Sound.music("obituary")
+	var ls: Array[String] = life_so_far(st)
+	ls.erase(str(o["line"]))
+	ls.append(str(o["line"]))
+	_obituary_page(ls, 0, o)
+
+
+func _obituary_page(ls: Array[String], from: int, o: Dictionary) -> void:
+	_page(1.0)
+	var v: VBoxContainer = _column(Vector2.ZERO, 900, true)
+	if from == 0:
+		v.add_child(Look.label("CRANE, Silas.", 38, "type"))
+		v.add_child(Look.label("Formerly of the Vesper Courier, who was able to describe anybody.", 25, "type", Look.INK, 880))
+	var to: int = mini(ls.size(), from + 9)
+	for i: int in range(from, to):
+		v.add_child(Look.label(ls[i], 25, "type", Look.INK, 880))
+	if to < ls.size():
+		v.add_child(Look.choice("Turn over", 34, _obituary_page.bind(ls, to, o), "hand", Look.RED))
+	else:
+		v.add_child(Look.label(str(o["epitaph"]) + "\n", 27, "type", Look.INK, 880))
+		v.add_child(Look.choice("Full stop", 34, credits, "hand", Look.RED))
 	Look.grab_first.call_deferred(v)
 
 
@@ -243,8 +274,9 @@ func credits() -> void:
 	_page(1.0, true)
 	State.save_game("auto")
 	var v: VBoxContainer = _column(Vector2(150, 260), 1100)
-	v.add_child(Look.label("That's as far as the ink goes.", 58, "type", Look.PAPER))
-	v.add_child(Look.label("The rest of the story isn't built yet. What you did has been kept.\n", 32, "book", Color(Look.PAPER, 0.7), 1000))
+	var over: bool = State.data.flags.has("k_the_end")
+	v.add_child(Look.label("DIRTY HANDS" if over else "That's as far as the ink goes.", 58, "type", Look.PAPER))
+	v.add_child(Look.label(("It could have ended otherwise. Some of it was up to you.\n" if over else "What you did has been kept.\n"), 32, "book", Color(Look.PAPER, 0.7), 1000))
 	v.add_child(Look.choice("Back to the title", 40, title, "type", Look.PAPER))
 	Look.grab_first.call_deferred(v)
 

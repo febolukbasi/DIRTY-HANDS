@@ -243,7 +243,8 @@
  "begin": [
   "add nerve_pell 9",
   "add nerve_vale 9",
-  "set at_sloane"
+  "set at_sloane",
+  "set k_sloane"
  ],
  "card": "Harbin Sloane reviewed plays for the *Courier*. He was found at home, with an empty chair facing him, and half an obituary in the typewriter. Every paper in the city had the headline set before it was light.",
  "start_scene": "sloane_study",

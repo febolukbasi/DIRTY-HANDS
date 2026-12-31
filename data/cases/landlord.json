@@ -450,7 +450,7 @@
   },
   "sounds": {
    "stay": "put_down",
-   "rob": "paper",
+   "rob": "page",
    "ran": "open"
   },
   "beats": [

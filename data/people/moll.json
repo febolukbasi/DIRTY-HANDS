@@ -1,0 +1,37 @@
+{
+ "name": "Mrs Edda Moll",
+ "voice": "alto_soft",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.54,
+  "skin": "#e0bfae",
+  "age": 0.92,
+  "width": 0.94,
+  "cheek": 1.08,
+  "nose": 1.1,
+  "lips": 0.85,
+  "hair": "bun",
+  "hair_c": "#e6e2da",
+  "brow_thick": 0.25,
+  "iris": "#6a8494",
+  "curl": 0.55,
+  "knuckle": 0.7,
+  "hat": "hat_bird",
+  "outfit": {
+   "kind": "dress",
+   "color": "#4a4a62",
+   "length": 0.28,
+   "legs": "#2a2a34",
+   "shoes": "#1c1a20",
+   "collar_c": "#e4dccc"
+  }
+ },
+ "noticed": [
+  "Have I got it on straight?",
+  "It's a goldfinch, dear. It isn't real. We *think*.",
+  "You look as long as you like."
+ ]
+}

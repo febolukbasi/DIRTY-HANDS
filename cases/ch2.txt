@@ -303,7 +303,7 @@ person bunny clasp -2.4,-0.4 yaw=60
  hand_l She's folded up her sandwich paper, very small.
 @scene coroner_room
 name The coroner's room
-ambience room_tone
+ambience clock
 floor_sound wood
 spawn 3.2,2.3,50
 enter silas: Two rows of chairs, a jug, and a man at a little machine who stands up when I come in. Nobody else has.

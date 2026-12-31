@@ -1,0 +1,221 @@
+{
+ "notes": {
+  "di_list": "Eleven names, typed. Ten of them have been ruled through, with a ruler. MOLL, E., PURSER hasn't been.",
+  "di_ruled": "The dates beside the names. They go back seventeen years. Hearts, falls, a gas tap. Nobody ever counted the chairs.",
+  "di_twig": "An oleander twig, in a glassine envelope. It's labelled, and dated tomorrow. \"Exhibit 1.\"",
+  "di_gil": "Gil Sallow was playing the penny falls from six until nine. There's a photograph of him. The machine takes one if you win.",
+  "di_photo": "The strip from the winner's machine. It's Gil, very surprised, and the arcade clock behind him says 8.10.",
+  "di_why": "Gil's in for a safe that somebody else opened. If the strip's lost, he'll get four years.",
+  "di_moll_gates": "Mrs Moll: \"I turned the key. It was a little key. Mr Strake said that it was regulations, and that I'd want to keep my pension.\"",
+  "di_moll_wren": "Mrs Moll: \"Tobias asked me for the key back. He asked me three times. I said that he'd have to put it in writing.\"",
+  "di_moll_call": "The court rang her on Monday. It's a very nice man. She's got the good biscuits in.",
+  "di_moll_ready": "She's got her hat on. She's had it on since Monday. She says, \"I'd rather it was you, dear. You've got a kind back.\"",
+  "di_two_cups": "She's put out two glasses, and a jug. She's put a cushion on the chair for him, for his back.",
+  "di_steno_pad": "A pad, left on the chair for me. The first line's been filled in. \"Q. Would you begin by saying your name.\" He's given me the questions.",
+  "di_ear": "Mrs Moll says that the man at the inquest, with the machine, cried. \"Nobody else noticed. He never stopped typing.\""
+ },
+ "conclusions": [
+  {
+   "id": "list",
+   "question": "next",
+   "statement": "She's the last one. There were eleven, and she's the last, and it's tomorrow.",
+   "from": [
+    "di_list",
+    "di_ruled",
+    "di_twig",
+    "di_moll_call"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "gil",
+   "question": "next",
+   "statement": "It's Gil that he wants.",
+   "from": [
+    "di_gil",
+    "di_why"
+   ]
+  },
+  {
+   "id": "statement",
+   "question": "wants",
+   "statement": "He doesn't come for the killing. He comes for the statement. The rest's only a full stop.",
+   "from": [
+    "di_moll_gates",
+    "di_moll_ready",
+    "di_steno_pad",
+    "di_moll_wren"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "revenge",
+   "question": "wants",
+   "statement": "It's revenge, for Wren.",
+   "from": [
+    "di_list",
+    "di_moll_wren"
+   ]
+  },
+  {
+   "id": "typist",
+   "question": "sat",
+   "statement": "Somebody was in the room for the inquest, and nobody ever counted him. He was typing.",
+   "from": [
+    "di_ear",
+    "di_steno_pad",
+    "di_moll_call",
+    "di_twig"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "juror",
+   "question": "sat",
+   "statement": "It's one of the inquest jury.",
+   "from": [
+    "di_list",
+    "di_ear"
+   ]
+  }
+ ],
+ "hints": {
+  "next": [
+   "inez: Count them. There were eleven who swore.",
+   "inez: What does a careful man do about the one who's left?"
+  ],
+  "wants": [
+   "inez: If he only wanted her dead, he's had nineteen years.",
+   "inez: What did he leave you, a knife or a pencil?"
+  ],
+  "sat": [
+   "inez: Who else was in that room? Not the witnesses. Who was there *every day*?"
+  ],
+  "none": [
+   "inez: Go and see if she wants anything carried up."
+  ]
+ },
+ "report": {
+  "list": "inez: There's a sweet shop underneath. I'm going to buy something, and I'm going to stand there until it's dark.",
+  "gil": "inez: Gil? He once burgled his own flat.",
+  "statement": "inez: Then somebody could *give* him one. No. Forget that I said it. Silas. Forget it.",
+  "revenge": "inez: For a deckhand? After nineteen years?",
+  "typist": "inez: ... Say that again. *Slowly*. No. Don't tell me who. Not out here.",
+  "juror": "inez: Three of them are dead, and the rest are in Canada."
+ },
+ "outcomes": {
+  "obeyed": {
+   "title": "FORMER PURSER FOUND DEAD",
+   "press": "Mrs Edda Moll, 81, was found yesterday in her room above Pascoe's sweet shop. She was wearing her hat. There was a chair.",
+   "line": "He took down her statement, and it was accurate, and then he closed the record himself.",
+   "after": [
+    "set k_ch6",
+    "set k_ruthless"
+   ]
+  },
+  "staged": {
+   "title": "FORMER PURSER DIES",
+   "press": "Mrs Edda Moll, 81, purser, died yesterday above Pascoe's sweet shop. She had corrected her statement. No flowers.",
+   "line": "He wrote a notice for a woman who was alive. He'd done it once before, by accident.",
+   "after": [
+    "set k_ch6",
+    "add k_main_clean 1"
+   ]
+  },
+  "saved": {
+   "title": "FERRY WITNESS SPEAKS",
+   "press": "Mrs Edda Moll, 81, has told the police that she locked the gates of the Harrow Ferry with her own hand, on instruction. She's staying with friends. She has asked for her good biscuits to be sent on.",
+   "line": "He got there first. He'd never done that before.",
+   "after": [
+    "set k_ch6",
+    "add k_main_clean 1",
+    "add k_standing 1"
+   ]
+  },
+  "lost": {
+   "title": "FORMER PURSER FOUND DEAD",
+   "press": "Mrs Edda Moll, 81, was found this morning in her room above Pascoe's sweet shop. The door was on the latch. She'd been expecting somebody.",
+   "line": "She waited for a man with a kind back. Somebody else came.",
+   "after": [
+    "set k_ch6",
+    "set k_moll_dead"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "arcade",
+   "label": "The arcade, on the front",
+   "when": "!at_arcade",
+   "do": [
+    "time 12",
+    "set at_arcade",
+    "clear at_moll",
+    "clear at_rook6",
+    "goto arcade"
+   ],
+   "say": "The penny falls are going. They're always just about to pay out."
+  },
+  {
+   "id": "moll",
+   "label": "Mrs Moll's, over the sweet shop",
+   "when": [
+    "!at_moll",
+    "note:di_list"
+   ],
+   "do": [
+    "time 12",
+    "set at_moll",
+    "clear at_arcade",
+    "clear at_rook6",
+    "goto moll_room"
+   ],
+   "say": "It's three flights up, past a smell of aniseed. The door's on the latch. She's expecting somebody."
+  },
+  {
+   "id": "rook6",
+   "label": "Rook's flat, Cooper Street",
+   "when": "!at_rook6",
+   "do": [
+    "time 12",
+    "set at_rook6",
+    "clear at_arcade",
+    "clear at_moll",
+    "goto rook_flat6"
+   ],
+   "say": "She's left the bulb on the landing for me."
+  }
+ ],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Dictation",
+ "subtitle": "Chapter six. Mrs Moll would like to correct her statement",
+ "clock": "14:00",
+ "begin": [
+  "set at_arcade"
+ ],
+ "card": "There'd been fourteen dead on the Harrow Ferry, and eleven people had sworn that nobody was to blame. Ten of them had since sat opposite a chair. The eleventh lived over a sweet shop, and she'd got the kettle on.",
+ "start_scene": "arcade",
+ "deadline": {
+  "time": "22:00",
+  "do": [
+   "outcome lost"
+  ]
+ },
+ "seeds": [
+  [
+   "set k_joined"
+  ],
+  [
+   "set k_told_inez"
+  ]
+ ]
+}

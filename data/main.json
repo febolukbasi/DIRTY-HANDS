@@ -16,7 +16,10 @@
     "un_heard",
     "ec_chair",
     "ec_feet",
-    "ec_radio"
+    "ec_radio",
+    "wh_porter",
+    "of_offer",
+    "cl_ear"
    ],
    "true": true
   },
@@ -38,7 +41,13 @@
     "h_dots",
     "z_odile",
     "z_photo_ferry",
-    "ec_dots"
+    "ec_dots",
+    "wh_stamp",
+    "wh_dots",
+    "of_script",
+    "di_steno_pad",
+    "di_ear",
+    "cl_cushion"
    ],
    "true": true,
    "min": 2
@@ -64,7 +73,11 @@
     "g_misprint",
     "g_correct",
     "g_stitch",
-    "pt_asked"
+    "pt_asked",
+    "wh_page",
+    "of_blank",
+    "cl_four",
+    "cl_paper"
    ],
    "true": true
   },
@@ -82,7 +95,10 @@
     "g_table",
     "ec_blotter",
     "pt_carbon",
-    "pt_survived"
+    "pt_survived",
+    "di_list",
+    "cl_marriage",
+    "cl_inquest"
    ],
    "true": true
   }
@@ -99,6 +115,36 @@
    "label": "Records, lower ground floor",
    "when": "k_ch2",
    "blurb": "A request slip, two years old. The handwriting's Della's."
+  },
+  {
+   "id": "ch4",
+   "label": "The Exchange. Mr Strake",
+   "when": "k_ch3",
+   "blurb": "They've got a boy for it already. Rook's drawn a bow on the folder."
+  },
+  {
+   "id": "ch5",
+   "label": "(There's nothing on this one. It isn't Rook's paper.)",
+   "when": "k_ch4",
+   "blurb": "It says GO HOME, MR CRANE. It's typed. Nobody saw who put it in the tray."
+  },
+  {
+   "id": "ch6",
+   "label": "The front, above Pascoe's sweet shop",
+   "when": "k_ch5",
+   "blurb": "There's a list. It's been ruled through ten times. It smells very faintly of oil, the sort you'd use on a small machine."
+  },
+  {
+   "id": "ch7",
+   "label": "Nothing. An empty folder",
+   "when": "k_ch6",
+   "blurb": "Rook's written OFF THE RECORD on the front, and then she's crossed out her own handwriting."
+  },
+  {
+   "id": "ch8",
+   "label": "The Harrow Ferry",
+   "when": "k_ch7",
+   "blurb": "There's nothing after this one in the tray. Finish anything that you'd like to have finished."
   },
   {
    "id": "landlord",
@@ -287,6 +333,38 @@
   {
    "when": "k_corder_hurt",
    "t": "...Miss I. Corder, late of the courthouse, asks us to say that she's sorry for any trouble."
+  },
+  {
+   "when": "k_tam_free",
+   "t": "...the junior heats at the Palais went to Mr T. Fisk and Mrs E. Dunphy, who were asked by the judges what they'd call it."
+  },
+  {
+   "when": "k_tam_jailed",
+   "t": "...the trial of a person in the Strake murder has been listed for the spring. The gallery's sold out."
+  },
+  {
+   "when": "k_ch5",
+   "t": "...will the gentleman who left a chair on the Harrow pier please collect it. That's the end of the shipping news."
+  },
+  {
+   "when": "k_gil_jailed",
+   "t": "...Gilbert Sallow, four years. He told the court that he'd been winning. There was laughter."
+  },
+  {
+   "when": "k_gil_safe",
+   "t": "...and a big hello to Gil Sallow, who's asked us to play something for the penny falls."
+  },
+  {
+   "when": "k_moll_alive; !k_moll_staged",
+   "t": "...Mrs E. Moll would like it known that she's quite well, and that somebody's got her good biscuits."
+  },
+  {
+   "when": "k_killed_moll / k_moll_dead",
+   "t": "...the last of the Harrow Ferry witnesses has died. She was wearing her hat."
+  },
+  {
+   "when": "k_printed_name",
+   "t": "...callers have been ringing since six o'clock to say that they've met him. None of them can describe him."
   }
  ],
  "obituary": [
@@ -344,6 +422,42 @@
   {
    "when": "k_corder_hurt",
    "t": "He took a post away from a woman who had dusted his sister's chair."
+  },
+  {
+   "when": "k_tam_free",
+   "t": "He declined a gift. It had taken some trouble to prepare."
+  },
+  {
+   "when": "k_ch4",
+   "t": "He talked, in courtrooms, more freely than was wise. It was all taken down."
+  },
+  {
+   "when": "k_refused",
+   "t": "He was offered a post, and he burned the letter. He burned page two last."
+  },
+  {
+   "when": "k_joined",
+   "t": "At eleven o'clock he sat down."
+  },
+  {
+   "when": "k_kind_statement",
+   "t": "He sat on the edge of a bed and held an old woman's hand while she said it. He took no notes."
+  },
+  {
+   "when": "k_killed_moll",
+   "t": "She asked him if it was mint."
+  },
+  {
+   "when": "k_gil_jailed",
+   "t": "He burned a photograph of a man winning."
+  },
+  {
+   "when": "k_knows",
+   "t": "He learned a name. He had been told how it was spelled."
+  },
+  {
+   "when": "k_lied_on_record>=1",
+   "t": "He swore to things. Some of them were so."
   }
  ]
 }

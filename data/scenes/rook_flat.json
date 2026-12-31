@@ -1,0 +1,216 @@
+{
+ "env": {
+  "sky": "#12161a",
+  "ambient": "#5a4c3c",
+  "ambient_energy": 0.5,
+  "fog": 0.014,
+  "fog_color": "#c09a68",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    5.4,
+    4.6
+   ],
+   "h": 2.7,
+   "wall": "plaster_cream",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "s",
+     "x": 1.7,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "rook_out",
+     "x_": {
+      "name": "The landing",
+      "use": {
+       "label": "Go",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": 0.9,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    0.9,
+    1.9103999999999999,
+    -4.8
+   ],
+   "to": [
+    0.54,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.8,
+    1.5,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    1.0,
+    2.1,
+    0.0
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    1.0,
+    2.7,
+    0.0
+   ]
+  },
+  {
+   "m": "bed_iron",
+   "at": [
+    -1.9,
+    0.0,
+    0.9
+   ]
+  },
+  {
+   "m": "steam_press",
+   "at": [
+    2.0,
+    0.0,
+    -1.6
+   ],
+   "rot": -25.0,
+   "s": 0.7,
+   "id": "mangle",
+   "x": {
+    "name": "The mangle",
+    "fixed": true,
+    "look": "It's enormous. It came with the flat. She's told me that it couldn't be got out, and that it's a sort of lodger."
+   }
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    -0.2,
+    0.0,
+    -0.2
+   ]
+  },
+  {
+   "m": "folder_x",
+   "at": [
+    -0.2,
+    0.501,
+    -0.2
+   ],
+   "rot": 12.0,
+   "id": "file",
+   "x": {
+    "name": "A file, shut",
+    "look": "There's a name on it. She's put her cup on the name. Two years ago I put a cup on something, too."
+   }
+  },
+  {
+   "m": "armchair",
+   "at": [
+    -1.1,
+    0.0,
+    -1.3
+   ],
+   "rot": 35.0
+  },
+  {
+   "m": "sheet_line",
+   "at": [
+    0.6,
+    0.0,
+    -1.9
+   ],
+   "s": 0.6
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    -2.66,
+    1.5,
+    -0.3
+   ],
+   "rot": 90.0,
+   "s": 0.6,
+   "id": "photo",
+   "x": {
+    "name": "A photograph",
+    "look": "It's a police football team. She's the goalkeeper. She's the only one who's looking at the ball."
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    0.6,
+    0,
+    -0.7
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {}
+  }
+ ],
+ "on_enter": [
+  "silas: It's one room, and there's a mangle in it. There's a file on the table, and she shuts it when I come in. She doesn't shut it quickly."
+ ],
+ "name": "Cooper Street",
+ "ambience": [
+  "rain_window"
+ ],
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   1.9,
+   0,
+   1.6
+  ],
+  "yaw": 40.0
+ }
+}

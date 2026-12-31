@@ -1,0 +1,146 @@
+{
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: It's nine o'clock at night. You've got your \"nothing's wrong\" face on. Come in."
+  ],
+  "again": [
+   "inez: Are you still here, or are you back?"
+  ],
+  "topics": [
+   {
+    "id": "nothing",
+    "ask": "I only wanted to see a light on.",
+    "lines": [
+     {
+      "t": "inez: Well. It's on. It's fourpence an hour.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "silas: She moved a pile of washing off the good chair, and she waited.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "show",
+    "ask": "(The transcript's in my inside pocket.)",
+    "when": "note:of_script",
+    "choices": [
+     {
+      "label": "Put it on the table.",
+      "lines": [
+       {
+        "t": "inez: ... (She reads it. She reads it the way that she reads everything, with one finger.)",
+        "narr": true,
+        "jot": "of_inez_script"
+       },
+       {
+        "t": "inez: You're going to go. Don't say that you're not. It says here that you do.",
+        "tell": "swallow"
+       },
+       "silas: If I go, I'll have to *mean* it. He'd know. You'll have to see me mean it.",
+       {
+        "t": "inez: Then I'll want a word. Something that he can't type. If you're still you, you'll ask me about the mangle.",
+        "tell": "eyes_away",
+        "do": [
+         "set told_rook",
+         "set k_told_inez",
+         "add k_inez_trust 1"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Ask if she's got anything to eat.",
+      "lines": [
+       {
+        "t": "inez: There's an egg.",
+        "tell": "worry"
+       },
+       {
+        "t": "silas: I had the egg. I kept my coat on. She looked at the coat.",
+        "narr": true,
+        "do": [
+         "set hid_from_rook",
+         "set k_hid_offer",
+         "add k_lies_to_inez 1"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "stop",
+    "ask": "You could stop me.",
+    "when": "told_rook",
+    "lines": [
+     {
+      "t": "inez: I could. I've got handcuffs, and I've got a mangle.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "inez: Two years, Silas. Nobody's ever been closer to him than you'll be tonight. I hate it. *Go*.",
+      "do": [
+       "set rook_go"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "follow",
+    "ask": "You won't follow me.",
+    "when": "told_rook",
+    "lines": [
+     {
+      "t": "inez: No. Of course not.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: You do that when you're frightened."
+   ],
+   "provoke": [
+    "inez: You can go home, if you're going to be like that."
+   ],
+   "flatter": [
+    "inez: It's a dressing gown."
+   ],
+   "silence": [
+    "inez: (She does some of the ironing.)"
+   ],
+   "lie": [
+    "inez: If you like."
+   ]
+  },
+  "show": {
+   "of_della": {
+    "lines": [
+     {
+      "t": "inez: \"She corrected my spelling.\" Oh, Silas. He's kept that for two years, and he thinks it's a *present*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "of_lock": {
+    "lines": [
+     {
+      "t": "inez: He hung it the wrong way round so that you'd know. It's manners. God.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "inez: Is that a thing? Everything's a thing."
+    ]
+   }
+  },
+  "no_lawyer": true
+ }
+}

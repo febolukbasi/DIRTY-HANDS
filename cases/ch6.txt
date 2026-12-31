@@ -1,0 +1,314 @@
+# SPOILERS. MAIN CHAPTER 6: DICTATION. Three pieces of work, if he sat down in chapter 5: (1) keep something from Rook, (2) spoil a true alibi, (3) sit with Mrs Edda Moll, the ferry purser who chained the gates, take her statement, and put the twig in her glass. If he refused, he and Rook find her from the Guest's own list, and it's a rescue.
+# Never asks if he's pretending. What counts: k_slips (told Rook where it was written down, saved Gil's alibi where he could be seen, put the chair back square, poured the glass away and left it wet). Two or more slips: he knew all along.
+# Outcomes: obeyed (she dies by the player's hand), staged (she "dies", with Bunny's help, needs Rook), saved (openly), lost (nobody came).
+@case
+title: Dictation
+subtitle: Chapter six. Mrs Moll would like to correct her statement
+clock: 14:00
+begin: set at_arcade
+start: arcade
+card: There'd been fourteen dead on the Harrow Ferry, and eleven people had sworn that nobody was to blame. Ten of them had since sat opposite a chair. The eleventh lived over a sweet shop, and she'd got the kettle on.
+@notes
+di_list: Eleven names, typed. Ten of them have been ruled through, with a ruler. MOLL, E., PURSER hasn't been.
+di_ruled: The dates beside the names. They go back seventeen years. Hearts, falls, a gas tap. Nobody ever counted the chairs.
+di_twig: An oleander twig, in a glassine envelope. It's labelled, and dated tomorrow. "Exhibit 1."
+di_gil: Gil Sallow was playing the penny falls from six until nine. There's a photograph of him. The machine takes one if you win.
+di_photo: The strip from the winner's machine. It's Gil, very surprised, and the arcade clock behind him says 8.10.
+di_why: Gil's in for a safe that somebody else opened. If the strip's lost, he'll get four years.
+di_moll_gates: Mrs Moll: "I turned the key. It was a little key. Mr Strake said that it was regulations, and that I'd want to keep my pension."
+di_moll_wren: Mrs Moll: "Tobias asked me for the key back. He asked me three times. I said that he'd have to put it in writing."
+di_moll_call: The court rang her on Monday. It's a very nice man. She's got the good biscuits in.
+di_moll_ready: She's got her hat on. She's had it on since Monday. She says, "I'd rather it was you, dear. You've got a kind back."
+di_two_cups: She's put out two glasses, and a jug. She's put a cushion on the chair for him, for his back.
+di_steno_pad: A pad, left on the chair for me. The first line's been filled in. "Q. Would you begin by saying your name." He's given me the questions.
+di_ear: Mrs Moll says that the man at the inquest, with the machine, cried. "Nobody else noticed. He never stopped typing."
+@concl
+list | next | *! | di_list di_ruled di_twig di_moll_call | She's the last one. There were eleven, and she's the last, and it's tomorrow.
+gil | next | | di_gil di_why | It's Gil that he wants.
+statement | wants | *! | di_moll_gates di_moll_ready di_steno_pad di_moll_wren | He doesn't come for the killing. He comes for the statement. The rest's only a full stop.
+revenge | wants | | di_list di_moll_wren | It's revenge, for Wren.
+typist | sat | *! | di_ear di_steno_pad di_moll_call di_twig | Somebody was in the room for the inquest, and nobody ever counted him. He was typing.
+juror | sat | | di_list di_ear | It's one of the inquest jury.
+@hints
+next: Count them. There were eleven who swore.;;What does a careful man do about the one who's left?
+wants: If he only wanted her dead, he's had nineteen years.;;What did he leave you, a knife or a pencil?
+sat: Who else was in that room? Not the witnesses. Who was there *every day*?
+none: Go and see if she wants anything carried up.
+@report
+list: There's a sweet shop underneath. I'm going to buy something, and I'm going to stand there until it's dark.
+gil: Gil? He once burgled his own flat.
+statement: Then somebody could *give* him one. No. Forget that I said it. Silas. Forget it.
+revenge: For a deckhand? After nineteen years?
+typist: ... Say that again. *Slowly*. No. Don't tell me who. Not out here.
+juror: Three of them are dead, and the rest are in Canada.
+@travel
+arcade | The arcade, on the front | when: !at_arcade | do: time 12; set at_arcade; clear at_moll; clear at_rook6; goto arcade | say: The penny falls are going. They're always just about to pay out.
+moll | Mrs Moll's, over the sweet shop | when: !at_moll; note:di_list | do: time 12; set at_moll; clear at_arcade; clear at_rook6; goto moll_room | say: It's three flights up, past a smell of aniseed. The door's on the latch. She's expecting somebody.
+rook6 | Rook's flat, Cooper Street | when: !at_rook6 | do: time 12; set at_rook6; clear at_arcade; clear at_moll; goto rook_flat6 | say: She's left the bulb on the landing for me.
+@talk gil nolawyer
+> open
+gil: Gil Sallow. I'm on bail. They've said not to leave town, but I've only ever *seen* the one.
+> again
+gil: It's going to go. It's definitely going to go.
+> ask when | Where were you on Friday, at eight?
+gil: Here! {tell smile_late} I *won*! It's never happened before. I had to sit down. {jot di_gil}
+> ask in | What have they got you for?
+gil: A safe, on Friday, at eight. {tell shoulders_up} I told them, I was winning. They said that nobody wins. It's four years, with my record. {jot di_why}
+> ask proof | Can you prove it?
+gil: There's a photo comes out. I've kept it by, in the change box, so that I don't bend it. {tell swallow} You can hold it. Mind the corners.
+> ask warn | Gil. Take that strip to Sergeant Rook. Today. | when: note:di_photo; !strip_gone
+gil: Why? Is it worth something? {tell worry} You've gone a funny colour. {do set gil_warned; set k_gil_safe; add k_slips 1}
+silas: There was a man in a deck chair, on the other side of the glass, with a newspaper. When I looked again there was only the chair. {narr}
+> fallback charm
+gil: Have a penny.
+> fallback provoke
+gil: I'd be frightened, but I'm *winning*.
+> fallback flatter
+gil: I've got a system. I put them in the slot.
+> fallback silence
+gil: ...There! No.
+> fallback lie
+gil: Is it? Blimey.
+> show di_photo
+gil: That's my winning face. {tell smile_late} My mum's asked for a copy.
+> show *
+gil: I don't do reading.
+@talk moll nolawyer
+> open
+moll: Come in, dear. Mind the cat. There isn't a cat. I like people to be careful. Are you from the court?
+> again
+moll: You've got a kind back. I was watching you go down the stairs.
+> ask call | Who are you expecting?
+moll: The gentleman from the court. He rang on Monday. {jot di_moll_call}
+moll: He said would I care to correct my statement, and I said, "I thought you'd never ask." {jot di_moll_ready}
+> ask gates | What would you correct?
+moll: I said that the gates were open. {tell swallow} I'd got the key in my glove. {jot di_moll_gates} It left a mark. It isn't there any more, but I look.
+> ask wren | And Tobias Wren? | when: note:di_moll_gates
+moll: He asked me three times. {tell breath_hold} I told him to put it in writing. {jot di_moll_wren} He'd very nice handwriting, too. I expect that he'd have done it, if there'd been time.
+> ask inquest | What do you remember about the inquest?
+moll: How *warm* it was. {tell eyes_away} We all said our bit. Nobody looked at anybody. There was a quiet man with one of those machines. He was crying. He never stopped typing. {jot di_ear}
+silas: What did he look like?
+moll: He looked like somebody's son, dear.
+> ask know | Do you know what'll happen, if you see him?
+moll: I'm eighty-one. {tell smile_late} I've read the papers. I know what the chair's for. I'd still like to say it to somebody. {do set moll_knows}
+> ask take | Then say it to me. | when: moll_knows
+> choice Sit in the chair, and take it down.
+moll: (She says it. It takes forty minutes. She gets to the end, and she takes off her hat.) {narr}
+moll: There. That's what happened. {tell breath_hold} Have you got it all, dear?
+silas: I'd got it all. I'd got the pencil in my right hand and I'd stopped looking at her about ten minutes in. I was only listening. I noticed that I was leaning forward. {narr} {do set took_statement; set k_took_statement; time 40}
+> choice Not in that chair. Sit with her on the bed.
+moll: That's friendlier. {tell smile_late} (She says it. It takes an hour, since she keeps stopping to pat my hand.) {narr}
+silas: I'd got it all. I hadn't written any of it down. {narr} {do set took_statement; set sat_bed; set k_kind_statement; add k_slips 1; time 60}
+> ask go | You've got to leave. Tonight. | when: took_statement
+moll: Have I? {tell worry} I'd got the good biscuits in.
+> choice There's a policewoman downstairs, buying humbugs.
+moll: Is she the big one? I like her. Well. I'll get my other hat. {do set k_moll_alive; add k_slips 1; act moved_moll; outcome saved}
+> choice Finish your tea. I'll be back.
+moll: You're a good boy. You take your time. {do time 30}
+> fallback charm
+moll: You remind me of a bishop.
+> fallback provoke
+moll: That's all right, dear. Let it out.
+> fallback flatter
+moll: It's only the hat.
+> fallback silence
+moll: (She pats the cushion, and she waits. She's very good at it.)
+> fallback lie
+moll: I said that sort of thing, too. It's all right for a year or two.
+> show di_twig
+moll: Oh, that's pretty. {tell breath_hold} It's not for a buttonhole, is it?
+> show di_list
+moll: That's Harold. That's Dr Finn. {tell swallow} That's me. He's spelled me right. They mostly put a U.
+> show *
+moll: I've not got my glasses, dear.
+@talk inez nolawyer
+> open
+inez: Shut the door. Is that rain, or are you sweating?
+> again
+inez: It's still me.
+> ask mangle | How's the mangle? | when: k_told_inez
+inez: ... (She lets out a breath. I don't think she'd noticed that she was holding it.) {narr}
+inez: It's still here. So are you. {tell breath_hold} All right. What's he asked for? {do set mangle_asked}
+> ask nothing | Nothing. I was passing. | when: k_joined; !k_told_inez
+inez: Cooper Street isn't on the way to anywhere. {tell worry} You've been "passing" three times this week. {do add k_lies_to_inez 1}
+silas: "One: there is a detail that she has missed. Do not tell her." I'd thought that'd be the easy one. {narr} {do set kept_from_rook}
+> ask list | There's a list. She's the last name on it. | when: note:di_list
+> choice Tell her here, by the mangle, with the water running.
+inez: Eleven. {tell breath_hold} We've got files on six of them. We called them *natural*. {do set rook_knows_list}
+inez: I won't write it down. {tell eyes_away} I've got a notebook, and I'm not writing it down. That's a first.
+> choice Make a proper statement. She'll need it for the file.
+inez: Sign there. {tell swallow} That'll be typed up in the morning, in fours.
+silas: I'd signed it before I heard what she'd said. {narr} {do set rook_knows_list; add k_slips 1}
+> ask stage | If she dies, he'll come and look at his handiwork. She could *die*. | when: rook_knows_list; k_told_inez
+inez: Bunny would do it. She'd be thrilled. {tell smile_late} She's been wanting a live one for years.
+inez: An ambulance, a sheet, and a notice in the *Courier*. You'd have to write the notice.
+silas: I'd have to make it true. He'd know. {narr} {do set stage_ready}
+> ask team | Then we get her out. | when: rook_knows_list; !k_joined
+inez: I've been in that sweet shop since two. {tell shoulders_up} I've had to buy a *pound* of humbugs. Get her to come down, and I'll do the rest.
+> ask gone | You've gone quiet. | when: kept_from_rook
+inez: I had a word with the captain. About nothing. {tell hand_still} {lie .7} About leave.
+silas: She'd got a folder on the table, and this time the cup wasn't on the name. {narr} {do set k_file_open; add k_inez_suspects 1}
+> fallback charm
+inez: No.
+> fallback provoke
+inez: You're hoping that I'll throw you out. It'd be easier.
+> fallback flatter
+inez: Stop it, and tell me.
+> fallback silence
+inez: I can hear you *deciding* things.
+> fallback lie
+inez: All right. {tell worry} If that's what you want me to have.
+> show di_twig
+inez: "Exhibit 1." {tell breath_hold} He's labelled the *murder weapon*. Before.
+> show di_photo
+inez: That gets Gil off. {tell smile_late} That's a terrible face. Where did you... Why've *you* got it?
+> show *
+inez: Put it down there. Not on the ironing.
+@person gil Gil Sallow | tenor_smooth | clasp
+{"sex":"m","h":1.7,"skin":"#d8a88e","age":0.42,"width":0.92,"jaw":0.94,"nose":1.2,"ears":1.25,"hair":"slick","hair_c":"#3a3028","brow_thick":0.6,"iris":"#5a6a4a","curl":0.6,"outfit":{"kind":"suit","color":"#5a5a3a","legs":"#4a4634","shirt":"#d8c8a0","tie":"#7a2f2a","buttons":2}}
+I've got an honest face. It's just the rest of me.;;Do I owe you?;;Don't look at me, look at the *pennies*.
+@person moll Mrs Edda Moll | alto_soft | sit
+{"sex":"f","h":1.54,"skin":"#e0bfae","age":0.92,"width":0.94,"cheek":1.08,"nose":1.1,"lips":0.85,"hair":"bun","hair_c":"#e6e2da","brow_thick":0.25,"iris":"#6a8494","curl":0.55,"knuckle":0.7,"hat":"hat_bird","outfit":{"kind":"dress","color":"#4a4a62","length":0.28,"legs":"#2a2a34","shoes":"#1c1a20","collar_c":"#e4dccc"}}
+Have I got it on straight?;;It's a goldfinch, dear. It isn't real. We *think*.;;You look as long as you like.
+@scene arcade
+name The arcade, on the front
+ambience sea rain_window
+floor_sound wood
+spawn 3.4,1.8,60
+enter silas: It's Tuesday, and it's raining, and there's one man in here, and he's winning.
+env sky=#6a7a84 ambient=#6a5a48 ambient_energy=0.55 fog=0.02 fog_color=#c8a070 exposure=1.05
+room 0,0 9.0x5.4 h=3.2 wall=wood_wall floor=floor_wood ceil=plaster_cream
+open e 1.8 fill=door id=arcade_out
+ name The front
+ travel Go out
+open n -2.6 fill=window_factory
+open n 2.4 fill=window_factory
+lamp -2.4,2.3,0.0 e=2.6 r=5
+lamp 1.4,2.3,0.0 e=2.6 r=5
+lamp_ceiling -2.4,3.2,0.0
+lamp_ceiling 1.4,3.2,0.0
+neon 0.0,2.8,-2.4 e=2.6 r=5 shadow=false
+card_cabinet -3.2,0,-2.3 id=falls
+ name The penny falls
+ fixed
+ look There's a shelf of pennies, just about to go. It's been just about to go since the war.
+card_cabinet -2.2,0,-2.3
+card_cabinet -1.2,0,-2.3
+counter 1.6,0,-1.7
+tin_paste 1.0,1.0,-1.7 id=change
+ name The change box
+ look It's got the day's takings in it. That's nine pence.
+ open Look under the pennies | note di_photo
+ash_pan 2.3,1.0,-1.6 id=brazier
+ name A brazier, for chestnuts
+ fixed
+ look It's lit. "Two: there is a man who will say where Mr Sallow was. See that he cannot." He's told me where the brazier is, as well.
+ use Drop the winner's strip in | when: note:di_photo; k_joined; !strip_gone; !gil_warned | do: set strip_gone; set k_gil_jailed; act burned_alibi; method cruelty 2 | say: It curls up. Gil's face goes last. He looks so pleased.
+long_clock 3.9,0,-2.2 rot=-20 id=arc_clock
+ name The arcade clock
+ fixed
+ look It's right. I check it against mine. I've got into the habit.
+bentwood_chair -3.8,0,1.2 rot=100
+envelope -3.8,0.47,1.2 rot=20 id=packet aim=true
+ name A brown envelope, on the chair
+ look The chair's been turned a bit, to face the room. The envelope's addressed to me. Mr S. Crane. There's no stamp. I don't open it straight away. I've got previous.
+ open Open it now | do: note di_list; note di_ruled; set packet_open
+ d 0.04,0,0.02,0.09 note di_twig | when: packet_open
+person gil clasp -2.2,-0.9 yaw=170 look_at_player=false
+ hand_r He's got a penny between two fingers. They're burglar's fingers. They look embarrassed to be here.
+ pocket Two pennies, a pawn ticket, and a bus conductor's whistle.
+@scene moll_room
+name Mrs Moll's
+ambience rain_window clock
+floor_sound wood
+spawn 2.3,1.8,45
+enter silas: There are two chairs. She's in one. She's put a cushion on the other.
+env sky=#5a6c78 ambient=#6a5846 ambient_energy=0.55 fog=0.014 fog_color=#d0a878 exposure=1.05
+room 0,0 6.0x5.0 h=2.7 wall=plaster_cream floor=floor_wood ceil=plaster_cream dado=wood_mid
+open e 1.7 fill=door id=moll_out
+ name The stairs
+ travel Go down
+open n -1.0 fill=window_tall
+open n 1.2 fill=window_tall
+lamp -2.2,1.5,-1.6 e=2.6 r=4.5
+fire 2.7,0.5,-0.4 e=1.6 r=3
+fireplace 2.85,0,-0.4 rot=-90
+rug_big -0.4,0,0.2 s=0.8
+armchair -1.0,0,-1.1 rot=20
+person moll sit -0.94,-0.95 yaw=20
+ hand_l She's rubbing the palm with her thumb, in one spot. There's nothing there.
+ head Her hat's on, and it's pinned. She's got rouge on, two neat circles.
+ act chest Put a cushion behind her | when: !moll_cushion | do: set moll_cushion | say: She lets me. She weighs about as much as the cushion.
+bentwood_chair -0.35,0,0.75 rot=195 id=chair
+ when !chair_square
+ name The other chair
+ look She's put it square. It isn't square now. It's been moved about fifteen degrees since this morning, and she thinks it was the cat.
+ use Put it back square | do: set chair_square; add k_slips 1 | say: I put it straight. It's a small thing. I'm always doing it at home. I think about who'd notice, and by then I've done it.
+bentwood_chair -0.35,0,0.75 rot=180 id=chair2
+ when chair_square
+ name The other chair
+ look It's square to her now. It's just a chair.
+clip_paper -0.35,0.475,0.72 rot=20 id=pad
+ name A shorthand pad, and a pencil
+ look It's new. It's been left for me, open at page one.
+ d 0,0.01,0,0.25 note di_steno_pad
+tea_table 0.35,0,-0.4
+teacup 0.25,0.42,-0.3
+tumbler 0.5,0.42,-0.45 id=glass
+ name Her glass
+ when !twig_in
+ look It's barley water. She's made it herself. It's got a saucer on top, for flies.
+ d 0,0.05,0,0.12 note di_two_cups
+ use Put the twig in it | when: note:di_twig; took_statement; k_joined | do: set twig_in; set k_killed_moll; act killed_moll; method cruelty 6; time 60; outcome obeyed | say: It goes in, and it doesn't make a sound. She says, "Is that mint, dear?" I say it is. I sit down again. I stay for all of it.
+teapot 0.6,0.42,-0.15 rot=40 id=jug
+ name The jug
+ look It's got sheep on it.
+ use Pour the glass away, and fetch the doctor's bag from downstairs | when: stage_ready; took_statement; note:di_twig | do: set k_moll_alive; set k_moll_staged; act staged_moll; time 60; outcome staged | say: "You'll have to be dead, Mrs Moll," I say. "Will it take long?" she says. Bunny comes up the back stairs in her stockinged feet. She's brought her own sheet.
+picture_frame -2.95,1.5,0.4 rot=90 s=0.7 id=ferry
+ name A picture of a boat
+ look The Harrow Ferry, on the day that she was launched. The gates are open, and there's bunting on them. She's got a purser at the rail, in white gloves.
+night_light -2.5,0.6,-1.9
+side_table -2.5,0,-1.9
+bed_iron -2.1,0,1.5 rot=90
+@scene rook_flat6
+name Cooper Street
+ambience rain_window
+floor_sound wood
+spawn 1.9,1.6,40
+enter silas: She's ironing. She irons when she's thinking, and there's nothing left with a crease in it.
+env sky=#5a6872 ambient=#5a4c3c ambient_energy=0.52 fog=0.014 fog_color=#c09a68 exposure=1.05
+room 0,0 5.4x4.6 h=2.7 wall=plaster_cream floor=floor_wood ceil=plaster_cream dado=wood_dark
+open s 1.7 fill=door id=rook_out
+ name The landing
+ travel Go
+open n 0.9 fill=window_tall
+lamp -1.8,1.5,-1.4 e=2.6 r=4.5
+lamp 1.0,2.1,0.0 e=1.6 r=4
+lamp_ceiling 1.0,2.7,0.0
+bed_iron -1.9,0,0.9
+steam_press 2.0,0,-1.6 rot=-25 s=0.7
+ name The mangle
+ fixed
+ look It's still here.
+tea_table -0.2,0,-0.2
+teacup 0.1,0.5,-0.1 id=hercup
+ name Her cup
+ look It says A PRESENT FROM HARROW. She bought it for a joke. She says that it was funnier at the time.
+folder_x -0.2,0.501,-0.2 rot=12 id=file
+ when k_joined; !k_told_inez
+ name A file
+ look The cup's not on it today. I can read the name. It's got my middle initial, and I've never told her what that is.
+ open Open it, while she's got her back to me | do: act read_file; set k_seen_inez_file; time 1
+armchair -1.1,0,-1.3 rot=35
+sheet_line 0.6,0,-1.9 s=0.6
+person inez pockets 0.6,-0.7 yaw=20
+@deadline
+22:00 | outcome lost
+@seeds
+set k_joined
+set k_told_inez
+@outcomes
+obeyed | FORMER PURSER FOUND DEAD | Mrs Edda Moll, 81, was found yesterday in her room above Pascoe's sweet shop. She was wearing her hat. There was a chair. | He took down her statement, and it was accurate, and then he closed the record himself. | after: set k_ch6; set k_ruthless
+staged | FORMER PURSER DIES | Mrs Edda Moll, 81, purser, died yesterday above Pascoe's sweet shop. She had corrected her statement. No flowers. | He wrote a notice for a woman who was alive. He'd done it once before, by accident. | after: set k_ch6; add k_main_clean 1
+saved | FERRY WITNESS SPEAKS | Mrs Edda Moll, 81, has told the police that she locked the gates of the Harrow Ferry with her own hand, on instruction. She's staying with friends. She has asked for her good biscuits to be sent on. | He got there first. He'd never done that before. | after: set k_ch6; add k_main_clean 1; add k_standing 1
+lost | FORMER PURSER FOUND DEAD | Mrs Edda Moll, 81, was found this morning in her room above Pascoe's sweet shop. The door was on the latch. She'd been expecting somebody. | She waited for a man with a kind back. Somebody else came. | after: set k_ch6; set k_moll_dead

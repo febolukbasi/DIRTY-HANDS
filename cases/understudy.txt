@@ -6,7 +6,7 @@
 title: The Understudy
 subtitle: Harbin Sloane, in front of a chair
 clock: 18:10
-begin: set at_sloane
+begin: set at_sloane; set k_sloane
 start: sloane_study
 card: Harbin Sloane reviewed plays for the *Courier*. He was found at home, with an empty chair facing him, and half an obituary in the typewriter. Every paper in the city had the headline set before it was light.
 @notes

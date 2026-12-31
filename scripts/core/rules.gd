@@ -67,6 +67,7 @@ static func check(cond: Variant, st: StateData) -> bool:
 			"taint": return st.items.get(p[1], "") == "tainted"
 			"knows": return st.knows(p[1], p[2])
 			"said": return st.said(p[1], p[2])
+			"habit": return st.flags.has("habit_" + p[1])
 			"outcome": return st.outcomes.get(p[1], "") == p[2]
 		push_error("Unknown condition '%s'" % s)
 		return false
@@ -98,6 +99,7 @@ static func apply(effects: Variant, st: StateData) -> void:
 			"say": st.record_claim(p[1], p[2])
 			"time": st.clock += int(p[1])
 			"clock": st.clock = parse_time(p[1])
+			"habit": st.flags["habit_" + st.habit()] = true
 			"act": st.record_act(p[1], p.size() > 2 and p[2] == "public")
 			"method": st.method[p[1]] = float(st.method.get(p[1], 0.0)) + (p[2].to_float() if p.size() > 2 else 1.0)
 			"goto": st.pending_scene = p[1]

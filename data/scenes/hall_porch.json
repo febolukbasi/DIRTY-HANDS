@@ -1,0 +1,272 @@
+{
+ "env": {
+  "sky": "#1a2630",
+  "ambient": "#6a8096",
+  "ambient_energy": 0.85,
+  "fog": 0.022,
+  "fog_color": "#70828e",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    9.0,
+    8.0
+   ],
+   "h": 3.4,
+   "wall": "wood_wall",
+   "floor": "wood_mid",
+   "wet_floor": true,
+   "trim": false,
+   "skip": [
+    "s",
+    "e",
+    "w"
+   ],
+   "open": [
+    {
+     "side": "n",
+     "x": 0.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "hall_door",
+     "x_": {
+      "name": "The ferry hall",
+      "use": {
+       "label": "Go in",
+       "do": [
+        "set at_hall",
+        "clear at_porch",
+        "goto ferry_hall",
+        "time 2"
+       ],
+       "sound": "open",
+       "show_when": [
+        "k_knows",
+        {
+         "any": [
+          "proven<5",
+          "rook_waits"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "spot",
+   "at": [
+    -3.1,
+    3.6,
+    1.6
+   ],
+   "to": [
+    -0.6,
+    0.0,
+    -0.6
+   ],
+   "color": "#ffc98a",
+   "energy": 10.0,
+   "range": 9.0,
+   "angle": 46.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.9,
+    -3.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "spot",
+   "at": [
+    7.0,
+    9.0,
+    9.0
+   ],
+   "to": [
+    0.0,
+    1.0,
+    -3.0
+   ],
+   "color": "#9fc0d6",
+   "energy": 9.0,
+   "range": 24.0,
+   "angle": 40.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "street_lamp",
+   "at": [
+    -3.4,
+    0.0,
+    1.6
+   ]
+  },
+  {
+   "m": "lantern",
+   "at": [
+    3.8,
+    0.0,
+    3.0
+   ],
+   "id": "porch_out",
+   "x": {
+    "name": "The way back",
+    "fixed": true,
+    "look": "It's for people coming home.",
+    "use": {
+     "label": "Walk back",
+     "travel": true
+    }
+   }
+  },
+  {
+   "m": "frame_big",
+   "at": [
+    2.4,
+    1.8,
+    -3.92
+   ],
+   "s": 0.5,
+   "id": "sign",
+   "x": {
+    "name": "A notice",
+    "fixed": true,
+    "look": "HARROW FERRY. ADULTS 4D. It's got fourteen little crosses on it, in pencil."
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.6,
+    0.0,
+    -2.9
+   ],
+   "rot": 30.0,
+   "id": "outchair",
+   "when": "k_wrong_guest",
+   "x": {
+    "name": "A chair, by the door",
+    "look": "It's dry. It's been out here for less than five minutes."
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.0,
+    0,
+    -1.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_r": {
+     "say": "She's got a whistle in it. I didn't know that she still carried one."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: There's a light on in the ferry hall. There's been no electricity in it since I was twenty-three."
+ ],
+ "name": "The Harrow pier, landward end",
+ "ambience": [
+  "rain_street",
+  "sea"
+ ],
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.4,
+   0,
+   2.6
+  ],
+  "yaw": 40.0
+ },
+ "rain": {
+  "at": [
+   0.0,
+   7.0,
+   0.0
+  ],
+  "size": [
+   14.0,
+   12.0
+  ]
+ },
+ "water": {
+  "at": [
+   0.0,
+   -1.6,
+   0.0
+  ],
+  "size": [
+   80.0,
+   80.0
+  ],
+  "from": 0.0
+ },
+ "blocks": [
+  {
+   "mat": "wood_dark",
+   "at": [
+    -4.4,
+    0.45,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.08,
+    8.0
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    4.4,
+    0.45,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.08,
+    8.0
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    0.0,
+    0.5,
+    4.0
+   ],
+   "size": [
+    9.0,
+    1.0,
+    0.1
+   ]
+  }
+ ]
+}

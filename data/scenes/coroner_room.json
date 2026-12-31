@@ -347,7 +347,7 @@
  ],
  "name": "The coroner's room",
  "ambience": [
-  "room_tone"
+  "clock"
  ],
  "floor_sound": "wood",
  "spawn": {

@@ -7,6 +7,14 @@ var c: Dictionary
 var id: String
 var style: int = 0
 var scene: String = ""
+var fresh: bool = true
+## Things this player would never do, as fragments of effects.
+var shun: Array[String] = []
+
+
+func never(d: Variant) -> bool:
+	var s: String = JSON.stringify(d) if not shun.is_empty() else ""
+	return shun.any(func(x: String) -> bool: return x in s)
 
 
 func chk(v: Variant) -> bool:
@@ -21,6 +29,10 @@ func run(case_id: String, n: int, notes: Dictionary) -> String:
 	id = case_id
 	c = DB.cases[id]
 	style = n % 4
+	# A past, for cases that depend on one.
+	for past: Variant in (c.get("seeds", []) if fresh else []):
+		if randf() < 0.55:
+			act(past)
 	st.begin_case(id, c)
 	scene = st.pending_scene if st.pending_scene != "" else str(c["start_scene"])
 	var lazy: bool = style == 3
@@ -128,7 +140,7 @@ func handle(p: Dictionary, _i: int) -> void:
 	for k: String in ["open", "smell"]:
 		if x.has(k) and randf() < 0.6:
 			note(x[k])
-	if x.has("use") and chk(x["use"].get("show_when")) and chk(x["use"].get("when")) and randf() < 0.6:
+	if x.has("use") and not never(x["use"]) and chk(x["use"].get("show_when")) and chk(x["use"].get("when")) and randf() < 0.6:
 		if x["use"].get("travel", false):
 			if randf() < 0.2:
 				travel()
@@ -138,7 +150,7 @@ func handle(p: Dictionary, _i: int) -> void:
 		if "emit chess" in x["use"].get("do", []):
 			act(c["chess"].get("seen", []))
 			act(c["chess"][["win", "loss", "loss", "draw"].pick_random()])
-	if x.has("lock") and randf() < 0.4:
+	if x.has("lock") and not never(x["lock"]) and randf() < 0.4:
 		act(x["lock"]["do"])
 	if x.has("take") and randf() < 0.6:
 		act(x["take"])
@@ -161,11 +173,14 @@ func talk(who: String) -> void:
 	for n: int in 3 + randi() % 5:
 		if t.lawyered() or st.outcome != "":
 			break
-		var ts: Array[Dictionary] = t.topics()
+		var ts: Array[Dictionary] = t.topics().filter(func(q: Dictionary) -> bool: return q.has("choices") or not never(q.get("lines", [])))
 		if ts.is_empty():
 			break
 		var q: Dictionary = ts.pick_random()
-		jot(t.ask(q["id"], randi() % (q["choices"] as Array).size() if q.has("choices") else -1))
+		var can: Array = range((q.get("choices", []) as Array).size()).filter(func(k: int) -> bool: return chk(q["choices"][k].get("when")) and not never(q["choices"][k]))
+		if q.has("choices") and can.is_empty():
+			continue
+		jot(t.ask(q["id"], can.pick_random() if q.has("choices") else -1))
 		if randf() < 0.5:
 			var ways: Array = ["charm", "silence", "flatter"] if style == 0 else Array(Talk.APPROACHES)
 			jot(t.press(ways.pick_random()))

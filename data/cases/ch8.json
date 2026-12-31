@@ -1,0 +1,236 @@
+{
+ "notes": {
+  "hl_two": "There are two chairs. One's been turned, about fifteen degrees. The other's been left for me, and it's square.",
+  "hl_rolls": "All the rolls are here, on the ticket counter. They're in order. He's brought the whole archive to meet me.",
+  "hl_blank": "The blank roll's on the machine. POOLE, A. It's threaded, and ready.",
+  "hl_gates": "The gates are still on the wall, where the inquest hung them up as an exhibit. Nobody ever came for them. The lock's about as big as a matchbox.",
+  "hl_hand": "He's holding his right wrist with his left hand. He isn't hiding it any more.",
+  "hl_page": "My page is on the counter. It's got everything in it. It stops at the word \"and\".",
+  "hl_home": "My chair's been moved. It's about fifteen degrees. They've locked up the wrong man, and I'm the only one who's been told.",
+  "hl_paper": "Nineteen years of the *Courier* under the sink. A line in the small notices. POOLE, Ansel, court reporter. After a short illness. No flowers."
+ },
+ "conclusions": [],
+ "hints": {},
+ "report": {},
+ "outcomes": {
+  "certified": {
+   "title": "THE STENOGRAPHER",
+   "press": "Ansel Poole, 61, a court reporter, was convicted yesterday of fourteen murders. The evidence took nine days to read. The defence did not dispute a word of it. Asked if he had anything to say, he told the judge that it was already down.",
+   "line": "He proved it, line by line, and he got nothing in it by a side door. It is the only thing of his that's ever been certified.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He is survived by a policewoman, by the truth, and by a pencil with teeth marks in it."
+  },
+  "insufficient": {
+   "title": "POOLE TRIAL COLLAPSES",
+   "press": "A court reporter has been released, after a judge ruled that much of the evidence against him couldn't be heard. He thanked the court. He's understood to have gone back to work.",
+   "line": "He had the right man, and he couldn't show how he'd come by him.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He is survived by the man he caught, who took down the verdict."
+  },
+  "killed": {
+   "title": "MAN FOUND IN FERRY HALL",
+   "press": "The body of a man of about sixty was found yesterday in the old ferry hall. A sergeant at the scene said that nobody seemed to know much about him.",
+   "line": "He finished it himself. The last sentence was",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "There is no more. He was the only one left who could have typed it."
+  },
+  "framed": {
+   "title": "COURT REPORTER HANGS FOR SLOANE",
+   "press": "Ansel Poole was sentenced yesterday for the murder of Harbin Sloane, a critic. He told the court that he'd never have used an adverb.",
+   "line": "He put a true man away with a false thing. The man was flattered, for about a minute.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "Fourteen families have asked who did it. He tells them that he doesn't know. It has been taken down."
+  },
+  "joined": {
+   "title": "A QUIET WINTER",
+   "press": "Nothing was reported from the harbor. A Mrs Rook, of Cooper Street, is asking for news of a friend. Two chairs were found.",
+   "line": "He sat down. He is a very good listener. Everybody says so, at first.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He is not survived by anybody. There were two chairs, and they were both empty, and they were both facing you."
+  },
+  "hostile": {
+   "title": "\"I HAD IT DOWN AS SMALL TALK\"",
+   "press": "A court reporter was arrested last night in the old ferry hall, in the middle of a sentence. The police had been behind the door for forty minutes. The sergeant has asked for a new mangle.",
+   "line": "He lied to one man for a month, and he told one woman the truth, and he never once mixed them up.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He is survived by Sergeant Inez Rook, who'd have known."
+  },
+  "readback": {
+   "title": "CONSULTANT MISSING",
+   "press": "Mr Silas Crane hasn't been seen since Thursday. A transcript was handed in at the front desk. It runs to four hundred pages, and it's thought to be complete.",
+   "line": "He was read back to himself, from the first day, without one mistake. He'd been much funnier than he'd thought.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He put the chair back. He always put the chair back."
+  },
+  "wrong_party": {
+   "title": "FOURTEEN, AND ONE",
+   "press": "A chair has been found in a flat on the fourth floor. The man in prison was asked about it. He said that he'd *told* them.",
+   "line": "He accused a man, and he went home, and somebody had been in to correct him.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He is survived by an innocent man, who'll be let out on Monday."
+  },
+  "people": {
+   "title": "THE PEOPLE v. CRANE",
+   "press": "Silas Crane, formerly of this newspaper, was charged yesterday on eleven counts. Sergeant I. Rook gave evidence for two hours. She was asked if she'd like a chair, and she said that she'd stand.",
+   "line": "He was caught by the only person who'd ever really looked at him. She did it by the book. He'd taught her the other way, and she hadn't used it.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He is survived by Sergeant Rook, who visits. Somewhere behind her in the courtroom, a small machine was taking it all down."
+  },
+  "correction": {
+   "title": "CORRECTION",
+   "press": "On 14 October two years ago, this newspaper said that Mr S. Crane had received certain facts that morning. He'd received them the day before. We're asked to say that he's sorry. In other news, a court reporter gave himself up at Constitution Street, and asked if somebody would take down his statement.",
+   "line": "He said one true thing that nobody was making him say, and it was enough.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He is survived by his sister, Della Crane, who found the page. The above is accurate. S.C."
+  },
+  "no_further": {
+   "title": "THE CHAIRS STOP",
+   "press": "It's now a year since the last chair. The police say that the file's still open. A sergeant looks at it on Thursdays.",
+   "line": "He had no further questions.",
+   "after": [
+    "set k_ending"
+   ],
+   "epitaph": "He is survived by one question, and he thought of it on the stairs."
+  }
+ },
+ "travel": [
+  {
+   "id": "porch",
+   "label": "The porch",
+   "when": "at_hall",
+   "do": [
+    "set at_porch",
+    "clear at_hall",
+    "goto hall_porch"
+   ],
+   "say": "Outside, it's only raining."
+  },
+  {
+   "id": "home8",
+   "label": "Home",
+   "when": [
+    "at_porch",
+    {
+     "any": [
+      "k_wrong_guest",
+      "!k_knows"
+     ]
+    }
+   ],
+   "do": [
+    "clear at_porch",
+    "set at_home8",
+    "time 24",
+    "goto last_flat"
+   ],
+   "say": "I walk. It takes an hour. Nobody asks me anything."
+  }
+ ],
+ "events": [
+  {
+   "at": "21:00",
+   "when": [
+    {
+     "count": 4,
+     "of": [
+      "arch:cl_rota",
+      "arch:cl_cushion",
+      "arch:cl_paper",
+      "arch:cl_marriage",
+      "arch:cl_212"
+     ]
+    },
+    "!act:forced_agency",
+    "!act:forced_room_six",
+    "k_told_inez_name"
+   ],
+   "do": [
+    "set clean_file"
+   ]
+  }
+ ],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Accurate Obituary",
+ "subtitle": "Chapter eight. The ferry hall",
+ "clock": "21:00",
+ "begin": [
+  "set at_porch"
+ ],
+ "card": "The Harrow Ferry hasn't run for nineteen years. The hall's still there. It's got benches in it for two hundred, and a clock, and a sign that says PLEASE HAVE THE CORRECT STATEMENT READY. No. Fare. It says *fare*.",
+ "start_scene": "hall_porch",
+ "deadline": {
+  "time": "23:59",
+  "do": [
+   "outcome no_further"
+  ]
+ },
+ "seeds": [
+  [
+   "set k_knows"
+  ],
+  [
+   "set k_joined"
+  ],
+  [
+   "set k_told_inez"
+  ],
+  [
+   "set k_killed_moll"
+  ],
+  [
+   "set k_wrong_guest"
+  ],
+  [
+   "set k_told_vera_truth",
+   "set k_told_envelope",
+   "note z_ring",
+   "note z_date"
+  ],
+  [
+   "set k_sloane"
+  ],
+  [
+   "set k_told_inez_name"
+  ],
+  [
+   "add k_lied_on_record 5"
+  ],
+  [
+   "add k_slips 2"
+  ],
+  [
+   "note cl_rota",
+   "note cl_marriage",
+   "note cl_212"
+  ],
+  [
+   "note cl_cushion",
+   "note cl_paper"
+  ]
+ ]
+}

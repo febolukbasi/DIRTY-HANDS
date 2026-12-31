@@ -1,0 +1,535 @@
+{
+ "env": {
+  "sky": "#6c7c88",
+  "ambient": "#544c44",
+  "ambient_energy": 0.5,
+  "fog": 0.016,
+  "fog_color": "#a8a090",
+  "exposure": 1.02
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.0,
+    5.4
+   ],
+   "h": 3.2,
+   "wall": "wood_wall",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.7,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "strake_out",
+     "x_": {
+      "name": "The outer office",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": -1.6,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    },
+    {
+     "side": "n",
+     "x": 1.4,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -1.6,
+    1.9103999999999999,
+    -5.2
+   ],
+   "to": [
+    -0.96,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 7.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    1.4,
+    1.9103999999999999,
+    -5.2
+   ],
+   "to": [
+    0.84,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 7.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.4,
+    1.5,
+    1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.4,
+    1.35,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "rug_big",
+   "at": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "s": 0.9
+  },
+  {
+   "m": "desk",
+   "at": [
+    -0.2,
+    0.0,
+    -1.5
+   ]
+  },
+  {
+   "m": "lamp_table",
+   "at": [
+    0.45,
+    0.757,
+    -1.7
+   ],
+   "s": 0.8
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.2,
+    0.0,
+    -2.2
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.05,
+    0.0,
+    0.2
+   ],
+   "rot": 195.0,
+   "id": "chair",
+   "x": {
+    "name": "A chair",
+    "fixed": true,
+    "look": "It's come from the outer office. He'll have carried it in himself. He'd have said, \"Do not get up.\"",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "r": 0.45,
+      "note": "wh_chair"
+     }
+    ]
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    -0.05,
+    0.475,
+    0.2
+   ],
+   "rot": 15.0,
+   "id": "page",
+   "x": {
+    "name": "A typed page",
+    "look": "\"Silas Crane, formerly of the *Vesper Courier*...\" It's longer than it was.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.01,
+       0.02
+      ],
+      "r": 0.16,
+      "note": "wh_page"
+     }
+    ],
+    "open": {
+     "label": "Turn it over",
+     "note": "wh_stamp"
+    }
+   }
+  },
+  {
+   "m": "clip_paper",
+   "at": [
+    -0.25,
+    0.765,
+    -1.3
+   ],
+   "rot": 4.0,
+   "id": "statement",
+   "x": {
+    "name": "His own handwriting",
+    "look": "I'd never seen it before. It's quite a shy hand, for a man like that.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "wh_statement"
+     }
+    ]
+   }
+  },
+  {
+   "m": "tumbler",
+   "at": [
+    0.2,
+    0.757,
+    -1.25
+   ],
+   "id": "glass",
+   "x": {
+    "name": "A whisky glass",
+    "look": "It's his. It's still got a finger left in it.",
+    "smell": {
+     "say": "It smells of whisky, and under that of a garden.",
+     "note": "wh_glass"
+    }
+   }
+  },
+  {
+   "m": "adding_machine",
+   "at": [
+    -2.6,
+    0.75,
+    1.6
+   ],
+   "rot": 70.0,
+   "id": "dictating",
+   "x": {
+    "name": "A dictating machine",
+    "fixed": true,
+    "look": "You talk into the tube, and a girl on the second floor types it. He used to shout.",
+    "open": {
+     "label": "Lift the lid",
+     "note": "wh_dictating"
+    }
+   }
+  },
+  {
+   "m": "workbench",
+   "at": [
+    -2.6,
+    0.0,
+    1.6
+   ],
+   "rot": 60.0,
+   "s": 0.8
+  },
+  {
+   "m": "floor_dots",
+   "at": [
+    -1.9,
+    0.004,
+    0.35
+   ],
+   "id": "dots",
+   "aim": true,
+   "x": {
+    "name": "Spilt ash",
+    "fixed": true,
+    "look": "There's the card again. CAMERA TRIPOD, OURS. I wonder who keeps writing it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "wh_dots"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    -2.9,
+    0.0,
+    -2.5
+   ]
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    0.0,
+    1.6,
+    -2.66
+   ]
+  },
+  {
+   "m": "safe_x",
+   "at": [
+    2.8,
+    0.0,
+    -2.0
+   ],
+   "rot": -20.0,
+   "id": "lockbox",
+   "when": "habit:breakin",
+   "x": {
+    "name": "The safe that says FISHING",
+    "fixed": true,
+    "look": "There are scratches round the lock. They go from left to right, and they're light. They're *mine*. I haven't been here since Tuesday.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.3
+      ],
+      "r": 0.4,
+      "note": "wh_neat"
+     }
+    ],
+    "lock": {
+     "pins": 5,
+     "do": [
+      "note wh_gun",
+      "act forced_strake",
+      "method breakin 1"
+     ]
+    }
+   }
+  },
+  {
+   "m": "coat_button",
+   "at": [
+    0.9,
+    0.01,
+    -0.7
+   ],
+   "rot": 30.0,
+   "id": "button",
+   "aim": true,
+   "when": "habit:plant",
+   "x": {
+    "name": "A button",
+    "look": "It's off a cheap waistcoat. It's lying face up, where the light catches it, exactly where I'd have put it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.12,
+      "note": "wh_neat"
+     }
+    ]
+   }
+  },
+  {
+   "m": "clipboard",
+   "at": [
+    1.6,
+    0.0,
+    1.4
+   ],
+   "rot": 30.0,
+   "id": "scarfnote",
+   "aim": true,
+   "when": "habit:bluff",
+   "x": {
+    "name": "A constable's notes",
+    "look": "\"Suspect counts to three before each answer. *Cf. Crane, hearing of the 9th: a liar who's been told how to look honest.*\" They've learned that from me. So has somebody else.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.01,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "wh_neat"
+     }
+    ]
+   }
+  },
+  {
+   "m": "folder_x",
+   "at": [
+    -0.75,
+    0.757,
+    -1.4
+   ],
+   "rot": 14.0,
+   "id": "scene_report",
+   "when": [
+    "!habit:breakin",
+    "!habit:plant",
+    "!habit:bluff"
+   ],
+   "x": {
+    "name": "The sergeant's list",
+    "look": "A smudge of chalk on the wrong cuff. A pencil that's been sharpened by a left-handed person. A peppermint paper, folded twice. It's a lovely piece of work. You'd only need to be patient, and read it in order. It's been put *in* order.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.01,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "wh_neat"
+     }
+    ]
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "strake2",
+   "pose": "sit",
+   "at": [
+    -0.2,
+    0,
+    -2.15
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "head_turn": [
+    0.25,
+    0.0,
+    0.1
+   ],
+   "details": {
+    "head": {
+     "say": "He looks surprised. It's how you'd look if you'd found that you had one more thing to say."
+    },
+    "hand_r": {
+     "say": "The pen's still in it. There's ink all the way up to the ship on his ring."
+    }
+   },
+   "pocket": {
+    "say": "A letter, folded small. \"Kindly be available to correct your statement.\""
+   }
+  },
+  {
+   "who": "porter",
+   "pose": "stand",
+   "at": [
+    1.9,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_l": {
+     "say": "He's got a peppermint in it. He hasn't liked to eat it."
+    }
+   }
+  },
+  {
+   "who": "pell",
+   "pose": "cross",
+   "at": [
+    1.2,
+    0,
+    1.1
+   ],
+   "look_at_player": true,
+   "yaw": 40.0,
+   "details": {
+    "chest": {
+     "say": "He's got a rolled-up transcript in his pocket, and he's underlined it."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -1.7,
+    0,
+    1.0
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {}
+  }
+ ],
+ "on_enter": [
+  "silas: He's at his desk. He's still got the pen in his hand. The other chair's been moved. I'd know it across a field."
+ ],
+ "name": "Strake and Partners",
+ "ambience": [
+  "rain_window"
+ ],
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.6,
+   0,
+   1.9
+  ],
+  "yaw": 50.0
+ }
+}

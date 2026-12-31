@@ -1,0 +1,32 @@
+{
+ "name": "Somebody",
+ "voice": "",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.74,
+  "skin": "#c8a894",
+  "age": 0.6,
+  "width": 0.96,
+  "hair": "short",
+  "hair_c": "#6a665e",
+  "brow_thick": 0.4,
+  "iris": "#5a5a54",
+  "curl": 0.45,
+  "hat": "hat_felt",
+  "outfit": {
+   "kind": "coat",
+   "color": "#26282a",
+   "length": 0.3,
+   "legs": "#1e2022",
+   "shirt": "#8a8880"
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

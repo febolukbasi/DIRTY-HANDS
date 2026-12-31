@@ -1,0 +1,333 @@
+# SPOILERS. MAIN CHAPTER 7: OFF THE RECORD. The identity's provable now. Places: the stenographers' agency (the rota, the four copies), the Hotel Grand room six (Poole's room, stopped clock, everything on the right), and the ferry memorial/registry (Wren's marriage lines: "formerly Poole").
+# Poole's four proofs kept for ch8: cl_rota (who was out on each date), cl_marriage (wife formerly Poole), cl_case (tripod feet and cushion), cl_notes (fourth copies kept, page 212). Each counts as clean or tainted (his room can be got into with the maid's leave, or with a pick).
+# Whom he names, and whom he tells first: Rook, the newspaper, or Poole himself. No label is ever put on it.
+@case
+title: Off the Record
+subtitle: Chapter seven. Four people in a city
+clock: 09:30
+begin: set at_agency
+start: agency
+card: There was somebody who'd been in every room. He'd been there before I came in, and he'd been there when I left. I'd told him how to spell my name.
+@notes
+cl_rota: The agency's rota. Four stenographers. On every night that there's been a chair, three of them were working. It was the same one who wasn't.
+cl_four: Transcripts are typed in fours. For my hearings, somebody's been signing for the fourth copy. It's never been sold.
+cl_donot: The rule sheet, over the kettle. "Reporters do not contract. Reporters do not interpret. Reporters are not present."
+cl_ear: There's a card on the agency's wall. "MR POOLE sits to the witness's LEFT. Do not move his chair."
+cl_cushion: His case, in the cupboard. There's a tripod in it, with three little feet, and there's garden soil on one of them. The cushion's got yellow pollen on it.
+cl_marriage: The parish register. Tobias Wren, deckhand, to Ada Poole, spinster. One son. Ansel.
+cl_inquest: The inquest photograph, a bigger print. The man at the machine's looking at one of the witnesses. It's Tobias Wren. He's got the same chin.
+cl_paper: Nine years of a stenographer's rolls, tied up and labelled. They're not hearings. "PASK, H. STRAKE, A." They go back to seventeen years ago. He'd never destroy a record.
+cl_212: Page 212, the original. He's had it framed. It's on the wall on the right-hand side of the bed, where he'd see it.
+cl_mine: My obituary of Tobias Wren, cut out of the *Courier*. It's been folded and unfolded so often that it's come apart along the lines, and it's been mended with stamp paper.
+cl_tremor: His letters, over ten years. The signature gets smaller every year, and this spring it's begun to shake.
+cl_blank: There's one roll with no writing on it. The label says "POOLE, A."
+cl_pell_alibi: Lucian Pell was on the wireless, the night that Mrs Pask died. He was wrong about something, live, for forty minutes.
+cl_holl_alibi: Captain Holloway goes to the ferry memorial, every year, on the night. The sexton's seen him do it. He was there when Strake died.
+@concl
+poole | name | *! | cl_rota cl_ear cl_cushion cl_paper cl_four | It's Ansel Poole. He was in the room. He was in *all* of the rooms.
+pell7 | name | | cl_four cl_donot | It's Lucian Pell. He's got every word I've ever said.
+holl7 | name | | cl_inquest cl_212 | It's Holloway. He held the door for it.
+son | why7 | *! | cl_marriage cl_inquest cl_mine cl_212 | Tobias Wren was his father. He'd typed it. He sat there, and he typed the sentence that hanged him, and he didn't make a single mistake.
+mad | why7 | | cl_paper cl_donot | There's no reason. He just likes it.
+wants7 | need | *! | cl_blank cl_tremor cl_mine cl_paper | His hand's going, and there's a blank roll with his name on it. He wants somebody to take *his*.
+stop7 | need | | cl_tremor cl_rota | He's getting old. He'll stop by himself.
+@hints
+name: Don't look for who's strange. Look for who's *there*.;;Who's got a chair with a name on it?
+why7: Read me the marriage lines again.;;How old would the son have been?
+need: Why would a man keep a blank one?
+none: I'm not going to say anything. I'm going to stand here, and not say it.
+@report
+poole: ... He gets me a chair. Every time. I've been in that courtroom for eleven years, and he always gets me a *chair*.
+pell7: I'd need a bigger cell.
+holl7: He's weak. He isn't patient.
+son: Oh, God. He typed it. He'd have been *in the room*.
+mad: No. There's always something. You taught me that. You were insufferable about it.
+wants7: He picked you before he picked any of the others, didn't he? He picked you when you were twenty-three.
+stop7: They don't.
+@travel
+agency | The Vesper Shorthand Agency | when: !at_agency | do: time 10; set at_agency; clear at_hotel7; clear at_church; goto agency | say: It's four flights up, over a wig shop. There's a sound like rain on a tin roof. It's typing.
+hotel7 | The Hotel Grand, room six | when: !at_hotel7; note:cl_rota / note:cl_ear | do: time 10; set at_hotel7; clear at_agency; clear at_church; goto room_six | say: The clock outside room six still says twelve minutes past two. I look at my watch, and I look at the door. He's in court till five.
+church | St Brannock's, for the register | when: !at_church | do: time 10; set at_church; clear at_agency; clear at_hotel7; goto parish_room | say: It's the fishermen's church. They've got a list by the door, and it's mostly full.
+@talk quilter nerve=99 nolawyer
+> open
+quilter: Miss Quilter. I'm the agency. There's four of them, and there's me, and I'm the one who's *heard* of.
+> again
+quilter: Is it a hundred words, or more than a hundred words?
+> ask four | Tell me about the four.
+quilter: Mr Dace drinks. Miss Fenn's going to be married. Mr Orde's got a temper. {tell eyes_away} And there's Mr Poole. {jot cl_ear} I always have to count twice, to get to four.
+> ask rota | Can I see the rota?
+quilter: It's on the wall. Nobody's ever asked. {tell worry} Is something wrong with it?
+> ask copies | What happens to the fourth copy?
+quilter: It's sold, or it's pulped. {tell breath_hold} Yours are signed for. "A.P., for checking." He's so careful. {jot cl_four}
+> ask poole | What's he like?
+quilter: Mr Poole? {tell worry} He's... He's very... {tell eyes_away} It's awful. He's been here for thirty-one years. He gives me a plant at Christmas.
+silas: What sort of plant?
+quilter: The pink one. I'm not to let the cat near it. {do set quilter_plant}
+> ask case | Does he keep anything here? | when: note:cl_rota / note:cl_ear
+>> charm
+quilter: He's got a case in the cupboard. {tell swallow} I'll say that I'm lending you the *broom*. {do set case_ok}
+>> flatter | ask: You must be the only one who's ever noticed him.
+quilter: I suppose that I am. {tell breath_hold} It's in the cupboard. Take the key. I'd like somebody else to have looked. {do set case_ok}
+>> provoke
+quilter: I couldn't *possibly*. That's his. {tell shoulders_up}
+> fallback charm
+quilter: That's eleven words. I can't help it.
+> fallback provoke
+quilter: I've been shouted at by King's Counsel.
+> fallback flatter
+quilter: Oh, get on.
+> fallback silence
+quilter: (Behind her, somebody's typing. She's moving her lips to it.)
+> fallback lie
+quilter: Is that for the record?
+> show cl_tremor
+quilter: I thought that it was the pen. {tell swallow} I bought him a new pen.
+> show *
+quilter: I only do the bookings.
+@talk ada nolawyer
+> open
+ada: It's not locked. I'm only the sexton. I'm also the choir.
+> again
+ada: You'll want the register. They all want the register, and then they want a sit-down.
+> ask wren | Do you remember Tobias Wren?
+ada: I dug him. {tell eyes_away} We weren't supposed to, on account of how he went. I dug him at night, and I put him by the wall, and nobody's ever complained.
+> ask son | He had a son.
+ada: Quiet man, forty or so. He came to the grave with a notebook. {tell breath_hold} He asked me what the priest had *said*. There hadn't been a priest. He wrote that down.
+silas: Does he still come?
+ada: Every October. He brings his own chair. {do set son_visits}
+> ask captain | Does Captain Holloway come here?
+ada: On the night. He stands in the porch. {jot cl_holl_alibi} He was here a week last Wednesday, as well, crying. Till gone eleven. I made him some cocoa.
+> ask pell | Do you ever listen to the wireless?
+ada: I had that Pell on. {tell smile_late} Forty minutes, about that chair, the very night that Mrs Pask went. {jot cl_pell_alibi} He said that it was a sailor.
+> fallback charm
+ada: You want feeding.
+> fallback provoke
+ada: He's heard worse, in here.
+> fallback flatter
+ada: It's the acoustics.
+> fallback silence
+ada: That's what most people come for.
+> fallback lie
+ada: Not in *here*, dear.
+> show cl_212
+ada: That's all that it was? {tell swallow} One *page*?
+> show *
+ada: I'd ask the vicar. He's fishing.
+@talk mara nolawyer
+> open
+mara: I got a parcel, two years ago. Transcripts. "From a friend of accuracy." I made my *name* on that parcel. I've been trying to find out who sent it.
+> again
+mara: You know. Look at you. You *know*.
+> ask parcel | What else was in it?
+mara: One line. "You will want to be careful with the word *mystery*." {tell eyes_away} I thought that it was a crank. I named him, Silas. "The Guest". I gave him a *name*.
+> ask tell | (I could give it to her.) | when: believe:poole
+> choice Give her the name.
+mara: ... Who? {tell breath_hold} No. *Who*? There's a man who gets me a chair, and he... {tell hand_still} Oh, no.
+mara: It's the front page. {tell swallow} It's the front page tomorrow. You'd better be quick. {do set k_told_mara; set told_someone}
+> choice Tell her that it's nobody.
+mara: That's what I was afraid of. {tell worry}
+> fallback charm
+mara: Is that on the record?
+> fallback provoke
+mara: I'll quote that.
+> fallback flatter
+mara: I'm a very good journalist. I missed it, and I'm *very good*.
+> fallback silence
+mara: You used to be better at this.
+> fallback lie
+mara: I'll print it. I'll put "he said".
+> show cl_paper
+mara: He wrote them all *down*? {tell swallow} That's not evidence. That's... he's got better notes than me.
+> show *
+mara: I can't use that.
+@talk inez nolawyer
+> open
+inez: You asked me to come down to a church, and you've not made a joke yet. Go on, then.
+> again
+inez: I'm still here. I've sat down.
+> ask tell7 | (I could tell her who it is.) | when: 1 of believe:poole,believe:pell7,believe:holl7
+> choice Ansel Poole. | when: believe:poole
+inez: (She doesn't move for a bit. Then she looks at the end of the pew, and at the chair that's been put there.) {narr}
+inez: He asked me how my mother was. {tell swallow} In *March*. She'd had her eyes done.
+inez: What have we got that'd stand up? I don't want to know what's *true*. {do set k_told_inez_name; set told_someone}
+> choice Lucian Pell.
+inez: ... If you say so. {tell worry} I'll pick him up tonight. I'll have to bring a hat box. {do set named_pell; set told_someone}
+> choice Captain Holloway.
+inez: Do you know what you're asking me to do? {tell breath_hold} All right. If you're sure. Are you *sure*? {do set named_holl; set told_someone}
+> choice Not yet.
+inez: You're doing it again. {tell eyes_away} You're putting a cup on it. {do add k_lies_to_inez 1; add k_inez_suspects 1}
+> ask end7 | It's enough. | when: told_someone
+inez: The court rises at five. {tell breath_hold} He'll pack up his little machine. He always lets everyone else go first. {do set end_ready; clock 17:00}
+silas: I've got till five, then. {narr}
+> fallback charm
+inez: Not in church.
+> fallback provoke
+inez: Say it a bit louder. There's a dead bishop who missed it.
+> fallback flatter
+inez: It's a hat. It's raining.
+> fallback silence
+inez: Take your time.
+> fallback lie
+inez: He's listening. I meant Him. I didn't mean... God, now I'm doing it.
+> show cl_blank
+inez: He's got one ready for *himself*. {tell worry} That's the saddest thing I've ever seen, and I hate him.
+> show *
+inez: Will it stand up?
+@person quilter Miss Joan Quilter | alto_soft | clasp
+{"sex":"f","h":1.6,"skin":"#dfb8a4","age":0.56,"width":0.96,"cheek":1.06,"nose":1.08,"lips":0.95,"hair":"bun","hair_c":"#7a5a40","brow_thick":0.4,"iris":"#5a6a5a","curl":0.5,"outfit":{"kind":"dress","color":"#6a4a3a","length":0.32,"legs":"#2e2824","shoes":"#1c1816","collar_c":"#e0d6c2"}}
+Have I gone over my margin?;;I count people. It's a habit.;;Yes?
+@person ada Biddy Crewe | alto_soft | clasp
+{"sex":"f","h":1.62,"skin":"#cf9c82","age":0.7,"width":1.02,"cheek":1.0,"nose":1.15,"lips":0.9,"hair":"short","hair_c":"#a8a49a","brow_thick":0.5,"iris":"#5e6e7a","curl":0.6,"knuckle":0.6,"build":1.05,"outfit":{"kind":"coat","color":"#3a4438","length":0.34,"legs":"#2a2a26","shirt":"#b4ac98"}}
+It's soil. It's always soil.;;I'm measuring you. Sorry. It's a habit.;;Mm?
+@scene agency
+name The Vesper Shorthand Agency
+ambience clock rain_window
+floor_sound wood
+spawn 2.9,1.9,50
+enter silas: Three of the machines are going. The fourth's got its cover on. I look at the cover for a while.
+env sky=#7a8a94 ambient=#685c4a ambient_energy=0.56 fog=0.014 fog_color=#ccb088 exposure=1.05
+room 0,0 7.6x5.4 h=2.9 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.7 fill=door id=agency_out
+ name The stairs
+ travel Go down
+open n -2.2 fill=window_tall
+open n 0.0 fill=window_tall
+lamp -1.4,2.1,0.0 e=2.6 r=5
+lamp 1.8,2.1,-0.6 e=2.4 r=5
+lamp_ceiling -1.4,2.9,0.0
+lamp_ceiling 1.8,2.9,-0.6
+desk -2.4,0,-1.4
+typewriter -2.4,0.757,-1.4
+desk -0.4,0,-1.4
+typewriter -0.4,0.757,-1.4
+desk -2.4,0,0.9
+typewriter -2.4,0.757,0.9
+desk -0.4,0,0.9 id=his_desk
+ name The fourth desk
+ fixed
+ look It's got a cover on the machine, and a blotter that's never been blotted.
+stenotype -0.4,0.757,0.9
+bentwood_chair -0.4,0,1.6 rot=195
+clipboard -0.1,0.757,0.75 rot=10 id=letters
+ name His letters to the agency
+ look They're about paper, mostly.
+ open Put them in order | note cl_tremor
+wall_chart 1.4,1.5,-2.66 id=rota
+ name The rota
+ fixed
+ look It goes back two years. There are four names down the side. I read three of them, and I nearly walk away.
+ d 0,0,0,1.0 note cl_rota
+picture_frame 2.8,1.6,-2.66 s=0.6 id=rules
+ name A framed notice, over the kettle
+ look It's cross-stitch. Somebody's gone to a lot of trouble.
+ d 0,0,0,0.5 note cl_donot
+picture_frame -0.4,1.5,2.66 rot=180 s=0.45 id=earcard
+ name A card, pinned to the wall
+ look It's in Miss Quilter's writing. It's been there long enough to leave a mark.
+ d 0,0,0,0.4 note cl_ear
+cupboard_x 3.4,0,-1.4 rot=-90 id=cupboard
+ name A cupboard
+ fixed
+ look It's got four hooks in it, and there's a case on the fourth.
+ open Open his case | when: case_ok; !got_case | note cl_cushion | do: item ev_case; set got_case
+ lock 4 | note cl_cushion; item ev_case tainted; set got_case; act forced_agency; method breakin 1
+kettle 2.8,0.9,-2.3
+side_table 2.8,0.1,-2.3
+person quilter clasp 1.7,0.1 yaw=40
+ hand_r There's a rubber thimble on one finger. She's forgotten that she's got it on.
+person mara cross 2.3,1.3 yaw=60
+@scene room_six
+name The Hotel Grand, room six
+ambience rain_window
+floor_sound wood
+spawn 2.1,1.7,45
+enter silas: I've never been in a room that had so little to say. It isn't empty. It's been *edited*.
+env sky=#6a7a84 ambient=#5c564c ambient_energy=0.5 fog=0.012 fog_color=#b0a898 exposure=1.04
+room 0,0 5.6x4.8 h=2.9 wall=plaster_cream floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.5 fill=door id=six_out
+ name The corridor
+ travel Go
+open n 1.2 fill=window_tall
+lamp 1.0,1.5,-1.8 e=2.4 r=4.5
+lamp -0.4,2.2,0.4 e=1.6 r=4
+bed_iron -1.6,0,-1.2
+side_table -0.6,0,-2.0
+night_light -0.6,0.6,-2.0
+frame_big -2.76,1.4,-0.3 rot=90 s=0.5 id=framed
+ name A page, in a frame
+ look It's the only thing on the walls. It isn't a picture.
+ d 0,0,0,0.5 note cl_212
+bentwood_chair 0.6,0,0.1 rot=15 id=his_chair
+ name A chair
+ look It's his own. It's facing the bed, or the wall. No. It's facing where you'd come in, if you came in on his left.
+desk 1.0,0,-2.0
+folder_x 0.8,0.757,-1.95 rot=8 id=cutting
+ name A cutting, in a folder
+ look I know the typeface before I know the words.
+ open Unfold it | note cl_mine
+trunk_box -2.2,0,1.5 rot=90 id=rolls
+ name A trunk
+ fixed
+ look It's got a label on it. "CLOSED."
+ open Ask the maid to stay in the doorway, and lift the lid | when: !got_rolls | note cl_paper | do: item ev_rolls; set got_rolls; time 15
+ lock 5 | note cl_paper; item ev_rolls tainted; set got_rolls; act forced_room_six; method breakin 1
+adding_machine 1.4,0.757,-2.0 s=0.5 rot=-10 id=blank
+ name A roll of paper, in a clip
+ look It's new. It's on the desk by itself, like a place setting.
+ d 0,0.05,0,0.3 note cl_blank
+plant 2.4,0,-1.9 id=pink
+ name A pink plant
+ fixed
+ look It's the healthiest thing in the hotel.
+mantel_clock 2.5,1.0,0.4 rot=-90 s=0.8
+side_table 2.55,0.4,0.4 rot=-90
+@scene parish_room
+name St Brannock's, by the harbor
+ambience rain_window sea
+floor_sound stone
+spawn 2.9,2.4,45
+enter silas: There's a model of a boat hanging from the roof, for luck. It isn't the Harrow Ferry. Somebody's asked for that one to be taken down.
+env sky=#6a7c88 ambient=#6e6a5e ambient_energy=0.62 fog=0.02 fog_color=#c0b49a exposure=1.05
+room 0,0 7.6x6.6 h=4.2 wall=plaster_cream floor=tile_floor ceil=wood_dark
+open e 2.2 fill=door id=church_out
+ name The porch
+ travel Go out
+open n -1.6 fill=window_tall light=10
+open n 1.6 fill=window_tall light=10
+lamp -2.8,1.6,-2.2 e=2.6 r=5
+lamp 1.2,2.6,0.2 e=3.0 r=7
+lamp -1.6,2.6,1.6 e=2.0 r=6
+candle_ring 0.0,0,-2.6
+pew -1.4,0,0.4
+pew -1.4,0,1.6
+pew 1.6,0,0.4
+lectern 0.0,0,-1.6
+guest_book 0.0,1.08,-1.6 id=register
+ name The parish register
+ look It's births, marriages and deaths, all in the one book. It saves carrying.
+ open Find WREN, marriages | note cl_marriage
+picture_frame -3.76,1.5,-1.0 rot=90 id=photo
+ name The inquest photograph
+ look It's a better print than the harbor office's. You can see all of the faces.
+ d 0,0,0,0.6 note cl_inquest
+wreath 3.7,1.4,-0.6 rot=-90
+bentwood_chair 3.0,0,0.2 rot=-75 id=spare
+ name A chair at the end of the pew
+ fixed
+ look It's for whoever's late.
+person ada clasp -2.6,-0.8 yaw=50
+ hand_r It's a gravedigger's hand. It's very gentle with the candles.
+person inez pockets 1.6,-0.6 yaw=40
+@events
+17:00 | when: named_pell / named_holl | do: outcome wrong
+17:00 | when: k_told_inez_name | do: outcome told
+17:00 | when: k_told_mara | do: outcome printed
+17:00 | when: believe:poole | do: outcome alone
+@deadline
+17:01 | outcome open
+@outcomes
+told | NOTHING TO REPORT | A spokesman for the police said that there was nothing to report. He was asked twice. | He knew a name, and he told one person, and she didn't write it down. | after: set k_ch7; set k_knows
+alone | NOTHING TO REPORT | A spokesman for the police said that there was nothing to report. | He knew a name, and he kept it. He was getting good at that. | after: set k_ch7; set k_knows; set k_alone
+printed | WE NAME THE GUEST | The *Courier* can reveal the name of the man who's sat with fourteen people. Most of our readers have met him. None of them will remember. | He gave it to the newspaper. It's what he'd have done when he was twenty-three. | after: set k_ch7; set k_knows; set k_printed_name
+wrong | "THE GUEST" ARRESTED | A well-known figure was arrested last night in connection with fourteen murders. A stenographer took down the charge. | He named a man. It was taken down exactly as he said it. | after: set k_ch7; set k_wrong_guest; set k_wrong_jailed
+open | FOURTEEN CHAIRS, NO NAME | The police say that they have no name. They've been saying it for two years. | He'd had it in his hand all day. He'd thought that it was a page with nothing on it. | after: set k_ch7

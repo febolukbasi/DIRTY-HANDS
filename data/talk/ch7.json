@@ -1,0 +1,455 @@
+{
+ "quilter": {
+  "nerve": 99,
+  "open": [
+   "quilter: Miss Quilter. I'm the agency. There's four of them, and there's me, and I'm the one who's *heard* of."
+  ],
+  "again": [
+   "quilter: Is it a hundred words, or more than a hundred words?"
+  ],
+  "topics": [
+   {
+    "id": "four",
+    "ask": "Tell me about the four.",
+    "lines": [
+     {
+      "t": "quilter: Mr Dace drinks. Miss Fenn's going to be married. Mr Orde's got a temper. And there's Mr Poole. I always have to count twice, to get to four.",
+      "tell": "eyes_away",
+      "jot": "cl_ear"
+     }
+    ]
+   },
+   {
+    "id": "rota",
+    "ask": "Can I see the rota?",
+    "lines": [
+     {
+      "t": "quilter: It's on the wall. Nobody's ever asked. Is something wrong with it?",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "copies",
+    "ask": "What happens to the fourth copy?",
+    "lines": [
+     {
+      "t": "quilter: It's sold, or it's pulped. Yours are signed for. \"A.P., for checking.\" He's so careful.",
+      "tell": "breath_hold",
+      "jot": "cl_four"
+     }
+    ]
+   },
+   {
+    "id": "poole",
+    "ask": "What's he like?",
+    "lines": [
+     {
+      "t": "quilter: Mr Poole? He's... He's very... It's awful. He's been here for thirty-one years. He gives me a plant at Christmas.",
+      "tell": "eyes_away"
+     },
+     "silas: What sort of plant?",
+     {
+      "t": "quilter: The pink one. I'm not to let the cat near it.",
+      "do": [
+       "set quilter_plant"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "case",
+    "ask": "Does he keep anything here?",
+    "when": {
+     "any": [
+      "note:cl_rota",
+      "note:cl_ear"
+     ]
+    },
+    "lines": [],
+    "press": {
+     "charm": {
+      "lines": [
+       {
+        "t": "quilter: He's got a case in the cupboard. I'll say that I'm lending you the *broom*.",
+        "tell": "swallow",
+        "do": [
+         "set case_ok"
+        ]
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "You must be the only one who's ever noticed him.",
+      "lines": [
+       {
+        "t": "quilter: I suppose that I am. It's in the cupboard. Take the key. I'd like somebody else to have looked.",
+        "tell": "breath_hold",
+        "do": [
+         "set case_ok"
+        ]
+       }
+      ]
+     },
+     "provoke": {
+      "lines": [
+       {
+        "t": "quilter: I couldn't *possibly*. That's his.",
+        "tell": "shoulders_up"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "quilter: That's eleven words. I can't help it."
+   ],
+   "provoke": [
+    "quilter: I've been shouted at by King's Counsel."
+   ],
+   "flatter": [
+    "quilter: Oh, get on."
+   ],
+   "silence": [
+    "quilter: (Behind her, somebody's typing. She's moving her lips to it.)"
+   ],
+   "lie": [
+    "quilter: Is that for the record?"
+   ]
+  },
+  "show": {
+   "cl_tremor": {
+    "lines": [
+     {
+      "t": "quilter: I thought that it was the pen. I bought him a new pen.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "quilter: I only do the bookings."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "ada": {
+  "nerve": 99,
+  "open": [
+   "ada: It's not locked. I'm only the sexton. I'm also the choir."
+  ],
+  "again": [
+   "ada: You'll want the register. They all want the register, and then they want a sit-down."
+  ],
+  "topics": [
+   {
+    "id": "wren",
+    "ask": "Do you remember Tobias Wren?",
+    "lines": [
+     {
+      "t": "ada: I dug him. We weren't supposed to, on account of how he went. I dug him at night, and I put him by the wall, and nobody's ever complained.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "son",
+    "ask": "He had a son.",
+    "lines": [
+     {
+      "t": "ada: Quiet man, forty or so. He came to the grave with a notebook. He asked me what the priest had *said*. There hadn't been a priest. He wrote that down.",
+      "tell": "breath_hold"
+     },
+     "silas: Does he still come?",
+     {
+      "t": "ada: Every October. He brings his own chair.",
+      "do": [
+       "set son_visits"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "captain",
+    "ask": "Does Captain Holloway come here?",
+    "lines": [
+     {
+      "t": "ada: On the night. He stands in the porch. He was here a week last Wednesday, as well, crying. Till gone eleven. I made him some cocoa.",
+      "jot": "cl_holl_alibi"
+     }
+    ]
+   },
+   {
+    "id": "pell",
+    "ask": "Do you ever listen to the wireless?",
+    "lines": [
+     {
+      "t": "ada: I had that Pell on. Forty minutes, about that chair, the very night that Mrs Pask went. He said that it was a sailor.",
+      "tell": "smile_late",
+      "jot": "cl_pell_alibi"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "ada: You want feeding."
+   ],
+   "provoke": [
+    "ada: He's heard worse, in here."
+   ],
+   "flatter": [
+    "ada: It's the acoustics."
+   ],
+   "silence": [
+    "ada: That's what most people come for."
+   ],
+   "lie": [
+    "ada: Not in *here*, dear."
+   ]
+  },
+  "show": {
+   "cl_212": {
+    "lines": [
+     {
+      "t": "ada: That's all that it was? One *page*?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "ada: I'd ask the vicar. He's fishing."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "mara": {
+  "nerve": 99,
+  "open": [
+   "mara: I got a parcel, two years ago. Transcripts. \"From a friend of accuracy.\" I made my *name* on that parcel. I've been trying to find out who sent it."
+  ],
+  "again": [
+   "mara: You know. Look at you. You *know*."
+  ],
+  "topics": [
+   {
+    "id": "parcel",
+    "ask": "What else was in it?",
+    "lines": [
+     {
+      "t": "mara: One line. \"You will want to be careful with the word *mystery*.\" I thought that it was a crank. I named him, Silas. \"The Guest\". I gave him a *name*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "tell",
+    "ask": "(I could give it to her.)",
+    "when": "believe:poole",
+    "choices": [
+     {
+      "label": "Give her the name.",
+      "lines": [
+       {
+        "t": "mara: ... Who? No. *Who*? There's a man who gets me a chair, and he... Oh, no.",
+        "tell": "hand_still"
+       },
+       {
+        "t": "mara: It's the front page. It's the front page tomorrow. You'd better be quick.",
+        "tell": "swallow",
+        "do": [
+         "set k_told_mara",
+         "set told_someone"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Tell her that it's nobody.",
+      "lines": [
+       {
+        "t": "mara: That's what I was afraid of.",
+        "tell": "worry"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "mara: Is that on the record?"
+   ],
+   "provoke": [
+    "mara: I'll quote that."
+   ],
+   "flatter": [
+    "mara: I'm a very good journalist. I missed it, and I'm *very good*."
+   ],
+   "silence": [
+    "mara: You used to be better at this."
+   ],
+   "lie": [
+    "mara: I'll print it. I'll put \"he said\"."
+   ]
+  },
+  "show": {
+   "cl_paper": {
+    "lines": [
+     {
+      "t": "mara: He wrote them all *down*? That's not evidence. That's... he's got better notes than me.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "mara: I can't use that."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: You asked me to come down to a church, and you've not made a joke yet. Go on, then."
+  ],
+  "again": [
+   "inez: I'm still here. I've sat down."
+  ],
+  "topics": [
+   {
+    "id": "tell7",
+    "ask": "(I could tell her who it is.)",
+    "when": {
+     "count": 1,
+     "of": [
+      "believe:poole",
+      "believe:pell7",
+      "believe:holl7"
+     ]
+    },
+    "choices": [
+     {
+      "label": "Ansel Poole.",
+      "when": "believe:poole",
+      "lines": [
+       {
+        "t": "inez: (She doesn't move for a bit. Then she looks at the end of the pew, and at the chair that's been put there.)",
+        "narr": true
+       },
+       {
+        "t": "inez: He asked me how my mother was. In *March*. She'd had her eyes done.",
+        "tell": "swallow"
+       },
+       {
+        "t": "inez: What have we got that'd stand up? I don't want to know what's *true*.",
+        "do": [
+         "set k_told_inez_name",
+         "set told_someone"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Lucian Pell.",
+      "lines": [
+       {
+        "t": "inez: ... If you say so. I'll pick him up tonight. I'll have to bring a hat box.",
+        "tell": "worry",
+        "do": [
+         "set named_pell",
+         "set told_someone"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Captain Holloway.",
+      "lines": [
+       {
+        "t": "inez: Do you know what you're asking me to do? All right. If you're sure. Are you *sure*?",
+        "tell": "breath_hold",
+        "do": [
+         "set named_holl",
+         "set told_someone"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Not yet.",
+      "lines": [
+       {
+        "t": "inez: You're doing it again. You're putting a cup on it.",
+        "tell": "eyes_away",
+        "do": [
+         "add k_lies_to_inez 1",
+         "add k_inez_suspects 1"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "end7",
+    "ask": "It's enough.",
+    "when": "told_someone",
+    "lines": [
+     {
+      "t": "inez: The court rises at five. He'll pack up his little machine. He always lets everyone else go first.",
+      "tell": "breath_hold",
+      "do": [
+       "set end_ready",
+       "clock 17:00"
+      ]
+     },
+     {
+      "t": "silas: I've got till five, then.",
+      "narr": true
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Not in church."
+   ],
+   "provoke": [
+    "inez: Say it a bit louder. There's a dead bishop who missed it."
+   ],
+   "flatter": [
+    "inez: It's a hat. It's raining."
+   ],
+   "silence": [
+    "inez: Take your time."
+   ],
+   "lie": [
+    "inez: He's listening. I meant Him. I didn't mean... God, now I'm doing it."
+   ]
+  },
+  "show": {
+   "cl_blank": {
+    "lines": [
+     {
+      "t": "inez: He's got one ready for *himself*. That's the saddest thing I've ever seen, and I hate him.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "inez: Will it stand up?"
+    ]
+   }
+  },
+  "no_lawyer": true
+ }
+}

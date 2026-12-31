@@ -248,7 +248,7 @@
  ],
  "name": "Tarn Row, the end house",
  "ambience": [
-  "room_tone"
+  "cold_hum"
  ],
  "floor_sound": "wood",
  "spawn": {

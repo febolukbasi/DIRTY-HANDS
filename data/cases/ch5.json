@@ -1,0 +1,179 @@
+{
+ "notes": {
+  "of_script": "A transcript of a conversation between me and *him*, on the Harrow pier, at eleven tonight. It hasn't happened. I'd have said every word of it.",
+  "of_offer": "Page two. \"THE GUEST: You listen, Mr Crane. There are only two of us who do. I should like to be read by somebody. MR CRANE: (No audible response.)\"",
+  "of_blank": "On page three, the answers have been left blank. He's left the right amount of room for them.",
+  "of_lock": "The lock hasn't been touched. My spare key's on its nail. It's been hung up the other way round.",
+  "of_cup": "My cup's been washed. The kettle's been filled, for one.",
+  "of_della": "Page two, near the bottom. \"THE GUEST: She was not frightened. I should like you to have that. She corrected my spelling.\"",
+  "of_inez_script": "Rook says that he's got it all right but for one thing. \"You'd have made a joke by now. He's left out the joke.\"",
+  "of_cards": "A stack of typed cards, tied up with string, on the other chair. He won't talk to me. He's written it all down, in case he forgot.",
+  "of_figure": "Somebody's standing at the far end of the pier, in a hat, in the rain. He's got his head a bit on one side. He's too far off to be anybody.",
+  "of_wreath": "Fourteen names on the ferry memorial. Someone's scratched in a fifteenth, very neatly. T. WREN."
+ },
+ "conclusions": [
+  {
+   "id": "invite",
+   "question": "what",
+   "statement": "It's a job. He wants somebody to check his work.",
+   "from": [
+    "of_script",
+    "of_offer",
+    "of_cards",
+    "of_blank"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "threat",
+   "question": "what",
+   "statement": "It's a threat. He's showing me that he can get in.",
+   "from": [
+    "of_script",
+    "of_lock"
+   ]
+  },
+  {
+   "id": "lonely",
+   "question": "why5",
+   "statement": "He's lonely. God help us both. He's washed up my cup.",
+   "from": [
+    "of_offer",
+    "of_cup",
+    "of_figure",
+    "of_della"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "trap",
+   "question": "why5",
+   "statement": "It's a trap, and I'm supposed to be clever enough to walk into it.",
+   "from": [
+    "of_lock",
+    "of_figure"
+   ]
+  }
+ ],
+ "hints": {
+  "what": [
+   "inez: If I'd got this through the door, I'd think that he wanted something.",
+   "inez: Read me the bit where you don't say anything."
+  ],
+  "why5": [
+   "inez: He filled your kettle. Who does that?"
+  ],
+  "none": [
+   "inez: You don't have to decide it out loud."
+  ]
+ },
+ "report": {
+  "invite": "inez: And you're thinking about it. No. Don't tell me. You're thinking about it.",
+  "threat": "inez: He's had two years to hurt you. He's done the *washing-up*.",
+  "lonely": "inez: I'd worked that out about one of you.",
+  "trap": "inez: Then it's a very comfortable one. I'd check it for biscuits."
+ },
+ "outcomes": {
+  "sat": {
+   "title": "A QUIET NIGHT",
+   "press": "Nothing was reported from the harbor last night. A chair was found on the Harrow pier this morning, and handed in.",
+   "line": "He was asked to sit down, and he sat.",
+   "after": [
+    "set k_ch5"
+   ]
+  },
+  "told": {
+   "title": "A QUIET NIGHT",
+   "press": "Nothing was reported from the harbor last night. A policewoman walked home along the front at two in the morning, without an umbrella.",
+   "line": "He was asked to sit down, and he sat. He had told one other person.",
+   "after": [
+    "set k_ch5"
+   ]
+  },
+  "refused": {
+   "title": "SMALL FIRE, UPPER FLOOR",
+   "press": "A resident reported a smell of burning paper last night. There was no damage.",
+   "line": "He was made an offer, and he burned it. He'd read it first.",
+   "after": [
+    "set k_ch5",
+    "set k_refused"
+   ]
+  },
+  "stayed": {
+   "title": "A QUIET NIGHT",
+   "press": "Nothing was reported from the harbor last night.",
+   "line": "He was expected at eleven. Somebody waited for him in the rain until ten past, and wrote down the time.",
+   "after": [
+    "set k_ch5",
+    "set k_refused"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "home5",
+   "label": "Home",
+   "when": "!at_home5",
+   "do": [
+    "time 14",
+    "set at_home5",
+    "clear at_pier",
+    "clear at_rook",
+    "goto offer_flat"
+   ],
+   "say": "The third-floor bulb's been replaced. I don't like it."
+  },
+  {
+   "id": "rook",
+   "label": "Rook's flat, Cooper Street",
+   "when": "!at_rook",
+   "do": [
+    "time 14",
+    "set at_rook",
+    "clear at_pier",
+    "clear at_home5",
+    "goto rook_flat"
+   ],
+   "say": "There's a light on. She's got a bed, a mangle, and one good chair."
+  },
+  {
+   "id": "pier",
+   "label": "The Harrow pier",
+   "when": [
+    "!at_pier",
+    "note:of_script"
+   ],
+   "do": [
+    "time 24",
+    "set at_pier",
+    "clear at_home5",
+    "clear at_rook",
+    "goto harrow_pier"
+   ],
+   "say": "The last tram stops half a mile short. The driver asks if I'm all right for getting back."
+  }
+ ],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Offer",
+ "subtitle": "Chapter five. A conversation at eleven",
+ "clock": "20:30",
+ "begin": [
+  "set at_home5"
+ ],
+ "card": "I'd left my chair square to the table. There was some paper on it. It was typed, and set out like a transcript, with the date at the top. It was today's date. The time was eleven o'clock, and it was only half past eight.",
+ "start_scene": "offer_flat",
+ "deadline": {
+  "time": "23:59",
+  "do": [
+   "outcome stayed"
+  ]
+ }
+}

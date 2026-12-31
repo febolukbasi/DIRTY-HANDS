@@ -1,0 +1,491 @@
+{
+ "gil": {
+  "nerve": 99,
+  "open": [
+   "gil: Gil Sallow. I'm on bail. They've said not to leave town, but I've only ever *seen* the one."
+  ],
+  "again": [
+   "gil: It's going to go. It's definitely going to go."
+  ],
+  "topics": [
+   {
+    "id": "when",
+    "ask": "Where were you on Friday, at eight?",
+    "lines": [
+     {
+      "t": "gil: Here! I *won*! It's never happened before. I had to sit down.",
+      "tell": "smile_late",
+      "jot": "di_gil"
+     }
+    ]
+   },
+   {
+    "id": "in",
+    "ask": "What have they got you for?",
+    "lines": [
+     {
+      "t": "gil: A safe, on Friday, at eight. I told them, I was winning. They said that nobody wins. It's four years, with my record.",
+      "tell": "shoulders_up",
+      "jot": "di_why"
+     }
+    ]
+   },
+   {
+    "id": "proof",
+    "ask": "Can you prove it?",
+    "lines": [
+     {
+      "t": "gil: There's a photo comes out. I've kept it by, in the change box, so that I don't bend it. You can hold it. Mind the corners.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "warn",
+    "ask": "Gil. Take that strip to Sergeant Rook. Today.",
+    "when": [
+     "note:di_photo",
+     "!strip_gone"
+    ],
+    "lines": [
+     {
+      "t": "gil: Why? Is it worth something? You've gone a funny colour.",
+      "tell": "worry",
+      "do": [
+       "set gil_warned",
+       "set k_gil_safe",
+       "add k_slips 1"
+      ]
+     },
+     {
+      "t": "silas: There was a man in a deck chair, on the other side of the glass, with a newspaper. When I looked again there was only the chair.",
+      "narr": true
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "gil: Have a penny."
+   ],
+   "provoke": [
+    "gil: I'd be frightened, but I'm *winning*."
+   ],
+   "flatter": [
+    "gil: I've got a system. I put them in the slot."
+   ],
+   "silence": [
+    "gil: ...There! No."
+   ],
+   "lie": [
+    "gil: Is it? Blimey."
+   ]
+  },
+  "show": {
+   "di_photo": {
+    "lines": [
+     {
+      "t": "gil: That's my winning face. My mum's asked for a copy.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "gil: I don't do reading."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "moll": {
+  "nerve": 99,
+  "open": [
+   "moll: Come in, dear. Mind the cat. There isn't a cat. I like people to be careful. Are you from the court?"
+  ],
+  "again": [
+   "moll: You've got a kind back. I was watching you go down the stairs."
+  ],
+  "topics": [
+   {
+    "id": "call",
+    "ask": "Who are you expecting?",
+    "lines": [
+     {
+      "t": "moll: The gentleman from the court. He rang on Monday.",
+      "jot": "di_moll_call"
+     },
+     {
+      "t": "moll: He said would I care to correct my statement, and I said, \"I thought you'd never ask.\"",
+      "jot": "di_moll_ready"
+     }
+    ]
+   },
+   {
+    "id": "gates",
+    "ask": "What would you correct?",
+    "lines": [
+     {
+      "t": "moll: I said that the gates were open. I'd got the key in my glove. It left a mark. It isn't there any more, but I look.",
+      "tell": "swallow",
+      "jot": "di_moll_gates"
+     }
+    ]
+   },
+   {
+    "id": "wren",
+    "ask": "And Tobias Wren?",
+    "when": "note:di_moll_gates",
+    "lines": [
+     {
+      "t": "moll: He asked me three times. I told him to put it in writing. He'd very nice handwriting, too. I expect that he'd have done it, if there'd been time.",
+      "tell": "breath_hold",
+      "jot": "di_moll_wren"
+     }
+    ]
+   },
+   {
+    "id": "inquest",
+    "ask": "What do you remember about the inquest?",
+    "lines": [
+     {
+      "t": "moll: How *warm* it was. We all said our bit. Nobody looked at anybody. There was a quiet man with one of those machines. He was crying. He never stopped typing.",
+      "tell": "eyes_away",
+      "jot": "di_ear"
+     },
+     "silas: What did he look like?",
+     "moll: He looked like somebody's son, dear."
+    ]
+   },
+   {
+    "id": "know",
+    "ask": "Do you know what'll happen, if you see him?",
+    "lines": [
+     {
+      "t": "moll: I'm eighty-one. I've read the papers. I know what the chair's for. I'd still like to say it to somebody.",
+      "tell": "smile_late",
+      "do": [
+       "set moll_knows"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "take",
+    "ask": "Then say it to me.",
+    "when": "moll_knows",
+    "choices": [
+     {
+      "label": "Sit in the chair, and take it down.",
+      "lines": [
+       {
+        "t": "moll: (She says it. It takes forty minutes. She gets to the end, and she takes off her hat.)",
+        "narr": true
+       },
+       {
+        "t": "moll: There. That's what happened. Have you got it all, dear?",
+        "tell": "breath_hold"
+       },
+       {
+        "t": "silas: I'd got it all. I'd got the pencil in my right hand and I'd stopped looking at her about ten minutes in. I was only listening. I noticed that I was leaning forward.",
+        "narr": true,
+        "do": [
+         "set took_statement",
+         "set k_took_statement",
+         "time 40"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Not in that chair. Sit with her on the bed.",
+      "lines": [
+       {
+        "t": "moll: That's friendlier. (She says it. It takes an hour, since she keeps stopping to pat my hand.)",
+        "tell": "smile_late",
+        "narr": true
+       },
+       {
+        "t": "silas: I'd got it all. I hadn't written any of it down.",
+        "narr": true,
+        "do": [
+         "set took_statement",
+         "set sat_bed",
+         "set k_kind_statement",
+         "add k_slips 1",
+         "time 60"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "go",
+    "ask": "You've got to leave. Tonight.",
+    "when": "took_statement",
+    "choices": [
+     {
+      "label": "There's a policewoman downstairs, buying humbugs.",
+      "lines": [
+       {
+        "t": "moll: Is she the big one? I like her. Well. I'll get my other hat.",
+        "do": [
+         "set k_moll_alive",
+         "add k_slips 1",
+         "act moved_moll",
+         "outcome saved"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Finish your tea. I'll be back.",
+      "lines": [
+       {
+        "t": "moll: You're a good boy. You take your time.",
+        "do": [
+         "time 30"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "moll: You remind me of a bishop."
+   ],
+   "provoke": [
+    "moll: That's all right, dear. Let it out."
+   ],
+   "flatter": [
+    "moll: It's only the hat."
+   ],
+   "silence": [
+    "moll: (She pats the cushion, and she waits. She's very good at it.)"
+   ],
+   "lie": [
+    "moll: I said that sort of thing, too. It's all right for a year or two."
+   ]
+  },
+  "show": {
+   "di_twig": {
+    "lines": [
+     {
+      "t": "moll: Oh, that's pretty. It's not for a buttonhole, is it?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "di_list": {
+    "lines": [
+     {
+      "t": "moll: That's Harold. That's Dr Finn. That's me. He's spelled me right. They mostly put a U.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "moll: I've not got my glasses, dear."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Shut the door. Is that rain, or are you sweating?"
+  ],
+  "again": [
+   "inez: It's still me."
+  ],
+  "topics": [
+   {
+    "id": "mangle",
+    "ask": "How's the mangle?",
+    "when": "k_told_inez",
+    "lines": [
+     {
+      "t": "inez: ... (She lets out a breath. I don't think she'd noticed that she was holding it.)",
+      "narr": true
+     },
+     {
+      "t": "inez: It's still here. So are you. All right. What's he asked for?",
+      "tell": "breath_hold",
+      "do": [
+       "set mangle_asked"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "nothing",
+    "ask": "Nothing. I was passing.",
+    "when": [
+     "k_joined",
+     "!k_told_inez"
+    ],
+    "lines": [
+     {
+      "t": "inez: Cooper Street isn't on the way to anywhere. You've been \"passing\" three times this week.",
+      "tell": "worry",
+      "do": [
+       "add k_lies_to_inez 1"
+      ]
+     },
+     {
+      "t": "silas: \"One: there is a detail that she has missed. Do not tell her.\" I'd thought that'd be the easy one.",
+      "narr": true,
+      "do": [
+       "set kept_from_rook"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "list",
+    "ask": "There's a list. She's the last name on it.",
+    "when": "note:di_list",
+    "choices": [
+     {
+      "label": "Tell her here, by the mangle, with the water running.",
+      "lines": [
+       {
+        "t": "inez: Eleven. We've got files on six of them. We called them *natural*.",
+        "tell": "breath_hold",
+        "do": [
+         "set rook_knows_list"
+        ]
+       },
+       {
+        "t": "inez: I won't write it down. I've got a notebook, and I'm not writing it down. That's a first.",
+        "tell": "eyes_away"
+       }
+      ]
+     },
+     {
+      "label": "Make a proper statement. She'll need it for the file.",
+      "lines": [
+       {
+        "t": "inez: Sign there. That'll be typed up in the morning, in fours.",
+        "tell": "swallow"
+       },
+       {
+        "t": "silas: I'd signed it before I heard what she'd said.",
+        "narr": true,
+        "do": [
+         "set rook_knows_list",
+         "add k_slips 1"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "stage",
+    "ask": "If she dies, he'll come and look at his handiwork. She could *die*.",
+    "when": [
+     "rook_knows_list",
+     "k_told_inez"
+    ],
+    "lines": [
+     {
+      "t": "inez: Bunny would do it. She'd be thrilled. She's been wanting a live one for years.",
+      "tell": "smile_late"
+     },
+     "inez: An ambulance, a sheet, and a notice in the *Courier*. You'd have to write the notice.",
+     {
+      "t": "silas: I'd have to make it true. He'd know.",
+      "narr": true,
+      "do": [
+       "set stage_ready"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "team",
+    "ask": "Then we get her out.",
+    "when": [
+     "rook_knows_list",
+     "!k_joined"
+    ],
+    "lines": [
+     {
+      "t": "inez: I've been in that sweet shop since two. I've had to buy a *pound* of humbugs. Get her to come down, and I'll do the rest.",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   {
+    "id": "gone",
+    "ask": "You've gone quiet.",
+    "when": "kept_from_rook",
+    "lines": [
+     {
+      "t": "inez: I had a word with the captain. About nothing. About leave.",
+      "tell": "hand_still",
+      "lie": 0.7
+     },
+     {
+      "t": "silas: She'd got a folder on the table, and this time the cup wasn't on the name.",
+      "narr": true,
+      "do": [
+       "set k_file_open",
+       "add k_inez_suspects 1"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: No."
+   ],
+   "provoke": [
+    "inez: You're hoping that I'll throw you out. It'd be easier."
+   ],
+   "flatter": [
+    "inez: Stop it, and tell me."
+   ],
+   "silence": [
+    "inez: I can hear you *deciding* things."
+   ],
+   "lie": [
+    {
+     "t": "inez: All right. If that's what you want me to have.",
+     "tell": "worry"
+    }
+   ]
+  },
+  "show": {
+   "di_twig": {
+    "lines": [
+     {
+      "t": "inez: \"Exhibit 1.\" He's labelled the *murder weapon*. Before.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "di_photo": {
+    "lines": [
+     {
+      "t": "inez: That gets Gil off. That's a terrible face. Where did you... Why've *you* got it?",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "inez: Put it down there. Not on the ironing."
+    ]
+   }
+  },
+  "no_lawyer": true
+ }
+}

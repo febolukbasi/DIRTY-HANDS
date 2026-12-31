@@ -1,0 +1,37 @@
+{
+ "name": "Aubrey Strake",
+ "voice": "",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.82,
+  "skin": "#d8ab94",
+  "age": 0.7,
+  "width": 1.0,
+  "jaw": 1.04,
+  "chin": 1.1,
+  "nose": 1.16,
+  "lips": 0.8,
+  "hair": "slick",
+  "hair_c": "#dcd8d0",
+  "brow_thick": 0.6,
+  "iris": "#6a7c8a",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "suit",
+   "color": "#26282e",
+   "legs": "#26282e",
+   "shirt": "#e6e2d8",
+   "tie": "#5a4a6a",
+   "buttons": 3
+  },
+  "dead": true
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

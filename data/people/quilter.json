@@ -1,0 +1,35 @@
+{
+ "name": "Miss Joan Quilter",
+ "voice": "alto_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.6,
+  "skin": "#dfb8a4",
+  "age": 0.56,
+  "width": 0.96,
+  "cheek": 1.06,
+  "nose": 1.08,
+  "lips": 0.95,
+  "hair": "bun",
+  "hair_c": "#7a5a40",
+  "brow_thick": 0.4,
+  "iris": "#5a6a5a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#6a4a3a",
+   "length": 0.32,
+   "legs": "#2e2824",
+   "shoes": "#1c1816",
+   "collar_c": "#e0d6c2"
+  }
+ },
+ "noticed": [
+  "Have I gone over my margin?",
+  "I count people. It's a habit.",
+  "Yes?"
+ ]
+}
