@@ -91,6 +91,7 @@
 "coach_green": {"tex": "stroke", "scale": 3, "tint": "#2c4a38", "rough": 0.45},
 "hat_lilac": {"color": "#7a689a", "rough": 0.9},
 "hat_brown": {"color": "#4a3d30", "rough": 0.9},
+"floor_wax": {"color": "#c9b98e", "rough": 0.06, "alpha": 0.22, "spec": 0.8},
 "hat_soot": {"color": "#1c1d20", "rough": 0.9},
 "feather": {"color": "#8fb0a8", "rough": 0.9},
 "ink_violet": {"color": "#3a1f5c", "rough": 0.6},

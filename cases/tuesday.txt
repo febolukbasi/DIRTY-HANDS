@@ -1,0 +1,562 @@
+# SPOILERS. LESSER KILLER: MR. TUESDAY. Miss Perpetua "Petty" Loam, claims adjuster. The year was running four accidents short of the company's Table, so she's making them up: visits on a Tuesday, raises the policy (she's kind), leaves, rings the bell or shoves the door so somebody hurries or falls, and dresses the scene to match the safety leaflet, which she drew. She stamped Nye's claim twenty minutes before he fell.
+# Quire, the actuary, noticed that the figures were too good. At 16:30 he has an accident of his own, unless he's warned or his ladder's moved.
+# Guest trace: g_table. Nine of the eleven ferry witnesses died quietly in thirteen years. She noticed. She files it under UNLIKELY.
+@case
+title: Mr. Tuesday
+subtitle: 9 Gannet Row
+clock: 13:10
+start: nye_hall
+begin: set at_nye
+card: Two people had died in two weeks, on two Tuesdays, of nothing much. The only complaint came from the insurance company. A man there had written to say that the figures were perfect.
+@notes
+tu_ladder: The stepladder's brand new. Model 4. There's still a thread where the label was. Nobody buys a ladder for one bulb.
+tu_oldladder: Mr Nye's own ladder, under the stairs. The third step's tied on with string, and he's painted DON'T on it. It'd have done.
+tu_bulb: The bulb in the hall hasn't blown. I gave it half a turn, and it came on.
+tu_slipper: One slipper, a gent's nine, on the hall floor. There are four pairs of boots here, all sevens, all resoled. No other slipper.
+tu_dent: Fresh dent on the inside of the hall door, as wide as a ladder's foot. The door opens inwards.
+tu_leaflet: "The Safe Home." Free, from the Vesper Mutual. Fig. 3, The Commonest Accident: a man, a stepladder, a slipper, a door. It's this hall. They've even got the rug right.
+tu_cups: Two cups, washed, with their handles both facing the same way. The other four don't match.
+tu_watch: Mr Nye's watch, broken in the fall. Four o'clock exactly. Next door heard the bang over the pips.
+tu_policy_n: Mr Nye's policy. Raised from fifty pounds to four hundred, on the Tuesday before he died. Witness: P. Loam.
+tu_policy_t: Mrs Tolley's policy. Raised on the Tuesday before she died. Witness: P. Loam.
+tu_wax: The kitchen floor's been waxed in one place. It's a yard square, just inside the door.
+tu_soda: Under Mrs Tolley's sink: soda, sand, and a brush worn down to the wood. She scrubbed floors for forty years. There isn't a tin of wax in the house.
+tu_fig5: On a nail by the stove, "The Safe Home", folded to Fig. 5. A kettle, a polished floor, and a lady in a hurry.
+tu_bell: The bell went twice, says Bess Tolley. Once for the insurance lady, at three. Then again, just before the crash. There was nobody there.
+tu_chart: The chart at the Mutual. Red for the accidents there ought to be, black for the ones there were. Since March you can't see the red.
+tu_stamp: Mr Nye's claim form. RECEIVED, Tuesday, 3.40 p.m.
+tu_order: Stores docket, signed P.L. "For demonstration. Stepladder, Model 4: three. Slippers, gent's, average: three pair. Wax: one tin."
+tu_lefts: Miss Loam's bottom drawer. Two slippers and a tin of wax. Both slippers are lefts.
+tu_short: Mr Quire, in March, told the whole office that they were four short on the year. He says it was a joke.
+tu_fourteen: Miss Loam: "It comes out at fourteen. It always comes out. That's the lovely thing about it."
+tu_quire: There's a new Model 4 stepladder in Mr Quire's corner, under his lamp. It's behind the door.
+tu_fifth: Mr Quire fell from a stepladder at half past four. It was a Tuesday. The black line's gone up by one, and the ink's dry.
+g_table: A folder marked UNLIKELY. Nine quiet deaths in thirteen years, all natural, all paid. In pencil: "All of them witnesses. Same ferry. One in four million. Somebody ought to look."
+@concl
+staged | acc | *! | tu_slipper tu_leaflet tu_bulb tu_wax tu_soda tu_fig5 | These aren't accidents. They're illustrations.
+luck | acc | | tu_ladder tu_oldladder tu_bulb | It's bad luck, twice. That's all that luck is.
+back | how | *! | tu_dent tu_bell tu_wax tu_cups | Somebody came to tea, said goodbye, and then came back to the door in a hurry.
+faulty | how | | tu_ladder tu_leaflet tu_order | There's something wrong with the ladders, and the Mutual's giving them away.
+table | why | *! | tu_chart tu_short tu_fourteen | The year was running short of accidents. Somebody's been making up the number.
+money | why | | tu_policy_n tu_policy_t | It's for the insurance money. It's always for the insurance money.
+loam | who | *! | tu_stamp tu_order tu_policy_n tu_policy_t tu_lefts | Miss Loam. She had the claim stamped before there was anything to claim for.
+dudley | who | | tu_policy_n tu_cups | Dudley Nye. Four hundred pounds, and he's already spent it.
+quire | who | | tu_chart tu_short | Mr Quire. They're his figures, and he likes them to be right.
+@hints
+acc: Look for the odd thing.;;You can't find one, can you? I'd start worrying about that.
+how: What makes you hurry, in your own house?;;Try the doors.
+why: Everyone at the Mutual's been nice to you. Ask them about arithmetic.
+who: When did he fall? When did anybody *know*?
+none: It's an accident. Pretend it isn't, and be nosy.
+@report
+staged: So somebody read a safety leaflet and took it as a recipe.
+luck: Then I'd like to know who straightened the rug.
+back: You'd run to a bell. Anybody would. That's horrible.
+faulty: I stood on it. I jumped on it. It's a very good ladder.
+table: They were *short*? ... Give me a minute.
+money: Whose? The families got it all. By the Wednesday.
+loam: She sent my mother a card, when Dad died.
+dudley: He's an idiot. It isn't the same thing. It takes longer to prove.
+quire: He wrote to us, Silas. He's the only one who did.
+@events
+16:15 | when: !quire_safe | do: set quire_dead | say: inez: That was the Mutual. The actuary's come off a stepladder. ... It's Tuesday, Silas. It's still *Tuesday*.
+@travel
+nye | 9 Gannet Row, Mr Nye's | when: !at_nye | do: time 12; clear at_tolley; clear at_mutual; set at_nye; goto nye_hall | say: Number nine. The step's been scrubbed. Somebody's being kind to a dead man.
+tolley | 31 Cope Street, Mrs Tolley's | when: !at_tolley | do: time 12; clear at_nye; clear at_mutual; set at_tolley; goto tolley_kitchen | say: The curtains are drawn. In Cope Street they do the whole row.
+mutual | The Vesper Mutual Assurance | when: !at_mutual | do: time 12; clear at_nye; clear at_tolley; set at_mutual; goto mutual | say: Four floors of people who know when I'll die. They've very good manners about it.
+@talk loam nerve=10 nolawyer
+> open
+loam: Perpetua Loam, Claims. Everybody says Petty. Do sit down, you're standing on a corner of the rug.
+> again
+loam: Mind the rug, dear.
+> ask job | What does a claims adjuster do?
+loam: I go and see people. Mostly I drink tea. Then something happens to them, and I go and see who's left. {tell smile_late}
+loam: They get the money the next day. I won't have them wait. The other companies make them *wait*.
+> ask nye | You had tea with Mr Nye.
+loam: The Tuesday before. And on the day. He'd a lovely Madeira. I left at half past three. {tell hand_still} {lie .5}
+>> silence
+loam: Such an ordinary man. I do mean it kindly. {tell breath_hold}
+> ask raise | You raised both of their policies.
+loam: I always do. You'd be surprised how many people are worth more than they've put down. {do set loam_raise}
+silas: A week before they died.
+loam: Well, it'd be no good a week after. {tell smile_late}
+> ask fourteen | Tell me about the figures.
+loam: It comes out at fourteen. Falls in the home, for a town this size. It always comes out. That's the lovely thing about it. {jot tu_fourteen}
+silas: And if it didn't?
+loam: Then it'd be owing. {tell hand_still} {do set loam_owing}
+> ask father | How did you come to insurance? | when: loam_raise / loam_owing
+loam: My father was killed by a weathercock. It came off St Osyth's on a still day. I was nine. {tell breath_hold}
+loam: Nobody could tell me why. They said it was a freak. They kept on *saying* it. And then a man came from the Mutual, and he opened a book, and he said, "One in eleven thousand, dear. It had to be somebody."
+loam: I can't tell you what a comfort that was. {do set loam_father}
+> ask bell | Somebody rang Mrs Tolley's bell, just before she fell. | when: note:tu_bell
+loam: Boys. {tell eyes_away} {lie .6} It's nearly always boys.
+> ask stamp | You stamped his claim at twenty to four. | when: note:tu_stamp; note:tu_watch | do: act showed_stamp
+loam: Did I? The clock's slow. {tell swallow} {lie .8}
+silas: It's a very good clock.
+loam: ... I like to be beforehand. {do set loam_stamp}
+> ask trap | You won't have heard. A man fell off a ladder this morning, on Dock Road. Nothing odd about it. | when: note:tu_chart; loam_owing | do: method bluff 1; say loam told_fifteen
+loam: This morning? {tell breath_hold}
+silas: Forty-seven. He was changing a bulb.
+loam: No. No, that's fifteen. That can't be right, it's *full*. {tell shoulders_up} There were only the four wanted. If I'd known there was a real one coming, I'd have... {tell swallow}
+silas: You'd have what?
+loam: ... I'd have waited. {do set loam_waited}
+> fallback charm
+loam: Aren't you nice. One in nine of you is.
+> fallback provoke
+loam: People do shout. It's in the Table.
+> fallback flatter
+loam: Oh, I'm nothing out of the way.
+> fallback silence
+loam: (She lets it be quiet. She pats my hand.) {tell smile_late}
+> fallback lie
+loam: Is that so, dear? How *unusual*. {tell eyes_away}
+> show tu_leaflet tu_fig5
+loam: I did the drawings myself. I wanted people to know what it looks like. {tell smile_late} {do set loam_drew}
+> show tu_slipper
+loam: Size nine. That's the average. {tell hand_still}
+silas: He took a seven.
+loam: Did he? ... Well, somebody has to. {tell swallow}
+> show g_table
+loam: Oh, that. That's not one of mine. That's not *anybody's*. It's quite the worst thing in the building. {tell breath_hold}
+> show *
+loam: That seems about right.
+@talk quire nerve=99 nolawyer
+> open
+quire: Osbert Quire, actuary. I wrote the letter. Would you mind closing that? Not all the way.
+> again
+quire: I've checked it again. It's still perfect.
+> ask letter | What's wrong with the figures?
+quire: Nothing. That's what's wrong with them. {tell lean_forward} The Table's an average, Mr Crane. The world isn't supposed to *hit* it.
+quire: Some years it's eleven, and some it's nineteen. This year, every month since March, to the decimal. It's like watching a crowd fall into step.
+> ask march | What happened in March?
+quire: We were short. Four short on the year, falls chiefly. I stood up at the quarterly and said, "Ladies and gentlemen, will nobody oblige?" {jot tu_short} {tell swallow}
+quire: They laughed. Miss Loam wrote it down.
+> ask who | Who sees the figures?
+quire: I do. Sir Hartley does, when I read them out to him. And Miss Loam likes to do the inking. She's a very steady hand.
+> ask ladder | Whose stepladder's that? | when: note:tu_quire
+quire: It came this morning. With a card. "For your lamp." I've been meaning to... {tell breath_hold}
+silas: Don't.
+quire: No. {tell swallow} What time is it? {do set quire_safe}
+> ask warn | How ordinary are you, Mr Quire? | when: note:tu_chart; !quire_safe
+quire: Fifty-one, married, two children, five foot eight. I'm entirely... {tell breath_hold} Oh. Oh, I *see*.
+silas: Go home. Don't touch anything on the way that you'd call sensible.
+quire: It isn't half past yet. {do set quire_safe}
+> ask ledger | Could I see the claims as they came in? | when: believe:staged / note:tu_short
+quire: You're not allowed. {tell eyes_away} I'll go and look for my spectacles. They're on my head. It may take me some time. {do set quire_ledger}
+> fallback charm
+quire: I'm told I grow on people. By the ninth year.
+> fallback provoke
+quire: I've a weak heart. Statistically.
+> fallback flatter
+quire: It's only long division.
+> fallback silence
+quire: (His lips move. He's counting.) {tell eyes_away}
+> fallback lie
+quire: How likely is that? No, I'm really asking.
+> show tu_policy_n tu_policy_t
+quire: And a fortnight apart. And a Tuesday. {tell breath_hold} She posts the premiums on a Tuesday.
+> show g_table
+quire: She showed me that once. She was *upset*. She said, "This one's cheating."
+> show *
+quire: I'd need a larger sample.
+@talk boon nerve=9 lawyer="I'm told that I don't have to have this conversation. I'm told it for free, on the third floor."
+> open
+boon: Hartley Boon. Sir. I've got ten minutes, and I should like most of them back.
+> again
+boon: Is it still two dead? Good. Good.
+> ask ladders | You give people stepladders?
+boon: My brother-in-law makes them. Sturdy fellow. Sturdy *ladder*. {tell eyes_away} It's all in the leaflet. "The Safe Home." We've had letters.
+> ask figures | How are the figures?
+boon: Superb! Never been better. Quire's miserable about it. The man would complain about a sunny day if it was *forecast*.
+> ask loam | What do you make of Miss Loam?
+boon: Heart of the firm. Twenty-six years. Never lost a widow. Pays out like a fruit machine, mark you, but they do write such nice letters.
+> ask clause | If those two were murdered, do you still pay? | when: believe:staged
+boon: Ah. {tell lean_back} No. That's not an accident, d'you see? Different clause. We should have to ask for it back. {do set boon_clause}
+silas: From Bess Tolley.
+boon: From, yes. Whoever that is. {tell eyes_away}
+> ask pay | Then here's what I'd do. | when: boon_clause
+silas: It's going to be in the papers either way. It's either "Mutual kills its customers", or "Mutual kills its customers, and then takes back the money."
+boon: ... I say. {tell swallow}
+silas: Nobody's ever written a nice letter about the second one.
+boon: We'll let it stand. A gesture. I'll say it was my idea. {do set k_bess_paid}
+> fallback charm
+boon: Ha! Very good. Who are you, again?
+> fallback provoke
+boon: I play golf with a bishop. {tell shoulders_up}
+> fallback flatter
+boon: One does one's bit. {tell smile_late}
+> fallback silence
+boon: Yes. Well. Quite. {tell eyes_away}
+> fallback lie
+boon: Is it, by Jove?
+> show tu_order
+boon: Three pairs of slippers? What, for the *ladders*? {tell lean_forward}
+> show *
+boon: Give it to Quire. If it's got a number on it, give it to Quire.
+@talk bess nerve=99 nolawyer
+> open
+bess: I'm Bess. She was my mum. You'll have to excuse the state of it. She'd be mortified. {tell worry}
+> again
+bess: I keep putting the kettle on for two.
+> ask day | What happened?
+bess: I was up in the back, sewing. The bell went, and I heard her go, quick, she never could leave a bell. And then the crash. {tell swallow}
+bess: And there was nobody at the door. I looked. I looked *first*. I keep thinking about that. {jot tu_bell}
+> ask visit | Had anybody been?
+bess: Only Miss Loam, at three. She'd come the week before as well, about the policy. Mum gave her the good cup.
+> ask floor | Did your mother polish the floor?
+bess: *Mum?* She said polish was for people who'd somebody else to fall over. {tell breath_hold} She'd do it with soda. On her knees. {do set bess_floor}
+> ask money | Did the Mutual pay?
+bess: The next morning. Three hundred. I've never seen it written down before. {tell eyes_away} Miss Loam brought it herself. She held my hand. I thought, there's one kind person.
+silas: ... What'll you do with it?
+bess: She wanted me to have a shop. {tell worry}
+> ask tell | Bess. It wasn't an accident. | when: believe:staged
+bess: (She sits down. She looks at the floor, at one part of it.) {narr}
+bess: She'd waved to me from the gate. *After*. {tell breath_hold} I waved back. {do set bess_told}
+> ask court | Would you tell people about the wave? | when: bess_told
+bess: I'd tell the moon. {do set bess_witness}
+> fallback charm
+bess: You've got a button loose. Leave it here, if you like.
+> fallback provoke
+bess: I've had a funeral, mister. You can't do much.
+> fallback flatter
+bess: I'm not. But ta.
+> fallback silence
+bess: (We listen to the tap.) {narr}
+> fallback lie
+bess: If you say so.
+> show tu_slipper
+bess: That's not one of ours. Whose is it? It's been nowhere. Look at the sole.
+> show *
+bess: I don't know, love. I only sew.
+@talk dudley nerve=7 lawyer="I've a friend who's nearly a solicitor."
+> open
+dudley: Dudley Nye. Nephew. Heir, actually. I haven't touched a thing. She said I wasn't to, till the claim was closed.
+> again
+dudley: I've put a deposit down on a sports car. Is that bad?
+> ask uncle | What was your uncle like?
+dudley: Careful. He'd have two goes at a kerb. He once wrote to me about soup. {tell smile_late}
+> ask where | Where were you that Tuesday?
+dudley: In the Mermaid. From about noon until about Wednesday. {tell eyes_away}
+>> provoke
+dudley: Ask them! I sang! They'll *definitely* remember, I've been asked not to do it again. {tell shoulders_up} {do set dudley_sang}
+> ask call | When did you last speak to him?
+dudley: He rang the pub. Three-ish. He'd had the insurance lady round, and she'd said the hall light looked poorly, and had he got a decent ladder? {tell lean_forward}
+silas: Had he?
+dudley: She'd brought him one. {do set dudley_ladder}
+> ask money | Four hundred pounds. | when: note:tu_policy_n
+dudley: He'd got me down for fifty. She talked him up. I thought, good old girl. {tell swallow} I didn't think anything *else*. I ought to have, oughtn't I?
+> fallback charm
+dudley: I say, d'you want a sherry? It's mine now.
+> fallback provoke
+dudley: Steady on. {tell shoulders_up}
+> fallback flatter
+dudley: People don't, usually.
+> fallback silence
+dudley: ... It's quiet, isn't it? He'd a wireless. {tell eyes_away}
+> fallback lie
+dudley: Gosh.
+> show tu_slipper
+dudley: Uncle C? In *slippers*? He said they were the thin end of the wedge.
+> show tu_oldladder
+dudley: He loved that ladder. I'd have had to have it at the wedding.
+> show *
+dudley: That's his. I mean, that's mine. ... You can have it.
+@talk inez
+> open
+inez: Two accidents. I've read both of the reports. I dropped off in the middle of one. That's the thing I don't like about them.
+> again
+inez: I've looked for something funny. There's nothing funny. There's always *something* funny.
+> ask view | What do you think?
+inez: I've been to a lot of falls. There's always something stupid. A cat. A trombone. There's no trombone, Silas.
+> ask quire | This actuary. Is he all right?
+inez: He asked me how old I was, and then he said "Good." {tell smile_late} {if !quire_dead}
+inez: He *wrote* to us. He did the one thing we're always asking people to do. {if quire_dead}
+> ask end | I want them all at the Mutual, looking at that chart.
+inez: They've a quarterly meeting. It's the only time anybody lets Mr Quire speak.
+> fallback charm
+inez: One in nine, I heard.
+> fallback provoke
+inez: Go and stand under something.
+> fallback flatter
+inez: I'm above average. It's on my file.
+> fallback silence
+inez: It's a nice hall. That's what's wrong with it.
+> fallback lie
+inez: What're the odds?
+> show *
+inez: Looks ordinary. ... I'm starting to hate that word.
+@person loam Perpetua Loam | alto_warm | clasp
+{"sex":"f","h":1.62,"skin":"#dcb09a","age":0.58,"width":1.02,"cheek":1.14,"nose":0.96,"lips":0.95,"fat":0.25,"ruddy":0.9,"hair":"topbun","hair_c":"#9a8f84","brow_thick":0.3,"iris":"#5c7488","curl":0.55,"build":1.04,"hat":"hat_felt","outfit":{"kind":"suit","color":"#6c5a4e","legs":"#5c4c42","shirt":"#dcd2c0","buttons":3}}
+Have I got a crumb, dear?;;That's all right. People like to look.;;I'm five foot four. It's the average.
+@person quire Osbert Quire | tenor_dry | clasp
+{"sex":"m","h":1.72,"skin":"#d6ac94","age":0.52,"width":0.96,"jaw":0.92,"chin":0.88,"nose":1.08,"hair":"sides","hair_c":"#4a4038","brow_thick":0.6,"brow_c":"#3a322c","iris":"#4c5a4e","curl":0.5,"outfit":{"kind":"vest","color":"#d0cab8","legs":"#34343a","vest_c":"#3e4048","shirt":"#d0cab8","tie":"#54303a","buttons":4}}
+Is it the pencil? There are usually two.;;You're the fourth person this week. That's high.;;Please don't stand under that.
+@person boon Sir Hartley Boon | bass_plum | stand
+{"sex":"m","h":1.86,"skin":"#dca088","age":0.62,"width":1.12,"jaw":1.12,"chin":1.05,"nose":1.16,"fat":0.5,"ruddy":1.7,"hair":"sides","hair_c":"#dcd6ca","moustache":true,"beard_c":"#d6cfc2","brow_thick":0.85,"iris":"#6a7c8c","curl":0.4,"build":1.2,"outfit":{"kind":"suit","color":"#2c3038","legs":"#2c3038","shirt":"#dcd8cc","tie":"#7a5a24","buttons":2}}
+The portrait's better.;;Something in my moustache?;;Eight minutes.
+@person bess Bess Tolley | alto_soft | cross
+{"sex":"f","h":1.66,"skin":"#b98768","age":0.28,"width":0.95,"cheek":1.06,"nose":1.02,"lips":1.12,"hair":"bob","hair_c":"#2c1e18","brow_thick":0.5,"iris":"#4a3626","curl":0.5,"outfit":{"kind":"dress","color":"#34343c","length":0.3,"legs":"#26262a","shoes":"#1a1818","collar_c":"#c8c2b4"}}
+I've been crying. It's all right, you can say.;;There's pins in my collar. I forget.;;What?
+@person dudley Dudley Nye | tenor_loud | clasp
+{"sex":"m","h":1.79,"skin":"#dcae98","age":0.22,"width":0.94,"jaw":0.88,"chin":0.72,"nose":1.12,"ruddy":1.3,"hair":"slick","hair_c":"#8a6236","brow_thick":0.4,"iris":"#6a8490","curl":0.45,"outfit":{"kind":"jacket","color":"#7a5a34","legs":"#6a6456","shirt":"#dcd4c4","tie":"#8a2e2e","buttons":2}}
+I know. It's the chin.;;Is it jam?;;I say, do you *mind*?
+@scene nye_hall
+name 9 Gannet Row
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 0.9,2.0,20
+enter silas: A clean hall, a good rug, and a stepladder lying on its side. It's the dullest thing I've ever been called out to.
+env sky=#6a7880 ambient=#6a5e4e ambient_energy=0.55 fog=0.015 fog_color=#c8b89a exposure=1.05
+room 0,0 6.4x5.6 h=2.9 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_mid
+open w 1.7 fill=door id=nye_out
+ name The front door
+ travel Leave
+open s -1.4 fill=window_tall
+open n 1.9 fill=window_tall
+lamp 1.6,1.7,-1.9 e=2.8 r=5
+lamp -2.7,1.5,-1.9 e=1.8 r=4 id=hall_lamp
+lamp_ceiling 0,2.9,0.2 id=ceiling_bulb
+ name The hall light
+ fixed
+ look It's off. That's why he was up there. That's what the report says, anyway.
+ use Reach up and give the bulb half a turn | do: note tu_bulb | when: !note:tu_bulb
+stairs_wood -2.55,0,-1.2 rot=0
+door -1.72,0,0.95 rot=65 id=hall_door
+ name The hall door
+ fixed
+ look It opens inwards, on to the foot of the ladder. You'd have to not be thinking. Or to be.
+ d 0,0.4,-0.04,0.35 note tu_dent
+rug_big 0.2,0.0,0.2 s=0.75
+stepladder 0.1,0.12,0.5 rx=84 rot=25 id=the_ladder
+ name The stepladder
+ fixed
+ look It hasn't got a mark on it. Neither has the floor under where it stood.
+ d 0,1.2,0,0.45 note tu_ladder
+slipper_x 0.95,0.012,-0.35 rot=40 id=slipper
+ name A slipper
+ look Tartan. It's come off just where you'd draw it.
+ d 0,0.03,0,0.2 note tu_slipper
+stepladder 2.75,0,-2.2 rot=-90 s=0.95 id=old_ladder
+ name An older stepladder
+ fixed
+ look It's got a coat hung over it. It's been in the family.
+ d 0,1.0,0,0.5 note tu_oldladder
+side_table 1.7,0,-2.4
+lamp_table 1.6,0.72,-2.4 s=0.8
+clip_paper 1.2,1.35,-2.77 id=leaflet
+ name A leaflet, pinned up
+ look It's been pinned dead straight. It's nearly the only thing here that has.
+ d 0,0,0,0.25 note tu_leaflet
+tea_table 2.2,0,1.0
+teacup 2.05,0.61,0.9 rot=30 id=cup_a
+ name A clean cup
+ look Washed and dried and put back.
+ d 0,0.04,0,0.15 note tu_cups
+teacup 2.4,0.61,0.9 rot=30
+teacup 2.2,0.61,1.2 rot=200
+wristwatch 1.95,0.73,-2.3 rot=20 id=watch
+ name A broken wristwatch
+ look In a saucer, with the change from his pockets. One and fourpence.
+ d 0,0.01,0,0.12 note tu_watch
+envelope 1.5,0.725,-2.25 rot=-15 id=policy
+ name The Vesper Mutual Assurance
+ look Life, and accident.
+ open Read the policy | note tu_policy_n
+coat_stand 2.8,0,2.3
+person dudley clasp 1.3,1.75 yaw=-160
+ hand_r There's a beer mat sticking out of his cuff. He's been doing sums on it.
+ pocket A receipt: deposit, one sports car, red. It's dated the day after. | do: act pickpocket; method breakin 1; set dudley_picked | caught: dudley: I say! That's *mine*. This time it actually is!
+person inez pockets -0.7,-1.5 yaw=20
+ head She's looking at the rug as if it'd said something.
+@scene tolley_kitchen
+name 31 Cope Street
+ambience rain_window
+music parlor
+floor_sound stone
+spawn 1.4,1.3,30
+enter silas: A kitchen you could operate in. Forty years of other people's floors, and she still came home and did her own.
+env sky=#5c6a74 ambient=#5e5a4e ambient_energy=0.52 fog=0.02 fog_color=#b8b09a exposure=1.05
+room 0,0 5.4x4.4 h=2.7 wall=plaster_blue floor=tile_floor ceil=plaster_cream dado=wood_pale
+open e 1.2 fill=door id=tolley_out
+ name The back door
+ travel Leave
+open n 1.3 fill=window_tall
+lamp 0,2.0,0.2 e=3.4 r=6
+fire -2.35,0.7,-0.9 e=1.6 r=3
+lamp_ceiling 0,2.7,0.2
+boiler -2.3,0,-1.0 rot=90 s=0.8
+kettle 0.9,0.92,-1.9 rot=30 id=kettle
+ name A kettle
+ look The dent's new. It got here just after she did.
+base_unit 0.9,0,-1.9
+sink 1.9,0,-1.9 id=sink
+ name The sink
+ fixed
+ look A curtain round the bottom, on a wire.
+ open Look behind the curtain | note tu_soda
+floor_shine 1.55,0.004,1.0 rot=8 id=shine
+ name The floor, by the door
+ fixed
+ look It's *shinier*. You'd not see it unless you were down here with it.
+ d 0,0,0,0.5 note tu_wax
+ smell Beeswax and turpentine. The rest of it smells of soda.
+clip_paper -0.6,1.4,-2.17 id=fig5
+ name A leaflet on a nail
+ look She's got a calendar and a saint on nails too. They're both crooked.
+ d 0,0,0,0.25 note tu_fig5
+tea_table -0.9,0,0.5
+bentwood_chair -1.5,0,1.0 rot=60
+bentwood_chair -0.3,0,0.0 rot=-130
+teacup -1.0,0.61,0.4 rot=80 id=good_cup
+ name The good cup
+ look Gold rim. It only comes out for doctors.
+envelope -0.7,0.61,0.65 rot=20 id=policy_t
+ name The Vesper Mutual Assurance
+ look It's been opened once, and then smoothed flat.
+ open Read the policy | note tu_policy_t
+cupboard_x -2.2,0,1.5 rot=90
+photo_frame -2.15,1.5,1.4 rot=90 id=ivy
+ name A photograph
+ look Ivy Tolley on Merriment Pier, in a hat. She's laughing at whoever's got the camera.
+bin 2.3,0,-0.9
+person bess cross -0.2,1.25 yaw=60
+ hand_l Needle pricks. And a thread round her finger, to remember something by.
+@scene mutual
+name The Vesper Mutual Assurance
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 2.8,2.2,40
+enter silas: It's very quiet, very warm, and there's a bowl of mints. It's like being embalmed by somebody who likes you.
+env sky=#6a7880 ambient=#625a4a ambient_energy=0.52 fog=0.018 fog_color=#c8b48c exposure=1.05
+room 0,0 9.6x6.4 h=3.4 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.9 fill=door id=mutual_out
+ name The way out
+ travel Leave
+open s -2.6 fill=window_factory
+open s 0.6 fill=window_factory
+lamp -3.4,1.6,-1.7 e=2.6 r=5
+lamp 0.6,2.4,0.2 e=3.6 r=7
+lamp 3.4,1.6,-1.9 e=2.2 r=4.5
+lamp_ceiling 0.6,3.4,0.2
+wall_chart 0.4,1.15,-3.14 id=chart
+ name The chart
+ fixed
+ look FALLS IN THE HOME. Somebody's inked it with love.
+ d 0,0.5,0.03,0.6 note tu_chart
+ hearing Call the quarterly meeting
+card_cabinet 2.3,0,-2.85 id=claims
+ name Claims, by date received
+ fixed
+ look Forty drawers of bad news, in alphabetical order.
+ open Find Nye, C. | note tu_stamp | when: quire_ledger
+ lock 4 | note tu_stamp; act forced_cabinet; method breakin 1; set cabinet_forced
+card_cabinet 3.1,0,-2.85
+desk -3.3,0,-1.7 rot=20
+adding_machine -3.55,0.757,-1.75 rot=200
+lamp_table -3.0,0.757,-1.55 s=0.7
+tray_files -3.0,0.757,-1.95 rot=30 id=dockets
+ name Miss Loam's tray
+ look It's squared off at the corners. She'll have used a ruler.
+ open Go through the dockets | note tu_order
+folder_x -3.45,0.757,-1.35 rot=15 id=unlikely
+ name A folder, tied with tape
+ look It's the only thing on her desk with a crease in it. It's been picked up, and put down, and picked up.
+ open Untie it | note g_table
+drawer_box -4.35,0,-0.4 rot=90 id=bottom_drawer
+ name Miss Loam's drawers
+ fixed
+ look Four drawers. Three of them open.
+ lock 3 | note tu_lefts; act forced_drawer; method breakin 1; set drawer_forced
+desk 3.5,0,0.0 rot=-90
+adding_machine 3.5,0.757,0.3 rot=-90
+paper_sheet 3.45,0.757,-0.3 rot=-80
+stepladder 3.9,0,-1.35 rot=-70 id=quire_ladder
+ name A stepladder
+ fixed
+ look It's got a card on it, tied with ribbon.
+ d 0,1.2,0,0.45 note tu_quire
+ use Fold it up, and put it out in the corridor | do: set quire_safe; time 2 | when: note:tu_quire; !quire_safe; !quire_dead
+ hide_when quire_safe
+clipboard 3.45,0.757,-0.62 rot=-80 id=fifth
+ name A claim form
+ look The top one. There's hardly any dust on it at all.
+ d 0,0,0,0.25 note tu_fifth
+ when quire_dead
+armchair -1.6,0,1.9 rot=160
+armchair -0.2,0,2.0 rot=195
+plant 4.3,0,2.6
+frame_big -4.72,1.5,1.4 rot=90 id=founder
+ name The founder
+ fixed
+ look He lived to be a hundred and one. They must've been furious.
+person loam clasp -2.5,-0.7 yaw=40
+ hand_r Red ink on one finger, and black on the next.
+ hand_l There's floor wax under the nails. She'd tell you that it's shoe polish.
+ pocket A pencil, a mint, and a door-stop. A wooden one, with a dent in it. | do: act pickpocket; method breakin 1; set loam_picked | caught: loam: Are you looking for something, dear? You'd only to ask.
+person quire clasp 2.7,0.6 yaw=20
+ head There's a pencil behind each ear. He's forgotten the first.
+ hide_when quire_dead
+person boon stand 0.6,1.5 yaw=60
+ chest His waistcoat's done up on the wrong button. Nobody's told him. There are forty people here.
+@recon
+{"scene":"nye_hall","truth":{"who":"loam","door":"asked","weapon":"door","after":"dress"},"slots":[
+{"id":"who","ask":"Who was with him?","options":[["nobody","Nobody"],["dudley","Dudley Nye"],["loam","Miss Loam"]]},
+{"id":"door","ask":"Why was he up the ladder?","options":[["blown","The bulb had blown"],["asked","Somebody told him that it looked poorly"]]},
+{"id":"weapon","ask":"What brought him down?","options":[["slip","He slipped"],["ladder","The ladder gave way"],["door","The door"]]},
+{"id":"after","ask":"And then?","options":[["ran","They ran for it"],["help","They went for help"],["dress","They put things where they ought to be"]]}],
+"misfits":[
+{"when":{"door":"blown"},"beat":0,"show":"bulb","text":"The figure goes up in the dark to change a dead bulb. It gives it half a turn. The hall lights up. It stands there on the ladder with nothing to do."},
+{"when":{"who":"nobody"},"beat":0,"show":"cups","text":"He has tea by himself, out of two cups."},
+{"when":{"who":"dudley"},"beat":0,"show":"cups","text":"Dudley washes up. The cup goes back with its handle straight. We both know that isn't Dudley."},
+{"when":{"weapon":"slip"},"beat":1,"show":"door","text":"He slips, and comes down on the rug. The ladder falls the other way. The door stands there with a dent in it, and nothing to blame."},
+{"when":{"weapon":"ladder"},"beat":1,"show":"ladder","text":"The ladder breaks. Then it lies on the floor without a scratch on it, being a very good ladder."},
+{"when":{"after":"ran"},"beat":2,"show":"slipper","text":"They run. There's a boot on each of his feet, and there's still a slipper on the floor. It must have walked here."},
+{"when":{"after":"help"},"beat":2,"show":"slipper","text":"They go for help. Nobody comes to say so. And there's a third shoe."}],
+"paths":{"blown":[[0.9,0,1.6],[0.5,0,1.0],[-0.9,0,0.9]],"asked":[[0.9,0,1.6],[0.5,0,1.0],[-0.9,0,0.9]]},
+"figures":{"nobody":"loam"},"poses":{"loam":"clasp","dudley":"clasp"},"sounds":{"dress":"put_down","ran":"open","help":"open"},
+"beats":[{"cam":[2.4,1.7,-0.9],"look":[0.6,0.9,1.0]},{"cam":[1.4,1.6,-0.8],"look":[-0.9,1.0,0.8]},{"cam":[1.6,1.6,0.8],"look":[0.4,0.3,-0.1]}],
+"marks":{"bulb":[[1.0,1.7,1.0],[0,2.5,0.2]],"cups":[[1.5,1.2,0.4],[2.2,0.62,1.0]],"door":[[-0.5,1.1,0.2],[-1.6,0.7,0.95]],"ladder":[[0.9,1.2,1.2],[0.1,0.2,0.5]],"slipper":[[0.7,0.8,0.3],[0.95,0.03,-0.35]]},
+"fits":{"text":"Nothing argues. The figure says goodbye, and closes the door behind it. It waits on the step, and counts. Then it comes back in, all at once, like somebody who's forgotten her umbrella. Afterwards it puts down a slipper, and stands back, and moves it an inch.","do":["set recon_fits"]}}
+@hearing mutual
+guilty loam
+words ask | The quarterly meeting. Four chairs, a jug of water, and the chart. Miss Loam's brought biscuits. Rook stands by the door, and holds it open. "Go on, then," she says. "What's this quarter look like?"
+words wait | Not yet.
+words put | What do you tell the meeting?
+words done | Any other business.
+words cross | Miss Loam folds her hands, and looks at %s.\n\n"%s"
+words lie | Make up a figure
+accuse loam | Miss Loam
+accuse quire | Mr Quire
+accuse dudley | Dudley Nye
+accuse boon | Sir Hartley Boon
+accuse nobody | "Accidents happen."
+charge loam | murder presence motive | clean | collapse
+charge * | presence motive | wrong | open
+nocharge open
+x tu_x_stamp | A claim stamped at 3.40, and a watch that stopped at 4.00 | loam | presence murder | when: note:tu_stamp; note:tu_watch | tainted: act:forced_cabinet
+q You opened a *locked cabinet*, dear? | "With a hairpin." Sir Hartley says that he's never heard of such a thing, and then that he has, and it was at school. The form goes back into the drawer. | "It was open." Mr Quire, or his empty chair, says nothing. Miss Loam looks sorry for you. It's rather worse. | "It was not," says Miss Loam. "I lock it at five and I check it at five past." She's right. She's very reliable.
+caught cabinet_forced
+x tu_x_door | A dent in the door, and the ladder that made it | loam | murder | when: note:tu_dent; note:tu_ladder
+x tu_x_fig | Two leaflets, Fig. 3 and Fig. 5, and two rooms to match | loam | murder | when: note:tu_leaflet; note:tu_fig5
+x tu_x_wax | A yard of wax, in a house that's never owned any | loam | murder | when: note:tu_wax; note:tu_soda
+x tu_x_order | Three stepladders and three pairs of slippers, signed for | loam | presence | when: note:tu_order
+x tu_x_lefts | Two left slippers and a tin of wax | loam | murder presence | when: note:tu_lefts | tainted: act:forced_drawer
+q And who said you could go in my drawer? | "Nobody." Rook shuts her eyes. The slippers are put on the table, looked at, and taken off again. | "You did." Miss Loam thinks back over the whole afternoon, honestly trying to remember it. | "I'm sure I'd remember," says Miss Loam, and everybody in the room is sure of it too.
+caught drawer_forced
+x tu_x_bess | Bess Tolley, who waved back | loam | presence | when: bess_witness
+x tu_x_dudley | "She'd brought him one" | loam | presence | when: dudley_ladder
+x tu_x_chart | The chart, and a joke that somebody wrote down | loam quire | motive | when: note:tu_chart; note:tu_short
+x tu_x_waited | "It's full. I'd have waited." | loam | motive murder | when: loam_waited
+x tu_x_fifth | Mr Quire's own claim form | loam | presence motive | when: note:tu_fifth
+x tu_x_raise | Two policies, raised on two Tuesdays | loam dudley | motive | when: note:tu_policy_n; note:tu_policy_t
+x tu_x_car | A deposit on a red sports car | dudley | motive presence | when: dudley_picked | tainted: act:pickpocket
+q You went through my *pockets*? | "They were nearest." Dudley says that he'd have shown you, he's been showing everybody. | "You dropped it." Dudley checks his pocket. He finds the beer mat, and is distracted. | "I did not," says Dudley, "it was pinned. I pinned it. I lose things." He turns out his pocket. There's the pin.
+caught dudley_picked
+x tu_x_ladder | A leaflet that sells ladders, and a man whose family makes them | boon | motive presence | when: note:tu_leaflet; note:tu_ladder
+@outcomes
+clean | "MR. TUESDAY" IS A MISS | Miss Perpetua Loam, of the Vesper Mutual, was charged yesterday with murder. She asked how many people were usually charged with it in a year, and seemed satisfied. Letters have been arriving for her since noon. They are mostly from widows. | He found a murderer by looking for somebody with nothing the matter with her. | after: add k_standing 2; set k_tuesday_caught
+collapse | MUTUAL'S MISS LOAM "BACK AT HER DESK" | Miss Perpetua Loam was released yesterday, and has forgiven everybody. The Mutual reports that the year's figures are once again on course. | He knew who, and he knew why, and it came out as an average day. | after: add k_standing -1; set k_loam_free
+wrong | CHARGE IN "TUESDAY" DEATHS | One person has been charged over two deaths thought to have been accidents. A colleague at the Mutual, Miss P. Loam, has sent a card. She sends everybody a card. | He looked at the figures, and he picked the wrong one. | after: set k_wrong_jailed; set k_loam_free
+open | "ACCIDENTS HAPPEN," SAY POLICE | The deaths of Mr Cuthbert Nye and Mrs Ivy Tolley were accidents. Householders are referred to "The Safe Home", which is free, and which will be brought round. | He could find nothing unusual, and he said so. | after: set k_loam_free

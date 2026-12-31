@@ -1,0 +1,40 @@
+{
+ "name": "Sir Hartley Boon",
+ "voice": "bass_plum",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.86,
+  "skin": "#dca088",
+  "age": 0.62,
+  "width": 1.12,
+  "jaw": 1.12,
+  "chin": 1.05,
+  "nose": 1.16,
+  "fat": 0.5,
+  "ruddy": 1.7,
+  "hair": "sides",
+  "hair_c": "#dcd6ca",
+  "moustache": true,
+  "beard_c": "#d6cfc2",
+  "brow_thick": 0.85,
+  "iris": "#6a7c8c",
+  "curl": 0.4,
+  "build": 1.2,
+  "outfit": {
+   "kind": "suit",
+   "color": "#2c3038",
+   "legs": "#2c3038",
+   "shirt": "#dcd8cc",
+   "tie": "#7a5a24",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "The portrait's better.",
+  "Something in my moustache?",
+  "Eight minutes."
+ ]
+}

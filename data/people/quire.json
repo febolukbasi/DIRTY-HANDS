@@ -1,0 +1,37 @@
+{
+ "name": "Osbert Quire",
+ "voice": "tenor_dry",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#d6ac94",
+  "age": 0.52,
+  "width": 0.96,
+  "jaw": 0.92,
+  "chin": 0.88,
+  "nose": 1.08,
+  "hair": "sides",
+  "hair_c": "#4a4038",
+  "brow_thick": 0.6,
+  "brow_c": "#3a322c",
+  "iris": "#4c5a4e",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "vest",
+   "color": "#d0cab8",
+   "legs": "#34343a",
+   "vest_c": "#3e4048",
+   "shirt": "#d0cab8",
+   "tie": "#54303a",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "Is it the pencil? There are usually two.",
+  "You're the fourth person this week. That's high.",
+  "Please don't stand under that."
+ ]
+}

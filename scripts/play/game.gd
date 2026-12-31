@@ -29,6 +29,7 @@ var fired: Dictionary = {}
 
 func _ready() -> void:
 	Controls.install()
+	Loader.ask_surfaces()
 	player = Player.new()
 	add_child(player)
 	player.enabled = false
@@ -99,6 +100,7 @@ func start_case(id: String) -> void:
 	st().begin_case(id, DB.cases[id])
 	_connect()
 	mode = Mode.CUT
+	Loader.ask(st().pending_scene)
 	await hud.fade_to(1.0, 0.6)
 	pages.close()
 	await hud.show_card("%s\n\n%s" % [case()["subtitle"], case()["card"]], 4.6)
@@ -120,7 +122,10 @@ func resume() -> void:
 
 func enter(scene: String, keep_place: bool = false) -> void:
 	busy = true
+	Loader.ask(scene)
 	await hud.fade_to(1.0, 0.5)
+	while not Loader.collect():
+		await get_tree().process_frame
 	hud.hush()
 	talk_ui.finish(false)
 	hands.drop(true)
@@ -134,6 +139,7 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	builder = Builder.new()
 	world = builder.build(d, st())
 	add_child(world)
+	Loader.settle(scene)
 	if scene == "apartment" and st().flags.has("k_guest_page") and st().outcomes.size() % 3 == 0 and not st().flags.has("k_touched_%d" % st().outcomes.size()):
 		if WallPage.disturb(st()):
 			st().flags["k_touched_%d" % st().outcomes.size()] = true
@@ -271,6 +277,7 @@ func _process(dt: float) -> void:
 		return
 	builder.tick(time, st())
 	builder.follow(player.cam.global_position)
+	builder.shade(dt, player.cam.global_position)
 	_clock(dt)
 	_people(dt)
 	match mode:

@@ -1,0 +1,38 @@
+{
+ "name": "Perpetua Loam",
+ "voice": "alto_warm",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.62,
+  "skin": "#dcb09a",
+  "age": 0.58,
+  "width": 1.02,
+  "cheek": 1.14,
+  "nose": 0.96,
+  "lips": 0.95,
+  "fat": 0.25,
+  "ruddy": 0.9,
+  "hair": "topbun",
+  "hair_c": "#9a8f84",
+  "brow_thick": 0.3,
+  "iris": "#5c7488",
+  "curl": 0.55,
+  "build": 1.04,
+  "hat": "hat_felt",
+  "outfit": {
+   "kind": "suit",
+   "color": "#6c5a4e",
+   "legs": "#5c4c42",
+   "shirt": "#dcd2c0",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Have I got a crumb, dear?",
+  "That's all right. People like to look.",
+  "I'm five foot four. It's the average."
+ ]
+}

@@ -11,6 +11,8 @@ var env: Environment
 var sun: DirectionalLight3D
 var showers: Array[GPUParticles3D] = []
 var flickers: Array[Light3D] = []
+var casters: Array[Light3D] = []
+var shade_t: float = 0.0
 var water: MeshInstance3D
 var data: Dictionary
 
@@ -281,6 +283,27 @@ func follow(eye: Vector3) -> void:
 		p.position.z = eye.z
 
 
+## Shadows are the dearest thing in a lamp-lit room. Only the lamps that matter most from here cast them.
+func shade(dt: float, eye: Vector3) -> void:
+	shade_t -= dt
+	var most: int = [3, 4, 6, 99][clampi(int(Settings.g("preset")), 0, 3)]
+	if shade_t > 0.0:
+		return
+	shade_t = 0.5
+	if casters.size() <= most:
+		for l: Light3D in casters:
+			l.shadow_enabled = true
+		return
+	var rank: Array[Light3D] = casters.duplicate()
+	# A lamp that already casts gets a head start, so two equal lamps don't take turns.
+	var score: Callable = func(l: Light3D) -> float:
+		return l.global_position.distance_to(eye) - l.light_energy * 0.15 - (1.0 if l.shadow_enabled else 0.0)
+	rank.sort_custom(func(a: Light3D, b: Light3D) -> bool: return score.call(a) < score.call(b))
+	var on: Array[Light3D] = rank.slice(0, most)
+	for l: Light3D in casters:
+		l.shadow_enabled = on.has(l)
+
+
 func _light(l: Dictionary) -> void:
 	var li: Light3D
 	if l["type"] in ["window", "spot"]:
@@ -305,6 +328,8 @@ func _light(l: Dictionary) -> void:
 	li.light_color = Color(l["color"] as String)
 	li.light_energy = l["energy"]
 	li.shadow_enabled = l.get("shadow", false)
+	if li.shadow_enabled:
+		casters.append(li)
 	li.shadow_blur = 1.6
 	li.shadow_bias = 0.04
 	li.light_volumetric_fog_energy = l.get("fog", 1.6 if l["type"] == "window" else 0.7)

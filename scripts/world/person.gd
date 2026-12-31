@@ -38,6 +38,8 @@ var meta: Dictionary = {}
 var bones: Dictionary = {}
 var ghost: bool = false
 var setup_done: bool = false
+var pushed: Dictionary = {}
+var owed: float = 0.0
 
 
 func setup(d: Dictionary) -> void:
@@ -254,6 +256,11 @@ func _pose_face(g: Dictionary, secs: float) -> void:
 func _process(dt: float) -> void:
 	if skel == null or not visible:
 		return
+	owed += dt
+	if owed < 0.15 and _unseen():
+		return
+	dt = owed
+	owed = 0.0
 	time += dt
 	if dead or ghost:
 		if dead:
@@ -327,11 +334,22 @@ func _apply_dead() -> void:
 
 
 func _push_shapes() -> void:
-	for f: MeshInstance3D in faces:
-		for k: String in shapes:
+	# Moving a face costs a pass over all of its points, so a still one is left alone.
+	for k: String in shapes:
+		if absf(shapes[k] - (pushed.get(k, 0.0) as float)) < 0.002:
+			continue
+		pushed[k] = shapes[k]
+		for f: MeshInstance3D in faces:
 			var i: int = f.find_blend_shape_by_name(k)
 			if i >= 0:
 				f.set_blend_shape_value(i, shapes[k])
+
+
+## Behind the player's back, people move a few times a second instead of every frame.
+func _unseen() -> bool:
+	var cam: Camera3D = get_viewport().get_camera_3d()
+	return cam != null and cam.global_position.distance_to(global_position) > 2.5 \
+		and (global_position - cam.global_position).normalized().dot(-cam.global_basis.z) < -0.2
 
 
 func _set_lids(closed: float, look_y: float) -> void:

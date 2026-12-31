@@ -1,0 +1,820 @@
+{
+ "notes": {
+  "tu_ladder": "The stepladder's brand new. Model 4. There's still a thread where the label was. Nobody buys a ladder for one bulb.",
+  "tu_oldladder": "Mr Nye's own ladder, under the stairs. The third step's tied on with string, and he's painted DON'T on it. It'd have done.",
+  "tu_bulb": "The bulb in the hall hasn't blown. I gave it half a turn, and it came on.",
+  "tu_slipper": "One slipper, a gent's nine, on the hall floor. There are four pairs of boots here, all sevens, all resoled. No other slipper.",
+  "tu_dent": "Fresh dent on the inside of the hall door, as wide as a ladder's foot. The door opens inwards.",
+  "tu_leaflet": "\"The Safe Home.\" Free, from the Vesper Mutual. Fig. 3, The Commonest Accident: a man, a stepladder, a slipper, a door. It's this hall. They've even got the rug right.",
+  "tu_cups": "Two cups, washed, with their handles both facing the same way. The other four don't match.",
+  "tu_watch": "Mr Nye's watch, broken in the fall. Four o'clock exactly. Next door heard the bang over the pips.",
+  "tu_policy_n": "Mr Nye's policy. Raised from fifty pounds to four hundred, on the Tuesday before he died. Witness: P. Loam.",
+  "tu_policy_t": "Mrs Tolley's policy. Raised on the Tuesday before she died. Witness: P. Loam.",
+  "tu_wax": "The kitchen floor's been waxed in one place. It's a yard square, just inside the door.",
+  "tu_soda": "Under Mrs Tolley's sink: soda, sand, and a brush worn down to the wood. She scrubbed floors for forty years. There isn't a tin of wax in the house.",
+  "tu_fig5": "On a nail by the stove, \"The Safe Home\", folded to Fig. 5. A kettle, a polished floor, and a lady in a hurry.",
+  "tu_bell": "The bell went twice, says Bess Tolley. Once for the insurance lady, at three. Then again, just before the crash. There was nobody there.",
+  "tu_chart": "The chart at the Mutual. Red for the accidents there ought to be, black for the ones there were. Since March you can't see the red.",
+  "tu_stamp": "Mr Nye's claim form. RECEIVED, Tuesday, 3.40 p.m.",
+  "tu_order": "Stores docket, signed P.L. \"For demonstration. Stepladder, Model 4: three. Slippers, gent's, average: three pair. Wax: one tin.\"",
+  "tu_lefts": "Miss Loam's bottom drawer. Two slippers and a tin of wax. Both slippers are lefts.",
+  "tu_short": "Mr Quire, in March, told the whole office that they were four short on the year. He says it was a joke.",
+  "tu_fourteen": "Miss Loam: \"It comes out at fourteen. It always comes out. That's the lovely thing about it.\"",
+  "tu_quire": "There's a new Model 4 stepladder in Mr Quire's corner, under his lamp. It's behind the door.",
+  "tu_fifth": "Mr Quire fell from a stepladder at half past four. It was a Tuesday. The black line's gone up by one, and the ink's dry.",
+  "g_table": "A folder marked UNLIKELY. Nine quiet deaths in thirteen years, all natural, all paid. In pencil: \"All of them witnesses. Same ferry. One in four million. Somebody ought to look.\""
+ },
+ "conclusions": [
+  {
+   "id": "staged",
+   "question": "acc",
+   "statement": "These aren't accidents. They're illustrations.",
+   "from": [
+    "tu_slipper",
+    "tu_leaflet",
+    "tu_bulb",
+    "tu_wax",
+    "tu_soda",
+    "tu_fig5"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "luck",
+   "question": "acc",
+   "statement": "It's bad luck, twice. That's all that luck is.",
+   "from": [
+    "tu_ladder",
+    "tu_oldladder",
+    "tu_bulb"
+   ]
+  },
+  {
+   "id": "back",
+   "question": "how",
+   "statement": "Somebody came to tea, said goodbye, and then came back to the door in a hurry.",
+   "from": [
+    "tu_dent",
+    "tu_bell",
+    "tu_wax",
+    "tu_cups"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "faulty",
+   "question": "how",
+   "statement": "There's something wrong with the ladders, and the Mutual's giving them away.",
+   "from": [
+    "tu_ladder",
+    "tu_leaflet",
+    "tu_order"
+   ]
+  },
+  {
+   "id": "table",
+   "question": "why",
+   "statement": "The year was running short of accidents. Somebody's been making up the number.",
+   "from": [
+    "tu_chart",
+    "tu_short",
+    "tu_fourteen"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "money",
+   "question": "why",
+   "statement": "It's for the insurance money. It's always for the insurance money.",
+   "from": [
+    "tu_policy_n",
+    "tu_policy_t"
+   ]
+  },
+  {
+   "id": "loam",
+   "question": "who",
+   "statement": "Miss Loam. She had the claim stamped before there was anything to claim for.",
+   "from": [
+    "tu_stamp",
+    "tu_order",
+    "tu_policy_n",
+    "tu_policy_t",
+    "tu_lefts"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "dudley",
+   "question": "who",
+   "statement": "Dudley Nye. Four hundred pounds, and he's already spent it.",
+   "from": [
+    "tu_policy_n",
+    "tu_cups"
+   ]
+  },
+  {
+   "id": "quire",
+   "question": "who",
+   "statement": "Mr Quire. They're his figures, and he likes them to be right.",
+   "from": [
+    "tu_chart",
+    "tu_short"
+   ]
+  }
+ ],
+ "hints": {
+  "acc": [
+   "inez: Look for the odd thing.",
+   "inez: You can't find one, can you? I'd start worrying about that."
+  ],
+  "how": [
+   "inez: What makes you hurry, in your own house?",
+   "inez: Try the doors."
+  ],
+  "why": [
+   "inez: Everyone at the Mutual's been nice to you. Ask them about arithmetic."
+  ],
+  "who": [
+   "inez: When did he fall? When did anybody *know*?"
+  ],
+  "none": [
+   "inez: It's an accident. Pretend it isn't, and be nosy."
+  ]
+ },
+ "report": {
+  "staged": "inez: So somebody read a safety leaflet and took it as a recipe.",
+  "luck": "inez: Then I'd like to know who straightened the rug.",
+  "back": "inez: You'd run to a bell. Anybody would. That's horrible.",
+  "faulty": "inez: I stood on it. I jumped on it. It's a very good ladder.",
+  "table": "inez: They were *short*? ... Give me a minute.",
+  "money": "inez: Whose? The families got it all. By the Wednesday.",
+  "loam": "inez: She sent my mother a card, when Dad died.",
+  "dudley": "inez: He's an idiot. It isn't the same thing. It takes longer to prove.",
+  "quire": "inez: He wrote to us, Silas. He's the only one who did."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "\"MR. TUESDAY\" IS A MISS",
+   "press": "Miss Perpetua Loam, of the Vesper Mutual, was charged yesterday with murder. She asked how many people were usually charged with it in a year, and seemed satisfied. Letters have been arriving for her since noon. They are mostly from widows.",
+   "line": "He found a murderer by looking for somebody with nothing the matter with her.",
+   "after": [
+    "add k_standing 2",
+    "set k_tuesday_caught"
+   ]
+  },
+  "collapse": {
+   "title": "MUTUAL'S MISS LOAM \"BACK AT HER DESK\"",
+   "press": "Miss Perpetua Loam was released yesterday, and has forgiven everybody. The Mutual reports that the year's figures are once again on course.",
+   "line": "He knew who, and he knew why, and it came out as an average day.",
+   "after": [
+    "add k_standing -1",
+    "set k_loam_free"
+   ]
+  },
+  "wrong": {
+   "title": "CHARGE IN \"TUESDAY\" DEATHS",
+   "press": "One person has been charged over two deaths thought to have been accidents. A colleague at the Mutual, Miss P. Loam, has sent a card. She sends everybody a card.",
+   "line": "He looked at the figures, and he picked the wrong one.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_loam_free"
+   ]
+  },
+  "open": {
+   "title": "\"ACCIDENTS HAPPEN,\" SAY POLICE",
+   "press": "The deaths of Mr Cuthbert Nye and Mrs Ivy Tolley were accidents. Householders are referred to \"The Safe Home\", which is free, and which will be brought round.",
+   "line": "He could find nothing unusual, and he said so.",
+   "after": [
+    "set k_loam_free"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "nye",
+   "label": "9 Gannet Row, Mr Nye's",
+   "when": "!at_nye",
+   "do": [
+    "time 12",
+    "clear at_tolley",
+    "clear at_mutual",
+    "set at_nye",
+    "goto nye_hall"
+   ],
+   "say": "Number nine. The step's been scrubbed. Somebody's being kind to a dead man."
+  },
+  {
+   "id": "tolley",
+   "label": "31 Cope Street, Mrs Tolley's",
+   "when": "!at_tolley",
+   "do": [
+    "time 12",
+    "clear at_nye",
+    "clear at_mutual",
+    "set at_tolley",
+    "goto tolley_kitchen"
+   ],
+   "say": "The curtains are drawn. In Cope Street they do the whole row."
+  },
+  {
+   "id": "mutual",
+   "label": "The Vesper Mutual Assurance",
+   "when": "!at_mutual",
+   "do": [
+    "time 12",
+    "clear at_nye",
+    "clear at_tolley",
+    "set at_mutual",
+    "goto mutual"
+   ],
+   "say": "Four floors of people who know when I'll die. They've very good manners about it."
+  }
+ ],
+ "events": [
+  {
+   "at": "16:15",
+   "when": "!quire_safe",
+   "do": [
+    "set quire_dead"
+   ],
+   "say": "inez: That was the Mutual. The actuary's come off a stepladder. ... It's Tuesday, Silas. It's still *Tuesday*."
+  }
+ ],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Mr. Tuesday",
+ "subtitle": "9 Gannet Row",
+ "clock": "13:10",
+ "begin": [
+  "add nerve_dudley 7",
+  "add nerve_boon 9",
+  "add nerve_loam 10",
+  "set at_nye"
+ ],
+ "card": "Two people had died in two weeks, on two Tuesdays, of nothing much. The only complaint came from the insurance company. A man there had written to say that the figures were perfect.",
+ "start_scene": "nye_hall",
+ "recon": {
+  "scene": "nye_hall",
+  "truth": {
+   "who": "loam",
+   "door": "asked",
+   "weapon": "door",
+   "after": "dress"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who was with him?",
+    "options": [
+     [
+      "nobody",
+      "Nobody"
+     ],
+     [
+      "dudley",
+      "Dudley Nye"
+     ],
+     [
+      "loam",
+      "Miss Loam"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Why was he up the ladder?",
+    "options": [
+     [
+      "blown",
+      "The bulb had blown"
+     ],
+     [
+      "asked",
+      "Somebody told him that it looked poorly"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What brought him down?",
+    "options": [
+     [
+      "slip",
+      "He slipped"
+     ],
+     [
+      "ladder",
+      "The ladder gave way"
+     ],
+     [
+      "door",
+      "The door"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And then?",
+    "options": [
+     [
+      "ran",
+      "They ran for it"
+     ],
+     [
+      "help",
+      "They went for help"
+     ],
+     [
+      "dress",
+      "They put things where they ought to be"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "blown"
+    },
+    "beat": 0,
+    "show": "bulb",
+    "text": "The figure goes up in the dark to change a dead bulb. It gives it half a turn. The hall lights up. It stands there on the ladder with nothing to do."
+   },
+   {
+    "when": {
+     "who": "nobody"
+    },
+    "beat": 0,
+    "show": "cups",
+    "text": "He has tea by himself, out of two cups."
+   },
+   {
+    "when": {
+     "who": "dudley"
+    },
+    "beat": 0,
+    "show": "cups",
+    "text": "Dudley washes up. The cup goes back with its handle straight. We both know that isn't Dudley."
+   },
+   {
+    "when": {
+     "weapon": "slip"
+    },
+    "beat": 1,
+    "show": "door",
+    "text": "He slips, and comes down on the rug. The ladder falls the other way. The door stands there with a dent in it, and nothing to blame."
+   },
+   {
+    "when": {
+     "weapon": "ladder"
+    },
+    "beat": 1,
+    "show": "ladder",
+    "text": "The ladder breaks. Then it lies on the floor without a scratch on it, being a very good ladder."
+   },
+   {
+    "when": {
+     "after": "ran"
+    },
+    "beat": 2,
+    "show": "slipper",
+    "text": "They run. There's a boot on each of his feet, and there's still a slipper on the floor. It must have walked here."
+   },
+   {
+    "when": {
+     "after": "help"
+    },
+    "beat": 2,
+    "show": "slipper",
+    "text": "They go for help. Nobody comes to say so. And there's a third shoe."
+   }
+  ],
+  "paths": {
+   "blown": [
+    [
+     0.9,
+     0,
+     1.6
+    ],
+    [
+     0.5,
+     0,
+     1.0
+    ],
+    [
+     -0.9,
+     0,
+     0.9
+    ]
+   ],
+   "asked": [
+    [
+     0.9,
+     0,
+     1.6
+    ],
+    [
+     0.5,
+     0,
+     1.0
+    ],
+    [
+     -0.9,
+     0,
+     0.9
+    ]
+   ]
+  },
+  "figures": {
+   "nobody": "loam"
+  },
+  "poses": {
+   "loam": "clasp",
+   "dudley": "clasp"
+  },
+  "sounds": {
+   "dress": "put_down",
+   "ran": "open",
+   "help": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     2.4,
+     1.7,
+     -0.9
+    ],
+    "look": [
+     0.6,
+     0.9,
+     1.0
+    ]
+   },
+   {
+    "cam": [
+     1.4,
+     1.6,
+     -0.8
+    ],
+    "look": [
+     -0.9,
+     1.0,
+     0.8
+    ]
+   },
+   {
+    "cam": [
+     1.6,
+     1.6,
+     0.8
+    ],
+    "look": [
+     0.4,
+     0.3,
+     -0.1
+    ]
+   }
+  ],
+  "marks": {
+   "bulb": [
+    [
+     1.0,
+     1.7,
+     1.0
+    ],
+    [
+     0,
+     2.5,
+     0.2
+    ]
+   ],
+   "cups": [
+    [
+     1.5,
+     1.2,
+     0.4
+    ],
+    [
+     2.2,
+     0.62,
+     1.0
+    ]
+   ],
+   "door": [
+    [
+     -0.5,
+     1.1,
+     0.2
+    ],
+    [
+     -1.6,
+     0.7,
+     0.95
+    ]
+   ],
+   "ladder": [
+    [
+     0.9,
+     1.2,
+     1.2
+    ],
+    [
+     0.1,
+     0.2,
+     0.5
+    ]
+   ],
+   "slipper": [
+    [
+     0.7,
+     0.8,
+     0.3
+    ],
+    [
+     0.95,
+     0.03,
+     -0.35
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. The figure says goodbye, and closes the door behind it. It waits on the step, and counts. Then it comes back in, all at once, like somebody who's forgotten her umbrella. Afterwards it puts down a slipper, and stands back, and moves it an inch.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "mutual",
+  "accusable": [
+   [
+    "loam",
+    "Miss Loam"
+   ],
+   [
+    "quire",
+    "Mr Quire"
+   ],
+   [
+    "dudley",
+    "Dudley Nye"
+   ],
+   [
+    "boon",
+    "Sir Hartley Boon"
+   ],
+   [
+    "nobody",
+    "\"Accidents happen.\""
+   ]
+  ],
+  "charge": {
+   "loam": {
+    "elements": [
+     "murder",
+     "presence",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "tu_x_stamp",
+    "name": "A claim stamped at 3.40, and a watch that stopped at 4.00",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "presence",
+     "murder"
+    ],
+    "when": [
+     "note:tu_stamp",
+     "note:tu_watch"
+    ],
+    "tainted_when": "act:forced_cabinet",
+    "challenge": {
+     "q": "You opened a *locked cabinet*, dear?",
+     "truth": "\"With a hairpin.\" Sir Hartley says that he's never heard of such a thing, and then that he has, and it was at school. The form goes back into the drawer.",
+     "lie": "\"It was open.\" Mr Quire, or his empty chair, says nothing. Miss Loam looks sorry for you. It's rather worse.",
+     "caught": "\"It was not,\" says Miss Loam. \"I lock it at five and I check it at five past.\" She's right. She's very reliable.",
+     "caught_when": "cabinet_forced"
+    }
+   },
+   {
+    "id": "tu_x_door",
+    "name": "A dent in the door, and the ladder that made it",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:tu_dent",
+     "note:tu_ladder"
+    ]
+   },
+   {
+    "id": "tu_x_fig",
+    "name": "Two leaflets, Fig. 3 and Fig. 5, and two rooms to match",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:tu_leaflet",
+     "note:tu_fig5"
+    ]
+   },
+   {
+    "id": "tu_x_wax",
+    "name": "A yard of wax, in a house that's never owned any",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:tu_wax",
+     "note:tu_soda"
+    ]
+   },
+   {
+    "id": "tu_x_order",
+    "name": "Three stepladders and three pairs of slippers, signed for",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "note:tu_order"
+   },
+   {
+    "id": "tu_x_lefts",
+    "name": "Two left slippers and a tin of wax",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "murder",
+     "presence"
+    ],
+    "when": "note:tu_lefts",
+    "tainted_when": "act:forced_drawer",
+    "challenge": {
+     "q": "And who said you could go in my drawer?",
+     "truth": "\"Nobody.\" Rook shuts her eyes. The slippers are put on the table, looked at, and taken off again.",
+     "lie": "\"You did.\" Miss Loam thinks back over the whole afternoon, honestly trying to remember it.",
+     "caught": "\"I'm sure I'd remember,\" says Miss Loam, and everybody in the room is sure of it too.",
+     "caught_when": "drawer_forced"
+    }
+   },
+   {
+    "id": "tu_x_bess",
+    "name": "Bess Tolley, who waved back",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "bess_witness"
+   },
+   {
+    "id": "tu_x_dudley",
+    "name": "\"She'd brought him one\"",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "dudley_ladder"
+   },
+   {
+    "id": "tu_x_chart",
+    "name": "The chart, and a joke that somebody wrote down",
+    "against": [
+     "loam",
+     "quire"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": [
+     "note:tu_chart",
+     "note:tu_short"
+    ]
+   },
+   {
+    "id": "tu_x_waited",
+    "name": "\"It's full. I'd have waited.\"",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "motive",
+     "murder"
+    ],
+    "when": "loam_waited"
+   },
+   {
+    "id": "tu_x_fifth",
+    "name": "Mr Quire's own claim form",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": "note:tu_fifth"
+   },
+   {
+    "id": "tu_x_raise",
+    "name": "Two policies, raised on two Tuesdays",
+    "against": [
+     "loam",
+     "dudley"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": [
+     "note:tu_policy_n",
+     "note:tu_policy_t"
+    ]
+   },
+   {
+    "id": "tu_x_car",
+    "name": "A deposit on a red sports car",
+    "against": [
+     "dudley"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": "dudley_picked",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "You went through my *pockets*?",
+     "truth": "\"They were nearest.\" Dudley says that he'd have shown you, he's been showing everybody.",
+     "lie": "\"You dropped it.\" Dudley checks his pocket. He finds the beer mat, and is distracted.",
+     "caught": "\"I did not,\" says Dudley, \"it was pinned. I pinned it. I lose things.\" He turns out his pocket. There's the pin.",
+     "caught_when": "dudley_picked"
+    }
+   },
+   {
+    "id": "tu_x_ladder",
+    "name": "A leaflet that sells ladders, and a man whose family makes them",
+    "against": [
+     "boon"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": [
+     "note:tu_leaflet",
+     "note:tu_ladder"
+    ]
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "loam",
+  "words": {
+   "ask": "The quarterly meeting. Four chairs, a jug of water, and the chart. Miss Loam's brought biscuits. Rook stands by the door, and holds it open. \"Go on, then,\" she says. \"What's this quarter look like?\"",
+   "wait": "Not yet.",
+   "put": "What do you tell the meeting?",
+   "done": "Any other business.",
+   "cross": "Miss Loam folds her hands, and looks at %s.\\n\\n\"%s\"",
+   "lie": "Make up a figure"
+  },
+  "in_place": true
+ }
+}

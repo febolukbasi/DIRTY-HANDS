@@ -26,7 +26,7 @@ def deci(v,f,k):
     m=ob.modifiers.new('d','DECIMATE'); m.ratio=k; e=ob.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh(); e.calc_loop_triangles()
     a=np.empty(len(e.vertices)*3,F); e.vertices.foreach_get('co',a); t=np.empty(len(e.loop_triangles)*3,np.int32); e.loop_triangles.foreach_get('vertices',t)
     bpy.data.objects.remove(ob); return a.reshape(-1,3),t.reshape(-1,3)
-def mesh(D,lo,s,k=.3):
+def mesh(D,lo,s,k=.14):
     v,f,n,_=marching_cubes(D,0,spacing=(s,)*3); a,b,c=v[f[:,0]],v[f[:,1]],v[f[:,2]]; f=f if np.einsum('ij,ij->i',a,np.cross(b,c)).sum()>0 else f[:,::-1]; return deci((v+np.array(lo)).astype(F),f,k)  # outward winding
 def crisp(v,f,paint,n=3):
     """Splits edges that cross a colour border, so a collar has an edge instead of teeth."""
@@ -171,7 +171,7 @@ def hand_mesh(L,curl,side):
             p=q;ang+=a*(.95 if j==0 else .7)
         tips.append((p,ang,r))
     tc=L.get('_thumb',.4); a=np.array([3.2,-3.6,.7]);b=a+np.array([2.0-tc*1.2,-3.0,.9+tc*1.0]);c=b+np.array([.35-tc*1.3,-2.7,.4+tc*.7]); d=smin(d,cap(P,a,b,1.15*fat,1.0),.8); d=smin(d,cap(P,b,c,.98,.74),.2)
-    v,f=mesh(d*k,lo,s,.42); base=hexc(L.get('skin','#c89a7c')); col=np.tile(base,(len(v),1)); q=v/k
+    v,f=mesh(d*k,lo,s,.2); base=hexc(L.get('skin','#c89a7c')); col=np.tile(base,(len(v),1)); q=v/k
     red=base*np.array([1.0,.6,.55])
     for p,ang,r in tips+[(c,1.2,.8)]:
         w=np.exp(-((q-p)**2).sum(1)/1.6)[:,None]*.4; col=col*(1-w)+red*w
@@ -316,14 +316,14 @@ def build(pid,L,pname,out):
         add({'cloth':'body','skin':'legs'}.get(mat,'mesh_'+mat),'person_'+('cloth' if mat=='cloth' else 'skin'),v,f,c,W)
     H=J['head']; to=lambda p:p*hs+H
     tilt=L.get('tilt')
-    P=grid((-10.5,-19,-13),(10.5,14,12.5),.27); D=head_sdf(P,L); v,f=mesh(D,(-10.5,-19,-13),.27,.5); keep=v[:,1]>-18.7; n=norms(v,f); c=head_color(v,n,L); ks={k:d*hs for k,d in shapes(v).items()}
+    P=grid((-10.5,-19,-13),(10.5,14,12.5),.27); D=head_sdf(P,L); v,f=mesh(D,(-10.5,-19,-13),.27,.32); keep=v[:,1]>-18.7; n=norms(v,f); c=head_color(v,n,L); ks={k:d*hs for k,d in shapes(v).items()}
     nw=ss(-9,-15,v[:,1])*ss(3.,-2.,v[:,2]+0*v[:,1]); nw=np.maximum(nw,ss(-12.5,-15.5,v[:,1])); add('head_mesh','person_skin',to(crook(v,L)),f,c,{'head':1-nw,'neck':nw},ks)
     hv=[];hf=[];hc=[];n0=0; hcol=hexc(L.get('hair_c','#2a1d14'))
     lo=(-11.5,-17,-16);G=grid(lo,(11.5,18,12.5),.34); hd=hair_sdf(G,L)
     P2=grid((-7,-1,3),(7,6,11),.11)
     for D_,l_,s_,cc in((hd,lo,.34,hcol),(brow_sdf(P2,L),(-7,-1,3),.11,hexc(L.get('brow_c',L.get('hair_c','#2a1d14')))*.8)):
         if D_ is None or D_.min()>0: continue
-        v,f=mesh(D_,l_,s_,.45); hv.append(v);hf.append(f+n0);hc.append(np.tile(cc,(len(v),1))*(1+.25*noise3(v,.4,6)-.12)[:,None]);n0+=len(v)
+        v,f=mesh(D_,l_,s_,.2); hv.append(v);hf.append(f+n0);hc.append(np.tile(cc,(len(v),1))*(1+.25*noise3(v,.4,6)-.12)[:,None]);n0+=len(v)
     if L.get('moustache') or L.get('beard'):
         P3=grid((-8,-13,-3),(8,-2,11),.16); fd=facial_sdf(P3,L,head_sdf(P3,L)); v,f=mesh(fd,(-8,-13,-3),.16); hv.append(v);hf.append(f+n0);hc.append(np.tile(hexc(L.get('beard_c',L.get('hair_c','#2a1d14'))),(len(v),1)));n0+=len(v)
     if hv: v=np.concatenate(hv); add('hair_mesh','person_hair',to(crook(v,L)),np.concatenate(hf),np.concatenate(hc),{'head':np.ones(len(v))},{k:d*hs for k,d in shapes(v).items() if k!='swallow'})

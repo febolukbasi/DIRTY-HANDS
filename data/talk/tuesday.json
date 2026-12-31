@@ -1,0 +1,812 @@
+{
+ "loam": {
+  "nerve": 10,
+  "open": [
+   "loam: Perpetua Loam, Claims. Everybody says Petty. Do sit down, you're standing on a corner of the rug."
+  ],
+  "again": [
+   "loam: Mind the rug, dear."
+  ],
+  "topics": [
+   {
+    "id": "job",
+    "ask": "What does a claims adjuster do?",
+    "lines": [
+     {
+      "t": "loam: I go and see people. Mostly I drink tea. Then something happens to them, and I go and see who's left.",
+      "tell": "smile_late"
+     },
+     "loam: They get the money the next day. I won't have them wait. The other companies make them *wait*."
+    ]
+   },
+   {
+    "id": "nye",
+    "ask": "You had tea with Mr Nye.",
+    "lines": [
+     {
+      "t": "loam: The Tuesday before. And on the day. He'd a lovely Madeira. I left at half past three.",
+      "tell": "hand_still",
+      "lie": 0.5
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "loam: Such an ordinary man. I do mean it kindly.",
+        "tell": "breath_hold"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "raise",
+    "ask": "You raised both of their policies.",
+    "lines": [
+     {
+      "t": "loam: I always do. You'd be surprised how many people are worth more than they've put down.",
+      "do": [
+       "set loam_raise"
+      ]
+     },
+     "silas: A week before they died.",
+     {
+      "t": "loam: Well, it'd be no good a week after.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "fourteen",
+    "ask": "Tell me about the figures.",
+    "lines": [
+     {
+      "t": "loam: It comes out at fourteen. Falls in the home, for a town this size. It always comes out. That's the lovely thing about it.",
+      "jot": "tu_fourteen"
+     },
+     "silas: And if it didn't?",
+     {
+      "t": "loam: Then it'd be owing.",
+      "tell": "hand_still",
+      "do": [
+       "set loam_owing"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "father",
+    "ask": "How did you come to insurance?",
+    "when": {
+     "any": [
+      "loam_raise",
+      "loam_owing"
+     ]
+    },
+    "lines": [
+     {
+      "t": "loam: My father was killed by a weathercock. It came off St Osyth's on a still day. I was nine.",
+      "tell": "breath_hold"
+     },
+     "loam: Nobody could tell me why. They said it was a freak. They kept on *saying* it. And then a man came from the Mutual, and he opened a book, and he said, \"One in eleven thousand, dear. It had to be somebody.\"",
+     {
+      "t": "loam: I can't tell you what a comfort that was.",
+      "do": [
+       "set loam_father"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bell",
+    "ask": "Somebody rang Mrs Tolley's bell, just before she fell.",
+    "when": "note:tu_bell",
+    "lines": [
+     {
+      "t": "loam: Boys. It's nearly always boys.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "stamp",
+    "ask": "You stamped his claim at twenty to four.",
+    "when": [
+     "note:tu_stamp",
+     "note:tu_watch"
+    ],
+    "do": [
+     "act showed_stamp"
+    ],
+    "lines": [
+     {
+      "t": "loam: Did I? The clock's slow.",
+      "tell": "swallow",
+      "lie": 0.8
+     },
+     "silas: It's a very good clock.",
+     {
+      "t": "loam: ... I like to be beforehand.",
+      "do": [
+       "set loam_stamp"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "ask": "You won't have heard. A man fell off a ladder this morning, on Dock Road. Nothing odd about it.",
+    "when": [
+     "note:tu_chart",
+     "loam_owing"
+    ],
+    "do": [
+     "method bluff 1",
+     "say loam told_fifteen"
+    ],
+    "lines": [
+     {
+      "t": "loam: This morning?",
+      "tell": "breath_hold"
+     },
+     "silas: Forty-seven. He was changing a bulb.",
+     {
+      "t": "loam: No. No, that's fifteen. That can't be right, it's *full*. There were only the four wanted. If I'd known there was a real one coming, I'd have...",
+      "tell": "swallow"
+     },
+     "silas: You'd have what?",
+     {
+      "t": "loam: ... I'd have waited.",
+      "do": [
+       "set loam_waited"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "loam: Aren't you nice. One in nine of you is."
+   ],
+   "provoke": [
+    "loam: People do shout. It's in the Table."
+   ],
+   "flatter": [
+    "loam: Oh, I'm nothing out of the way."
+   ],
+   "silence": [
+    {
+     "t": "loam: (She lets it be quiet. She pats my hand.)",
+     "tell": "smile_late"
+    }
+   ],
+   "lie": [
+    {
+     "t": "loam: Is that so, dear? How *unusual*.",
+     "tell": "eyes_away"
+    }
+   ]
+  },
+  "show": {
+   "tu_leaflet": {
+    "lines": [
+     {
+      "t": "loam: I did the drawings myself. I wanted people to know what it looks like.",
+      "tell": "smile_late",
+      "do": [
+       "set loam_drew"
+      ]
+     }
+    ]
+   },
+   "tu_fig5": {
+    "lines": [
+     {
+      "t": "loam: I did the drawings myself. I wanted people to know what it looks like.",
+      "tell": "smile_late",
+      "do": [
+       "set loam_drew"
+      ]
+     }
+    ]
+   },
+   "tu_slipper": {
+    "lines": [
+     {
+      "t": "loam: Size nine. That's the average.",
+      "tell": "hand_still"
+     },
+     "silas: He took a seven.",
+     {
+      "t": "loam: Did he? ... Well, somebody has to.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_table": {
+    "lines": [
+     {
+      "t": "loam: Oh, that. That's not one of mine. That's not *anybody's*. It's quite the worst thing in the building.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "loam: That seems about right."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "quire": {
+  "nerve": 99,
+  "open": [
+   "quire: Osbert Quire, actuary. I wrote the letter. Would you mind closing that? Not all the way."
+  ],
+  "again": [
+   "quire: I've checked it again. It's still perfect."
+  ],
+  "topics": [
+   {
+    "id": "letter",
+    "ask": "What's wrong with the figures?",
+    "lines": [
+     {
+      "t": "quire: Nothing. That's what's wrong with them. The Table's an average, Mr Crane. The world isn't supposed to *hit* it.",
+      "tell": "lean_forward"
+     },
+     "quire: Some years it's eleven, and some it's nineteen. This year, every month since March, to the decimal. It's like watching a crowd fall into step."
+    ]
+   },
+   {
+    "id": "march",
+    "ask": "What happened in March?",
+    "lines": [
+     {
+      "t": "quire: We were short. Four short on the year, falls chiefly. I stood up at the quarterly and said, \"Ladies and gentlemen, will nobody oblige?\"",
+      "jot": "tu_short",
+      "tell": "swallow"
+     },
+     "quire: They laughed. Miss Loam wrote it down."
+    ]
+   },
+   {
+    "id": "who",
+    "ask": "Who sees the figures?",
+    "lines": [
+     "quire: I do. Sir Hartley does, when I read them out to him. And Miss Loam likes to do the inking. She's a very steady hand."
+    ]
+   },
+   {
+    "id": "ladder",
+    "ask": "Whose stepladder's that?",
+    "when": "note:tu_quire",
+    "lines": [
+     {
+      "t": "quire: It came this morning. With a card. \"For your lamp.\" I've been meaning to...",
+      "tell": "breath_hold"
+     },
+     "silas: Don't.",
+     {
+      "t": "quire: No. What time is it?",
+      "tell": "swallow",
+      "do": [
+       "set quire_safe"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "warn",
+    "ask": "How ordinary are you, Mr Quire?",
+    "when": [
+     "note:tu_chart",
+     "!quire_safe"
+    ],
+    "lines": [
+     {
+      "t": "quire: Fifty-one, married, two children, five foot eight. I'm entirely... Oh. Oh, I *see*.",
+      "tell": "breath_hold"
+     },
+     "silas: Go home. Don't touch anything on the way that you'd call sensible.",
+     {
+      "t": "quire: It isn't half past yet.",
+      "do": [
+       "set quire_safe"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ledger",
+    "ask": "Could I see the claims as they came in?",
+    "when": {
+     "any": [
+      "believe:staged",
+      "note:tu_short"
+     ]
+    },
+    "lines": [
+     {
+      "t": "quire: You're not allowed. I'll go and look for my spectacles. They're on my head. It may take me some time.",
+      "tell": "eyes_away",
+      "do": [
+       "set quire_ledger"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "quire: I'm told I grow on people. By the ninth year."
+   ],
+   "provoke": [
+    "quire: I've a weak heart. Statistically."
+   ],
+   "flatter": [
+    "quire: It's only long division."
+   ],
+   "silence": [
+    {
+     "t": "quire: (His lips move. He's counting.)",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "quire: How likely is that? No, I'm really asking."
+   ]
+  },
+  "show": {
+   "tu_policy_n": {
+    "lines": [
+     {
+      "t": "quire: And a fortnight apart. And a Tuesday. She posts the premiums on a Tuesday.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_policy_t": {
+    "lines": [
+     {
+      "t": "quire: And a fortnight apart. And a Tuesday. She posts the premiums on a Tuesday.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "g_table": {
+    "lines": [
+     "quire: She showed me that once. She was *upset*. She said, \"This one's cheating.\""
+    ]
+   },
+   "*": {
+    "lines": [
+     "quire: I'd need a larger sample."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "boon": {
+  "nerve": 9,
+  "open": [
+   "boon: Hartley Boon. Sir. I've got ten minutes, and I should like most of them back."
+  ],
+  "again": [
+   "boon: Is it still two dead? Good. Good."
+  ],
+  "topics": [
+   {
+    "id": "ladders",
+    "ask": "You give people stepladders?",
+    "lines": [
+     {
+      "t": "boon: My brother-in-law makes them. Sturdy fellow. Sturdy *ladder*. It's all in the leaflet. \"The Safe Home.\" We've had letters.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "figures",
+    "ask": "How are the figures?",
+    "lines": [
+     "boon: Superb! Never been better. Quire's miserable about it. The man would complain about a sunny day if it was *forecast*."
+    ]
+   },
+   {
+    "id": "loam",
+    "ask": "What do you make of Miss Loam?",
+    "lines": [
+     "boon: Heart of the firm. Twenty-six years. Never lost a widow. Pays out like a fruit machine, mark you, but they do write such nice letters."
+    ]
+   },
+   {
+    "id": "clause",
+    "ask": "If those two were murdered, do you still pay?",
+    "when": "believe:staged",
+    "lines": [
+     {
+      "t": "boon: Ah. No. That's not an accident, d'you see? Different clause. We should have to ask for it back.",
+      "tell": "lean_back",
+      "do": [
+       "set boon_clause"
+      ]
+     },
+     "silas: From Bess Tolley.",
+     {
+      "t": "boon: From, yes. Whoever that is.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "pay",
+    "ask": "Then here's what I'd do.",
+    "when": "boon_clause",
+    "lines": [
+     "silas: It's going to be in the papers either way. It's either \"Mutual kills its customers\", or \"Mutual kills its customers, and then takes back the money.\"",
+     {
+      "t": "boon: ... I say.",
+      "tell": "swallow"
+     },
+     "silas: Nobody's ever written a nice letter about the second one.",
+     {
+      "t": "boon: We'll let it stand. A gesture. I'll say it was my idea.",
+      "do": [
+       "set k_bess_paid"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "boon: Ha! Very good. Who are you, again?"
+   ],
+   "provoke": [
+    {
+     "t": "boon: I play golf with a bishop.",
+     "tell": "shoulders_up"
+    }
+   ],
+   "flatter": [
+    {
+     "t": "boon: One does one's bit.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    {
+     "t": "boon: Yes. Well. Quite.",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "boon: Is it, by Jove?"
+   ]
+  },
+  "show": {
+   "tu_order": {
+    "lines": [
+     {
+      "t": "boon: Three pairs of slippers? What, for the *ladders*?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "boon: Give it to Quire. If it's got a number on it, give it to Quire."
+    ]
+   }
+  },
+  "lawyer": "I'm told that I don't have to have this conversation. I'm told it for free, on the third floor."
+ },
+ "bess": {
+  "nerve": 99,
+  "open": [
+   {
+    "t": "bess: I'm Bess. She was my mum. You'll have to excuse the state of it. She'd be mortified.",
+    "tell": "worry"
+   }
+  ],
+  "again": [
+   "bess: I keep putting the kettle on for two."
+  ],
+  "topics": [
+   {
+    "id": "day",
+    "ask": "What happened?",
+    "lines": [
+     {
+      "t": "bess: I was up in the back, sewing. The bell went, and I heard her go, quick, she never could leave a bell. And then the crash.",
+      "tell": "swallow"
+     },
+     {
+      "t": "bess: And there was nobody at the door. I looked. I looked *first*. I keep thinking about that.",
+      "jot": "tu_bell"
+     }
+    ]
+   },
+   {
+    "id": "visit",
+    "ask": "Had anybody been?",
+    "lines": [
+     "bess: Only Miss Loam, at three. She'd come the week before as well, about the policy. Mum gave her the good cup."
+    ]
+   },
+   {
+    "id": "floor",
+    "ask": "Did your mother polish the floor?",
+    "lines": [
+     {
+      "t": "bess: *Mum?* She said polish was for people who'd somebody else to fall over. She'd do it with soda. On her knees.",
+      "tell": "breath_hold",
+      "do": [
+       "set bess_floor"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "ask": "Did the Mutual pay?",
+    "lines": [
+     {
+      "t": "bess: The next morning. Three hundred. I've never seen it written down before. Miss Loam brought it herself. She held my hand. I thought, there's one kind person.",
+      "tell": "eyes_away"
+     },
+     "silas: ... What'll you do with it?",
+     {
+      "t": "bess: She wanted me to have a shop.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "tell",
+    "ask": "Bess. It wasn't an accident.",
+    "when": "believe:staged",
+    "lines": [
+     {
+      "t": "bess: (She sits down. She looks at the floor, at one part of it.)",
+      "narr": true
+     },
+     {
+      "t": "bess: She'd waved to me from the gate. *After*. I waved back.",
+      "tell": "breath_hold",
+      "do": [
+       "set bess_told"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "court",
+    "ask": "Would you tell people about the wave?",
+    "when": "bess_told",
+    "lines": [
+     {
+      "t": "bess: I'd tell the moon.",
+      "do": [
+       "set bess_witness"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "bess: You've got a button loose. Leave it here, if you like."
+   ],
+   "provoke": [
+    "bess: I've had a funeral, mister. You can't do much."
+   ],
+   "flatter": [
+    "bess: I'm not. But ta."
+   ],
+   "silence": [
+    {
+     "t": "bess: (We listen to the tap.)",
+     "narr": true
+    }
+   ],
+   "lie": [
+    "bess: If you say so."
+   ]
+  },
+  "show": {
+   "tu_slipper": {
+    "lines": [
+     "bess: That's not one of ours. Whose is it? It's been nowhere. Look at the sole."
+    ]
+   },
+   "*": {
+    "lines": [
+     "bess: I don't know, love. I only sew."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "dudley": {
+  "nerve": 7,
+  "open": [
+   "dudley: Dudley Nye. Nephew. Heir, actually. I haven't touched a thing. She said I wasn't to, till the claim was closed."
+  ],
+  "again": [
+   "dudley: I've put a deposit down on a sports car. Is that bad?"
+  ],
+  "topics": [
+   {
+    "id": "uncle",
+    "ask": "What was your uncle like?",
+    "lines": [
+     {
+      "t": "dudley: Careful. He'd have two goes at a kerb. He once wrote to me about soup.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "where",
+    "ask": "Where were you that Tuesday?",
+    "lines": [
+     {
+      "t": "dudley: In the Mermaid. From about noon until about Wednesday.",
+      "tell": "eyes_away"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "lines": [
+       {
+        "t": "dudley: Ask them! I sang! They'll *definitely* remember, I've been asked not to do it again.",
+        "tell": "shoulders_up",
+        "do": [
+         "set dudley_sang"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "call",
+    "ask": "When did you last speak to him?",
+    "lines": [
+     {
+      "t": "dudley: He rang the pub. Three-ish. He'd had the insurance lady round, and she'd said the hall light looked poorly, and had he got a decent ladder?",
+      "tell": "lean_forward"
+     },
+     "silas: Had he?",
+     {
+      "t": "dudley: She'd brought him one.",
+      "do": [
+       "set dudley_ladder"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "ask": "Four hundred pounds.",
+    "when": "note:tu_policy_n",
+    "lines": [
+     {
+      "t": "dudley: He'd got me down for fifty. She talked him up. I thought, good old girl. I didn't think anything *else*. I ought to have, oughtn't I?",
+      "tell": "swallow"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "dudley: I say, d'you want a sherry? It's mine now."
+   ],
+   "provoke": [
+    {
+     "t": "dudley: Steady on.",
+     "tell": "shoulders_up"
+    }
+   ],
+   "flatter": [
+    "dudley: People don't, usually."
+   ],
+   "silence": [
+    {
+     "t": "dudley: ... It's quiet, isn't it? He'd a wireless.",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "dudley: Gosh."
+   ]
+  },
+  "show": {
+   "tu_slipper": {
+    "lines": [
+     "dudley: Uncle C? In *slippers*? He said they were the thin end of the wedge."
+    ]
+   },
+   "tu_oldladder": {
+    "lines": [
+     "dudley: He loved that ladder. I'd have had to have it at the wedding."
+    ]
+   },
+   "*": {
+    "lines": [
+     "dudley: That's his. I mean, that's mine. ... You can have it."
+    ]
+   }
+  },
+  "lawyer": "I've a friend who's nearly a solicitor."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Two accidents. I've read both of the reports. I dropped off in the middle of one. That's the thing I don't like about them."
+  ],
+  "again": [
+   "inez: I've looked for something funny. There's nothing funny. There's always *something* funny."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     "inez: I've been to a lot of falls. There's always something stupid. A cat. A trombone. There's no trombone, Silas."
+    ]
+   },
+   {
+    "id": "quire",
+    "ask": "This actuary. Is he all right?",
+    "lines": [
+     {
+      "t": "inez: He asked me how old I was, and then he said \"Good.\"",
+      "tell": "smile_late",
+      "if": "!quire_dead"
+     },
+     {
+      "t": "inez: He *wrote* to us. He did the one thing we're always asking people to do.",
+      "if": "quire_dead"
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want them all at the Mutual, looking at that chart.",
+    "lines": [
+     "inez: They've a quarterly meeting. It's the only time anybody lets Mr Quire speak."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: One in nine, I heard."
+   ],
+   "provoke": [
+    "inez: Go and stand under something."
+   ],
+   "flatter": [
+    "inez: I'm above average. It's on my file."
+   ],
+   "silence": [
+    "inez: It's a nice hall. That's what's wrong with it."
+   ],
+   "lie": [
+    "inez: What're the odds?"
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Looks ordinary. ... I'm starting to hate that word."
+    ]
+   }
+  }
+ }
+}

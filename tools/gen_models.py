@@ -494,6 +494,40 @@ def music_stand_x(m):
     m.box('iron',0,0,0,3.4,.2,.08,.01)
     for i in range(9): m.box('bulb',-1.5+i*.375,-.01,.08,.07,.07,.08,.03).box('brass',-1.5+i*.375,.08,.05,.16,.012,.16,.004)
 @model
+def slipper_x(m):
+    m.box('wool_brown',0,0,0,.095,.27,.016,.007,3).soft('hat_soot',0,-.055,.012,.092,.15,.06,puff=.1).box('linen',0,.05,.016,.075,.13,.006,.003)
+    for i in range(3): m.box('enamel_red',0,-.1+i*.035,.0705-.004*i,.07,.005,.002,0)
+@model
+def wall_chart(m):
+    m.box('wood_dark',0,0,0,1.9,.03,1.15,.008).box('paper',0,-.016,.04,1.82,.004,1.07,0)
+    for i in range(13): m.box('ink',-.8+i*.133,-.0185,.12,.0015,.0005,.84,0)
+    for i in range(8): m.box('ink',0,-.0185,.12+i*.12,1.6,.0005,.0015,0)
+    R_=[.16,.22,.30,.35,.42,.47,.54,.62,.68,.75,.82,.88,.94]; B=[.13,.17,.21]+R_[3:10]
+    pt=lambda A,d:[(-.8+i*.133,d,z) for i,z in enumerate(A)]
+    m.tube('enamel_red',pt(R_,-.0195),.0035,6).tube('ink',pt(B,-.0225),.0045,6)
+    for x,y,z in pt(B,-.0235): m.cyl('ink',x,y+.003,z,.011,.004,ax='y',seg=12)
+    m.box('ink',0,-.0185,1.03,.7,.0005,.03,0)
+@model
+def adding_machine(m):
+    m.box('bakelite',0,.02,0,.24,.3,.07,.015).box('bakelite',0,.09,.07,.24,.16,.09,.02)
+    for i in range(6):
+        for j in range(5): m.cyl('ivory' if j else 'enamel_red',-.085+i*.034,-.1+j*.03,.07+j*.005,.0115,.013,seg=12)
+    m.cyl('steel',0,.1,.17,.02,.2,ax='x').box('paper',0,.1,.165,.07,.003,.13,0,rx=-8).tube('steel',[(.12,.05,.1),(.16,.05,.1),(.165,.0,.2)],.006).ball('ebony',.165,0,.21,.016)
+@model
+def card_cabinet(m):
+    m.box('wood_mid',0,0,0,.76,.5,1.3,.01).box('wood_dark',0,0,1.3,.8,.54,.03,.008)
+    for i in range(4):
+        for j in range(7): x=-.27+i*.18;z=.08+j*.172; m.box('wood_mid',x,-.253,z,.165,.014,.155,.004).box('brass',x,-.262,z+.09,.07,.004,.035,.002).box('paper',x,-.2645,z+.095,.058,.001,.025,0).ball('brass',x,-.268,z+.045,.01)
+@model
+def drawer_box(m):
+    m.box('wood_dark',0,0,0,.46,.5,.7,.01)
+    for j in range(4): m.box('wood_mid',0,-.253,.03+j*.167,.41,.014,.152,.004).tube('brass',[(-.05,-.262,.11+j*.167),(-.04,-.285,.1+j*.167),(.04,-.285,.1+j*.167),(.05,-.262,.11+j*.167)],.0045,8)
+    m.cyl('brass',0,-.262,.155,.009,.006,ax='y',seg=14)
+@model
+def folder_x(m): m.box('parcel',0,0,0,.25,.34,.004,.001).box('paper',.004,0,.004,.235,.325,.014,.001).box('parcel',0,0,.018,.25,.34,.003,.001,rx=.4).box('enamel_red',0,0,.0215,.012,.342,.0015,0).box('enamel_red',0,.03,.0215,.252,.012,.0015,0).box('paper',.05,-.1,.0214,.1,.04,.001,0)
+@model
+def floor_shine(m): m.lathe('floor_wax',[(0,.0005),(.44,.0005),(.5,0)],seg=28)
+@model
 def tin_paste(m): m.box('enamel_red',0,0,0,.09,.09,.07,.02).box('steel',0,0,.068,.092,.092,.012,.006).box('paper',0,-.046,.015,.06,.003,.04,0)
 @model
 def gloves_x(m):

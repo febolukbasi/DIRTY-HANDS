@@ -1,0 +1,35 @@
+{
+ "name": "Bess Tolley",
+ "voice": "alto_soft",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.66,
+  "skin": "#b98768",
+  "age": 0.28,
+  "width": 0.95,
+  "cheek": 1.06,
+  "nose": 1.02,
+  "lips": 1.12,
+  "hair": "bob",
+  "hair_c": "#2c1e18",
+  "brow_thick": 0.5,
+  "iris": "#4a3626",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#34343c",
+   "length": 0.3,
+   "legs": "#26262a",
+   "shoes": "#1a1818",
+   "collar_c": "#c8c2b4"
+  }
+ },
+ "noticed": [
+  "I've been crying. It's all right, you can say.",
+  "There's pins in my collar. I forget.",
+  "What?"
+ ]
+}
