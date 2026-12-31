@@ -68,6 +68,19 @@ static func tally(st: StateData) -> String:
 	return "He put %s into one line each. He took back %s." % [some, "one" if back == 1 else str(back)]
 
 
+## What's still bothering him: a question appears once he's written down something that bears on it, and goes when he's made up his mind.
+static func open_questions(case: Dictionary, st: StateData) -> Array[String]:
+	var out: Array[String] = []
+	var q: Dictionary = DB.questions.get(st.case_id, {}).get("q", {})
+	for c: Dictionary in case.get("conclusions", []):
+		var k: String = c["question"]
+		if st.beliefs.has(k) or not q.has(k) or out.has(q[k]):
+			continue
+		if (c.get("from", []) as Array).any(func(n: String) -> bool: return st.notes.has(n)):
+			out.append(q[k])
+	return out
+
+
 ## "Previously", as he'd tell it to a barman. Only what he knows, and only what he did.
 static func so_far(st: StateData, case: Dictionary) -> Array[String]:
 	var out: Array[String] = []

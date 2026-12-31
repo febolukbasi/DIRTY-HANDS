@@ -25,7 +25,11 @@ func _ready() -> void:
 	add_child(sheet)
 	list = VBoxContainer.new()
 	list.add_theme_constant_override("separation", 2)
-	sheet.add_child(list)
+	sheet.add_child(Look.scroller(list, 940.0))
+	sheet.minimum_size_changed.connect(func() -> void:
+		if sheet.visible:
+			sheet.reset_size()
+			_place.call_deferred())
 
 
 func start(who: String) -> void:

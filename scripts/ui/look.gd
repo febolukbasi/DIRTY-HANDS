@@ -75,6 +75,19 @@ static func choice(text: String, px: float, on: Callable, kind: String = "hand",
 	return b
 
 
+## Puts a list in something that scrolls, so that large text can never push a choice off the paper.
+static func scroller(v: VBoxContainer, tallest: float) -> ScrollContainer:
+	var sc: ScrollContainer = ScrollContainer.new()
+	sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	sc.follow_focus = true
+	sc.add_child(v)
+	var fit: Callable = func() -> void:
+		var m: Vector2 = v.get_combined_minimum_size()
+		sc.custom_minimum_size = Vector2(m.x + (14.0 if m.y > tallest else 0.0), minf(m.y, tallest))
+	v.minimum_size_changed.connect(fit)
+	return sc
+
+
 static func clear(n: Node) -> void:
 	for c: Node in n.get_children():
 		n.remove_child(c)

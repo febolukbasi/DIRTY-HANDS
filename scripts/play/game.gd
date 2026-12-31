@@ -18,6 +18,7 @@ var perf: Perf
 var clock_acc: float = 0.0
 var time: float = 0.0
 var focus_left: float = 1.0
+var tutor: Tutor = Tutor.new()
 var focus_amt: float = 0.0
 var focus_on: bool = false
 var stare: Dictionary = {}
@@ -60,6 +61,7 @@ func _ready() -> void:
 		player.fov_goal = Settings.g("fov")
 		if builder != null:
 			builder.quality(int(Settings.g("preset"))))
+	tutor.game = self
 	pages.title()
 
 
@@ -82,6 +84,7 @@ func mouse(free: bool) -> void:
 
 func set_mode(m: Mode) -> void:
 	mode = m
+	hud.name_it("")
 	player.enabled = m == Mode.WALK
 	mouse(m in [Mode.MENU, Mode.PAGE, Mode.TALK])
 	hud.cursor_mode = m == Mode.HOLD
@@ -188,7 +191,7 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	await _warm()
 	busy = false
 	set_mode(Mode.WALK)
-	hud.hint.text = Controls.help() if st().case_id == "opening" and scene == case()["start_scene"] and st().notes.is_empty() else ""
+	hud.hint.text = ""
 	await hud.fade_to(0.0, 1.2)
 	if d.has("on_enter") and not st().flags.has("entered_" + scene):
 		run_lines(d["on_enter"])
@@ -315,6 +318,8 @@ func _process(dt: float) -> void:
 		Mode.HOLD: hands.hold_process(real)
 	hands.arms.tick(real)
 	_focus(real)
+	tutor.tick(real)
+	hud.hint.visible = not (pages.root.visible or notebook.root.visible)
 	st().player = {"at": [player.global_position.x, player.global_position.y, player.global_position.z], "yaw": player.yaw, "pitch": player.pitch}
 
 
@@ -399,6 +404,20 @@ func _distant() -> Dictionary:
 	return {}
 
 
+## The name of a door, or of somebody he's met. Never of anything else: what matters is for the player to say.
+func _name_of(a: Dictionary) -> String:
+	if a.is_empty() or not Settings.g("names"):
+		return ""
+	if a.has("person"):
+		var p: Person = a["person"]
+		return DB.person_name(p.who) if st().flags.has("met_" + p.who) else ""
+	var i: Dictionary = (a["prop"] as Prop).info
+	var u: Dictionary = i.get("use", {})
+	if i.get("travel", false) or u.get("travel", false) or (u.get("do", []) as Array).any(func(e: Variant) -> bool: return str(e).begins_with("goto ")):
+		return str(i.get("name", ""))
+	return ""
+
+
 func hands_centre(p: Prop) -> Vector3:
 	return Hands.centre_of(p)
 
@@ -406,6 +425,7 @@ func hands_centre(p: Prop) -> Vector3:
 func _walk(real: float) -> void:
 	var a: Dictionary = aimed()
 	hud.touchable = not a.is_empty()
+	hud.name_it(_name_of(a))
 	if Input.is_action_just_pressed("notebook"):
 		notebook.open()
 	elif Input.is_action_just_pressed("quicksave"):
@@ -569,3 +589,7 @@ func redress() -> void:
 
 func _floor_kind() -> String:
 	return DB.scenes.get(st().scene_id, {}).get("floor_sound", "wood")
+
+
+func _input(e: InputEvent) -> void:
+	Controls.heard(e)

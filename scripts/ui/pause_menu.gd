@@ -73,6 +73,7 @@ func _menu() -> void:
 	v.add_child(Look.label("Rain check", 60, "type", Look.PAPER))
 	v.add_child(Look.choice("Back", 42, go, "type", Look.PAPER))
 	v.add_child(Look.choice("Options", 42, options.bind(_menu), "type", Look.PAPER))
+	v.add_child(Look.choice("How this works", 42, manual.bind(_menu), "type", Look.PAPER))
 	if free:
 		v.add_child(Look.choice("Save", 42, func() -> void:
 			if State.save_game("manual"):
@@ -87,7 +88,6 @@ func _menu() -> void:
 	else:
 		v.add_child(Look.label("Saving and loading come back when this moment is over.", 24, "type", Color(Look.PAPER, 0.6), 1100))
 	v.add_child(Look.choice("Leave the game", 42, func() -> void: get_tree().quit(), "type", Look.PAPER))
-	v.add_child(Look.label("\n" + Controls.help(), 21, "type", Color(Look.PAPER, 0.6), 1500))
 	Look.grab_first.call_deferred(v)
 
 

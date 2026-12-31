@@ -10,7 +10,7 @@ var values: Dictionary = {
 	"preset": 2, "upscale": 1, "dynamic": true, "show_fps": false, "vsync": true, "fullscreen": true, "fps_cap": 0,
 	"grain": true, "blur": true, "sway": true, "gore": 1, "text_scale": 1.0, "subtitles": true,
 	"readable_font": false, "sens": 1.0, "invert_y": false, "fov": 68.0,
-	"difficulty": 1, "vol_master": 0.35, "vol_music": 0.7, "vol_fx": 0.9, "vol_voice": 1.0, "hold_focus": true,
+	"difficulty": 1, "vol_master": 0.35, "vol_music": 0.7, "vol_fx": 0.9, "vol_voice": 1.0, "hold_focus": true, "tips": true, "names": true,
 }
 
 

@@ -16,6 +16,7 @@ var scribble_label: Label
 var fade: ColorRect
 var card: Label
 var hint: Label
+var named: Label
 var bars: Array[ColorRect] = []
 var bar_amt: float = 0.0
 var bar_goal: float = 0.0
@@ -78,7 +79,20 @@ func _ready() -> void:
 	scribble_label = Look.label("", 30, "hand", Look.INK, 400)
 	scribble.add_child(scribble_label)
 	add_child(scribble)
-	hint = Look.label("", 20, "type", Color(0.9, 0.86, 0.76, 0.75))
+	named = Look.label("", 21, "type", Color(0.93, 0.89, 0.8, 0.85))
+	named.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
+	named.offset_left = -500
+	named.offset_right = 500
+	named.offset_top = 22
+	named.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	named.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(named)
+	hint = Look.label("", 24, "type", Color(0.95, 0.91, 0.82, 0.92))
+	for l: Label in [hint, named]:
+		l.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.9))
+		l.add_theme_constant_override("shadow_offset_x", 1)
+		l.add_theme_constant_override("shadow_offset_y", 1)
+		l.add_theme_constant_override("shadow_outline_size", 7)
 	hint.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
 	hint.offset_top = 26
 	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -125,6 +139,11 @@ func say(who: String, text: String, hold: float = 0.0) -> float:
 	reveal = 0.0
 	timer = hold if hold > 0.0 else clampf(1.3 + text.length() * 0.052, 1.8, 9.0)
 	return timer
+
+
+func name_it(t: String) -> void:
+	if named.text != t:
+		named.text = t
 
 
 func hush() -> void:

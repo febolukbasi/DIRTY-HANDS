@@ -79,6 +79,22 @@ func _ready() -> void:
 			await snap(a["out"] + "_recap.png", 3)
 			g.pages.letters()
 			await snap(a["out"] + "_letters.png", 3)
+		"flow":
+			g.hud.fade.visible = false
+			for n: String in ["h_dog", "h_steam", "h_crumbs", "h_wound"]:
+				State.data.write_note(n)
+			State.data.beliefs["stranger"] = "known"
+			g.notebook.open()
+			await snap(a["out"] + "_1book.png", 3)
+			g.notebook.close()
+			g.pages.manual(g.pages._resume)
+			await snap(a["out"] + "_2how.png", 3)
+			g.pages.close()
+			g.set_mode(Game.Mode.WALK)
+			g.hud.scribble_t = 0.0
+			g.hud.hint.text = Tutor.text("touch")
+			g.hud.name_it("Nell Farrow")
+			await snap(a["out"] + "_3walk.png", 3)
 		"glare":
 			# Is it the shine or the brightness? One picture each.
 			g.hud.fade.visible = false

@@ -141,6 +141,17 @@ func _right() -> void:
 		for q: String in st.beliefs:
 			var c: Dictionary = Deduction.find(game.case(), st.beliefs[q])
 			right.add_child(Look.label("* " + str(c.get("statement", "")), 32, "hand", Color("#27384a"), 560))
+	var asks: Array[String] = Lives.open_questions(game.case(), st)
+	if picked.is_empty() and not asks.is_empty():
+		right.add_child(Look.label("\nStill bothering me:", 24, "type", Look.FADED))
+		for q: String in asks:
+			right.add_child(Look.label("?  " + q, 30, "hand", Look.INK, 560))
+	var end: String = DB.questions.get(st.case_id, {}).get("end", "")
+	if picked.is_empty() and end != "" and not st.beliefs.is_empty():
+		right.add_child(Look.label("\nWhen I'm sure:", 24, "type", Look.FADED))
+		right.add_child(Look.label(end, 30, "hand", Look.INK, 560))
+	if picked.is_empty() and game.case().has("recon") and st.beliefs.size() >= 2 and game.case()["recon"]["scene"] != st.scene_id and Rules.check(game.case()["recon"].get("when", ""), st):
+		right.add_child(Look.label("I could walk it through, back at: %s." % DB.scenes[game.case()["recon"]["scene"]]["name"], 27, "hand", Look.FADED, 560))
 	if game.case().has("recon") and game.case()["recon"]["scene"] == st.scene_id and st.beliefs.size() >= 2 and Rules.check(game.case()["recon"].get("when", ""), st):
 		right.add_child(Look.choice("\nStage it. Walk it through.", 34, func() -> void:
 			root.visible = false

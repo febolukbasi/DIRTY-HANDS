@@ -47,5 +47,22 @@ static func install() -> void:
 	InputMap.action_add_event("ui_accept", ek)
 
 
-static func help() -> String:
-	return "[E / click] touch    [Q] write it down    [Shift / right mouse] focus    [Tab] notebook    [Ctrl] crouch    [X] step back    [Esc] pause, any time"
+## True while the last thing touched was a pad, so the reminders can name its buttons.
+static var pad: bool = false
+
+
+static func heard(e: InputEvent) -> void:
+	if e is InputEventJoypadButton or (e is InputEventJoypadMotion and absf((e as InputEventJoypadMotion).axis_value) > 0.5):
+		pad = true
+	elif e is InputEventKey or e is InputEventMouseButton:
+		pad = false
+
+
+const KEYS: Dictionary = {
+	"forward": ["[W A S D]", "[left stick]"], "look_left": ["[mouse]", "[right stick]"], "touch": ["[E]", "[A]"], "jot": ["[Q]", "[X]"],
+	"focus": ["[Shift]", "[left trigger]"], "notebook": ["[Tab]", "[Y]"], "crouch": ["[Ctrl]", "[B]"], "turn": ["[Space]", "[right trigger]"],
+	"cancel": ["[X]", "[B]"], "pause": ["[Esc]", "[Start]"], "quicksave": ["[F5]", "-"], "quickload": ["[F9]", "-"]}
+
+
+static func key(action: String) -> String:
+	return KEYS[action][1 if pad else 0]

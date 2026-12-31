@@ -6,13 +6,17 @@ var scenes: Dictionary = {}
 var people: Dictionary = {}
 ## Story that runs across cases: wall conclusions, file tray, radio, obituary.
 var main: Dictionary = {}
+## Per case: how each open question sounds in his head, and where the case is wound up.
+var questions: Dictionary = {}
 
 
 func _ready() -> void:
 	cases = _load_dir("res://data/cases")
 	scenes = _load_dir("res://data/scenes")
 	people = _load_dir("res://data/people")
-	main = _load_dir("res://data").get("main", {})
+	var top: Dictionary = _load_dir("res://data")
+	main = top.get("main", {})
+	questions = top.get("questions", {})
 	var talk: Dictionary = _load_dir("res://data/talk")
 	for id: String in talk:
 		if cases.has(id):

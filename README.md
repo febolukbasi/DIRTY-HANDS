@@ -47,6 +47,7 @@ Nothing tells you what matters. Look closely, write it down, then tick notes aga
 - [x] The city: Constitution Street, the seafront and Larks Hill, with traffic, walkers, day and night, and changing weather
 - [ ] Driving all the way to a case: you still pick cases from the tray, and the trip is a line of text
 - [x] One-line obituaries for people you meet, a letters page, and a story so far when you load
+- [x] Playability pass: step-by-step reminders, "How this works" in the pause menu, open questions and where to finish in the notebook, pages that scroll at large text sizes
 - [ ] Extra cases 13-24 and the extra ideas in `docs/ROADMAP.md`
 
 ## Test on your own PC

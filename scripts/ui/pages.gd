@@ -58,12 +58,14 @@ func _column(at: Vector2, w: float, on_paper: bool = false) -> VBoxContainer:
 	v.custom_minimum_size.x = w
 	if on_paper:
 		var p: PanelContainer = Look.paper()
-		p.add_child(v)
+		p.add_child(Look.scroller(v, 940.0))
 		body.add_child(p)
 		_centre.call_deferred(p, at)
+		p.minimum_size_changed.connect(func() -> void: _centre.call_deferred(p, at))
 	else:
-		body.add_child(v)
-		v.position = at
+		var sc: ScrollContainer = Look.scroller(v, 1050.0 - at.y)
+		body.add_child(sc)
+		sc.position = at
 	return v
 
 
@@ -90,9 +92,39 @@ func title() -> void:
 		v.add_child(Look.choice("Go on", 46, func() -> void:
 			if State.load_game(last):
 				recap(), "type", Look.PAPER))
-	v.add_child(Look.choice("Begin", 46, game.new_game, "type", Look.PAPER))
+	v.add_child(Look.choice("Begin" if last == "" else "Begin again", 46, game.new_game if last == "" else _sure, "type", Look.PAPER))
 	v.add_child(Look.choice("Options", 46, options.bind(title), "type", Look.PAPER))
 	v.add_child(Look.choice("Leave", 46, func() -> void: get_tree().quit(), "type", Look.PAPER))
+	Look.grab_first.call_deferred(v)
+
+
+## Starting over writes over the automatic save, so ask once.
+func _sure() -> void:
+	_page(0.96)
+	back = title
+	var v: VBoxContainer = _column(Vector2.ZERO, 760, true)
+	v.add_child(Look.label("Begin again from the first page? The game you're in the middle of will be written over, unless you've saved it yourself from the pause menu.", 30, "book", Look.INK, 740))
+	v.add_child(Look.choice("No. Go back.", 34, title, "hand", Look.INK))
+	v.add_child(Look.choice("Yes. A clean page.", 34, game.new_game, "hand", Look.RED))
+	Look.grab_first.call_deferred(v)
+
+
+## Everything the hands can do, on one sheet.
+func manual(ret: Callable) -> void:
+	_page(0.94)
+	back = ret
+	var v: VBoxContainer = _column(Vector2(150, 90), 1500)
+	v.add_child(Look.label("How this works", 50, "type", Look.PAPER))
+	for l: Array in [
+		["forward", "Walk. Drive, in a car."], ["touch", "Pick up, use, open, talk. Skip to the end of a line, then on to the next."],
+		["jot", "Write down whatever you're pointing at, or what's just been said."], ["turn", "Hold, to turn over what you're holding."],
+		["focus", "Hold, to slow the room down and study somebody."], ["notebook", "The notebook. Tick two or more notes to see what they might mean together."],
+		["crouch", "Crouch. Behind somebody, crouch and touch to try a pocket."], ["cancel", "Put it back. Step away. Close the book."],
+		["pause", "Stop everything, at any moment."], ["quicksave", "Quick save."], ["quickload", "Quick load."]]:
+		if Controls.key(l[0]) != "-":
+			v.add_child(Look.label("%s   %s" % [Controls.key(l[0]), l[1]], 27, "type", Look.PAPER, 1450))
+	v.add_child(Look.label("\nNobody will tell you that you're wrong. The notebook lists what's still bothering you, and where to go when you're sure. If you're stuck, ask Rook. If you're wrong, the story carries on.\n", 27, "book", Color(Look.PAPER, 0.75), 1450))
+	v.add_child(Look.choice("Done", 34, func() -> void: ret.call(), "type", Look.PAPER))
 	Look.grab_first.call_deferred(v)
 
 
@@ -138,6 +170,7 @@ const OPTIONS: Array = [
 	["fps_cap", "Frame cap", {"None": 0, "30": 30, "60": 60, "120": 120, "144": 144}], ["vsync", "Vertical sync", null], ["fullscreen", "Full screen", null], ["show_fps", "Show frame rate", null],
 	["grain", "Film grain", null], ["blur", "Depth of field", null], ["sway", "Camera movement", null], ["gore", "Gore", ["Reduced", "Full"]],
 	["text_scale", "Text size", {"Small": 0.85, "Normal": 1.0, "Large": 1.25, "Largest": 1.5}], ["readable_font", "Plain handwriting", null],
+	["tips", "Reminders", null], ["names", "Names of doors and people you've met", null],
 	["difficulty", "Difficulty", ["Relaxed", "Detective", "Unforgiving"]], ["sens", "Look speed", {"Slow": 0.5, "Gentle": 0.75, "Normal": 1.0, "Quick": 1.5, "Fast": 2.0}], ["invert_y", "Invert look", null], ["fov", "Field of view", {"60": 60.0, "68": 68.0, "76": 76.0, "85": 85.0}],
 	["vol_master", "Volume", {"0": 0.0, "10": 0.1, "20": 0.2, "35": 0.35, "50": 0.5, "75": 0.75, "100": 1.0}], ["vol_music", "Music", {"0": 0.0, "35": 0.35, "70": 0.7, "100": 1.0}], ["vol_fx", "Effects", {"0": 0.0, "45": 0.45, "90": 0.9, "100": 1.0}], ["vol_voice", "Voices", {"0": 0.0, "50": 0.5, "100": 1.0}]]
 
