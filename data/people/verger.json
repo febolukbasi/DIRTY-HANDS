@@ -1,0 +1,36 @@
+{
+ "name": "Albie Thorn",
+ "voice": "tenor_low",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.62,
+  "skin": "#d6b096",
+  "age": 0.84,
+  "width": 0.96,
+  "cheek": 1.1,
+  "jaw": 0.94,
+  "nose": 1.14,
+  "fat": 0.2,
+  "hair": "sides",
+  "hair_c": "#d8d2c8",
+  "brow_thick": 0.5,
+  "iris": "#6a7278",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2a2a2c",
+   "length": 0.34,
+   "legs": "#2a2a2c",
+   "shirt": "#d4ccb8",
+   "tie": "#1c1c1e"
+  }
+ },
+ "noticed": [
+  "I've rung it nineteen years.",
+  "Mind the step, it's older than me.",
+  "It went thud. I can't get past it."
+ ]
+}

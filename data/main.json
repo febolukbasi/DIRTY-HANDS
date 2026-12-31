@@ -265,6 +265,11 @@
    "id": "won_twice",
    "label": "Mawes Rock. The keeper",
    "blurb": "The Board's men went out about a boiler. Take a coat; the boat doesn't come back till four."
+  },
+  {
+   "id": "fog_signal",
+   "label": "The Teeth. Nine men",
+   "blurb": "The pilotage authority has asked for someone who isn't them. Rook says take a coat."
   }
  ],
  "radio": [
@@ -727,6 +732,11 @@
    "case": "won_twice",
    "t": "The county association wishes it to be known that a game is between two players, and that we shall be writing to the Board about it.",
    "by": "Hon. Sec., Vesper and District Chess"
+  },
+  {
+   "case": "fog_signal",
+   "t": "I have rung at Brannock for nineteen years and I should like it known that the bell was in order. It was only covered.",
+   "by": "A. Thorn, Verger"
   }
  ]
 }

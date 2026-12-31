@@ -1,0 +1,36 @@
+{
+ "name": "Lemuel Crisp",
+ "voice": "bass_gravel",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.93,
+  "skin": "#c89070",
+  "age": 0.46,
+  "width": 1.18,
+  "jaw": 1.16,
+  "cheek": 1.02,
+  "nose": 1.1,
+  "hair": "short",
+  "hair_c": "#3a2e22",
+  "brow_thick": 0.7,
+  "iris": "#4a4238",
+  "curl": 0.5,
+  "stubble": true,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2e3430",
+   "length": 0.38,
+   "legs": "#2c2e2a",
+   "shirt": "#a8a292",
+   "tie": "#3a3a32"
+  }
+ },
+ "noticed": [
+  "Mind the weed.",
+  "It's a trade. Somebody has to do it.",
+  "I've scrubbed up. We've been in the water since five."
+ ]
+}

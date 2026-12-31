@@ -1,0 +1,496 @@
+{
+ "env": {
+  "sky": "#9aa4ac",
+  "ambient": "#78808a",
+  "ambient_energy": 1.1,
+  "fog": 0.09,
+  "fog_color": "#c0c6ca",
+  "exposure": 1.1
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    30.0,
+    22.0
+   ],
+   "h": 9.0,
+   "wall": "stone_wet",
+   "floor": "cobble",
+   "trim": false,
+   "skip": [
+    "n",
+    "e",
+    "w"
+   ],
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    6.0,
+    0.0
+   ],
+   "color": "#d8dce0",
+   "energy": 2.6,
+   "range": 24.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -4.0,
+    2.4,
+    3.0
+   ],
+   "color": "#ffd49a",
+   "energy": 1.6,
+   "range": 8.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "rowboat",
+   "at": [
+    -7.0,
+    0.0,
+    -3.4
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "oar",
+   "at": [
+    -6.0,
+    0.4,
+    -2.4
+   ],
+   "rot": 40.0
+  },
+  {
+   "m": "stretcher_row",
+   "at": [
+    1.6,
+    0.0,
+    2.6
+   ],
+   "rot": 6.0,
+   "id": "stretchers",
+   "x": {
+    "name": "Nine stretchers",
+    "fixed": true,
+    "look": "Seven out of the water, and two spaces left at the end, with the blankets already folded on them.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.4,
+       0.2
+      ],
+      "r": 0.6,
+      "note": "f_nine"
+     }
+    ]
+   }
+  },
+  {
+   "m": "d_nets_sea",
+   "at": [
+    -3.0,
+    0.0,
+    4.4
+   ],
+   "rot": 30.0
+  },
+  {
+   "m": "d_nets_sea",
+   "at": [
+    10.2,
+    0.0,
+    5.2
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "d_buoy",
+   "at": [
+    -10.4,
+    0.0,
+    0.6
+   ],
+   "rot": 40.0
+  },
+  {
+   "m": "d_barrel_x",
+   "at": [
+    7.8,
+    0.0,
+    6.2
+   ],
+   "rot": -10.0
+  },
+  {
+   "m": "d_barrel_x",
+   "at": [
+    -9.0,
+    0.0,
+    -1.2
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -11.0,
+    0.0,
+    3.4
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "rowboat",
+   "at": [
+    11.6,
+    0.0,
+    2.2
+   ],
+   "rot": -40.0
+  },
+  {
+   "m": "oar",
+   "at": [
+    10.4,
+    0.4,
+    3.0
+   ],
+   "rot": -60.0
+  },
+  {
+   "m": "d_bollard",
+   "at": [
+    -12.0,
+    0.0,
+    5.0
+   ]
+  },
+  {
+   "m": "d_lifebelt",
+   "at": [
+    12.4,
+    1.2,
+    4.2
+   ],
+   "rot": -30.0
+  },
+  {
+   "m": "tarp_x",
+   "at": [
+    -7.6,
+    0.0,
+    -4.2
+   ],
+   "rot": 50.0
+  },
+  {
+   "m": "d_pail_sand",
+   "at": [
+    3.2,
+    0.0,
+    5.8
+   ]
+  },
+  {
+   "m": "d_gull",
+   "at": [
+    6.0,
+    0.0,
+    7.4
+   ],
+   "rot": 30.0
+  },
+  {
+   "m": "d_gull",
+   "at": [
+    -2.4,
+    0.0,
+    8.2
+   ],
+   "rot": -40.0
+  },
+  {
+   "m": "d_gull",
+   "at": [
+    13.0,
+    0.0,
+    -1.0
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "d_buoy",
+   "at": [
+    5.6,
+    0.0,
+    1.0
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "d_bollard",
+   "at": [
+    7.4,
+    0.0,
+    3.2
+   ]
+  },
+  {
+   "m": "d_lifebelt",
+   "at": [
+    -8.2,
+    1.4,
+    2.0
+   ]
+  },
+  {
+   "m": "tarp_x",
+   "at": [
+    4.0,
+    0.0,
+    3.6
+   ],
+   "rot": -40.0
+  },
+  {
+   "m": "chart_table",
+   "at": [
+    -1.8,
+    0.0,
+    4.2
+   ],
+   "rot": 14.0,
+   "id": "charttable",
+   "x": {
+    "name": "A chart, on a trestle",
+    "look": "Hers. It's wet, and she's marked it in pencil, and she's marked where she thought she was as well as where she was.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.9,
+       0.1
+      ],
+      "r": 0.35,
+      "note": "f_course"
+     }
+    ]
+   }
+  },
+  {
+   "m": "crate",
+   "at": [
+    6.4,
+    0.0,
+    4.6
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    6.9,
+    0.0,
+    4.0
+   ],
+   "rot": -30.0
+  },
+  {
+   "m": "d_barrel_x",
+   "at": [
+    -5.4,
+    0.0,
+    5.6
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "tug_x",
+   "at": [
+    9.0,
+    0.0,
+    -6.0
+   ],
+   "rot": -150.0,
+   "id": "tug",
+   "x": {
+    "name": "The Dauntless, standing off",
+    "fixed": true,
+    "look": "Crisp's tug, with her boats down and her deck full of other people's property.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.6,
+       0.4
+      ],
+      "r": 0.6,
+      "note": "f_tug"
+     }
+    ]
+   }
+  },
+  {
+   "m": "ledger",
+   "at": [
+    8.0,
+    0.9,
+    -3.2
+   ],
+   "rot": -40.0,
+   "id": "tuglog",
+   "x": {
+    "name": "The tug's log, on the capstan",
+    "look": "They've brought it ashore to show how helpful they've been. It shows a good deal more than that.",
+    "open": {
+     "label": "Read this morning",
+     "note": "f_tug"
+    },
+    "details": [
+     {
+      "at": [
+       0.06,
+       0.0,
+       0.03
+      ],
+      "r": 0.12,
+      "note": "f_claim"
+     }
+    ]
+   }
+  },
+  {
+   "m": "barrel",
+   "at": [
+    8.0,
+    0.0,
+    -3.2
+   ]
+  }
+ ],
+ "people": [
+  {
+   "who": "dowd",
+   "pose": "stand",
+   "at": [
+    -1.8,
+    0,
+    3.0
+   ],
+   "look_at_player": true,
+   "yaw": 10.0,
+   "details": {
+    "hand_r": {
+     "say": "Her hands are steady, which is the worst thing about her."
+    },
+    "head": {
+     "say": "She's looking out at the ship, and she has not stopped since I got here."
+    }
+   }
+  },
+  {
+   "who": "crisp",
+   "pose": "stand",
+   "at": [
+    5.0,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": -40.0,
+   "details": {
+    "hand_r": {
+     "note": "f_crisp"
+    },
+    "feet": {
+     "say": "Sea boots, and he's changed them: these are dry, and there are wet ones in the tug's locker."
+    }
+   },
+   "pocket": {
+    "say": "A letter from the bank, folded twice, and a salvage claim already copied out.",
+    "do": [
+     "act pickpocket"
+    ],
+    "caught": "crisp: There's nine men on that beach and your hand's in my coat.",
+    "note": "f_bank"
+   }
+  },
+  {
+   "who": "verger",
+   "pose": "clasp",
+   "at": [
+    -4.2,
+    0,
+    1.6
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "hand_r": {
+     "say": "There's bell oil on his fingers and nothing else at all."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    0.6,
+    0,
+    4.0
+   ],
+   "look_at_player": true,
+   "yaw": -10.0,
+   "details": {
+    "head": {
+     "say": "She's counting the stretchers. She keeps getting nine."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Nine stretchers on a beach, and a ship standing on her nose two hundred yards out, in a fog that's just beginning to lift."
+ ],
+ "name": "The Teeth, from the shingle",
+ "ambience": [
+  "sea",
+  "rain_street"
+ ],
+ "music": "tide",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   5.6
+  ],
+  "yaw": 180.0
+ },
+ "water": {
+  "at": [
+   0.0,
+   -1.4,
+   -20.0
+  ],
+  "size": [
+   90.0,
+   40.0
+  ],
+  "from": 0.0
+ }
+}

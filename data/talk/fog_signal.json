@@ -1,0 +1,421 @@
+{
+ "dowd": {
+  "nerve": 10,
+  "open": [
+   "dowd: Hesper Dowd. Pilot. I had the con. It's mine.",
+   "silas: Nobody's said that yet.",
+   "dowd: I've said it. Write it down, and then let me go and help with the bodies."
+  ],
+  "again": [
+   "dowd: They've got seven out. There's two still in her."
+  ],
+  "topics": [
+   {
+    "id": "course",
+    "ask": "Take me through it.",
+    "lines": [
+     {
+      "t": "dowd: Flood tide, fog thick as wool, no sight of anything from four o'clock. You do it by the bell. Brannock bears nor'-nor'-west of the fairway.",
+      "jot": "f_course"
+     },
+     "dowd: I held it fine on the port bow, and came round at the second sounding, and we were in the channel. We were *in* it."
+    ]
+   },
+   {
+    "id": "bell",
+    "ask": "How do you know it was Brannock?",
+    "lines": [
+     {
+      "t": "dowd: Because it's the only bell that rings on that shore, and it's rung at five for nineteen years, and I've steered four hundred ships by it.",
+      "tell": "lean_forward",
+      "jot": "f_pilot"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "dowd: ... It was further off than it should have been. I've thought about that all morning. I thought the fog was taking it.",
+        "tell": "breath_hold"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "blame",
+    "ask": "They'll hang this on you.",
+    "lines": [
+     {
+      "t": "dowd: They will. I'd hang it on me. Nine men, and a boy with a cat.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "crisp",
+    "ask": "What do you know about Crisp?",
+    "lines": [
+     {
+      "t": "dowd: Salvage. He's been on the rocks longer than I have. He was alongside before the water was in her. I remember thinking: that's quick, even for him.",
+      "tell": "eyes_away"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "dowd: Don't be kind. I can't hold it if you're kind."
+   ],
+   "provoke": [
+    "dowd: Say it. You'll not say anything I've not said since twenty past five."
+   ],
+   "flatter": [
+    "dowd: Four hundred and nine. And one."
+   ],
+   "silence": [
+    "dowd: (She stands and looks at the water. She does not look at the shore at all.)"
+   ],
+   "lie": [
+    "dowd: I've been on this coast twenty-two years."
+   ]
+  },
+  "show": {
+   "f_sack": {
+    "lines": [
+     {
+      "t": "dowd: ... A sack. A *sack*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "f_jude": {
+    "lines": [
+     {
+      "t": "dowd: Jude's is two mile east. If that was Jude's I heard, and I came round on it, then I came round two mile too soon, and that's the Teeth, and that's exactly where I put her.",
+      "do": [
+       "set dowd_sure"
+      ]
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "dowd: I'd want it on the chart before I believed it."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "crisp": {
+  "nerve": 8,
+  "open": [
+   "crisp: Lemuel Crisp, Crisp and Sons. Bad business. We've seven out and we'll have the other two by dark.",
+   "silas: You were quick.",
+   {
+    "t": "crisp: We're always quick. It's the trade.",
+    "tell": "smile_late"
+   }
+  ],
+  "again": [
+   "crisp: Mind yourself on that weed."
+  ],
+  "topics": [
+   {
+    "id": "steam",
+    "ask": "You had steam up at a quarter to five.",
+    "lines": [
+     {
+      "t": "crisp: We keep her warm in fog. Fog's our weather.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "log",
+    "ask": "\"Proceeding on information.\"",
+    "lines": [
+     {
+      "t": "crisp: A boy on the point thought he heard a ship close in.",
+      "tell": "swallow",
+      "lie": 0.7
+     },
+     "silas: Which boy?",
+     "crisp: I'd not know his name."
+    ]
+   },
+   {
+    "id": "claim",
+    "ask": "The claim was written before noon, with the case numbers on it.",
+    "lines": [
+     {
+      "t": "crisp: You list what's there.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     },
+     "silas: You listed forty-one cases of Admiralty wire before anybody had been in the hold.",
+     {
+      "t": "crisp: ... The manifest's public.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "bank",
+    "ask": "The bank gave you three months.",
+    "when": "note:f_bank",
+    "lines": [
+     {
+      "t": "crisp: Every firm on this coast has had that letter.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "Nine men, Mr Crisp. One of them was sixteen.",
+      "lines": [
+       {
+        "t": "crisp: I didn't put her on the Teeth! A pilot put her on the Teeth!",
+        "tell": "lean_forward"
+       },
+       {
+        "t": "crisp: My grandfather built this yard out of what the sea gave up. You take what's given.",
+        "do": [
+         "set crisp_cross"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "hands",
+    "ask": "What's that in your nails?",
+    "lines": [
+     {
+      "t": "crisp: Copper. We handle copper all day.",
+      "tell": "hand_still",
+      "lie": 0.8,
+      "jot": "f_crisp"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "crisp: You'd not last a winter."
+   ],
+   "provoke": [
+    "crisp: I've been called worse by better, off a sinking deck."
+   ],
+   "flatter": [
+    "crisp: It's lifting things out of water. There's no mystery."
+   ],
+   "silence": [
+    "crisp: (He watches the tide. He knows exactly how long he's got.)"
+   ],
+   "lie": [
+    "crisp: Salvage is paid on what's saved, not on what's said."
+   ]
+  },
+  "show": {
+   "f_boots": {
+    "lines": [
+     {
+      "t": "crisp: Everybody's boots are wet.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   },
+   "f_rope": {
+    "lines": [
+     {
+      "t": "crisp: I've not been in that church since my mother's funeral.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "crisp: That's not my department."
+    ]
+   }
+  },
+  "lawyer": "Pryor acts for the firm. He's on his way out in the launch.",
+  "wrong": {
+   "f_jude": {
+    "lines": [
+     "silas: So she steered by a bell two miles east of where she thought it was.",
+     {
+      "t": "crisp: St Jude's.",
+      "tell": "hand_still"
+     },
+     "silas: I never said which church. There are four on that shore.",
+     {
+      "t": "crisp: ... It's the only other one with a tower.",
+      "jot": "f_said",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   }
+  }
+ },
+ "verger": {
+  "nerve": 99,
+  "open": [
+   "verger: Albie Thorn. Verger at Brannock. I've rung that bell at five o'clock for nineteen years, and this morning I rang it and it didn't go."
+  ],
+  "again": [
+   "verger: It's wound. It's set. It wants looking at by somebody younger than me."
+  ],
+  "topics": [
+   {
+    "id": "bell",
+    "ask": "What happened when you rang it?",
+    "lines": [
+     {
+      "t": "verger: It went *thud*. Like hitting a coat. And then I heard a bell going, away east, very far off, as if it was somebody else's.",
+      "jot": "f_brannock"
+     },
+     "verger: I thought, well, that's the fog. Fog does queer things with a bell."
+    ]
+   },
+   {
+    "id": "jude",
+    "ask": "What about St Jude's?",
+    "lines": [
+     {
+      "t": "verger: Nobody's rung Jude's since the war. Old Mr Pell's the sexton there and he's seventy-four and his hands are no good.",
+      "jot": "f_jude"
+     }
+    ]
+   },
+   {
+    "id": "key",
+    "ask": "Who has the keys?",
+    "lines": [
+     "verger: Me, for Brannock. Mr Pell, for Jude's. And there's a key on a nail in the porch at Jude's, which everybody in the parish knows about and nobody says."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "verger: Get away with you."
+   ],
+   "provoke": [
+    "verger: I've buried three hundred people. You'll keep."
+   ],
+   "flatter": [
+    "verger: It's only winding."
+   ],
+   "silence": [
+    "verger: (He listens, out of habit, for a bell that isn't going to ring.)"
+   ],
+   "lie": [
+    "verger: I'd not swear to that."
+   ]
+  },
+  "show": {
+   "f_sack": {
+    "lines": [
+     {
+      "t": "verger: That's my potato sack. That's off the hook by the font.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "verger: I'd have to get my glasses."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Nine. Seven out, two still in her. I've been here since six."
+  ],
+  "again": [
+   "inez: The owners' man is on the telephone at the harbour office, asking about the pilot's drinking. She doesn't drink."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What have we got?",
+    "lines": [
+     {
+      "t": "inez: The Marianne Clay, eleven hundred tons, tin and wire, on the Teeth at twenty past five in fog. Pilot aboard, master aboard, both sober, both saying the same thing.",
+      "jot": "f_nine"
+     }
+    ]
+   },
+   {
+    "id": "bell",
+    "ask": "What's this about a bell?",
+    "lines": [
+     "inez: She says she came round on Brannock. Brannock's verger says Brannock didn't ring. Somewhere a bell rang, because four people on that shore heard one."
+    ]
+   },
+   {
+    "id": "cargo",
+    "ask": "What was she carrying?",
+    "lines": [
+     {
+      "t": "inez: Tin, and forty-one cases of copper wire for the Admiralty. The harbourmaster says it's the best thing to go down on this coast in ten years.",
+      "jot": "f_cargo"
+     }
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I'd like everybody in Jude's.",
+    "lines": [
+     "inez: There's a bell rope hanging in there. Take hold of it and they'll all come. They'll not be able to help it."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Not today."
+   ],
+   "provoke": [
+    "inez: There's a sixteen-year-old on that shingle."
+   ],
+   "flatter": [
+    "inez: Steady."
+   ],
+   "silence": [
+    "inez: (She counts the stretchers again. There are nine.)"
+   ],
+   "lie": [
+    "inez: Not today, Silas."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Bag it, and keep it dry."
+    ]
+   }
+  }
+ }
+}

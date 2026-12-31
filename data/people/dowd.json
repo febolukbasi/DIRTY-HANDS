@@ -1,0 +1,35 @@
+{
+ "name": "Hesper Dowd",
+ "voice": "alto_smoke",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.7,
+  "skin": "#c08a66",
+  "age": 0.5,
+  "width": 1.02,
+  "cheek": 1.08,
+  "nose": 1.06,
+  "jaw": 1.08,
+  "hair": "bun",
+  "hair_c": "#5a524a",
+  "brow_thick": 0.55,
+  "iris": "#4a5a5a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "coat",
+   "color": "#232a30",
+   "length": 0.36,
+   "legs": "#242a2e",
+   "shirt": "#b8b2a0",
+   "tie": "#1e2428"
+  }
+ },
+ "noticed": [
+  "Don't. I'm holding on.",
+  "Twenty-two years. You can look it up.",
+  "I've salt in everything. You get used to it."
+ ]
+}

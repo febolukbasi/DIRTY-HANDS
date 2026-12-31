@@ -1582,5 +1582,49 @@ def cistern_x(m):
     m.at(0,-1.1,1.34,rx=-62).lathe('iron_rust',[(0,0),(.9,0),(.9,.04),(0,.04)],0,0,0,seg=26); m.at()
     m.lathe('dust',[(0,0),(.84,0),(.84,.05),(0,.05)],0,0,.07,seg=24).tube('iron',[(0,-.9,1.3),(0,-1.2,1.1),(0,-1.2,.3)],.03,8).cyl('steel',.5,.4,.1,.06,.3,seg=12)
 
+@model
+def stretcher_row(m):
+    r=random.Random(7)
+    for i in range(9):
+        y=-3.2+i*.8
+        for s in(-1,1): m.tube('wood_mid',[(-.9,y+s*.26,.22),(.9,y+s*.26,.22)],.022,6)
+        m.box('canvas_paint',0,y,.22,1.7,.52,.02,.004)
+        if i<7: m.soft('wool_grey',0,y,.24,.84,.26,.1).soft('wool_grey',.6,y,.24,.3,.22,.14)
+        else: m.box('wool_grey',.5,y,.25,.34,.3,.07,.02)
+        for s in(-1,1):
+            for x in(-.78,.78): m.tube('wood_dark',[(x,y+s*.26,0),(x,y+s*.26,.22)],.018,5)
+@model
+def chart_table(m):
+    m.box('wood_pale',0,0,.78,1.2,.8,.03,.006); [m.tube('wood_mid',[(x,y,0),(x*.2,y*.2,.78)],.022,6) for x in(-.5,.5) for y in(-.32,.32)]
+    m.box('paper',0,0,.81,1.0,.66,.004,0).box('ink',-.1,.05,.814,.5,.004,.002,0,rz=22).box('ink',.12,-.1,.814,.3,.003,.002,0,rz=-40)
+    for i in range(7): m.box('ink',-.4+i*.13,-.26,.814,.004,.2,.002,0)
+    m.cyl('brass',.42,.3,.815,.012,.09,ax='y',seg=10)
+@model
+def tug_x(m):
+    m.slab('iron_rust',[(-4.4,-1.2),(3.6,-1.2),(4.4,-.2),(4.4,.6),(3.4,1.1),(-4.2,1.1),(-4.6,.2)],2.2,0,0,0,.02,'xy')
+    m.box('wood_dark',0,0,1.1,8.4,2.0,.1,.01).box('enamel_white',-.6,0,1.2,2.6,1.7,1.5,.02).box('enamel_white',-.6,0,2.7,2.2,1.5,.5,.02)
+    for x in(-1.5,.3): m.box('glass_rain',x,-.86,2.0,.5,.02,.5,0)
+    m.cyl('enamel_red',1.4,0,2.7,.42,1.5,seg=20).cyl('soot',1.4,0,4.2,.44,.14,seg=20)
+    m.tube('iron',[(-4.0,0,1.2),(-4.0,0,3.4)],.05,8).tube('iron',[(3.2,0,1.2),(3.2,0,2.6)],.04,8)
+    for i in range(7): m.tube('rope',[(-4.0,0,3.2),(-3.0+i*1.0,0,1.3)],.012,4)
+    m.lathe('rubber',[(0,0),(.3,0),(.36,.18),(.3,.36),(0,.36)],-3.6,-1.15,1.0,'y',14)
+@model
+def bell_rope(m):
+    m.tube('rope',[(0,0,5.6),(.02,0,3.4),(0,0,2.3)],.022,6).tube('yarn_red',[(0,0,2.3),(0,0,1.5)],.038,8).tube('rope',[(0,0,1.5),(-.04,.02,.9),(.1,.04,.7)],.022,6)
+    for i in range(7): m.tube('yarn_red',[(0,0,2.26-i*.11),(.041,0,2.2-i*.11)],.006,4)
+@model
+def big_bell(m):
+    m.lathe('brass',[(0,.0),(.62,0),(.6,.1),(.42,.5),(.34,.86),(.3,1.0),(.0,1.02),(0,.96),(.26,.95),(.3,.84),(.38,.5),(.54,.12),(.54,.04),(0,.04)],seg=30)
+    m.tube('iron',[(0,0,1.02),(0,0,1.22)],.05,8).box('wood_dark',0,0,1.3,1.8,.22,.16,.012); [m.box('wood_dark',x,0,0,.14,.22,1.3,.01) for x in(-.84,.84)]
+    m.tube('iron',[(0,0,.98),(0,.02,.36)],.022,6).ball('iron',0,.03,.3,.085).soft('leather_brown',0,.02,.62,.05,.05,.12)
+@model
+def sack_folded(m): m.soft('parcel',0,0,.05,.26,.2,.06).soft('parcel',0,.02,.12,.22,.17,.05).soft('parcel',-.02,0,.17,.18,.14,.04)
+@model
+def d_barrel_x(m): m.lathe('wood_mid',[(0,0),(.26,0),(.3,.2),(.3,.5),(.26,.7),(0,.7)],seg=22); [m.tube('iron',ring(.295,22,z),.015,5,True) for z in(.08,.34,.62)]
+@model
+def d_cobweb(m):
+    for i in range(9): a=i*.35; m.tube('web',[(0,0,0),(.5*math.cos(a),.5*math.sin(a),-.5)],.003,4)
+    for k in range(4): m.tube('web',[((.12+k*.12)*math.cos(i*.35),(.12+k*.12)*math.sin(i*.35),-(.12+k*.12)) for i in range(10)],.002,4)
+
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)

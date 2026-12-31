@@ -1,0 +1,295 @@
+{
+ "env": {
+  "sky": "#9aa4ac",
+  "ambient": "#5e6058",
+  "ambient_energy": 0.55,
+  "fog": 0.02,
+  "fog_color": "#b0aa94",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.0,
+    9.0
+   ],
+   "h": 6.5,
+   "wall": "stone_wet",
+   "floor": "tile_floor",
+   "ceil": "wood_dark",
+   "open": [
+    {
+     "side": "s",
+     "x": 0.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "church_door",
+     "x_": {
+      "name": "The church door",
+      "look": "It hasn't been forced. It hasn't been touched. The key's on its nail in the porch, where everybody knows it is."
+     }
+    },
+    {
+     "side": "e",
+     "x": 2.4,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    6.0,
+    1.9103999999999999,
+    2.4
+   ],
+   "to": [
+    -0.6,
+    0.2,
+    1.44
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    4.4,
+    0.0
+   ],
+   "color": "#e8e0c8",
+   "energy": 2.8,
+   "range": 10.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.0,
+    2.0,
+    -2.6
+   ],
+   "color": "#ffd49a",
+   "energy": 1.6,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "bell_rope",
+   "at": [
+    0.2,
+    0.0,
+    -3.0
+   ],
+   "id": "rope",
+   "x": {
+    "name": "The bell rope",
+    "look": "It hangs down out of the dark, with a sally on it, and it has been used. The dust on it is broken in a band at the height of a tall man's hands.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.6,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "f_rope"
+     }
+    ],
+    "use": {
+     "label": "Take hold of the rope, and bring them all in",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.8,
+    0.0,
+    -1.0
+   ],
+   "rot": 180.0,
+   "id": "turnedpew",
+   "x": {
+    "name": "A pew, turned round",
+    "look": "Every other pew in here faces the altar. This one's been swung round on its blocks to face the tower door, and the dust on the seat is pressed flat.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "g_pew"
+     }
+    ]
+   }
+  },
+  {
+   "m": "teacup",
+   "at": [
+    -1.8,
+    0.92,
+    -1.9
+   ],
+   "rot": 20.0,
+   "id": "cup",
+   "x": {
+    "name": "A cup of tea",
+    "look": "On the ledge behind the turned pew. Stone cold, with a skin on it. Somebody drank half of it, and had time to.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.0
+      ],
+      "r": 0.12,
+      "note": "f_tea"
+     }
+    ]
+   }
+  },
+  {
+   "m": "pew",
+   "at": [
+    -1.8,
+    0.0,
+    0.6
+   ]
+  },
+  {
+   "m": "pew",
+   "at": [
+    1.8,
+    0.0,
+    0.6
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    1.8,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "m": "lectern",
+   "at": [
+    0.6,
+    0.0,
+    -3.6
+   ],
+   "rot": 160.0
+  },
+  {
+   "m": "wreath",
+   "at": [
+    -2.9,
+    1.4,
+    -2.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "d_candle",
+   "at": [
+    0.6,
+    1.1,
+    -3.7
+   ]
+  },
+  {
+   "m": "d_notices",
+   "at": [
+    -3.44,
+    1.8,
+    1.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "stairs_stone",
+   "at": [
+    2.4,
+    0.0,
+    -3.8
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "d_boards",
+   "at": [
+    3.0,
+    0.0,
+    2.6
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "floor_dots",
+   "at": [
+    -0.4,
+    0.004,
+    -2.2
+   ],
+   "id": "clayprint",
+   "aim": true,
+   "x": {
+    "name": "Clay on the flags",
+    "look": "Grey clay with brick dust in it, in the shape of the ball of a big boot, going towards the tower stair and not coming back.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.5,
+      "note": "f_boots"
+     }
+    ]
+   }
+  }
+ ],
+ "people": [],
+ "on_enter": [
+  "silas: A church nobody uses, with a rope hanging in it, and the rope has been used."
+ ],
+ "name": "St Jude's, by the tower door",
+ "ambience": [
+  "rain_roof",
+  "clock"
+ ],
+ "music": "obituary",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   3.4
+  ],
+  "yaw": 180.0
+ }
+}

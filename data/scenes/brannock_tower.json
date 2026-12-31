@@ -1,0 +1,194 @@
+{
+ "env": {
+  "sky": "#9aa4ac",
+  "ambient": "#56544c",
+  "ambient_energy": 0.5,
+  "fog": 0.02,
+  "fog_color": "#a89c80",
+  "exposure": 1.0
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    4.4,
+    4.4
+   ],
+   "h": 4.0,
+   "wall": "stone_wet",
+   "floor": "floor_wood",
+   "ceil": "wood_dark",
+   "open": [
+    {
+     "side": "s",
+     "x": 0.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "tower_hatch",
+     "x_": {
+      "name": "The hatch"
+     }
+    },
+    {
+     "side": "n",
+     "x": 1.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "window_painted"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    1.4,
+    1.302,
+    -4.7
+   ],
+   "to": [
+    0.84,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    3.2,
+    0.0
+   ],
+   "color": "#e8dcc0",
+   "energy": 2.4,
+   "range": 7.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "big_bell",
+   "at": [
+    0.0,
+    0.0,
+    2.0
+   ],
+   "id": "bell",
+   "x": {
+    "name": "The bell",
+    "fixed": true,
+    "look": "Three hundredweight of it, dark with a hundred years of hands. The clapper's hanging true. There's something caught in the leather of it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.6,
+       0.5
+      ],
+      "r": 0.4,
+      "note": "f_sack"
+     }
+    ]
+   }
+  },
+  {
+   "m": "sack_folded",
+   "at": [
+    -1.4,
+    0.9,
+    -0.2
+   ],
+   "rot": 20.0,
+   "id": "sack",
+   "x": {
+    "name": "A wet sack",
+    "look": "Folded, on the frame, where a careful man put it down. It's heavy with water and it's been round something round.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.1,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "f_sack"
+     }
+    ],
+    "smell": {
+     "say": "Wet hessian, and under it the oil they use on a bell."
+    }
+   }
+  },
+  {
+   "m": "workbench",
+   "at": [
+    1.6,
+    0.0,
+    -1.4
+   ],
+   "rot": -40.0
+  },
+  {
+   "m": "d_oilcan",
+   "at": [
+    1.5,
+    0.87,
+    -1.5
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "ledger",
+   "at": [
+    1.8,
+    0.87,
+    -1.2
+   ],
+   "rot": -30.0,
+   "id": "bellbook",
+   "x": {
+    "name": "The ringing book",
+    "look": "Nineteen years of fives. This morning's line is blank, and somebody's written \"no go\" beside it and gone over it twice."
+   }
+  },
+  {
+   "m": "d_cobweb",
+   "at": [
+    -2.1,
+    2.6,
+    1.0
+   ],
+   "rot": 90.0
+  }
+ ],
+ "people": [],
+ "on_enter": [
+  "silas: Up a ladder in the dark, in a tower, with a bell the size of a hansom cab and a potato sack folded like a napkin."
+ ],
+ "name": "St Brannock's, the bell frame",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "night",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   2.4
+  ],
+  "yaw": 180.0
+ }
+}
