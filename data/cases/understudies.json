@@ -1,0 +1,653 @@
+{
+ "notes": {
+  "u_figure": "The new figure: a man of fifty in a brown suit, in a chair, with his head back. The modelling is extraordinary. The face is nobody the Yard has on a list.",
+  "u_watch": "The figure's watch is on the right wrist. Men wear them on the left. Whoever modelled this had seen the man, or seen a photograph that wasn't printed in a paper.",
+  "u_press": "Every newspaper print of Hollis Pike, pawnbroker, missing nine days, shows the watch on his left wrist. The block's reversed: you can read the shop's name backwards over his shoulder.",
+  "u_goss": "Goss the sculptor worked from a photograph that came by post with a typed note, two guineas, and no name. He thought it was from Mrs Bevin. Mrs Bevin thought it was from the Yard.",
+  "u_photo": "The photograph. A man in a chair with his head back, in a cellar with whitewashed brick. It is not a painting and it is not a pose: his hands have gone the colour hands go.",
+  "u_border": "The print has a notched edge and a fogged corner, the way prints come out of the museum's own darkroom. The paper's the museum's: Lantern Street buys a glossy nobody else round here uses.",
+  "u_type": "The typed note has a chipped lower-case e, and so has every label in the museum, and so has the typewriter in the office that four people use.",
+  "u_cellar": "The wax cellar: whitewashed brick, cold as a church, and a chair against the wall with the varnish worn off the arms.",
+  "u_body": "Behind the wax blanks, under a dust sheet, Hollis Pike. Nine days, and very cold, and still in the brown suit.",
+  "u_suit": "The suit was made for a man two inches shorter in the arm, and the sleeves have been let down by somebody who knew how. Inside the collar there's a chalk mark and the smell of orris root.",
+  "u_hypo": "Teague's cuticles are stained orange, and his cuffs smell of fixer. He's been in the darkroom a great deal this week, and he's printed nothing anybody has seen.",
+  "u_debt": "Pike's book: R. Teague, forty pounds, against a camera and a lens, and the word CALLED underlined twice on the first of the month.",
+  "u_oil": "The wax cellar's padlock has been oiled this month. Nothing else in the building has been oiled since the war.",
+  "u_nine": "Teague said \"nine days\" when I told him there was a man downstairs. Nobody had said how long, and the papers have only said \"missing\".",
+  "u_sheet": "The dust sheet over the body is museum linen, and it's been folded back and replaced, more than once, by somebody who kept coming to look.",
+  "g_fifteen": "The empty chair in the tableau faces the figure, and it has been turned fifteen degrees since the unveiling. Beddoe the attendant dusts it every morning, and swears he set it square, and did not turn it."
+ },
+ "conclusions": [
+  {
+   "id": "seen",
+   "question": "sculptor",
+   "statement": "Goss worked from a photograph of the dead man, taken by somebody who was in that cellar with him.",
+   "from": [
+    "u_watch",
+    "u_press",
+    "u_photo",
+    "u_goss"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "clever",
+   "question": "sculptor",
+   "statement": "Goss did it from the newspapers, and got lucky.",
+   "from": [
+    "u_figure",
+    "u_goss"
+   ]
+  },
+  {
+   "id": "museum",
+   "question": "where",
+   "statement": "The photograph was made in this building, and so was the murder.",
+   "from": [
+    "u_border",
+    "u_type",
+    "u_cellar",
+    "u_body"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "outside",
+   "question": "where",
+   "statement": "Somebody outside sent it in to make fools of them.",
+   "from": [
+    "u_photo",
+    "u_goss"
+   ]
+  },
+  {
+   "id": "teague",
+   "question": "who",
+   "statement": "Rowan Teague. He owed Pike forty pounds against his own camera, and he has been in the darkroom all week printing nothing.",
+   "from": [
+    "u_hypo",
+    "u_debt",
+    "u_oil",
+    "u_nine"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "bevin",
+   "question": "who",
+   "statement": "Mrs Bevin. It's her museum, her paper, her typewriter, and her takings are up.",
+   "from": [
+    "u_type",
+    "u_border"
+   ]
+  }
+ ],
+ "hints": {
+  "sculptor": [
+   "inez: Ask Goss what he worked from, and then ask to see it.",
+   "inez: Look at the figure's hands, and then at its wrists."
+  ],
+  "where": [
+   "inez: Whitewashed brick, and cold. There's whitewashed brick in this building.",
+   "inez: Who in Lantern Street buys that glossy paper?"
+  ],
+  "who": [
+   "inez: Somebody has been going down to look at him. More than once.",
+   "inez: There's a book in Pike's shop with everybody's name in it, including one in this building."
+  ],
+  "none": [
+   "inez: The watch is on the wrong wrist. Start there, and don't let anybody hurry you."
+  ]
+ },
+ "report": {
+  "seen": "inez: From a photograph taken nine days ago, by lamplight, in a cellar.",
+  "clever": "inez: Nobody gets that lucky in wax.",
+  "museum": "inez: The brick in the photograph is the brick downstairs.",
+  "outside": "inez: Then they came in to post it, and went down to the cellar first.",
+  "teague": "inez: And he kept the receipt, which is the thing they always do.",
+  "bevin": "inez: Her takings are up, but she's been in Margate since Friday."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "WAXWORKS PHOTOGRAPHER CHARGED",
+   "press": "Mr Rowan Teague has been charged with the murder of Mr Hollis Pike, pawnbroker, whose body was recovered from the cellar of Bevin's Waxworks. The tableau has been withdrawn. Mr Goss has asked for the head to be destroyed and has been told that it is evidence.",
+   "line": "At Bevin's he found the man before the museum did.",
+   "after": [
+    "add k_standing 2",
+    "set k_found_pike"
+   ]
+  },
+  "collapse": {
+   "title": "NO CHARGE OVER WAXWORKS BODY",
+   "press": "The case concerning the body found at Bevin's Waxworks has been discontinued. The tableau is to be re-lettered A MYSTERY OF OUR OWN TIME and the admission raised to fourpence.",
+   "line": "At Bevin's he could not show who held the camera.",
+   "after": [
+    "add k_standing -1",
+    "set k_teague_free"
+   ]
+  },
+  "wrong": {
+   "title": "SCULPTOR CHARGED OVER WAXWORKS BODY",
+   "press": "Mr Goss, modeller, has been charged in the matter of Mr Hollis Pike. Mr R. Teague, the museum's photographer, has given evidence as to Mr Goss's methods and has been commissioned to photograph the tableau for the newspapers.",
+   "line": "At Bevin's he charged the man who only made the face.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_goss_jailed",
+    "set k_teague_free"
+   ]
+  },
+  "open": {
+   "title": "BODY FOUND AT WAXWORKS",
+   "press": "The body of Mr Hollis Pike was found in the cellar of Bevin's Waxworks on Lantern Street. No charge has been made. Attendance is reported to be very good.",
+   "line": "At Bevin's he left it on show.",
+   "after": [
+    "set k_teague_free"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "hall",
+   "label": "The exhibition hall",
+   "when": "!at_hall",
+   "do": [
+    "time 4",
+    "set at_hall",
+    "clear at_cellar",
+    "clear at_dark",
+    "goto wax_hall"
+   ],
+   "say": "Up the stairs, past a queue that has got longer."
+  },
+  {
+   "id": "cellar",
+   "label": "The wax cellar",
+   "when": "!at_cellar",
+   "do": [
+    "time 4",
+    "set at_cellar",
+    "clear at_hall",
+    "clear at_dark",
+    "goto wax_cellar"
+   ],
+   "say": "Down the stone steps. It gets colder with every one of them, which is the point of it."
+  },
+  {
+   "id": "dark",
+   "label": "The darkroom, behind the office",
+   "when": "!at_dark",
+   "do": [
+    "time 4",
+    "set at_dark",
+    "clear at_hall",
+    "clear at_cellar",
+    "goto darkroom"
+   ],
+   "say": "A door with a curtain behind it, and a notice: KNOCK AND WAIT. WAIT."
+  }
+ ],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Understudies' Night",
+ "subtitle": "Bevin's Waxworks, Lantern Street",
+ "clock": "10:10",
+ "card": "Bevin's unveiled a new tableau last night: a man in a chair, murdered, under a card reading A RECENT AND TERRIBLE CRIME. Nobody has reported the crime. Nobody has reported the man.",
+ "start_scene": "wax_hall",
+ "recon": {
+  "scene": "wax_cellar",
+  "truth": {
+   "who": "teague",
+   "why": "photo",
+   "door": "sheet",
+   "after": "posted"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who was down here with him?",
+    "options": [
+     [
+      "goss",
+      "Mr Goss"
+     ],
+     [
+      "bevin",
+      "Mrs Bevin"
+     ],
+     [
+      "teague",
+      "Rowan Teague"
+     ]
+    ]
+   },
+   {
+    "id": "why",
+    "ask": "What happened after he died?",
+    "options": [
+     [
+      "nothing",
+      "Nothing. He was left where he fell"
+     ],
+     [
+      "photo",
+      "He was posed, and photographed"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "And then?",
+    "options": [
+     [
+      "sheet",
+      "Behind the blanks, under a sheet"
+     ],
+     [
+      "out",
+      "Carried out of the building"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And the figure upstairs?",
+    "options": [
+     [
+      "posted",
+      "The photograph was posted to Goss"
+     ],
+     [
+      "ordered",
+      "Goss was told to do it, face to face"
+     ],
+     [
+      "none",
+      "Goss worked it up from the papers"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "goss"
+    },
+    "beat": 1,
+    "show": "sheet",
+    "text": "Goss. He is seventy, and he carried a man of thirteen stone down a stone stair, and then posted himself a photograph of it."
+   },
+   {
+    "when": {
+     "who": "bevin"
+    },
+    "beat": 1,
+    "show": "sheet",
+    "text": "Mrs Bevin. She was in Margate from Friday, with a landlady, a dog, and a receipted bill."
+   },
+   {
+    "when": {
+     "why": "nothing"
+    },
+    "beat": 1,
+    "show": "chair",
+    "text": "Nothing is done to him. Then where does the photograph come from, with him in a chair and his hands arranged?"
+   },
+   {
+    "when": {
+     "door": "out"
+    },
+    "beat": 2,
+    "show": "sheet",
+    "text": "He's carried out. Then he is also still here, nine days later, under a sheet that has been folded back and put straight more than once."
+   },
+   {
+    "when": {
+     "after": "ordered"
+    },
+    "beat": 2,
+    "show": "sheet",
+    "text": "Goss is told face to face. Goss says a photograph came by post with two guineas in a twist of paper, and he has kept the twist of paper, because he is seventy."
+   },
+   {
+    "when": {
+     "after": "none"
+    },
+    "beat": 2,
+    "show": "chair",
+    "text": "Goss works it up from the papers. Every paper has the watch on the left wrist. The figure has it on the right, and so has the man under the sheet."
+   }
+  ],
+  "paths": {
+   "sheet": [
+    [
+     0,
+     0,
+     3.0
+    ],
+    [
+     0.6,
+     0,
+     0.4
+    ],
+    [
+     1.4,
+     0,
+     -1.6
+    ]
+   ],
+   "out": [
+    [
+     0,
+     0,
+     3.0
+    ],
+    [
+     0.6,
+     0,
+     0.4
+    ],
+    [
+     2.6,
+     0,
+     2.6
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "goss": "stand",
+   "bevin": "stand",
+   "teague": "stand"
+  },
+  "sounds": {
+   "photo": "shutter",
+   "sheet": "cloth",
+   "out": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     2.2,
+     1.7,
+     1.4
+    ],
+    "look": [
+     -0.6,
+     1.0,
+     -2.0
+    ]
+   },
+   {
+    "cam": [
+     -1.4,
+     1.6,
+     1.0
+    ],
+    "look": [
+     1.2,
+     0.8,
+     -2.0
+    ]
+   },
+   {
+    "cam": [
+     2.0,
+     1.5,
+     -0.4
+    ],
+    "look": [
+     1.3,
+     0.6,
+     -2.2
+    ]
+   }
+  ],
+  "marks": {
+   "sheet": [
+    [
+     1.4,
+     0.8,
+     -1.2
+    ],
+    [
+     1.4,
+     0.4,
+     -2.0
+    ]
+   ],
+   "chair": [
+    [
+     -1.0,
+     1.0,
+     -2.2
+    ],
+    [
+     -1.6,
+     0.6,
+     -3.0
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. He comes down with him on some errand about the blanks, and he does it here, where it is cold and nobody comes. Then he does the thing that cannot be undone: he sets the chair, and arranges the hands, and goes up for the camera. Nine days of going down to look at it, and then two guineas in a twist of paper, because a thing nobody sees was never made at all.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "wax_hall",
+  "accusable": [
+   [
+    "teague",
+    "Rowan Teague"
+   ],
+   [
+    "goss",
+    "Mr Goss"
+   ],
+   [
+    "bevin",
+    "Mrs Bevin"
+   ],
+   [
+    "nobody",
+    "\"He is not identified.\""
+   ]
+  ],
+  "charge": {
+   "teague": {
+    "elements": [
+     "seen",
+     "where",
+     "hand"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "seen",
+     "where"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "u_x_watch",
+    "name": "A watch on the right wrist",
+    "against": [
+     "teague",
+     "goss"
+    ],
+    "proves": [
+     "seen"
+    ],
+    "when": "note:u_watch"
+   },
+   {
+    "id": "u_x_press",
+    "name": "Every printed photograph reversed",
+    "against": [
+     "teague",
+     "goss"
+    ],
+    "proves": [
+     "seen"
+    ],
+    "when": "note:u_press"
+   },
+   {
+    "id": "u_x_photo",
+    "name": "A photograph of a dead man",
+    "against": [
+     "teague",
+     "goss",
+     "bevin"
+    ],
+    "proves": [
+     "seen"
+    ],
+    "when": "note:u_photo"
+   },
+   {
+    "id": "u_x_border",
+    "name": "The museum's paper, and the museum's fogged corner",
+    "against": [
+     "teague",
+     "bevin"
+    ],
+    "proves": [
+     "where"
+    ],
+    "when": "note:u_border"
+   },
+   {
+    "id": "u_x_brick",
+    "name": "Whitewashed brick, and the chair against the wall",
+    "against": [
+     "teague",
+     "bevin"
+    ],
+    "proves": [
+     "where"
+    ],
+    "when": "note:u_cellar"
+   },
+   {
+    "id": "u_x_body",
+    "name": "Hollis Pike, behind the blanks",
+    "against": [
+     "teague",
+     "bevin",
+     "goss"
+    ],
+    "proves": [
+     "where"
+    ],
+    "when": "note:u_body"
+   },
+   {
+    "id": "u_x_debt",
+    "name": "Forty pounds, against a camera, CALLED",
+    "against": [
+     "teague"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:u_debt",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "You took that out of my coat.",
+     "truth": "\"I went through his pockets.\" The ticket goes back across the table, and the room gets very quiet.",
+     "lie": "\"He showed it to me.\" It stands. Nobody in the room moves.",
+     "caught": "\"He never showed you anything,\" says the solicitor, \"and there's forty people who'd have seen him do it.\"",
+     "caught_when": "note:u_oil"
+    }
+   },
+   {
+    "id": "u_x_hypo",
+    "name": "Fixer, in the cuticles, and nothing printed",
+    "against": [
+     "teague"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:u_hypo"
+   },
+   {
+    "id": "u_x_nine",
+    "name": "\"Nine days,\" before anybody said nine",
+    "against": [
+     "teague"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:u_nine"
+   },
+   {
+    "id": "u_x_sheet",
+    "name": "A sheet folded back, and put straight, and folded back",
+    "against": [
+     "teague"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:u_sheet"
+   },
+   {
+    "id": "u_x_oil",
+    "name": "A padlock oiled this month",
+    "against": [
+     "teague",
+     "bevin"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:u_oil"
+   },
+   {
+    "id": "u_x_type",
+    "name": "A chipped e, on a machine four people use",
+    "against": [
+     "teague",
+     "bevin"
+    ],
+    "proves": [
+     "where"
+    ],
+    "when": "note:u_type"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "teague",
+  "words": {
+   "ask": "We have it in the hall, in front of the tableau, with the gas up. Beddoe puts the rope across the door. Nobody looks at the figure except the one man who cannot stop.",
+   "wait": "Not yet.",
+   "put": "What do you put to them?",
+   "done": "That's the lot.",
+   "cross": "%s turns round. Behind them, the figure goes on not blinking.\\n\\n\"%s\"",
+   "lie": "Lie, in a room with a waxwork of it"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_bevin 9",
+  "add nerve_teague 7"
+ ]
+}

@@ -1626,5 +1626,97 @@ def d_cobweb(m):
     for i in range(9): a=i*.35; m.tube('web',[(0,0,0),(.5*math.cos(a),.5*math.sin(a),-.5)],.003,4)
     for k in range(4): m.tube('web',[((.12+k*.12)*math.cos(i*.35),(.12+k*.12)*math.sin(i*.35),-(.12+k*.12)) for i in range(10)],.002,4)
 
+@model
+def wax_figure(m):
+    # A seated waxwork: the chair, and a man in it with his head back.
+    m.box('wood_dark',0,0,.42,.46,.46,.04,.008); [m.tube('wood_dark',[(x,y,0),(x,y,.42)],.022,6) for x in(-.2,.2) for y in(-.2,.2)]
+    m.box('wood_dark',0,.22,.76,.46,.04,.52,.01); [m.tube('wood_dark',x,0,0,0) if False else None for x in()]
+    m.soft('wool_brown',0,-.02,.62,.17,.2,.2).soft('wool_brown',0,.04,.96,.19,.17,.26)
+    for s in(-1,1):
+        m.soft('wool_brown',s*.21,.02,.9,.07,.08,.2).tube('wool_brown',[(s*.22,.02,.78),(s*.26,-.2,.62)],.055,8).ball('flesh',s*.27,-.26,.6,.05,.07,.035,seg=12)
+        m.tube('wool_brown',[(s*.1,-.16,.46),(s*.12,-.34,.44)],.075,8).tube('wool_brown',[(s*.12,-.34,.44),(s*.13,-.36,.08)],.06,8).box('leather_brown',s*.13,-.4,.03,.1,.24,.06,.012)
+    m.ball('flesh',0,.03,1.2,.085,.095,.105,seg=18).box('flesh',0,-.04,1.13,.1,.08,.08,.02)
+    m.ball('wool_grey',0,.05,1.26,.088,.095,.06,seg=14)
+    m.cyl('brass',.25,-.2,.645,.016,.012,ax='x',seg=10)
+@model
+def wax_blank(m):
+    m.lathe('wax',[(0,0),(.17,0),(.19,.3),(.14,.7),(.1,.86),(.13,.95),(.1,1.04),(0,1.06)],seg=18)
+@model
+def shelf_blanks(m):
+    for z in(.5,1.1,1.7):
+        m.box('wood_mid',0,0,z,1.8,.38,.035,.006)
+        for i in range(4): m.lathe('wax',[(0,0),(.08,0),(.09,.1),(.06,.2),(.07,.26),(0,.27)],-.66+i*.44,0,z+.035,seg=12)
+    for x in(-.88,.88): m.box('wood_mid',x,0,1.0,.04,.38,2.0,.004)
+@model
+def dust_sheet(m):
+    m.soft('linen',0,0,.26,.62,1.0,.26).soft('linen',.2,-.3,.16,.4,.5,.16).box('linen',-.3,.5,.04,.5,.4,.06,.02,rz=14)
+@model
+def padlock_x(m):
+    m.box('iron',0,0,0,.09,.03,.12,.01).tube('steel',[(-.03,0,.06),(-.03,0,.12),(0,0,.145),(.03,0,.12),(.03,0,.06)],.012,6).cyl('brass',0,-.016,-.01,.016,.008,ax='y',seg=10)
+@model
+def dev_trays(m):
+    m.box('wood_mid',0,0,.84,1.9,.6,.04,.006); [m.tube('steel',[(x,y,0),(x,y,.84)],.02,6) for x in(-.85,.85) for y in(-.24,.24)]
+    for i,c in enumerate(('enamel_white','enamel_white','enamel_white','enamel_white')):
+        x=-.72+i*.48
+        m.box(c,x,0,.9,.4,.3,.07,.01).box(('tea','formalin','tea','formalin')[i],x,0,.915,.36,.26,.03,.004)
+@model
+def enlarger_x(m):
+    m.box('wood_dark',0,0,.86,.6,.5,.04,.006); [m.tube('steel',[(x,y,0),(x,y,.86)],.022,6) for x in(-.25,.25) for y in(-.2,.2)]
+    m.box('iron',0,.14,.9,.44,.3,.03,.004).tube('steel',[(0,.2,.9),(0,.2,1.7)],.025,8)
+    m.box('jet',0,.04,1.36,.2,.24,.3,.02).lathe('jet',[(0,0),(.08,0),(.06,.09),(.05,.14),(0,.14)],0,.04,1.2,seg=14)
+    m.cyl('glass_clear',0,.04,1.19,.035,.02,seg=12).cyl('enamel_red',.12,-.09,1.3,.02,.05,ax='y',seg=8)
+@model
+def drying_line(m):
+    m.tube('steel',[(-1.4,0,0),(1.4,0,.02)],.004,4)
+    r=random.Random(3)
+    for i in range(22):
+        x=-1.34+i*.128; m.box('wood_pale',x,0,-.015,.012,.01,.045,0)
+        if r.random()<.2: m.box('paper',x,0,-.1,.11,.002,.14,0,rz=r.uniform(-6,6))
+@model
+def paper_box(m):
+    m.box('parcel',0,0,0,.3,.24,.05,.006).box('parcel',0,0,.052,.305,.245,.012,.004).box('ink',0,-.123,.03,.2,.002,.02,0)
+@model
+def photo_print(m):
+    m.box('paper',0,0,0,.2,.15,.003,0).box('paper_dark',0,0,.0032,.17,.12,.001,0)
+@model
+def calipers(m):
+    m.box('steel',0,0,0,.26,.02,.006,.002).box('steel',-.02,0,.008,.18,.016,.005,.002,rz=6).cyl('brass',.11,0,.004,.012,.012,seg=10)
+@model
+def typewriter_x(m):
+    m.box('jet',0,0,0,.32,.3,.1,.012).box('jet',0,.06,.1,.3,.14,.08,.01)
+    m.cyl('jet',0,.1,.2,.028,.28,ax='x',seg=14); [m.cyl('steel',x,.1,.2,.018,.02,ax='x',seg=8) for x in(-.15,.15)]
+    r=random.Random(5)
+    for row in range(4):
+        for i in range(10): m.cyl('ivory',-.135+i*.03,-.1+row*.035,.1-row*.012,.012,.01,seg=8)
+    m.box('paper',0,.12,.24,.21,.002,.14,0,rx=-8)
+@model
+def rope_stanchion(m):
+    m.lathe('brass',[(0,0),(.11,0),(.1,.03),(.03,.05),(.03,.9),(.05,.95),(0,.97)],seg=14)
+    m.tube('yarn_red',[(0,0,.9),(1.6,0,.72),(3.2,0,.9)],.016,6)
+@model
+def placard(m):
+    m.box('wood_dark',0,0,0,.5,.03,.3,.006).box('paper',0,-.018,0,.45,.004,.25,.002)
+    for i in range(3): m.box('ink',0,-.022,.07-i*.07,.3-i*.06,.002,.012,0)
+@model
+def pedestal(m): m.box('wood_dark',0,0,.1,.7,.7,.2,.012).box('wood_dark',0,0,.24,.58,.58,.1,.008)
+@model
+def d_gas_bracket(m):
+    m.tube('brass',[(0,0,0),(0,-.22,0),(0,-.24,.1)],.012,6).lathe('glass_clear',[(0,0),(.055,.03),(.065,.1),(.05,.16),(.055,.2),(0,.2)],0,-.24,.1,seg=14).ball('lamp_glow',0,-.24,.16,.025,seg=10)
+@model
+def d_mould_shelf(m):
+    m.box('wood_mid',0,0,0,1.6,.34,.035,.006)
+    r=random.Random(9)
+    for i in range(5): m.lathe('plaster_cream',-.6+i*.3,0,.035,seg=0) if False else m.box('plaster_cream',-.6+i*.3,0,.14,.2,.24,.2,.02,rz=r.uniform(-8,8))
+@model
+def d_shelf_bottles(m):
+    m.box('wood_mid',0,0,0,1.2,.28,.03,.005)
+    r=random.Random(11)
+    for i in range(7):
+        h=r.uniform(.14,.26); m.lathe(('glass_green','glass_green','glass_clear')[i%3],[(0,0),(.035,0),(.04,h*.7),(.016,h*.85),(.018,h),(0,h)],-.5+i*.17,r.uniform(-.04,.04),.03,seg=12)
+@model
+def bench(m):
+    m.box('wood_pale',0,0,.84,1.6,.6,.045,.008); [m.tube('wood_mid',[(x,y,0),(x,y,.84)],.03,6) for x in(-.7,.7) for y in(-.22,.22)]
+    m.box('wood_mid',0,0,.3,1.4,.5,.025,.004)
+
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)

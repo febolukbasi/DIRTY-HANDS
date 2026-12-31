@@ -1,0 +1,253 @@
+{
+ "env": {
+  "sky": "#3a2a2a",
+  "ambient": "#6a3a34",
+  "ambient_energy": 0.5,
+  "fog": 0.015,
+  "fog_color": "#6a3630",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    4.6,
+    5.0
+   ],
+   "h": 2.8,
+   "wall": "char",
+   "floor": "tile_floor",
+   "ceil": "char",
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.4,
+    0.0
+   ],
+   "color": "#ff6a5a",
+   "energy": 2.6,
+   "range": 7.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.4,
+    1.5,
+    -1.8
+   ],
+   "color": "#ff8a6a",
+   "energy": 1.0,
+   "range": 3.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "dev_trays",
+   "at": [
+    0.0,
+    0.0,
+    -1.8
+   ],
+   "rot": 0.0,
+   "id": "trays",
+   "x": {
+    "name": "Four trays",
+    "look": "Developer, stop, fixer, wash. The fixer's been used so hard it's gone cloudy, and there's not a print in the room.",
+    "smell": {
+     "say": "Fixer. It's the smell on his cuffs, and it does not come off a man in a week."
+    }
+   }
+  },
+  {
+   "m": "enlarger_x",
+   "at": [
+    -1.6,
+    0.0,
+    -0.4
+   ],
+   "rot": 30.0,
+   "id": "enlarger",
+   "x": {
+    "name": "The enlarger",
+    "look": "There's a negative still in the carrier. A man in a chair, in a cellar, with his head back.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.9,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "u_photo"
+     }
+    ]
+   }
+  },
+  {
+   "m": "drying_line",
+   "at": [
+    0.2,
+    1.9,
+    1.2
+   ],
+   "id": "line",
+   "x": {
+    "name": "The drying line",
+    "look": "Twenty-two pegs. Eleven of them have the little crimp in them that a wet print leaves, and there isn't a print in the building anybody's seen.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "u_border"
+     }
+    ]
+   }
+  },
+  {
+   "m": "paper_box",
+   "at": [
+    1.6,
+    0.9,
+    -1.6
+   ],
+   "rot": -20.0,
+   "id": "paperbox",
+   "x": {
+    "name": "A box of printing paper",
+    "look": "Lantern Street glossy. Nobody else round here buys it, because nobody else round here can afford to fog half of it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.05,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "u_border"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bench",
+   "at": [
+    -1.8,
+    0.0,
+    1.4
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "typewriter_x",
+   "at": [
+    1.5,
+    0.86,
+    1.4
+   ],
+   "rot": -40.0,
+   "id": "typewriter",
+   "x": {
+    "name": "The office typewriter, brought in here",
+    "look": "The lower-case e is chipped at the foot, the same as on the labels, and the same as on the note that came with the photograph.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.1,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "u_type"
+     }
+    ],
+    "smell": {
+     "say": "Oil. The same oil as the padlock."
+    }
+   }
+  },
+  {
+   "m": "calipers",
+   "at": [
+    0.6,
+    0.88,
+    1.6
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "photo_print",
+   "at": [
+    -0.4,
+    0.88,
+    1.7
+   ],
+   "rot": -10.0,
+   "id": "theprint",
+   "x": {
+    "name": "The photograph, in from Goss's bench",
+    "look": "A man in a chair with his head back, in a cellar with whitewashed brick, and an empty chair at the edge of the frame. His hands have gone the colour hands go.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.01,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "u_photo"
+     },
+     {
+      "at": [
+       0.09,
+       0.01,
+       0.05
+      ],
+      "r": 0.2,
+      "note": "u_border"
+     }
+    ]
+   }
+  },
+  {
+   "m": "d_shelf_bottles",
+   "at": [
+    -2.24,
+    1.7,
+    -1.0
+   ],
+   "rot": 90.0
+  }
+ ],
+ "people": [],
+ "on_enter": [
+  "silas: Red light, four trays, and a smell that gets into your mouth. A careful man works here, and he has been working very hard at nothing."
+ ],
+ "name": "Bevin's, the darkroom",
+ "ambience": [
+  "clock"
+ ],
+ "music": "night",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   2.6
+  ],
+  "yaw": 180.0
+ }
+}

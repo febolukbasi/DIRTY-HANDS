@@ -1,0 +1,35 @@
+{
+ "name": "Mrs Esther Bevin",
+ "voice": "alto_firm",
+ "poses": [
+  "stand",
+  "pockets"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.68,
+  "skin": "#d6a88c",
+  "age": 0.56,
+  "width": 1.04,
+  "cheek": 1.06,
+  "nose": 1.02,
+  "jaw": 1.04,
+  "hair": "bun",
+  "hair_c": "#4a3e34",
+  "brow_thick": 0.5,
+  "iris": "#4a4238",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#3a2c36",
+   "legs": "#2e2830",
+   "shirt": "#cfc6b4",
+   "buttons": 6
+  }
+ },
+ "noticed": [
+  "Mind the ropes.",
+  "Thirty years in wax.",
+  "Takings are takings."
+ ]
+}

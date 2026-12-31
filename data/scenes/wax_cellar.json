@@ -1,0 +1,262 @@
+{
+ "env": {
+  "sky": "#5a606a",
+  "ambient": "#555048",
+  "ambient_energy": 0.5,
+  "fog": 0.02,
+  "fog_color": "#8c8678",
+  "exposure": 1.0
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.0,
+    8.0
+   ],
+   "h": 3.0,
+   "wall": "tile_white",
+   "floor": "stone_wet",
+   "ceil": "wood_dark",
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.6,
+    0.0
+   ],
+   "color": "#e8dcc0",
+   "energy": 2.2,
+   "range": 8.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.0,
+    1.6,
+    -2.6
+   ],
+   "color": "#ffb46b",
+   "energy": 1.4,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "shelf_blanks",
+   "at": [
+    -3.3,
+    0.0,
+    -1.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "shelf_blanks",
+   "at": [
+    3.3,
+    0.0,
+    -1.0
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "wax_blank",
+   "at": [
+    -2.6,
+    0.0,
+    1.6
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "wax_blank",
+   "at": [
+    2.6,
+    0.0,
+    2.0
+   ],
+   "rot": -30.0
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    -1.6,
+    0.0,
+    -3.0
+   ],
+   "rot": 12.0,
+   "id": "cellarchair",
+   "x": {
+    "name": "A chair, against the wall",
+    "look": "The varnish is worn off the arms, and it has been moved lately: there's a clean square on the floor where it used to stand, and it isn't standing there now.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "u_cellar"
+     }
+    ]
+   }
+  },
+  {
+   "m": "dust_sheet",
+   "at": [
+    1.4,
+    0.0,
+    -2.0
+   ],
+   "rot": -10.0,
+   "id": "sheet",
+   "x": {
+    "name": "A dust sheet, over something",
+    "look": "Museum linen, folded back at the corner and put straight again. More than once. You can see where the folds have crossed.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "u_sheet"
+     }
+    ],
+    "use": {
+     "label": "Take it off",
+     "do": [
+      "set found_pike",
+      "set k_found_pike",
+      "time 2"
+     ],
+     "sound": "cloth",
+     "say": "silas: Hollis Pike, nine days dead, in a brown suit, in the cold, behind the blanks. Somebody has been coming down to look at him, and somebody has been very careful with the sheet.",
+     "show_when": "!found_pike"
+    }
+   }
+  },
+  {
+   "m": "padlock_x",
+   "at": [
+    0.4,
+    1.2,
+    -3.9
+   ],
+   "id": "padlock",
+   "x": {
+    "name": "The padlock",
+    "look": "Oiled this month. There's a run of it on the whitewash under the hasp, and nothing else in this building has been oiled since the war.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "u_oil"
+     }
+    ],
+    "smell": {
+     "say": "Sewing-machine oil, and the tin of it is in the office, and it's been used."
+    }
+   }
+  },
+  {
+   "m": "crate",
+   "at": [
+    -2.4,
+    0.0,
+    -2.8
+   ],
+   "rot": 14.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    2.8,
+    0.0,
+    -3.0
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "d_pipes",
+   "at": [
+    3.2,
+    0.0,
+    2.8
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "d_mould_shelf",
+   "at": [
+    -3.3,
+    1.6,
+    1.8
+   ],
+   "rot": 90.0
+  }
+ ],
+ "people": [
+  {
+   "who": "hollis",
+   "pose": "slump",
+   "at": [
+    1.4,
+    0,
+    -2.0
+   ],
+   "look_at_player": false,
+   "yaw": 14.0,
+   "head_turn": [
+    0.0,
+    0.08,
+    0.0
+   ],
+   "details": {
+    "head": {
+     "note": "u_body"
+    },
+    "hand_l": {
+     "say": "His watch is on his right wrist. It has stopped, which is the only ordinary thing about any of this."
+    },
+    "chest": {
+     "note": "u_suit"
+    }
+   },
+   "when": "found_pike"
+  }
+ ],
+ "on_enter": [
+  "silas: Whitewashed brick, forty bodies with no faces, and a cold that comes up through the boots. It is the room in the photograph. It was always going to be."
+ ],
+ "name": "Bevin's, the wax cellar",
+ "ambience": [
+  "cold_hum"
+ ],
+ "music": "morgue",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   3.2
+  ],
+  "yaw": 180.0
+ }
+}

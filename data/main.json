@@ -270,6 +270,11 @@
    "id": "fog_signal",
    "label": "The Teeth. Nine men",
    "blurb": "The pilotage authority has asked for someone who isn't them. Rook says take a coat."
+  },
+  {
+   "id": "understudies",
+   "label": "Lantern Street. The waxworks",
+   "blurb": "Bevin's have put up a murder nobody has reported. Rook says go before the queue does."
   }
  ],
  "radio": [
@@ -737,6 +742,11 @@
    "case": "fog_signal",
    "t": "I have rung at Brannock for nineteen years and I should like it known that the bell was in order. It was only covered.",
    "by": "A. Thorn, Verger"
+  },
+  {
+   "case": "understudies",
+   "t": "I have modelled for forty-one years and I have never once been asked where a face came from. I should like that to change.",
+   "by": "J. Goss, Modeller"
   }
  ]
 }

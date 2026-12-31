@@ -1,0 +1,38 @@
+{
+ "name": "Hollis Pike",
+ "voice": "",
+ "poses": [
+  "slump",
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#bdb0a4",
+  "age": 0.68,
+  "width": 1.06,
+  "jaw": 1.06,
+  "cheek": 1.0,
+  "nose": 1.12,
+  "fat": 0.2,
+  "hair": "sides",
+  "hair_c": "#9a9288",
+  "brow_thick": 0.55,
+  "iris": "#55504a",
+  "dead": true,
+  "curl": 0.5,
+  "outfit": {
+   "kind": "coat",
+   "color": "#4a3a28",
+   "length": 0.34,
+   "legs": "#443626",
+   "shirt": "#cfc6ac",
+   "tie": "#5a4030"
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "env": {
+  "sky": "#6a6a72",
+  "ambient": "#70665a",
+  "ambient_energy": 0.95,
+  "fog": 0.02,
+  "fog_color": "#b4a894",
+  "exposure": 1.1
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    10.0,
+    12.0
+   ],
+   "h": 4.2,
+   "wall": "wallpaper_red",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    3.6,
+    0.0
+   ],
+   "color": "#ffd49a",
+   "energy": 3.4,
+   "range": 13.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.6,
+    2.2,
+    -3.6
+   ],
+   "color": "#ffc888",
+   "energy": 1.8,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.6,
+    2.2,
+    -3.6
+   ],
+   "color": "#ffc888",
+   "energy": 1.8,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "wax_figure",
+   "at": [
+    0.0,
+    0.0,
+    -3.6
+   ],
+   "id": "figure",
+   "x": {
+    "name": "The new figure",
+    "fixed": true,
+    "look": "A man of fifty in a brown suit, in a chair, head back, hands open on his knees. The modelling of the mouth is the best and the worst thing I have seen this year.",
+    "details": [
+     {
+      "at": [
+       0.16,
+       0.72,
+       0.08
+      ],
+      "r": 0.3,
+      "note": "u_watch"
+     },
+     {
+      "at": [
+       0.0,
+       1.3,
+       0.1
+      ],
+      "r": 0.3,
+      "note": "u_figure"
+     },
+     {
+      "at": [
+       -0.1,
+       0.6,
+       0.12
+      ],
+      "r": 0.28,
+      "note": "u_suit"
+     }
+    ]
+   }
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    0.0,
+    0.0,
+    -2.0
+   ],
+   "rot": -15.0,
+   "id": "emptychair",
+   "x": {
+    "name": "An empty chair",
+    "look": "It faces the figure, about four feet from it, and it is turned fifteen degrees off square. There is no dust on the seat.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "g_fifteen"
+     }
+    ]
+   }
+  },
+  {
+   "m": "rope_stanchion",
+   "at": [
+    -1.6,
+    0.0,
+    -1.2
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "rope_stanchion",
+   "at": [
+    1.6,
+    0.0,
+    -1.2
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "placard",
+   "at": [
+    -2.2,
+    1.2,
+    -4.4
+   ],
+   "rot": 10.0,
+   "id": "card",
+   "x": {
+    "name": "The card",
+    "look": "A RECENT AND TERRIBLE CRIME. Hand-lettered in the museum's own hand, and the only thing in the room that is cheerful."
+   }
+  },
+  {
+   "m": "wax_figure",
+   "at": [
+    3.2,
+    0.0,
+    -1.0
+   ],
+   "rot": -40.0,
+   "s": 0.96
+  },
+  {
+   "m": "wax_figure",
+   "at": [
+    -3.2,
+    0.0,
+    0.8
+   ],
+   "rot": 50.0,
+   "s": 1.02
+  },
+  {
+   "m": "wax_figure",
+   "at": [
+    3.4,
+    0.0,
+    2.4
+   ],
+   "rot": -120.0,
+   "s": 0.98
+  },
+  {
+   "m": "pedestal",
+   "at": [
+    3.2,
+    0.0,
+    -1.0
+   ],
+   "rot": -40.0
+  },
+  {
+   "m": "pedestal",
+   "at": [
+    -3.2,
+    0.0,
+    0.8
+   ]
+  },
+  {
+   "m": "d_notices",
+   "at": [
+    -4.9,
+    1.8,
+    2.6
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "bench_row",
+   "at": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "d_gas_bracket",
+   "at": [
+    4.9,
+    2.2,
+    0.4
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "d_gas_bracket",
+   "at": [
+    -4.9,
+    2.2,
+    0.4
+   ],
+   "rot": 90.0
+  }
+ ],
+ "people": [
+  {
+   "who": "goss",
+   "pose": "clasp",
+   "at": [
+    -2.0,
+    0,
+    -2.6
+   ],
+   "look_at_player": true,
+   "yaw": -30.0,
+   "details": {
+    "hand_r": {
+     "say": "Wax under the nails, and a thumb that is flattened and shiny from forty-one years of the same movement."
+    }
+   }
+  },
+  {
+   "who": "bevin",
+   "pose": "pockets",
+   "at": [
+    2.2,
+    0,
+    1.0
+   ],
+   "look_at_player": true,
+   "yaw": -150.0,
+   "details": {
+    "head": {
+     "say": "She keeps her back to the tableau and watches the queue instead."
+    }
+   }
+  },
+  {
+   "who": "beddoe",
+   "pose": "clasp",
+   "at": [
+    -3.4,
+    0,
+    2.6
+   ],
+   "look_at_player": true,
+   "yaw": -60.0,
+   "details": {
+    "hand_l": {
+     "say": "A duster, folded in four, that he folds again while he talks."
+    }
+   }
+  },
+  {
+   "who": "teague",
+   "pose": "stand",
+   "at": [
+    2.6,
+    0,
+    -2.8
+   ],
+   "look_at_player": true,
+   "yaw": -170.0,
+   "details": {
+    "hand_r": {
+     "note": "u_hypo"
+    },
+    "head": {
+     "say": "He looks at the figure more than anybody in the room, and he is the only one who isn't enjoying it."
+    }
+   },
+   "pocket": {
+    "say": "A cellar key, oiled, and a pawnbroker's ticket in the name of R. Teague.",
+    "do": [
+     "act pickpocket"
+    ],
+    "caught": "teague: That's mine! That's my *camera*, that ticket!",
+    "note": "u_debt"
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -0.8,
+    0,
+    2.0
+   ],
+   "look_at_player": true,
+   "yaw": -10.0,
+   "details": {
+    "head": {
+     "say": "She's counting the people in the room, and she keeps starting again."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Gas light, forty people shuffling, and at the end of it a man in a chair with his head back, done so well that nobody is talking."
+ ],
+ "name": "Bevin's, the exhibition hall",
+ "ambience": [
+  "clock"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   4.4
+  ],
+  "yaw": 180.0
+ }
+}

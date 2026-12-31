@@ -1,0 +1,505 @@
+{
+ "teague": {
+  "nerve": 7,
+  "open": [
+   "teague: Rowan Teague. I do the museum's photographs. Postcards, mostly. The figures don't blink, which is the whole of the trade."
+  ],
+  "again": [
+   "teague: Are they still up there? People have been coming in all morning. Mrs Bevin's put the price up."
+  ],
+  "topics": [
+   {
+    "id": "photo",
+    "ask": "Who photographed this?",
+    "when": "note:u_photo",
+    "lines": [
+     {
+      "t": "teague: I couldn't say. It's a poor print. Look at the corner, it's fogged.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     },
+     "silas: It's your paper, and it's your fogged corner. You've got a light leak in that darkroom and you've had it a year.",
+     {
+      "t": "teague: ... A lot of people buy that paper.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "darkroom",
+    "ask": "You've been in there all week.",
+    "lines": [
+     {
+      "t": "teague: Printing.",
+      "tell": "hand_still"
+     },
+     "silas: Printing what? Nothing's come out.",
+     {
+      "t": "teague: Some of it doesn't come out.",
+      "tell": "breath_hold",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "pike",
+    "ask": "Did you know Hollis Pike?",
+    "lines": [
+     {
+      "t": "teague: I knew the shop. Everybody knows the shop.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "debt",
+    "ask": "Forty pounds, against a camera.",
+    "when": "note:u_debt",
+    "lines": [
+     {
+      "t": "teague: ... It's a good camera. It's a Zeiss, and it's the only thing I've got that's worth anything, and he was going to take it on the first.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "teague: Do you know what I'd be without it? I'd be a man who used to do photographs.",
+      "do": [
+       "set teague_cross"
+      ]
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "You went down and looked at him. More than once.",
+      "lines": [
+       {
+        "t": "teague: He was the best thing I ever did! Nobody was ever going to see it!",
+        "tell": "lean_forward",
+        "do": [
+         "set teague_said"
+        ]
+       },
+       "teague: ... (He stops, exactly one word too late, and sits down on the edge of the plinth.)"
+      ]
+     }
+    }
+   },
+   {
+    "id": "nine",
+    "ask": "How did you know it was nine days?",
+    "lines": [
+     {
+      "t": "teague: It's been in the papers.",
+      "tell": "hand_still",
+      "lie": 0.8
+     },
+     "silas: The papers say \"missing\". They don't say nine.",
+     {
+      "t": "teague: ... Everybody's saying nine.",
+      "jot": "u_nine",
+      "tell": "swallow"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "teague: You're very easy to talk to. I've noticed that about you."
+   ],
+   "provoke": [
+    "teague: I photograph waxworks. I'm not worth shouting at."
+   ],
+   "flatter": [
+    "teague: It's chemicals and patience. Anybody could do it."
+   ],
+   "silence": [
+    "teague: (He looks at the tableau, and he cannot help looking at it the way a man looks at his own work.)"
+   ],
+   "lie": [
+    "teague: That's not so."
+   ]
+  },
+  "show": {
+   "u_hypo": {
+    "lines": [
+     {
+      "t": "teague: It's fixer. You can't get it off. Ask any photographer.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "u_sheet": {
+    "lines": [
+     {
+      "t": "teague: Everybody goes down there. It's where the blanks are.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   "u_watch": {
+    "lines": [
+     {
+      "t": "teague: ... That's how he wore it.",
+      "tell": "breath_hold"
+     },
+     "silas: That's how who wore it, Mr Teague?",
+     "teague: (Nothing. For a long time.)"
+    ]
+   },
+   "*": {
+    "lines": [
+     "teague: I'd have to see it in better light."
+    ]
+   }
+  },
+  "lawyer": "I'd want somebody. I would. I'd want somebody now."
+ },
+ "goss": {
+  "nerve": 99,
+  "open": [
+   "goss: Goss. I model. Forty-one years, and the first time anybody's asked me a question about it."
+  ],
+  "again": [
+   "goss: They'll want it taken down, I suppose. It's the best head I've done."
+  ],
+  "topics": [
+   {
+    "id": "commission",
+    "ask": "Where did this one come from?",
+    "lines": [
+     {
+      "t": "goss: By post. A photograph, a typed note, and two guineas in a twist of paper.",
+      "jot": "u_goss"
+     },
+     "goss: The note said: A RECENT AND TERRIBLE CRIME, to be ready for Thursday. I took it for Mrs Bevin. She does that sort of thing."
+    ]
+   },
+   {
+    "id": "photo",
+    "ask": "May I see the photograph?",
+    "do": [
+     "set has_photo"
+    ],
+    "lines": [
+     {
+      "t": "goss: It's on the bench, under the calipers. I'll want it back. I've not finished the hands.",
+      "jot": "u_photo"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "ask": "The watch is on the right wrist.",
+    "lines": [
+     {
+      "t": "goss: It's on the right in the photograph. I put what's there. If his boots were odd I'd have made them odd.",
+      "jot": "u_watch"
+     }
+    ]
+   },
+   {
+    "id": "face",
+    "ask": "You've never seen this man?",
+    "lines": [
+     {
+      "t": "goss: Only in the photograph, and I've seen more of him than his mother has. You get to know a face. That one was not asleep.",
+      "tell": "swallow"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "goss: I've been flattered by professionals. Mrs Bevin's a professional."
+   ],
+   "provoke": [
+    "goss: I'm seventy. Have a go."
+   ],
+   "flatter": [
+    "goss: It's thumbs, mostly."
+   ],
+   "silence": [
+    "goss: (He goes on with the hands. He has not stopped once.)"
+   ],
+   "lie": [
+    "goss: That's not what's in front of me."
+   ]
+  },
+  "show": {
+   "u_border": {
+    "lines": [
+     {
+      "t": "goss: That's the museum's paper. We use it for the postcards.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "goss: I'd have to put my glasses on, and then I'd have to put the other ones on."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "bevin": {
+  "nerve": 9,
+  "open": [
+   "bevin: Esther Bevin. I own it, I run it, and I have been in Margate since Friday, which I can prove with a landlady and a dog."
+  ],
+  "again": [
+   "bevin: Takings are up forty per cent. I'd like that minuted as a fact and not as a motive."
+  ],
+  "topics": [
+   {
+    "id": "tableau",
+    "ask": "Who ordered the new tableau?",
+    "lines": [
+     {
+      "t": "bevin: Nobody ordered it. I came back on the Tuesday and there it was, with a card on it in our own lettering, and Goss saying I'd commissioned it.",
+      "tell": "worry"
+     },
+     "bevin: I've been in this trade thirty years. You don't put a man in the window if you don't know who he is."
+    ]
+   },
+   {
+    "id": "typewriter",
+    "ask": "The note was typed on your machine.",
+    "lines": [
+     {
+      "t": "bevin: Everybody uses it. Me, Teague, Beddoe, and the girl on Saturdays. It's in the office and the office is never locked.",
+      "jot": "u_type"
+     }
+    ]
+   },
+   {
+    "id": "cellar",
+    "ask": "What's in the cellar?",
+    "lines": [
+     {
+      "t": "bevin: Blanks, moulds, the old Napoleon, and about a ton of wax. It's cold, which is the point of it.",
+      "jot": "u_cellar"
+     }
+    ]
+   },
+   {
+    "id": "keys",
+    "ask": "Who has the key?",
+    "lines": [
+     {
+      "t": "bevin: There's a padlock and two keys. Mine, and the one on the nail in the office. Somebody's oiled it, and it wasn't me, because I'd have remembered doing something so unlike myself.",
+      "jot": "u_oil"
+     }
+    ]
+   },
+   {
+    "id": "teague",
+    "ask": "Tell me about Teague.",
+    "lines": [
+     {
+      "t": "bevin: Clever. Sulky. Does beautiful work and nobody ever sees it, because it's postcards of the Princes in the Tower.",
+      "tell": "eyes_away"
+     },
+     "bevin: He asked me in October whether we'd ever done a real one. A real crime, with a real body. I said we'd be shut in a week."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "bevin: I've a man in Margate who does that better."
+   ],
+   "provoke": [
+    "bevin: I've had the Temperance League in here about Mrs Dyer. You're nothing."
+   ],
+   "flatter": [
+    "bevin: It's wax and gas light and people's appetites."
+   ],
+   "silence": [
+    "bevin: (She looks at the tableau and folds her arms, and does not look away.)"
+   ],
+   "lie": [
+    "bevin: I've been in Margate. Ask the dog."
+   ]
+  },
+  "show": {
+   "u_body": {
+    "lines": [
+     {
+      "t": "bevin: In my cellar. In *my* cellar. And upstairs they're queueing.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "bevin: Put it where I can see it."
+    ]
+   }
+  },
+  "lawyer": "I shall telephone my brother-in-law, who is a solicitor and a disappointment."
+ },
+ "beddoe": {
+  "nerve": 99,
+  "open": [
+   "beddoe: Beddoe. Attendant. I open at ten, I dust, I take the money, I put the gas up at four."
+  ],
+  "again": [
+   "beddoe: It's not right, having him up there. He's somebody's."
+  ],
+  "topics": [
+   {
+    "id": "chair",
+    "ask": "Tell me about the chair.",
+    "lines": [
+     {
+      "t": "beddoe: Which chair? There's two. There's the one he's in and there's the empty one facing him.",
+      "jot": "g_fifteen"
+     },
+     "beddoe: I set that empty one square to him on Thursday and I've dusted it every morning since, and this morning it was round. Turned. Like that. Not much. Enough that I saw it."
+    ]
+   },
+   {
+    "id": "turned",
+    "ask": "Who turned it?",
+    "lines": [
+     {
+      "t": "beddoe: Nobody. I was the first one in. The doors were locked and the bar was across.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "ask": "What else do you notice?",
+    "lines": [
+     {
+      "t": "beddoe: The sheet downstairs has been folded back and put straight again, more than once. I know how I fold a sheet.",
+      "jot": "u_sheet"
+     }
+    ]
+   },
+   {
+    "id": "night",
+    "ask": "Is anybody here at night?",
+    "lines": [
+     "beddoe: Teague, some nights, for the printing. He has a key. It's the only way he gets the quiet."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "beddoe: You're all right, you are."
+   ],
+   "provoke": [
+    "beddoe: I've been shouted at by Mrs Bevin. You're a church bell."
+   ],
+   "flatter": [
+    "beddoe: It's dusting."
+   ],
+   "silence": [
+    "beddoe: (He straightens a rope stanchion that didn't need it.)"
+   ],
+   "lie": [
+    "beddoe: No."
+   ]
+  },
+  "show": {
+   "g_fifteen": {
+    "lines": [
+     {
+      "t": "beddoe: That's it. That's exactly how much. Who does that?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "beddoe: I'd not like to touch it."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: A waxwork of a murder, and no murder. I've had the Yard on the telephone twice and I've had nothing to tell them."
+  ],
+  "again": [
+   "inez: There's forty people queueing on Lantern Street to look at a man none of us can name."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What have we got?",
+    "lines": [
+     {
+      "t": "inez: A new tableau, unveiled Thursday, modelled by Goss, commissioned by nobody.",
+      "jot": "u_figure"
+     },
+     {
+      "t": "inez: And a pawnbroker called Hollis Pike who has been missing nine days, and who, in the one photograph the papers have, looks a good deal like that.",
+      "jot": "u_press"
+     }
+    ]
+   },
+   {
+    "id": "suit",
+    "ask": "What about the clothes?",
+    "lines": [
+     {
+      "t": "inez: Brown suit, decent cloth, sleeves let down by an expert. Bunny says the chalk inside the collar smells of orris root, and he said it twice, and looked at me.",
+      "jot": "u_suit"
+     }
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "Put everybody in front of the tableau.",
+    "lines": [
+     "inez: In front of it? That's a cruel room to be asked a question in.",
+     "silas: That's the one."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Not in a waxworks."
+   ],
+   "provoke": [
+    "inez: There's a man downstairs under a sheet. Mind yourself."
+   ],
+   "flatter": [
+    "inez: Go on, then."
+   ],
+   "silence": [
+    "inez: (She watches the figure. Everybody does. That's the trouble with it.)"
+   ],
+   "lie": [
+    "inez: Not to me."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Label it, and keep it out of the gas light."
+    ]
+   }
+  }
+ }
+}

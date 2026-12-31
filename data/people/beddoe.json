@@ -1,0 +1,36 @@
+{
+ "name": "Mr Beddoe",
+ "voice": "tenor_low",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.7,
+  "skin": "#c8a088",
+  "age": 0.66,
+  "width": 0.98,
+  "jaw": 1.02,
+  "cheek": 1.0,
+  "nose": 1.06,
+  "hair": "sides",
+  "hair_c": "#b8b2a8",
+  "brow_thick": 0.5,
+  "iris": "#5a6260",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2e3238",
+   "length": 0.32,
+   "legs": "#2c2e32",
+   "shirt": "#ccc4b0",
+   "tie": "#2a3a42",
+   "buttons": 5
+  }
+ },
+ "noticed": [
+  "I dust it all, every morning.",
+  "Mind the rope.",
+  "He's somebody's, that's all I say."
+ ]
+}

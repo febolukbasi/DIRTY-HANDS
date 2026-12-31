@@ -1,0 +1,37 @@
+{
+ "name": "Mr Goss",
+ "voice": "bass_warm",
+ "poses": [
+  "stand",
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.66,
+  "skin": "#d8b096",
+  "age": 0.82,
+  "width": 1.04,
+  "jaw": 1.0,
+  "cheek": 1.08,
+  "nose": 1.16,
+  "fat": 0.24,
+  "hair": "sides",
+  "hair_c": "#ddd6ca",
+  "brow_thick": 0.6,
+  "iris": "#5a6468",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#4a443a",
+   "length": 0.3,
+   "legs": "#38342c",
+   "shirt": "#d8d0ba",
+   "tie": "#3a4a3a"
+  }
+ },
+ "noticed": [
+  "Mind the thumbs, they're wet.",
+  "Forty-one years.",
+  "I put what's in front of me."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Rowan Teague",
+ "voice": "tenor_quick",
+ "poses": [
+  "stand",
+  "pockets"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.75,
+  "skin": "#d2a284",
+  "age": 0.3,
+  "width": 0.94,
+  "jaw": 0.98,
+  "cheek": 1.04,
+  "nose": 1.08,
+  "hair": "short",
+  "hair_c": "#3a2f26",
+  "brow_thick": 0.6,
+  "iris": "#4a5a4a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#3c3a34",
+   "legs": "#2e2c28",
+   "shirt": "#cac4b2",
+   "tie": "#5a3038",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "It's only postcards.",
+  "The light in here is hopeless.",
+  "Nobody looks at the ones I'm proud of."
+ ]
+}
