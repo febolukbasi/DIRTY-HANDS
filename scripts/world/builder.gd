@@ -114,7 +114,7 @@ func quality(p: int) -> void:
 	env.ssil_enabled = p >= 2
 	env.ssil_intensity = 0.9
 	env.ssr_enabled = p >= 2
-	env.ssr_max_steps = 48 if p == 2 else 96
+	env.ssr_max_steps = 40 if p == 2 else 96
 	env.sdfgi_enabled = p >= 2
 	env.sdfgi_use_occlusion = true
 	env.sdfgi_read_sky_light = true
@@ -122,6 +122,19 @@ func quality(p: int) -> void:
 	env.sdfgi_min_cell_size = 0.1
 	env.sdfgi_energy = 1.25
 	env.sdfgi_bounce_feedback = 0.45
+
+
+## What goes, one more at each step, when a card can't keep up even at the lowest 3D size. The cheapest to lose go first.
+func ease(p: int, step: int) -> void:
+	quality(p)
+	if step >= 1:
+		env.ssil_enabled = false
+	if step >= 2:
+		env.ssr_max_steps = 24
+	if step >= 3:
+		env.ssr_enabled = false
+	if step >= 4:
+		env.volumetric_fog_enabled = false
 
 
 func _solid(at: Vector3, size: Vector3, mat: String, rot: float = 0.0, collide: bool = true, wet: bool = false) -> MeshInstance3D:

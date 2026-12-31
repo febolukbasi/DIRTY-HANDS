@@ -63,6 +63,9 @@ func apply() -> void:
 	RenderingServer.environment_set_volumetric_fog_volume_size([48, 64, 96, 128][p], [48, 64, 64, 128][p])
 	RenderingServer.sub_surface_scattering_set_quality([0, 1, 2, 3][p])
 	RenderingServer.gi_set_use_half_resolution(p < 3)
+	# Contact shadows and bounce at half size: hard to see, half the price.
+	RenderingServer.environment_set_ssao_quality([RenderingServer.ENV_SSAO_QUALITY_LOW, RenderingServer.ENV_SSAO_QUALITY_LOW, RenderingServer.ENV_SSAO_QUALITY_MEDIUM, RenderingServer.ENV_SSAO_QUALITY_HIGH][p], p < 3, 0.5, 2, 50.0, 300.0)
+	RenderingServer.environment_set_ssil_quality([RenderingServer.ENV_SSIL_QUALITY_LOW, RenderingServer.ENV_SSIL_QUALITY_LOW, RenderingServer.ENV_SSIL_QUALITY_MEDIUM, RenderingServer.ENV_SSIL_QUALITY_HIGH][p], p < 3, 0.5, 4, 50.0, 300.0)
 	Engine.max_fps = values["fps_cap"]
 	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_ENABLED if values["vsync"] else DisplayServer.VSYNC_DISABLED)
 	if not OS.has_feature("editor") and not OS.get_cmdline_user_args().has("--shots"):

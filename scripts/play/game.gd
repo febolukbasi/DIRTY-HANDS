@@ -198,12 +198,14 @@ func _warm() -> void:
 	if DisplayServer.get_name() == "headless":
 		return
 	var y: float = player.yaw
+	hands.arms.write()
 	for i: int in 8:
 		player.yaw = y + TAU * i / 8.0
 		player._aim()
 		await get_tree().process_frame
 	player.yaw = y
 	player._aim()
+	hands.arms.calm()
 
 
 func _on_cue(c: String) -> void:

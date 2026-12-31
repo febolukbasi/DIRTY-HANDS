@@ -23,6 +23,10 @@ func _ready() -> void:
 	ok(Perf.next_scale(0.67, 0.67, 22.0, 16.6) < 0.67, "slow frames lower the 3D size")
 	ok(Perf.next_scale(0.5, 0.67, 8.0, 16.6) > 0.5, "fast frames raise it")
 	ok(Perf.next_scale(0.5, 0.67, 40.0, 16.6) >= 0.5, "never below half")
+	ok(Perf.next_ease(0, 0.6, 0.67, 40.0, 16.6) == 0, "effects stay while the 3D size can still go down")
+	ok(Perf.next_ease(0, 0.5, 0.67, 40.0, 16.6) == 1, "then they go one at a time")
+	ok(Perf.next_ease(1, 0.5, 0.67, 5.0, 16.6) == 1, "and don't flicker back")
+	ok(Perf.next_ease(Perf.MOST_EASED, 0.5, 0.67, 40.0, 16.6) == Perf.MOST_EASED, "down to a floor")
 	print("LOGIC ", "FAILED %d" % fails if fails > 0 else "PASSED")
 	get_tree().quit(1 if fails > 0 else 0)
 

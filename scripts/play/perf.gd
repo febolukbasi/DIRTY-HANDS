@@ -12,6 +12,10 @@ var cpu: float = 0.0
 var scale_now: float = 1.0
 var measuring: bool = false
 var text_t: float = 0.0
+## Effects given up in this place (see Builder.ease), and the place they were given up in.
+var eased: int = 0
+var place: Builder
+const MOST_EASED: int = 4
 
 
 func _ready() -> void:
@@ -31,6 +35,7 @@ func ceiling() -> float:
 
 func _reset() -> void:
 	scale_now = ceiling()
+	eased = 0
 	hold = 3.0
 	label.visible = Settings.g("show_fps")
 
@@ -44,6 +49,11 @@ static func next_scale(now: float, top: float, ms: float, budget: float) -> floa
 	return now
 
 
+## Only once the 3D size can't go any lower, and never back up until the next place: effects that come and go are worse than none.
+static func next_ease(now: int, scale: float, top: float, ms: float, budget: float) -> int:
+	return mini(now + 1, MOST_EASED) if ms > budget * 0.94 and scale <= minf(LOW, top) + 0.001 else now
+
+
 func _process(dt: float) -> void:
 	var real: float = dt / maxf(Engine.time_scale, 0.01)
 	var rid: RID = get_viewport().get_viewport_rid()
@@ -52,12 +62,26 @@ func _process(dt: float) -> void:
 	text_t -= real
 	if label.visible and text_t < 0.0:
 		text_t = 0.4
-		label.text = "%d fps   gpu %.1f ms   cpu %.1f ms   3D at %d%%" % [Engine.get_frames_per_second(), gpu, cpu, int(scale_now * 100)]
+		label.text = "%d fps   gpu %.1f ms   cpu %.1f ms   3D at %d%%%s" % [Engine.get_frames_per_second(), gpu, cpu, int(scale_now * 100), "   effects off: %d" % eased if eased > 0 else ""]
+	if game.builder != place:
+		# A new place gets one effect back, in case it's a lighter one.
+		place = game.builder
+		eased = maxi(eased - 1, 0)
+		hold = 3.0
+		if place != null and eased > 0:
+			place.ease(int(Settings.g("preset")), eased)
 	hold -= real
 	if hold > 0.0 or measuring or not Settings.g("dynamic") or gpu <= 0.0:
 		return
 	var cap: int = Settings.g("fps_cap")
-	var want: float = next_scale(scale_now, ceiling(), gpu, 1000.0 / float(cap if cap > 0 else 60))
+	var budget: float = 1000.0 / float(cap if cap > 0 else 60)
+	var give: int = next_ease(eased, scale_now, ceiling(), gpu, budget)
+	if give != eased and place != null:
+		eased = give
+		place.ease(int(Settings.g("preset")), eased)
+		hold = 2.0
+		return
+	var want: float = next_scale(scale_now, ceiling(), gpu, budget)
 	# Changing size reallocates buffers, so do it rarely; go down quickly, come back slowly.
 	hold = 1.5 if want < scale_now else 5.0
 	if not is_equal_approx(want, scale_now):
@@ -96,7 +120,7 @@ func benchmark() -> String:
 	for x: float in times:
 		sum += x
 	var worst: float = times[int(times.size() * 0.99)]
-	var out: String = "%s, %s, %s at %dx%d, 3D at %d%%: average %d fps, slowest 1%% %d fps, longest frame %.0f ms" % [RenderingServer.get_video_adapter_name(), State.data.scene_id, Settings.PRESETS[int(Settings.g("preset"))], get_window().size.x, get_window().size.y, int(scale_now * 100), int(1000.0 * times.size() / sum), int(1000.0 / worst), times[-1]]
+	var out: String = "%s, %s, %s at %dx%d, 3D at %d%%, %d effects off: average %d fps, slowest 1%% %d fps, longest frame %.0f ms" % [RenderingServer.get_video_adapter_name(), State.data.scene_id, Settings.PRESETS[int(Settings.g("preset"))], get_window().size.x, get_window().size.y, int(scale_now * 100), eased, int(1000.0 * times.size() / sum), int(1000.0 / worst), times[-1]]
 	var f: FileAccess = FileAccess.open("user://benchmark.txt", FileAccess.READ_WRITE if FileAccess.file_exists("user://benchmark.txt") else FileAccess.WRITE)
 	f.seek_end()
 	f.store_line(out)

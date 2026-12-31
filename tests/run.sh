@@ -1,7 +1,7 @@
 #!/bin/bash
 # Every automatic test, side by side. Under a minute on four cores. Nonzero exit if anything fails.
 cd "$(dirname "$0")/.."; T=$(mktemp -d); ps=()
-run() { mkdir -p $T/$1; XDG_DATA_HOME=$T/$1 timeout 170 godot --headless --fixed-fps 60 --path . "${@:2}" >$T/$1.log 2>&1; }
+run() { mkdir -p $T/$1; XDG_DATA_HOME=$T/$1 timeout 170 godot --headless --fixed-fps 60 --path . "${@:2}" >$T/$1.log 2>&1; echo $? >$T/$1.code; }
 run logic res://tests/logic.tscn &
 run campaign res://tests/campaign.tscn &
 EXTRA=$(ls cases/*.txt 2>/dev/null | xargs -n1 basename | sed "s/.txt//;/^home$/d")
@@ -12,5 +12,5 @@ for p in opening laundry morgue court reach hub motion $EXTRA; do run $p res://t
 wait; bad=0
 for l in logic campaign dressing opening laundry morgue court reach hub motion $EXTRA; do
   grep -hE "outcomes over|whole story|LOGIC|DRIVE|DRESSING" $T/$l.log; grep -hE "^FAIL|SCRIPT ERROR|WARNING: No " -A1 $T/$l.log | sort | uniq -c | sort -rn | head -14
-  grep -qE "(LOGIC|DRIVE|DRESSING).*PASSED" $T/$l.log && ! grep -qE "SCRIPT ERROR|WARNING: No " $T/$l.log || { echo "^^ $l"; bad=1; }
+  grep -qE "(LOGIC|DRIVE|DRESSING).*PASSED" $T/$l.log && ! grep -qE "SCRIPT ERROR|WARNING: No " $T/$l.log || { echo "^^ $l (exit $(cat $T/$l.code))"; tail -n 6 $T/$l.log | cut -c1-200; bad=1; }
 done; exit $bad
