@@ -56,3 +56,10 @@ Target: High preset, 1080p, 60 FPS on a mid-range PC, with headroom. Unverified 
 - Costly effects (SDFGI, SSIL, SSR, fog) each have their own step in the presets. Dynamic resolution steps in before frames are dropped.
 - Everything is loaded and shaders are warmed up behind the fade between scenes, never during play.
 - The menu has an FPS readout and a benchmark that writes its result to a file.
+
+## Set dressing
+Rooms should look used. `scripts/world/dressing.gd` fills every place with things that mean nothing: switches, radiators, curtains, shelves, ashtrays, stains, drains, trees, pigeons. What goes where is in `data/dressing.json`, by kind of place.
+- It can't be picked up, so it can't pass for a clue. It never covers or blocks a real object, and it keeps clear of doors, roads and footpaths. `tests/dressing.tscn` checks this.
+- A place always gets the same things.
+- Stains are grey and brown, and faint. Nothing here may be mistaken for blood.
+- To swap a piece, replace its `d_*.glb` in `assets/models`. Stains are in `assets/textures/decals`.
