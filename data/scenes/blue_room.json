@@ -1,0 +1,393 @@
+{
+ "env": {
+  "sky": "#8fb4cc",
+  "ambient": "#6a6c72",
+  "ambient_energy": 0.55,
+  "fog": 0.012,
+  "fog_color": "#d8c8a8",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    6.2,
+    5.4
+   ],
+   "h": 3.6,
+   "wall": "wallpaper_blue",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_pale",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.7,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "blue_out",
+     "x_": {
+      "name": "The nursery door",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -1.0,
+    1.5,
+    -1.9
+   ],
+   "color": "#ffb46b",
+   "energy": 2.4,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.8,
+    2.6,
+    0.6
+   ],
+   "color": "#ffb46b",
+   "energy": 3.0,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.1,
+    1.7,
+    -2.0
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.8,
+    3.6,
+    0.6
+   ]
+  },
+  {
+   "m": "bed_iron",
+   "at": [
+    0.2,
+    0.0,
+    -1.45
+   ],
+   "s": 1.28,
+   "id": "bigbed",
+   "x": {
+    "name": "The bed",
+    "fixed": true,
+    "look": "The knobs come up to my chin.",
+    "use": {
+     "label": "Lie down on it",
+     "do": [
+      "note la_big"
+     ]
+    }
+   }
+  },
+  {
+   "m": "window_painted",
+   "at": [
+    2.2,
+    1.1,
+    -2.66
+   ],
+   "s": 1.25,
+   "id": "win",
+   "x": {
+    "name": "The window",
+    "fixed": true,
+    "look": "It's a lovely afternoon out there. It's been a lovely afternoon since Tuesday.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.03
+      ],
+      "r": 0.5,
+      "note": "la_window"
+     }
+    ]
+   }
+  },
+  {
+   "m": "flat_edge",
+   "at": [
+    -3.0,
+    0.0,
+    1.55
+   ],
+   "rot": 90.0,
+   "id": "gap",
+   "x": {
+    "name": "A loose edge",
+    "fixed": true,
+    "look": "The corner of the room has come away from the corner of the room.",
+    "open": {
+     "label": "Pull it back",
+     "note": "la_flat"
+    }
+   }
+  },
+  {
+   "m": "bed_table",
+   "at": [
+    -0.95,
+    0.0,
+    -2.1
+   ],
+   "s": 1.25
+  },
+  {
+   "m": "teacup",
+   "at": [
+    -0.95,
+    0.88,
+    -2.05
+   ],
+   "s": 1.2,
+   "id": "milk",
+   "x": {
+    "name": "A cup of milk",
+    "look": "There's a boat on the cup. It matches.",
+    "smell": {
+     "say": "Nutmeg.",
+     "note": "la_milk"
+    }
+   }
+  },
+  {
+   "m": "night_light",
+   "at": [
+    -1.15,
+    0.88,
+    -2.2
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "toy_rabbit",
+   "at": [
+    0.62,
+    0.86,
+    -1.75
+   ],
+   "rot": -20.0,
+   "s": 1.1,
+   "id": "rabbit",
+   "x": {
+    "name": "A cloth rabbit",
+    "look": "He's got one ear, and an expression.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.2,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "la_rabbit"
+     }
+    ]
+   }
+  },
+  {
+   "m": "stencil",
+   "at": [
+    -2.0,
+    1.0,
+    -2.67
+   ],
+   "id": "boats",
+   "x": {
+    "name": "The boats on the wall",
+    "fixed": true,
+    "look": "They're all sailing the same way.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.5,
+      "note": "la_wall"
+     }
+    ]
+   }
+  },
+  {
+   "m": "trunk_box",
+   "at": [
+    -2.4,
+    0.0,
+    0.2
+   ],
+   "rot": 90.0,
+   "s": 1.2
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.3,
+    0.0,
+    -1.5
+   ],
+   "rot": 35.0,
+   "s": 0.62
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -1.4,
+    0.0,
+    0.8
+   ],
+   "rot": 170.0,
+   "s": 0.62,
+   "id": "nurs",
+   "x": {
+    "name": "A little chair",
+    "look": "It's the right size, for a child. Everything else in here is the right size for how a child *feels*.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "g_nursery"
+     }
+    ]
+   }
+  },
+  {
+   "m": "tray_files",
+   "at": [
+    1.7,
+    0.0,
+    1.9
+   ],
+   "rot": 20.0,
+   "id": "rook_file",
+   "x": {
+    "name": "Rook's file, on the floor",
+    "look": "She wouldn't put it on the furniture.",
+    "open": {
+     "label": "Look at the photographs",
+     "note": "la_three"
+    }
+   }
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    0.3,
+    0.0,
+    0.6
+   ],
+   "s": 0.8
+  }
+ ],
+ "people": [
+  {
+   "who": "agnes",
+   "pose": "stand",
+   "at": [
+    0.2,
+    0.72,
+    -0.5
+   ],
+   "look_at_player": false,
+   "rx": -90.0,
+   "yaw": 0.0,
+   "details": {
+    "head": {
+     "note": "la_smile"
+    },
+    "hand_r": {
+     "say": "Her hand's shut. There's a bit of blue wool in it. She must have held on to something."
+    },
+    "chest": {
+     "say": "The sheet's folded down over her exactly one hand's width."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.5,
+    0,
+    0.3
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "feet": {
+     "say": "She's wiped them."
+    }
+   }
+  },
+  {
+   "who": "walter",
+   "pose": "clasp",
+   "at": [
+    -0.9,
+    0,
+    1.7
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {
+    "hand_r": {
+     "say": "He keeps putting his hand out for a rail. It'd have been about there, if he'd been four."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: I've never been here in my life, and I know which floorboard creaks."
+ ],
+ "name": "Number nine, Fennel Street",
+ "ambience": [
+  "room_tone"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.1,
+   0,
+   1.9
+  ],
+  "yaw": 45.0
+ }
+}

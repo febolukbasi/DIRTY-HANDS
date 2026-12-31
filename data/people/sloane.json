@@ -1,0 +1,38 @@
+{
+ "name": "Harbin Sloane",
+ "voice": "",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.74,
+  "skin": "#cdb8a6",
+  "age": 0.64,
+  "width": 1.06,
+  "fat": 0.5,
+  "jaw": 1.0,
+  "nose": 1.1,
+  "lips": 0.8,
+  "hair": "sides",
+  "hair_c": "#8c8478",
+  "brow_thick": 0.7,
+  "iris": "#5a6064",
+  "dead": true,
+  "curl": 0.45,
+  "outfit": {
+   "kind": "vest",
+   "color": "#d4ccbc",
+   "legs": "#34322e",
+   "vest_c": "#54463a",
+   "shirt": "#d4ccbc",
+   "tie": "#3a4a3a",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

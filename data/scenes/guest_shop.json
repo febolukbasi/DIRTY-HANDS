@@ -1,0 +1,408 @@
+{
+ "env": {
+  "sky": "#10161c",
+  "ambient": "#5a4440",
+  "ambient_energy": 0.46,
+  "fog": 0.024,
+  "fog_color": "#c06a50",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    8.4,
+    6.0
+   ],
+   "h": 3.0,
+   "wall": "wallpaper_red",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.9,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "shop_out",
+     "x_": {
+      "name": "The shop door",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "s",
+     "x": -1.4,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -1.4,
+    1.9060000000000001,
+    5.5
+   ],
+   "to": [
+    -0.84,
+    0.2,
+    -0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 4.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.8,
+    2.2,
+    -0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 3.4,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.8,
+    1.9,
+    -1.4
+   ],
+   "color": "#ff6a50",
+   "energy": 3.0,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.0,
+    1.6,
+    -2.0
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.8,
+    3.0,
+    -0.4
+   ]
+  },
+  {
+   "m": "counter",
+   "at": [
+    1.6,
+    0.0,
+    -1.6
+   ]
+  },
+  {
+   "m": "ledger",
+   "at": [
+    1.2,
+    1.02,
+    -1.55
+   ],
+   "rot": 8.0,
+   "id": "takings",
+   "x": {
+    "name": "The takings",
+    "look": "It goes up and down like a temperature chart.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "un_ledger"
+     }
+    ]
+   }
+  },
+  {
+   "m": "chairs_stack",
+   "at": [
+    -3.4,
+    0.0,
+    -2.2
+   ],
+   "rot": 30.0,
+   "id": "stack",
+   "x": {
+    "name": "Plush chairs",
+    "fixed": true,
+    "look": "They're from the old Alhambra boxes. There's a bill of sale tied on with string.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.6,
+       0.0
+      ],
+      "r": 0.7,
+      "note": "un_stock"
+     }
+    ]
+   }
+  },
+  {
+   "m": "towel_rack",
+   "at": [
+    3.4,
+    0.0,
+    -2.4
+   ],
+   "rot": -20.0,
+   "id": "towels",
+   "x": {
+    "name": "Souvenir tea towels",
+    "fixed": true,
+    "look": "\"I SAT WITH THE GUEST.\" Pure cotton."
+   }
+  },
+  {
+   "m": "gift_box",
+   "at": [
+    2.2,
+    1.02,
+    -1.6
+   ],
+   "rot": 10.0,
+   "id": "bills2",
+   "x": {
+    "name": "A parcel from the printer",
+    "look": "It's been opened at one corner.",
+    "open": {
+     "label": "Take a handbill out",
+     "note": "un_early"
+    }
+   }
+  },
+  {
+   "m": "folder_x",
+   "at": [
+    1.75,
+    1.02,
+    -1.45
+   ],
+   "rot": -16.0,
+   "id": "scrap",
+   "x": {
+    "name": "A scrapbook",
+    "look": "NOTICES. It's a thin one.",
+    "open": {
+     "label": "Read them",
+     "note": "un_five"
+    }
+   }
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    0.8,
+    1.02,
+    -1.5
+   ],
+   "id": "bell",
+   "x": {
+    "name": "The tour bell",
+    "look": "\"Walkers! Gather *close*.\"",
+    "use": {
+     "label": "Ring it, and let them all gather",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "curtain",
+   "at": [
+    -1.6,
+    0.0,
+    -2.9
+   ],
+   "s": 1.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.6,
+    0.0,
+    -1.5
+   ],
+   "when": "vale_dead"
+  },
+  {
+   "m": "chair_plush",
+   "at": [
+    -2.6,
+    0.0,
+    0.1
+   ],
+   "rot": 195.0,
+   "id": "his",
+   "when": "vale_dead",
+   "x": {
+    "name": "A plush chair",
+    "fixed": true,
+    "look": "It's the same chair, out of the same stack. It took one person one movement, and now I can't stand with my back to it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "r": 0.5,
+      "note": "g_angle"
+     }
+    ]
+   }
+  },
+  {
+   "m": "chair_plush",
+   "at": [
+    -2.6,
+    0.0,
+    0.1
+   ],
+   "rot": 180.0,
+   "hide_when": "vale_dead",
+   "x": {
+    "name": "SIT IN IT, 6D.",
+    "fixed": true,
+    "look": "It's got a velvet rope. The rope's been laundered."
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.6,
+    0.0,
+    -1.5
+   ],
+   "hide_when": "vale_dead"
+  }
+ ],
+ "people": [
+  {
+   "who": "vale",
+   "pose": "clasp",
+   "at": [
+    -1.5,
+    0,
+    -0.9
+   ],
+   "look_at_player": true,
+   "yaw": 50.0,
+   "details": {
+    "chest": {
+     "say": "There's grey hair on the shoulder, and it isn't his. It's crimped."
+    },
+    "hand_r": {
+     "say": "There's a bit of gum on the thumb. He keeps trying to roll it off."
+    }
+   },
+   "hide_when": {
+    "any": [
+     "vale_dead",
+     "vale_held"
+    ]
+   },
+   "pocket": {
+    "say": "A grey beard, in tissue. A cab receipt: \"Garrick Place, one passenger, one chair.\"",
+    "do": [
+     "act pickpocket",
+     "method breakin 1",
+     "set vale_picked"
+    ],
+    "caught": "vale: Audience *participation*! No. No, I don't do that."
+   }
+  },
+  {
+   "who": "vale_late",
+   "pose": "sit",
+   "at": [
+    -2.6,
+    0,
+    -1.45
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "head_turn": [
+    0.2,
+    -0.25,
+    0.05
+   ],
+   "details": {
+    "head": {
+     "say": "He's been made tidy. Somebody's combed his moustache."
+    },
+    "hand_l": {
+     "note": "g_correct"
+    }
+   },
+   "when": "vale_dead"
+  },
+  {
+   "who": "plumb",
+   "pose": "clasp",
+   "at": [
+    0.5,
+    0,
+    -2.3
+   ],
+   "look_at_player": true,
+   "yaw": 10.0,
+   "details": {
+    "hand_l": {
+     "say": "She's folding a tea towel. She's folded it a good many times."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: There are tea towels. There's one with my sister's front door on it. I stand and read the washing instructions until I can see straight."
+ ],
+ "name": "The Guest Walk",
+ "ambience": [
+  "rain_window"
+ ],
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   3.2,
+   0,
+   2.1
+  ],
+  "yaw": 50.0
+ }
+}

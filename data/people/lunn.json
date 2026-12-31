@@ -1,0 +1,36 @@
+{
+ "name": "Sister Winifred Lunn",
+ "voice": "alto_dry",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.66,
+  "skin": "#deb7a2",
+  "age": 0.55,
+  "width": 1.0,
+  "jaw": 1.06,
+  "nose": 1.06,
+  "lips": 0.85,
+  "hair": "bun",
+  "hair_c": "#6e5e50",
+  "brow_thick": 0.5,
+  "iris": "#4e6468",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "dress",
+   "color": "#2c4058",
+   "length": 0.3,
+   "legs": "#1e1e24",
+   "shoes": "#141416",
+   "collar_c": "#e4e2dc",
+   "apron": "#dcdad2"
+  }
+ },
+ "noticed": [
+  "Eyes. Tongue. Good.",
+  "You're underweight, and you're staring.",
+  "I've seen better colour on a haddock."
+ ]
+}

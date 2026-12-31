@@ -616,6 +616,106 @@ def sewing_machine(m):
 @model
 def gift_box(m): m.box('enamel_white',0,0,0,.46,.32,.075,.004).box('hat_soot',0,0,.001,.03,.322,.0755,0).box('hat_soot',0,0,.001,.462,.03,.0755,0).tube('hat_soot',[(0,0,.078),(-.07,.03,.1),(-.08,-.01,.09),(0,0,.08),(.07,.03,.1),(.08,-.01,.09),(0,0,.078)],.008,8)
 @model
+def window_painted(m):
+    m.box('linen',0,0,0,1.15,.01,1.35,0).box('sky_paint',0,-.008,.02,1.08,.004,1.3,0).box('enamel_green',0,-.012,.02,1.08,.004,.3,0)
+    m.tube('bark',[(.28,-.02,.1),(.24,-.02,.55),(.1,-.02,.85),(-.15,-.02,1.0)],.03,8).tube('bark',[(.24,-.02,.55),(.36,-.02,.9)],.02,8)
+    for i in range(46):
+        a=i*2.4; r=.055*(i%9)+.03; m.ball('blossom' if i%4 else 'linen',.12+r*1.05*math.cos(a),-.022,.95+r*.75*math.sin(a),.05,.006,.045)
+    m.ball('enamel_red',-.36,-.024,.4,.025,.006,.02).ball('hat_brown',-.36,-.022,.415,.03,.005,.024)
+    for x in(-.56,0,.56): m.box('enamel_white',x,-.035,0,.06 if x else .035,.05,1.36,.006)
+    for z in(0,.66,1.3): m.box('enamel_white',0,-.036,z,1.18,.05,.06 if z!=.66 else .035,.006)
+    m.box('enamel_white',0,-.07,-.04,1.28,.14,.04,.008)
+@model
+def stencil(m):
+    for i in range(4):
+        for j in range(3):
+            x=-.6+i*.4+.2*(j%2); z=-.35+j*.36
+            m.slab('enamel_white',[(x-.07,z),(x+.07,z),(x+.045,z-.035),(x-.045,z-.035)],.002,0,-.004,0,0,'xz').slab('enamel_red',[(x-.004,z+.008),(x-.004,z+.1),(x+.055,z+.015)],.002,0,-.004,0,0,'xz')
+@model
+def flat_edge(m):
+    m.box('wallpaper_blue',0,0,0,.75,.012,2.7,0,rz=9).box('linen',0,.012,0,.75,.004,2.7,0,rz=9)
+    for x in(-.35,.35): m.box('wood_pale',x*.985,.035+x*.156,0,.05,.03,2.7,.002,rz=9)
+    for z in(.02,1.3,2.64): m.box('wood_pale',0,.035,z,.7,.03,.05,.002,rz=9)
+@model
+def toy_rabbit(m):
+    m.ball('wool_grey',0,0,.09,.07,.055,.09).ball('wool_grey',0,-.01,.215,.052,.05,.055).ball('wool_grey',-.022,0,.3,.017,.012,.06).box('linen',.024,0,.262,.02,.014,.012,.003)
+    for s in(-1,1): m.ball('wool_grey',s*.045,-.055,.025,.026,.05,.025).ball('wool_grey',s*.072,-.02,.13,.02,.022,.05).cyl('jet',s*.02,-.056,.225,.006,.004,ax='y',seg=10)
+    m.box('hat_lilac',0,-.03,.155,.08,.05,.015,.005)
+@model
+def night_light(m): m.cyl('enamel_white',0,0,0,.05,.012).cyl('shade_glow',0,0,.012,.034,.07).cyl('brass',0,0,.082,.036,.01)
+@model
+def curtain_ships(m):
+    m.tube('brass',[(-1.05,0,2.0),(1.05,0,2.0)],.012,8)
+    for i in range(14): m.box('hat_blue_cloth',-.95+i*.146,.02*math.sin(i*1.7),.1,.15,.02,1.9,.008,rz=14*math.sin(i*2.1))
+    for i in range(19):
+        x=-.86+.43*(i%5)+.1*(i//5%2); z=.35+.42*(i//5); y=-.034
+        m.slab('linen',[(x-.06,z),(x+.06,z),(x+.04,z-.03),(x-.04,z-.03)],.003,0,y,0,0,'xz').slab('linen',[(x,z+.01),(x,z+.09),(x+.05,z+.015)],.003,0,y,0,0,'xz')
+@model
+def rocking_horse(m):
+    for s in(-1,1): m.tube('enamel_red',[(s*.13,-.48,.14),(s*.13,-.25,.05),(s*.13,0,.025),(s*.13,.25,.05),(s*.13,.48,.14)],.02,8).tube('enamel_white',[(s*.09,-.22,.42),(s*.13,-.32,.08)],.032,10).tube('enamel_white',[(s*.09,.2,.42),(s*.13,.3,.08)],.032,10).ball('jet',s*.062,-.47,.78,.011)
+    m.soft('enamel_white',0,0,.36,.24,.6,.24,puff=.5,noise=0).tube('enamel_white',[(0,-.2,.5),(0,-.3,.64),(0,-.4,.76)],.08,14).ball('enamel_white',0,-.5,.74,.062,.12,.065).box('leather_ox',0,.02,.575,.2,.24,.04,.018)
+    for s in(-1,1): m.box('enamel_white',s*.035,-.4,.83,.02,.025,.06,.006)
+    m.tube('hat_brown',[(0,-.38,.86),(0,-.26,.74),(0,-.2,.62)],.03,8).tube('hat_soot',[(0,.3,.56),(0,.4,.5),(0,.42,.32)],.035,8)
+@model
+def key_board(m):
+    m.box('wood_dark',0,.012,-.05,1.15,.024,.62,.005)
+    for j in range(3):
+        for i in range(10):
+            x=-.5+i*.111; z=.45-j*.19; b=(i,j) in((2,0),(7,1),(4,2)); m.tube('brass' if b else 'iron',[(x,0,z),(x,-.02,z),(x,-.024,z+.012)],.003,6)
+            if not b and (i*3+j)%7: m.lathe('iron',[(.009,-.0015),(.013,-.0015),(.013,.0015),(.009,.0015)],x,-.018,z-.012,'y',14).box('iron',x,-.018,z-.075,.004,.003,.052,0).box('iron',x+.006,-.018,z-.075,.01,.003,.012,0)
+            m.box('paper',x,-.002,z+.03,.05,.002,.02,0)
+@model
+def blanket_fold(m):
+    for i in range(4): m.box('wool_grey',0,0,i*.022,.42-.01*i,.34-.008*i,.024,.011,3)
+    m.box('linen',.13,-.12,.0895,.09,.045,.002,0).box('hat_soot',.13,-.12,.091,.05,.018,.001,0)
+@model
+def bed_table(m):
+    m.box('wood_pale',0,0,.66,.46,.36,.025,.005).box('wood_pale',0,0,.52,.4,.3,.13,.004).ball('brass',0,-.158,.585,.012)
+    for x in(-.18,.18):
+        for y in(-.13,.13): m.box('wood_pale',x,y,0,.035,.035,.54,.004)
+@model
+def chair_plush(m):
+    for x in(-.21,.21):
+        for y in(-.2,.2): m.lathe('gilt',[(0,0),(.014,0),(.022,.1),(.016,.2),(.026,.36),(0,.36)],x,y,0,'z',14)
+    m.box('gilt',0,0,.36,.5,.48,.06,.012).box('velvet_ox',0,-.01,.41,.46,.44,.09,.04,3)
+    m.box('gilt',0,.22,.42,.48,.045,.62,.014,rx=-7).box('velvet_ox',0,.205,.5,.38,.06,.46,.028,3,rx=-7)
+    m.tube('gilt',[(-.24,.29,1.02),(-.12,.31,1.1),(0,.315,1.13),(.12,.31,1.1),(.24,.29,1.02)],.02,8).ball('gilt',0,.31,1.15,.03)
+    for s in(-1,1): m.tube('gilt',[(s*.24,.22,.68),(s*.25,.0,.68),(s*.25,-.17,.65),(s*.23,-.2,.42)],.017,8).box('velvet_ox',s*.25,0,.685,.05,.2,.03,.014,3)
+@model
+def chairs_stack(m):
+    for i in range(4):
+        x=-.75+i*.5
+        for j in range(3 if i<3 else 2):
+            z=j*.5; f=j%2
+            m.box('velvet_ox',x,0,z+.4,.44,.42,.08,.035,3).box('gilt',x,0,z+.36,.46,.44,.05,.01)
+            for a in(-.19,.19):
+                for b in(-.18,.18): m.cyl('gilt',x+a,b,z+(0 if not f else .44),.014,.38)
+            if j==0: m.box('gilt',x,.2,.42,.44,.04,.55,.012,rx=-6).box('velvet_ox',x,.18,.5,.34,.05,.4,.024,3,rx=-6)
+    m.box('paper',-.2,-.23,.38,.12,.004,.16,0,rz=4)
+@model
+def scrape_lines(m):
+    for s in(-1,1): m.tube('scrape',[(s*.2+.012*math.sin(i*1.3),-1.2+i*.2,0) for i in range(13)],.006,6)
+@model
+def candle_ring(m):
+    for i in range(7):
+        a=math.pi*(i/6)*1.0+math.pi; x,y=.75*math.cos(a),.45*math.sin(a); h=.035+.03*((i*5)%3)/3
+        m.lathe('linen',[(.05+.01*(i%3),0),(.045,.004),(.018,.007),(.014,h),(.009,h-.006),(0,h-.006)],x,y,0,'z',16).cyl('hat_soot',x,y,h-.008,.0015,.014)
+@model
+def towel_rack(m):
+    for s in(-1,1): m.box('wood_dark',s*.5,0,0,.04,.4,.03,.004).box('wood_dark',s*.5,0,.02,.035,.035,1.5,.004)
+    for j,z in enumerate((.62,1.02,1.44)):
+        m.cyl('wood_dark',-.5,0,z,.012,1.0,ax='x')
+        for i in range(3): x=-.32+i*.32; m.box('linen',x,-.016,z-.36,.27,.008,.37,.003).box('enamel_red',x,-.021,z-.33,.27,.002,.018,0).box('hat_soot',x,-.021,z-.24,.09,.002,.12,0).box('hat_soot',x-.04,-.021,z-.13,.012,.002,.12,0)
+@model
+def typewriter(m):
+    m.slab('ebony',[(-.16,0),(.15,0),(.15,.12),(.02,.12),(-.05,.06),(-.16,.035)],.32,0,0,0,.01,'yz',3).cyl('rubber',-.17,.1,.145,.022,.34,ax='x').box('ebony',0,.02,.12,.24,.1,.035,.01)
+    for s in(-1,1): m.cyl('bakelite',s*.185,.1,.145,.02,.02,ax='x')
+    for j in range(4):
+        for i in range(10): m.cyl('ivory',-.125+i*.027+j*.005,-.14+j*.027,.045+j*.012,.0095,.006,seg=12)
+    m.box('paper',0,.118,.15,.21,.0015,.2,0,rx=-10)
+    for i in range(7): m.box('ink',-.005,.1125+.004*i,.2+.0175*i,.16-.05*(i==6),.001,.004,0,rx=-10)
+    m.tube('steel',[(.19,.1,.16),(.23,.06,.17)],.004,6)
+@model
 def tin_paste(m): m.box('enamel_red',0,0,0,.09,.09,.07,.02).box('steel',0,0,.068,.092,.092,.012,.006).box('paper',0,-.046,.015,.06,.003,.04,0)
 @model
 def gloves_x(m):

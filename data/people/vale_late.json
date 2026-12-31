@@ -1,0 +1,42 @@
+{
+ "name": "Caspian Vale",
+ "voice": "",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.84,
+  "skin": "#cdb6a6",
+  "age": 0.48,
+  "width": 0.92,
+  "jaw": 0.96,
+  "chin": 1.06,
+  "cheek": 1.12,
+  "nose": 1.14,
+  "lips": 1.05,
+  "hair": "slick",
+  "hair_c": "#1c1614",
+  "moustache": true,
+  "beard_c": "#1c1614",
+  "brow_thick": 0.6,
+  "brow_h": 0.3,
+  "iris": "#4a5c4a",
+  "dead": true,
+  "curl": 0.45,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2e1c30",
+   "legs": "#1e1a20",
+   "shirt": "#dcd4c4",
+   "tie": "#8a2430",
+   "length": 0.34,
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "env": {
+  "sky": "#5c6e7a",
+  "ambient": "#645a4a",
+  "ambient_energy": 0.52,
+  "fog": 0.014,
+  "fog_color": "#d0b080",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.4,
+    5.6
+   ],
+   "h": 3.0,
+   "wall": "wallpaper",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_mid",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "acre_out",
+     "x_": {
+      "name": "The street door",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "s",
+     "x": -1.2,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -1.2,
+    1.9103999999999999,
+    5.3
+   ],
+   "to": [
+    -0.72,
+    0.2,
+    -0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "fire",
+   "at": [
+    -2.0,
+    0.6,
+    -2.3
+   ],
+   "color": "#ff7a33",
+   "energy": 3.0,
+   "range": 5.0,
+   "shadow": false
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.4,
+    2.2,
+    -0.3
+   ],
+   "color": "#ffb46b",
+   "energy": 3.6,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.7,
+    1.6,
+    -1.8
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.4,
+    3.0,
+    -0.3
+   ]
+  },
+  {
+   "m": "fireplace",
+   "at": [
+    -2.0,
+    0.0,
+    -2.6
+   ]
+  },
+  {
+   "m": "desk",
+   "at": [
+    0.3,
+    0.0,
+    -1.2
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    0.3,
+    0.0,
+    -2.0
+   ]
+  },
+  {
+   "m": "armchair",
+   "at": [
+    0.4,
+    0.0,
+    0.5
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    0.3,
+    0.0,
+    0.5
+   ],
+   "s": 0.8
+  },
+  {
+   "m": "clipboard",
+   "at": [
+    0.5,
+    0.757,
+    -1.1
+   ],
+   "rot": 10.0,
+   "id": "form",
+   "x": {
+    "name": "A questionnaire",
+    "look": "It's one page. It's got a lot of space left for the answers.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.02,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "la_form"
+     }
+    ]
+   }
+  },
+  {
+   "m": "key_board",
+   "at": [
+    2.0,
+    1.3,
+    -2.76
+   ],
+   "id": "keys",
+   "x": {
+    "name": "The key board",
+    "fixed": true,
+    "look": "All the empty houses in Vesper, on hooks.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.2,
+       0.0
+      ],
+      "r": 0.6,
+      "note": "la_keys"
+     }
+    ]
+   }
+  },
+  {
+   "m": "blanket_fold",
+   "at": [
+    0.3,
+    0.46,
+    -1.95
+   ],
+   "id": "blanket",
+   "x": {
+    "name": "A grey blanket",
+    "look": "It's the only thing in the room that's ugly.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "la_blanket"
+     }
+    ]
+   }
+  },
+  {
+   "m": "drawer_box",
+   "at": [
+    -0.1,
+    0.757,
+    -1.35
+   ],
+   "s": 0.45,
+   "id": "cards",
+   "x": {
+    "name": "A card box",
+    "fixed": true,
+    "look": "TOLL. CROSS. PELLING. It's in very beautiful handwriting. It's locked.",
+    "lock": {
+     "pins": 3,
+     "do": [
+      "note la_blank",
+      "act forced_cards",
+      "method breakin 1",
+      "set cards_forced"
+     ]
+    }
+   }
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    0.75,
+    0.757,
+    -1.35
+   ],
+   "id": "bell",
+   "x": {
+    "name": "A brass bell",
+    "look": "PLEASE RING, WE'RE HOME.",
+    "use": {
+     "label": "Ring it, and ask them all to sit down",
+     "hearing": true
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "acre",
+   "pose": "clasp",
+   "at": [
+    -0.6,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": 40.0,
+   "details": {
+    "hand_r": {
+     "say": "There's blue under his nails. It's gone a long way down."
+    }
+   },
+   "when": "!at_mine",
+   "pocket": {
+    "say": "A penny. A pencil. A luggage ticket, for one cloth rabbit, unclaimed, Marl Junction.",
+    "do": [
+     "act pickpocket",
+     "method breakin 1",
+     "set acre_picked"
+    ],
+    "caught": "acre: Is there something you've lost?"
+   }
+  },
+  {
+   "who": "hobb",
+   "pose": "stand",
+   "at": [
+    2.8,
+    0,
+    -0.4
+   ],
+   "look_at_player": true,
+   "yaw": -20.0,
+   "details": {
+    "hand_r": {
+     "say": "It's every sky he's ever done, up to the wrist."
+    }
+   }
+  },
+  {
+   "who": "lunn",
+   "pose": "cross",
+   "at": [
+    -2.5,
+    0,
+    1.0
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {
+    "chest": {
+     "say": "There's a watch pinned on upside down, so that only she can read it."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: There's a fire, there are biscuits, and there's a chair that seems to have been expecting me. I nearly bought something."
+ ],
+ "name": "Acre and Co., Houses",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.8,
+   0,
+   2.0
+  ],
+  "yaw": 50.0
+ }
+}

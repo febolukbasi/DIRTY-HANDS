@@ -1,0 +1,779 @@
+{
+ "notes": {
+  "la_big": "It's all a quarter too big: the bed, the chair, the door handle. I'm six foot, and my feet don't reach the end.",
+  "la_window": "The window's painted. It's got apple blossom in it, and a bit of blue. It's December.",
+  "la_wall": "It isn't wallpaper. Somebody's stencilled every one of those boats on by hand, and got tired near the skirting.",
+  "la_flat": "Behind the wall there's another wall. This one's canvas on a wooden frame, and it says ALHAMBRA. ACT TWO. THIS WAY UP.",
+  "la_milk": "Warm milk, with a skin on it. Under the nutmeg it smells of pear drops, and hospitals.",
+  "la_smile": "She's smiling. She's been tucked in so tightly that I couldn't get a hand down the side. No one's touched her otherwise.",
+  "la_rabbit": "A cloth rabbit with one ear. The ear's been cut off with good scissors, and the edge has been rubbed with sandpaper to make it old.",
+  "la_lost": "Mr Toll says that Agnes left that rabbit on a train when she was six. She cried for a month. It's never been seen since.",
+  "la_side": "Mr Toll says it's perfect, except that the window was on the *other* side. Agnes always did get it the wrong way round.",
+  "la_three": "Rook's photographs. A signalman, in a cabin bed with a painted sea. A cook, in a loft with painted snow. Three empty houses, and three people smiling.",
+  "la_form": "Acre and Co.'s questionnaire for buyers. \"1. Where were you happiest? 2. Which side was the window? 3. What did you lose?\"",
+  "la_keys": "Acre's key board. There are thirty hooks. Three of them have been polished: Fennel Street, Signal Cottages, Tarn Loft.",
+  "la_hobb": "Hobb painted three windows, for cash. He was told it was for a film. \"He wanted the weather *they'd* had. He was very particular about whose.\"",
+  "la_blanket": "The blanket on Mr Acre's chair is grey, and it's been darned to death. There's a number sewn on the corner. ST BRANNOCK'S. 14.",
+  "la_blank": "Mr Acre's filled in his own form. He's put his name, and then he's drawn a neat line through every single question.",
+  "la_slip": "Mr Acre said that she looked \"so small in it\". The police have kept the room out of the papers. I hadn't said that it was big.",
+  "la_draught": "Sister Lunn's cupboard: chloral, for sleeping. Agnes Toll had been signed for a week's worth. So had half the street.",
+  "la_mine": "He's built mine. It's across the hall from an empty kitchen, and it's got my name on the door in chalk. There's warm milk by the bed.",
+  "g_nursery": "One little chair too many. All the rest have got a shadow painted on the floor for them. This one hasn't, and it's been turned, a bit, towards the bed."
+ },
+ "conclusions": [
+  {
+   "id": "told",
+   "question": "how",
+   "statement": "It isn't her room. It's how she *remembered* it. So he only had her word to build it from. She told him.",
+   "from": [
+    "la_side",
+    "la_big",
+    "la_form",
+    "la_lost"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "there",
+   "question": "how",
+   "statement": "It's perfect. He must have been there. It's somebody from back then.",
+   "from": [
+    "la_rabbit",
+    "la_wall",
+    "la_smile"
+   ]
+  },
+  {
+   "id": "scenery",
+   "question": "maker",
+   "statement": "It's a set. It's been built by someone who learned to do it for the theatre.",
+   "from": [
+    "la_flat",
+    "la_window",
+    "la_wall",
+    "la_hobb"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "painter",
+   "question": "maker",
+   "statement": "Hobb painted it. So he built it, too.",
+   "from": [
+    "la_window",
+    "la_hobb",
+    "la_flat"
+   ]
+  },
+  {
+   "id": "gift",
+   "question": "why",
+   "statement": "He isn't punishing them. It's a present. It's the one that nobody ever gave him, and he won't let them wake up from it.",
+   "from": [
+    "la_smile",
+    "la_rabbit",
+    "la_blanket",
+    "la_blank",
+    "la_milk"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "money",
+   "question": "why",
+   "statement": "It's a swindle. They sign, they sleep, and he keeps the deposit.",
+   "from": [
+    "la_three",
+    "la_keys",
+    "la_draught"
+   ]
+  },
+  {
+   "id": "acre",
+   "question": "who",
+   "statement": "Desmond Acre. He asked them, and he listened, and he wrote it all down.",
+   "from": [
+    "la_form",
+    "la_keys",
+    "la_slip",
+    "la_blanket",
+    "la_blank",
+    "la_mine"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "hobb",
+   "question": "who",
+   "statement": "Gus Hobb. It's his paint, it's his canvas, and he knew what was in the window.",
+   "from": [
+    "la_window",
+    "la_hobb",
+    "la_flat"
+   ]
+  },
+  {
+   "id": "lunn",
+   "question": "who",
+   "statement": "Sister Lunn. It's her chloral, and that's how a nurse makes a bed.",
+   "from": [
+    "la_draught",
+    "la_milk",
+    "la_smile"
+   ]
+  }
+ ],
+ "hints": {
+  "how": [
+   "inez: Lie down on it. Go on. What's wrong with it?",
+   "inez: Her brother slept in the real one. Ask him what's different."
+  ],
+  "maker": [
+   "inez: Knock on the wall. Does that sound like a house to you?"
+  ],
+  "why": [
+   "inez: Does she look frightened? ... No. So what was it *for*?",
+   "inez: Who builds a bedroom? Somebody who had a good one, or somebody who didn't."
+  ],
+  "who": [
+   "inez: How did he know what she'd lost?",
+   "inez: There's a form. You could fill it in. I'm not saying that you should."
+  ],
+  "none": [
+   "inez: I don't like this room. I want to go to sleep in it. Start with that."
+  ]
+ },
+ "report": {
+  "told": "inez: And who do you tell a thing like that to? I've known you two years, and I've had \"I had a bed\".",
+  "there": "inez: There's the brother, and he was four.",
+  "scenery": "inez: They sell the old flats off in the summer. A fiver the lot. My nephew's got a palace in his garden.",
+  "painter": "inez: He can't hang a *door*, Silas. Have you seen his shed?",
+  "gift": "inez: That's the worst thing you've said all week.",
+  "money": "inez: The deposit's a guinea. The paint alone's six.",
+  "acre": "inez: He's got a very nice manner. He asked me where I grew up. I'd told him before I'd sat down.",
+  "hobb": "inez: He thinks it's for a film. He's asked me when it's *out*.",
+  "lunn": "inez: She signs for every drop. I've checked. She's cross that I checked."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "THE LANDLORD WAS LISTENING",
+   "press": "Mr Desmond Acre, house agent, was charged yesterday with three murders. The rooms are to be taken down. Mr W. Toll has asked if he could have half an hour in one of them first.",
+   "line": "He let a murderer ask him where he'd been happy, and got the answer in evidence.",
+   "after": [
+    "add k_standing 2",
+    "set k_acre_caught"
+   ]
+  },
+  "collapse": {
+   "title": "HOUSE AGENT RELEASED",
+   "press": "Mr Desmond Acre is home. He told reporters that there were no hard feelings, and asked several of them where they'd grown up. Four of them told him.",
+   "line": "He'd the right man, and let him go home.",
+   "after": [
+    "add k_standing -1",
+    "set k_acre_free"
+   ]
+  },
+  "wrong": {
+   "title": "\"LANDLORD\": AN ARREST",
+   "press": "An arrest was made yesterday over the bedroom murders. Mr D. Acre, who has houses to let nearby, said that he was sorry for the family, and that the property would be empty again by Friday.",
+   "line": "He arrested somebody who'd only helped to make it nice.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_acre_free"
+   ]
+  },
+  "open": {
+   "title": "NUMBER NINE STILL TO LET",
+   "press": "Police have no suspect in the bedroom murders. The house in Fennel Street has had eleven enquiries.",
+   "line": "He got up, and shut the door quietly behind him.",
+   "after": [
+    "set k_acre_free"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "blue",
+   "label": "Number nine, Fennel Street",
+   "when": "!at_blue",
+   "do": [
+    "time 9",
+    "set at_blue",
+    "clear at_acre",
+    "clear at_mine",
+    "goto blue_room"
+   ],
+   "say": "There's a board up outside. It says that it'd suit a lady living alone."
+  },
+  {
+   "id": "acre",
+   "label": "Acre and Co., Houses",
+   "when": "!at_acre",
+   "do": [
+    "time 9",
+    "set at_acre",
+    "clear at_blue",
+    "clear at_mine",
+    "goto acre_office"
+   ],
+   "say": "There are forty front doors in the window, all about the size of a stamp."
+  },
+  {
+   "id": "mine",
+   "label": "Tarn Row, the empty one at the end",
+   "when": [
+    "mine_ready",
+    "!at_mine"
+   ],
+   "do": [
+    "time 12",
+    "set at_mine",
+    "clear at_blue",
+    "clear at_acre",
+    "goto silas_room"
+   ],
+   "say": "The door's on the latch. Somebody's left a light on in the hall, for whoever's late."
+  }
+ ],
+ "events": [
+  {
+   "at": "17:15",
+   "when": "la_told",
+   "do": [
+    "set mine_ready",
+    "set k_mine_built"
+   ],
+   "say": "inez: There's a note come for you, by hand. \"Tarn Row, the end house. It's ready.\" ... Silas? What did you put on that *form*?"
+  },
+  {
+   "at": "18:15",
+   "when": "la_told",
+   "do": [
+    "set mine_ready",
+    "set k_mine_built"
+   ]
+  },
+  {
+   "at": "19:30",
+   "when": "la_told",
+   "do": [
+    "set mine_ready",
+    "set k_mine_built"
+   ]
+  }
+ ],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Landlord",
+ "subtitle": "Number nine, Fennel Street. To let",
+ "clock": "15:30",
+ "begin": [
+  "add nerve_lunn 9",
+  "add nerve_hobb 9",
+  "set at_blue"
+ ],
+ "card": "Miss Agnes Toll was sixty-one, and she lived over a dairy. She was found in an empty house that she'd never been to, in the bedroom that she'd had when she was six.",
+ "start_scene": "blue_room",
+ "recon": {
+  "scene": "blue_room",
+  "truth": {
+   "who": "acre",
+   "door": "asked",
+   "weapon": "milk",
+   "after": "stay"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who brought her here?",
+    "options": [
+     [
+      "hobb",
+      "Mr Hobb"
+     ],
+     [
+      "lunn",
+      "Sister Lunn"
+     ],
+     [
+      "acre",
+      "Mr Acre"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did she come?",
+    "options": [
+     [
+      "drag",
+      "She was carried in, asleep"
+     ],
+     [
+      "asked",
+      "On her own feet. She'd been asked"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What killed her?",
+    "options": [
+     [
+      "pillow",
+      "The pillow"
+     ],
+     [
+      "milk",
+      "The milk"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And then?",
+    "options": [
+     [
+      "ran",
+      "They left"
+     ],
+     [
+      "rob",
+      "They went through her things"
+     ],
+     [
+      "stay",
+      "They stayed till she was asleep"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "drag"
+    },
+    "beat": 0,
+    "show": "boats",
+    "text": "The figure carries her in with her eyes shut. She never sees any of it. All those boats, and he's stencilled them for nobody."
+   },
+   {
+    "when": {
+     "weapon": "pillow"
+    },
+    "beat": 1,
+    "show": "body",
+    "text": "The pillow goes down. Her hands come up. Then I look at the sheet, and there isn't a crease in it, and she's smiling."
+   },
+   {
+    "when": {
+     "who": "hobb"
+    },
+    "beat": 1,
+    "show": "window",
+    "text": "Hobb stands looking at his own apple tree. He thinks that it's for a film. He keeps glancing round for the camera."
+   },
+   {
+    "when": {
+     "who": "lunn"
+    },
+    "beat": 1,
+    "show": "body",
+    "text": "Sister Lunn tucks her in, so that she could get out in a fire. The sheet goes slack. I have to pull it tight again myself."
+   },
+   {
+    "when": {
+     "after": "ran"
+    },
+    "beat": 2,
+    "show": "cup",
+    "text": "The door shuts. The cup's still half full, and she's sitting up, and she's noticed the ceiling. Nobody's there to tell her to drink it all."
+   },
+   {
+    "when": {
+     "after": "rob"
+    },
+    "beat": 2,
+    "show": "rabbit",
+    "text": "The figure opens her handbag. It's got one and ninepence in it. It must have spent more than that on the rabbit."
+   }
+  ],
+  "paths": {
+   "drag": [
+    [
+     2.3,
+     0,
+     1.7
+    ],
+    [
+     1.5,
+     0,
+     0.8
+    ],
+    [
+     1.2,
+     0,
+     -0.6
+    ]
+   ],
+   "asked": [
+    [
+     2.3,
+     0,
+     1.7
+    ],
+    [
+     1.5,
+     0,
+     0.8
+    ],
+    [
+     1.2,
+     0,
+     -0.6
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "acre": "clasp",
+   "hobb": "stand",
+   "lunn": "cross"
+  },
+  "sounds": {
+   "stay": "put_down",
+   "rob": "paper",
+   "ran": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -2.1,
+     1.8,
+     2.0
+    ],
+    "look": [
+     1.2,
+     1.0,
+     0.2
+    ]
+   },
+   {
+    "cam": [
+     -1.6,
+     1.8,
+     0.9
+    ],
+    "look": [
+     0.6,
+     0.9,
+     -1.0
+    ]
+   },
+   {
+    "cam": [
+     2.2,
+     1.8,
+     0.9
+    ],
+    "look": [
+     0.0,
+     0.9,
+     -1.4
+    ]
+   }
+  ],
+  "marks": {
+   "boats": [
+    [
+     -0.6,
+     1.7,
+     -1.4
+    ],
+    [
+     -2.0,
+     1.3,
+     -2.67
+    ]
+   ],
+   "body": [
+    [
+     -0.4,
+     1.5,
+     -0.6
+    ],
+    [
+     0.2,
+     0.9,
+     -1.3
+    ]
+   ],
+   "window": [
+    [
+     1.6,
+     1.9,
+     -1.6
+    ],
+    [
+     2.2,
+     1.7,
+     -2.6
+    ]
+   ],
+   "cup": [
+    [
+     -0.4,
+     1.4,
+     -1.4
+    ],
+    [
+     -0.95,
+     0.93,
+     -2.05
+    ]
+   ],
+   "rabbit": [
+    [
+     0.9,
+     1.4,
+     -1.0
+    ],
+    [
+     0.62,
+     0.95,
+     -1.75
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. She comes in by herself, holding on to the figure's arm. She stops in the doorway. Then she laughs, and runs, as well as she can, and gets in with her shoes on. The figure takes them off for her. It sits by the bed, and it stays there a good while after there's any need to.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "acre_office",
+  "accusable": [
+   [
+    "acre",
+    "Desmond Acre"
+   ],
+   [
+    "hobb",
+    "Gus Hobb"
+   ],
+   [
+    "lunn",
+    "Sister Lunn"
+   ],
+   [
+    "nobody",
+    "\"Vacant possession.\""
+   ]
+  ],
+  "charge": {
+   "acre": {
+    "elements": [
+     "murder",
+     "presence",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "la_x_form",
+    "name": "\"Which side was the window?\"",
+    "against": [
+     "acre"
+    ],
+    "proves": [
+     "murder",
+     "presence"
+    ],
+    "when": [
+     "note:la_form",
+     "note:la_side"
+    ]
+   },
+   {
+    "id": "la_x_keys",
+    "name": "Three bright hooks",
+    "against": [
+     "acre"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": [
+     "note:la_keys",
+     "note:la_three"
+    ]
+   },
+   {
+    "id": "la_x_slip",
+    "name": "\"She looked so small in it\"",
+    "against": [
+     "acre"
+    ],
+    "proves": [
+     "presence",
+     "murder"
+    ],
+    "when": "note:la_slip"
+   },
+   {
+    "id": "la_x_stay",
+    "name": "\"She'd had it all. I stayed\"",
+    "against": [
+     "acre"
+    ],
+    "proves": [
+     "murder",
+     "presence"
+    ],
+    "when": "acre_stayed"
+   },
+   {
+    "id": "la_x_mine",
+    "name": "My own bedroom, and a cup of milk",
+    "against": [
+     "acre"
+    ],
+    "proves": [
+     "murder",
+     "motive",
+     "presence"
+    ],
+    "when": "note:la_mine"
+   },
+   {
+    "id": "la_x_home",
+    "name": "A blanket with a number on it",
+    "against": [
+     "acre"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:la_blanket"
+   },
+   {
+    "id": "la_x_blank",
+    "name": "A card with a line through every question",
+    "against": [
+     "acre"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:la_blank",
+    "tainted_when": "act:forced_cards",
+    "challenge": {
+     "q": "Did you break the little box?",
+     "truth": "\"Yes.\" \"You could have asked me,\" says Acre. \"I'd have told you. Nobody's asked.\" And it's awful, and it does the case no good at all.",
+     "lie": "\"It was open.\" He shows everybody the lock, and where it's bent. He isn't cross. He asks me if I cut myself.",
+     "caught": "\"It's never open,\" says Hobb. \"I tried it for a pencil.\"",
+     "caught_when": "cards_forced"
+    }
+   },
+   {
+    "id": "la_x_ticket",
+    "name": "A luggage ticket, Marl Junction",
+    "against": [
+     "acre"
+    ],
+    "proves": [
+     "murder",
+     "presence"
+    ],
+    "when": "acre_picked",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "Was that in my pocket?",
+     "truth": "\"It was.\" \"I went back for him,\" says Acre to Walter Toll. \"He'd gone. So I made another one.\" Rook writes that down, and then crosses out where it came from.",
+     "lie": "\"It was on the carpet.\" He looks at the carpet. He chose it. \"No,\" he says gently, \"it wasn't.\"",
+     "caught": "\"I saw you take it,\" says Sister Lunn. \"I thought that he'd dropped a handkerchief.\""
+    }
+   },
+   {
+    "id": "la_x_bag",
+    "name": "A nurse's bag that came back with a note",
+    "against": [
+     "acre",
+     "lunn"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": "lunn_bag"
+   },
+   {
+    "id": "la_x_sky",
+    "name": "Three windows, for cash",
+    "against": [
+     "hobb"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "note:la_hobb"
+   },
+   {
+    "id": "la_x_canvas",
+    "name": "Act Two, this way up",
+    "against": [
+     "hobb",
+     "acre"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": "note:la_flat"
+   },
+   {
+    "id": "la_x_draught",
+    "name": "A signature for chloral",
+    "against": [
+     "lunn"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": "note:la_draught"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "acre",
+  "words": {
+   "ask": "The bell says that we're home. Hobb comes in off his ladder, and Sister Lunn stays standing. Walter Toll takes the chair by the window, because everybody does. Desmond Acre hands round the biscuits.",
+   "wait": "Not yet.",
+   "put": "What do you lay on the desk?",
+   "done": "That's everything.",
+   "cross": "Desmond Acre listens with his head down, and then he looks up at %s, quite kindly.\\n\\n\"%s\"",
+   "lie": "Dress it up a bit"
+  },
+  "in_place": true
+ }
+}

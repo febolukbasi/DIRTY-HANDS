@@ -1,0 +1,38 @@
+{
+ "name": "Walter Toll",
+ "voice": "tenor_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.68,
+  "skin": "#d6aa92",
+  "age": 0.6,
+  "width": 0.94,
+  "jaw": 0.92,
+  "chin": 0.88,
+  "nose": 1.12,
+  "ruddy": 1.2,
+  "hair": "sides",
+  "hair_c": "#9a9084",
+  "moustache": true,
+  "beard_c": "#968c80",
+  "brow_thick": 0.5,
+  "iris": "#66808a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#6a5c44",
+   "legs": "#4a4640",
+   "shirt": "#c8c0b0",
+   "tie": "#1a1a1c",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Do I look like her? They say so.",
+  "I'm not crying. It's the paint.",
+  "...Sorry. I was on the stairs."
+ ]
+}

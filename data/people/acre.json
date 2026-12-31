@@ -1,0 +1,39 @@
+{
+ "name": "Desmond Acre",
+ "voice": "tenor_soft",
+ "poses": [
+  "clasp",
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#dcb59e",
+  "age": 0.52,
+  "width": 1.02,
+  "jaw": 0.94,
+  "chin": 0.9,
+  "cheek": 1.1,
+  "nose": 0.98,
+  "fat": 0.3,
+  "hair": "slick",
+  "hair_c": "#6a5444",
+  "brow_thick": 0.35,
+  "iris": "#587084",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "vest",
+   "color": "#d8d0be",
+   "legs": "#4a463e",
+   "vest_c": "#6a6252",
+   "shirt": "#d8d0be",
+   "tie": "#5a7484",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "You look as if you need to sit down.",
+  "I like a face that's lived somewhere.",
+  "Take your time. Everybody does, when they're let."
+ ]
+}

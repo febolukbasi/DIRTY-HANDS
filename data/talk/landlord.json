@@ -1,0 +1,703 @@
+{
+ "acre": {
+  "nerve": 99,
+  "open": [
+   {
+    "t": "acre: Desmond Acre. Sit anywhere. People always take the one by the window.",
+    "tell": "smile_late"
+   }
+  ],
+  "again": [
+   "acre: You came back. That's nice. People don't, once they've found somewhere."
+  ],
+  "topics": [
+   {
+    "id": "work",
+    "ask": "You sell houses.",
+    "lines": [
+     {
+      "t": "acre: I sell four walls. It's what they want to be *let back into* that matters. So I ask. You'd be amazed. No one ever has.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "agnes",
+    "ask": "Agnes Toll was a client.",
+    "when": {
+     "any": [
+      "note:la_form",
+      "note:la_keys"
+     ]
+    },
+    "lines": [
+     {
+      "t": "acre: She came on Thursdays. She'd no money. She only liked to look.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "acre: She'd such a hard bed, over that dairy. And she looked so *small* in it.",
+      "tell": "eyes_away",
+      "jot": "la_slip"
+     },
+     "silas: In which?",
+     {
+      "t": "acre: ... In her bed. At the dairy. I suppose. I never saw it.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "theatre",
+    "ask": "You used to be at the Alhambra.",
+    "when": {
+     "any": [
+      "note:la_flat",
+      "believe:scenery"
+     ]
+    },
+    "lines": [
+     {
+      "t": "acre: Set dresser. Nine years. I did the *insides*. You'd put a cup on a shelf, and a thousand people would believe that somebody lived there.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "acre: And at eleven they'd strike it, and there'd only be the wall. I never got used to that.",
+      "tell": "swallow",
+      "do": [
+       "set acre_theatre"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "home",
+    "ask": "Where did you grow up?",
+    "lines": [
+     {
+      "t": "acre: Oh, here and there.",
+      "tell": "eyes_away",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "home2",
+    "ask": "St Brannock's. Bed fourteen.",
+    "when": "note:la_blanket",
+    "lines": [
+     {
+      "t": "acre: (He puts his hand on the blanket, as if it might get up.)",
+      "narr": true
+     },
+     {
+      "t": "acre: There were forty of us. They'd turn the lamp off at one end, and you'd hear it come down the room towards you.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "acre: They let you keep the blanket.",
+      "do": [
+       "set acre_home"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "ask": "I'd like to fill one of these in.",
+    "when": [
+     "note:la_form",
+     "!la_told"
+    ],
+    "choices": [
+     {
+      "label": "(I tell him the truth.)",
+      "lines": [
+       "silas: We shared, my sister and I. There was a curtain down the middle, with ships on it. The window was on her side. She charged me a penny to look out.",
+       "acre: And what did you lose?",
+       {
+        "t": "silas: ... The penny, mostly.",
+        "narr": true
+       },
+       {
+        "t": "acre: (He writes it all down. He's got beautiful handwriting. He doesn't ask me anything else, and he pushes the biscuits over.)",
+        "narr": true,
+        "do": [
+         "set la_told",
+         "set la_true",
+         "set k_told_della",
+         "time 10"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(I make one up.)",
+      "lines": [
+       "silas: It was a tower room. We'd a rocking horse called Admiral. The window was round.",
+       "acre: And what did you lose?",
+       "silas: Admiral. We'd a fire.",
+       {
+        "t": "acre: (He writes it down. Then he looks at it, for a while, as you'd look at a coin.)",
+        "narr": true
+       },
+       {
+        "t": "acre: That's a lovely one.",
+        "tell": "eyes_away",
+        "do": [
+         "set la_told",
+         "set la_false",
+         "method bluff 1",
+         "time 10"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "woke",
+    "ask": "She woke up, you know.",
+    "when": [
+     "note:la_milk",
+     {
+      "any": [
+       "believe:gift",
+       "note:la_smile"
+      ]
+     },
+     "note:la_slip"
+    ],
+    "do": [
+     "method bluff 1"
+    ],
+    "lines": [
+     {
+      "t": "silas: Agnes. She'd not drunk it all. She woke at four in the morning, and she put her hand out, and it was canvas.",
+      "narr": true
+     },
+     {
+      "t": "acre: No. No, she'd had it *all*. I stayed until...",
+      "tell": "swallow"
+     },
+     {
+      "t": "acre: She never woke. You mustn't say that. It isn't kind.",
+      "do": [
+       "set acre_stayed"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mine",
+    "ask": "(There's a man on the end of my bed.)",
+    "when": "at_mine",
+    "lines": [
+     {
+      "t": "acre: I wasn't sure about the ships. You didn't say how many.",
+      "tell": "worry",
+      "if": "la_true"
+     },
+     {
+      "t": "acre: I know that there wasn't a horse. But I thought, well. He might have liked one.",
+      "tell": "smile_late",
+      "if": "la_false"
+     },
+     "silas: It's very good.",
+     {
+      "t": "acre: It's better if you lie down. You can hear them downstairs, I've left the wireless on low. You only have to have your milk.",
+      "tell": "lean_forward"
+     },
+     "silas: And then?",
+     {
+      "t": "acre: Then nobody comes to take it down.",
+      "tell": "breath_hold",
+      "do": [
+       "set acre_mine",
+       "note la_mine"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chair",
+    "ask": "You put out one chair too many.",
+    "when": "note:g_nursery",
+    "lines": [
+     {
+      "t": "acre: I *didn't*. I know where everything goes, I did the shadows myself. I locked up at six, and in the morning it was there.",
+      "tell": "swallow"
+     },
+     {
+      "t": "acre: Somebody had sat with her. After. It's put me right off.",
+      "tell": "eyes_away"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "acre: You had a mother who read to you. I can always tell."
+   ],
+   "provoke": [
+    "acre: You're tired. That's all that is."
+   ],
+   "flatter": [
+    "acre: It's only listening."
+   ],
+   "silence": [
+    "acre: (He waits. He's better at it than I am.)"
+   ],
+   "lie": [
+    {
+     "t": "acre: People do say that.",
+     "tell": "smile_late"
+    }
+   ]
+  },
+  "show": {
+   "la_rabbit": {
+    "lines": [
+     {
+      "t": "acre: Oh, you've brought him! ... It. You've brought it. What is it?",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "la_side": {
+    "lines": [
+     {
+      "t": "acre: No, it was on the *right*. She told... One would think. With the light.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "la_blank": {
+    "lines": [
+     {
+      "t": "acre: One has to test the form. It wasn't applicable.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "acre: That'd go nicely on a mantelpiece."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "hobb": {
+  "nerve": 9,
+  "open": [
+   "hobb: Gus Hobb. Skies, mostly. I'm touching up his sign."
+  ],
+  "again": [
+   "hobb: It wants another coat."
+  ],
+  "topics": [
+   {
+    "id": "window",
+    "ask": "Is this your apple tree?",
+    "when": "note:la_window",
+    "lines": [
+     {
+      "t": "hobb: That's never a week old! That's for the film. I've done three: there's the apples, a sea, and a bit of snow. He was ever so fussy.",
+      "tell": "smile_late",
+      "jot": "la_hobb"
+     },
+     "silas: Who was?",
+     {
+      "t": "hobb: The film gentleman. Never met him. It's all by letter, with the money in.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   {
+    "id": "letter",
+    "ask": "Somebody must have picked them up.",
+    "when": "note:la_hobb",
+    "lines": [],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "hobb: ... He's asked me not to say. It's supposed to be a surprise. For the premiere.",
+        "tell": "swallow",
+        "do": [
+         "set hobb_surprise"
+        ]
+       }
+      ]
+     },
+     "charm": {
+      "lines": [
+       {
+        "t": "hobb: Well. He's up the ladder of society from me. I'm up a ladder on *him*.",
+        "tell": "smile_late",
+        "do": [
+         "set hobb_surprise"
+        ]
+       }
+      ]
+     },
+     "provoke": {
+      "lines": [
+       {
+        "t": "hobb: I've had my money. I've got nothing to say about it.",
+        "tell": "shoulders_up"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "dead",
+    "ask": "You know that somebody died in there.",
+    "lines": [
+     {
+      "t": "hobb: In the *film*?",
+      "tell": "eyes_wide"
+     },
+     "silas: No, Mr Hobb.",
+     {
+      "t": "hobb: ... I did her a robin. In the corner. It wasn't on the order. I thought it'd be nice.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "flats",
+    "ask": "Who buys the old flats?",
+    "lines": [
+     {
+      "t": "hobb: Anyone. Fiver a load. There was a chap who was at the Alhambra when I was, he's had three loads. He knows how to brace them. You don't *see* that now.",
+      "tell": "eyes_away",
+      "do": [
+       "set hobb_flats"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "hobb: You're standing in my light, but you do it nicely."
+   ],
+   "provoke": [
+    "hobb: Mind, that's wet."
+   ],
+   "flatter": [
+    "hobb: It's the clouds. You've got to not look at them."
+   ],
+   "silence": [
+    "hobb: (He whistles. It's got a sky in it.)"
+   ],
+   "lie": [
+    "hobb: Is that so? Well, I never."
+   ]
+  },
+  "show": {
+   "la_wall": {
+    "lines": [
+     {
+      "t": "hobb: Not me. I'd have used a roller. That's somebody with all night.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "hobb: I could paint you one."
+    ]
+   }
+  },
+  "lawyer": "I'll want my brother-in-law. He's a plasterer, but he's a hard man."
+ },
+ "walter": {
+  "nerve": 99,
+  "open": [
+   {
+    "t": "walter: Walter Toll. I'm the little brother. I'm fifty-nine.",
+    "tell": "worry"
+   }
+  ],
+  "again": [
+   "walter: It was thirteen stairs. I've been counting, and I'm sure that it was thirteen."
+  ],
+  "topics": [
+   {
+    "id": "room",
+    "ask": "You've seen the room.",
+    "when": {
+     "any": [
+      "note:la_wall",
+      "note:la_window"
+     ]
+    },
+    "lines": [
+     {
+      "t": "walter: I went in, and I was four. I nearly shouted for Mam.",
+      "tell": "breath_hold"
+     },
+     "silas: Was it right?",
+     {
+      "t": "walter: Boats and everything. It's only that the window was on the *left*. She was always telling it wrong. I used to say, \"Aggie, it's the *left*,\" and she'd say, \"Not in mine.\"",
+      "jot": "la_side",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "rabbit",
+    "ask": "Tell me about the rabbit.",
+    "when": "note:la_rabbit",
+    "lines": [
+     {
+      "t": "walter: That's Mr Tibbs. It can't be. She left him on the 4.15, at Marl Junction. She'd be six. Dad went back for him on a bike.",
+      "tell": "breath_hold",
+      "jot": "la_lost"
+     }
+    ]
+   },
+   {
+    "id": "who",
+    "ask": "Who'd she have told about it?",
+    "lines": [
+     {
+      "t": "walter: Me. Every Christmas. I'd stopped listening, a bit. I said so, last time. I said, \"Aggie, nobody wants to *know*.\"",
+      "tell": "worry"
+     },
+     {
+      "t": "walter: She said that she'd found a man who did.",
+      "do": [
+       "set walter_man"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "happy",
+    "ask": "Was she lonely?",
+    "lines": [
+     {
+      "t": "walter: She sold milk. She knew everyone's name. That's a yes, isn't it?",
+      "tell": "swallow"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "walter: You're all right."
+   ],
+   "provoke": [
+    "walter: Yes. I expect I am."
+   ],
+   "flatter": [
+    "walter: I drive a van."
+   ],
+   "silence": [
+    "walter: ... It smelled the same. How's he got it to *smell* the same?"
+   ],
+   "lie": [
+    "walter: I'd sooner you didn't."
+   ]
+  },
+  "show": {
+   "la_smile": {
+    "lines": [
+     {
+      "t": "walter: I know. I can't make up my mind if I want to thank him. That's a terrible thing, isn't it?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "walter: Aggie'd have known."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "lunn": {
+  "nerve": 9,
+  "open": [
+   "lunn: Sister Lunn, District. Sit up. You've got a chest."
+  ],
+  "again": [
+   "lunn: You've still got it."
+  ],
+  "topics": [
+   {
+    "id": "agnes",
+    "ask": "Miss Toll was on your round.",
+    "lines": [
+     {
+      "t": "lunn: Tuesdays. Bad hip, bad nights. I signed her for chloral. I sign for everything.",
+      "jot": "la_draught"
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "ask": "Was any missing?",
+    "lines": [
+     {
+      "t": "lunn: One bottle. In October. I left my bag at Acre's, when I was seeing about a flat. It came back with a *note*. Very polite. I counted it twice.",
+      "tell": "shoulders_up",
+      "do": [
+       "set lunn_bag"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bed",
+    "ask": "How tightly do you tuck them in?",
+    "when": "note:la_smile",
+    "lines": [
+     {
+      "t": "lunn: So as you can get out in a fire. *That's* not a nurse. That's how it's done by someone who's been in a row.",
+      "tell": "lean_forward"
+     },
+     "silas: A row?",
+     {
+      "t": "lunn: Of beds.",
+      "do": [
+       "set lunn_row"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "ask": "Did you fill in his form?",
+    "when": "note:la_form",
+    "lines": [
+     {
+      "t": "lunn: I put \"Not applicable\" and \"None of your business\". And then I was at the bus stop, and I found that I was crying about a *sledge*.",
+      "tell": "smile_late"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "lunn: You want iron."
+   ],
+   "provoke": [
+    "lunn: I've given injections to bigger than you."
+   ],
+   "flatter": [
+    "lunn: Tongue out."
+   ],
+   "silence": [
+    "lunn: And breathe."
+   ],
+   "lie": [
+    "lunn: Your pulse has gone up."
+   ]
+  },
+  "show": {
+   "la_milk": {
+    "lines": [
+     {
+      "t": "lunn: Pear drops. That's chloral. There's enough in that for a horse. He's put *nutmeg* on it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "lunn: That's not medical."
+    ]
+   }
+  },
+  "lawyer": "I'll have Matron. You don't want Matron."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Third one. The other two had a sea and some snow. I've been in here for an hour, and I've caught myself humming."
+  ],
+  "again": [
+   "inez: I've told the constable not to sit on the bed. I've told him twice."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     {
+      "t": "inez: That it's the kindest thing I've ever seen anybody do. And then I look at her, and I want to break something.",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   {
+    "id": "mine",
+    "ask": "What was your room like?",
+    "lines": [
+     {
+      "t": "inez: Mine? I shared it with four sisters and a mangle. Why?",
+      "tell": "eyes_away"
+     },
+     "silas: You'd be hard to build for.",
+     "inez: I'd want the mangle."
+    ]
+   },
+   {
+    "id": "go",
+    "ask": "He's built my room.",
+    "when": "mine_ready",
+    "lines": [
+     "inez: You're not going in there on your own.",
+     "silas: He'll only be there if I am.",
+     {
+      "t": "inez: Then I'm in the hall. If you so much as *yawn*, I'm coming through the wall. It's only canvas.",
+      "do": [
+       "set inez_hall"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want them all round his desk.",
+    "lines": [
+     "inez: He's got a brass bell. It says \"Please ring, we're home.\" I'd like that taken into evidence."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Go to sleep."
+   ],
+   "provoke": [
+    "inez: It's past your bedtime."
+   ],
+   "flatter": [
+    "inez: It's the coat."
+   ],
+   "silence": [
+    "inez: Don't you drop off."
+   ],
+   "lie": [
+    "inez: Is that a bedtime story?"
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Put it back exactly where you found it. *He* did."
+    ]
+   }
+  }
+ }
+}

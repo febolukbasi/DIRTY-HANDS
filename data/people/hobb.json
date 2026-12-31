@@ -1,0 +1,38 @@
+{
+ "name": "Gus Hobb",
+ "voice": "bass_plum",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.78,
+  "skin": "#cf9f82",
+  "age": 0.58,
+  "width": 1.06,
+  "jaw": 1.04,
+  "nose": 1.16,
+  "fat": 0.3,
+  "ruddy": 1.2,
+  "stubble": 0.6,
+  "hair": "short",
+  "hair_c": "#8a8078",
+  "brow_thick": 0.8,
+  "iris": "#5c7a86",
+  "curl": 0.4,
+  "build": 1.1,
+  "outfit": {
+   "kind": "vest",
+   "color": "#8a9298",
+   "legs": "#54524c",
+   "vest_c": "#6c6a5e",
+   "shirt": "#8a9298",
+   "buttons": 0
+  }
+ },
+ "noticed": [
+  "Have I got sky on me?",
+  "That's cobalt. It doesn't come off.",
+  "You'd paint up well."
+ ]
+}

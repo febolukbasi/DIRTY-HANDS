@@ -1,0 +1,396 @@
+{
+ "env": {
+  "sky": "#141c24",
+  "ambient": "#544a40",
+  "ambient_energy": 0.46,
+  "fog": 0.02,
+  "fog_color": "#c08a58",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    6.8,
+    5.6
+   ],
+   "h": 3.0,
+   "wall": "wallpaper_green",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "sloane_out",
+     "x_": {
+      "name": "The study door",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": 1.8,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    1.8,
+    1.9103999999999999,
+    -5.3
+   ],
+   "to": [
+    1.08,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 3.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -0.6,
+    0.5,
+    -1.3
+   ],
+   "color": "#ff9a4a",
+   "energy": 2.6,
+   "range": 4.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.2,
+    0.6
+   ],
+   "color": "#ffb46b",
+   "energy": 3.0,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.6,
+    1.5,
+    -1.7
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    3.0,
+    0.6
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.8,
+    0.0,
+    -1.05
+   ]
+  },
+  {
+   "m": "chair_plush",
+   "at": [
+    -0.8,
+    0.0,
+    0.55
+   ],
+   "rot": 180.0,
+   "id": "chair",
+   "x": {
+    "name": "The empty chair",
+    "fixed": true,
+    "look": "I sat up all night once with one of these. Not one like *this*.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "r": 0.5,
+      "note": "un_chair"
+     },
+     {
+      "at": [
+       0.3,
+       0.65,
+       0.05
+      ],
+      "r": 0.22,
+      "note": "un_gum"
+     }
+    ]
+   }
+  },
+  {
+   "m": "scrape_lines",
+   "at": [
+    1.1,
+    0.004,
+    1.15
+   ],
+   "rot": -68.0,
+   "id": "scrape",
+   "aim": true,
+   "x": {
+    "name": "Marks on the floor",
+    "fixed": true,
+    "look": "They're parallel. They wobble, a bit, in the middle. He had to stop for a rest.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.8,
+      "note": "un_scrape"
+     }
+    ]
+   }
+  },
+  {
+   "m": "candle_ring",
+   "at": [
+    -0.8,
+    0.0,
+    -0.4
+   ],
+   "id": "wax",
+   "aim": true,
+   "x": {
+    "name": "Candle wax",
+    "fixed": true,
+    "look": "There are seven stubs, in a half circle. It's like a very small pantomime.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.02,
+       0.0
+      ],
+      "r": 0.7,
+      "note": "un_wax"
+     }
+    ]
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    2.3,
+    0.0,
+    -1.8
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "typewriter",
+   "at": [
+    2.1,
+    0.757,
+    -1.75
+   ],
+   "id": "page",
+   "x": {
+    "name": "Sloane's typewriter",
+    "fixed": true,
+    "look": "There's a page still in it. I'd know the layout anywhere. I read it once, and then I read it again, and I've started to want a pencil.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.15,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "un_page"
+     }
+    ]
+   }
+  },
+  {
+   "m": "folder_x",
+   "at": [
+    2.75,
+    0.757,
+    -1.7
+   ],
+   "rot": -10.0,
+   "id": "bills",
+   "x": {
+    "name": "Sloane's last review",
+    "look": "He's kept the handbill, and pinned his notes to it.",
+    "open": {
+     "label": "Read it",
+     "note": "un_poster"
+    }
+   }
+  },
+  {
+   "m": "clipboard",
+   "at": [
+    1.65,
+    0.757,
+    -1.85
+   ],
+   "rot": 14.0,
+   "id": "real",
+   "x": {
+    "name": "Rook's file",
+    "look": "It's the thin one. She's brought it with her, and she's put it face down.",
+    "open": {
+     "label": "Turn it over",
+     "note": "un_real"
+    }
+   }
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    -2.4,
+    0.0,
+    -2.6
+   ]
+  },
+  {
+   "m": "armchair",
+   "at": [
+    -2.4,
+    0.0,
+    0.8
+   ],
+   "rot": 75.0
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    -0.8,
+    0.0,
+    -0.1
+   ],
+   "s": 0.85
+  }
+ ],
+ "people": [
+  {
+   "who": "sloane",
+   "pose": "sit",
+   "at": [
+    -0.8,
+    0,
+    -1.0
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "head_turn": [
+    0.5,
+    0.2,
+    0.1
+   ],
+   "details": {
+    "head": {
+     "say": "There's no mark on him. There's a cushion, on the floor, that's got the shape of a face in it."
+    },
+    "hand_r": {
+     "say": "He's got ink on his fingers. He'd been in the middle of a sentence, and I expect that it was a cruel one."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.7,
+    0,
+    0.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_l": {
+     "say": "She's got a clean handkerchief out. She's holding it as if it were hers."
+    }
+   }
+  },
+  {
+   "who": "pell",
+   "pose": "cross",
+   "at": [
+    -2.2,
+    0,
+    -0.8
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_r": {
+     "say": "He's got a proof of the pamphlet. \"THE FOURTEENTH CHAIR, by L. Pell.\" The ink's dry."
+    }
+   },
+   "hide_when": "at_shop",
+   "acts": [
+    {
+     "label": "Read the date on the proof",
+     "say": "Printed at a quarter to eight. That's quicker than the ambulance.",
+     "do": [
+      "note un_pell"
+     ],
+     "region": "hand_r"
+    }
+   ]
+  }
+ ],
+ "on_enter": [
+  "silas: There's a chair. It's all right. I've seen a chair before. I look at it for a while, and then something about it starts to annoy me."
+ ],
+ "name": "Garrick Place",
+ "ambience": [
+  "rain_window"
+ ],
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.4,
+   0,
+   2.0
+  ],
+  "yaw": 45.0
+ }
+}

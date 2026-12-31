@@ -1,0 +1,35 @@
+{
+ "name": "Miss Agnes Toll",
+ "voice": "",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.55,
+  "skin": "#dcc6b6",
+  "age": 0.66,
+  "width": 0.96,
+  "cheek": 1.08,
+  "nose": 1.05,
+  "hair": "bob",
+  "hair_c": "#c4beb2",
+  "brow_thick": 0.3,
+  "iris": "#66808a",
+  "dead": true,
+  "curl": 0.45,
+  "outfit": {
+   "kind": "dress",
+   "color": "#dcd6ca",
+   "length": 0.3,
+   "legs": "#dcd6ca",
+   "shoes": "#dcc6b6",
+   "collar_c": "#e6e2d8"
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

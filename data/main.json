@@ -10,7 +10,10 @@
     "h_chair",
     "z_odile",
     "g_ear",
-    "g_cushion"
+    "g_cushion",
+    "g_nursery",
+    "g_angle",
+    "un_heard"
    ],
    "true": true
   },
@@ -54,7 +57,8 @@
     "h_transcript",
     "z_rota",
     "z_photo_ferry",
-    "g_misprint"
+    "g_misprint",
+    "g_correct"
    ],
    "true": true
   },
@@ -75,6 +79,16 @@
   }
  ],
  "tray": [
+  {
+   "id": "landlord",
+   "label": "Fennel Street. To let",
+   "blurb": "A woman asleep in a house she'd never been to. Rook's written \"it's lovely\" and crossed it out."
+  },
+  {
+   "id": "understudy",
+   "label": "Garrick Place. A chair",
+   "blurb": "Rook's turned this one over. She says you needn't."
+  },
   {
    "id": "problemist",
    "label": "Constable's Row. Black wins",
@@ -217,6 +231,25 @@
   {
    "when": "k_sole_free",
    "t": "...the Post Office reports a rise in parcels being returned unopened, particularly flat ones."
+  },
+  {
+   "when": "k_acre_free",
+   "t": "...a pretty little house in Fennel Street has been taken off the market. The agent says that he's saving it for somebody."
+  },
+  {
+   "when": "k_acre_caught",
+   "t": "...the children of St Brannock's Home have been sent forty rocking horses. There wasn't a name with them."
+  },
+  {
+   "when": "k_understudy_dead",
+   "t": "...the Guest Walk is closed. A second chair was found last night, in Lantern Street. Listeners are asked not to form a queue."
+  },
+  {
+   "when": [
+    "k_vale_named",
+    "!k_understudy_dead"
+   ],
+   "t": "...Mr Caspian Vale appeared before magistrates. He was asked twice to stop, and once to speak up."
   }
  ],
  "obituary": [
@@ -254,6 +287,14 @@
   {
    "when": "k_beat_pike",
    "t": "He played one honest game, and signed for it."
+  },
+  {
+   "when": "k_told_della",
+   "t": "He was asked where he had been happiest, and he told the truth, to a murderer, because nobody else had asked."
+  },
+  {
+   "when": "k_left_vale",
+   "t": "He saw that a man was going to die for his vanity. He looked at a chair, and he said nothing. It was heard."
   }
  ]
 }

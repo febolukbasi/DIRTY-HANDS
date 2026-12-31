@@ -1,0 +1,480 @@
+# SPOILERS. LESSER KILLER: THE LANDLORD. Desmond Acre, estate agent, once a set dresser at the Alhambra. He gives lonely buyers a questionnaire (where were you happiest? what did you lose?), builds that bedroom in an empty house, gives them warm milk with chloral in it, and tucks them in. He grew up in St Brannock's Home, bed 14, and never had a room. He can't bear for them to wake up and find that it's only a house to let.
+# Everything's a quarter too big because she remembers it from when she was small. The window's on the side that she remembered, not the true side (her brother knows). So the builder only had her word.
+# Silas can fill in the form, truthfully or not, and later find that his own room has been built. That's the clean proof.
+# Guest trace: g_nursery. One little chair too many, turned a bit. Acre didn't put it there, and it's upset him.
+@case
+title: The Landlord
+subtitle: Number nine, Fennel Street. To let
+clock: 15:30
+begin: set at_blue
+start: blue_room
+card: Miss Agnes Toll was sixty-one, and she lived over a dairy. She was found in an empty house that she'd never been to, in the bedroom that she'd had when she was six.
+@notes
+la_big: It's all a quarter too big: the bed, the chair, the door handle. I'm six foot, and my feet don't reach the end.
+la_window: The window's painted. It's got apple blossom in it, and a bit of blue. It's December.
+la_wall: It isn't wallpaper. Somebody's stencilled every one of those boats on by hand, and got tired near the skirting.
+la_flat: Behind the wall there's another wall. This one's canvas on a wooden frame, and it says ALHAMBRA. ACT TWO. THIS WAY UP.
+la_milk: Warm milk, with a skin on it. Under the nutmeg it smells of pear drops, and hospitals.
+la_smile: She's smiling. She's been tucked in so tightly that I couldn't get a hand down the side. No one's touched her otherwise.
+la_rabbit: A cloth rabbit with one ear. The ear's been cut off with good scissors, and the edge has been rubbed with sandpaper to make it old.
+la_lost: Mr Toll says that Agnes left that rabbit on a train when she was six. She cried for a month. It's never been seen since.
+la_side: Mr Toll says it's perfect, except that the window was on the *other* side. Agnes always did get it the wrong way round.
+la_three: Rook's photographs. A signalman, in a cabin bed with a painted sea. A cook, in a loft with painted snow. Three empty houses, and three people smiling.
+la_form: Acre and Co.'s questionnaire for buyers. "1. Where were you happiest? 2. Which side was the window? 3. What did you lose?"
+la_keys: Acre's key board. There are thirty hooks. Three of them have been polished: Fennel Street, Signal Cottages, Tarn Loft.
+la_hobb: Hobb painted three windows, for cash. He was told it was for a film. "He wanted the weather *they'd* had. He was very particular about whose."
+la_blanket: The blanket on Mr Acre's chair is grey, and it's been darned to death. There's a number sewn on the corner. ST BRANNOCK'S. 14.
+la_blank: Mr Acre's filled in his own form. He's put his name, and then he's drawn a neat line through every single question.
+la_slip: Mr Acre said that she looked "so small in it". The police have kept the room out of the papers. I hadn't said that it was big.
+la_draught: Sister Lunn's cupboard: chloral, for sleeping. Agnes Toll had been signed for a week's worth. So had half the street.
+la_mine: He's built mine. It's across the hall from an empty kitchen, and it's got my name on the door in chalk. There's warm milk by the bed.
+g_nursery: One little chair too many. All the rest have got a shadow painted on the floor for them. This one hasn't, and it's been turned, a bit, towards the bed.
+@concl
+told | how | *! | la_side la_big la_form la_lost | It isn't her room. It's how she *remembered* it. So he only had her word to build it from. She told him.
+there | how | | la_rabbit la_wall la_smile | It's perfect. He must have been there. It's somebody from back then.
+scenery | maker | *! | la_flat la_window la_wall la_hobb | It's a set. It's been built by someone who learned to do it for the theatre.
+painter | maker | | la_window la_hobb la_flat | Hobb painted it. So he built it, too.
+gift | why | *! | la_smile la_rabbit la_blanket la_blank la_milk | He isn't punishing them. It's a present. It's the one that nobody ever gave him, and he won't let them wake up from it.
+money | why | | la_three la_keys la_draught | It's a swindle. They sign, they sleep, and he keeps the deposit.
+acre | who | *! | la_form la_keys la_slip la_blanket la_blank la_mine | Desmond Acre. He asked them, and he listened, and he wrote it all down.
+hobb | who | | la_window la_hobb la_flat | Gus Hobb. It's his paint, it's his canvas, and he knew what was in the window.
+lunn | who | | la_draught la_milk la_smile | Sister Lunn. It's her chloral, and that's how a nurse makes a bed.
+@hints
+how: Lie down on it. Go on. What's wrong with it?;;Her brother slept in the real one. Ask him what's different.
+maker: Knock on the wall. Does that sound like a house to you?
+why: Does she look frightened? ... No. So what was it *for*?;;Who builds a bedroom? Somebody who had a good one, or somebody who didn't.
+who: How did he know what she'd lost?;;There's a form. You could fill it in. I'm not saying that you should.
+none: I don't like this room. I want to go to sleep in it. Start with that.
+@report
+told: And who do you tell a thing like that to? I've known you two years, and I've had "I had a bed".
+there: There's the brother, and he was four.
+scenery: They sell the old flats off in the summer. A fiver the lot. My nephew's got a palace in his garden.
+painter: He can't hang a *door*, Silas. Have you seen his shed?
+gift: That's the worst thing you've said all week.
+money: The deposit's a guinea. The paint alone's six.
+acre: He's got a very nice manner. He asked me where I grew up. I'd told him before I'd sat down.
+hobb: He thinks it's for a film. He's asked me when it's *out*.
+lunn: She signs for every drop. I've checked. She's cross that I checked.
+@travel
+blue | Number nine, Fennel Street | when: !at_blue | do: time 9; set at_blue; clear at_acre; clear at_mine; goto blue_room | say: There's a board up outside. It says that it'd suit a lady living alone.
+acre | Acre and Co., Houses | when: !at_acre | do: time 9; set at_acre; clear at_blue; clear at_mine; goto acre_office | say: There are forty front doors in the window, all about the size of a stamp.
+mine | Tarn Row, the empty one at the end | when: mine_ready; !at_mine | do: time 12; set at_mine; clear at_blue; clear at_acre; goto silas_room | say: The door's on the latch. Somebody's left a light on in the hall, for whoever's late.
+@events
+17:15 | when: la_told | do: set mine_ready; set k_mine_built | say: inez: There's a note come for you, by hand. "Tarn Row, the end house. It's ready." ... Silas? What did you put on that *form*?
+18:15 | when: la_told | do: set mine_ready; set k_mine_built
+19:30 | when: la_told | do: set mine_ready; set k_mine_built
+@talk acre nerve=99 nolawyer
+> open
+acre: Desmond Acre. Sit anywhere. People always take the one by the window. {tell smile_late}
+> again
+acre: You came back. That's nice. People don't, once they've found somewhere.
+> ask work | You sell houses.
+acre: I sell four walls. {tell lean_forward} It's what they want to be *let back into* that matters. So I ask. You'd be amazed. No one ever has.
+> ask agnes | Agnes Toll was a client. | when: note:la_form / note:la_keys
+acre: She came on Thursdays. She'd no money. She only liked to look. {tell breath_hold}
+acre: She'd such a hard bed, over that dairy. {tell eyes_away} And she looked so *small* in it. {jot la_slip}
+silas: In which?
+acre: ... In her bed. At the dairy. {tell hand_still} {lie .6} I suppose. I never saw it.
+> ask theatre | You used to be at the Alhambra. | when: note:la_flat / believe:scenery
+acre: Set dresser. Nine years. {tell smile_late} I did the *insides*. You'd put a cup on a shelf, and a thousand people would believe that somebody lived there.
+acre: And at eleven they'd strike it, and there'd only be the wall. {tell swallow} I never got used to that. {do set acre_theatre}
+> ask home | Where did you grow up?
+acre: Oh, here and there. {tell eyes_away} {lie .7}
+> ask home2 | St Brannock's. Bed fourteen. | when: note:la_blanket
+acre: (He puts his hand on the blanket, as if it might get up.) {narr}
+acre: There were forty of us. They'd turn the lamp off at one end, and you'd hear it come down the room towards you. {tell breath_hold}
+acre: They let you keep the blanket. {do set acre_home}
+> ask form | I'd like to fill one of these in. | when: note:la_form; !la_told
+> choice (I tell him the truth.)
+silas: We shared, my sister and I. There was a curtain down the middle, with ships on it. The window was on her side. She charged me a penny to look out.
+acre: And what did you lose?
+silas: ... The penny, mostly. {narr}
+acre: (He writes it all down. He's got beautiful handwriting. He doesn't ask me anything else, and he pushes the biscuits over.) {narr} {do set la_told; set la_true; set k_told_della; time 10}
+> choice (I make one up.)
+silas: It was a tower room. We'd a rocking horse called Admiral. The window was round.
+acre: And what did you lose?
+silas: Admiral. We'd a fire.
+acre: (He writes it down. Then he looks at it, for a while, as you'd look at a coin.) {narr}
+acre: That's a lovely one. {tell eyes_away} {do set la_told; set la_false; method bluff 1; time 10}
+> ask woke | She woke up, you know. | when: note:la_milk; believe:gift / note:la_smile; note:la_slip | do: method bluff 1
+silas: Agnes. She'd not drunk it all. She woke at four in the morning, and she put her hand out, and it was canvas. {narr}
+acre: No. {tell breath_hold} No, she'd had it *all*. I stayed until... {tell swallow}
+acre: She never woke. You mustn't say that. It isn't kind. {do set acre_stayed}
+> ask mine | (There's a man on the end of my bed.) | when: at_mine
+acre: I wasn't sure about the ships. {tell worry} You didn't say how many. {if la_true}
+acre: I know that there wasn't a horse. {tell smile_late} But I thought, well. He might have liked one. {if la_false}
+silas: It's very good.
+acre: It's better if you lie down. You can hear them downstairs, I've left the wireless on low. {tell lean_forward} You only have to have your milk.
+silas: And then?
+acre: Then nobody comes to take it down. {tell breath_hold} {do set acre_mine; note la_mine}
+> ask chair | You put out one chair too many. | when: note:g_nursery
+acre: I *didn't*. {tell shoulders_up} I know where everything goes, I did the shadows myself. I locked up at six, and in the morning it was there. {tell swallow}
+acre: Somebody had sat with her. After. {tell eyes_away} It's put me right off.
+> fallback charm
+acre: You had a mother who read to you. I can always tell.
+> fallback provoke
+acre: You're tired. That's all that is.
+> fallback flatter
+acre: It's only listening.
+> fallback silence
+acre: (He waits. He's better at it than I am.)
+> fallback lie
+acre: People do say that. {tell smile_late}
+> show la_rabbit
+acre: Oh, you've brought him! {tell lean_forward} ... It. You've brought it. What is it? {tell hand_still} {lie .8}
+> show la_side
+acre: No, it was on the *right*. She told... {tell breath_hold} One would think. With the light.
+> show la_blank
+acre: One has to test the form. {tell eyes_away} It wasn't applicable.
+> show *
+acre: That'd go nicely on a mantelpiece.
+@talk hobb nerve=9 lawyer="I'll want my brother-in-law. He's a plasterer, but he's a hard man."
+> open
+hobb: Gus Hobb. Skies, mostly. I'm touching up his sign.
+> again
+hobb: It wants another coat.
+> ask window | Is this your apple tree? | when: note:la_window
+hobb: That's never a week old! {tell smile_late} That's for the film. I've done three: there's the apples, a sea, and a bit of snow. {jot la_hobb} He was ever so fussy.
+silas: Who was?
+hobb: The film gentleman. Never met him. {tell eyes_away} {lie .5} It's all by letter, with the money in.
+> ask letter | Somebody must have picked them up. | when: note:la_hobb
+>> silence
+hobb: ... He's asked me not to say. {tell swallow} It's supposed to be a surprise. For the premiere. {do set hobb_surprise}
+>> charm
+hobb: Well. He's up the ladder of society from me. I'm up a ladder on *him*. {tell smile_late} {do set hobb_surprise}
+>> provoke
+hobb: I've had my money. I've got nothing to say about it. {tell shoulders_up}
+> ask dead | You know that somebody died in there.
+hobb: In the *film*? {tell eyes_wide}
+silas: No, Mr Hobb.
+hobb: ... I did her a robin. {tell breath_hold} In the corner. It wasn't on the order. I thought it'd be nice.
+> ask flats | Who buys the old flats?
+hobb: Anyone. Fiver a load. There was a chap who was at the Alhambra when I was, he's had three loads. He knows how to brace them. {tell eyes_away} You don't *see* that now. {do set hobb_flats}
+> fallback charm
+hobb: You're standing in my light, but you do it nicely.
+> fallback provoke
+hobb: Mind, that's wet.
+> fallback flatter
+hobb: It's the clouds. You've got to not look at them.
+> fallback silence
+hobb: (He whistles. It's got a sky in it.)
+> fallback lie
+hobb: Is that so? Well, I never.
+> show la_wall
+hobb: Not me. I'd have used a roller. That's somebody with all night. {tell lean_forward}
+> show *
+hobb: I could paint you one.
+@talk walter nerve=99 nolawyer
+> open
+walter: Walter Toll. I'm the little brother. {tell worry} I'm fifty-nine.
+> again
+walter: It was thirteen stairs. I've been counting, and I'm sure that it was thirteen.
+> ask room | You've seen the room. | when: note:la_wall / note:la_window
+walter: I went in, and I was four. {tell breath_hold} I nearly shouted for Mam.
+silas: Was it right?
+walter: Boats and everything. It's only that the window was on the *left*. She was always telling it wrong. I used to say, "Aggie, it's the *left*," and she'd say, "Not in mine." {jot la_side} {tell swallow}
+> ask rabbit | Tell me about the rabbit. | when: note:la_rabbit
+walter: That's Mr Tibbs. {tell breath_hold} It can't be. She left him on the 4.15, at Marl Junction. {jot la_lost} She'd be six. Dad went back for him on a bike.
+> ask who | Who'd she have told about it?
+walter: Me. Every Christmas. {tell eyes_away} I'd stopped listening, a bit. I said so, last time. I said, "Aggie, nobody wants to *know*." {tell worry}
+walter: She said that she'd found a man who did. {do set walter_man}
+> ask happy | Was she lonely?
+walter: She sold milk. She knew everyone's name. {tell swallow} That's a yes, isn't it?
+> fallback charm
+walter: You're all right.
+> fallback provoke
+walter: Yes. I expect I am.
+> fallback flatter
+walter: I drive a van.
+> fallback silence
+walter: ... It smelled the same. How's he got it to *smell* the same?
+> fallback lie
+walter: I'd sooner you didn't.
+> show la_smile
+walter: I know. {tell breath_hold} I can't make up my mind if I want to thank him. That's a terrible thing, isn't it?
+> show *
+walter: Aggie'd have known.
+@talk lunn nerve=9 lawyer="I'll have Matron. You don't want Matron."
+> open
+lunn: Sister Lunn, District. Sit up. You've got a chest.
+> again
+lunn: You've still got it.
+> ask agnes | Miss Toll was on your round.
+lunn: Tuesdays. Bad hip, bad nights. I signed her for chloral. {jot la_draught} I sign for everything.
+> ask count | Was any missing?
+lunn: One bottle. In October. {tell shoulders_up} I left my bag at Acre's, when I was seeing about a flat. It came back with a *note*. Very polite. I counted it twice. {do set lunn_bag}
+> ask bed | How tightly do you tuck them in? | when: note:la_smile
+lunn: So as you can get out in a fire. {tell lean_forward} *That's* not a nurse. That's how it's done by someone who's been in a row.
+silas: A row?
+lunn: Of beds. {do set lunn_row}
+> ask form | Did you fill in his form? | when: note:la_form
+lunn: I put "Not applicable" and "None of your business". {tell smile_late} And then I was at the bus stop, and I found that I was crying about a *sledge*.
+> fallback charm
+lunn: You want iron.
+> fallback provoke
+lunn: I've given injections to bigger than you.
+> fallback flatter
+lunn: Tongue out.
+> fallback silence
+lunn: And breathe.
+> fallback lie
+lunn: Your pulse has gone up.
+> show la_milk
+lunn: Pear drops. That's chloral. There's enough in that for a horse. {tell breath_hold} He's put *nutmeg* on it.
+> show *
+lunn: That's not medical.
+@talk inez
+> open
+inez: Third one. The other two had a sea and some snow. I've been in here for an hour, and I've caught myself humming.
+> again
+inez: I've told the constable not to sit on the bed. I've told him twice.
+> ask view | What do you think?
+inez: That it's the kindest thing I've ever seen anybody do. And then I look at her, and I want to break something. {tell shoulders_up}
+> ask mine | What was your room like?
+inez: Mine? I shared it with four sisters and a mangle. {tell eyes_away} Why?
+silas: You'd be hard to build for.
+inez: I'd want the mangle.
+> ask go | He's built my room. | when: mine_ready
+inez: You're not going in there on your own.
+silas: He'll only be there if I am.
+inez: Then I'm in the hall. If you so much as *yawn*, I'm coming through the wall. It's only canvas. {do set inez_hall}
+> ask end | I want them all round his desk.
+inez: He's got a brass bell. It says "Please ring, we're home." I'd like that taken into evidence.
+> fallback charm
+inez: Go to sleep.
+> fallback provoke
+inez: It's past your bedtime.
+> fallback flatter
+inez: It's the coat.
+> fallback silence
+inez: Don't you drop off.
+> fallback lie
+inez: Is that a bedtime story?
+> show *
+inez: Put it back exactly where you found it. *He* did.
+@person acre Desmond Acre | tenor_soft | clasp sit
+{"sex":"m","h":1.72,"skin":"#dcb59e","age":0.52,"width":1.02,"jaw":0.94,"chin":0.9,"cheek":1.1,"nose":0.98,"fat":0.3,"hair":"slick","hair_c":"#6a5444","brow_thick":0.35,"iris":"#587084","curl":0.5,"outfit":{"kind":"vest","color":"#d8d0be","legs":"#4a463e","vest_c":"#6a6252","shirt":"#d8d0be","tie":"#5a7484","buttons":4}}
+You look as if you need to sit down.;;I like a face that's lived somewhere.;;Take your time. Everybody does, when they're let.
+@person hobb Gus Hobb | bass_plum | stand
+{"sex":"m","h":1.78,"skin":"#cf9f82","age":0.58,"width":1.06,"jaw":1.04,"nose":1.16,"fat":0.3,"ruddy":1.2,"stubble":0.6,"hair":"short","hair_c":"#8a8078","brow_thick":0.8,"iris":"#5c7a86","curl":0.4,"build":1.1,"outfit":{"kind":"vest","color":"#8a9298","legs":"#54524c","vest_c":"#6c6a5e","shirt":"#8a9298","buttons":0}}
+Have I got sky on me?;;That's cobalt. It doesn't come off.;;You'd paint up well.
+@person walter Walter Toll | tenor_soft | clasp
+{"sex":"m","h":1.68,"skin":"#d6aa92","age":0.6,"width":0.94,"jaw":0.92,"chin":0.88,"nose":1.12,"ruddy":1.2,"hair":"sides","hair_c":"#9a9084","moustache":true,"beard_c":"#968c80","brow_thick":0.5,"iris":"#66808a","curl":0.5,"outfit":{"kind":"jacket","color":"#6a5c44","legs":"#4a4640","shirt":"#c8c0b0","tie":"#1a1a1c","buttons":3}}
+Do I look like her? They say so.;;I'm not crying. It's the paint.;;...Sorry. I was on the stairs.
+@person lunn Sister Winifred Lunn | alto_dry | cross
+{"sex":"f","h":1.66,"skin":"#deb7a2","age":0.55,"width":1.0,"jaw":1.06,"nose":1.06,"lips":0.85,"hair":"bun","hair_c":"#6e5e50","brow_thick":0.5,"iris":"#4e6468","curl":0.4,"outfit":{"kind":"dress","color":"#2c4058","length":0.3,"legs":"#1e1e24","shoes":"#141416","collar_c":"#e4e2dc","apron":"#dcdad2"}}
+Eyes. Tongue. Good.;;You're underweight, and you're staring.;;I've seen better colour on a haddock.
+@person agnes Miss Agnes Toll |  | stand
+{"sex":"f","h":1.55,"skin":"#dcc6b6","age":0.66,"width":0.96,"cheek":1.08,"nose":1.05,"hair":"bob","hair_c":"#c4beb2","brow_thick":0.3,"iris":"#66808a","dead":true,"curl":0.45,"outfit":{"kind":"dress","color":"#dcd6ca","length":0.3,"legs":"#dcd6ca","shoes":"#dcc6b6","collar_c":"#e6e2d8"}}
+...;;...;;...
+@scene blue_room
+name Number nine, Fennel Street
+ambience room_tone
+music parlor
+floor_sound wood
+spawn 2.1,1.9,45
+enter silas: I've never been here in my life, and I know which floorboard creaks.
+env sky=#8fb4cc ambient=#6a6c72 ambient_energy=0.55 fog=0.012 fog_color=#d8c8a8 exposure=1.05
+room 0,0 6.2x5.4 h=3.6 wall=wallpaper_blue floor=floor_wood ceil=plaster_cream dado=wood_pale
+open e 1.7 fill=door id=blue_out
+ name The nursery door
+ travel Leave
+lamp -1.0,1.5,-1.9 e=2.4 r=4.5
+lamp 0.8,2.6,0.6 e=3.0 r=6
+lamp 2.1,1.7,-2.0 e=2.6 r=4
+lamp_ceiling 0.8,3.6,0.6
+bed_iron 0.2,0,-1.45 s=1.28 id=bigbed
+ name The bed
+ fixed
+ look The knobs come up to my chin.
+ use Lie down on it | do: note la_big
+person agnes stand 0.2,0.72,-0.5 rx=-90 yaw=0 look_at_player=false
+ head note la_smile
+ hand_r Her hand's shut. There's a bit of blue wool in it. She must have held on to something.
+ chest The sheet's folded down over her exactly one hand's width.
+window_painted 2.2,1.1,-2.66 s=1.25 id=win
+ name The window
+ fixed
+ look It's a lovely afternoon out there. It's been a lovely afternoon since Tuesday.
+ d 0,0.5,0.03,0.5 note la_window
+flat_edge -3.0,0,1.55 rot=90 id=gap
+ name A loose edge
+ fixed
+ look The corner of the room has come away from the corner of the room.
+ open Pull it back | note la_flat
+bed_table -0.95,0,-2.1 s=1.25
+teacup -0.95,0.88,-2.05 s=1.2 id=milk
+ name A cup of milk
+ look There's a boat on the cup. It matches.
+ smell Nutmeg. | note la_milk
+night_light -1.15,0.88,-2.2 s=1.2
+toy_rabbit 0.62,0.86,-1.75 rot=-20 s=1.1 id=rabbit
+ name A cloth rabbit
+ look He's got one ear, and an expression.
+ d 0,0.2,0,0.2 note la_rabbit
+stencil -2.0,1.0,-2.67 id=boats
+ name The boats on the wall
+ fixed
+ look They're all sailing the same way.
+ d 0,0,0,0.5 note la_wall
+trunk_box -2.4,0,0.2 rot=90 s=1.2
+bentwood_chair -2.3,0,-1.5 rot=35 s=0.62
+bentwood_chair -1.4,0,0.8 rot=170 s=0.62 id=nurs
+ name A little chair
+ look It's the right size, for a child. Everything else in here is the right size for how a child *feels*.
+ d 0,0.3,0,0.4 note g_nursery
+tray_files 1.7,0,1.9 rot=20 id=rook_file
+ name Rook's file, on the floor
+ look She wouldn't put it on the furniture.
+ open Look at the photographs | note la_three
+rug_big 0.3,0,0.6 s=0.8
+person inez pockets 1.5,0.3 yaw=30
+ feet She's wiped them.
+person walter clasp -0.9,1.7 yaw=70
+ hand_r He keeps putting his hand out for a rail. It'd have been about there, if he'd been four.
+@scene acre_office
+name Acre and Co., Houses
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 2.8,2.0,50
+enter silas: There's a fire, there are biscuits, and there's a chair that seems to have been expecting me. I nearly bought something.
+env sky=#5c6e7a ambient=#645a4a ambient_energy=0.52 fog=0.014 fog_color=#d0b080 exposure=1.05
+room 0,0 7.4x5.6 h=3.0 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_mid
+open e 1.8 fill=door id=acre_out
+ name The street door
+ travel Leave
+open s -1.2 fill=window_tall
+fire -2.0,0.6,-2.3 e=3.0 r=5
+lamp 0.4,2.2,-0.3 e=3.6 r=6
+lamp 2.7,1.6,-1.8 e=2.0 r=4
+lamp_ceiling 0.4,3.0,-0.3
+fireplace -2.0,0,-2.6
+desk 0.3,0,-1.2 rot=0
+bentwood_chair 0.3,0,-2.0
+armchair 0.4,0,0.5 rot=180
+rug_big 0.3,0,0.5 s=0.8
+clipboard 0.5,0.757,-1.1 rot=10 id=form
+ name A questionnaire
+ look It's one page. It's got a lot of space left for the answers.
+ d 0,0.02,0,0.3 note la_form
+key_board 2.0,1.3,-2.76 id=keys
+ name The key board
+ fixed
+ look All the empty houses in Vesper, on hooks.
+ d 0,0.2,0,0.6 note la_keys
+blanket_fold 0.3,0.46,-1.95 id=blanket
+ name A grey blanket
+ look It's the only thing in the room that's ugly.
+ d 0,0.03,0,0.3 note la_blanket
+drawer_box -0.1,0.757,-1.35 s=0.45 id=cards
+ name A card box
+ fixed
+ look TOLL. CROSS. PELLING. It's in very beautiful handwriting. It's locked.
+ lock 3 | note la_blank; act forced_cards; method breakin 1; set cards_forced
+bell_counter 0.75,0.757,-1.35 id=bell
+ name A brass bell
+ look PLEASE RING, WE'RE HOME.
+ hearing Ring it, and ask them all to sit down
+person acre clasp -0.6,-0.6 yaw=40
+ when !at_mine
+ hand_r There's blue under his nails. It's gone a long way down.
+ pocket A penny. A pencil. A luggage ticket, for one cloth rabbit, unclaimed, Marl Junction. | do: act pickpocket; method breakin 1; set acre_picked | caught: acre: Is there something you've lost?
+person hobb stand 2.8,-0.4 yaw=-20
+ hand_r It's every sky he's ever done, up to the wrist.
+person lunn cross -2.5,1.0 yaw=70
+ chest There's a watch pinned on upside down, so that only she can read it.
+@scene silas_room
+name Tarn Row, the end house
+ambience room_tone
+floor_sound wood
+spawn 1.9,1.7,45
+enter silas: SILAS, it says on the door, in chalk. It isn't my mother's writing. It's a very good try.
+env sky=#8fb4cc ambient=#5c6070 ambient_energy=0.5 fog=0.014 fog_color=#d0b890 exposure=1.0
+room 0,0 5.6x4.8 h=3.5 wall=wallpaper_blue floor=floor_wood ceil=plaster_cream dado=wood_pale
+open e 1.5 fill=door id=mine_out
+ name The bedroom door
+ travel Get out
+lamp -0.7,1.5,-1.7 e=2.6 r=4.5
+lamp 0.9,2.4,0.4 e=2.4 r=5
+lamp_ceiling 0.9,3.5,0.4
+bed_iron -1.7,0,-1.0 s=1.25
+bed_iron 1.6,0,-1.0 s=1.25 id=her_bed
+ when la_true
+ name The other bed
+ fixed
+ look He's made hers as well. He's turned it down. There's a penny on the pillow.
+curtain_ships 0.0,0,-0.9 rot=90 s=1.2 id=ships
+ when la_true
+ name A curtain
+ fixed
+ look There are nineteen ships. I never told him. There *were* nineteen.
+rocking_horse 1.4,0,-0.8 rot=-40 s=1.25 id=admiral
+ when la_false
+ name Admiral
+ fixed
+ look I made him up. I made up the fire. He's got a scorched tail.
+window_painted 1.6,1.1,-2.36 s=1.2
+bed_table -0.75,0,-1.9 s=1.2
+teacup -0.75,0.85,-1.85 s=1.2 id=mymilk
+ name A cup of milk
+ look It's still warm.
+ smell Nutmeg, and pear drops. | note la_mine
+night_light -0.95,0.85,-2.0 s=1.2
+rug_big 0.2,0,0.7 s=0.7
+person acre sit -1.6,0.35 yaw=60
+ hand_l He's got a book open on his knee. He's found the page.
+bentwood_chair -1.6,0,0.3 rot=60
+@recon
+{"scene":"blue_room","truth":{"who":"acre","door":"asked","weapon":"milk","after":"stay"},"slots":[
+{"id":"who","ask":"Who brought her here?","options":[["hobb","Mr Hobb"],["lunn","Sister Lunn"],["acre","Mr Acre"]]},
+{"id":"door","ask":"How did she come?","options":[["drag","She was carried in, asleep"],["asked","On her own feet. She'd been asked"]]},
+{"id":"weapon","ask":"What killed her?","options":[["pillow","The pillow"],["milk","The milk"]]},
+{"id":"after","ask":"And then?","options":[["ran","They left"],["rob","They went through her things"],["stay","They stayed till she was asleep"]]}],
+"misfits":[
+{"when":{"door":"drag"},"beat":0,"show":"boats","text":"The figure carries her in with her eyes shut. She never sees any of it. All those boats, and he's stencilled them for nobody."},
+{"when":{"weapon":"pillow"},"beat":1,"show":"body","text":"The pillow goes down. Her hands come up. Then I look at the sheet, and there isn't a crease in it, and she's smiling."},
+{"when":{"who":"hobb"},"beat":1,"show":"window","text":"Hobb stands looking at his own apple tree. He thinks that it's for a film. He keeps glancing round for the camera."},
+{"when":{"who":"lunn"},"beat":1,"show":"body","text":"Sister Lunn tucks her in, so that she could get out in a fire. The sheet goes slack. I have to pull it tight again myself."},
+{"when":{"after":"ran"},"beat":2,"show":"cup","text":"The door shuts. The cup's still half full, and she's sitting up, and she's noticed the ceiling. Nobody's there to tell her to drink it all."},
+{"when":{"after":"rob"},"beat":2,"show":"rabbit","text":"The figure opens her handbag. It's got one and ninepence in it. It must have spent more than that on the rabbit."}],
+"paths":{"drag":[[2.3,0,1.7],[1.5,0,0.8],[1.2,0,-0.6]],"asked":[[2.3,0,1.7],[1.5,0,0.8],[1.2,0,-0.6]]},
+"figures":{},"poses":{"acre":"clasp","hobb":"stand","lunn":"cross"},"sounds":{"stay":"put_down","rob":"paper","ran":"open"},
+"beats":[{"cam":[-2.1,1.8,2.0],"look":[1.2,1.0,0.2]},{"cam":[-1.6,1.8,0.9],"look":[0.6,0.9,-1.0]},{"cam":[2.2,1.8,0.9],"look":[0.0,0.9,-1.4]}],
+"marks":{"boats":[[-0.6,1.7,-1.4],[-2.0,1.3,-2.67]],"body":[[-0.4,1.5,-0.6],[0.2,0.9,-1.3]],"window":[[1.6,1.9,-1.6],[2.2,1.7,-2.6]],"cup":[[-0.4,1.4,-1.4],[-0.95,0.93,-2.05]],"rabbit":[[0.9,1.4,-1.0],[0.62,0.95,-1.75]]},
+"fits":{"text":"Nothing argues. She comes in by herself, holding on to the figure's arm. She stops in the doorway. Then she laughs, and runs, as well as she can, and gets in with her shoes on. The figure takes them off for her. It sits by the bed, and it stays there a good while after there's any need to.","do":["set recon_fits"]}}
+@hearing acre_office
+guilty acre
+words ask | The bell says that we're home. Hobb comes in off his ladder, and Sister Lunn stays standing. Walter Toll takes the chair by the window, because everybody does. Desmond Acre hands round the biscuits.
+words wait | Not yet.
+words put | What do you lay on the desk?
+words done | That's everything.
+words cross | Desmond Acre listens with his head down, and then he looks up at %s, quite kindly.\n\n"%s"
+words lie | Dress it up a bit
+accuse acre | Desmond Acre
+accuse hobb | Gus Hobb
+accuse lunn | Sister Lunn
+accuse nobody | "Vacant possession."
+charge acre | murder presence motive | clean | collapse
+charge * | presence motive | wrong | open
+nocharge open
+x la_x_form | "Which side was the window?" | acre | murder presence | when: note:la_form; note:la_side
+x la_x_keys | Three bright hooks | acre | presence | when: note:la_keys; note:la_three
+x la_x_slip | "She looked so small in it" | acre | presence murder | when: note:la_slip
+x la_x_stay | "She'd had it all. I stayed" | acre | murder presence | when: acre_stayed
+x la_x_mine | My own bedroom, and a cup of milk | acre | murder motive presence | when: note:la_mine
+x la_x_home | A blanket with a number on it | acre | motive | when: note:la_blanket
+x la_x_blank | A card with a line through every question | acre | motive | when: note:la_blank | tainted: act:forced_cards
+q Did you break the little box? | "Yes." "You could have asked me," says Acre. "I'd have told you. Nobody's asked." And it's awful, and it does the case no good at all. | "It was open." He shows everybody the lock, and where it's bent. He isn't cross. He asks me if I cut myself. | "It's never open," says Hobb. "I tried it for a pencil."
+caught cards_forced
+x la_x_ticket | A luggage ticket, Marl Junction | acre | murder presence | when: acre_picked | tainted: act:pickpocket
+q Was that in my pocket? | "It was." "I went back for him," says Acre to Walter Toll. "He'd gone. So I made another one." Rook writes that down, and then crosses out where it came from. | "It was on the carpet." He looks at the carpet. He chose it. "No," he says gently, "it wasn't." | "I saw you take it," says Sister Lunn. "I thought that he'd dropped a handkerchief."
+x la_x_bag | A nurse's bag that came back with a note | acre lunn | murder | when: lunn_bag
+x la_x_sky | Three windows, for cash | hobb | presence | when: note:la_hobb
+x la_x_canvas | Act Two, this way up | hobb acre | presence motive | when: note:la_flat
+x la_x_draught | A signature for chloral | lunn | presence motive | when: note:la_draught
+@outcomes
+clean | THE LANDLORD WAS LISTENING | Mr Desmond Acre, house agent, was charged yesterday with three murders. The rooms are to be taken down. Mr W. Toll has asked if he could have half an hour in one of them first. | He let a murderer ask him where he'd been happy, and got the answer in evidence. | after: add k_standing 2; set k_acre_caught
+collapse | HOUSE AGENT RELEASED | Mr Desmond Acre is home. He told reporters that there were no hard feelings, and asked several of them where they'd grown up. Four of them told him. | He'd the right man, and let him go home. | after: add k_standing -1; set k_acre_free
+wrong | "LANDLORD": AN ARREST | An arrest was made yesterday over the bedroom murders. Mr D. Acre, who has houses to let nearby, said that he was sorry for the family, and that the property would be empty again by Friday. | He arrested somebody who'd only helped to make it nice. | after: set k_wrong_jailed; set k_acre_free
+open | NUMBER NINE STILL TO LET | Police have no suspect in the bedroom murders. The house in Fennel Street has had eleven enquiries. | He got up, and shut the door quietly behind him. | after: set k_acre_free

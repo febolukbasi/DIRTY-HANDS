@@ -1,0 +1,409 @@
+# SPOILERS. LESSER KILLER: THE UNDERSTUDY. Caspian Vale, failed actor, runs the Guest Walk (a shilling, bring an umbrella). He's killed a critic, Harbin Sloane, "as" the Guest: a chair of his own (red plush, square on), and an unfinished obituary full of contractions and adverbs. His shop does better every time.
+# The real one is offended. At 21:00, unless Vale's been locked up, he visits. Vale's found in his own plush chair, with his page corrected: every contraction opened out. So two chairs, two hands, and the difference between them is the best lesson in the Guest that the player gets.
+# Guest traces: g_correct (no contractions, "(No audible response.)") and g_angle (15 degrees, right ear).
+# Pell says it's the Guest. Almost right, as ever: the second one is.
+@case
+title: The Understudy
+subtitle: Harbin Sloane, in front of a chair
+clock: 18:10
+begin: set at_sloane
+start: sloane_study
+card: Harbin Sloane reviewed plays for the *Courier*. He was found at home, with an empty chair facing him, and half an obituary in the typewriter. Every paper in the city had the headline set before it was light.
+@notes
+un_chair: It's a red plush chair, with gilt on it. It isn't Sloane's. It's been put dead square, right in the middle, where it'd look best from the door.
+un_scrape: Two clean lines on the floor, from the door to the chair. He dragged it in. It's a heavy thing to bring to a murder.
+un_page: Half an obituary. "Harbin Sloane, who's died tragically, wasn't loved..." It's got four adverbs in the first line, and it can't stop saying *wasn't*.
+un_real: Rook's copy of a real one. It hasn't got an adverb in it. It hasn't got a "wasn't", either. It only says what happened.
+un_gum: There's a smear of spirit gum on the arm of the chair, and two grey hairs in it. Somebody was wearing a beard that he'd bought.
+un_poster: Handbills, on Sloane's desk. He'd been reviewing the Guest Walk. "Mr Vale waves his arms, and the evening dies, unattended."
+un_five: Vale's reviews, in a scrapbook. There are five, over eleven years. They're all by Harbin Sloane.
+un_stock: Eleven red plush chairs, stacked at the back of the shop. The bill of sale's for twelve.
+un_early: A stack of new handbills. "NOW WITH THE SLOANE HOUSE!" They're dated for today. They'd have to have been ordered on Tuesday, and he died on Wednesday.
+un_ledger: The takings. After every real one, he sells out for a month. Then it tails off. It'd tailed right off.
+un_detail: Vale says that there's a chair, a page, and "that little clock, stopped in a drawer". We never told anybody about the drawer. And it's got nothing to do with Sloane. It was one of the *real* ones.
+un_heard: Vale got the drawer from a gentleman on last month's walk. "He put me right on a few things. Ever so quietly. He kept his head on one side."
+un_pell: Pell told the *Courier* it was the Guest, by eight in the morning. He's having it printed as a pamphlet.
+un_dot: Dot Plumb does the tea and the tickets. She typed the handbills. She says that Mr Vale did "a bit of typing of his own" on Tuesday, with the door shut.
+un_wax: Wax, from a candle, all round Sloane's chair. He'd lit it. He'd lit it from *below*.
+g_correct: Vale's page, corrected in pencil. "Who's" is "who has". "Wasn't" is "was not". At the bottom, neatly: "Q. Do you wish to add anything? A. (No audible response.)"
+g_angle: Vale's plush chair's been moved. It isn't square any more. It's round by about fifteen degrees, as if whoever sat there wanted one side of his head nearer.
+@concl
+copy | which | *! | un_chair un_page un_real un_gum un_scrape g_correct | It isn't him. It's somebody *doing* him, and doing him badly.
+real | which | | un_chair un_page un_pell | It's The Guest. There's the chair, and there's the page.
+show | what | *! | un_wax un_chair un_scrape un_gum un_early | It's been staged. He wanted it to be seen from the door.
+hurry | what | | un_scrape un_gum un_page | It's a real one that went wrong. He was interrupted.
+notice | why | *! | un_poster un_five un_ledger un_early | He got a bad notice, five times. And business was slack.
+fame | why | | un_pell un_ledger un_poster | Somebody's selling pamphlets.
+vale | who | *! | un_stock un_early un_five un_dot un_detail un_poster | Caspian Vale. He's told the story every night at eight, with gestures, and he finally wanted a better part.
+pell | who | | un_pell un_page un_real | Lucian Pell. He'd his answer ready before there was a question.
+plumb | who | | un_dot un_ledger un_stock | Dot Plumb. She typed it. She's kept that shop going on her own.
+@hints
+which: You've looked at that chair of yours for two years. So look at this one.;;He doesn't explain. Read it out loud. Does that sound like somebody who doesn't explain?
+what: Go and stand in the doorway. Now, who's that for?
+why: Who hated Sloane? ... All right, who hated him, and could *still quote him*?;;Follow the money. It's a shilling a head.
+who: Where do you get a chair like that? Where do you get twelve?
+none: Everyone's told you what this is. So start by not knowing.
+@report
+copy: ... Yes. I thought so too. I wanted to see if you'd say it. You of all people.
+real: You want it to be. I can see it in how you're standing.
+show: There were candles, Silas. He's never needed a candle.
+hurry: He doesn't get interrupted. That's the whole trouble with him.
+notice: "The evening dies, unattended." I laughed at that. In the *paper*. God.
+fame: Then we'd have to arrest most of the *Courier*.
+vale: He did it on my cousin's hen night. He cried real tears. He sold them a tea towel.
+pell: He's an idiot, but he's *our* idiot. He was on the wireless at the time.
+plumb: She's got a bad hip. She didn't carry that chair.
+@events
+21:00 | when: !vale_held | do: set vale_dead; set k_understudy_dead | say: inez: It's the shop on Lantern Street. Dot Plumb's found Vale. He's sitting in one of his own chairs, and there's another one in front of him. ... Silas. It's *not square*.
+@travel
+sloane | Mr Sloane's, Garrick Place | when: !at_sloane | do: time 9; set at_sloane; clear at_shop; goto sloane_study | say: There's a crowd on the pavement. Somebody's selling them chestnuts.
+shop | The Guest Walk, Lantern Street | when: !at_shop | do: time 9; set at_shop; clear at_sloane; goto guest_shop | say: SEE THE CHAIR, it says. SIT IN IT, SIXPENCE EXTRA.
+@talk vale nerve=9 lawyer="I shall need a solicitor with *presence*."
+> open
+vale: Caspian Vale! And you're *him*. You're the brother. {tell smile_late} You come in just before the interval.
+> again
+vale: Don't tell me. You've had a *thought*.
+> ask walk | What's the Guest Walk?
+vale: An hour and a quarter, in the footsteps of a monster. I do all of the voices. {tell lean_forward}
+silas: He's never been heard to say anything.
+vale: I do it *whispering*.
+> ask della | You do my sister?
+vale: Tastefully! {tell swallow} There's a shawl.
+silas: She hadn't got a shawl. {narr}
+vale: ... It reads, from the back. {tell eyes_away}
+> ask sloane | You knew Harbin Sloane. | when: note:un_poster / note:un_five
+vale: One doesn't *know* critics. {tell shoulders_up} He came on the walk last week. In the rain. He'd brought a *torch*.
+silas: "Mr Vale waves his arms, and the evening dies, unattended."
+vale: "...unattended." {tell breath_hold} Yes. I think that was how it went. {do set vale_quote}
+> ask where | Where were you on Wednesday night?
+vale: Performing. {tell smile_late} {lie .5} I'm always performing.
+> ask scene | Have you heard how he was found?
+vale: The whole of Vesper's heard! The chair. The unfinished page. That little clock, stopped in a drawer... {tell lean_forward} {jot un_detail}
+silas: There wasn't a clock in the drawer.
+vale: There's always... {tell breath_hold} There *ought* to be. {tell swallow} {do set vale_slip}
+> ask heard | Who told you about the drawer? | when: note:un_detail
+vale: A gentleman, on last month's walk. He stopped behind. He said that I'd got one or two things out of order. {tell eyes_away} {jot un_heard}
+vale: He'd a *dreadful* voice. No projection at all. He'd tilt his head to hear me, and I'm *extremely* audible.
+silas: What did he look like?
+vale: D'you know, I couldn't say. He wasn't... {tell worry} There wasn't anything to *do*. I couldn't do an impression of him if you paid me.
+> ask flatter | It was the best thing that he's ever done, you know. Sloane. | when: believe:copy / believe:show | do: method flatter 1
+vale: Do you really... {tell lean_forward} It *was* well lit. Wasn't it? One hears.
+silas: The candle from underneath.
+vale: That's an old Alhambra trick! It gives you the... {tell breath_hold} ... One would imagine. {tell swallow} {do set vale_lit}
+> ask warn | He'll have read about this, Mr Vale. The real one. | when: believe:copy; !vale_dead
+> choice Come in with us tonight. For your own good.
+vale: In custody? {tell breath_hold} Would there be photographers?
+silas: I should think so.
+vale: Then I'd want ten minutes, for my hair. {tell smile_late} {do set vale_held; time 15}
+> choice I'd keep the door locked, if I were you.
+vale: Let him come! {tell lean_back} He might learn something. {do set vale_warned}
+> choice (I don't say anything. I look at the chair.)
+vale: What? {tell swallow} ... What is it? What's wrong with it? {do set k_left_vale}
+> fallback charm
+vale: Were you never on the stage? The *cheekbones*.
+> fallback provoke
+vale: I've been heckled by sailors.
+> fallback flatter
+vale: Oh, go *on*. {tell smile_late} No, do.
+> fallback silence
+vale: (He holds the pause as well. He thinks that it's his.) {tell shoulders_up}
+> fallback lie
+vale: Bravo. I didn't believe a word.
+> show un_page
+vale: Now, that's *moving*. {tell lean_forward} "Tragically." You can't teach that.
+> show un_stock
+vale: One was damaged. {tell eyes_away} {lie .8} A lady from Marl went straight through it.
+> show un_early
+vale: The printer's a very *forward* man. {tell swallow}
+> show *
+vale: I could use that. Is it spoken for?
+@talk plumb nerve=99 nolawyer
+> open
+plumb: Dot Plumb. Tickets, teas and towels. It's a shilling. It's sixpence if you've been bereaved.
+> again
+plumb: Mind the step. He does a whole bit about that step.
+> ask vale | What's he like to work for?
+plumb: He's like having a big dog that's been to drama school. {tell smile_late} He's no harm in him.
+> ask typing | Did you type this? | when: note:un_page
+plumb: I can *spell*, thank you. I did the handbills. {tell hand_still} He did a bit of typing of his own on Tuesday, with the door shut. {jot un_dot} You could hear him sighing.
+> ask bills | When did he order these? | when: note:un_early
+plumb: Tuesday dinnertime. "The Sloane House." I said, "What's there?" {tell breath_hold} And he said that it was a surprise.
+plumb: Mr Sloane died on Wednesday. {tell worry} ... I've been thinking about that. I'd rather hoped that you wouldn't. {do set plumb_told}
+> ask twelve | There used to be twelve of these. | when: note:un_stock
+plumb: It went out in a cab, on Wednesday. {tell eyes_away} He said that it was going to be recovered. {do set plumb_cab}
+> ask found | You found him. | when: vale_dead
+plumb: I'd brought him his cocoa. {tell breath_hold} He was sat ever so *quiet*. In eleven years I've never known him leave a gap.
+plumb: There was his bit of typing on his knee. Somebody'd marked it. Like at school. {tell worry}
+> fallback charm
+plumb: You can have a tea towel.
+> fallback provoke
+plumb: I've done bank holidays in Marl, dear.
+> fallback flatter
+plumb: It's only an urn.
+> fallback silence
+plumb: That's a shilling's worth.
+> fallback lie
+plumb: Is it? Is it really?
+> show un_ledger
+plumb: That's it, you see. We do ever so well when there's been a nice... {tell breath_hold} Oh, that's *horrible*. I've been doing that sum for two years.
+> show *
+plumb: I'd put it on a towel.
+@talk pell nerve=9 lawyer="I'm on terms with the Attorney General. We've *corresponded*."
+> open
+pell: Crane. You'll have seen my piece. The Guest, plainly. The chair, the page. It's his fourteenth.
+> again
+pell: Have you come round to it yet?
+> ask why | What makes you so sure?
+pell: *Pattern*. {tell lean_back} There's a chair. There's a page. What more would you like, a card?
+silas: It'd be something. He never leaves one.
+> ask chair | It's in the wrong place. | when: note:un_chair
+pell: It's facing the body.
+silas: It's *square* to the body.
+pell: ... And? {tell eyes_away}
+silas: Nothing. You'll get there. {do set pell_square}
+> ask time | You'd filed by eight. He was found at half past seven. | when: note:un_pell
+pell: I'm quick. {tell swallow} {lie .4} I'd... prepared something. One keeps a piece ready. With gaps.
+silas: So does he. {do set pell_gaps}
+> ask second | You were right, in the end. | when: vale_dead
+pell: I generally am. {tell smile_late} {do time 2}
+silas: You were wrong for the whole of it, and then he turned up and made you right.
+pell: ... I don't care for how you put that. {tell swallow}
+> fallback charm
+pell: You're being pleasant. What have you missed?
+> fallback provoke
+pell: Envy, Crane. It's ageing you.
+> fallback flatter
+pell: Well. One reads. {tell smile_late}
+> fallback silence
+pell: I can see that I've given you something to think about.
+> fallback lie
+pell: I *knew* that. I'd already known that.
+> show un_page un_real
+pell: He's developing his style! {tell shoulders_up} It's warmer.
+> show *
+pell: Consistent. It's all entirely consistent.
+@talk inez
+> open
+inez: You don't have to do this one. I mean it. I'll say that you had a cold.
+> again
+inez: Still here, then.
+> ask view | What do you think?
+inez: I'm not telling you what I think. {tell hand_still} I want to know what you see. Before you see what you want.
+> ask della | It's not the same.
+inez: As what?
+silas: As hers. {narr}
+inez: No. {tell breath_hold} I was there too, you know. I've never... It was so *tidy*. This is a man who's lit a candle.
+> ask vale | Would the real one mind?
+inez: Would you?
+silas: If somebody wrote a bad obituary, and signed it with my name?
+inez: ... I'll put a man on the door. {tell eyes_away} He'll be stood there admiring the tea towels. {do set inez_watch}
+> ask after | He walked straight past your constable. | when: vale_dead; inez_watch
+inez: He says that nobody went in. "Only a gentleman." {tell breath_hold} I said, what gentleman? He said, "You know. *A* gentleman."
+> ask end | I want them all in that shop.
+inez: There's a bell. It's for the start of the tour. God forgive me.
+> fallback charm
+inez: Not today.
+> fallback provoke
+inez: I'm not going to bite. I'm watching you.
+> fallback flatter
+inez: I know what you're doing.
+> fallback silence
+inez: ... Yes. Me too.
+> fallback lie
+inez: All right. If you like.
+> show g_correct
+inez: He's *marked* it. {tell breath_hold} That line at the bottom. That's how they write it up when somebody won't answer. I've seen that. I see it every week. {tell eyes_away} Where do I see that?
+> show *
+inez: Go on. I'm listening.
+@person vale Caspian Vale | tenor_smooth | clasp
+{"sex":"m","h":1.84,"skin":"#dcb49c","age":0.48,"width":0.92,"jaw":0.96,"chin":1.06,"cheek":1.12,"nose":1.14,"lips":1.05,"hair":"slick","hair_c":"#1c1614","moustache":true,"beard_c":"#1c1614","brow_thick":0.6,"brow_h":0.3,"iris":"#4a5c4a","curl":0.45,"outfit":{"kind":"coat","color":"#2e1c30","legs":"#1e1a20","shirt":"#dcd4c4","tie":"#8a2430","length":0.34,"buttons":3}}
+You're looking at the profile. Everybody does.;;Shall I turn? I'll turn.;;Hold it... hold it... Yes. You *had* me there.
+@person plumb Dot Plumb | alto_bright | clasp
+{"sex":"f","h":1.56,"skin":"#e0b6a0","age":0.66,"width":1.06,"fat":0.4,"cheek":1.12,"nose":0.98,"ruddy":1.3,"hair":"bob","hair_c":"#b8a894","brow_thick":0.35,"iris":"#5a7a84","curl":0.5,"outfit":{"kind":"dress","color":"#6a4a3a","length":0.3,"legs":"#3a2c28","shoes":"#241c1a","collar_c":"#dcd2c0","apron":"#c8b898"}}
+Is it my hair? It's the urn, it drops.;;You've a kind face. For a face.;;Looking's free.
+@person sloane Harbin Sloane |  | sit
+{"sex":"m","h":1.74,"skin":"#cdb8a6","age":0.64,"width":1.06,"fat":0.5,"jaw":1.0,"nose":1.1,"lips":0.8,"hair":"sides","hair_c":"#8c8478","brow_thick":0.7,"iris":"#5a6064","dead":true,"curl":0.45,"outfit":{"kind":"vest","color":"#d4ccbc","legs":"#34322e","vest_c":"#54463a","shirt":"#d4ccbc","tie":"#3a4a3a","buttons":4}}
+...;;...;;...
+@person vale_late Caspian Vale |  | sit
+{"sex":"m","h":1.84,"skin":"#cdb6a6","age":0.48,"width":0.92,"jaw":0.96,"chin":1.06,"cheek":1.12,"nose":1.14,"lips":1.05,"hair":"slick","hair_c":"#1c1614","moustache":true,"beard_c":"#1c1614","brow_thick":0.6,"brow_h":0.3,"iris":"#4a5c4a","dead":true,"curl":0.45,"outfit":{"kind":"coat","color":"#2e1c30","legs":"#1e1a20","shirt":"#dcd4c4","tie":"#8a2430","length":0.34,"buttons":3}}
+...;;...;;...
+@scene sloane_study
+name Garrick Place
+ambience rain_window
+floor_sound wood
+spawn 2.4,2.0,45
+enter silas: There's a chair. It's all right. I've seen a chair before. I look at it for a while, and then something about it starts to annoy me.
+env sky=#141c24 ambient=#544a40 ambient_energy=0.46 fog=0.02 fog_color=#c08a58 exposure=1.05
+room 0,0 6.8x5.6 h=3.0 wall=wallpaper_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.8 fill=door id=sloane_out
+ name The study door
+ travel Leave
+open n 1.8 fill=window_tall light=3
+lamp -0.6,0.5,-1.3 e=2.6 r=4 c=#ff9a4a
+lamp 0.0,2.2,0.6 e=3.0 r=6
+lamp 2.6,1.5,-1.7 e=2.0 r=4
+lamp_ceiling 0.0,3.0,0.6
+bentwood_chair -0.8,0,-1.05
+person sloane sit -0.8,-1.0 yaw=0 look_at_player=false head_turn=0.5,0.2,0.1
+ head There's no mark on him. There's a cushion, on the floor, that's got the shape of a face in it.
+ hand_r He's got ink on his fingers. He'd been in the middle of a sentence, and I expect that it was a cruel one.
+chair_plush -0.8,0,0.55 rot=180 id=chair
+ name The empty chair
+ fixed
+ look I sat up all night once with one of these. Not one like *this*.
+ d 0,0.5,0,0.5 note un_chair
+ d 0.3,0.65,0.05,0.22 note un_gum
+scrape_lines 1.1,0.004,1.15 rot=-68 id=scrape aim=true
+ name Marks on the floor
+ fixed
+ look They're parallel. They wobble, a bit, in the middle. He had to stop for a rest.
+ d 0,0,0,0.8 note un_scrape
+candle_ring -0.8,0,-0.4 id=wax aim=true
+ name Candle wax
+ fixed
+ look There are seven stubs, in a half circle. It's like a very small pantomime.
+ d 0,0.02,0,0.7 note un_wax
+desk 2.3,0,-1.8 rot=0
+typewriter 2.1,0.757,-1.75 id=page
+ name Sloane's typewriter
+ fixed
+ look There's a page still in it. I'd know the layout anywhere. I read it once, and then I read it again, and I've started to want a pencil.
+ d 0,0.15,0,0.3 note un_page
+folder_x 2.75,0.757,-1.7 rot=-10 id=bills
+ name Sloane's last review
+ look He's kept the handbill, and pinned his notes to it.
+ open Read it | note un_poster
+clipboard 1.65,0.757,-1.85 rot=14 id=real
+ name Rook's file
+ look It's the thin one. She's brought it with her, and she's put it face down.
+ open Turn it over | note un_real
+bookshelf -2.4,0,-2.6
+armchair -2.4,0,0.8 rot=75
+rug_big -0.8,0,-0.1 s=0.85
+person inez pockets 1.7,0.6 yaw=20
+ hand_l She's got a clean handkerchief out. She's holding it as if it were hers.
+person pell cross -2.2,-0.8 yaw=60
+ hide_when at_shop
+ hand_r He's got a proof of the pamphlet. "THE FOURTEENTH CHAIR, by L. Pell." The ink's dry.
+ act hand_r Read the date on the proof: Printed at a quarter to eight. That's quicker than the ambulance. | do: note un_pell
+@scene guest_shop
+name The Guest Walk
+ambience rain_window
+floor_sound wood
+spawn 3.2,2.1,50
+enter silas: There are tea towels. There's one with my sister's front door on it. I stand and read the washing instructions until I can see straight.
+env sky=#10161c ambient=#5a4440 ambient_energy=0.46 fog=0.024 fog_color=#c06a50 exposure=1.05
+room 0,0 8.4x6.0 h=3.0 wall=wallpaper_red floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.9 fill=door id=shop_out
+ name The shop door
+ travel Leave
+open s -1.4 fill=window_factory light=4
+lamp 0.8,2.2,-0.4 e=3.4 r=6
+lamp -2.8,1.9,-1.4 e=3.0 r=4.5 c=#ff6a50
+lamp 3.0,1.6,-2.0 e=2.0 r=4
+lamp_ceiling 0.8,3.0,-0.4
+counter 1.6,0,-1.6
+ledger 1.2,1.02,-1.55 rot=8 id=takings
+ name The takings
+ look It goes up and down like a temperature chart.
+ d 0,0.03,0,0.3 note un_ledger
+chairs_stack -3.4,0,-2.2 rot=30 id=stack
+ name Plush chairs
+ fixed
+ look They're from the old Alhambra boxes. There's a bill of sale tied on with string.
+ d 0,0.6,0,0.7 note un_stock
+towel_rack 3.4,0,-2.4 rot=-20 id=towels
+ name Souvenir tea towels
+ fixed
+ look "I SAT WITH THE GUEST." Pure cotton.
+gift_box 2.2,1.02,-1.6 rot=10 id=bills2
+ name A parcel from the printer
+ look It's been opened at one corner.
+ open Take a handbill out | note un_early
+folder_x 1.75,1.02,-1.45 rot=-16 id=scrap
+ name A scrapbook
+ look NOTICES. It's a thin one.
+ open Read them | note un_five
+bell_counter 0.8,1.02,-1.5 id=bell
+ name The tour bell
+ look "Walkers! Gather *close*."
+ hearing Ring it, and let them all gather
+curtain -1.6,0,-2.9 s=1.0
+bentwood_chair -2.6,0,-1.5
+ when vale_dead
+chair_plush -2.6,0,0.1 rot=195 id=his
+ when vale_dead
+ name A plush chair
+ fixed
+ look It's the same chair, out of the same stack. It took one person one movement, and now I can't stand with my back to it.
+ d 0,0.5,0,0.5 note g_angle
+chair_plush -2.6,0,0.1 rot=180
+ hide_when vale_dead
+ name SIT IN IT, 6D.
+ fixed
+ look It's got a velvet rope. The rope's been laundered.
+bentwood_chair -2.6,0,-1.5
+ hide_when vale_dead
+person vale clasp -1.5,-0.9 yaw=50
+ hide_when vale_dead / vale_held
+ chest There's grey hair on the shoulder, and it isn't his. It's crimped.
+ hand_r There's a bit of gum on the thumb. He keeps trying to roll it off.
+ pocket A grey beard, in tissue. A cab receipt: "Garrick Place, one passenger, one chair." | do: act pickpocket; method breakin 1; set vale_picked | caught: vale: Audience *participation*! No. No, I don't do that.
+person vale_late sit -2.6,-1.45 yaw=0 look_at_player=false head_turn=0.2,-0.25,0.05
+ when vale_dead
+ head He's been made tidy. Somebody's combed his moustache.
+ hand_l note g_correct
+person plumb clasp 0.5,-2.3 yaw=10
+ hand_l She's folding a tea towel. She's folded it a good many times.
+@recon
+{"scene":"sloane_study","truth":{"who":"vale","door":"bill","weapon":"cushion","after":"light"},"slots":[
+{"id":"who","ask":"Who brought the chair?","options":[["pell","Mr Pell"],["plumb","Mrs Plumb"],["guest","The Guest"],["vale","Mr Vale"]]},
+{"id":"door","ask":"How did he get in?","options":[["ghost","Nobody knows. Nobody ever does"],["bill","He knocked. He'd got a beard on"]]},
+{"id":"weapon","ask":"What killed him?","options":[["needle","Something that didn't leave a mark"],["cushion","A cushion"]]},
+{"id":"after","ask":"And then?","options":[["sat","He sat, and listened"],["ran","He ran"],["light","He lit it"]]}],
+"misfits":[
+{"when":{"door":"ghost"},"beat":0,"show":"floor","text":"He comes in without a sound. And behind him there's a terrible scraping, all the way from the door. He has to stop for a rest."},
+{"when":{"who":"plumb"},"beat":0,"show":"floor","text":"Dot Plumb gets the chair as far as the step. She sits down on it. She'd like a cup of tea."},
+{"when":{"weapon":"needle"},"beat":1,"show":"body","text":"Something quick and clever, and then it's over. The cushion lies there on the floor, with a face in it, and nothing to do."},
+{"when":{"who":"pell"},"beat":1,"show":"body","text":"Pell stands over him, and explains it. Sloane's still alive at the end. He's looking at his watch."},
+{"when":{"who":"guest"},"beat":1,"show":"chair","text":"I put him in the chair. I've put him in that chair every night for two years, and he won't sit. He gets up, and he turns it. It isn't his."},
+{"when":{"after":"sat"},"beat":2,"show":"wax","text":"He sits down, and it's quiet, and he can't bear it. He gets up and moves a candle. He gets up again."},
+{"when":{"after":"ran"},"beat":2,"show":"wax","text":"He runs. Seven candles light themselves, one after another, and there's nobody there to be pleased."}],
+"paths":{"ghost":[[2.8,0,1.8],[1.4,0,1.3],[0.2,0,0.2]],"bill":[[2.8,0,1.8],[1.4,0,1.3],[0.2,0,0.2]]},
+"figures":{"guest":"pell"},"poses":{"vale":"clasp","pell":"cross","plumb":"clasp","guest":"cross"},"sounds":{"light":"put_down","sat":"put_down","ran":"open"},
+"beats":[{"cam":[-2.4,1.7,2.1],"look":[1.0,0.9,0.8]},{"cam":[1.4,1.6,-0.7],"look":[-0.5,0.9,-0.5]},{"cam":[1.5,1.5,1.7],"look":[-0.6,0.5,-0.5]}],
+"marks":{"floor":[[1.6,0.7,1.9],[1.1,0.02,1.15]],"body":[[0.1,1.4,-0.6],[-0.8,0.95,-1.0]],"chair":[[0.2,1.1,0.2],[-0.8,0.6,0.55]],"wax":[[0.3,0.7,0.0],[-0.8,0.05,-0.35]]},
+"fits":{"text":"Nothing argues. The figure takes off its beard, so that he can see who it is. He doesn't remember. It has to tell him. Then afterwards it goes back to the door, and looks, and comes and moves a candle an inch, and goes back, and looks. It bows. There isn't anybody there.","do":["set recon_fits"]}}
+@hearing guest_shop
+guilty vale
+words ask | "Walkers! Gather close." They gather: Pell with his pamphlet, Dot Plumb with a cloth, and Rook with her back to the wall, where she can see every chair in the place. Whoever's missing, it's quieter without him.
+words wait | Not yet.
+words put | What do you show them?
+words done | End of tour.
+words cross | Lucian Pell clears his throat, and reads out the question from the back of his own pamphlet, at %s.\n\n"%s"
+words lie | Give them a performance
+accuse vale | Caspian Vale
+accuse pell | Lucian Pell
+accuse plumb | Dot Plumb
+accuse nobody | "The Guest."
+charge vale | murder presence motive | clean | collapse
+charge * | presence motive | wrong | open
+nocharge open
+x un_x_chair | Eleven chairs, and a bill for twelve | vale plumb | presence murder | when: note:un_stock; note:un_chair
+x un_x_early | A handbill for a murder, ordered on the Tuesday | vale | murder motive | when: note:un_early
+x un_x_page | Two obituaries, and one of them says "wasn't" | vale | murder | when: note:un_page; note:un_real
+x un_x_typing | Sighing, behind a shut door | vale | presence murder | when: note:un_dot
+x un_x_notice | Five notices in eleven years | vale | motive | when: note:un_five
+x un_x_takings | A shilling a head | vale plumb | motive | when: note:un_ledger
+x un_x_drawer | A clock that wasn't in the drawer | vale | presence | when: note:un_detail
+x un_x_lit | "It *was* well lit" | vale | presence murder | when: vale_lit
+x un_x_cab | One passenger, one chair | vale | presence murder | when: vale_picked | tainted: act:pickpocket
+q And how did you come by a man's private receipt? | "I picked his pocket." Pell writes that down, with relish. It'll be in the second edition. | "It fell out." "Out of a *buttoned* pocket," says Pell, who's never been so useful to anyone. | "He sewed that pocket shut," says Dot Plumb. "He was always losing his mints."
+x un_x_cab2 | It went out in a cab, on the Wednesday | vale | presence | when: plumb_cab
+x un_x_pamphlet | A pamphlet that was printed before the ambulance came | pell | presence motive | when: note:un_pell
+x un_x_urn | She typed the handbills | plumb | presence motive | when: note:un_dot; note:un_early
+@outcomes
+clean | IT WASN'T THE GUEST | Harbin Sloane was killed by Caspian Vale, a guide. The police say that the empty chair was "a prop". Mr L. Pell's pamphlet has been withdrawn, and reissued with a different title. | He was shown an empty chair, and he had the strength to say that it was only a chair. | after: add k_standing 2; set k_vale_named
+collapse | COPYCAT THEORY FAILS | The attempt to pin the Sloane murder on a tour guide has collapsed. The Guest Walk has added a second evening performance, by public demand. | He knew it was a fake, and couldn't prove that it wasn't real. | after: add k_standing -1; set k_vale_free
+wrong | ARREST IN "GUEST" CASE | A person has been charged in the Sloane murder. The papers have printed the word "Guest" forty-one times. Somebody, somewhere, will have counted. | He gave another man's crime to a third. | after: set k_wrong_jailed; set k_vale_free
+open | THE FOURTEENTH CHAIR | The Sloane murder is now officially the work of The Guest. "I said so," said Mr L. Pell. | He let a bad copy be signed with the real name. The owner of the name won't have liked it. | after: set k_vale_free

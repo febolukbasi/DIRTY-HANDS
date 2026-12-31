@@ -1,0 +1,592 @@
+{
+ "vale": {
+  "nerve": 9,
+  "open": [
+   {
+    "t": "vale: Caspian Vale! And you're *him*. You're the brother. You come in just before the interval.",
+    "tell": "smile_late"
+   }
+  ],
+  "again": [
+   "vale: Don't tell me. You've had a *thought*."
+  ],
+  "topics": [
+   {
+    "id": "walk",
+    "ask": "What's the Guest Walk?",
+    "lines": [
+     {
+      "t": "vale: An hour and a quarter, in the footsteps of a monster. I do all of the voices.",
+      "tell": "lean_forward"
+     },
+     "silas: He's never been heard to say anything.",
+     "vale: I do it *whispering*."
+    ]
+   },
+   {
+    "id": "della",
+    "ask": "You do my sister?",
+    "lines": [
+     {
+      "t": "vale: Tastefully! There's a shawl.",
+      "tell": "swallow"
+     },
+     {
+      "t": "silas: She hadn't got a shawl.",
+      "narr": true
+     },
+     {
+      "t": "vale: ... It reads, from the back.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "sloane",
+    "ask": "You knew Harbin Sloane.",
+    "when": {
+     "any": [
+      "note:un_poster",
+      "note:un_five"
+     ]
+    },
+    "lines": [
+     {
+      "t": "vale: One doesn't *know* critics. He came on the walk last week. In the rain. He'd brought a *torch*.",
+      "tell": "shoulders_up"
+     },
+     "silas: \"Mr Vale waves his arms, and the evening dies, unattended.\"",
+     {
+      "t": "vale: \"...unattended.\" Yes. I think that was how it went.",
+      "tell": "breath_hold",
+      "do": [
+       "set vale_quote"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "where",
+    "ask": "Where were you on Wednesday night?",
+    "lines": [
+     {
+      "t": "vale: Performing. I'm always performing.",
+      "tell": "smile_late",
+      "lie": 0.5
+     }
+    ]
+   },
+   {
+    "id": "scene",
+    "ask": "Have you heard how he was found?",
+    "lines": [
+     {
+      "t": "vale: The whole of Vesper's heard! The chair. The unfinished page. That little clock, stopped in a drawer...",
+      "tell": "lean_forward",
+      "jot": "un_detail"
+     },
+     "silas: There wasn't a clock in the drawer.",
+     {
+      "t": "vale: There's always... There *ought* to be.",
+      "tell": "swallow",
+      "do": [
+       "set vale_slip"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "heard",
+    "ask": "Who told you about the drawer?",
+    "when": "note:un_detail",
+    "lines": [
+     {
+      "t": "vale: A gentleman, on last month's walk. He stopped behind. He said that I'd got one or two things out of order.",
+      "tell": "eyes_away",
+      "jot": "un_heard"
+     },
+     "vale: He'd a *dreadful* voice. No projection at all. He'd tilt his head to hear me, and I'm *extremely* audible.",
+     "silas: What did he look like?",
+     {
+      "t": "vale: D'you know, I couldn't say. He wasn't... There wasn't anything to *do*. I couldn't do an impression of him if you paid me.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "flatter",
+    "ask": "It was the best thing that he's ever done, you know. Sloane.",
+    "when": {
+     "any": [
+      "believe:copy",
+      "believe:show"
+     ]
+    },
+    "do": [
+     "method flatter 1"
+    ],
+    "lines": [
+     {
+      "t": "vale: Do you really... It *was* well lit. Wasn't it? One hears.",
+      "tell": "lean_forward"
+     },
+     "silas: The candle from underneath.",
+     {
+      "t": "vale: That's an old Alhambra trick! It gives you the... ... One would imagine.",
+      "tell": "swallow",
+      "do": [
+       "set vale_lit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "warn",
+    "ask": "He'll have read about this, Mr Vale. The real one.",
+    "when": [
+     "believe:copy",
+     "!vale_dead"
+    ],
+    "choices": [
+     {
+      "label": "Come in with us tonight. For your own good.",
+      "lines": [
+       {
+        "t": "vale: In custody? Would there be photographers?",
+        "tell": "breath_hold"
+       },
+       "silas: I should think so.",
+       {
+        "t": "vale: Then I'd want ten minutes, for my hair.",
+        "tell": "smile_late",
+        "do": [
+         "set vale_held",
+         "time 15"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "I'd keep the door locked, if I were you.",
+      "lines": [
+       {
+        "t": "vale: Let him come! He might learn something.",
+        "tell": "lean_back",
+        "do": [
+         "set vale_warned"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(I don't say anything. I look at the chair.)",
+      "lines": [
+       {
+        "t": "vale: What? ... What is it? What's wrong with it?",
+        "tell": "swallow",
+        "do": [
+         "set k_left_vale"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "vale: Were you never on the stage? The *cheekbones*."
+   ],
+   "provoke": [
+    "vale: I've been heckled by sailors."
+   ],
+   "flatter": [
+    {
+     "t": "vale: Oh, go *on*. No, do.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    {
+     "t": "vale: (He holds the pause as well. He thinks that it's his.)",
+     "tell": "shoulders_up"
+    }
+   ],
+   "lie": [
+    "vale: Bravo. I didn't believe a word."
+   ]
+  },
+  "show": {
+   "un_page": {
+    "lines": [
+     {
+      "t": "vale: Now, that's *moving*. \"Tragically.\" You can't teach that.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "un_stock": {
+    "lines": [
+     {
+      "t": "vale: One was damaged. A lady from Marl went straight through it.",
+      "tell": "eyes_away",
+      "lie": 0.8
+     }
+    ]
+   },
+   "un_early": {
+    "lines": [
+     {
+      "t": "vale: The printer's a very *forward* man.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "vale: I could use that. Is it spoken for?"
+    ]
+   }
+  },
+  "lawyer": "I shall need a solicitor with *presence*."
+ },
+ "plumb": {
+  "nerve": 99,
+  "open": [
+   "plumb: Dot Plumb. Tickets, teas and towels. It's a shilling. It's sixpence if you've been bereaved."
+  ],
+  "again": [
+   "plumb: Mind the step. He does a whole bit about that step."
+  ],
+  "topics": [
+   {
+    "id": "vale",
+    "ask": "What's he like to work for?",
+    "lines": [
+     {
+      "t": "plumb: He's like having a big dog that's been to drama school. He's no harm in him.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "typing",
+    "ask": "Did you type this?",
+    "when": "note:un_page",
+    "lines": [
+     {
+      "t": "plumb: I can *spell*, thank you. I did the handbills. He did a bit of typing of his own on Tuesday, with the door shut. You could hear him sighing.",
+      "tell": "hand_still",
+      "jot": "un_dot"
+     }
+    ]
+   },
+   {
+    "id": "bills",
+    "ask": "When did he order these?",
+    "when": "note:un_early",
+    "lines": [
+     {
+      "t": "plumb: Tuesday dinnertime. \"The Sloane House.\" I said, \"What's there?\" And he said that it was a surprise.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "plumb: Mr Sloane died on Wednesday. ... I've been thinking about that. I'd rather hoped that you wouldn't.",
+      "tell": "worry",
+      "do": [
+       "set plumb_told"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "twelve",
+    "ask": "There used to be twelve of these.",
+    "when": "note:un_stock",
+    "lines": [
+     {
+      "t": "plumb: It went out in a cab, on Wednesday. He said that it was going to be recovered.",
+      "tell": "eyes_away",
+      "do": [
+       "set plumb_cab"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "found",
+    "ask": "You found him.",
+    "when": "vale_dead",
+    "lines": [
+     {
+      "t": "plumb: I'd brought him his cocoa. He was sat ever so *quiet*. In eleven years I've never known him leave a gap.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "plumb: There was his bit of typing on his knee. Somebody'd marked it. Like at school.",
+      "tell": "worry"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "plumb: You can have a tea towel."
+   ],
+   "provoke": [
+    "plumb: I've done bank holidays in Marl, dear."
+   ],
+   "flatter": [
+    "plumb: It's only an urn."
+   ],
+   "silence": [
+    "plumb: That's a shilling's worth."
+   ],
+   "lie": [
+    "plumb: Is it? Is it really?"
+   ]
+  },
+  "show": {
+   "un_ledger": {
+    "lines": [
+     {
+      "t": "plumb: That's it, you see. We do ever so well when there's been a nice... Oh, that's *horrible*. I've been doing that sum for two years.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "plumb: I'd put it on a towel."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "pell": {
+  "nerve": 9,
+  "open": [
+   "pell: Crane. You'll have seen my piece. The Guest, plainly. The chair, the page. It's his fourteenth."
+  ],
+  "again": [
+   "pell: Have you come round to it yet?"
+  ],
+  "topics": [
+   {
+    "id": "why",
+    "ask": "What makes you so sure?",
+    "lines": [
+     {
+      "t": "pell: *Pattern*. There's a chair. There's a page. What more would you like, a card?",
+      "tell": "lean_back"
+     },
+     "silas: It'd be something. He never leaves one."
+    ]
+   },
+   {
+    "id": "chair",
+    "ask": "It's in the wrong place.",
+    "when": "note:un_chair",
+    "lines": [
+     "pell: It's facing the body.",
+     "silas: It's *square* to the body.",
+     {
+      "t": "pell: ... And?",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "silas: Nothing. You'll get there.",
+      "do": [
+       "set pell_square"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "time",
+    "ask": "You'd filed by eight. He was found at half past seven.",
+    "when": "note:un_pell",
+    "lines": [
+     {
+      "t": "pell: I'm quick. I'd... prepared something. One keeps a piece ready. With gaps.",
+      "tell": "swallow",
+      "lie": 0.4
+     },
+     {
+      "t": "silas: So does he.",
+      "do": [
+       "set pell_gaps"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "second",
+    "ask": "You were right, in the end.",
+    "when": "vale_dead",
+    "lines": [
+     {
+      "t": "pell: I generally am.",
+      "tell": "smile_late",
+      "do": [
+       "time 2"
+      ]
+     },
+     "silas: You were wrong for the whole of it, and then he turned up and made you right.",
+     {
+      "t": "pell: ... I don't care for how you put that.",
+      "tell": "swallow"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "pell: You're being pleasant. What have you missed?"
+   ],
+   "provoke": [
+    "pell: Envy, Crane. It's ageing you."
+   ],
+   "flatter": [
+    {
+     "t": "pell: Well. One reads.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    "pell: I can see that I've given you something to think about."
+   ],
+   "lie": [
+    "pell: I *knew* that. I'd already known that."
+   ]
+  },
+  "show": {
+   "un_page": {
+    "lines": [
+     {
+      "t": "pell: He's developing his style! It's warmer.",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   "un_real": {
+    "lines": [
+     {
+      "t": "pell: He's developing his style! It's warmer.",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "pell: Consistent. It's all entirely consistent."
+    ]
+   }
+  },
+  "lawyer": "I'm on terms with the Attorney General. We've *corresponded*."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: You don't have to do this one. I mean it. I'll say that you had a cold."
+  ],
+  "again": [
+   "inez: Still here, then."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     {
+      "t": "inez: I'm not telling you what I think. I want to know what you see. Before you see what you want.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "della",
+    "ask": "It's not the same.",
+    "lines": [
+     "inez: As what?",
+     {
+      "t": "silas: As hers.",
+      "narr": true
+     },
+     {
+      "t": "inez: No. I was there too, you know. I've never... It was so *tidy*. This is a man who's lit a candle.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "vale",
+    "ask": "Would the real one mind?",
+    "lines": [
+     "inez: Would you?",
+     "silas: If somebody wrote a bad obituary, and signed it with my name?",
+     {
+      "t": "inez: ... I'll put a man on the door. He'll be stood there admiring the tea towels.",
+      "tell": "eyes_away",
+      "do": [
+       "set inez_watch"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "He walked straight past your constable.",
+    "when": [
+     "vale_dead",
+     "inez_watch"
+    ],
+    "lines": [
+     {
+      "t": "inez: He says that nobody went in. \"Only a gentleman.\" I said, what gentleman? He said, \"You know. *A* gentleman.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want them all in that shop.",
+    "lines": [
+     "inez: There's a bell. It's for the start of the tour. God forgive me."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Not today."
+   ],
+   "provoke": [
+    "inez: I'm not going to bite. I'm watching you."
+   ],
+   "flatter": [
+    "inez: I know what you're doing."
+   ],
+   "silence": [
+    "inez: ... Yes. Me too."
+   ],
+   "lie": [
+    "inez: All right. If you like."
+   ]
+  },
+  "show": {
+   "g_correct": {
+    "lines": [
+     {
+      "t": "inez: He's *marked* it. That line at the bottom. That's how they write it up when somebody won't answer. I've seen that. I see it every week. Where do I see that?",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "inez: Go on. I'm listening."
+    ]
+   }
+  }
+ }
+}

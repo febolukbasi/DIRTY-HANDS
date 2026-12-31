@@ -1,0 +1,237 @@
+{
+ "env": {
+  "sky": "#8fb4cc",
+  "ambient": "#5c6070",
+  "ambient_energy": 0.5,
+  "fog": 0.014,
+  "fog_color": "#d0b890",
+  "exposure": 1.0
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    5.6,
+    4.8
+   ],
+   "h": 3.5,
+   "wall": "wallpaper_blue",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_pale",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.5,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "mine_out",
+     "x_": {
+      "name": "The bedroom door",
+      "use": {
+       "label": "Get out",
+       "travel": true
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -0.7,
+    1.5,
+    -1.7
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.9,
+    2.4,
+    0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.4,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.9,
+    3.5,
+    0.4
+   ]
+  },
+  {
+   "m": "bed_iron",
+   "at": [
+    -1.7,
+    0.0,
+    -1.0
+   ],
+   "s": 1.25
+  },
+  {
+   "m": "bed_iron",
+   "at": [
+    1.6,
+    0.0,
+    -1.0
+   ],
+   "s": 1.25,
+   "id": "her_bed",
+   "when": "la_true",
+   "x": {
+    "name": "The other bed",
+    "fixed": true,
+    "look": "He's made hers as well. He's turned it down. There's a penny on the pillow."
+   }
+  },
+  {
+   "m": "curtain_ships",
+   "at": [
+    0.0,
+    0.0,
+    -0.9
+   ],
+   "rot": 90.0,
+   "s": 1.2,
+   "id": "ships",
+   "when": "la_true",
+   "x": {
+    "name": "A curtain",
+    "fixed": true,
+    "look": "There are nineteen ships. I never told him. There *were* nineteen."
+   }
+  },
+  {
+   "m": "rocking_horse",
+   "at": [
+    1.4,
+    0.0,
+    -0.8
+   ],
+   "rot": -40.0,
+   "s": 1.25,
+   "id": "admiral",
+   "when": "la_false",
+   "x": {
+    "name": "Admiral",
+    "fixed": true,
+    "look": "I made him up. I made up the fire. He's got a scorched tail."
+   }
+  },
+  {
+   "m": "window_painted",
+   "at": [
+    1.6,
+    1.1,
+    -2.36
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "bed_table",
+   "at": [
+    -0.75,
+    0.0,
+    -1.9
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "teacup",
+   "at": [
+    -0.75,
+    0.85,
+    -1.85
+   ],
+   "s": 1.2,
+   "id": "mymilk",
+   "x": {
+    "name": "A cup of milk",
+    "look": "It's still warm.",
+    "smell": {
+     "say": "Nutmeg, and pear drops.",
+     "note": "la_mine"
+    }
+   }
+  },
+  {
+   "m": "night_light",
+   "at": [
+    -0.95,
+    0.85,
+    -2.0
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    0.2,
+    0.0,
+    0.7
+   ],
+   "s": 0.7
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -1.6,
+    0.0,
+    0.3
+   ],
+   "rot": 60.0
+  }
+ ],
+ "people": [
+  {
+   "who": "acre",
+   "pose": "sit",
+   "at": [
+    -1.6,
+    0,
+    0.35
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_l": {
+     "say": "He's got a book open on his knee. He's found the page."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: SILAS, it says on the door, in chalk. It isn't my mother's writing. It's a very good try."
+ ],
+ "name": "Tarn Row, the end house",
+ "ambience": [
+  "room_tone"
+ ],
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   1.9,
+   0,
+   1.7
+  ],
+  "yaw": 45.0
+ }
+}
