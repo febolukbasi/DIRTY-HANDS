@@ -82,6 +82,7 @@ def scene(lines):
             elif k in('spot','window'):
                 l={"type":k,"at":vec(w[1]),"to":vec(w[2]),"color":"#ffe0b0","energy":9,"range":9,"angle":32,"shadow":True}; l.update({{"e":"energy","r":"range","c":"color"}.get(a,a):b for a,b in kv(w[3:]).items()}); s['lights'].append(l)
             elif k=='block': s.setdefault('blocks',[]).append({"mat":w[1],"at":vec(w[2]),"size":vec(w[3]),**kv(w[4:])})
+            elif k=='city': s['city']=json.loads(rest)
             elif k=='ramp': s.setdefault('ramps',[]).append({"from":vec(w[1]),"to":vec(w[2]),"w":float(w[3])})
             elif k=='water': s['water']=kv(w[1:]); s['water']['size']=vec(s['water']['size']); s['water']['at']=vec(s['water']['at'])
             elif k=='person':

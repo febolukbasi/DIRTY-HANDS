@@ -256,7 +256,7 @@ func _rain(r: Dictionary) -> void:
 		pm.initial_velocity_max = 11.0 if kind == 0 else 1.1
 		pm.emission_box_extents = Vector3(sz.x / 2, 0.05, sz.y / 2)
 		p.process_material = pm
-		p.amount = int(sz.x * sz.y * [2.0, 5.0, 8.0, 12.0][int(Settings.g("preset"))] * (1.0 if kind == 0 else 0.7))
+		p.amount = int(sz.x * sz.y * [2.0, 5.0, 8.0, 12.0][int(Settings.g("preset"))] * (1.0 if kind == 0 else 0.7) * float(r.get("amount", 1.0)))
 		p.lifetime = top.y / 10.0 if kind == 0 else 0.25
 		p.preprocess = 1.0
 		p.visibility_aabb = AABB(Vector3(-sz.x / 2, -top.y, -sz.y / 2), Vector3(sz.x, top.y + 1.0, sz.y))

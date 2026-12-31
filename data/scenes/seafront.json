@@ -1,0 +1,685 @@
+{
+ "env": {
+  "sky": "#1a2830",
+  "ambient": "#50687a",
+  "ambient_energy": 0.8,
+  "fog": 0.024,
+  "fog_color": "#8aa0ac",
+  "exposure": 1.15
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    2.0
+   ],
+   "size": [
+    64.0,
+    16.0
+   ],
+   "h": 9.0,
+   "wall": "brick",
+   "floor": "cobble",
+   "wet_floor": true,
+   "trim": false,
+   "skip": [
+    "n",
+    "e",
+    "w"
+   ],
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -20.0,
+    3.6,
+    -4.2
+   ],
+   "color": "#ffb46b",
+   "energy": 16.0,
+   "range": 12.0,
+   "shadow": false
+  },
+  {
+   "type": "omni",
+   "at": [
+    -8.0,
+    3.6,
+    -4.2
+   ],
+   "color": "#ffb46b",
+   "energy": 16.0,
+   "range": 12.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    4.0,
+    3.6,
+    -4.2
+   ],
+   "color": "#ffb46b",
+   "energy": 16.0,
+   "range": 12.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    16.0,
+    3.6,
+    -4.2
+   ],
+   "color": "#ffb46b",
+   "energy": 16.0,
+   "range": 12.0,
+   "shadow": false
+  },
+  {
+   "type": "neon",
+   "at": [
+    -15.0,
+    3.0,
+    5.4
+   ],
+   "color": "#ff2f42",
+   "energy": 5.0,
+   "range": 7.0,
+   "shadow": false
+  }
+ ],
+ "props": [
+  {
+   "m": "house_b",
+   "at": [
+    -26.0,
+    0.0,
+    7.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_a",
+   "at": [
+    -15.0,
+    0.0,
+    7.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_d",
+   "at": [
+    2.0,
+    0.0,
+    7.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_c",
+   "at": [
+    13.0,
+    0.0,
+    7.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "house_a",
+   "at": [
+    22.0,
+    0.0,
+    7.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    -20.0,
+    0.07,
+    -4.4
+   ]
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    -8.0,
+    0.07,
+    -4.4
+   ]
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    4.0,
+    0.07,
+    -4.4
+   ]
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    16.0,
+    0.07,
+    -4.4
+   ]
+  },
+  {
+   "m": "puddle",
+   "at": [
+    -10.0,
+    0.006,
+    0.4
+   ],
+   "s": 1.8
+  },
+  {
+   "m": "puddle",
+   "at": [
+    6.0,
+    0.006,
+    1.2
+   ],
+   "s": 1.6
+  },
+  {
+   "m": "puddle",
+   "at": [
+    18.0,
+    0.006,
+    -0.4
+   ],
+   "s": 1.5
+  },
+  {
+   "m": "rowboat",
+   "at": [
+    -28.0,
+    0.1,
+    -3.0
+   ],
+   "rot": 70.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -25.6,
+    0.07,
+    -3.4
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -25.0,
+    0.07,
+    -2.6
+   ],
+   "rot": 50.0
+  },
+  {
+   "m": "barrel",
+   "at": [
+    -24.4,
+    0.07,
+    -4.0
+   ]
+  },
+  {
+   "m": "rope_coil",
+   "at": [
+    -26.6,
+    0.07,
+    -1.9
+   ]
+  },
+  {
+   "m": "pew",
+   "at": [
+    -2.0,
+    0.07,
+    -3.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "pew",
+   "at": [
+    9.0,
+    0.07,
+    -3.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "door",
+   "at": [
+    -12.4,
+    0.03,
+    5.98
+   ],
+   "rot": 180.0,
+   "id": "arcade_door",
+   "x": {
+    "name": "The arcade",
+    "fixed": true,
+    "look": "You can hear the penny falls from out here. They sound like somebody who's about to say something."
+   }
+  },
+  {
+   "m": "door",
+   "at": [
+    3.4,
+    0.03,
+    5.98
+   ],
+   "rot": 180.0,
+   "id": "sweet_door",
+   "x": {
+    "name": "Pascoe's, sweets and tobacco",
+    "fixed": true,
+    "look": "There are humbugs in the window. There's a light on, three floors up.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.4,
+       0.1
+      ],
+      "r": 0.8,
+      "say": "The top bell says MOLL. The brass has been polished.",
+      "when": [
+       "!k_killed_moll",
+       "!k_moll_dead",
+       "!k_ch6"
+      ]
+     },
+     {
+      "at": [
+       0.0,
+       1.4,
+       0.1
+      ],
+      "r": 0.8,
+      "say": "The top bell says TO LET.",
+      "when": {
+       "any": [
+        "k_killed_moll",
+        "k_moll_dead",
+        "k_ch6"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "m": "door",
+   "at": [
+    23.6,
+    0.03,
+    5.98
+   ],
+   "rot": 180.0,
+   "id": "fun_door",
+   "x": {
+    "name": "The Tide Pier Amusements",
+    "fixed": true,
+    "look": "CLOSED FOR THE SEASON. It doesn't say which season."
+   }
+  },
+  {
+   "m": "wreath",
+   "at": [
+    24.0,
+    1.05,
+    -5.3
+   ],
+   "id": "ferry_wreath",
+   "x": {
+    "name": "The ferry memorial",
+    "fixed": true,
+    "look": "It's a brass plate on the rail, where the landing stage starts. There are fourteen names.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.8,
+      "say": "Somebody's added a fifteenth, properly, with a chisel. T. WREN. The council's paid for it.",
+      "when": "k_ferry_public"
+     },
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.8,
+      "say": "Somebody's scratched in a fifteenth, with something small and sharp. It's a very neat hand.",
+      "when": "!k_ferry_public"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    24.5,
+    0.1,
+    -20.5
+   ],
+   "rot": 15.0,
+   "id": "sea_chair",
+   "when": [
+    "k_ch2",
+    "!k_ch8"
+   ],
+   "x": {
+    "name": "A chair, at the end of the pier",
+    "fixed": true,
+    "look": "It's too far off to see which way it's facing. I can see which way it's facing."
+   }
+  },
+  {
+   "m": "signpost",
+   "at": [
+    29.6,
+    0.07,
+    3.8
+   ],
+   "rot": 180.0,
+   "id": "sign_back",
+   "x": {
+    "name": "A signpost",
+    "fixed": true,
+    "look": "CITY CENTRE. It's got an arrow, and someone's drawn a face on it.",
+    "use": {
+     "label": "Drive back to Constitution Street",
+     "do": [
+      "time 12",
+      "goto street"
+     ],
+     "sound": "car_door"
+    }
+   }
+  },
+  {
+   "m": "car",
+   "at": [
+    28.2,
+    0.0,
+    0.6
+   ],
+   "rot": 180.0
+  }
+ ],
+ "people": [
+  {
+   "who": "wilf",
+   "pose": "clasp",
+   "at": [
+    -16.0,
+    0,
+    -3.4
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "He's walking up and down. He's been told to by a doctor, and he's furious."
+    }
+   },
+   "when": [
+    "time>=6:00",
+    "time<20:30"
+   ]
+  },
+  {
+   "who": "dolly",
+   "pose": "clasp",
+   "at": [
+    18.0,
+    0,
+    2.6
+   ],
+   "look_at_player": true,
+   "yaw": -90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "She's got her collar up. She's humming the thing that the band plays last."
+    }
+   },
+   "when": [
+    "time>=9:00",
+    "time<23:00"
+   ]
+  },
+  {
+   "who": "nell",
+   "pose": "clasp",
+   "at": [
+    -24.0,
+    0,
+    -3.2
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "She's looking at the boats, and moving her lips. She's counting them back in."
+    }
+   },
+   "when": [
+    "time>=7:00",
+    "time<19:30"
+   ]
+  }
+ ],
+ "on_enter": [
+  "silas: It's where the city comes to look at something that isn't the city."
+ ],
+ "name": "The Front",
+ "ambience": [
+  "rain_street",
+  "sea"
+ ],
+ "music": "tide",
+ "floor_sound": "wet",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   3.2
+  ],
+  "yaw": 20.0
+ },
+ "rain": {
+  "at": [
+   0.0,
+   9.0,
+   0.0
+  ],
+  "size": [
+   26.0,
+   20.0
+  ],
+  "follow": true
+ },
+ "city": {
+  "routes": {
+   "wilf": [
+    [
+     -16,
+     -3.4
+    ],
+    [
+     14,
+     -3.4
+    ]
+   ],
+   "dolly": [
+    [
+     18,
+     2.6
+    ],
+    [
+     -6,
+     2.6
+    ],
+    [
+     -20,
+     2.6
+    ],
+    [
+     -6,
+     2.6
+    ]
+   ],
+   "nell": [
+    [
+     -24,
+     -3.2
+    ],
+    [
+     -8,
+     -3.2
+    ],
+    [
+     -16,
+     -2.6
+    ]
+   ]
+  }
+ },
+ "water": {
+  "at": [
+   0.0,
+   -1.7,
+   -34.0
+  ],
+  "size": [
+   140.0,
+   56.0
+  ],
+  "from": 0.0
+ },
+ "blocks": [
+  {
+   "mat": "stone_wet",
+   "at": [
+    0.0,
+    0.0,
+    -3.2
+   ],
+   "size": [
+    64.0,
+    0.14,
+    3.4
+   ]
+  },
+  {
+   "mat": "stone_wet",
+   "at": [
+    0.0,
+    -0.9,
+    -5.6
+   ],
+   "size": [
+    64.0,
+    1.9,
+    1.4
+   ]
+  },
+  {
+   "mat": "stone_wet",
+   "at": [
+    0.0,
+    0.0,
+    5.0
+   ],
+   "size": [
+    64.0,
+    0.12,
+    3.0
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    0.0,
+    0.5,
+    -5.0
+   ],
+   "size": [
+    64.0,
+    0.09,
+    0.09
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    0.0,
+    0.95,
+    -5.0
+   ],
+   "size": [
+    64.0,
+    0.09,
+    0.09
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    -32.0,
+    1.0,
+    2.0
+   ],
+   "size": [
+    0.3,
+    2.0,
+    16.0
+   ]
+  },
+  {
+   "mat": "wood_dark",
+   "at": [
+    32.0,
+    1.0,
+    2.0
+   ],
+   "size": [
+    0.3,
+    2.0,
+    16.0
+   ]
+  },
+  {
+   "mat": "wood_mid",
+   "at": [
+    24.0,
+    0.02,
+    -14.0
+   ],
+   "size": [
+    4.4,
+    0.16,
+    18.0
+   ]
+  }
+ ]
+}

@@ -26,7 +26,7 @@
     "clear at_home",
     "goto street"
    ],
-   "say": "It's raining. It's Vesper. I've stopped mentioning it."
+   "say": "The bulb on the third floor's still out. I count the stairs."
   },
   {
    "id": "station",
@@ -53,7 +53,7 @@
  ],
  "events": [
   {
-   "at": "19:10",
+   "at": "0:00",
    "when": {
     "count": 2,
     "of": [
@@ -70,7 +70,7 @@
    ]
   },
   {
-   "at": "19:10",
+   "at": "0:00",
    "when": {
     "count": 4,
     "of": [

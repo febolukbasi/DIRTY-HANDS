@@ -98,6 +98,8 @@ func new_game() -> void:
 func start_case(id: String) -> void:
 	fired.clear()
 	st().begin_case(id, DB.cases[id])
+	if case().get("hub", false):
+		st().clock = City.waking(st())
 	_connect()
 	mode = Mode.CUT
 	Loader.ask(st().pending_scene)
@@ -136,10 +138,16 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	var came_from: String = st().scene_id
 	st().scene_id = scene
 	var d: Dictionary = DB.scenes[scene]
+	if case().get("hub", false):
+		d = City.at_hour(d, st())
 	builder = Builder.new()
 	world = builder.build(d, st())
 	add_child(world)
 	Loader.settle(scene)
+	if d.has("city"):
+		var city: City = City.new()
+		world.add_child(city)
+		city.start(self, d)
 	if scene == "apartment" and st().flags.has("k_guest_page") and st().outcomes.size() % 3 == 0 and not st().flags.has("k_touched_%d" % st().outcomes.size()):
 		if WallPage.disturb(st()):
 			st().flags["k_touched_%d" % st().outcomes.size()] = true

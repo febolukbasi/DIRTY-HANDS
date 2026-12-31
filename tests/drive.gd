@@ -509,6 +509,39 @@ func hub() -> void:
 	await press("touch")
 	await frames(5)
 	ok(g.mode == Game.Mode.WALK and g.player.position.distance_to(mc.global_position) < 2.5, "and gets out beside it")
+	var city: City = g.world.find_children("*", "City", true, false)[0] as City
+	ok(city.cars.size() >= 1, "other people drive too")
+	var c0: Dictionary = city.cars[0]
+	var was: Vector3 = (c0["node"] as Node3D).position
+	await frames(60)
+	ok((c0["node"] as Node3D).position.distance_to(was) > 3.0, "and get somewhere")
+	g.player.place(city.loop.sample_baked(fposmod(float(c0["at"]) + 14.0, city.loop.get_baked_length())) + Vector3.UP * 0.1, 0.0)
+	await frames(260)
+	ok((c0["node"] as Node3D).position.distance_to(g.player.position) > 2.2 and float(c0["speed"]) < 0.2, "and stop for a man standing in the road (%.1f m)" % (c0["node"] as Node3D).position.distance_to(g.player.position))
+	for h: Array in [[540, 0.4, 1.1], [780, 0.99, 1.1], [1380, -0.1, 0.01]]:
+		var dl: float = City.daylight(h[0])
+		ok(dl > h[1] and dl < h[2], "daylight at %d is %.2f" % [h[0], dl])
+	var skies: Dictionary = {}
+	for i: int in 24:
+		var past: StateData = StateData.new()
+		for k: int in i:
+			past.outcomes[str(k)] = "x"
+		skies[City.weather(past)] = true
+	ok(skies.size() >= 4, "the weather changes: %s" % [skies.keys()])
+	for hour: int in [600, 1300]:
+		State.data.clock = hour
+		for place: String in ["seafront", "larks_hill", "street"]:
+			g.enter(place)
+			await until(func() -> bool: return walking() and State.data.scene_id == place, "%s at %s" % [place, Rules.format_time(hour)])
+			var about: Array = g.builder.people.values().filter(func(p: Person) -> bool: return p.visible)
+			var at: Dictionary = {}
+			for p: Person in about:
+				at[p.who] = p.position
+			await frames(240)
+			var moved: int = 0
+			for p: Person in about:
+				moved += 1 if p.position.distance_to(at[p.who]) > 0.8 else 0
+			ok(hour > 1200 or moved >= 1, "%d of %d people have somewhere to be" % [moved, about.size()])
 	g.pages.files()
 	await frames(3)
 	ok(buttons(g.pages.body).size() >= 1, "the tray opens")

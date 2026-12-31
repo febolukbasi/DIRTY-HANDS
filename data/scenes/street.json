@@ -906,7 +906,7 @@
    "at": [
     -20.0,
     0.0,
-    -46.2
+    -42.0
    ],
    "rot": -90.0
   },
@@ -1182,9 +1182,151 @@
     "fixed": true,
     "look": "Somebody's thrown out a perfectly good chair. It's facing my window."
    }
+  },
+  {
+   "m": "signpost",
+   "at": [
+    32.6,
+    0.06,
+    4.1
+   ],
+   "rot": 180.0,
+   "id": "sign_front",
+   "x": {
+    "name": "A signpost",
+    "fixed": true,
+    "look": "It says THE FRONT, 2 MILES. Somebody's added a question mark.",
+    "use": {
+     "label": "Drive out to the front",
+     "do": [
+      "time 12",
+      "goto seafront"
+     ],
+     "sound": "car_door"
+    }
+   }
+  },
+  {
+   "m": "signpost",
+   "at": [
+    -33.0,
+    0.06,
+    4.1
+   ],
+   "rot": 180.0,
+   "id": "sign_hill",
+   "x": {
+    "name": "A signpost",
+    "fixed": true,
+    "look": "It says LARKS HILL. There aren't any larks. It's very nearly not a hill.",
+    "use": {
+     "label": "Drive up to Larks Hill",
+     "do": [
+      "time 14",
+      "goto larks_hill"
+     ],
+     "sound": "car_door"
+    }
+   }
   }
  ],
  "people": [
+  {
+   "who": "corder",
+   "pose": "clasp",
+   "at": [
+    -24.0,
+    0,
+    -5.0
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "Miss Corder. She's saying sorry to the pigeons."
+    },
+    "hand_r": {
+     "say": "She's got a paper bag. It's crusts. She's cut them up small."
+    }
+   },
+   "when": [
+    "time>=7:30",
+    "time<18:40",
+    "!k_corder_hurt"
+   ]
+  },
+  {
+   "who": "tam",
+   "pose": "clasp",
+   "at": [
+    -20.0,
+    0,
+    5.2
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "He's counting steps under his breath. One two three, *turn*, two three."
+    }
+   },
+   "when": [
+    "time>=12:00",
+    "time<22:00",
+    "!k_tam_jailed",
+    {
+     "any": [
+      "!k_ch4",
+      "k_tam_free"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "porter",
+   "pose": "stand",
+   "at": [
+    20.0,
+    0,
+    -4.9
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "The night porter from the Exchange. He's on his way to work, and he's asleep."
+    }
+   },
+   "when": "time>=18:00"
+  },
+  {
+   "who": "gil",
+   "pose": "clasp",
+   "at": [
+    -38.0,
+    0,
+    4.7
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "He's looking at the pavement. He's never once found anything, and he's never once stopped."
+    },
+    "hand_l": {
+     "say": "Pennies. He's turning them over."
+    }
+   },
+   "when": [
+    "time>=7:00",
+    "time<23:30",
+    "!k_gil_jailed"
+   ]
+  },
   {
    "who": "pip",
    "pose": "pockets",
@@ -1238,6 +1380,132 @@
     3.4
    ],
    "yaw": 140.0
+  },
+  "seafront": {
+   "at": [
+    30.0,
+    0,
+    3.6
+   ],
+   "yaw": -110.0
+  },
+  "larks_hill": {
+   "at": [
+    -30.0,
+    0,
+    3.6
+   ],
+   "yaw": 110.0
+  }
+ },
+ "city": {
+  "loop": [
+   [
+    -46.6,
+    1.8
+   ],
+   [
+    46.6,
+    1.8
+   ],
+   [
+    46.6,
+    -45.8
+   ],
+   [
+    -46.6,
+    -45.8
+   ]
+  ],
+  "routes": {
+   "corder": [
+    [
+     -24,
+     -5.0
+    ],
+    [
+     -2.4,
+     -5.0
+    ],
+    [
+     -11.0,
+     -5.0
+    ],
+    [
+     -32,
+     -5.0
+    ]
+   ],
+   "tam": [
+    [
+     -20,
+     5.2
+    ],
+    [
+     4.2,
+     5.2
+    ],
+    [
+     20,
+     5.2
+    ],
+    [
+     36,
+     5.2
+    ],
+    [
+     20,
+     5.2
+    ]
+   ],
+   "porter": [
+    [
+     20,
+     -4.9
+    ],
+    [
+     34,
+     -4.9
+    ],
+    [
+     40.6,
+     -12
+    ],
+    [
+     40.6,
+     -34
+    ],
+    [
+     40.6,
+     -12
+    ],
+    [
+     34,
+     -4.9
+    ]
+   ],
+   "gil": [
+    [
+     -38,
+     4.7
+    ],
+    [
+     -22,
+     4.7
+    ],
+    [
+     -49.6,
+     4.7
+    ],
+    [
+     -49.6,
+     -20
+    ],
+    [
+     -49.6,
+     4.7
+    ]
+   ]
   }
  },
  "rain": {

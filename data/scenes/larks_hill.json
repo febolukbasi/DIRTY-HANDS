@@ -1,0 +1,529 @@
+{
+ "env": {
+  "sky": "#1c2a30",
+  "ambient": "#566a68",
+  "ambient_energy": 0.8,
+  "fog": 0.022,
+  "fog_color": "#9aaca4",
+  "exposure": 1.15
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    56.0,
+    14.0
+   ],
+   "h": 7.0,
+   "wall": "brick",
+   "floor": "cobble",
+   "wet_floor": true,
+   "trim": false,
+   "skip": [
+    "n",
+    "s",
+    "e",
+    "w"
+   ],
+   "open": []
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -16.0,
+    3.6,
+    -2.9
+   ],
+   "color": "#ffb46b",
+   "energy": 16.0,
+   "range": 12.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    3.6,
+    -2.9
+   ],
+   "color": "#ffb46b",
+   "energy": 16.0,
+   "range": 12.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    16.0,
+    3.6,
+    -2.9
+   ],
+   "color": "#ffb46b",
+   "energy": 16.0,
+   "range": 12.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.6,
+    2.2,
+    -6.4
+   ],
+   "color": "#ffb46b",
+   "energy": 6.0,
+   "range": 6.0,
+   "shadow": false
+  }
+ ],
+ "props": [
+  {
+   "m": "hallam_front",
+   "at": [
+    -13.0,
+    0.0,
+    -10.5
+   ],
+   "s": 0.82
+  },
+  {
+   "m": "hallam_front",
+   "at": [
+    7.5,
+    0.0,
+    -10.5
+   ],
+   "s": 0.82
+  },
+  {
+   "m": "house_b",
+   "at": [
+    23.0,
+    0.0,
+    -10.0
+   ]
+  },
+  {
+   "m": "house_b",
+   "at": [
+    -20.0,
+    0.0,
+    10.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "hallam_front",
+   "at": [
+    -4.0,
+    0.0,
+    10.5
+   ],
+   "rot": 180.0,
+   "s": 0.82
+  },
+  {
+   "m": "hallam_front",
+   "at": [
+    15.0,
+    0.0,
+    10.5
+   ],
+   "rot": 180.0,
+   "s": 0.82
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    -16.0,
+    0.06,
+    -3.1
+   ]
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    0.0,
+    0.06,
+    -3.1
+   ]
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    16.0,
+    0.06,
+    -3.1
+   ]
+  },
+  {
+   "m": "plant",
+   "at": [
+    -8.0,
+    0.9,
+    -5.4
+   ],
+   "s": 1.6
+  },
+  {
+   "m": "plant",
+   "at": [
+    -2.0,
+    0.9,
+    -5.4
+   ],
+   "s": 1.8
+  },
+  {
+   "m": "plant",
+   "at": [
+    13.0,
+    0.9,
+    -5.4
+   ],
+   "s": 1.6
+  },
+  {
+   "m": "plant",
+   "at": [
+    -11.0,
+    0.9,
+    5.4
+   ],
+   "s": 1.8
+  },
+  {
+   "m": "plant",
+   "at": [
+    6.0,
+    0.9,
+    5.4
+   ],
+   "s": 1.6
+  },
+  {
+   "m": "puddle",
+   "at": [
+    -6.0,
+    0.006,
+    0.8
+   ],
+   "s": 1.6
+  },
+  {
+   "m": "puddle",
+   "at": [
+    10.0,
+    0.006,
+    -0.6
+   ],
+   "s": 1.4
+  },
+  {
+   "m": "door",
+   "at": [
+    2.6,
+    0.03,
+    -5.22
+   ],
+   "id": "lisle_gate",
+   "x": {
+    "name": "The Lisles' gate",
+    "fixed": true,
+    "look": "I know this gate. It's got a squeak in it, somewhere about B flat.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       1.1,
+       0.1
+      ],
+      "r": 1.0,
+      "say": "There's a piano going, inside. He's playing with one hand, and somebody's telling him which notes.",
+      "when": "k_edmund_saved"
+     },
+     {
+      "at": [
+       0.0,
+       1.1,
+       0.1
+      ],
+      "r": 1.0,
+      "say": "There's a black ribbon on the knocker, and the milk's still out. She'll be listening for the gate. I don't touch it.",
+      "when": "k_edmund_dead"
+     },
+     {
+      "at": [
+       0.0,
+       1.1,
+       0.1
+      ],
+      "r": 1.0,
+      "say": "The curtains are drawn, and there's one lamp on.",
+      "when": [
+       "!k_edmund_saved",
+       "!k_edmund_dead"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "m": "signpost",
+   "at": [
+    -25.4,
+    0.06,
+    3.4
+   ],
+   "rot": 180.0,
+   "id": "sign_back2",
+   "x": {
+    "name": "A signpost",
+    "fixed": true,
+    "look": "CITY CENTRE. It's a bit apologetic about it.",
+    "use": {
+     "label": "Drive back to Constitution Street",
+     "do": [
+      "time 14",
+      "goto street"
+     ],
+     "sound": "car_door"
+    }
+   }
+  },
+  {
+   "m": "car",
+   "at": [
+    -23.4,
+    0.0,
+    1.6
+   ],
+   "rot": 90.0
+  }
+ ],
+ "people": [
+  {
+   "who": "gwen",
+   "pose": "cross",
+   "at": [
+    -20.0,
+    0,
+    -3.8
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "She's inspecting the hedges. She's got a tape measure."
+    }
+   },
+   "when": [
+    "time>=8:00",
+    "time<21:00"
+   ]
+  },
+  {
+   "who": "hugh",
+   "pose": "cross",
+   "at": [
+    16.0,
+    0,
+    3.9
+   ],
+   "look_at_player": true,
+   "yaw": -90.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "He's walking a dog that isn't there. He's still holding the lead."
+    }
+   },
+   "when": [
+    "time>=7:00",
+    "time<23:00",
+    "!k_penrose_jailed"
+   ]
+  }
+ ],
+ "on_enter": [
+  "silas: There are hedges up here. They're all the same height. There's a committee."
+ ],
+ "name": "Larks Hill",
+ "ambience": [
+  "rain_street"
+ ],
+ "music": "parlor",
+ "floor_sound": "wet",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   2.6
+  ],
+  "yaw": 0.0
+ },
+ "rain": {
+  "at": [
+   0.0,
+   9.0,
+   0.0
+  ],
+  "size": [
+   26.0,
+   20.0
+  ],
+  "follow": true
+ },
+ "city": {
+  "routes": {
+   "gwen": [
+    [
+     -20,
+     -3.8
+    ],
+    [
+     -4,
+     -3.8
+    ],
+    [
+     14,
+     -3.8
+    ],
+    [
+     -4,
+     -3.8
+    ]
+   ],
+   "hugh": [
+    [
+     16,
+     3.9
+    ],
+    [
+     -2,
+     3.9
+    ],
+    [
+     -18,
+     3.9
+    ],
+    [
+     -2,
+     3.9
+    ]
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "mat": "lawn",
+   "at": [
+    0.0,
+    -0.02,
+    -10.0
+   ],
+   "size": [
+    56.0,
+    0.16,
+    9.0
+   ]
+  },
+  {
+   "mat": "lawn",
+   "at": [
+    0.0,
+    -0.02,
+    10.0
+   ],
+   "size": [
+    56.0,
+    0.16,
+    9.0
+   ]
+  },
+  {
+   "mat": "stone_wet",
+   "at": [
+    0.0,
+    0.0,
+    -3.9
+   ],
+   "size": [
+    56.0,
+    0.12,
+    2.0
+   ]
+  },
+  {
+   "mat": "stone_wet",
+   "at": [
+    0.0,
+    0.0,
+    3.9
+   ],
+   "size": [
+    56.0,
+    0.12,
+    2.0
+   ]
+  },
+  {
+   "mat": "brick",
+   "at": [
+    0.0,
+    0.45,
+    -5.4
+   ],
+   "size": [
+    56.0,
+    0.9,
+    0.3
+   ]
+  },
+  {
+   "mat": "brick",
+   "at": [
+    0.0,
+    0.45,
+    5.4
+   ],
+   "size": [
+    56.0,
+    0.9,
+    0.3
+   ]
+  },
+  {
+   "mat": "brick",
+   "at": [
+    -28.0,
+    1.2,
+    0.0
+   ],
+   "size": [
+    0.4,
+    2.4,
+    12.0
+   ]
+  },
+  {
+   "mat": "brick",
+   "at": [
+    28.0,
+    1.2,
+    0.0
+   ],
+   "size": [
+    0.4,
+    2.4,
+    12.0
+   ]
+  }
+ ]
+}
