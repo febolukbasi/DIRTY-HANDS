@@ -117,7 +117,7 @@
    "m": "kettle",
    "at": [
     0.9,
-    0.92,
+    0.725,
     -1.9
    ],
    "rot": 30.0,
@@ -128,12 +128,21 @@
    }
   },
   {
-   "m": "base_unit",
+   "m": "side_table",
    "at": [
     0.9,
     0.0,
     -1.9
    ]
+  },
+  {
+   "m": "crate",
+   "at": [
+    1.9,
+    0.0,
+    -1.85
+   ],
+   "s": 0.8
   },
   {
    "m": "sink",
@@ -146,9 +155,9 @@
    "x": {
     "name": "The sink",
     "fixed": true,
-    "look": "A curtain round the bottom, on a wire.",
+    "look": "There's a crate under it, with everything she ever cleaned with.",
     "open": {
-     "label": "Look behind the curtain",
+     "label": "Look in the crate",
      "note": "tu_soda"
     }
    }

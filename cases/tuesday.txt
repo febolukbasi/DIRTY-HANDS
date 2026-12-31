@@ -15,7 +15,7 @@ tu_bulb: The bulb in the hall hasn't blown. I gave it half a turn, and it came o
 tu_slipper: One slipper, a gent's nine, on the hall floor. There are four pairs of boots here, all sevens, all resoled. No other slipper.
 tu_dent: Fresh dent on the inside of the hall door, as wide as a ladder's foot. The door opens inwards.
 tu_leaflet: "The Safe Home." Free, from the Vesper Mutual. Fig. 3, The Commonest Accident: a man, a stepladder, a slipper, a door. It's this hall. They've even got the rug right.
-tu_cups: Two cups, washed, with their handles both facing the same way. The other four don't match.
+tu_cups: Two cups, washed, with their handles both facing the same way. The third one doesn't.
 tu_watch: Mr Nye's watch, broken in the fall. Four o'clock exactly. Next door heard the bang over the pips.
 tu_policy_n: Mr Nye's policy. Raised from fifty pounds to four hundred, on the Tuesday before he died. Witness: P. Loam.
 tu_policy_t: Mrs Tolley's policy. Raised on the Tuesday before she died. Witness: P. Loam.
@@ -316,7 +316,10 @@ open s -1.4 fill=window_tall
 open n 1.9 fill=window_tall
 lamp 1.6,1.7,-1.9 e=2.8 r=5
 lamp -2.7,1.5,-1.9 e=1.8 r=4 id=hall_lamp
-lamp_ceiling 0,2.9,0.2 id=ceiling_bulb
+lamp_ceiling 0,2.9,0.2
+ when note:tu_bulb
+lamp_ceiling_off 0,2.9,0.2 id=ceiling_bulb
+ hide_when note:tu_bulb
  name The hall light
  fixed
  look It's off. That's why he was up there. That's what the report says, anyway.
@@ -335,7 +338,7 @@ stepladder 0.1,0.12,0.5 rx=84 rot=25 id=the_ladder
  d 0,1.2,0,0.45 note tu_ladder
 slipper_x 0.95,0.012,-0.35 rot=40 id=slipper
  name A slipper
- look Tartan. It's come off just where you'd draw it.
+ look Brown felt. It's come off just where you'd draw it.
  d 0,0.03,0,0.2 note tu_slipper
 stepladder 2.75,0,-2.2 rot=-90 s=0.95 id=old_ladder
  name An older stepladder
@@ -386,15 +389,16 @@ lamp 0,2.0,0.2 e=3.4 r=6
 fire -2.35,0.7,-0.9 e=1.6 r=3
 lamp_ceiling 0,2.7,0.2
 boiler -2.3,0,-1.0 rot=90 s=0.8
-kettle 0.9,0.92,-1.9 rot=30 id=kettle
+kettle 0.9,0.725,-1.9 rot=30 id=kettle
  name A kettle
  look The dent's new. It got here just after she did.
-base_unit 0.9,0,-1.9
+side_table 0.9,0,-1.9
+crate 1.9,0,-1.85 s=0.8
 sink 1.9,0,-1.9 id=sink
  name The sink
  fixed
- look A curtain round the bottom, on a wire.
- open Look behind the curtain | note tu_soda
+ look There's a crate under it, with everything she ever cleaned with.
+ open Look in the crate | note tu_soda
 floor_shine 1.55,0.004,1.0 rot=8 id=shine
  name The floor, by the door
  fixed

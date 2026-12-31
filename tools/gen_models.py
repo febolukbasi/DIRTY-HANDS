@@ -186,6 +186,8 @@ def lamp_floor(m):
 @model
 def lamp_ceiling(m): m.cyl('ink',0,0,-.9,.004,.9).lathe('enamel_green',[(.02,-.88),(.05,-.9),(.2,-1.02),(.205,-1.03),(.195,-1.025),(.05,-.91),(0,-.9)],seg=40).ball('bulb',0,0,-.98,.035,.035,.045)
 @model
+def lamp_ceiling_off(m): m.cyl('ink',0,0,-.9,.004,.9).lathe('enamel_green',[(.02,-.88),(.05,-.9),(.2,-1.02),(.205,-1.03),(.195,-1.025),(.05,-.91),(0,-.9)],seg=40).ball('china',0,0,-.98,.035,.035,.045)
+@model
 def lantern(m):
     m.cyl('iron_rust',0,0,0,.07,.03).cyl('iron_rust',0,0,.2,.06,.03,.02).cyl('glass_clear',0,0,.03,.052,.17).cyl('bulb',0,0,.05,.012,.05,.002)
     for i in range(4):

@@ -66,12 +66,18 @@
     "g_c212",
     "g_poole",
     "g_slip",
-    "g_fund"
+    "g_fund",
+    "g_table"
    ],
    "true": true
   }
  ],
  "tray": [
+  {
+   "id": "tuesday",
+   "label": "Gannet Row. Nothing unusual",
+   "blurb": "Two accidents. Rook's written \"so?\" on the front, and then crossed it out."
+  },
   {
    "id": "ninth_time",
    "label": "The Alhambra. Drowned, in front of an audience",
@@ -164,6 +170,18 @@
   {
    "when": "act:sawed_foot",
    "t": "...a spokesman for the city morgue said that all of the deceased were accounted for, and then, after a pause, that nearly all of all of them were."
+  },
+  {
+   "when": "k_tuesday_caught",
+   "t": "...the Vesper Mutual reports eleven falls in the home this year, against the usual fourteen. Nobody's quite sure what to do about it."
+  },
+  {
+   "when": "k_loam_free",
+   "t": "...and the Vesper Mutual will send a lady round, free of charge, to tell you how safe your home is. Tuesdays only."
+  },
+  {
+   "when": "k_bess_paid",
+   "t": "...a dressmaker's has opened on Cope Street. The bell's been taken off the door."
   }
  ],
  "obituary": [

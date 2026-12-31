@@ -129,7 +129,17 @@
     2.9,
     0.2
    ],
+   "when": "note:tu_bulb"
+  },
+  {
+   "m": "lamp_ceiling_off",
+   "at": [
+    0.0,
+    2.9,
+    0.2
+   ],
    "id": "ceiling_bulb",
+   "hide_when": "note:tu_bulb",
    "x": {
     "name": "The hall light",
     "fixed": true,
@@ -225,7 +235,7 @@
    "id": "slipper",
    "x": {
     "name": "A slipper",
-    "look": "Tartan. It's come off just where you'd draw it.",
+    "look": "Brown felt. It's come off just where you'd draw it.",
     "details": [
      {
       "at": [
