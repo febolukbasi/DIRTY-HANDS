@@ -55,7 +55,7 @@ func run() -> void:
 				tw.tween_property(ghost, "position", to, d / 1.7)
 				for s: int in int(d / 0.75):
 					tw.parallel().tween_callback(Sound.step.bind("stone")).set_delay(s * 0.44)
-				await tw.finished
+				await _stride(ghost, tw)
 		elif b == 1:
 			var i: int = ghost.bones["arm_l" if theory.get("hand", "right") == "left" else "arm_r"]
 			var rest: Quaternion = ghost.skel.get_bone_pose_rotation(i)
@@ -138,3 +138,19 @@ func _figure(who: String) -> Person:
 	for e: MeshInstance3D in p.eyes:
 		e.visible = false
 	return p
+
+
+## The figure walks like anybody else would.
+func _stride(ghost: Person, tw: Tween) -> void:
+	var m: Motion = Motion.new(ghost)
+	while tw.is_running():
+		m.walk = 1.0
+		m.phase += get_process_delta_time() * 6.4
+		m.pose_legs()
+		for s: String in ["arm_l", "arm_r"]:
+			ghost._bone(s, m.arm(s))
+		await get_tree().process_frame
+	m.walk = 0.0
+	m.pose_legs()
+	for s: String in ["arm_l", "arm_r"]:
+		ghost._bone(s, Vector3.ZERO)

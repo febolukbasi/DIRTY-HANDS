@@ -288,6 +288,7 @@ def build(pid,L,pname,out):
         B[n]=(np.array(a,float),np.array(b,float))
     bone('hips',J['pel'],J['pel']+np.array([0,.1,0])); bone('chest',J['pel']+np.array([0,.12*s,0]),J['neck'],'hips'); bone('neck',J['neck'],J['head']-np.array([0,.04,0]),'chest'); bone('head',J['head']-np.array([0,.06,.02]),J['head']+np.array([0,.1,-.02]),'neck')
     for q in'lr': bone('arm_'+q,S['sh_'+q],S['el_'+q],'chest'); bone('fore_'+q,S['el_'+q],S['wr_'+q],'arm_'+q); d=S['wr_'+q]-S['el_'+q]; bone('hand_'+q,S['wr_'+q],S['wr_'+q]+d/np.linalg.norm(d)*.08,'fore_'+q)
+    for q in'lr': bone('thigh_'+q,S['hip_'+q],S['kn_'+q],'hips'); bone('shin_'+q,S['kn_'+q],S['an_'+q],'thigh_'+q)
     bpy.ops.object.mode_set(mode='OBJECT')
     for i,n in enumerate(('person_skin','person_cloth','person_hair')): bpy.data.materials.new(n)
     def add(name,mat,v,f,c,weights=None,keys=None,parent_bone=None):
@@ -310,8 +311,8 @@ def build(pid,L,pname,out):
         n=0;fs=[]
         for p in ps: fs.append(p[2]+n); n+=len(p[1])
         v=np.concatenate([p[1] for p in ps]);f=np.concatenate(fs);c=np.concatenate([p[3] for p in ps]); W={}
-        seg={'hips':cap(v,J['pel']-np.array([0,.6 if pname[:3]!='sit' else .1,0]),J['pel'],.12),'chest':cap(v,J['pel']+np.array([0,.2*s,0]),J['neck']-np.array([0,.08,0]),.13)}
-        for q in'lr': seg['arm_'+q]=cap(v,S['sh_'+q]+(S['el_'+q]-S['sh_'+q])*.2,S['el_'+q],.055); seg['fore_'+q]=cap(v,S['el_'+q],S['wr_'+q],.05); seg['hips']=np.minimum(seg['hips'],np.minimum(cap(v,S['hip_'+q],S['kn_'+q],.09),cap(v,S['kn_'+q],S['an_'+q],.07)))
+        seg={'hips':cap(v,J['pel']-np.array([0,.02,0]),J['pel'],.13),'chest':cap(v,J['pel']+np.array([0,.2*s,0]),J['neck']-np.array([0,.08,0]),.13)}
+        for q in'lr': seg['arm_'+q]=cap(v,S['sh_'+q]+(S['el_'+q]-S['sh_'+q])*.2,S['el_'+q],.055); seg['fore_'+q]=cap(v,S['el_'+q],S['wr_'+q],.05); h_,k_,a_=S['hip_'+q],S['kn_'+q],S['an_'+q]; seg['thigh_'+q]=cap(v,h_+(k_-h_)*.22,k_,.08); seg['shin_'+q]=np.minimum(cap(v,k_+(a_-k_)*.08,a_,.06),cap(v,a_-np.array([0,.05,0]),a_+np.array([0,-.05,.13]),.045))
         E={k:np.exp(-np.maximum(d,-.02)/.022) for k,d in seg.items()}; T=sum(E.values())+1e-9; W={k:e/T for k,e in E.items()}
         add({'cloth':'body','skin':'legs'}.get(mat,'mesh_'+mat),'person_'+('cloth' if mat=='cloth' else 'skin'),v,f,c,W)
     H=J['head']; to=lambda p:p*hs+H

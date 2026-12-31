@@ -40,6 +40,8 @@ var ghost: bool = false
 var setup_done: bool = false
 var pushed: Dictionary = {}
 var owed: float = 0.0
+var motion: Motion
+var solids: Array[RID] = []
 
 
 func setup(d: Dictionary) -> void:
@@ -68,7 +70,7 @@ func setup(d: Dictionary) -> void:
 			mi.set_surface_override_material(i, _material(src))
 		if mi.mesh.get_blend_shape_count() > 0:
 			faces.append(mi)
-	for b: String in ["hips", "chest", "neck", "head", "arm_l", "arm_r", "fore_l", "fore_r", "hand_l", "hand_r"]:
+	for b: String in ["hips", "chest", "neck", "head", "arm_l", "arm_r", "fore_l", "fore_r", "hand_l", "hand_r", "thigh_l", "thigh_r", "shin_l", "shin_r"]:
 		bones[b] = skel.find_bone(b)
 	_eyes()
 	_regions()
@@ -235,7 +237,11 @@ func tell(t: String) -> void:
 		"eyes_wide": _pose_face({"brow_up": 0.9}, 1.4); lid = -0.35
 		"breath_hold": held_breath = 2.6; _pose_face({"press": 0.4}, 2.2)
 		"shoulders_up": shoulders_goal = 1.0; _pose_face({"brow_down": 0.6}, 2.0)
-		"hand_still": held_breath = 0.8; blink_t = 3.5
+		"hand_still":
+			held_breath = 0.8
+			blink_t = 3.5
+			if motion != null:
+				motion.freeze(3.2)
 		"blink_fast": blink_rate = 5.0
 		"lip_press": _pose_face({"press": 1.0}, 1.8)
 		"lean_back": lean_goal = -1.0
@@ -266,6 +272,9 @@ func _process(dt: float) -> void:
 		if dead:
 			_apply_dead()
 		return
+	if motion == null:
+		motion = Motion.new(self)
+	motion.update(dt)
 	# Breath
 	held_breath = maxf(0.0, held_breath - dt)
 	if held_breath <= 0.0:
@@ -280,7 +289,10 @@ func _process(dt: float) -> void:
 		var sg: float = 1.0 if s == "l" else -1.0
 		var i: int = bones["arm_" + s]
 		skel.set_bone_pose_position(i, skel.get_bone_rest(i).origin + skel.get_bone_global_rest(bones["chest"]).basis.inverse() * Vector3(0, 0.004 * br + 0.028 * shoulders, 0))
-		_bone("fore_" + s, Vector3(0.014 * sin(time * 0.7 + sg), 0, 0.01 * sin(time * 0.43 + sg)))
+		_bone("arm_" + s, motion.arm("arm_" + s))
+		_bone("fore_" + s, motion.arm("fore_" + s) + Vector3(0.014 * sin(time * 0.7 + sg), 0, 0.01 * sin(time * 0.43 + sg)))
+		_bone("hand_" + s, motion.arm("hand_" + s))
+	motion.pose_legs()
 	# Looking
 	gaze_hold = maxf(0.0, gaze_hold - dt)
 	if gaze_hold <= 0.0:

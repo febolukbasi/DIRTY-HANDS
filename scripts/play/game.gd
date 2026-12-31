@@ -320,6 +320,11 @@ func _people(dt: float) -> void:
 		if p.data.get("look_at_player", false) and d < 4.5:
 			want = 1.0 if talk_ui.npc == id else 0.55 + 0.45 * sin(time * 0.21 + hash(id) % 7)
 		p.attention = lerpf(p.attention, clampf(want, 0.0, 1.0), 1.0 - exp(-dt * 2.0))
+		if p.motion != null:
+			var with_me: bool = talk_ui.npc == id
+			p.motion.wander(dt, player.global_position, with_me or mode != Mode.WALK)
+			if with_me and p.motion.walk <= 0.0 and is_nan(p.motion.turn_to):
+				p.motion.face(player.global_position)
 		if p.data.get("auto_talk", false) and d < 2.6 and mode == Mode.WALK and not st().flags.has("met_" + id):
 			talk_ui.start(id)
 

@@ -57,6 +57,7 @@ func _ready() -> void:
 			part = s.substr(5)
 	g = (load("res://scenes/main.tscn") as PackedScene).instantiate() as Game
 	add_child(g)
+	Motion.roam = part == "motion"
 	await frames(3)
 	if DB.cases.has(part) and part not in ["opening"]:
 		await tour(part)
@@ -64,6 +65,52 @@ func _ready() -> void:
 		await call(part)
 	print("DRIVE ", part, " ", "FAILED %d" % fails if fails > 0 else "PASSED")
 	get_tree().quit(1 if fails > 0 else 0)
+
+
+## People stretch their legs: they set off, get somewhere clear, and come back. They never do it while spoken to.
+func motion() -> void:
+	var moved: int = 0
+	for sc: String in ["acre_office", "chess_club", "wardrobe_room", "station"]:
+		State.new_game()
+		State.data.begin_case("house_arrest", DB.cases["house_arrest"])
+		g._connect()
+		g.pages.close()
+		g.enter(sc)
+		await until(walking, sc)
+		g.player.set_physics_process(false)
+		g.player.global_position = Vector3(40, 0, 40)
+		var from: Dictionary = {}
+		for id: String in g.builder.people:
+			from[id] = (g.builder.people[id] as Person).position
+		var went: Dictionary = {}
+		for i: int in 60 * 70:
+			await get_tree().process_frame
+			for id: String in g.builder.people:
+				var p: Person = g.builder.people[id]
+				if p.visible and p.position.distance_to(from[id]) > 0.7:
+					went[id] = true
+				ok_quiet(p.position.distance_to(from[id]) < 3.6 and absf(p.position.y - (from[id] as Vector3).y) < 0.01, "%s wandered off in %s" % [id, sc])
+		print("      %s: %s went for a walk" % [sc, went.keys()])
+		moved += went.size()
+	ok(moved >= 4, "people walk about: %d" % moved)
+	var who: Person = g.builder.people.values()[0]
+	who.talking = 1.0
+	var most: float = 0.0
+	for i: int in 600:
+		who.talking = 1.0
+		await get_tree().process_frame
+		if who.motion != null:
+			for k: String in who.motion.hands:
+				most = maxf(most, (who.motion.hands[k] as Vector3).length())
+	ok(most > 0.1, "hands move with the words: %.2f" % most)
+	who.tell("hand_still")
+	await frames(90)
+	ok(who.motion.want.is_empty(), "and stop when it matters")
+
+
+func ok_quiet(c: bool, what: String) -> void:
+	if not c:
+		ok(false, what)
 
 
 func walking() -> bool:

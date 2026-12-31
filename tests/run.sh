@@ -5,10 +5,10 @@ run() { mkdir -p $T/$1; XDG_DATA_HOME=$T/$1 timeout 115 godot --headless --fixed
 run logic res://tests/logic.tscn &
 EXTRA=$(ls cases/*.txt 2>/dev/null | xargs -n1 basename | sed "s/.txt//;/^home$/d")
 python3 tools/build_cases.py >$T/build.log || { cat $T/build.log; exit 1; }; grep "^  " $T/build.log
-for p in opening laundry morgue court reach hub $EXTRA; do run $p res://tests/drive.tscn -- part=$p &
+for p in opening laundry morgue court reach hub motion $EXTRA; do run $p res://tests/drive.tscn -- part=$p &
   while [ $(jobs -rp | wc -l) -ge 6 ]; do sleep .2; done; done
 wait; bad=0
-for l in logic opening laundry morgue court reach hub $EXTRA; do
+for l in logic opening laundry morgue court reach hub motion $EXTRA; do
   grep -hE "outcomes over|LOGIC|DRIVE" $T/$l.log; grep -hE "^FAIL|SCRIPT ERROR|WARNING: No " -A1 $T/$l.log | sort | uniq -c | sort -rn | head -14
   grep -qE "(LOGIC|DRIVE).*PASSED" $T/$l.log && ! grep -qE "SCRIPT ERROR" $T/$l.log || { echo "^^ $l"; bad=1; }
 done; exit $bad
