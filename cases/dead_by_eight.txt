@@ -293,6 +293,18 @@ person hugh cross 1.1,-0.1 yaw=-20
  head He's bitten the inside of his cheek. He's trying not to say something twice.
  hand_l Clean, dry, cracked at the knuckles. A man who washes for a living.
  chest Lilies, in his buttonhole. No. A sprig of something. Coral's garden.
+@recon
+{"scene":"larch_kitchen",
+"truth":{"who": "tull", "door": "shed", "as": "hers", "after": "before"},
+"slots":[{"id": "who", "ask": "Who put it in the tea?", "options": [["hugh", "Hugh Penrose"], ["coral", "Coral Tull"], ["tull", "Ambrose Tull"]]}, {"id": "door", "ask": "Where did it come from?", "options": [["shop", "Penrose's shelf"], ["shed", "The tin in the shed"], ["pot", "The teapot. It was in the pot"]]}, {"id": "as", "ask": "Whose cup was it meant for?", "options": [["his", "His"], ["hers", "Hers"], ["any", "Whoever drank first"]]}, {"id": "after", "ask": "When was the statement typed?", "options": [["before", "Before the tea was made"], ["ill", "When he began to feel it"], ["other", "It wasn't him that typed it"]]}],
+"misfits":[{"when": {"door": "shop"}, "beat": 0, "show": "back", "text": "It comes in from the shop, in a pocket. In the shed there's a tin already, with fresh scrapes in it, level, like a man measuring."}, {"when": {"door": "pot"}, "beat": 0, "show": "cups", "text": "It goes in the pot. Then two people pour from it and drink, and two people are dying. There's only the one."}, {"when": {"who": "hugh"}, "beat": 1, "show": "hall", "text": "Hugh stands there with his hat on, being brave. The tray's on the far side of the room. He never goes near it."}, {"when": {"who": "coral"}, "beat": 1, "show": "book", "text": "Coral measures it out. But the sum's in the margin of his library book, and it's for somebody of nine stone. She's worked out her own dose."}, {"when": {"as": "his"}, "beat": 1, "show": "cups", "text": "Three sugars go in after it. He's taken no sugar for four years. Nobody who wanted him to finish it would've done that."}, {"when": {"as": "any"}, "beat": 1, "show": "cups", "text": "It doesn't matter who. Then why's there a sum, and why does it only come out right for one of them?"}, {"when": {"after": "ill"}, "beat": 2, "show": "paper", "text": "He feels it, and he sits down and types the time. 11.15, this morning. Nobody's been poisoned yet. Nobody's put the kettle on."}, {"when": {"after": "other"}, "beat": 2, "show": "paper", "text": "Somebody else types it for him. Then he says it to me, twice, and doesn't drop a word. You only know a thing like that if you wrote it."}],
+"paths":{"shed": [[2.8, 0, 1.4], [2.0, 0, 0.2], [1.0, 0, -1.35]], "shop": [[-2.7, 0, 1.4], [-1.5, 0, -0.6], [-0.9, 0, -1.3], [0.8, 0, -1.35]], "pot": [[-2.7, 0, 1.4], [-1.5, 0, -0.6], [-0.9, 0, -1.3], [0.8, 0, -1.35]]},
+"figures":{"tull": "tull_late"},
+"poses":{"hugh": "cross", "coral": "clasp", "tull_late": "stand"},
+"sounds":{"before": "put_down", "ill": "put_down", "other": "put_down"},
+"beats":[{"cam": [-1.4, 1.8, 1.7], "look": [1.2, 1.1, -0.9]}, {"cam": [-0.4, 1.6, -0.7], "look": [0.9, 1.1, -1.9]}, {"cam": [1.3, 1.6, 1.6], "look": [0.2, 0.8, 0.3]}],
+"marks":{"back": [[1.4, 1.6, -0.2], [3.1, 1.1, 1.4]], "cups": [[1.1, 1.45, -1.1], [0.85, 0.88, -2.2]], "hall": [[-0.8, 1.6, 0.2], [-3.0, 1.2, 1.4]], "book": [[-1.7, 1.5, 0.1], [-2.9, 1.05, -0.45]], "paper": [[0.6, 1.4, 1.3], [0.2, 0.76, 0.4]]},
+"fits":{"text": "Nothing argues. He types it, he measures it, and he sets out two cups. Then Hugh comes to the door and they have it out, and the tea gets cold, and he picks up the wrong one. He even takes the sugar. He was being polite.", "do": ["set recon_fits"]}}
 @hearing larch_kitchen
 guilty tull
 words ask | They stand round the kitchen table. The clock is very loud. "Go on," says Rook.

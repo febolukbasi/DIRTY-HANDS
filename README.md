@@ -40,7 +40,8 @@ Nothing tells you what matters. Look closely, write it down, then tick notes aga
 - [x] The main story, all eight chapters, including the offer
 - [x] Eleven endings, and a last obituary made from what you did
 - [x] People walk about, turn to you, and use their hands when they talk
-- [ ] Staged theories for five of the older small cases (the other cases have them)
+- [x] Staged theories in every small case
+- [x] Set dressing: small things, furniture and wear in every room and street
 - [ ] The rest of the city: driving to case locations, traffic, people with routines, day and night, changing weather
 
 ## Test on your own PC

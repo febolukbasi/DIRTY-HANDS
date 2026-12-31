@@ -38,7 +38,7 @@ Rendered: scripted camera shots through software Vulkan, inspected by eye.
 ## Where to pick up (saved 30 Dec, 21:10 UTC)
 - Done: opening, all twelve smaller cases (House Arrest, The Ninth Time, Dead by Eight, Every Clock in the Grand, Low Season, One More Outside, Something Borrowed, Berth Eleven, Twelve Angry Exhibits, By Hand, Regrets Only, The Lost Property Office), apartment, wall, station, a city block, driving, pause anywhere.
 - New cases are one text file each in `cases/`, compiled by `tools/build_cases.py`. Then run `gen_models.py` / `gen_people.py` for new names, `godot --headless --import`, `tests/run.sh`. Add the case to `tray` in `data/main.json`. `tests/run.sh` picks new cases up by itself.
-- Known gaps: The Ninth Time, Dead by Eight, Every Clock, Low Season and One More Outside have no staged reconstruction yet (add `@recon` with a `truth`, as in `cases/borrowed.txt`; the tests then try every theory). `k_guest_page` and `k_chair_moved` are set in `cases/home.txt` after two and four closed cases: chapter 2 should take that over. Pictures of the staged reconstruction, newspaper, lock and saw screens have never been looked at.
+- Known gaps: `k_guest_page` and `k_chair_moved` are set in `cases/home.txt` after two and four closed cases: chapter 2 should take that over. Pictures of the staged reconstruction, newspaper, lock and saw screens have never been looked at.
 - Next: follow `docs/ROADMAP.md` in order, but only after the player says go.
 - Commit and push after every case, and at least every 30 minutes (player's request).
 

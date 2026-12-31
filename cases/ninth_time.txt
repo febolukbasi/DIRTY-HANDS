@@ -315,6 +315,18 @@ person leonard clasp 0.2,0.9 yaw=160
 person lottie clasp -1.4,0.2 yaw=70
  head She's done her crying in one eye at a time, to save the paint.
  hand_l Holding a padlock. She doesn't know she's still got it.
+@recon
+{"scene":"stage",
+"truth":{"who": "leonard", "door": "wax", "as": "pike", "after": "swap"},
+"slots":[{"id": "who", "ask": "Who was at the cabinet?", "options": [["leonard", "The double"], ["lottie", "Lottie Vane"], ["kirk", "Barnaby Kirk"]]}, {"id": "door", "ask": "What stopped the catch?", "options": [["cold", "The cold. He never reached it"], ["wax", "Candle wax"], ["rust", "Rust, and nineteen years"]]}, {"id": "as", "ask": "Who's in the tailcoat?", "options": [["oz", "The Great Ozimund"], ["pike", "Leonard Pike"], ["other", "Somebody we haven't met"]]}, {"id": "after", "ask": "And then?", "options": [["weep", "Stood in the wings and wept"], ["swap", "Put on another man's name"], ["ran", "Went out by the stage door"]]}],
+"misfits":[{"when": {"door": "cold"}, "beat": 0, "show": "catch", "text": "He goes in, and the cold takes him. The catch is still stuck fast, and nobody's touched it. A cramp doesn't do that to brass."}, {"when": {"door": "rust"}, "beat": 0, "show": "catch", "text": "It's rusted. But at six o'clock Kirk puts one finger on it, and it opens like a drawer."}, {"when": {"who": "lottie"}, "beat": 1, "show": "ladder", "text": "Lottie goes up the ladder to drown a man she'd thrown a dove at. She goes past his left ear on the way. She'd have known it anywhere. She'd have stopped."}, {"when": {"who": "kirk"}, "beat": 1, "show": "catch", "text": "Kirk waxes the catch. Then he tells me that it worked perfectly at six, and there goes the only story that would've saved him."}, {"when": {"as": "oz"}, "beat": 2, "show": "body", "text": "It's Ozimund. Then he's grown another man's ears since the poster was taken, and a ridge across both palms from hanging off a bar."}, {"when": {"as": "other"}, "beat": 2, "show": "body", "text": "A stranger drowns. Then there's nobody left who knows how to get into the box, and he's got the bruises from getting into it."}, {"when": {"after": "weep"}, "beat": 2, "show": "wings", "text": "He stands and weeps, and he's Leonard Pike. A tray goes over somewhere. Leonard Pike takes a bow."}, {"when": {"after": "ran"}, "beat": 2, "show": "wings", "text": "He goes out into the rain. Everybody who was here at ten is still here, asking when they can go home."}],
+"paths":{"cold": [[4.6, 0, 1.3], [3.0, 0, -0.3], [1.0, 0, -0.7]], "wax": [[4.6, 0, 1.3], [3.0, 0, -0.3], [1.0, 0, -0.7]], "rust": [[4.6, 0, 1.3], [3.0, 0, -0.3], [1.0, 0, -0.7]]},
+"figures":{},
+"poses":{"leonard": "clasp", "lottie": "clasp", "kirk": "cross"},
+"sounds":{"weep": "creak", "swap": "open", "ran": "open"},
+"beats":[{"cam": [2.6, 1.8, 3.6], "look": [1.6, 1.2, -1.2]}, {"cam": [1.8, 1.9, 1.4], "look": [0.4, 1.4, -1.4]}, {"cam": [1.6, 1.7, 3.4], "look": [-0.2, 0.3, 1.4]}],
+"marks":{"catch": [[0.5, 2.2, -0.1], [-0.6, 1.8, -1.6]], "ladder": [[0.4, 1.6, 0.6], [1.6, 1.0, -2.4]], "body": [[0.6, 1.4, 2.8], [-0.3, 0.2, 1.3]], "wings": [[1.6, 1.6, 0.4], [4.6, 1.3, 1.4]]},
+"fits":{"text": "Nothing argues. He goes up with a candle in his pocket. He comes down as somebody with no debts at all. It's the best trick that he ever did, and he can't tell anyone.", "do": ["set recon_fits"]}}
 @hearing stage
 guilty leonard
 words ask | The house lights come up a third. Four people on a wet stage, and one lying down. "Well?" says Rook. "Who?"

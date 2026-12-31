@@ -137,7 +137,7 @@ func _right() -> void:
 		for q: String in st.beliefs:
 			var c: Dictionary = Deduction.find(game.case(), st.beliefs[q])
 			right.add_child(Look.label("* " + str(c.get("statement", "")), 32, "hand", Color("#27384a"), 560))
-	if game.case().has("recon") and game.case()["recon"]["scene"] == st.scene_id and st.beliefs.size() >= 2:
+	if game.case().has("recon") and game.case()["recon"]["scene"] == st.scene_id and st.beliefs.size() >= 2 and Rules.check(game.case()["recon"].get("when", ""), st):
 		right.add_child(Look.choice("\nStage it. Walk it through.", 34, func() -> void:
 			root.visible = false
 			game.pages.reconstruct(), "hand", Look.RED))

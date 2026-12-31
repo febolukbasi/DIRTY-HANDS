@@ -203,7 +203,9 @@ def compile(path):
             c['hearing']=H
         elif k=='seeds': c['seeds']=[effs(l) for l in ls]
         elif k=='chess': c['chess']=json.loads('\n'.join(ls))
-        elif k=='recon': c['recon']=json.loads('\n'.join(ls))
+        elif k=='recon':
+            c['recon']=json.loads('\n'.join(ls))
+            if 'when' in c['recon']: c['recon']['when']=cond(c['recon']['when'])
         else: die('unknown section '+k)
     for w,t in tk.items():
         if t['nerve']<50: c.setdefault('begin',[]).insert(0,f"add nerve_{w} {t['nerve']}")

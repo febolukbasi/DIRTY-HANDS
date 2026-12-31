@@ -2,7 +2,8 @@
  "name": "Clara Hallam",
  "voice": "alto_low",
  "poses": [
-  "sit"
+  "sit",
+  "stand"
  ],
  "look": {
   "sex": "f",

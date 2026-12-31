@@ -19,7 +19,7 @@ Commit and push after every numbered item. Each one leaves the game playable, so
 | 8 | Main chapters 5-8 | 1 h | all three routes reach the last chapter |
 | 9 | Endings and Silas's final obituary | 45 min | the test robot reaches every ending |
 | 10 | City: driving to cases, traffic, routines, day/night, weather | 1 h | a drive across town without a loading stall |
-| 11 | Staging for the five older cases | 30 min | every theory tried, only the true one fits |
+| 11 (done) | Staging for the five older cases | 30 min | every theory tried, only the true one fits |
 | 12 | Better textures if the hosts get allowed, Windows build, polish | 30 min | build made; player tests it |
 | 13 | Extra cases 13-24 and the ideas below | 6 h | one at a time |
 

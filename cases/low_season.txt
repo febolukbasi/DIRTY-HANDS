@@ -283,6 +283,19 @@ person gantz cross 1.2,-0.4 yaw=-60
 person perdita clasp -0.6,1.2 yaw=120
  head Cheap gold hoops, good eyes.
  chest She's brought two flasks. The second one says WILF.
+@recon
+{"scene":"ghost_train",
+"truth":{"who": "wilf", "door": "car", "as": "rod", "after": "sent"},
+"slots":[{"id": "who", "ask": "Who put him up there?", "options": [["gantz", "Florence Gantz"], ["wilf", "Wilf Tansy"], ["perdita", "Madame Perdita"]]}, {"id": "door", "ask": "What killed him?", "options": [["rope", "The rope"], ["spanner", "A spanner"], ["car", "Car three"]]}, {"id": "as", "ask": "What was behind it?", "options": [["rod", "Something that wasn't mended"], ["row", "A quarrel about wages"], ["luck", "Nothing. He was careless"]]}, {"id": "after", "ask": "Who wrote the letters?", "options": [["self", "He did, before"], ["kept", "Wilf did, for the money"], ["sent", "Wilf did, and sent the money on"]]}],
+"misfits":[{"when": {"door": "rope"}, "beat": 0, "show": "head", "text": "He hangs, and nothing ever touches the back of his head. Something did."}, {"when": {"door": "spanner"}, "beat": 0, "show": "car", "text": "The spanner comes down. It leaves a dent the shape of a spanner. The one he's got is low down, and long, and curved, and there's something in here with the same curve."}, {"when": {"as": "row"}, "beat": 1, "show": "car", "text": "They quarrel about the wages. But nobody had touched his wages yet. That only starts the Friday after."}, {"when": {"as": "luck"}, "beat": 1, "show": "car", "text": "He's careless. He's so careless that he asked for a new brake rod, in writing, and was told no."}, {"when": {"who": "gantz"}, "beat": 1, "show": "head", "text": "Mrs Gantz hangs him up herself, and goes back to her tickets. Then somebody else comes every day with a duster and a tin of wax, and she's never bought a tin of wax in her life."}, {"when": {"who": "perdita"}, "beat": 1, "show": "head", "text": "Perdita looks up, and there's the gold tooth. She'd know it anywhere. You'd have heard her in Harrow."}, {"when": {"after": "self"}, "beat": 2, "show": "head", "text": "He writes them himself. Eleven, from May to October, from up there, and he's changed hands."}, {"when": {"after": "kept"}, "beat": 2, "show": "door", "text": "Wilf keeps the four pounds. Then there are the stubs, one a week, all made out to somebody's mother."}],
+"paths":{"rope": [[4.9, 0, 0.4], [1.8, 0, 0.1], [-1.3, 0, -0.6]], "spanner": [[4.9, 0, 0.4], [1.8, 0, 0.1], [-1.3, 0, -0.6]], "car": [[4.9, 0, 0.4], [1.8, 0, 0.1], [-1.3, 0, -0.6]]},
+"figures":{},
+"poses":{"gantz": "cross", "wilf": "clasp", "perdita": "clasp"},
+"sounds":{"self": "put_down", "kept": "put_down", "sent": "put_down"},
+"beats":[{"cam": [1.6, 1.8, 0.7], "look": [-1.4, 1.2, -0.9]}, {"cam": [0.6, 1.6, 0.4], "look": [-1.5, 1.4, -1.5]}, {"cam": [-0.2, 1.6, 0.3], "look": [-1.6, 1.5, -1.6]}],
+"marks":{"head": [[-0.9, 1.7, -0.5], [-1.6, 1.6, -1.6]], "car": [[-2.9, 1.5, -0.1], [-4.4, 0.5, 1.25]], "door": [[3.0, 1.6, 0.6], [5.8, 1.2, 1.4]]},
+"fits":{"text": "Nothing argues. It's ten seconds, and it's nobody's plan. Then a man who tears tickets carries his best friend up a ladder, because somebody told him to, just till morning. He straightens his collar for him.", "do": ["set recon_fits"]},
+"when":"believe:is_dickie / believe:prop_man"}
 @hearing ghost_train
 guilty gantz
 words ask | The lights come up on ten bad ghosts and a good one. Nobody's screaming. "All right," says Rook. "Who did this to him?"

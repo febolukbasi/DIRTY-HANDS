@@ -163,6 +163,329 @@
  "clock": "16:20",
  "card": "Old Mrs Hallam wants a thief caught. Bread, candles, one good blanket, three library books. She'd like it done before supper.",
  "start_scene": "hallam_garden",
+ "recon": {
+  "scene": "hallam_landing",
+  "truth": {
+   "who": "clara",
+   "door": "case",
+   "as": "inside",
+   "after": "hunt"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who takes the bread?",
+    "options": [
+     [
+      "dora",
+      "Dora Finch"
+     ],
+     [
+      "clara",
+      "Clara Hallam"
+     ],
+     [
+      "edwin",
+      "Edwin Hallam"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Where does it go?",
+    "options": [
+     [
+      "out",
+      "Down the stairs and out"
+     ],
+     [
+      "beds",
+      "Into one of the bedrooms"
+     ],
+     [
+      "case",
+      "Behind the bookcase"
+     ]
+    ]
+   },
+   {
+    "id": "as",
+    "ask": "What shuts the wall?",
+    "options": [
+     [
+      "nailed",
+      "Nails. It's boarded up"
+     ],
+     [
+      "outside",
+      "A key, on this side"
+     ],
+     [
+      "inside",
+      "Whoever's in there"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And Edwin?",
+    "options": [
+     [
+      "bread",
+      "He's worried about the bread"
+     ],
+     [
+      "grief",
+      "He's given her up"
+     ],
+     [
+      "hunt",
+      "He's looking for her"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "out"
+    },
+    "beat": 0,
+    "show": "case",
+    "text": "It goes down the stairs and out. Up here, the back of the bookcase is still warm. Nobody lights a fire for a wall."
+   },
+   {
+    "when": {
+     "door": "beds"
+    },
+    "beat": 0,
+    "show": "doors",
+    "text": "Four doors. I've been along them twice. It was a fifth window where the curtain moved."
+   },
+   {
+    "when": {
+     "who": "dora"
+    },
+    "beat": 1,
+    "show": "stairs",
+    "text": "Dora helps herself. Then she lays two trays, in the passage, where anyone can see, for a woman who eats downstairs."
+   },
+   {
+    "when": {
+     "who": "edwin"
+    },
+    "beat": 1,
+    "show": "stairs",
+    "text": "Edwin takes his own mother's bread, and then has her write to the police about it."
+   },
+   {
+    "when": {
+     "as": "nailed"
+    },
+    "beat": 1,
+    "show": "scrape",
+    "text": "It's boarded up. And every night something wears another hair's breadth off the floor, in a quarter of a circle."
+   },
+   {
+    "when": {
+     "as": "outside"
+    },
+    "beat": 1,
+    "show": "case",
+    "text": "Somebody locks it from the landing. There's no lock. There's a shelf of sermons, and it swings when it's asked."
+   },
+   {
+    "when": {
+     "after": "bread"
+    },
+    "beat": 2,
+    "show": "stairs",
+    "text": "He's worried about the bread. He's got a detective's card in his pocketbook, and it isn't for a loaf."
+   },
+   {
+    "when": {
+     "after": "grief"
+    },
+    "beat": 2,
+    "show": "stairs",
+    "text": "He's given her up. He broke a door last month, giving her up."
+   }
+  ],
+  "paths": {
+   "case": [
+    [
+     -4.4,
+     0,
+     1.0
+    ],
+    [
+     -1.4,
+     0,
+     -0.6
+    ],
+    [
+     1.8,
+     0,
+     -0.7
+    ],
+    [
+     3.4,
+     0,
+     -1.2
+    ]
+   ],
+   "out": [
+    [
+     3.4,
+     0,
+     -1.2
+    ],
+    [
+     1.4,
+     0,
+     -0.7
+    ],
+    [
+     -1.4,
+     0,
+     -0.6
+    ],
+    [
+     -4.4,
+     0,
+     1.0
+    ]
+   ],
+   "beds": [
+    [
+     -4.4,
+     0,
+     1.0
+    ],
+    [
+     -1.4,
+     0,
+     -0.6
+    ],
+    [
+     -0.4,
+     0,
+     -1.5
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "dora": "clasp",
+   "clara": "stand",
+   "edwin": "cross"
+  },
+  "sounds": {
+   "bread": "open",
+   "grief": "creak",
+   "hunt": "creak"
+  },
+  "beats": [
+   {
+    "cam": [
+     4.4,
+     1.8,
+     1.2
+    ],
+    "look": [
+     -0.6,
+     1.1,
+     -0.6
+    ]
+   },
+   {
+    "cam": [
+     1.6,
+     1.6,
+     0.8
+    ],
+    "look": [
+     3.5,
+     1.3,
+     -1.8
+    ]
+   },
+   {
+    "cam": [
+     0.6,
+     1.7,
+     0.4
+    ],
+    "look": [
+     3.6,
+     1.2,
+     -2.0
+    ]
+   }
+  ],
+  "marks": {
+   "case": [
+    [
+     2.4,
+     1.6,
+     -0.3
+    ],
+    [
+     3.6,
+     1.3,
+     -2.1
+    ]
+   ],
+   "doors": [
+    [
+     1.6,
+     1.6,
+     1.0
+    ],
+    [
+     -2.4,
+     1.2,
+     -2.3
+    ]
+   ],
+   "scrape": [
+    [
+     2.5,
+     1.5,
+     -0.5
+    ],
+    [
+     3.2,
+     0.05,
+     -1.7
+    ]
+   ],
+   "stairs": [
+    [
+     -2.6,
+     1.6,
+     0.2
+    ],
+    [
+     -5.4,
+     1.2,
+     1.2
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. She comes out in her stockings when the house is asleep, and she goes back with a loaf and a library book. She pulls the wall to behind her, and she shuts it herself.",
+   "do": [
+    "set recon_fits"
+   ]
+  },
+  "when": {
+   "any": [
+    "believe:room",
+    "believe:box_room"
+   ]
+  }
+ },
  "hearing": {
   "scene": "hallam_landing",
   "accusable": [
