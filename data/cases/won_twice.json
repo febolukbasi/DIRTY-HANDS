@@ -1,0 +1,428 @@
+{
+ "notes": {
+  "m_lichen": "There's lichen growing on his boots. Bunny says you'd want two winters for that, and he says it as though he'd won something.",
+  "m_pension": "The pension book's been signed every quarter, in his hand, for eight quarters. The last four signatures are better than the first four. Nobody's writing gets better at seventy-one.",
+  "m_tides": "The tide tables on the wall are in his hand up to October two years ago, and in a smaller, neater hand ever since. The neat one is never wrong.",
+  "m_letters": "Forty-one letters to him in the box, from the Board, unopened. Every one of them is about the same boiler.",
+  "m_cards": "Two years of game cards, both sides. His moves are written in pencil and gone over in ink, the way a person does when they're copying something out tidily.",
+  "m_better": "Fipps the club secretary: \"He was a good club player for forty years. Then, two winters ago, he started playing like somebody else. He stopped losing to Kessel.\"",
+  "m_bryony": "Bryony Quay keeps the light, runs the boat, and signs the Board's forms \"pp T. Quay\". She's done it alone since she was nineteen.",
+  "m_sixty": "Her chessboard, in the kitchen, with a game set out and no opponent. The squares are worn where a left hand rests.",
+  "m_her": "She plays you the way the cards play: everything shut, nothing offered, and a knight that goes the long way round. It isn't her father's game. It's hers, and it has been for two years.",
+  "m_tenancy": "The Board's tenancy: the cottage and the light go with the keeper. \"On the death or retirement of the keeper, the dwelling to be given up within fourteen days.\"",
+  "m_visit": "The visitors' book, two years ago, October. \"L. Kessel. Came out on the mail boat. Game adjudicated. Left on the four.\"",
+  "m_boat": "The boatman's log for that day: Kessel out on the mail, and no Kessel back on the four. He went back on Thursday, on the fish boat, and paid double not to be written down.",
+  "m_knight": "In the cistern silt, a black knight, lead-weighted, from a club set. Kessel's set is one knight short and he's had a wooden one in its place for two years.",
+  "m_adjud": "The championship file: Kessel protested the adjudication of the 1934 final and lost. The letter he wrote about it runs to nine pages, and the last page is only \"I was not beaten\".",
+  "m_kessel": "Kessel has gone on playing a dead man for two years, and lost every game but two.",
+  "m_said": "I told Kessel the old man had died in the autumn. \"Yes, the Tuesday,\" he said. Nobody has said which day, and the Board's men only got him out at seven this morning.",
+  "g_mirror": "One set of cards in the box is from nobody at all. Every white move is the black move her last correspondent played. The last card has no move on it, only: \"I shall sit this one out.\""
+ },
+ "conclusions": [
+  {
+   "id": "twoyears",
+   "question": "when",
+   "statement": "He's been dead two years. The light's been kept, the forms have been signed, and the games have gone on.",
+   "from": [
+    "m_lichen",
+    "m_pension",
+    "m_tides",
+    "m_letters"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "recent",
+   "question": "when",
+   "statement": "He died in the last month or so, and the games are his.",
+   "from": [
+    "m_cards",
+    "m_kessel"
+   ]
+  },
+  {
+   "id": "daughter",
+   "question": "playing",
+   "statement": "Bryony's been playing them. She's been him on paper since the October before last.",
+   "from": [
+    "m_tides",
+    "m_cards",
+    "m_better",
+    "m_her",
+    "m_tenancy"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "ghost",
+   "question": "playing",
+   "statement": "Somebody's been posting old games of his out of a notebook.",
+   "from": [
+    "m_cards",
+    "m_better"
+   ]
+  },
+  {
+   "id": "kessel",
+   "question": "who",
+   "statement": "Lorcan Kessel came out on the mail boat, stayed, and went back on a fish boat two days later.",
+   "from": [
+    "m_visit",
+    "m_boat",
+    "m_knight",
+    "m_adjud",
+    "m_said"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "bryony",
+   "question": "who",
+   "statement": "Bryony. The cottage goes with the keeper, and the keeper has to be alive.",
+   "from": [
+    "m_tenancy",
+    "m_bryony"
+   ]
+  }
+ ],
+ "hints": {
+  "when": [
+   "inez: There's a boiler the Board has written about forty-one times. Nobody's opened one of the letters.",
+   "inez: Look at the handwriting on the wall, and then at the handwriting on the money."
+  ],
+  "playing": [
+   "inez: Sit down and play her. You'll know inside six moves.",
+   "inez: Whose hand rests on that board? Look at the wear on the squares."
+  ],
+  "who": [
+   "inez: Somebody's been losing to a dead man for two years and never once said \"he must be ill\".",
+   "inez: Count the pieces in the club set, and then count what came out of the cistern."
+  ],
+  "none": [
+   "inez: Read the cards. Both sides of them. Then go and look at the board in the kitchen."
+  ]
+ },
+ "report": {
+  "twoyears": "inez: Two years of a light that never went out.",
+  "recent": "inez: With two winters of lichen on his boots.",
+  "daughter": "inez: She's nineteen, and she beat the county champion by post, as her father.",
+  "ghost": "inez: You can't play a notebook. The other man keeps answering.",
+  "kessel": "inez: And he kept playing, because he had to know who was answering.",
+  "bryony": "inez: She'd have had fourteen days and a boat."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "MAN CHARGED OVER KEEPER DEAD TWO YEARS",
+   "press": "Mr Lorcan Kessel was charged yesterday with the murder of Mr Thaddeus Quay at Mawes Rock. The Harbour Board has confirmed Miss Bryony Quay as keeper in her own name, the first woman to hold the post. The question of eight quarters' pension is said to be \"under review, slowly\".",
+   "line": "At Mawes Rock he played the game out.",
+   "after": [
+    "add k_standing 1",
+    "set k_bryony_keeper"
+   ]
+  },
+  "collapse": {
+   "title": "NO CHARGE AT MAWES ROCK",
+   "press": "The case concerning Mr Thaddeus Quay has been discontinued. Miss B. Quay has been given fourteen days to leave the lighthouse. Mr L. Kessel has offered to take over the correspondence games \"for the club\".",
+   "line": "At Mawes Rock he let him go back on the four.",
+   "after": [
+    "add k_standing -1",
+    "set k_kessel_free",
+    "set k_bryony_out"
+   ]
+  },
+  "wrong": {
+   "title": "KEEPER'S DAUGHTER CHARGED",
+   "press": "Miss Bryony Quay has been charged over the death of her father and the drawing of his pension. She kept the light for two years without a night's failure. Mr L. Kessel gave evidence as to her father's declining play.",
+   "line": "At Mawes Rock he arrested the one who'd kept the light.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_bryony_jailed",
+    "set k_kessel_free"
+   ]
+  },
+  "open": {
+   "title": "BODY RECOVERED AT MAWES ROCK",
+   "press": "The body of Mr Thaddeus Quay, keeper, was recovered from the fog-signal cistern on Thursday. The county chess association has written to ask whether last month's championship stands.",
+   "line": "At Mawes Rock he left it adjudicated.",
+   "after": [
+    "set k_kessel_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Man Who Won Twice",
+ "subtitle": "Mawes Rock light",
+ "clock": "09:30",
+ "card": "Thaddeus Quay won the county correspondence championship last month. The harbour board's men found him this morning in the fog-signal cistern, and the doctor says he's been dead two years.",
+ "start_scene": "lamp_room",
+ "chess": {
+  "with": "bryony",
+  "pose": "sit",
+  "board": "board",
+  "seat": [
+   -1.2,
+   -0.527,
+   0.0
+  ],
+  "man": {
+   "depth": 2,
+   "noise": 26,
+   "slip": 0.08,
+   "luft": true,
+   "swap": true
+  },
+  "seen": [
+   "set played_bryony",
+   "note m_her"
+  ],
+  "win": [
+   "set beat_bryony",
+   "set chess_won"
+  ],
+  "loss": [
+   "set lost_bryony",
+   "set chess_lost"
+  ],
+  "draw": [
+   "set drew_bryony",
+   "set chess_drawn"
+  ],
+  "lines": {
+   "start": "White, then. Go on. The lamp doesn't want me till eleven.",
+   "resume": "It's where you left it. Nobody's touched it. Nobody's here.",
+   "early": [
+    "I shut that side. I always shut that side.",
+    "You'll not get in there. He couldn't either."
+   ],
+   "check": [
+    "Check.",
+    "That's check. Sorry.",
+    "Check, and I'd not take the pawn."
+   ],
+   "back": "Take it back. I'd rather beat you properly.",
+   "leave": "We'll leave it. It'll keep.",
+   "win": [
+    "There. That's twice this year somebody's beaten me, and the other one was the weather.",
+    "silas: You play like the cards.",
+    "... They're mine. Every one since the October before last. I'd like somebody to have said it out loud."
+   ],
+   "loss": [
+    "That's that, then.",
+    "silas: You took the long way round with that knight.",
+    "He always said it was ugly. It keeps winning, though."
+   ],
+   "draw": [
+    "A draw. He'd have offered it twelve moves ago and I'd not have taken it."
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "lamp_room",
+  "accusable": [
+   [
+    "kessel",
+    "Lorcan Kessel"
+   ],
+   [
+    "bryony",
+    "Bryony Quay"
+   ],
+   [
+    "renn",
+    "Mr Renn"
+   ],
+   [
+    "nobody",
+    "\"He slipped.\""
+   ]
+  ],
+  "charge": {
+   "kessel": {
+    "elements": [
+     "twoyears",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "twoyears",
+     "hand"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "m_x_lichen",
+    "name": "Two winters of lichen",
+    "against": [
+     "kessel",
+     "bryony"
+    ],
+    "proves": [
+     "twoyears"
+    ],
+    "when": "note:m_lichen"
+   },
+   {
+    "id": "m_x_tides",
+    "name": "Two hands on one tide table",
+    "against": [
+     "kessel",
+     "bryony"
+    ],
+    "proves": [
+     "twoyears"
+    ],
+    "when": "note:m_tides"
+   },
+   {
+    "id": "m_x_letters",
+    "name": "Forty-one letters about a boiler",
+    "against": [
+     "kessel"
+    ],
+    "proves": [
+     "twoyears"
+    ],
+    "when": "note:m_letters"
+   },
+   {
+    "id": "m_x_visit",
+    "name": "\"Came out on the mail boat. Left on the four.\"",
+    "against": [
+     "kessel"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:m_visit"
+   },
+   {
+    "id": "m_x_boat",
+    "name": "Paid double not to be in the log",
+    "against": [
+     "kessel"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:m_boat"
+   },
+   {
+    "id": "m_x_knight",
+    "name": "A lead knight, in the silt",
+    "against": [
+     "kessel"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:m_knight",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "That set was in my coat.",
+     "truth": "\"I went through it.\" Kessel holds his hand out for it, and keeps it out until somebody gives it back.",
+     "lie": "\"He showed it to me.\" It passes. The gulls are still going.",
+     "caught": "\"I've not had that roll out of my coat since the pier,\" says Kessel, \"and there's two men saw me put it in.\"",
+     "caught_when": "note:m_visit"
+    }
+   },
+   {
+    "id": "m_x_said",
+    "name": "\"Yes, the Tuesday.\"",
+    "against": [
+     "kessel"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:m_said"
+   },
+   {
+    "id": "m_x_adjud",
+    "name": "Nine pages, and \"I was not beaten\"",
+    "against": [
+     "kessel"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:m_adjud"
+   },
+   {
+    "id": "m_x_better",
+    "name": "A man of seventy-one who stopped losing",
+    "against": [
+     "kessel"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:m_better"
+   },
+   {
+    "id": "m_x_her",
+    "name": "Six moves, and the same shut game",
+    "against": [
+     "bryony"
+    ],
+    "proves": [
+     "twoyears"
+    ],
+    "when": "note:m_her"
+   },
+   {
+    "id": "m_x_pension",
+    "name": "Eight quarters, signed",
+    "against": [
+     "bryony"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:m_pension"
+   },
+   {
+    "id": "m_x_alone",
+    "name": "Alone on the rock, for two years",
+    "against": [
+     "bryony"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:m_bryony"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "kessel",
+  "words": {
+   "ask": "I ring the bell once, which is a thing you must never do, and every gull on Mawes Rock gets up at the same moment. Then it's very quiet, and they all come up the stairs.",
+   "wait": "Not yet.",
+   "put": "What do you put to them?",
+   "done": "That's all of it.",
+   "cross": "%s goes round the room. Out of the window, the gulls are still going.\\n\\n\"%s\"",
+   "lie": "Lie, on a rock, with the boat not due till four"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_kessel 8",
+  "add nerve_bryony 9"
+ ]
+}

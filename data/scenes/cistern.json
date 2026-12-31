@@ -1,0 +1,228 @@
+{
+ "env": {
+  "sky": "#6a7682",
+  "ambient": "#4e565c",
+  "ambient_energy": 0.45,
+  "fog": 0.03,
+  "fog_color": "#8c9aa0",
+  "exposure": 1.0
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    5.6,
+    5.0
+   ],
+   "h": 3.0,
+   "wall": "iron",
+   "floor": "stone_wet",
+   "ceil": "iron",
+   "open": [
+    {
+     "side": "n",
+     "x": 0.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_lamp",
+     "x_": {
+      "name": "The stair up",
+      "use": {
+       "label": "Go back up",
+       "do": [
+        "goto lamp_room",
+        "time 3"
+       ],
+       "sound": "open"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.4,
+    0.0
+   ],
+   "color": "#e8e4d0",
+   "energy": 2.6,
+   "range": 7.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    1.8,
+    1.2,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 1.4,
+   "range": 3.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "boiler",
+   "at": [
+    -2.0,
+    0.0,
+    -1.6
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "pipe_wall",
+   "at": [
+    2.74,
+    1.4,
+    0.4
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "d_pipes",
+   "at": [
+    -0.6,
+    0.0,
+    -2.2
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "cistern_x",
+   "at": [
+    0.4,
+    0.0,
+    -0.6
+   ],
+   "rot": 14.0,
+   "id": "tank",
+   "x": {
+    "name": "The cistern",
+    "fixed": true,
+    "look": "Six feet of iron tank, with the lid up and the water pumped out. There's two years of silt in the bottom of it and a shape in the silt where he was.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.9,
+       0.3
+      ],
+      "r": 0.4,
+      "note": "m_knight"
+     }
+    ],
+    "smell": {
+     "say": "Cold iron and old water. It's the cleanest-smelling bad place I've ever stood in."
+    }
+   }
+  },
+  {
+   "m": "slab_table",
+   "at": [
+    1.4,
+    0.0,
+    1.6
+   ],
+   "rot": -20.0,
+   "id": "slab",
+   "x": {
+    "name": "The Board's trestle",
+    "look": "They've put him on a trestle and a tarpaulin, and Bunny's put a coat over the worst of it."
+   }
+  },
+  {
+   "m": "d_oilcan",
+   "at": [
+    -2.6,
+    0.0,
+    1.4
+   ],
+   "rot": 50.0
+  },
+  {
+   "m": "d_tools",
+   "at": [
+    2.74,
+    1.5,
+    -1.6
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -2.2,
+    0.0,
+    2.2
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "d_pail_sand",
+   "at": [
+    2.2,
+    0.0,
+    2.4
+   ]
+  }
+ ],
+ "people": [
+  {
+   "who": "thaddeus",
+   "pose": "slump",
+   "at": [
+    1.4,
+    0,
+    1.62
+   ],
+   "look_at_player": false,
+   "yaw": 20.0,
+   "head_turn": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "details": {
+    "feet": {
+     "note": "m_lichen"
+    },
+    "head": {
+     "say": "Two years. There's not much face left, and what there is looks patient."
+    },
+    "hand_r": {
+     "say": "His right hand's closed round nothing at all. Bunny says he'd have been holding something, and it's gone to rust."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Iron, salt, and two years of very cold water. It's the only room on the rock that nobody needed."
+ ],
+ "name": "Mawes Rock, the fog-signal cistern",
+ "ambience": [
+  "boiler",
+  "cold_hum"
+ ],
+ "music": "morgue",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   2.6
+  ],
+  "yaw": 180.0
+ }
+}

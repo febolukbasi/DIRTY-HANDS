@@ -1,0 +1,35 @@
+{
+ "name": "Bryony Quay",
+ "voice": "alto_soft",
+ "poses": [
+  "sit",
+  "stand"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.66,
+  "skin": "#d2a68c",
+  "age": 0.16,
+  "width": 0.92,
+  "cheek": 1.04,
+  "nose": 1.0,
+  "jaw": 0.98,
+  "hair": "bun",
+  "hair_c": "#6a4e34",
+  "brow_thick": 0.45,
+  "iris": "#4a6a6a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#36424a",
+   "legs": "#2e3238",
+   "shirt": "#c6c0ae",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "There's weather coming.",
+  "My hands are like that from the wire. You get used to it.",
+  "I'm all right on my own. I've had the practice."
+ ]
+}

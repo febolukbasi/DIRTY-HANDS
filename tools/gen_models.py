@@ -1576,5 +1576,11 @@ def bench_row(m):
         m.box('wood_mid',x,0,.42,1.5,.36,.04,.008); [m.box('wood_dark',x+s*.62,y,0,.06,.06,.42,.006) for s in(-1,1) for y in(-.14,.14)]
         m.box('wood_mid',x,.2,.46,1.5,.04,.36,.008,rx=-10)
 
+@model
+def cistern_x(m):
+    m.lathe('iron_rust',[(0,0),(.92,0),(.92,1.3),(.86,1.3),(.86,.06),(0,.06)],seg=28).tube('iron',ring(.93,30,1.3),.035,8,True).tube('iron',ring(.93,30,.5),.025,6,True)
+    m.at(0,-1.1,1.34,rx=-62).lathe('iron_rust',[(0,0),(.9,0),(.9,.04),(0,.04)],0,0,0,seg=26); m.at()
+    m.lathe('dust',[(0,0),(.84,0),(.84,.05),(0,.05)],0,0,.07,seg=24).tube('iron',[(0,-.9,1.3),(0,-1.2,1.1),(0,-1.2,.3)],.03,8).cyl('steel',.5,.4,.1,.06,.3,seg=12)
+
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)

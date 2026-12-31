@@ -260,6 +260,11 @@
    "id": "lot19",
    "label": "Vole and Pell. Lot 19",
    "blurb": "A porter rang, and then wouldn't say why. The sale starts at two."
+  },
+  {
+   "id": "won_twice",
+   "label": "Mawes Rock. The keeper",
+   "blurb": "The Board's men went out about a boiler. Take a coat; the boat doesn't come back till four."
   }
  ],
  "radio": [
@@ -717,6 +722,11 @@
    "case": "lot19",
    "t": "I attend that saleroom every Thursday and have never once looked at what I was sitting beside.",
    "by": "\"REGULAR\", Amber Row"
+  },
+  {
+   "case": "won_twice",
+   "t": "The county association wishes it to be known that a game is between two players, and that we shall be writing to the Board about it.",
+   "by": "Hon. Sec., Vesper and District Chess"
   }
  ]
 }

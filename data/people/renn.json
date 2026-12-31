@@ -1,0 +1,35 @@
+{
+ "name": "Mr Renn",
+ "voice": "tenor_dry",
+ "poses": [
+  "pockets"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#caa088",
+  "age": 0.54,
+  "width": 1.02,
+  "jaw": 1.0,
+  "cheek": 1.04,
+  "nose": 1.08,
+  "hair": "short",
+  "hair_c": "#5a544c",
+  "brow_thick": 0.5,
+  "iris": "#4a5a62",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2a3238",
+   "length": 0.34,
+   "legs": "#2a2c30",
+   "shirt": "#ccc6b4",
+   "tie": "#1e3a4a"
+  }
+ },
+ "noticed": [
+  "It's board property, all of it.",
+  "I've a schedule in my pocket. I've always a schedule.",
+  "Mind the rail."
+ ]
+}

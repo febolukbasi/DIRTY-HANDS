@@ -24,6 +24,7 @@
 "second_helping":{"q":{"critic":"What's wrong with that review?","how":"What was in the food, and what wasn't?","who":"Who was in the kitchen after she died?"},"end":"The menu card, in the private room."},
 "bees":{"q":{"bees":"Why won't they go home?","where":"Where is he?","who":"Who moved the hives, and when?"},"end":"The old hive stand, once the bees are down."},
 "lot19":{"q":{"lot":"What's in lot nineteen?","porter":"Why is the porter bidding?","who":"Who put it in the sale?"},"end":"The rostrum. Somebody has to stop the sale."},
+"won_twice":{"q":{"when":"How long has he been down there?","playing":"Who's been answering the cards?","who":"Who came out to the rock?"},"end":"The fog bell, in the keeper's room."},
 "ch2":{"q":{"in":"How did he get in?","did":"What happened in that hour?","why":"Why her?","who":"Is it him, this time?"},"end":"The coroner's register. Sign it, and open the inquest."},
 "ch3":{"q":{"gone":"Where did page 212 go?","said":"What did it say?","who":"Who wanted it gone?","dell":"What did Della find?"},"end":"The stamp and the bell, in Records. Call the inquiry."},
 "ch4":{"q":{"did":"Who sat here with him?","boy":"What about the boy?","knows":"How does he know what I'll do?"},"end":"The remand book, in the cells."},

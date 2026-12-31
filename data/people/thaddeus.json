@@ -1,0 +1,36 @@
+{
+ "name": "Thaddeus Quay",
+ "voice": "",
+ "poses": [
+  "slump"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.7,
+  "skin": "#b8b0a6",
+  "age": 0.9,
+  "width": 0.96,
+  "cheek": 1.0,
+  "jaw": 1.04,
+  "nose": 1.16,
+  "hair": "sides",
+  "hair_c": "#cec8bc",
+  "brow_thick": 0.6,
+  "iris": "#5a6468",
+  "dead": true,
+  "curl": 0.5,
+  "outfit": {
+   "kind": "coat",
+   "color": "#3a4038",
+   "length": 0.34,
+   "legs": "#32362e",
+   "shirt": "#b4ae9e",
+   "tie": "#3a4a52"
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

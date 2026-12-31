@@ -1,0 +1,348 @@
+# SPOILERS. Thaddeus Quay, keeper of Mawes Rock light, has been dead two years, in the fog-signal cistern. His daughter Bryony has kept the light, the pension and the correspondence games going. Lorcan Kessel, his oldest opponent, came out on a Tuesday two years ago and killed him over a disputed championship adjudication; he's been playing on ever since, because the games got BETTER after he killed him, and he had to know who was answering.
+# Guest trace: g_mirror. Among the postcards, one game from nobody: every white move copies the black move Silas's correspondent made last time. The last card says "I shall sit this one out."
+@case
+title: The Man Who Won Twice
+subtitle: Mawes Rock light
+clock: 09:30
+start: lamp_room
+card: Thaddeus Quay won the county correspondence championship last month. The harbour board's men found him this morning in the fog-signal cistern, and the doctor says he's been dead two years.
+@notes
+m_lichen: There's lichen growing on his boots. Bunny says you'd want two winters for that, and he says it as though he'd won something.
+m_pension: The pension book's been signed every quarter, in his hand, for eight quarters. The last four signatures are better than the first four. Nobody's writing gets better at seventy-one.
+m_tides: The tide tables on the wall are in his hand up to October two years ago, and in a smaller, neater hand ever since. The neat one is never wrong.
+m_letters: Forty-one letters to him in the box, from the Board, unopened. Every one of them is about the same boiler.
+m_cards: Two years of game cards, both sides. His moves are written in pencil and gone over in ink, the way a person does when they're copying something out tidily.
+m_better: Fipps the club secretary: "He was a good club player for forty years. Then, two winters ago, he started playing like somebody else. He stopped losing to Kessel."
+m_bryony: Bryony Quay keeps the light, runs the boat, and signs the Board's forms "pp T. Quay". She's done it alone since she was nineteen.
+m_sixty: Her chessboard, in the kitchen, with a game set out and no opponent. The squares are worn where a left hand rests.
+m_her: She plays you the way the cards play: everything shut, nothing offered, and a knight that goes the long way round. It isn't her father's game. It's hers, and it has been for two years.
+m_tenancy: The Board's tenancy: the cottage and the light go with the keeper. "On the death or retirement of the keeper, the dwelling to be given up within fourteen days."
+m_visit: The visitors' book, two years ago, October. "L. Kessel. Came out on the mail boat. Game adjudicated. Left on the four."
+m_boat: The boatman's log for that day: Kessel out on the mail, and no Kessel back on the four. He went back on Thursday, on the fish boat, and paid double not to be written down.
+m_knight: In the cistern silt, a black knight, lead-weighted, from a club set. Kessel's set is one knight short and he's had a wooden one in its place for two years.
+m_adjud: The championship file: Kessel protested the adjudication of the 1934 final and lost. The letter he wrote about it runs to nine pages, and the last page is only "I was not beaten".
+m_kessel: Kessel has gone on playing a dead man for two years, and lost every game but two.
+m_said: I told Kessel the old man had died in the autumn. "Yes, the Tuesday," he said. Nobody has said which day, and the Board's men only got him out at seven this morning.
+g_mirror: One set of cards in the box is from nobody at all. Every white move is the black move her last correspondent played. The last card has no move on it, only: "I shall sit this one out."
+@concl
+twoyears | when | *! | m_lichen m_pension m_tides m_letters | He's been dead two years. The light's been kept, the forms have been signed, and the games have gone on.
+recent | when | | m_cards m_kessel | He died in the last month or so, and the games are his.
+daughter | playing | *! | m_tides m_cards m_better m_her m_tenancy | Bryony's been playing them. She's been him on paper since the October before last.
+ghost | playing | | m_cards m_better | Somebody's been posting old games of his out of a notebook.
+kessel | who | *! | m_visit m_boat m_knight m_adjud m_said | Lorcan Kessel came out on the mail boat, stayed, and went back on a fish boat two days later.
+bryony | who | | m_tenancy m_bryony | Bryony. The cottage goes with the keeper, and the keeper has to be alive.
+@hints
+when: There's a boiler the Board has written about forty-one times. Nobody's opened one of the letters.;;Look at the handwriting on the wall, and then at the handwriting on the money.
+playing: Sit down and play her. You'll know inside six moves.;;Whose hand rests on that board? Look at the wear on the squares.
+who: Somebody's been losing to a dead man for two years and never once said "he must be ill".;;Count the pieces in the club set, and then count what came out of the cistern.
+none: Read the cards. Both sides of them. Then go and look at the board in the kitchen.
+@report
+twoyears: Two years of a light that never went out.
+recent: With two winters of lichen on his boots.
+daughter: She's nineteen, and she beat the county champion by post, as her father.
+ghost: You can't play a notebook. The other man keeps answering.
+kessel: And he kept playing, because he had to know who was answering.
+bryony: She'd have had fourteen days and a boat.
+@talk bryony nerve=9 lawyer="If I'm to have a solicitor, he'll have to come out on the mail boat, and he'll be sick."
+> open
+bryony: Bryony Quay. You'll want tea. Everybody who comes out here wants tea, and then they want to go home.
+> again
+bryony: The lamp wants winding at eleven. Whatever's happening, it wants winding at eleven.
+> ask father | Tell me about your father.
+bryony: He kept this light for thirty-one years, and he played chess with men he never met. {tell swallow}
+> ask when | When did he die?
+bryony: ... You've got the doctor. {tell eyes_away} {lie .4}
+silas: I'd rather have you.
+bryony: The October before last. He went down to the cistern to see to the float, and he didn't come up, and I sat on the step until it got dark. {tell breath_hold} {do set bryony_owned}
+> ask why | Why didn't you tell anybody? | when: bryony_owned
+bryony: Fourteen days. That's what the Board gives you. The dwelling to be given up within fourteen days. {jot m_tenancy}
+bryony: I was nineteen. I'd kept this light with him since I was eleven. I knew the boiler, I knew the tides, I knew every man on the mail boat. And they'd have put me on the four o'clock with a bag. {tell lean_forward}
+> ask games | And the games?
+bryony: The cards kept coming. I thought I'd finish the ones he had going, out of politeness. {tell smile_late}
+bryony: And then I won one. {jot m_cards}
+> ask kessel | What about Mr Kessel?
+bryony: He came out that October. They had the adjudication out, up here, for two hours. I made them a pot of tea and I took the dog out. {jot m_visit} {tell worry}
+bryony: When I came back there was one cup on the table.
+> fallback charm
+bryony: That's nice. Say it again when the fog's in and we'll see.
+> fallback provoke
+bryony: I've been out here two years with a boiler and a dead man. Have a go.
+> fallback flatter
+bryony: It's only arithmetic and weather.
+> fallback silence
+bryony: (She waits. She's very good at it. She's had the practice.)
+> fallback lie
+bryony: That's not true, and you knew it before I did.
+> show m_knight
+bryony: That's off the club set. They're lead in the base, so they don't go over in the wind. {tell breath_hold}
+> show g_mirror
+bryony: I never knew what to do with those. He just copies me. I stopped answering and the cards kept coming. {tell worry}
+> show *
+bryony: Put it on the dresser, out of the damp.
+@talk kessel nerve=8 lawyer="I shall want Pryor. He's in the book, under solicitors, between the prawns and the pianos."
+> open
+kessel: Lorcan Kessel. I've come about Quay. I heard on the pier.
+silas: News travels.
+kessel: It's a small pier.
+> again
+kessel: Have they got him out? I'd like to know that he's out.
+> ask games | You've been playing him for years.
+kessel: Nineteen years. I've a shelf of our games. {tell smile_late}
+> ask better | He got better.
+kessel: ... He did. {tell breath_hold} Two winters ago, out of nowhere, he started playing like a different man. {jot m_better}
+kessel: I'd beaten him for nineteen years and then I couldn't beat him at all. At seventy-one.
+> ask why | And you never asked him how?
+kessel: You don't. You just play on. {tell eyes_away} {lie .5}
+>> provoke | ask: You knew he was dead. You've known for two years.
+kessel: Then who in God's name was *answering*? {tell lean_forward} Every fortnight, a card, in his hand, with a better move on it than he ever had in him! What would you have done? Written to the police? "Dear sir, the man I killed is beating me."
+kessel: ... (He puts the cup down very carefully.) {do set kessel_said}
+> ask record | How have you done against him lately?
+kessel: Two years of cards, and I've won two. Two. {tell swallow} I keep them in the front of the box. {jot m_kessel}
+> ask adjud | The 1934 final.
+kessel: It was adjudicated a draw. It was won. It was won by me, and three men in a room in Lychgate who'd not have seen a mate in two if you'd drawn them a map said otherwise. {tell lean_forward} {jot m_adjud}
+> ask visit | You went out to the light that October.
+kessel: For the adjudication. We talked it through, and I left on the four. {tell hand_still} {lie .7}
+> ask set | Your club set is a knight short.
+kessel: Somebody pocketed it, years back. There's always somebody. {tell swallow} {lie .8}
+> fallback charm
+kessel: You've a nice way with you. That's two moves wasted.
+> fallback provoke
+kessel: I've been adjudicated against. Nothing you say will come near it.
+> fallback flatter
+kessel: I was county. Twice.
+> fallback silence
+kessel: ... You're letting the clock run. I know that one.
+> fallback lie
+kessel: Resign, man.
+> show m_boat
+kessel: The fish boat stinks. Anybody would pay not to be in that book. {tell swallow} {lie .7}
+> show m_knight
+kessel: They're all alike. There's a hundred of those. {tell hand_still} {lie .8}
+> show *
+kessel: I'd want to see that adjudicated.
+> wrong m_visit
+silas: You came out on the Monday, then, for the adjudication.
+kessel: The Tuesday. {tell hand_still}
+silas: Which Tuesday, Mr Kessel? Nobody's said a day. They only got him out at seven.
+kessel: ... The mail goes out Tuesdays. {jot m_said} {tell breath_hold} {lie .7}
+@talk renn nerve=99 nolawyer
+> open
+renn: Renn, harbour board. I'd like it minuted that I've been asking about that cistern since 1931.
+> again
+renn: Forty-one letters. I've counted them twice since breakfast.
+> ask boiler | Tell me about the letters.
+renn: The Board wrote to Quay forty-one times about the boiler, and got not one reply. {jot m_letters}
+renn: We put it down to him being a keeper. They're all like that. They go odd with the sea.
+> ask tenancy | And the cottage?
+renn: Goes with the keeper. Fourteen days on a death. {jot m_tenancy} It's a hard rule. It's there because we've had widows out here for nine years and the light gone dark.
+> ask forms | Who's been signing?
+renn: She signs "pp T. Quay". We took it that he'd a bad hand. {tell eyes_away} The forms have been immaculate. The light's not missed a night in two years.
+> ask boat | Who comes out here?
+renn: The mail on Tuesdays, the fish boat on Thursdays, and nobody else without I know about it. The boatman keeps a log, and he's honest, mostly. {jot m_boat}
+> fallback charm
+renn: I'm fifty-eight and I've a wife with a temper.
+> fallback provoke
+renn: Put it in writing.
+> fallback flatter
+renn: It's a job. It's got a pension on it.
+> fallback silence
+renn: (He looks out at the water, and counts something.)
+> fallback lie
+renn: That's not in the schedule.
+> show m_pension
+renn: Eight quarters. {tell breath_hold} And better each time. I'd have given it to her, you know. If she'd asked. I'd have *fought* them.
+> show *
+renn: I'd have to refer that upward.
+@talk inez
+> open
+inez: Two years in a water tank, and he won the county last month.
+silas: He's been busy.
+inez: Don't. Not till we're off this rock.
+> again
+inez: The boat's not back till four. We're all here till four.
+> ask case | What have we got?
+inez: Thaddeus Quay, seventy-one, keeper. Found in the fog-signal cistern. Head wound, and Bunny says two years, and Bunny's never wrong about the ones he enjoys. {jot m_lichen}
+> ask daughter | And the girl?
+inez: Nineteen then, twenty-one now. Keeps the light alone. Signs for his pension. {jot m_bryony}
+inez: Which is eight quarters of fraud, and I'd like to get to that last, if it's all the same to you.
+> ask hint | What would you do? | hint
+> ask report | This is what I think. | report
+> ask end | I'd like everyone in the lamp room.
+inez: There's a bell up there for the fog. Nobody can talk over it. Ring it, and then don't.
+> fallback charm
+inez: Not on a rock.
+> fallback provoke
+inez: We've one boat and no doors. Be careful.
+> fallback flatter
+inez: Your move.
+> fallback silence
+inez: Listen to that. That's what she's had for two years.
+> fallback lie
+inez: Adjudicated: nonsense.
+> show *
+inez: Keep it dry.
+@person bryony Bryony Quay | alto_soft | sit stand
+{"sex":"f","h":1.66,"skin":"#d2a68c","age":0.16,"width":0.92,"cheek":1.04,"nose":1.0,"jaw":0.98,"hair":"bun","hair_c":"#6a4e34","brow_thick":0.45,"iris":"#4a6a6a","curl":0.5,"outfit":{"kind":"jacket","color":"#36424a","legs":"#2e3238","shirt":"#c6c0ae","buttons":4}}
+There's weather coming.;;My hands are like that from the wire. You get used to it.;;I'm all right on my own. I've had the practice.
+@person kessel Lorcan Kessel | bass_plum | sit stand
+{"sex":"m","h":1.74,"skin":"#d0a088","age":0.6,"width":1.06,"jaw":1.08,"cheek":1.02,"nose":1.12,"fat":0.25,"hair":"sides","hair_c":"#8a8278","brow_thick":0.65,"iris":"#4a5248","curl":0.4,"outfit":{"kind":"coat","color":"#33302c","length":0.36,"legs":"#2e2c28","shirt":"#c8c2b0","tie":"#5a3a30"}}
+I've a good memory for positions. Not for faces.;;Nineteen years we played. I never saw him but twice.;;Are you going to sit, or are you going to stand there?
+@person renn Mr Renn | tenor_dry | pockets
+{"sex":"m","h":1.72,"skin":"#caa088","age":0.54,"width":1.02,"jaw":1.0,"cheek":1.04,"nose":1.08,"hair":"short","hair_c":"#5a544c","brow_thick":0.5,"iris":"#4a5a62","curl":0.4,"outfit":{"kind":"coat","color":"#2a3238","length":0.34,"legs":"#2a2c30","shirt":"#ccc6b4","tie":"#1e3a4a"}}
+It's board property, all of it.;;I've a schedule in my pocket. I've always a schedule.;;Mind the rail.
+@person thaddeus Thaddeus Quay |  | slump
+{"sex":"m","h":1.7,"skin":"#b8b0a6","age":0.9,"width":0.96,"cheek":1.0,"jaw":1.04,"nose":1.16,"hair":"sides","hair_c":"#cec8bc","brow_thick":0.6,"iris":"#5a6468","dead":true,"curl":0.5,"outfit":{"kind":"coat","color":"#3a4038","length":0.34,"legs":"#32362e","shirt":"#b4ae9e","tie":"#3a4a52"}}
+...;;...;;...
+@scene lamp_room
+name Mawes Rock, the keeper's room
+ambience sea rain_window
+music tide
+floor_sound wood
+spawn 0,2.9,180
+from cistern 2.4,-2.6,-50
+enter silas: Round walls, one window, a hundred and eleven steps, and a girl who has been alone in it since she was nineteen.
+env sky=#8a98a4 ambient=#6a7278 ambient_energy=0.8 fog=0.02 fog_color=#b8c0c4 exposure=1.1
+room 0,0 7.0x7.0 h=3.2 wall=plaster_cream floor=floor_wood ceil=iron dado=iron
+open s 0 fill=door id=to_cistern
+ name The stair down
+ use Go down to the fog-signal cistern | do: goto cistern; time 3 | sound: open
+open n 2.2 fill=window_tall
+open n -2.2 fill=window_tall
+lamp 0,2.6,0 e=3.4 r=8
+lamp -2.0,1.5,-1.6 e=2.0 r=4 c=#ffcf8e
+lamp_ceiling 0,3.2,0
+tea_table -1.2,0,-1.0 rot=10 s=1.3
+chess_board -1.2,0.64,-1.0 rot=4 id=board
+ name A board, with a game on it
+ look Set out mid-game, with nobody on the other side of it. Black has a knight somewhere it has no business being, and it's winning.
+ d -0.12,0.02,0.1,0.14 note m_sixty
+ use Sit down, and ask her for a game | when: !played_bryony | do: emit chess | say: "Sit down, then," she says. "You can have white. Everybody has white, out here."
+chair_wood -1.2,0,0.0 rot=180
+chair_wood -1.2,0,-2.0
+desk 2.2,0,-2.2 rot=-30
+ledger 2.0,0.76,-2.3 rot=-24 id=pensionbook
+ name The pension book
+ look Eight quarters, signed and dated, in a careful old hand.
+ open Look at all eight | note m_pension
+tray_files 2.6,0.78,-2.0 rot=-30 id=postbox
+ name The letter box
+ look Forty-one, from the Board, all with the same stamp in the corner. Not one of them opened.
+ d 0,0.06,0,0.25 note m_letters
+card_cabinet -2.8,0,1.8 rot=50 id=cards
+ name A deep drawer of postcards
+ look Two years of games, in rubber bands, by opponent. Both sides of every game, so that you can play it through.
+ open Go through them | note m_cards
+ d 0.1,0.5,0.1,0.2 note g_mirror
+wall_chart 0.4,1.5,-3.42 s=0.8 id=tidetable
+ name The tide tables
+ fixed
+ look Columns of figures, two years of them, in two hands. The second hand is smaller and it never crosses anything out.
+ d 0,0.2,0.02,0.4 note m_tides
+guest_book 2.3,0.76,-2.5 rot=-26 id=visitors
+ name The visitors' book
+ look Four names in three years. People don't come out here.
+ open Look at the October before last | note m_visit
+bell_x -3.3,1.6,0.4 rot=-90 id=fogbell
+ name The fog bell
+ fixed
+ look Brass, the size of a bucket, with a rope on it. There's a card underneath: SOUND ONLY IN FOG.
+ hearing Ring it once, and get everybody up here
+d_barometer 3.42,1.6,0.6 rot=-90
+shelf_parcels -3.4,1.7,-1.6 rot=90
+d_tin -0.4,0.66,-1.6 rot=20
+teapot 0.2,0.66,-1.3 rot=-30
+kettle 1.6,0,2.4 rot=40 s=1.1
+stepladder 3.0,0,2.2 rot=-140
+person bryony sit -1.2,0.02 yaw=0
+ hand_l She rests it flat on the table beside the board, always in the same place. The varnish is worn away under it.
+ head She looks at the board when she's thinking about anything at all.
+person kessel stand 2.0,1.6 yaw=-40
+ hand_r A matchbox he isn't using. He turns it end over end, four sides, and starts again.
+ pocket A chess set in a roll, missing one black knight, with a wooden one standing in. | note m_knight | do: act pickpocket | caught: kessel: That's my set. That's nineteen years of my set.
+person renn pockets 0.4,2.4 yaw=-170
+ hand_r A schedule, folded to the right page already.
+person inez pockets -2.2,1.4 yaw=-20
+ head She's standing where she can see the stair.
+@scene cistern
+name Mawes Rock, the fog-signal cistern
+ambience boiler cold_hum
+music morgue
+floor_sound stone
+spawn 0,2.6,180
+enter silas: Iron, salt, and two years of very cold water. It's the only room on the rock that nobody needed.
+env sky=#6a7682 ambient=#4e565c ambient_energy=0.45 fog=0.03 fog_color=#8c9aa0 exposure=1.0
+room 0,0 5.6x5.0 h=3.0 wall=iron floor=stone_wet ceil=iron
+open n 0 fill=door id=to_lamp
+ name The stair up
+ use Go back up | do: goto lamp_room; time 3 | sound: open
+lamp 0,2.4,0 e=2.6 r=7 c=#e8e4d0
+lamp 1.8,1.2,-1.4 e=1.4 r=3
+boiler -2.0,0,-1.6 rot=20
+pipe_wall 2.74,1.4,0.4 rot=-90
+d_pipes -0.6,0,-2.2 rot=10
+cistern_x 0.4,0,-0.6 rot=14 id=tank
+ name The cistern
+ fixed
+ look Six feet of iron tank, with the lid up and the water pumped out. There's two years of silt in the bottom of it and a shape in the silt where he was.
+ d 0,0.9,0.3,0.4 note m_knight
+ smell Cold iron and old water. It's the cleanest-smelling bad place I've ever stood in.
+slab_table 1.4,0,1.6 rot=-20 id=slab
+ name The Board's trestle
+ look They've put him on a trestle and a tarpaulin, and Bunny's put a coat over the worst of it.
+d_oilcan -2.6,0,1.4 rot=50
+d_tools 2.74,1.5,-1.6 rot=-90
+crate -2.2,0,2.2 rot=10
+d_pail_sand 2.2,0,2.4
+person thaddeus slump 1.4,1.62 yaw=20 look_at_player=false head_turn=0,0.1,0
+ feet note m_lichen
+ head Two years. There's not much face left, and what there is looks patient.
+ hand_r His right hand's closed round nothing at all. Bunny says he'd have been holding something, and it's gone to rust.
+@chess
+{"with":"bryony","pose":"sit","board":"board","seat":[-1.2,-0.527,0.0],
+"man":{"depth":2,"noise":26,"slip":0.08,"luft":true,"swap":true},
+"seen":["set played_bryony","note m_her"],
+"win":["set beat_bryony","set chess_won"],"loss":["set lost_bryony","set chess_lost"],"draw":["set drew_bryony","set chess_drawn"],
+"lines":{
+"start":"White, then. Go on. The lamp doesn't want me till eleven.",
+"resume":"It's where you left it. Nobody's touched it. Nobody's here.",
+"early":["I shut that side. I always shut that side.","You'll not get in there. He couldn't either."],
+"check":["Check.","That's check. Sorry.","Check, and I'd not take the pawn."],
+"back":"Take it back. I'd rather beat you properly.",
+"leave":"We'll leave it. It'll keep.",
+"win":["There. That's twice this year somebody's beaten me, and the other one was the weather.","silas: You play like the cards.","... They're mine. Every one since the October before last. I'd like somebody to have said it out loud."],
+"loss":["That's that, then.","silas: You took the long way round with that knight.","He always said it was ugly. It keeps winning, though."],
+"draw":["A draw. He'd have offered it twelve moves ago and I'd not have taken it."]}}
+@hearing lamp_room
+guilty kessel
+words ask | I ring the bell once, which is a thing you must never do, and every gull on Mawes Rock gets up at the same moment. Then it's very quiet, and they all come up the stairs.
+words wait | Not yet.
+words put | What do you put to them?
+words done | That's all of it.
+words cross | %s goes round the room. Out of the window, the gulls are still going.\n\n"%s"
+words lie | Lie, on a rock, with the boat not due till four
+accuse kessel | Lorcan Kessel
+accuse bryony | Bryony Quay
+accuse renn | Mr Renn
+accuse nobody | "He slipped."
+charge kessel | twoyears hand motive | clean | collapse
+charge * | twoyears hand | wrong | open
+nocharge open
+x m_x_lichen | Two winters of lichen | kessel bryony | twoyears | when: note:m_lichen
+x m_x_tides | Two hands on one tide table | kessel bryony | twoyears | when: note:m_tides
+x m_x_letters | Forty-one letters about a boiler | kessel | twoyears | when: note:m_letters
+x m_x_visit | "Came out on the mail boat. Left on the four." | kessel | hand | when: note:m_visit
+x m_x_boat | Paid double not to be in the log | kessel | hand | when: note:m_boat
+x m_x_knight | A lead knight, in the silt | kessel | hand | when: note:m_knight | tainted: act:pickpocket
+q That set was in my coat. | "I went through it." Kessel holds his hand out for it, and keeps it out until somebody gives it back. | "He showed it to me." It passes. The gulls are still going. | "I've not had that roll out of my coat since the pier," says Kessel, "and there's two men saw me put it in."
+caught note:m_visit
+x m_x_said | "Yes, the Tuesday." | kessel | hand | when: note:m_said
+x m_x_adjud | Nine pages, and "I was not beaten" | kessel | motive | when: note:m_adjud
+x m_x_better | A man of seventy-one who stopped losing | kessel | motive | when: note:m_better
+x m_x_her | Six moves, and the same shut game | bryony | twoyears | when: note:m_her
+x m_x_pension | Eight quarters, signed | bryony | motive | when: note:m_pension
+x m_x_alone | Alone on the rock, for two years | bryony | hand | when: note:m_bryony
+@outcomes
+clean | MAN CHARGED OVER KEEPER DEAD TWO YEARS | Mr Lorcan Kessel was charged yesterday with the murder of Mr Thaddeus Quay at Mawes Rock. The Harbour Board has confirmed Miss Bryony Quay as keeper in her own name, the first woman to hold the post. The question of eight quarters' pension is said to be "under review, slowly". | At Mawes Rock he played the game out. | after: add k_standing 1; set k_bryony_keeper
+collapse | NO CHARGE AT MAWES ROCK | The case concerning Mr Thaddeus Quay has been discontinued. Miss B. Quay has been given fourteen days to leave the lighthouse. Mr L. Kessel has offered to take over the correspondence games "for the club". | At Mawes Rock he let him go back on the four. | after: add k_standing -1; set k_kessel_free; set k_bryony_out
+wrong | KEEPER'S DAUGHTER CHARGED | Miss Bryony Quay has been charged over the death of her father and the drawing of his pension. She kept the light for two years without a night's failure. Mr L. Kessel gave evidence as to her father's declining play. | At Mawes Rock he arrested the one who'd kept the light. | after: set k_wrong_jailed; set k_bryony_jailed; set k_kessel_free
+open | BODY RECOVERED AT MAWES ROCK | The body of Mr Thaddeus Quay, keeper, was recovered from the fog-signal cistern on Thursday. The county chess association has written to ask whether last month's championship stands. | At Mawes Rock he left it adjudicated. | after: set k_kessel_free

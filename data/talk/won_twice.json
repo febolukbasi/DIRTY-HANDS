@@ -1,0 +1,454 @@
+{
+ "bryony": {
+  "nerve": 9,
+  "open": [
+   "bryony: Bryony Quay. You'll want tea. Everybody who comes out here wants tea, and then they want to go home."
+  ],
+  "again": [
+   "bryony: The lamp wants winding at eleven. Whatever's happening, it wants winding at eleven."
+  ],
+  "topics": [
+   {
+    "id": "father",
+    "ask": "Tell me about your father.",
+    "lines": [
+     {
+      "t": "bryony: He kept this light for thirty-one years, and he played chess with men he never met.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "when",
+    "ask": "When did he die?",
+    "lines": [
+     {
+      "t": "bryony: ... You've got the doctor.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     },
+     "silas: I'd rather have you.",
+     {
+      "t": "bryony: The October before last. He went down to the cistern to see to the float, and he didn't come up, and I sat on the step until it got dark.",
+      "tell": "breath_hold",
+      "do": [
+       "set bryony_owned"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "ask": "Why didn't you tell anybody?",
+    "when": "bryony_owned",
+    "lines": [
+     {
+      "t": "bryony: Fourteen days. That's what the Board gives you. The dwelling to be given up within fourteen days.",
+      "jot": "m_tenancy"
+     },
+     {
+      "t": "bryony: I was nineteen. I'd kept this light with him since I was eleven. I knew the boiler, I knew the tides, I knew every man on the mail boat. And they'd have put me on the four o'clock with a bag.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "games",
+    "ask": "And the games?",
+    "lines": [
+     {
+      "t": "bryony: The cards kept coming. I thought I'd finish the ones he had going, out of politeness.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "bryony: And then I won one.",
+      "jot": "m_cards"
+     }
+    ]
+   },
+   {
+    "id": "kessel",
+    "ask": "What about Mr Kessel?",
+    "lines": [
+     {
+      "t": "bryony: He came out that October. They had the adjudication out, up here, for two hours. I made them a pot of tea and I took the dog out.",
+      "jot": "m_visit",
+      "tell": "worry"
+     },
+     "bryony: When I came back there was one cup on the table."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "bryony: That's nice. Say it again when the fog's in and we'll see."
+   ],
+   "provoke": [
+    "bryony: I've been out here two years with a boiler and a dead man. Have a go."
+   ],
+   "flatter": [
+    "bryony: It's only arithmetic and weather."
+   ],
+   "silence": [
+    "bryony: (She waits. She's very good at it. She's had the practice.)"
+   ],
+   "lie": [
+    "bryony: That's not true, and you knew it before I did."
+   ]
+  },
+  "show": {
+   "m_knight": {
+    "lines": [
+     {
+      "t": "bryony: That's off the club set. They're lead in the base, so they don't go over in the wind.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "g_mirror": {
+    "lines": [
+     {
+      "t": "bryony: I never knew what to do with those. He just copies me. I stopped answering and the cards kept coming.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "bryony: Put it on the dresser, out of the damp."
+    ]
+   }
+  },
+  "lawyer": "If I'm to have a solicitor, he'll have to come out on the mail boat, and he'll be sick."
+ },
+ "kessel": {
+  "nerve": 8,
+  "open": [
+   "kessel: Lorcan Kessel. I've come about Quay. I heard on the pier.",
+   "silas: News travels.",
+   "kessel: It's a small pier."
+  ],
+  "again": [
+   "kessel: Have they got him out? I'd like to know that he's out."
+  ],
+  "topics": [
+   {
+    "id": "games",
+    "ask": "You've been playing him for years.",
+    "lines": [
+     {
+      "t": "kessel: Nineteen years. I've a shelf of our games.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "better",
+    "ask": "He got better.",
+    "lines": [
+     {
+      "t": "kessel: ... He did. Two winters ago, out of nowhere, he started playing like a different man.",
+      "tell": "breath_hold",
+      "jot": "m_better"
+     },
+     "kessel: I'd beaten him for nineteen years and then I couldn't beat him at all. At seventy-one."
+    ]
+   },
+   {
+    "id": "why",
+    "ask": "And you never asked him how?",
+    "lines": [
+     {
+      "t": "kessel: You don't. You just play on.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "You knew he was dead. You've known for two years.",
+      "lines": [
+       {
+        "t": "kessel: Then who in God's name was *answering*? Every fortnight, a card, in his hand, with a better move on it than he ever had in him! What would you have done? Written to the police? \"Dear sir, the man I killed is beating me.\"",
+        "tell": "lean_forward"
+       },
+       {
+        "t": "kessel: ... (He puts the cup down very carefully.)",
+        "do": [
+         "set kessel_said"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "record",
+    "ask": "How have you done against him lately?",
+    "lines": [
+     {
+      "t": "kessel: Two years of cards, and I've won two. Two. I keep them in the front of the box.",
+      "tell": "swallow",
+      "jot": "m_kessel"
+     }
+    ]
+   },
+   {
+    "id": "adjud",
+    "ask": "The 1934 final.",
+    "lines": [
+     {
+      "t": "kessel: It was adjudicated a draw. It was won. It was won by me, and three men in a room in Lychgate who'd not have seen a mate in two if you'd drawn them a map said otherwise.",
+      "tell": "lean_forward",
+      "jot": "m_adjud"
+     }
+    ]
+   },
+   {
+    "id": "visit",
+    "ask": "You went out to the light that October.",
+    "lines": [
+     {
+      "t": "kessel: For the adjudication. We talked it through, and I left on the four.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "set",
+    "ask": "Your club set is a knight short.",
+    "lines": [
+     {
+      "t": "kessel: Somebody pocketed it, years back. There's always somebody.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "kessel: You've a nice way with you. That's two moves wasted."
+   ],
+   "provoke": [
+    "kessel: I've been adjudicated against. Nothing you say will come near it."
+   ],
+   "flatter": [
+    "kessel: I was county. Twice."
+   ],
+   "silence": [
+    "kessel: ... You're letting the clock run. I know that one."
+   ],
+   "lie": [
+    "kessel: Resign, man."
+   ]
+  },
+  "show": {
+   "m_boat": {
+    "lines": [
+     {
+      "t": "kessel: The fish boat stinks. Anybody would pay not to be in that book.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "m_knight": {
+    "lines": [
+     {
+      "t": "kessel: They're all alike. There's a hundred of those.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "kessel: I'd want to see that adjudicated."
+    ]
+   }
+  },
+  "lawyer": "I shall want Pryor. He's in the book, under solicitors, between the prawns and the pianos.",
+  "wrong": {
+   "m_visit": {
+    "lines": [
+     "silas: You came out on the Monday, then, for the adjudication.",
+     {
+      "t": "kessel: The Tuesday.",
+      "tell": "hand_still"
+     },
+     "silas: Which Tuesday, Mr Kessel? Nobody's said a day. They only got him out at seven.",
+     {
+      "t": "kessel: ... The mail goes out Tuesdays.",
+      "jot": "m_said",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   }
+  }
+ },
+ "renn": {
+  "nerve": 99,
+  "open": [
+   "renn: Renn, harbour board. I'd like it minuted that I've been asking about that cistern since 1931."
+  ],
+  "again": [
+   "renn: Forty-one letters. I've counted them twice since breakfast."
+  ],
+  "topics": [
+   {
+    "id": "boiler",
+    "ask": "Tell me about the letters.",
+    "lines": [
+     {
+      "t": "renn: The Board wrote to Quay forty-one times about the boiler, and got not one reply.",
+      "jot": "m_letters"
+     },
+     "renn: We put it down to him being a keeper. They're all like that. They go odd with the sea."
+    ]
+   },
+   {
+    "id": "tenancy",
+    "ask": "And the cottage?",
+    "lines": [
+     {
+      "t": "renn: Goes with the keeper. Fourteen days on a death. It's a hard rule. It's there because we've had widows out here for nine years and the light gone dark.",
+      "jot": "m_tenancy"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "ask": "Who's been signing?",
+    "lines": [
+     {
+      "t": "renn: She signs \"pp T. Quay\". We took it that he'd a bad hand. The forms have been immaculate. The light's not missed a night in two years.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "boat",
+    "ask": "Who comes out here?",
+    "lines": [
+     {
+      "t": "renn: The mail on Tuesdays, the fish boat on Thursdays, and nobody else without I know about it. The boatman keeps a log, and he's honest, mostly.",
+      "jot": "m_boat"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "renn: I'm fifty-eight and I've a wife with a temper."
+   ],
+   "provoke": [
+    "renn: Put it in writing."
+   ],
+   "flatter": [
+    "renn: It's a job. It's got a pension on it."
+   ],
+   "silence": [
+    "renn: (He looks out at the water, and counts something.)"
+   ],
+   "lie": [
+    "renn: That's not in the schedule."
+   ]
+  },
+  "show": {
+   "m_pension": {
+    "lines": [
+     {
+      "t": "renn: Eight quarters. And better each time. I'd have given it to her, you know. If she'd asked. I'd have *fought* them.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "renn: I'd have to refer that upward."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Two years in a water tank, and he won the county last month.",
+   "silas: He's been busy.",
+   "inez: Don't. Not till we're off this rock."
+  ],
+  "again": [
+   "inez: The boat's not back till four. We're all here till four."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What have we got?",
+    "lines": [
+     {
+      "t": "inez: Thaddeus Quay, seventy-one, keeper. Found in the fog-signal cistern. Head wound, and Bunny says two years, and Bunny's never wrong about the ones he enjoys.",
+      "jot": "m_lichen"
+     }
+    ]
+   },
+   {
+    "id": "daughter",
+    "ask": "And the girl?",
+    "lines": [
+     {
+      "t": "inez: Nineteen then, twenty-one now. Keeps the light alone. Signs for his pension.",
+      "jot": "m_bryony"
+     },
+     "inez: Which is eight quarters of fraud, and I'd like to get to that last, if it's all the same to you."
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I'd like everyone in the lamp room.",
+    "lines": [
+     "inez: There's a bell up there for the fog. Nobody can talk over it. Ring it, and then don't."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Not on a rock."
+   ],
+   "provoke": [
+    "inez: We've one boat and no doors. Be careful."
+   ],
+   "flatter": [
+    "inez: Your move."
+   ],
+   "silence": [
+    "inez: Listen to that. That's what she's had for two years."
+   ],
+   "lie": [
+    "inez: Adjudicated: nonsense."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Keep it dry."
+    ]
+   }
+  }
+ }
+}
