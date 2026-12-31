@@ -210,9 +210,12 @@ music obituary
 floor_sound wood
 spawn 0,4.0,180
 enter silas: A narrow shop with a high counter, a stove, and a man across the counter who spent his life on the other side of it.
-env sky=#6a6e76 ambient=#6a6254 ambient_energy=0.7 fog=0.02 fog_color=#a89c88 exposure=1.05
+env sky=#6a6e76 ambient=#6a6254 ambient_energy=0.95 fog=0.02 fog_color=#a89c88 exposure=1.05
 room 0,0 6.0x9.0 h=3.4 wall=wallpaper_green floor=floor_wood ceil=plaster_cream dado=wood_dark
 open e 2.0 fill=window_tall
+lamp 0,3.0,0 e=3.0 r=10 c=#ffd49a
+lamp 0.4,1.9,-2.4 e=1.8 r=5 c=#ffcf8e
+lamp -1.4,1.8,1.6 e=1.4 r=4 c=#ffd49a
 counter 0,0,-1.4 rot=0 id=counter
  name The counter
  look High, worn along the customer's edge and not along his. There's a brass rule let into the top for measuring nothing in particular.
