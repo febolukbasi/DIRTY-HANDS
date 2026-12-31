@@ -43,7 +43,7 @@ static func at_hour(d: Dictionary, st: StateData) -> Dictionary:
 	e["sky"] = "#" + night_sky.lerp(tone, day).to_html(false)
 	if out:
 		e["ambient"] = "#" + Color(str(e["ambient"])).lerp(Color("#a4b0b6"), day).to_html(false)
-		e["ambient_energy"] = lerpf(float(e["ambient_energy"]), 1.5, day)
+		e["ambient_energy"] = lerpf(float(e["ambient_energy"]) * 1.45, 1.5, day)
 		e["exposure"] = lerpf(float(e["exposure"]), 1.0, day)
 		e["fog"] = float(e["fog"]) * {"fog": 2.6, "downpour": 1.4, "dry": 0.6}.get(sky, 1.0)
 		for l: Dictionary in o["lights"]:

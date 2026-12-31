@@ -33,14 +33,14 @@ static func table() -> Dictionary:
 static func files(scene: String) -> Array[String]:
 	var names: Array = []
 	var k: Dictionary = table()["sets"].get(table()["scenes"].get(scene, "none"), {})
-	for g: String in ["wall", "low", "floor", "top", "curtain", "sill"]:
+	for g: String in ["big", "wall", "low", "floor", "top", "curtain", "sill"]:
 		names.append_array(k.get(g, []))
 	if not k.is_empty():
 		names.append_array(["d_switch", "d_radiator", "d_doormat", "d_rose", "d_beam", "d_cable"])
 	for s: Dictionary in (table()["outdoors"].get(scene, {}) as Dictionary).get("scatter", []):
 		names.append_array(s["m"])
 	if table()["outdoors"].has(scene):
-		names.append_array(["d_drainpipe", "d_posters", "d_milk", "d_sacks", "d_bicycle", "d_windowbox", "d_awning", "d_gaslamp", "d_ladder", "d_boards", "d_cart", "d_steps", "d_wires", "d_planter", "d_shopfront"])
+		names.append_array(["d_drainpipe", "d_posters", "d_milk", "d_sacks", "d_bicycle", "d_windowbox", "d_awning", "d_gaslamp", "d_ladder", "d_boards", "d_cart", "d_steps", "d_wires", "d_planter", "d_shopfront", "d_washing"])
 	var out: Array[String] = []
 	for n: String in names:
 		var f: String = "res://assets/models/%s.glb" % n
@@ -63,8 +63,13 @@ func dress(builder: Builder, d: Dictionary, scene: String) -> void:
 				box = AABB(at - Vector3(0.4, 0, 0.4), Vector3(0.8, 1.9, 0.8))
 			if box.size.y < 0.05:
 				box.size.y += 0.03  # a sheet of paper is thinner than the margin
+			if c is Prop and ((c as Prop).data.has("x") or str((c as Prop).data.get("m", "")).begins_with("door") or c.name == "my_car"):
+				# Room to stand in front of anything that can be used.
+				var before: Vector3 = (c as Node3D).position + (c as Node3D).basis.z.normalized() * 0.7
+				taken.append(AABB(before - Vector3(0.45, 0, 0.45) + Vector3.UP * 0.05, Vector3(0.9, 1.8, 0.9)))
 			if box.size != Vector3.ZERO:
 				taken.append(box)
+	_roads(d.get("city", {}))
 	for k: String in ["spawn"]:
 		_keep(d.get(k, {}))
 	for k: String in d.get("spawns", {}):
@@ -78,6 +83,23 @@ func dress(builder: Builder, d: Dictionary, scene: String) -> void:
 	for room: Dictionary in d.get("rooms", []):
 		_room(room, d)
 	_surfaces()
+
+
+## Nothing stands where people drive or walk. Flat things may lie there.
+func _roads(c: Dictionary) -> void:
+	var lines: Array = []
+	if c.has("loop"):
+		lines.append([c["loop"], 2.4])
+	for who: String in c.get("routes", {}):
+		lines.append([c["routes"][who], 0.4])
+	for l: Array in lines:
+		var p: Array = l[0]
+		for i: int in p.size():
+			var a: Vector2 = Vector2(p[i][0], p[i][1])
+			var z: Vector2 = Vector2(p[(i + 1) % p.size()][0], p[(i + 1) % p.size()][1])
+			for k: int in int(a.distance_to(z)) + 1:
+				var at: Vector2 = a.move_toward(z, k)
+				taken.append(AABB(Vector3(at.x - l[1], 0.12, at.y - l[1]), Vector3(l[1] * 2, 1.9, l[1] * 2)))
 
 
 func _keep(s: Dictionary) -> void:
@@ -223,6 +245,7 @@ func _room(room: Dictionary, d: Dictionary) -> void:
 				taken.append(AABB(at - Vector3(0.75, 0, 0.75), Vector3(1.5, 2.1, 1.5)))
 	for wl: Dictionary in walls:
 		_openings(wl)
+	_big(walls, w * dep)
 	for wl: Dictionary in walls:
 		_wall(wl, wear)
 	_floor(walls, c, w, dep, wear)
@@ -309,6 +332,35 @@ func _wall(wl: Dictionary, wear: float) -> void:
 		if _clear_wall(wl, k, 0.4, 1.3, 0.6):
 			mark("scuff" if r.randf() < 0.55 else "dustline", Transform3D(wl["turn"], _on(wl, k, 0.45, 0.032 if wl["dado"] else 0.006)), 1.3, 0.62)
 		k += r.randf_range(1.35, 2.3) / maxf(0.4, wear)
+
+
+## The furniture along the walls. Only where there's still a clear way past it.
+func _big(walls: Array, area: float) -> void:
+	var from: Array = kit.get("big", [])
+	if from.is_empty() or walls.is_empty() or area < 22.0:
+		return
+	var left: int = int(area / 11.0)
+	var used: Dictionary = {}
+	for i: int in 40:
+		if left <= 0:
+			return
+		var n: String = pick(from)
+		if int(used.get(n, 0)) >= (3 if n == "d_sidechair" else 1):
+			continue
+		var wl: Dictionary = walls[r.randi() % walls.size()]
+		var bx: AABB = box_of(n)
+		var lim: float = float(wl["len"]) / 2 - bx.size.x / 2 - 0.15
+		var x: float = r.randf_range(-lim, lim)
+		var ok: bool = true
+		for o: Dictionary in wl["opens"]:
+			# Low pieces may stand under a window, tall ones may not. Nothing stands by a door.
+			if absf(x - float(o["x"])) < (bx.size.x + float(o["w"])) / 2.0 + 0.2 and bx.end.y > float(o["y"]) - 0.05:
+				ok = false
+		var x3: Transform3D = Transform3D(wl["turn"], _on(wl, x, 0.002, 0.04))
+		var room: AABB = x3 * AABB(bx.position + Vector3(0, 0, 0), bx.size + Vector3(0, 0, 0.75))
+		if ok and is_free(room) and put(n, x3, 0.1, true):
+			used[n] = int(used.get(n, 0)) + 1
+			left -= 1
 
 
 func _have(n: String) -> bool:
@@ -464,6 +516,8 @@ func _house(p: Prop) -> void:
 		for i: int in n:
 			if r.randf() < 0.22:
 				put("d_windowbox", at.call(-half + step * (i + 0.5), 3.6 + f * 2.9 + 0.55 - 0.1, 0.1), 0.0)
+	if r.randf() < 0.35:
+		put("d_washing", at.call(0.0, 6.4, 0.9), 0.0)
 	var want: Array = ["d_posters", "d_sacks", "d_bicycle", "d_milk", "d_planter", "d_ladder", "d_boards", "d_cart", "d_gaslamp", "d_steps"]
 	for i: int in int(7 * much):
 		var k: String = pick(want)
