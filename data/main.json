@@ -9,7 +9,8 @@
     "z_chair",
     "h_chair",
     "z_odile",
-    "g_ear"
+    "g_ear",
+    "g_cushion"
    ],
    "true": true
   },
@@ -52,7 +53,8 @@
    "from": [
     "h_transcript",
     "z_rota",
-    "z_photo_ferry"
+    "z_photo_ferry",
+    "g_misprint"
    ],
    "true": true
   },
@@ -73,6 +75,16 @@
   }
  ],
  "tray": [
+  {
+   "id": "problemist",
+   "label": "Constable's Row. Black wins",
+   "blurb": "Three champions, three boards. The papers say genius. Rook's written \"says who?\""
+  },
+  {
+   "id": "tailor",
+   "label": "Over Orme's Hardware. White tie",
+   "blurb": "An ironmonger, beautifully dressed. Rook's put the size on the front, and it isn't his."
+  },
   {
    "id": "tuesday",
    "label": "Gannet Row. Nothing unusual",
@@ -182,6 +194,29 @@
   {
    "when": "k_bess_paid",
    "t": "...a dressmaker's has opened on Cope Street. The bell's been taken off the door."
+  },
+  {
+   "when": "k_beat_pike",
+   "t": "...and the chess: S. Crane beat N. Pike, at the Vesper Club. The result has been entered in the book. It counts."
+  },
+  {
+   "when": "k_pike_free",
+   "t": "...a reminder that the Vesper Chess Club meets on Thursdays. There's tea. They'll know how you take it."
+  },
+  {
+   "when": "k_farr_dead",
+   "t": "...Mr Julian Farr, who was acquitted three years ago, was found last night in evening dress. A florist describes the lily as \"exactly right\"."
+  },
+  {
+   "when": [
+    "k_finch_told",
+    "!k_farr_dead"
+   ],
+   "t": "...Mr Julian Farr has been charged with procuring perjury. His old tailor gave evidence. Both of them stood up very straight."
+  },
+  {
+   "when": "k_sole_free",
+   "t": "...the Post Office reports a rise in parcels being returned unopened, particularly flat ones."
   }
  ],
  "obituary": [
@@ -211,6 +246,14 @@
   {
    "when": "k_honest_on_record>=1",
    "t": "Sworn, he was once heard to tell the truth when it cost him. That was taken down as well."
+  },
+  {
+   "when": "k_sent_farr",
+   "t": "He once knew that a man was walking to his death, and advised him on what to wear."
+  },
+  {
+   "when": "k_beat_pike",
+   "t": "He played one honest game, and signed for it."
   }
  ]
 }

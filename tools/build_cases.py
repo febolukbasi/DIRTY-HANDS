@@ -38,7 +38,7 @@ def vec(s): return [float(x) for x in s.split(',')]
 def num(v):
     if re.match(r'^-?[\d.]+$',v): return float(v)
     return {'true':True,'false':False}.get(v,v)
-def kv(ws): return {k:num(v) for k,v in (w.split('=',1) for w in ws)}
+def kv(ws): return {k:vec(v) if k=='head_turn' else num(v) for k,v in (w.split('=',1) for w in ws)}
 def detail(rest):
     m=re.match(r'^([-\d.,]+)\s+(.*)$',rest); a=vec(m[1]); d={"at":a[:3],"r":a[3]}; body=m[2]; p=flds(body); o=opts(p[1:]); b=p[0]
     if b.startswith('note '): d['note']=b[5:].strip()
@@ -200,6 +200,7 @@ def compile(path):
                 elif w=='caught': H['exhibits'][-1]['challenge']['caught_when']=cond(r)
             if 'words' in H: H['in_place']=True
             c['hearing']=H
+        elif k=='chess': c['chess']=json.loads('\n'.join(ls))
         elif k=='recon': c['recon']=json.loads('\n'.join(ls))
         else: die('unknown section '+k)
     for w,t in tk.items():

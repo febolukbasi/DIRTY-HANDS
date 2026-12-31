@@ -1,0 +1,38 @@
+{
+ "name": "Norris Pike",
+ "voice": "tenor_soft",
+ "poses": [
+  "stand",
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.71,
+  "skin": "#d9b39d",
+  "age": 0.6,
+  "width": 0.96,
+  "jaw": 0.94,
+  "chin": 0.92,
+  "nose": 1.02,
+  "ruddy": 0.7,
+  "hair": "sides",
+  "hair_c": "#8a8076",
+  "brow_thick": 0.4,
+  "iris": "#6a7478",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "vest",
+   "color": "#c6beaa",
+   "legs": "#3a3834",
+   "vest_c": "#5a4a38",
+   "shirt": "#c6beaa",
+   "tie": "#3c3a36",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "Is it too strong?",
+  "There's nothing to see, sir. There never is.",
+  "People don't, as a rule."
+ ]
+}

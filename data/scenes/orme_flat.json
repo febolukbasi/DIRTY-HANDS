@@ -1,0 +1,294 @@
+{
+ "env": {
+  "sky": "#6a7880",
+  "ambient": "#60564a",
+  "ambient_energy": 0.5,
+  "fog": 0.018,
+  "fog_color": "#c0ae90",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    6.0,
+    5.2
+   ],
+   "h": 2.7,
+   "wall": "plaster_cream",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_mid",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.6,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "orme_out",
+     "x_": {
+      "name": "The door to the shop",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": 1.0,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    1.0,
+    1.9103999999999999,
+    -5.1
+   ],
+   "to": [
+    0.6,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.9,
+    1.6,
+    -1.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.4,
+    2.1,
+    0.5
+   ],
+   "color": "#ffb46b",
+   "energy": 2.4,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.4,
+    2.7,
+    0.5
+   ]
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    -0.2,
+    0.0,
+    -0.1
+   ],
+   "s": 0.9
+  },
+  {
+   "m": "armchair",
+   "at": [
+    -2.1,
+    0.0,
+    0.9
+   ],
+   "rot": 70.0
+  },
+  {
+   "m": "side_table",
+   "at": [
+    -2.4,
+    0.0,
+    -0.4
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "lamp_table",
+   "at": [
+    -2.4,
+    0.72,
+    -0.4
+   ],
+   "s": 0.8
+  },
+  {
+   "m": "desk",
+   "at": [
+    1.9,
+    0.0,
+    -1.75
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "trunk_box",
+   "at": [
+    -1.5,
+    0.0,
+    -2.2
+   ],
+   "id": "deed",
+   "x": {
+    "name": "A deed box",
+    "look": "It's got his name on it, in his own stencil.",
+    "open": {
+     "label": "Open it",
+     "note": "ta_summons"
+    }
+   }
+  },
+  {
+   "m": "frame_big",
+   "at": [
+    -0.4,
+    1.4,
+    -2.56
+   ],
+   "id": "jury_photo",
+   "x": {
+    "name": "A photograph",
+    "fixed": true,
+    "look": "He's framed it himself. The corners are perfect.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.25,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "ta_jury"
+     }
+    ]
+   }
+  },
+  {
+   "m": "tray_files",
+   "at": [
+    1.7,
+    0.757,
+    -1.75
+   ],
+   "rot": 15.0,
+   "id": "rook_file",
+   "x": {
+    "name": "Rook's file",
+    "look": "Two photographs, and a bill for flash powder.",
+    "open": {
+     "label": "Look at them",
+     "note": "ta_photos"
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "orme",
+   "pose": "stand",
+   "at": [
+    0.1,
+    0.09,
+    0.85
+   ],
+   "look_at_player": false,
+   "rx": -90.0,
+   "yaw": 0.0,
+   "details": {
+    "chest": {
+     "note": "ta_fit"
+    },
+    "head": {
+     "note": "ta_tape"
+    },
+    "hand_l": {
+     "note": "ta_shoulder"
+    },
+    "hand_r": {
+     "say": "The cuff's hand-finished. There are eleven stitches to the inch. I counted, and then I wished that I hadn't."
+    },
+    "feet": {
+     "note": "ta_hem"
+    }
+   },
+   "acts": [
+    {
+     "label": "Open the coat",
+     "say": "(I give the front one good pull. It opens all at once, from top to bottom, with a noise like a zip-fastener being shot.)",
+     "do": [
+      "note ta_poppers"
+     ],
+     "region": "chest"
+    },
+    {
+     "label": "Smell the lapel",
+     "say": "Violets. On an ironmonger.",
+     "do": [
+      "note ta_chalk"
+     ],
+     "region": "hand_l"
+    }
+   ]
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.4,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_r": {
+     "say": "She's got a nail in her hand. She's paid for it. She's left a penny on the till."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: He's lying on the rug in white tie, with brown shoes. It's the shoes that make it sad."
+ ],
+ "name": "Over Orme's Hardware",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.1,
+   0,
+   1.9
+  ],
+  "yaw": 45.0
+ }
+}

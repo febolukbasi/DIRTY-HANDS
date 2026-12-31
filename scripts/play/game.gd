@@ -150,6 +150,10 @@ func enter(scene: String, keep_place: bool = false) -> void:
 		mc.position = Vector3(st().num("k_car_x"), mc.position.y, st().num("k_car_z"))
 		mc.rotation.y = st().num("k_car_yaw")
 		mc.home = mc.transform
+	if case().has("chess") and builder.props.has(case()["chess"]["board"]) and st().flags.has("chess_fen"):
+		var cb: Prop = builder.props[case()["chess"]["board"]]
+		ChessTable._clear_board(cb.model)
+		ChessTable.dress(cb.model, st().flags["chess_fen"])
 	hands.arrive()
 	# Come out of the door you went in by.
 	var sp: Dictionary = (d.get("spawns", {}) as Dictionary).get(came_from, d["spawn"])
@@ -196,6 +200,7 @@ func _on_cue(c: String) -> void:
 	match c:
 		"unlocked": Sound.play("lock_open")
 		"hatch_lift": hands.lift_hatch()
+		"chess": ChessTable.new().start.call_deferred(self)
 		"realise":
 			Sound.music("urgent")
 			hud.say("silas", "Mrs Lisle. What time do you make it?")

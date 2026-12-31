@@ -80,6 +80,16 @@ func _ready() -> void:
 			sg.run()
 			await get_tree().create_timer(float(a.get("wait", "3"))).timeout
 			await snap(a["out"], 1)
+		"chess":
+			var ct: ChessTable = ChessTable.new()
+			State.data.flags["chess_log"] = "e4 e5 Nf3 Nc6 Bc4 h6 d3 Nf6"
+			State.data.flags["chess_fen"] = "r1bqkb1r/pppp1pp1/2n2n1p/4p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R w KQkq - 1 5"
+			ct.start(g)
+			while ct.busy:
+				await get_tree().process_frame
+			ct.touch(5 + 32)
+			await get_tree().create_timer(1.0).timeout
+			await snap(a["out"], 4)
 		"pause":
 			g.menu.stop()
 			await snap(a["out"], 4)

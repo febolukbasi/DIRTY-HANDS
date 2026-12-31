@@ -1,0 +1,466 @@
+# SPOILERS. LESSER KILLER: THE TAILOR. Margit Sole, wardrobe mistress at the Alhambra. Her daughter Lise was killed three years ago by Julian Farr, who got off because his tailor, Finch, swore that he was being fitted at the time. She's killing the jurors who let him go, and dressing each in one piece of a single outfit cut for Farr: what he ought to have been buried in. The clothes come off in eleven seconds because that's how she makes everything; the hems slope because her fitting block does (the stage is raked).
+# Farr really did it. At 20:00 he goes to a "fitting". Warn him or don't. Finch can be got to admit the alibi was a lie, which is the only way left to touch Farr.
+# Guest trace: g_cushion. A quiet gentleman had a square cushion re-covered, and turned his head to listen.
+@case
+title: The Tailor
+subtitle: Mr Orme, in evening dress
+clock: 16:50
+begin: set at_orme
+start: orme_flat
+card: Mr Cecil Orme kept a hardware shop. He was found in his sitting room in the best tailcoat anybody at the station had ever seen. It didn't fit him. It hadn't been made to.
+@notes
+ta_fit: It's a beautiful coat, and it isn't his. The cuffs come down to his fingertips. You could get a second Mr Orme in there.
+ta_shoulder: The left shoulder's been padded up by an inch. Whoever it's really for has one shoulder lower than the other.
+ta_poppers: The buttons are for show. It's press studs underneath. I had the whole front open with one pull.
+ta_hem: The coat's tails aren't level. They're longer at the back, by half an inch. It'd hang straight if the floor sloped.
+ta_tape: There are numbers in the mark on his neck. They're very faint, and they're an inch apart.
+ta_photos: Rook's photographs of the other two. Hugh Lamb, a baker, in dress trousers a foot too long. Dora Vince, a librarian, in a man's dress shirt. It's all the one suit.
+ta_summons: Mr Orme's jury summons, from three years ago. "Rex v. Farr." He's kept it in with his birth certificate.
+ta_jury: A photograph outside the court. Twelve people in their best hats. Lamb, Vince and Orme are in the front row.
+ta_ledger: Finch's fitting book. "J. Farr, Esq. Left shoulder drops one inch. Fitted 6 p.m." The six was a four, until somebody went over it.
+ta_alibi: Finch swore in court that he was fitting Farr at six. She died at six. That's what got him off.
+ta_lied: Finch says it wasn't six. It was four. Farr owed him ninety pounds, and he paid it the day after the trial.
+ta_block: The fitting block in Wardrobe slopes: one inch in eighteen, the same as the stage. She pins everybody's hems on it.
+ta_studs: A drawer full of press studs. "For quick changes," says the label. "Eleven seconds."
+ta_chalk: The tailor's chalk in the lapel smells of violets. So does the whole of Wardrobe. She keeps orris root in with it, for the moths.
+ta_lise: Under a sheet, on a stand: a blue dance dress, finished except for one cuff. The tape inside the collar says LISE.
+ta_programme: A programme, three years old. "In the chorus: Lise Sole." Somebody's cut her picture out, and taken a lot of trouble over the corners.
+ta_pattern: A paper pattern, in seven pieces, for one man. The left shoulder's an inch low. Three of the pieces have a neat black tick on them.
+ta_box: A flat box, tied up and ready to go. "J. Farr, Esq. With the compliments of the house." White gloves, a white tie, and a lily.
+ta_gloves: Mrs Udall's gloves came in the post, with no name. They're the same stitch as the coat. They fit her perfectly.
+ta_blue: Miss Sole, when I told her he was to be buried in blue: "He can't be. I haven't done the gloves."
+g_cushion: In the wardrobe order book: "One cushion, square, re-covered. Gentleman waited. Asked me to go on talking while I sewed. Kept turning the same ear, like a bird."
+@concl
+oneman | whose | *! | ta_shoulder ta_photos ta_ledger ta_pattern ta_box | It's one suit, cut for one man, and he's never had it on. It's Julian Farr's.
+insult | whose | | ta_fit ta_photos | They don't fit because he doesn't care. He's making fun of them.
+stage | maker | *! | ta_poppers ta_hem ta_studs ta_block ta_chalk | It's costume work. It's made to come off in the dark, and it's been hemmed on a stage.
+shop | maker | | ta_chalk ta_ledger ta_fit | That's Savile Row stitching, or near it. It's Finch's shop.
+jury | why | *! | ta_summons ta_jury ta_alibi ta_lise ta_programme | They let Farr go. So they're wearing what he ought to have been buried in.
+grudge | why | | ta_summons ta_jury ta_shoulder | Farr's killing the people who sat and looked at him for a week.
+margit | who | *! | ta_lise ta_programme ta_block ta_pattern ta_box ta_blue ta_gloves | Margit Sole. It was her daughter.
+finch | who | | ta_ledger ta_alibi ta_chalk | Abel Finch. He's cleaning up after his own lie.
+farr | who | | ta_shoulder ta_ledger ta_jury ta_box | Julian Farr. It's his size, after all.
+@hints
+whose: Put the three of them side by side. What have you got?;;It's not that it's too big. It's that it's the *same* too big.
+maker: You undid it with one hand. Would you want that, in a suit? Who would?
+why: What did a baker, a librarian and an ironmonger ever do together?
+who: Who lost something?;;Go and look at the one that isn't finished.
+none: Don't look at him. Look at what he's wearing.
+@report
+oneman: Three bodies, one gentleman. And he's walking about in a jumper.
+insult: Somebody sat up nights over that lapel. You don't do that for a joke.
+stage: Eleven seconds. I can't get my *boots* off in eleven seconds.
+shop: Finch charges by the button. He'd never waste them.
+jury: Two of the twelve wrote to her, after. Did you know that? To say sorry.
+grudge: He got *off*, Silas. He sends the judge a card at Christmas.
+margit: She made my cousin's wedding dress. She cried. Not my cousin.
+finch: He's a coward. It takes something to look at a man that closely, and then do it.
+farr: I'd love it to be him. I'd have it framed.
+@events
+20:00 | when: !farr_warned; !farr_kept | do: set farr_dead; set k_farr_dead | say: inez: They've found Julian Farr. ... White gloves, white tie. She's done the whole set, Silas. He looks *wonderful*.
+@travel
+orme | Mr Orme's flat, over the shop | when: !at_orme | do: time 9; set at_orme; clear at_finch; clear at_ward; goto orme_flat | say: There's a bell on the shop door. It still thinks that he'll come.
+finch | Finch and Son, Arcade Row | when: !at_finch | do: time 9; set at_finch; clear at_orme; clear at_ward; goto finch_shop | say: There's no price on anything in the window. That's how they tell you.
+ward | The Alhambra, by the stage door | when: !at_ward | do: time 9; set at_ward; clear at_orme; clear at_finch; goto wardrobe_room | say: Down the iron stairs, past a papier-maché horse. Half of one.
+@talk sole nerve=99 nolawyer
+> open
+sole: Margit Sole, Wardrobe. Mind the pins. Stand up straight, it's bad for the coat.
+> again
+sole: You've one shoulder higher than the other. It's from the bag. It's all right. Everybody has something.
+> ask work | How long have you been here?
+sole: Thirty-one years. Kings, mostly. I've dressed eleven Hamlets. None of them could stand up straight either.
+> ask coat | Could you tell me who made this? | when: note:ta_fit
+sole: (She turns back the lapel. She does it as if it might wake up.) {narr}
+sole: Somebody who took their time. {tell hand_still} {lie .4}
+silas: Is it good?
+sole: It's the best thing they ever did. {tell eyes_away} You can see.
+> ask lise | Who's the blue dress for? | when: note:ta_lise / note:ta_programme
+sole: My daughter. {tell breath_hold} It only wants a cuff.
+silas: When did she...
+sole: Three years in April. At six o'clock. She'd come out for a sandwich. {tell swallow}
+sole: They found the man. He'd her blood on his sleeve, and he said that it was wine. I looked at it for a *week*. I know what wine looks like. I'm in Wardrobe. {do set sole_lise}
+> ask trial | Were you there for the verdict? | when: sole_lise
+sole: Every day. I sat behind him. He's got a low left shoulder. {tell hand_still} You'd never see it from the front.
+sole: The foreman stood up in a hat with a *feather*. {do set sole_trial}
+> ask made | Miss Sole. Did you make him a suit? | when: believe:oneman; sole_trial
+sole: I'd have made it whatever they said. If they'd hanged him, he'd have wanted something decent. {tell breath_hold}
+sole: Then they let him go, and I'd got it all cut out. {tell eyes_away} You can't waste good cloth. {do set sole_cloth}
+> ask bluff | Farr's dead. It was a motor accident, this afternoon. They're burying him in his blue. | when: note:ta_box / note:ta_pattern / believe:oneman | do: method bluff 1; note ta_blue
+sole: In *blue*? {tell breath_hold}
+sole: He can't be. I haven't done the gloves. {tell swallow}
+silas: What gloves, Miss Sole?
+sole: ... You've a thread loose. Stand still. {tell hand_still} {do set sole_gloves}
+> ask gentle | You could stop. There are nine more of them. | when: believe:margit
+sole: No. Mrs Udall said no for two days. She wrote to me. She's got her gloves. {tell swallow}
+sole: And the rest were only tired. I do know that. I know what tired looks like. {tell breath_hold} It was only the three who *laughed*. {do set sole_three}
+> fallback charm
+sole: Arms up.
+> fallback provoke
+sole: I've been shouted at by tenors, dear.
+> fallback flatter
+sole: It's only sewing.
+> fallback silence
+sole: (She threads a needle. She doesn't look at it.) {tell hand_still}
+> fallback lie
+sole: You've gone pink at the collar. {tell eyes_away}
+> show ta_gloves
+sole: Do they fit? {tell lean_forward} ... I only had her hands to go by. She held on to the rail.
+> show ta_tape
+sole: That'll be an old tape. {tell hand_still} They get stiff. {lie .6}
+> show g_cushion
+sole: Such a nice man. He'd a cushion he took everywhere. I went on for an hour about Lise, and he never said that he was sorry. He only got me to go back over things, to be sure that he'd got them right. {tell breath_hold}
+> show *
+sole: That wants pressing.
+@talk finch nerve=8 lawyer="I shall say nothing without my son. He's the *and Son*."
+> open
+finch: Abel Finch. Forty-two long. I do beg your pardon, it's a habit.
+> again
+finch: Would sir care to stand away from the tweeds?
+> ask coat | Is this one of yours? | when: note:ta_fit
+finch: (He touches it. He takes his hand away again.) {narr}
+finch: I wish that it was. {tell breath_hold} But look: *poppers*. I should be drummed out.
+> ask farr | Is Julian Farr a customer? | when: note:ta_summons / note:ta_ledger / note:ta_jury
+finch: He was. {tell swallow} One doesn't discuss a gentleman's measurements.
+silas: His left shoulder drops an inch.
+finch: ... One *pads* it. {tell eyes_away} {do set finch_shoulder}
+> ask court | You gave evidence for him. | when: note:ta_ledger / note:ta_jury / sole_lise
+finch: I said that I was fitting him at six. {tell hand_still} {lie .7} It's in the book. {jot ta_alibi}
+> ask six | That's been a four. | when: note:ta_ledger; note:ta_alibi
+finch: It's my writing. It's an unsteady... {tell swallow}
+>> silence
+finch: He owed me ninety pounds. {tell breath_hold} I've a *son*. He said that if he hanged I'd never see it. He paid me the day after. In an envelope. {jot ta_lied} {do set k_finch_told}
+finch: I've not been able to do a left shoulder since. {tell worry}
+>> charm
+finch: I should so like to tell somebody. It was four o'clock. It was four, and he paid me the next day. {jot ta_lied} {tell breath_hold} {do set k_finch_told}
+>> provoke
+finch: Six! I said six and I'll say it again! {tell shoulders_up} {lie .9}
+> ask swear | Will you say that to a judge? | when: k_finch_told
+finch: Perjury's two years. {tell swallow} ... I expect that they'll let me sew. {do set finch_swear}
+> fallback charm
+finch: Sir has a very *forgiving* back.
+> fallback provoke
+finch: I'll thank you to unhand the gaberdine.
+> fallback flatter
+finch: One does one's best with what comes in. {tell smile_late}
+> fallback silence
+finch: ... Thirty-four inside leg. {tell eyes_away}
+> fallback lie
+finch: If sir says so.
+> show ta_photos
+finch: It's all to the same block. {tell lean_forward} Forty chest, thirty-six sleeve, left... {tell breath_hold} Oh, dear God.
+> show ta_poppers ta_hem
+finch: That's not a tailor. A tailor wants it to stay *on*.
+> show *
+finch: It isn't cloth, sir. I only really know cloth.
+@talk farr nerve=8 lawyer="I've got a marvellous lawyer. You'll remember him. Everybody does."
+> open
+farr: Julian Farr. Yes, *that* one. Not guilty, thank you, how are you?
+> again
+farr: Still not guilty.
+> ask three | Three of your jury are dead.
+farr: I know. I sent flowers. {tell smile_late} They were such good listeners.
+> ask suit | Somebody's been making you a suit. | when: believe:oneman
+farr: Me? {tell lean_back} I haven't ordered any... {tell breath_hold} What sort of a suit?
+silas: The sort you don't sit down in.
+> ask fitting | Are you expecting to be measured for anything? | when: farr_here
+farr: There's a woman who does theatricals. Eight o'clock. She wrote me *such* a letter. No charge, for the publicity. {tell smile_late} {do set farr_fitting}
+> ask choice | (He's going to go to that fitting.) | when: farr_fitting; note:ta_box / believe:margit
+> choice Don't go. She's the mother.
+farr: Whose? {tell breath_hold}
+silas: He really didn't know. He'd had to think.
+farr: ... Oh. *Lise.* {tell swallow} Good Lord. Well. I'm obliged to you. {tell smile_late} I seem to be lucky in my juries. {do set farr_warned}
+> choice I should wear something clean.
+farr: Ha! I always do. {tell smile_late}
+silas: I looked at my watch, and I didn't say anything else. It took no effort at all. {narr} {do set farr_sent; set k_sent_farr}
+> choice You're not going anywhere. You're under Inspector Rook's feet till nine.
+farr: On what *grounds*? {tell shoulders_up}
+silas: She'll think of some. She's very creative. {do set farr_kept; time 15}
+> ask her | What was her name?
+farr: Whose?
+silas: The girl.
+farr: ... It was three years ago. {tell eyes_away} {do set farr_forgot}
+> fallback charm
+farr: Aren't we getting on!
+> fallback provoke
+farr: Careful. I've been *acquitted*.
+> fallback flatter
+farr: I know. It's a curse. {tell smile_late}
+> fallback silence
+farr: I can do this all day, you know. I did it for a week. {tell smile_late}
+> fallback lie
+farr: Are we telling stories? I'm good at those.
+> show ta_ledger ta_lied
+farr: Finch has a tremor. Poor old boy. It'd be cruel to put him on a stand. {tell hand_still}
+> show *
+farr: Is that evidence? Do be careful with it. They do like to drop it.
+@talk udall nerve=99 nolawyer
+> open
+udall: Constance Udall. I teach the piano. I was number seven. {tell swallow}
+> again
+udall: I count them, you know. When I'm trying to go to sleep. There were twelve.
+> ask jury | What happened in that room?
+udall: I said guilty for two days. Then it was Christmas Eve. {tell worry} Mr Lamb had his ovens on, and Miss Vince had a train. They laughed, Mr Orme did an impression of the mother. And I thought: well, I'm only one old woman.
+udall: I put up my hand. {tell breath_hold} I've got that hand at the end of my arm. I have to look at it. {do set udall_hand}
+> ask why | Why did they believe him?
+udall: The tailor. He was being measured, he said, at six o'clock. You don't think that a *tailor* would... {jot ta_alibi}
+> ask gloves | Those are lovely gloves.
+udall: They came in the post, with no name. I'd written to her, you see. To say sorry. {jot ta_gloves} {tell breath_hold} I've got very wide hands, and nothing ever fits.
+> ask safe | I don't think you're in danger. | when: note:ta_gloves
+udall: Oh, I know that. {tell worry} It's far worse, isn't it? She's forgiven me.
+> fallback charm
+udall: You'd have been a good second violin.
+> fallback provoke
+udall: Yes. I think that quite often.
+> fallback flatter
+udall: Don't, please.
+> fallback silence
+udall: (Her fingers go, on her knee. It's a scale.) {narr}
+> fallback lie
+udall: That was a wrong note, dear.
+> show ta_jury
+udall: That's me, with the umbrella. I'm the only one who isn't smiling. {tell swallow}
+> show *
+udall: I'm no use. I'm so sorry. I'm never any use *at the time*.
+@talk inez
+> open
+inez: Cecil Orme, nails and paraffin. Never been to a dance in his life. That's silk, Silas.
+> again
+inez: I've had forty people offer me money for the coat.
+> ask view | What do you think?
+inez: Somebody loves this. Not him. *This*. {tell eyes_away} It gives me the creeps, how nicely it's been done.
+> ask farr | Tell me about Rex and Farr. | when: note:ta_summons / note:ta_jury
+inez: He did it. {tell hand_still} I was a sergeant. I had the sleeve in my hand. He had a tailor.
+silas: And you can't try him twice.
+inez: Not for that. {do set inez_perjury}
+> ask bring | Can you get Farr to stay put? | when: note:ta_ledger / believe:oneman / note:ta_jury
+inez: I can get him to come and be charming at us. I'll have him at Finch's. {do set farr_here}
+> ask end | I want everybody down in Wardrobe.
+inez: There's a call bell. They'll all come when that goes. They can't help it, they're theatre people. Even the police stand up straighter.
+> fallback charm
+inez: It's the coat.
+> fallback provoke
+inez: I'll take you in at the waist.
+> fallback flatter
+inez: It's *also* the coat.
+> fallback silence
+inez: You're letting the damp in.
+> fallback lie
+inez: That's coming apart at the seams.
+> show *
+inez: Very nice. Does it come in a forty?
+@person sole Margit Sole | alto_soft | clasp
+{"sex":"f","h":1.6,"skin":"#d2a88e","age":0.64,"width":0.92,"cheek":1.1,"nose":1.06,"lips":0.9,"hair":"topbun","hair_c":"#3c3432","brow_thick":0.35,"iris":"#4a4438","curl":0.6,"knuckle":0.5,"outfit":{"kind":"dress","color":"#26242c","length":0.3,"legs":"#1e1c22","shoes":"#161418","collar_c":"#8a8074","apron":"#5a5248"}}
+Are you admiring me, or the pins?;;Hold still. There. It was a hair.;;I look at people for a living. You get used to it.
+@person finch Abel Finch | tenor_dry | clasp
+{"sex":"m","h":1.66,"skin":"#dab49e","age":0.74,"width":0.88,"jaw":0.86,"chin":0.85,"nose":1.14,"hair":"sides","hair_c":"#cfc8bc","brow_thick":0.3,"iris":"#5c6a72","curl":0.55,"knuckle":0.6,"outfit":{"kind":"suit","color":"#23262e","legs":"#23262e","shirt":"#e0dcd0","tie":"#4a4e58","buttons":3}}
+Has sir seen something in my lapel?;;I've a tape round my neck. I know. I sleep in it.;;Sir stares like a customs officer.
+@person farr Julian Farr | tenor_smooth | clasp
+{"sex":"m","h":1.86,"skin":"#dcb096","age":0.32,"width":0.98,"jaw":1.06,"chin":1.1,"nose":1.0,"lips":1.08,"hair":"slick","hair_c":"#4a3020","brow_thick":0.5,"iris":"#5a7c70","curl":0.4,"outfit":{"kind":"jacket","color":"#3c5468","legs":"#8a8270","shirt":"#e2dccc","tie":"#2a3a4a","buttons":2}}
+Go on. Everybody wants to.;;You're looking for it, aren't you? They all look for it.;;My good side's both of them.
+@person udall Constance Udall | alto_tired | clasp
+{"sex":"f","h":1.58,"skin":"#dfbca8","age":0.78,"width":0.94,"cheek":1.02,"nose":1.08,"lips":0.85,"hair":"topbun","hair_c":"#d6d0c4","brow_thick":0.25,"iris":"#66788a","curl":0.45,"hat":"hat_felt","outfit":{"kind":"coat","color":"#4c4a5a","legs":"#38363e","shirt":"#c8c0b2","length":0.3,"buttons":4}}
+You needn't be kind.;;I'm listening. I'm only slow.;;Is my hat on backwards? It does it by itself.
+@person orme Cecil Orme |  | stand
+{"sex":"m","h":1.64,"skin":"#c8b6a4","age":0.62,"width":1.0,"jaw":0.95,"nose":1.1,"hair":"sides","hair_c":"#7a7066","moustache":true,"beard_c":"#6e655c","brow_thick":0.6,"iris":"#55605a","dead":true,"curl":0.4,"outfit":{"kind":"coat","color":"#101114","legs":"#3c3a34","shirt":"#efece2","tie":"#efece2","length":0.34,"buttons":2}}
+...;;...;;...
+@scene orme_flat
+name Over Orme's Hardware
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 2.1,1.9,45
+enter silas: He's lying on the rug in white tie, with brown shoes. It's the shoes that make it sad.
+env sky=#6a7880 ambient=#60564a ambient_energy=0.5 fog=0.018 fog_color=#c0ae90 exposure=1.05
+room 0,0 6x5.2 h=2.7 wall=plaster_cream floor=floor_wood ceil=plaster_cream dado=wood_mid
+open e 1.6 fill=door id=orme_out
+ name The door to the shop
+ travel Leave
+open n 1.0 fill=window_tall
+lamp -1.9,1.6,-1.4 e=2.6 r=5
+lamp 0.4,2.1,0.5 e=2.4 r=5
+lamp_ceiling 0.4,2.7,0.5
+rug_big -0.2,0,-0.1 s=0.9
+person orme stand 0.1,0.09,0.85 rx=-90 yaw=0 look_at_player=false
+ chest note ta_fit
+ head note ta_tape
+ hand_l note ta_shoulder
+ hand_r The cuff's hand-finished. There are eleven stitches to the inch. I counted, and then I wished that I hadn't.
+ feet note ta_hem
+ act chest Open the coat: (I give the front one good pull. It opens all at once, from top to bottom, with a noise like a zip-fastener being shot.) | do: note ta_poppers
+ act hand_l Smell the lapel: Violets. On an ironmonger. | do: note ta_chalk
+armchair -2.1,0,0.9 rot=70
+side_table -2.4,0,-0.4 rot=90
+lamp_table -2.4,0.72,-0.4 s=0.8
+desk 1.9,0,-1.75 rot=0
+trunk_box -1.5,0,-2.2 id=deed
+ name A deed box
+ look It's got his name on it, in his own stencil.
+ open Open it | note ta_summons
+frame_big -0.4,1.4,-2.56 id=jury_photo
+ name A photograph
+ fixed
+ look He's framed it himself. The corners are perfect.
+ d 0,0.25,0,0.4 note ta_jury
+tray_files 1.7,0.757,-1.75 rot=15 id=rook_file
+ name Rook's file
+ look Two photographs, and a bill for flash powder.
+ open Look at them | note ta_photos
+person inez pockets 1.4,-0.6 yaw=20
+ hand_r She's got a nail in her hand. She's paid for it. She's left a penny on the till.
+@scene finch_shop
+name Finch and Son
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 2.8,2.0,50
+enter silas: The dummies are better dressed than I am, and they've got better posture. Also, they've got no heads, and I've been told that I might suit that.
+env sky=#5a6a74 ambient=#5c5040 ambient_energy=0.5 fog=0.016 fog_color=#c8a878 exposure=1.05
+room 0,0 7.6x5.6 h=3.1 wall=wood_wall floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.8 fill=door id=finch_out
+ name The shop door
+ travel Leave
+open s -1.6 fill=window_factory
+lamp -1.0,2.3,0.0 e=3.8 r=6.5
+lamp 2.6,1.7,-1.8 e=2.2 r=4.5
+lamp_ceiling -1.0,3.1,0
+counter -1.2,0,-1.2
+bolt_shelf -2.6,0,-2.6
+bolt_shelf -0.9,0,-2.6
+bolt_shelf 0.8,0,-2.6
+ledger -0.8,1.02,-1.15 rot=-8 id=fitbook
+ name The fitting book
+ look Everyone who's anyone, by the inch.
+ d 0,0.03,0,0.3 note ta_ledger
+shears -1.6,1.02,-1.1 rot=30 id=shears
+ name Shears
+ look They'd go through six layers of worsted, or me.
+dress_form 1.9,0,-1.4 rot=-30
+suit_form 2.9,0,-0.6 rot=-60
+mirror -3.72,0.3,0.4 rot=90
+rug_big 0.8,0,0.8 s=0.7
+person finch clasp -1.9,0.1 yaw=40
+ hand_r He's a tremor. It stops when he touches cloth.
+person udall clasp 1.2,1.3 yaw=60
+ hand_l She's wearing one glove, and holding the other as if it were asleep.
+person farr clasp 0.3,-0.35 yaw=30
+ when farr_here
+ hide_when farr_dead
+ chest He stands very straight. The left shoulder's an inch lower. He knows. He turns that side to the wall.
+ pocket A letter, on theatre paper. "Eight o'clock. Do come alone, I'm shy of an audience. M.S." | do: act pickpocket; method breakin 1; set farr_fitting; set farr_picked | caught: farr: Hands, hands! I've got a *lawyer* for that.
+@scene wardrobe_room
+name Wardrobe, the Alhambra
+ambience rain_roof
+music parlor
+floor_sound wood
+spawn 2.9,1.9,50
+enter silas: There are two hundred people in here, and they're all on hangers.
+env sky=#3a444c ambient=#5a4c46 ambient_energy=0.46 fog=0.022 fog_color=#c0986a exposure=1.05
+room 0,0 8.2x5.6 h=3.0 wall=brick floor=floor_wood ceil=wood_pale dado=wood_dark
+open e 1.8 fill=door id=ward_out
+ name The iron stairs
+ travel Go up
+lamp -1.4,2.1,-0.2 e=3.6 r=6
+lamp 2.4,1.8,-1.9 e=2.4 r=4.5
+lamp -3.2,1.6,1.6 e=1.8 r=4
+lamp_ceiling -1.4,3.0,-0.2
+costume_rail -2.8,0,-2.3
+costume_rail -0.7,0,-2.3
+costume_rail 1.4,0,-2.4 rot=4
+fitting_block -0.2,0,0.6 rot=0 id=block
+ name The fitting block
+ fixed
+ look It's a box to stand on. I put a pin down on it, and the pin rolled off.
+ d 0,0.3,0,0.4 note ta_block
+sewing_machine -3.0,0,0.4 rot=90 id=machine
+ name A sewing machine
+ fixed
+ look It's threaded with black silk. There's a bit of white on the plate, no bigger than a fingernail.
+drawer_box 3.6,0,-2.2 rot=-20 id=drawers
+ name Haberdashery
+ fixed
+ look HOOKS. EYES. TAPE. STUDS.
+ open Open STUDS | note ta_studs
+dress_cover -3.4,0,-1.2 rot=60 id=sheet
+ name Something under a sheet
+ fixed
+ look It's about as tall as a girl.
+ open Lift the sheet | note ta_lise
+trunk_box 3.3,0,0.3 rot=-90 id=hamper
+ name A locked hamper
+ fixed
+ look PATTERNS. It's a new padlock.
+ lock 4 | note ta_pattern; act forced_hamper; method breakin 1; set hamper_forced
+gift_box -2.9,0.8,0.85 rot=80 id=box
+ name A flat white box
+ look It's tied with a bow. It's a very good bow.
+ d 0,0.05,0,0.25 note ta_box
+folder_x 1.2,0.757,1.95 rot=10 id=orders
+ name The order book
+ look Six wimples. A bear, two legs, front.
+ open Turn back to the summer | note g_cushion
+desk 1.1,0,2.0 rot=180
+clip_paper 0.6,1.5,2.76 rot=180 id=programme
+ name A programme, pinned up
+ look There's a square hole in it.
+ d 0,0,0,0.25 note ta_programme
+bell_counter 1.6,0.757,1.9 id=bell
+ name The call bell
+ look One ring for beginners.
+ hearing Call beginners
+person sole clasp -1.9,0.5 yaw=60
+ hand_r There's a groove right across the finger, where the thread runs. It's thirty years deep.
+ chest She's got a row of pins in her collar, and a tape round her neck. It's an old one. It's stiff.
+@recon
+{"scene":"orme_flat","truth":{"who":"sole","door":"parcel","weapon":"tape","after":"dress"},"slots":[
+{"id":"who","ask":"Who came to see him?","options":[["farr","Julian Farr"],["finch","Mr Finch"],["sole","Miss Sole"]]},
+{"id":"door","ask":"Why did he let them in?","options":[["force","He didn't. They forced it"],["parcel","They'd got a suit for him to try on"]]},
+{"id":"weapon","ask":"What was round his neck?","options":[["scarf","A silk scarf"],["tape","A tape measure"]]},
+{"id":"after","ask":"And then?","options":[["ran","They ran"],["pose","They laid him out as a joke"],["dress","They finished the fitting"]]}],
+"misfits":[
+{"when":{"door":"force"},"beat":0,"show":"desk","text":"The figure breaks in with a tailcoat over its arm. Mr Orme hears it on the stairs. He's got four hundred hammers. He doesn't pick one up."},
+{"when":{"weapon":"scarf"},"beat":1,"show":"body","text":"Silk doesn't leave numbers. The mark's still there when the scarf comes away: five, six, seven."},
+{"when":{"who":"farr"},"beat":1,"show":"body","text":"Farr stands behind him, in the coat's exact size. It'd be like strangling a man and then giving him your own dinner jacket."},
+{"when":{"who":"finch"},"beat":1,"show":"body","text":"Finch reaches up. His hands shake. The line across the throat's as straight as a ruler."},
+{"when":{"after":"ran"},"beat":2,"show":"body","text":"They run. The coat's half on. Then I look at the rug, and it's on properly, with the cuffs shot."},
+{"when":{"after":"pose"},"beat":2,"show":"photo","text":"They stand back, and they laugh. But it's the front row in the photograph that's laughing. Whoever did the lapel wasn't."}],
+"paths":{"force":[[2.3,0,1.6],[1.2,0,1.2],[0.9,0,0.1]],"parcel":[[2.3,0,1.6],[1.2,0,1.2],[0.9,0,0.1]]},
+"figures":{},"poses":{"sole":"clasp","finch":"clasp","farr":"clasp"},"sounds":{"dress":"put_down","pose":"put_down","ran":"open"},
+"beats":[{"cam":[-1.9,1.7,1.9],"look":[1.0,1.0,0.8]},{"cam":[-1.3,1.6,1.7],"look":[0.6,0.8,0.0]},{"cam":[-1.5,1.6,-1.2],"look":[0.6,0.5,0.2]}],
+"marks":{"desk":[[0.7,1.4,-0.6],[1.9,0.8,-1.75]],"body":[[0.8,1.0,-0.2],[0.1,0.15,-0.6]],"photo":[[-0.4,1.6,-1.3],[-0.4,1.65,-2.56]]},
+"fits":{"text":"Nothing argues. The figure knocks, with a coat over its arm, and a man who's never owned one can't help putting a hand out to touch it. It asks him to stand up straight. Afterwards it kneels down, and does the cuffs. It takes a pin out of its mouth, and it's a while before it gets up.","do":["set recon_fits"]}}
+@hearing wardrobe_room
+guilty sole
+words ask | Somebody rings for beginners, and they all come: Finch, Mrs Udall, and Rook in the doorway. They stand between the rails, as if they were waiting to go on. Margit Sole doesn't look up from her cuff. "Places," she says.
+words wait | Not yet.
+words put | What do you hold up?
+words done | Curtain.
+words cross | Margit Sole bites off a thread, and looks at %s.\n\n"%s"
+words lie | Embroider it
+accuse sole | Margit Sole
+accuse finch | Abel Finch
+accuse farr | Julian Farr
+accuse nobody | "Off the peg."
+charge sole | murder presence motive | clean | collapse
+charge * | presence motive | wrong | open
+nocharge open
+x ta_x_hem | A coat hemmed on a slope, and the block it was hemmed on | sole | murder | when: note:ta_hem; note:ta_block
+x ta_x_studs | Eleven seconds, front and back | sole | murder | when: note:ta_poppers; note:ta_studs
+x ta_x_tape | Numbers on a neck, an inch apart | sole finch | murder | when: note:ta_tape
+x ta_x_chalk | Violets, on an ironmonger | sole | presence | when: note:ta_chalk
+x ta_x_gloves | A pair of gloves that fits | sole | presence | when: note:ta_gloves
+x ta_x_box | "With the compliments of the house" | sole | presence murder | when: note:ta_box
+x ta_x_pattern | A pattern for one man, with three ticks | sole | murder presence | when: note:ta_pattern | tainted: act:forced_hamper
+q You broke my lock, dear. What did you use? | "A hairpin." "That's *my* hairpin," says Miss Sole, and she's right, and it's put on the table next to the pattern, and nobody will look at either. | "It was open." She turns the lock over. It's scratched all the way round, and she shows it to Rook, and says nothing. | "I lost the key on Monday," says Miss Sole. "I haven't been able to open it myself."
+caught hamper_forced
+x ta_x_blue | "He can't be. I haven't done the gloves" | sole | motive murder | when: sole_gloves
+x ta_x_lise | A blue dress that wants a cuff | sole | motive | when: note:ta_lise
+x ta_x_jury | Twelve hats, and three of them empty | sole farr | motive | when: note:ta_jury; note:ta_summons
+x ta_x_letter | A letter from Farr's own pocket | sole | presence | when: farr_picked | tainted: act:pickpocket
+q And did he *give* you that? | "I took it." Rook says that it's lucky he's in no position to complain, and then has to think about whether that's true. | "He showed me." Finch says faintly that Mr Farr had been looking for it everywhere. | "He'd never," says Finch. "He's been turning out my shop for it since four."
+x ta_x_ledger | A four that's been made into a six | finch | presence motive | when: note:ta_ledger
+x ta_x_size | It's his size | farr | presence | when: note:ta_shoulder; note:ta_ledger
+@outcomes
+clean | THE TAILOR WAS WARDROBE | Miss Margit Sole, of the Alhambra, was charged yesterday with three murders. She asked for a chair by the window, for the light. The charge of killing her daughter, Lise, remains on the file, against nobody. | He found the only person in the city who had wanted it to fit. | after: add k_standing 2; set k_sole_caught
+collapse | WARDROBE MISTRESS RELEASED | Miss Margit Sole is back at work. The Alhambra's new production has forty costumes, and is said to be very fine. Nine people have left the city. | He'd got every piece, and it came apart when he picked it up. | after: add k_standing -1; set k_sole_free
+wrong | "TAILOR": MAN CHARGED | A man was charged yesterday over the Tailor murders. He is well known in the courts, or his measurements are. Miss M. Sole, of the Alhambra, sent a suit for him to wear. | He charged the man the clothes were for, or the man who'd sold him the cloth. | after: set k_wrong_jailed; set k_sole_free
+open | WHO WILL BE BEST DRESSED? | Police have no suspect in the Tailor case. The nine remaining jurors have been advised not to accept parcels. | He let it out a little, and let it go. | after: set k_sole_free

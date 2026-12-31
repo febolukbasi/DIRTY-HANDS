@@ -1,0 +1,353 @@
+{
+ "env": {
+  "sky": "#3a444c",
+  "ambient": "#5a4c46",
+  "ambient_energy": 0.46,
+  "fog": 0.022,
+  "fog_color": "#c0986a",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    8.2,
+    5.6
+   ],
+   "h": 3.0,
+   "wall": "brick",
+   "floor": "floor_wood",
+   "ceil": "wood_pale",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "ward_out",
+     "x_": {
+      "name": "The iron stairs",
+      "use": {
+       "label": "Go up",
+       "travel": true
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -1.4,
+    2.1,
+    -0.2
+   ],
+   "color": "#ffb46b",
+   "energy": 3.6,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.4,
+    1.8,
+    -1.9
+   ],
+   "color": "#ffb46b",
+   "energy": 2.4,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.2,
+    1.6,
+    1.6
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    -1.4,
+    3.0,
+    -0.2
+   ]
+  },
+  {
+   "m": "costume_rail",
+   "at": [
+    -2.8,
+    0.0,
+    -2.3
+   ]
+  },
+  {
+   "m": "costume_rail",
+   "at": [
+    -0.7,
+    0.0,
+    -2.3
+   ]
+  },
+  {
+   "m": "costume_rail",
+   "at": [
+    1.4,
+    0.0,
+    -2.4
+   ],
+   "rot": 4.0
+  },
+  {
+   "m": "fitting_block",
+   "at": [
+    -0.2,
+    0.0,
+    0.6
+   ],
+   "rot": 0.0,
+   "id": "block",
+   "x": {
+    "name": "The fitting block",
+    "fixed": true,
+    "look": "It's a box to stand on. I put a pin down on it, and the pin rolled off.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "ta_block"
+     }
+    ]
+   }
+  },
+  {
+   "m": "sewing_machine",
+   "at": [
+    -3.0,
+    0.0,
+    0.4
+   ],
+   "rot": 90.0,
+   "id": "machine",
+   "x": {
+    "name": "A sewing machine",
+    "fixed": true,
+    "look": "It's threaded with black silk. There's a bit of white on the plate, no bigger than a fingernail."
+   }
+  },
+  {
+   "m": "drawer_box",
+   "at": [
+    3.6,
+    0.0,
+    -2.2
+   ],
+   "rot": -20.0,
+   "id": "drawers",
+   "x": {
+    "name": "Haberdashery",
+    "fixed": true,
+    "look": "HOOKS. EYES. TAPE. STUDS.",
+    "open": {
+     "label": "Open STUDS",
+     "note": "ta_studs"
+    }
+   }
+  },
+  {
+   "m": "dress_cover",
+   "at": [
+    -3.4,
+    0.0,
+    -1.2
+   ],
+   "rot": 60.0,
+   "id": "sheet",
+   "x": {
+    "name": "Something under a sheet",
+    "fixed": true,
+    "look": "It's about as tall as a girl.",
+    "open": {
+     "label": "Lift the sheet",
+     "note": "ta_lise"
+    }
+   }
+  },
+  {
+   "m": "trunk_box",
+   "at": [
+    3.3,
+    0.0,
+    0.3
+   ],
+   "rot": -90.0,
+   "id": "hamper",
+   "x": {
+    "name": "A locked hamper",
+    "fixed": true,
+    "look": "PATTERNS. It's a new padlock.",
+    "lock": {
+     "pins": 4,
+     "do": [
+      "note ta_pattern",
+      "act forced_hamper",
+      "method breakin 1",
+      "set hamper_forced"
+     ]
+    }
+   }
+  },
+  {
+   "m": "gift_box",
+   "at": [
+    -2.9,
+    0.8,
+    0.85
+   ],
+   "rot": 80.0,
+   "id": "box",
+   "x": {
+    "name": "A flat white box",
+    "look": "It's tied with a bow. It's a very good bow.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.05,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "ta_box"
+     }
+    ]
+   }
+  },
+  {
+   "m": "folder_x",
+   "at": [
+    1.2,
+    0.757,
+    1.95
+   ],
+   "rot": 10.0,
+   "id": "orders",
+   "x": {
+    "name": "The order book",
+    "look": "Six wimples. A bear, two legs, front.",
+    "open": {
+     "label": "Turn back to the summer",
+     "note": "g_cushion"
+    }
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    1.1,
+    0.0,
+    2.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "clip_paper",
+   "at": [
+    0.6,
+    1.5,
+    2.76
+   ],
+   "rot": 180.0,
+   "id": "programme",
+   "x": {
+    "name": "A programme, pinned up",
+    "look": "There's a square hole in it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "ta_programme"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    1.6,
+    0.757,
+    1.9
+   ],
+   "id": "bell",
+   "x": {
+    "name": "The call bell",
+    "look": "One ring for beginners.",
+    "use": {
+     "label": "Call beginners",
+     "hearing": true
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "sole",
+   "pose": "clasp",
+   "at": [
+    -1.9,
+    0,
+    0.5
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_r": {
+     "say": "There's a groove right across the finger, where the thread runs. It's thirty years deep."
+    },
+    "chest": {
+     "say": "She's got a row of pins in her collar, and a tape round her neck. It's an old one. It's stiff."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: There are two hundred people in here, and they're all on hangers."
+ ],
+ "name": "Wardrobe, the Alhambra",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.9,
+   0,
+   1.9
+  ],
+  "yaw": 50.0
+ }
+}

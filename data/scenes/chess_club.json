@@ -1,0 +1,617 @@
+{
+ "env": {
+  "sky": "#18222c",
+  "ambient": "#54503e",
+  "ambient_energy": 0.46,
+  "fog": 0.024,
+  "fog_color": "#c2b48a",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    9.6,
+    6.6
+   ],
+   "h": 3.2,
+   "wall": "plaster_green",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 2.1,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "club_out",
+     "x_": {
+      "name": "The stairs",
+      "use": {
+       "label": "Go down",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": -2.6,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    },
+    {
+     "side": "n",
+     "x": 2.2,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -2.6,
+    1.9060000000000001,
+    -5.8
+   ],
+   "to": [
+    -1.56,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 4.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    2.2,
+    1.9060000000000001,
+    -5.8
+   ],
+   "to": [
+    1.32,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 4.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.7,
+    2.1,
+    0.5
+   ],
+   "color": "#ffb46b",
+   "energy": 3.6,
+   "range": 5.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    1.6,
+    2.1,
+    0.9
+   ],
+   "color": "#ffb46b",
+   "energy": 3.2,
+   "range": 5.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.6,
+    1.7,
+    -2.0
+   ],
+   "color": "#ffb46b",
+   "energy": 2.2,
+   "range": 4.5,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    -1.7,
+    3.2,
+    0.5
+   ]
+  },
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    1.6,
+    3.2,
+    0.9
+   ]
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    -1.7,
+    0.0,
+    0.5
+   ],
+   "s": 1.05
+  },
+  {
+   "m": "chess_board",
+   "at": [
+    -1.7,
+    0.527,
+    0.5
+   ],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+   "id": "club_board",
+   "x": {
+    "name": "An empty board",
+    "fixed": true,
+    "look": "It's the one by the urn. The varnish has worn off on the black side.",
+    "use": {
+     "label": "Sit down and play Mr Pike",
+     "do": [
+      "emit chess"
+     ],
+     "show_when": "pike_plays"
+    }
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -1.7,
+    0.0,
+    -0.35
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -1.7,
+    0.0,
+    1.35
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "chess_clock",
+   "at": [
+    -1.33,
+    0.527,
+    0.5
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    1.35,
+    0.0,
+    0.55
+   ],
+   "s": 1.05
+  },
+  {
+   "m": "chess_board",
+   "at": [
+    1.1,
+    0.527,
+    0.55
+   ],
+   "s": 0.8,
+   "fen": "6k1/1p6/7p/2p1n2P/4n1p1/6b1/5rK1/1r6",
+   "id": "board_shaw",
+   "x": {
+    "name": "Colonel Shaw's board",
+    "fixed": true,
+    "look": "Set up again just as he was found. Somebody's put a card by it: PLEASE DO NOT IMPROVE.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.05,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "pr_three"
+     }
+    ]
+   }
+  },
+  {
+   "m": "chess_board",
+   "at": [
+    1.6,
+    0.527,
+    0.55
+   ],
+   "s": 0.8,
+   "fen": "6k1/1p3p2/7p/8/5b2/5b2/1r6/2r2K2",
+   "id": "board_crale",
+   "x": {
+    "name": "Edith Crale's board",
+    "fixed": true,
+    "look": "There's a flower on the edge of it. It's been put where a bishop went.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.05,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "pr_three"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    1.35,
+    0.0,
+    -0.3
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    1.35,
+    0.0,
+    1.4
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "counter",
+   "at": [
+    -4.0,
+    0.0,
+    -1.4
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "tea_urn",
+   "at": [
+    -4.05,
+    1.02,
+    -1.5
+   ],
+   "rot": 90.0,
+   "id": "urn",
+   "x": {
+    "name": "The urn",
+    "fixed": true,
+    "look": "It's polished so well that I can see everybody in the room in it. I'm rather small."
+   }
+  },
+  {
+   "m": "tray_rack",
+   "at": [
+    -4.0,
+    1.02,
+    -0.85
+   ],
+   "rot": 90.0,
+   "id": "trays",
+   "x": {
+    "name": "Tin trays",
+    "look": "Round. You could take a man's tea quite a long way on one.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.08,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "pr_tray"
+     }
+    ]
+   }
+  },
+  {
+   "m": "clip_paper",
+   "at": [
+    -4.76,
+    1.55,
+    -1.5
+   ],
+   "rot": 90.0,
+   "id": "takes",
+   "x": {
+    "name": "A list",
+    "fixed": true,
+    "look": "Forty-one names. Forty-one ways to have a cup of tea.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "pr_urn"
+     }
+    ]
+   }
+  },
+  {
+   "m": "cupboard_x",
+   "at": [
+    -4.5,
+    0.0,
+    1.2
+   ],
+   "rot": 90.0,
+   "id": "pike_cup",
+   "x": {
+    "name": "The tea cupboard",
+    "fixed": true,
+    "look": "It's got a good lock on it, for a cupboard with biscuits in.",
+    "lock": {
+     "pins": 4,
+     "do": [
+      "note pr_book",
+      "act forced_cupboard",
+      "method breakin 1",
+      "set cupboard_forced"
+     ]
+    }
+   }
+  },
+  {
+   "m": "corkboard",
+   "at": [
+    -0.4,
+    1.25,
+    -3.22
+   ],
+   "id": "notices",
+   "x": {
+    "name": "The noticeboard",
+    "fixed": true,
+    "look": "The ladder, the subs, and somebody's lost a queen.",
+    "details": [
+     {
+      "at": [
+       -0.35,
+       0.45,
+       0.02
+      ],
+      "r": 0.3,
+      "note": "pr_sheets"
+     },
+     {
+      "at": [
+       0.35,
+       0.45,
+       0.02
+      ],
+      "r": 0.3,
+      "note": "pr_fast"
+     }
+    ]
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    3.6,
+    0.0,
+    -1.9
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "guest_book",
+   "at": [
+    3.4,
+    0.757,
+    -1.85
+   ],
+   "rot": 8.0,
+   "id": "matchbook",
+   "x": {
+    "name": "The match book",
+    "look": "Every game since the club began. It weighs as much as a child.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "pr_struck"
+     }
+    ],
+    "open": {
+     "label": "Find the minutes, at the back",
+     "note": "pr_barred"
+    }
+   }
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    3.95,
+    0.757,
+    -1.75
+   ],
+   "id": "bell",
+   "x": {
+    "name": "The president's bell",
+    "look": "For when somebody's time's up.",
+    "use": {
+     "label": "Ring it, and tell them all to stop their clocks",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "envelope",
+   "at": [
+    4.1,
+    0.757,
+    -2.05
+   ],
+   "rot": 20.0,
+   "id": "postcard",
+   "x": {
+    "name": "An envelope, for L. Strand",
+    "look": "It's been round the whole room. There's a thumb on it from every board.",
+    "open": {
+     "label": "Take it out",
+     "note": "pr_letter"
+    }
+   }
+  },
+  {
+   "m": "folder_x",
+   "at": [
+    3.0,
+    0.757,
+    -2.05
+   ],
+   "rot": -12.0,
+   "id": "readers",
+   "x": {
+    "name": "Letters to \"Black and White\"",
+    "look": "Strand's brought his readers with him. He says that they're a comfort.",
+    "open": {
+     "label": "Read one that isn't in green ink",
+     "note": "g_misprint"
+    }
+   }
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    0.9,
+    0.0,
+    -3.12
+   ]
+  }
+ ],
+ "people": [
+  {
+   "who": "pike",
+   "pose": "stand",
+   "at": [
+    -3.1,
+    0,
+    -0.5
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_l": {
+     "say": "There's a tea towel over his arm, folded into eight squares by eight."
+    },
+    "hand_r": {
+     "say": "He's got a pencil behind his thumb. It's sharpened at both ends."
+    }
+   },
+   "pocket": {
+    "say": "A white pawn, very worn. A pencil. A bus ticket to Constable's Row.",
+    "do": [
+     "act pickpocket",
+     "method breakin 1",
+     "set pike_picked"
+    ],
+    "caught": "pike: Did you want something, sir? You'd only to ask. Nobody does."
+   }
+  },
+  {
+   "who": "ilse",
+   "pose": "cross",
+   "at": [
+    0.2,
+    0,
+    -1.4
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_l": {
+     "say": "There's an order pad in her apron. The top one's an opening."
+    }
+   }
+  },
+  {
+   "who": "strand",
+   "pose": "clasp",
+   "at": [
+    2.6,
+    0,
+    1.3
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "hand_r": {
+     "say": "Ink on the cuff. He's written \"zugzwang\" on it so that he can spell it."
+    }
+   }
+  },
+  {
+   "who": "ketter",
+   "pose": "clasp",
+   "at": [
+    2.5,
+    0,
+    -1.0
+   ],
+   "look_at_player": true,
+   "yaw": 10.0,
+   "details": {
+    "chest": {
+     "say": "There are two medals on his watch chain. He's turned them so that they catch the light."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Nobody looks up. There've been three murders, and I'm still an interruption."
+ ],
+ "name": "The Vesper Chess Club",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   3.6,
+   0,
+   2.3
+  ],
+  "yaw": 60.0
+ }
+}

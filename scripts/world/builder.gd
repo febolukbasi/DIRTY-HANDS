@@ -372,6 +372,8 @@ func add_prop(p: Dictionary, st: StateData) -> Prop:
 	node.model = (load(path) as PackedScene).instantiate() as Node3D
 	node.add_child(node.model)
 	Mats.dress(node.model, p.get("wet", false))
+	if p.has("fen"):
+		ChessTable.dress(node.model, p["fen"])
 	var s: float = p.get("s", 1.0)
 	node.model.scale = Vector3(p.get("sx", s), p.get("sy", s), p.get("sz", s))
 	node.position = v3(p["at"])

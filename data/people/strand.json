@@ -1,0 +1,37 @@
+{
+ "name": "Leopold Strand",
+ "voice": "tenor_smooth",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.76,
+  "skin": "#d4aa94",
+  "age": 0.46,
+  "width": 0.9,
+  "jaw": 0.86,
+  "chin": 0.95,
+  "nose": 1.2,
+  "hair": "slick",
+  "hair_c": "#2a2422",
+  "moustache": true,
+  "beard_c": "#2a2422",
+  "brow_thick": 0.35,
+  "iris": "#5a4a34",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "suit",
+   "color": "#4a3a4e",
+   "legs": "#3a2e3e",
+   "shirt": "#d8d0c4",
+   "tie": "#c09a3a",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "My left's better.",
+  "You've read me! Haven't you?",
+  "Is it the tie? It's a *joke* tie."
+ ]
+}

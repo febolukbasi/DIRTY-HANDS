@@ -1,0 +1,654 @@
+{
+ "pike": {
+  "nerve": 99,
+  "open": [
+   "pike: Norris Pike. I only do the tea. You'll want one. It's milk, isn't it, and none? I asked."
+  ],
+  "again": [
+   "pike: It's still hot."
+  ],
+  "topics": [
+   {
+    "id": "job",
+    "ask": "How long have you been here?",
+    "lines": [
+     {
+      "t": "pike: Twenty-two years. I do the urn, the coal and the clocks. I know how all of them take it.",
+      "tell": "smile_late"
+     },
+     "silas: And how they play?",
+     "pike: You can't help seeing, when you're going round with a tray."
+    ]
+   },
+   {
+    "id": "dead",
+    "ask": "You knew all three of them.",
+    "lines": [
+     {
+      "t": "pike: Colonel Shaw, milk first. Miss Crale, black, and she'd let it go cold. Dr Vane, lemon and two.",
+      "tell": "hand_still"
+     },
+     "pike: They were very good players. Everybody says."
+    ]
+   },
+   {
+    "id": "nights",
+    "ask": "Where were you, those nights?",
+    "lines": [
+     {
+      "t": "pike: Here. I lock up. You could ask anybody if they saw me.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     },
+     "silas: Would they have?",
+     {
+      "t": "pike: ... No. I don't suppose so.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "game",
+    "ask": "Do you play, Mr Pike?",
+    "lines": [
+     {
+      "t": "pike: Me? No. I put them away.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "pike: ... I know the moves.",
+        "tell": "lean_forward"
+       },
+       "silas: There's a board free.",
+       {
+        "t": "pike: You'd not mind? Most people'd mind. You have the white. The visitor ought to have the white.",
+        "do": [
+         "set pike_plays"
+        ]
+       }
+      ]
+     },
+     "flatter": {
+      "lines": [
+       {
+        "t": "pike: Well. If there's nobody waiting for the board. You have the white.",
+        "tell": "smile_late",
+        "do": [
+         "set pike_plays"
+        ]
+       }
+      ]
+     },
+     "charm": {
+      "lines": [
+       {
+        "t": "pike: You'd not mind? You have the white, then. I'll be black. I'm generally black.",
+        "tell": "lean_forward",
+        "do": [
+         "set pike_plays"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "struck",
+    "ask": "You beat Dr Vane once.",
+    "when": "note:pr_struck",
+    "lines": [
+     {
+      "t": "pike: The ninth of March, eleven years ago. Forty-four moves.",
+      "tell": "breath_hold"
+     },
+     "silas: He crossed it out.",
+     {
+      "t": "pike: He said that he'd been thinking about his dinner. They're very busy men.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "didnt",
+    "ask": "That didn't count, you know. Our game.",
+    "when": "chess_played",
+    "do": [
+     "method bluff 1",
+     "note pr_snap"
+    ],
+    "lines": [
+     {
+      "t": "pike: ... I beg your pardon?",
+      "tell": "breath_hold"
+     },
+     "silas: I wasn't really trying.",
+     {
+      "t": "pike: (His hand comes down flat on the board. All the pieces jump.)",
+      "narr": true
+     },
+     {
+      "t": "pike: It *does* count. You sat down. You had the white. If you sit down and you play then it *counts*. They all wrote it down in the end.",
+      "tell": "shoulders_up",
+      "do": [
+       "set pike_snapped"
+      ]
+     },
+     "silas: Who did?",
+     {
+      "t": "pike: ... I'll get a cloth.",
+      "tell": "eyes_away"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "pike: You're very kind. Mind, it's hot."
+   ],
+   "provoke": [
+    {
+     "t": "pike: I expect you're right.",
+     "tell": "hand_still"
+    }
+   ],
+   "flatter": [
+    {
+     "t": "pike: Oh, I'm nobody, sir.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    {
+     "t": "pike: (He wipes a table that's already clean.)",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "pike: If you say so, sir. I'll write it down."
+   ]
+  },
+  "show": {
+   "pr_tea": {
+    "lines": [
+     {
+      "t": "pike: They like it done right. It's not much to ask.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "pr_urn": {
+    "lines": [
+     {
+      "t": "pike: They like it done right. It's not much to ask.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "pr_tray": {
+    "lines": [
+     {
+      "t": "pike: Somebody'll have borrowed it.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "pr_letter": {
+    "lines": [
+     {
+      "t": "pike: They *are* correct. The results. I should think. From what I've seen in the paper.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_missed": {
+    "lines": [
+     {
+      "t": "pike: Where? ... Oh. The bishop. Oh, that's a pity.",
+      "tell": "swallow",
+      "do": [
+       "set pike_bishop"
+      ]
+     },
+     "silas: I hadn't said which game."
+    ]
+   },
+   "*": {
+    "lines": [
+     "pike: I couldn't tell you, sir. I only do the tea."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "ilse": {
+  "nerve": 99,
+  "open": [
+   "ilse: Ilse Marr. I've got twenty minutes, and then I've got eleven tables. Ask me something quick."
+  ],
+  "again": [
+   "ilse: Quicker than that."
+  ],
+  "topics": [
+   {
+    "id": "play",
+    "ask": "You're good.",
+    "lines": [
+     "ilse: I'm the best player in this city. That's not boasting. There's a chart.",
+     "ilse: I'm not on it."
+    ]
+   },
+   {
+    "id": "barred",
+    "ask": "Why aren't you in the first team?",
+    "when": "note:pr_barred",
+    "lines": [
+     {
+      "t": "ilse: Three reasons. They're all dead.",
+      "tell": "lean_forward"
+     },
+     "ilse: You can write that down. I've already said it to the policewoman. She laughed."
+    ]
+   },
+   {
+    "id": "fair",
+    "ask": "Would you have killed them?",
+    "lines": [
+     {
+      "t": "ilse: I *beat* them. Every week. In front of everyone. What would I want to go and do it in private for?",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   {
+    "id": "boards",
+    "ask": "What do you make of the three boards?",
+    "lines": [
+     {
+      "t": "ilse: Dull. Look. Rook's pawn, one square, every time. It doesn't do anything! It's what you play when you're frightened of something and you don't know what.",
+      "tell": "eyes_away"
+     },
+     "silas: Who plays like that?",
+     {
+      "t": "ilse: Everyone. Everyone's uncle.",
+      "do": [
+       "set ilse_dull"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pike",
+    "ask": "Have you ever played Mr Pike?",
+    "lines": [
+     {
+      "t": "ilse: Norris? Once. Most people won't. He's slow. He's *so* slow. But he thanked me, and he asked me to sign his book.",
+      "tell": "smile_late",
+      "do": [
+       "set ilse_book"
+      ]
+     },
+     "ilse: I think it's the only time that anybody's kept one of mine."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "ilse: I get that with the soup."
+   ],
+   "provoke": [
+    "ilse: You'll have to do better. I'm a waitress."
+   ],
+   "flatter": [
+    "ilse: Yes. I know."
+   ],
+   "silence": [
+    "ilse: That's nine seconds. You've lost on time."
+   ],
+   "lie": [
+    "ilse: Bad move."
+   ]
+  },
+  "show": {
+   "pr_board": {
+    "lines": [
+     {
+      "t": "ilse: No queens. He can't bear them, can he? He'd swap his own mother off.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_three": {
+    "lines": [
+     {
+      "t": "ilse: No queens. He can't bear them, can he? He'd swap his own mother off.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_clock": {
+    "lines": [
+     "ilse: An hour and fifty? For *that*? I'd have been home. I'd have had a bath."
+    ]
+   },
+   "pr_struck": {
+    "lines": [
+     {
+      "t": "ilse: They did that to Norris? ... They used to do it to me.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "ilse: It's not a chess thing. I only do chess things."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "strand": {
+  "nerve": 8,
+  "open": [
+   "strand: Leopold Strand. \"Black and White\", every Thursday. You'll have seen it. It's by the crossword."
+  ],
+  "again": [
+   "strand: White to play and answer in three."
+  ],
+  "topics": [
+   {
+    "id": "letter",
+    "ask": "How did you get the positions?",
+    "lines": [
+     {
+      "t": "strand: By post. The morning after, each time. I took them for a *reader*. I printed the first one. I offered a guinea.",
+      "tell": "swallow"
+     },
+     "silas: Did anybody win it?",
+     {
+      "t": "strand: Four people. One was a vicar.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "genius",
+    "ask": "You wrote that he was a genius.",
+    "lines": [
+     {
+      "t": "strand: One has to say *something*. It's eight hundred words.",
+      "tell": "lean_back"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "strand: ... I set the Crale game up again last night, from her sheet. There's a win in the middle of it. A child would see it. He didn't. He stopped to take something back.",
+        "tell": "swallow",
+        "jot": "pr_missed"
+       }
+      ]
+     },
+     "flatter": {
+      "lines": [
+       {
+        "t": "strand: Well, as you've an eye. There's a quicker win in the Crale game, and he misses it completely. He stops to take something *back*. I couldn't very well print that. I'd said \"genius\".",
+        "jot": "pr_missed"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "where",
+    "ask": "Where were you when Dr Vane died?",
+    "lines": [
+     {
+      "t": "strand: At my desk, composing. It's a mate in five. It's got a knight in it that'll make you *weep*.",
+      "tell": "smile_late"
+     },
+     "silas: Can anyone vouch for you?",
+     {
+      "t": "strand: The knight.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "old",
+    "ask": "Do readers often write in?",
+    "lines": [
+     {
+      "t": "strand: They do nothing else. There's a drawer. They're all furious, apart from one. He's only ever *accurate*. I find that I don't care for it.",
+      "tell": "breath_hold",
+      "do": [
+       "set strand_drawer"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "strand: I'm often told that I'm funnier in print."
+   ],
+   "provoke": [
+    "strand: I shall put you in as a pawn."
+   ],
+   "flatter": [
+    {
+     "t": "strand: You're a reader!",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    {
+     "t": "strand: ... It's your move, I think.",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "strand: Unsound. But pretty."
+   ]
+  },
+  "show": {
+   "pr_leaf": {
+    "lines": [
+     {
+      "t": "strand: Is that what it *was*? It said in the paper that it was a dart. I said that it was a dart.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "strand: Could I use that? No? Thursday, then."
+    ]
+   }
+  },
+  "lawyer": "My brother-in-law's in chambers. He's a *dreadful* player, but he's in chambers."
+ },
+ "ketter": {
+  "nerve": 9,
+  "open": [
+   "ketter: Ambrose Kettering, President. County champion. Twice. We're all rather shaken. One keeps looking round the table, and doing sums."
+  ],
+  "again": [
+   "ketter: There's a minute's silence at nine. It'll come off somebody's clock."
+  ],
+  "topics": [
+   {
+    "id": "three",
+    "ask": "Tell me about the three.",
+    "lines": [
+     {
+      "t": "ketter: Boards one, two and three. I'm four. I've asked if we could *skip* a number.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "committee",
+    "ask": "They were the committee?",
+    "lines": [
+     {
+      "t": "ketter: Shaw, Crale, Vane, and the chair. Somebody has to keep up standards.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   {
+    "id": "pike",
+    "ask": "What about Mr Pike?",
+    "lines": [
+     {
+      "t": "ketter: Who?",
+      "tell": "eyes_away"
+     },
+     "silas: He's holding your cup.",
+     "ketter: Oh, *Norris*. Salt of the earth. Can't play, poor chap. Beat Rupert once, by accident. We had it struck out, to spare his feelings.",
+     "silas: Whose?",
+     {
+      "t": "ketter: ... D'you know, I'm not sure.",
+      "tell": "swallow",
+      "do": [
+       "set ketter_feelings"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "ask": "Is he a member?",
+    "lines": [
+     {
+      "t": "ketter: He's staff. One doesn't like to mention it. He does ask, every Christmas.",
+      "tell": "eyes_away"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "ketter: You'd make a decent board nine."
+   ],
+   "provoke": [
+    "ketter: I've been insulted by grandmasters."
+   ],
+   "flatter": [
+    {
+     "t": "ketter: Twice, yes.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    "ketter: Your clock's running."
+   ],
+   "lie": [
+    "ketter: Hm. I'd want to see that written down."
+   ]
+  },
+  "show": {
+   "pr_struck": {
+    "lines": [
+     {
+      "t": "ketter: Yes, that's my ruling. It's quite usual. One can't have the tea-man on the *board*.",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   "pr_barred": {
+    "lines": [
+     "ketter: It wasn't personal. There's only the one lavatory."
+    ]
+   },
+   "*": {
+    "lines": [
+     "ketter: Not my department. Try the committee. ... Ah."
+    ]
+   }
+  },
+  "lawyer": "The club retains a man. He plays on board six."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Three champions, three boards. The papers call him The Problemist. I've had eleven letters from people who've solved it."
+  ],
+  "again": [
+   "inez: I learned how the horse moves. I don't agree with it."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     "inez: I think that everybody's very keen for it to be a genius. It's more flattering. Nobody wants to be killed by someone ordinary."
+    ]
+   },
+   {
+    "id": "pike",
+    "ask": "What do you make of the tea man?",
+    "lines": [
+     {
+      "t": "inez: What tea man? ... Oh, *don't* look at me like that. I've got a cup in my hand. I know.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "play",
+    "ask": "Should I be playing chess on duty?",
+    "lines": [
+     "inez: Is he any good?",
+     "silas: He's about average.",
+     {
+      "t": "inez: Then you'll have a nice time.",
+      "if": "chess_won"
+     },
+     {
+      "t": "inez: So he'll beat you. Ask him nicely. Some of them get talkative.",
+      "if": "!chess_won"
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want them all round that board.",
+    "lines": [
+     "inez: There's a bell on the president's table. It means that your time's up."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Check."
+   ],
+   "provoke": [
+    "inez: I'll take your bishop off you."
+   ],
+   "flatter": [
+    "inez: It's the coat."
+   ],
+   "silence": [
+    "inez: Is this a tactic?"
+   ],
+   "lie": [
+    "inez: That's not how the horse moves."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Looks like a clue. I could be wrong. I thought that the castle was a *hat*."
+    ]
+   }
+  }
+ }
+}

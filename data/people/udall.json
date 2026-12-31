@@ -1,0 +1,36 @@
+{
+ "name": "Constance Udall",
+ "voice": "alto_tired",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.58,
+  "skin": "#dfbca8",
+  "age": 0.78,
+  "width": 0.94,
+  "cheek": 1.02,
+  "nose": 1.08,
+  "lips": 0.85,
+  "hair": "topbun",
+  "hair_c": "#d6d0c4",
+  "brow_thick": 0.25,
+  "iris": "#66788a",
+  "curl": 0.45,
+  "hat": "hat_felt",
+  "outfit": {
+   "kind": "coat",
+   "color": "#4c4a5a",
+   "legs": "#38363e",
+   "shirt": "#c8c0b2",
+   "length": 0.3,
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "You needn't be kind.",
+  "I'm listening. I'm only slow.",
+  "Is my hat on backwards? It does it by itself."
+ ]
+}

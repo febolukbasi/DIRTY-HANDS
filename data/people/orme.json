@@ -1,0 +1,38 @@
+{
+ "name": "Cecil Orme",
+ "voice": "",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.64,
+  "skin": "#c8b6a4",
+  "age": 0.62,
+  "width": 1.0,
+  "jaw": 0.95,
+  "nose": 1.1,
+  "hair": "sides",
+  "hair_c": "#7a7066",
+  "moustache": true,
+  "beard_c": "#6e655c",
+  "brow_thick": 0.6,
+  "iris": "#55605a",
+  "dead": true,
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#101114",
+   "legs": "#3c3a34",
+   "shirt": "#efece2",
+   "tie": "#efece2",
+   "length": 0.34,
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

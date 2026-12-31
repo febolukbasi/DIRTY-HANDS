@@ -1,0 +1,756 @@
+{
+ "notes": {
+  "ta_fit": "It's a beautiful coat, and it isn't his. The cuffs come down to his fingertips. You could get a second Mr Orme in there.",
+  "ta_shoulder": "The left shoulder's been padded up by an inch. Whoever it's really for has one shoulder lower than the other.",
+  "ta_poppers": "The buttons are for show. It's press studs underneath. I had the whole front open with one pull.",
+  "ta_hem": "The coat's tails aren't level. They're longer at the back, by half an inch. It'd hang straight if the floor sloped.",
+  "ta_tape": "There are numbers in the mark on his neck. They're very faint, and they're an inch apart.",
+  "ta_photos": "Rook's photographs of the other two. Hugh Lamb, a baker, in dress trousers a foot too long. Dora Vince, a librarian, in a man's dress shirt. It's all the one suit.",
+  "ta_summons": "Mr Orme's jury summons, from three years ago. \"Rex v. Farr.\" He's kept it in with his birth certificate.",
+  "ta_jury": "A photograph outside the court. Twelve people in their best hats. Lamb, Vince and Orme are in the front row.",
+  "ta_ledger": "Finch's fitting book. \"J. Farr, Esq. Left shoulder drops one inch. Fitted 6 p.m.\" The six was a four, until somebody went over it.",
+  "ta_alibi": "Finch swore in court that he was fitting Farr at six. She died at six. That's what got him off.",
+  "ta_lied": "Finch says it wasn't six. It was four. Farr owed him ninety pounds, and he paid it the day after the trial.",
+  "ta_block": "The fitting block in Wardrobe slopes: one inch in eighteen, the same as the stage. She pins everybody's hems on it.",
+  "ta_studs": "A drawer full of press studs. \"For quick changes,\" says the label. \"Eleven seconds.\"",
+  "ta_chalk": "The tailor's chalk in the lapel smells of violets. So does the whole of Wardrobe. She keeps orris root in with it, for the moths.",
+  "ta_lise": "Under a sheet, on a stand: a blue dance dress, finished except for one cuff. The tape inside the collar says LISE.",
+  "ta_programme": "A programme, three years old. \"In the chorus: Lise Sole.\" Somebody's cut her picture out, and taken a lot of trouble over the corners.",
+  "ta_pattern": "A paper pattern, in seven pieces, for one man. The left shoulder's an inch low. Three of the pieces have a neat black tick on them.",
+  "ta_box": "A flat box, tied up and ready to go. \"J. Farr, Esq. With the compliments of the house.\" White gloves, a white tie, and a lily.",
+  "ta_gloves": "Mrs Udall's gloves came in the post, with no name. They're the same stitch as the coat. They fit her perfectly.",
+  "ta_blue": "Miss Sole, when I told her he was to be buried in blue: \"He can't be. I haven't done the gloves.\"",
+  "g_cushion": "In the wardrobe order book: \"One cushion, square, re-covered. Gentleman waited. Asked me to go on talking while I sewed. Kept turning the same ear, like a bird.\""
+ },
+ "conclusions": [
+  {
+   "id": "oneman",
+   "question": "whose",
+   "statement": "It's one suit, cut for one man, and he's never had it on. It's Julian Farr's.",
+   "from": [
+    "ta_shoulder",
+    "ta_photos",
+    "ta_ledger",
+    "ta_pattern",
+    "ta_box"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "insult",
+   "question": "whose",
+   "statement": "They don't fit because he doesn't care. He's making fun of them.",
+   "from": [
+    "ta_fit",
+    "ta_photos"
+   ]
+  },
+  {
+   "id": "stage",
+   "question": "maker",
+   "statement": "It's costume work. It's made to come off in the dark, and it's been hemmed on a stage.",
+   "from": [
+    "ta_poppers",
+    "ta_hem",
+    "ta_studs",
+    "ta_block",
+    "ta_chalk"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "shop",
+   "question": "maker",
+   "statement": "That's Savile Row stitching, or near it. It's Finch's shop.",
+   "from": [
+    "ta_chalk",
+    "ta_ledger",
+    "ta_fit"
+   ]
+  },
+  {
+   "id": "jury",
+   "question": "why",
+   "statement": "They let Farr go. So they're wearing what he ought to have been buried in.",
+   "from": [
+    "ta_summons",
+    "ta_jury",
+    "ta_alibi",
+    "ta_lise",
+    "ta_programme"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "grudge",
+   "question": "why",
+   "statement": "Farr's killing the people who sat and looked at him for a week.",
+   "from": [
+    "ta_summons",
+    "ta_jury",
+    "ta_shoulder"
+   ]
+  },
+  {
+   "id": "margit",
+   "question": "who",
+   "statement": "Margit Sole. It was her daughter.",
+   "from": [
+    "ta_lise",
+    "ta_programme",
+    "ta_block",
+    "ta_pattern",
+    "ta_box",
+    "ta_blue",
+    "ta_gloves"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "finch",
+   "question": "who",
+   "statement": "Abel Finch. He's cleaning up after his own lie.",
+   "from": [
+    "ta_ledger",
+    "ta_alibi",
+    "ta_chalk"
+   ]
+  },
+  {
+   "id": "farr",
+   "question": "who",
+   "statement": "Julian Farr. It's his size, after all.",
+   "from": [
+    "ta_shoulder",
+    "ta_ledger",
+    "ta_jury",
+    "ta_box"
+   ]
+  }
+ ],
+ "hints": {
+  "whose": [
+   "inez: Put the three of them side by side. What have you got?",
+   "inez: It's not that it's too big. It's that it's the *same* too big."
+  ],
+  "maker": [
+   "inez: You undid it with one hand. Would you want that, in a suit? Who would?"
+  ],
+  "why": [
+   "inez: What did a baker, a librarian and an ironmonger ever do together?"
+  ],
+  "who": [
+   "inez: Who lost something?",
+   "inez: Go and look at the one that isn't finished."
+  ],
+  "none": [
+   "inez: Don't look at him. Look at what he's wearing."
+  ]
+ },
+ "report": {
+  "oneman": "inez: Three bodies, one gentleman. And he's walking about in a jumper.",
+  "insult": "inez: Somebody sat up nights over that lapel. You don't do that for a joke.",
+  "stage": "inez: Eleven seconds. I can't get my *boots* off in eleven seconds.",
+  "shop": "inez: Finch charges by the button. He'd never waste them.",
+  "jury": "inez: Two of the twelve wrote to her, after. Did you know that? To say sorry.",
+  "grudge": "inez: He got *off*, Silas. He sends the judge a card at Christmas.",
+  "margit": "inez: She made my cousin's wedding dress. She cried. Not my cousin.",
+  "finch": "inez: He's a coward. It takes something to look at a man that closely, and then do it.",
+  "farr": "inez: I'd love it to be him. I'd have it framed."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "THE TAILOR WAS WARDROBE",
+   "press": "Miss Margit Sole, of the Alhambra, was charged yesterday with three murders. She asked for a chair by the window, for the light. The charge of killing her daughter, Lise, remains on the file, against nobody.",
+   "line": "He found the only person in the city who had wanted it to fit.",
+   "after": [
+    "add k_standing 2",
+    "set k_sole_caught"
+   ]
+  },
+  "collapse": {
+   "title": "WARDROBE MISTRESS RELEASED",
+   "press": "Miss Margit Sole is back at work. The Alhambra's new production has forty costumes, and is said to be very fine. Nine people have left the city.",
+   "line": "He'd got every piece, and it came apart when he picked it up.",
+   "after": [
+    "add k_standing -1",
+    "set k_sole_free"
+   ]
+  },
+  "wrong": {
+   "title": "\"TAILOR\": MAN CHARGED",
+   "press": "A man was charged yesterday over the Tailor murders. He is well known in the courts, or his measurements are. Miss M. Sole, of the Alhambra, sent a suit for him to wear.",
+   "line": "He charged the man the clothes were for, or the man who'd sold him the cloth.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_sole_free"
+   ]
+  },
+  "open": {
+   "title": "WHO WILL BE BEST DRESSED?",
+   "press": "Police have no suspect in the Tailor case. The nine remaining jurors have been advised not to accept parcels.",
+   "line": "He let it out a little, and let it go.",
+   "after": [
+    "set k_sole_free"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "orme",
+   "label": "Mr Orme's flat, over the shop",
+   "when": "!at_orme",
+   "do": [
+    "time 9",
+    "set at_orme",
+    "clear at_finch",
+    "clear at_ward",
+    "goto orme_flat"
+   ],
+   "say": "There's a bell on the shop door. It still thinks that he'll come."
+  },
+  {
+   "id": "finch",
+   "label": "Finch and Son, Arcade Row",
+   "when": "!at_finch",
+   "do": [
+    "time 9",
+    "set at_finch",
+    "clear at_orme",
+    "clear at_ward",
+    "goto finch_shop"
+   ],
+   "say": "There's no price on anything in the window. That's how they tell you."
+  },
+  {
+   "id": "ward",
+   "label": "The Alhambra, by the stage door",
+   "when": "!at_ward",
+   "do": [
+    "time 9",
+    "set at_ward",
+    "clear at_orme",
+    "clear at_finch",
+    "goto wardrobe_room"
+   ],
+   "say": "Down the iron stairs, past a papier-maché horse. Half of one."
+  }
+ ],
+ "events": [
+  {
+   "at": "20:00",
+   "when": [
+    "!farr_warned",
+    "!farr_kept"
+   ],
+   "do": [
+    "set farr_dead",
+    "set k_farr_dead"
+   ],
+   "say": "inez: They've found Julian Farr. ... White gloves, white tie. She's done the whole set, Silas. He looks *wonderful*."
+  }
+ ],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Tailor",
+ "subtitle": "Mr Orme, in evening dress",
+ "clock": "16:50",
+ "begin": [
+  "add nerve_farr 8",
+  "add nerve_finch 8",
+  "set at_orme"
+ ],
+ "card": "Mr Cecil Orme kept a hardware shop. He was found in his sitting room in the best tailcoat anybody at the station had ever seen. It didn't fit him. It hadn't been made to.",
+ "start_scene": "orme_flat",
+ "recon": {
+  "scene": "orme_flat",
+  "truth": {
+   "who": "sole",
+   "door": "parcel",
+   "weapon": "tape",
+   "after": "dress"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who came to see him?",
+    "options": [
+     [
+      "farr",
+      "Julian Farr"
+     ],
+     [
+      "finch",
+      "Mr Finch"
+     ],
+     [
+      "sole",
+      "Miss Sole"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Why did he let them in?",
+    "options": [
+     [
+      "force",
+      "He didn't. They forced it"
+     ],
+     [
+      "parcel",
+      "They'd got a suit for him to try on"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What was round his neck?",
+    "options": [
+     [
+      "scarf",
+      "A silk scarf"
+     ],
+     [
+      "tape",
+      "A tape measure"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And then?",
+    "options": [
+     [
+      "ran",
+      "They ran"
+     ],
+     [
+      "pose",
+      "They laid him out as a joke"
+     ],
+     [
+      "dress",
+      "They finished the fitting"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "force"
+    },
+    "beat": 0,
+    "show": "desk",
+    "text": "The figure breaks in with a tailcoat over its arm. Mr Orme hears it on the stairs. He's got four hundred hammers. He doesn't pick one up."
+   },
+   {
+    "when": {
+     "weapon": "scarf"
+    },
+    "beat": 1,
+    "show": "body",
+    "text": "Silk doesn't leave numbers. The mark's still there when the scarf comes away: five, six, seven."
+   },
+   {
+    "when": {
+     "who": "farr"
+    },
+    "beat": 1,
+    "show": "body",
+    "text": "Farr stands behind him, in the coat's exact size. It'd be like strangling a man and then giving him your own dinner jacket."
+   },
+   {
+    "when": {
+     "who": "finch"
+    },
+    "beat": 1,
+    "show": "body",
+    "text": "Finch reaches up. His hands shake. The line across the throat's as straight as a ruler."
+   },
+   {
+    "when": {
+     "after": "ran"
+    },
+    "beat": 2,
+    "show": "body",
+    "text": "They run. The coat's half on. Then I look at the rug, and it's on properly, with the cuffs shot."
+   },
+   {
+    "when": {
+     "after": "pose"
+    },
+    "beat": 2,
+    "show": "photo",
+    "text": "They stand back, and they laugh. But it's the front row in the photograph that's laughing. Whoever did the lapel wasn't."
+   }
+  ],
+  "paths": {
+   "force": [
+    [
+     2.3,
+     0,
+     1.6
+    ],
+    [
+     1.2,
+     0,
+     1.2
+    ],
+    [
+     0.9,
+     0,
+     0.1
+    ]
+   ],
+   "parcel": [
+    [
+     2.3,
+     0,
+     1.6
+    ],
+    [
+     1.2,
+     0,
+     1.2
+    ],
+    [
+     0.9,
+     0,
+     0.1
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "sole": "clasp",
+   "finch": "clasp",
+   "farr": "clasp"
+  },
+  "sounds": {
+   "dress": "put_down",
+   "pose": "put_down",
+   "ran": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -1.9,
+     1.7,
+     1.9
+    ],
+    "look": [
+     1.0,
+     1.0,
+     0.8
+    ]
+   },
+   {
+    "cam": [
+     -1.3,
+     1.6,
+     1.7
+    ],
+    "look": [
+     0.6,
+     0.8,
+     0.0
+    ]
+   },
+   {
+    "cam": [
+     -1.5,
+     1.6,
+     -1.2
+    ],
+    "look": [
+     0.6,
+     0.5,
+     0.2
+    ]
+   }
+  ],
+  "marks": {
+   "desk": [
+    [
+     0.7,
+     1.4,
+     -0.6
+    ],
+    [
+     1.9,
+     0.8,
+     -1.75
+    ]
+   ],
+   "body": [
+    [
+     0.8,
+     1.0,
+     -0.2
+    ],
+    [
+     0.1,
+     0.15,
+     -0.6
+    ]
+   ],
+   "photo": [
+    [
+     -0.4,
+     1.6,
+     -1.3
+    ],
+    [
+     -0.4,
+     1.65,
+     -2.56
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. The figure knocks, with a coat over its arm, and a man who's never owned one can't help putting a hand out to touch it. It asks him to stand up straight. Afterwards it kneels down, and does the cuffs. It takes a pin out of its mouth, and it's a while before it gets up.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "wardrobe_room",
+  "accusable": [
+   [
+    "sole",
+    "Margit Sole"
+   ],
+   [
+    "finch",
+    "Abel Finch"
+   ],
+   [
+    "farr",
+    "Julian Farr"
+   ],
+   [
+    "nobody",
+    "\"Off the peg.\""
+   ]
+  ],
+  "charge": {
+   "sole": {
+    "elements": [
+     "murder",
+     "presence",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "ta_x_hem",
+    "name": "A coat hemmed on a slope, and the block it was hemmed on",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:ta_hem",
+     "note:ta_block"
+    ]
+   },
+   {
+    "id": "ta_x_studs",
+    "name": "Eleven seconds, front and back",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:ta_poppers",
+     "note:ta_studs"
+    ]
+   },
+   {
+    "id": "ta_x_tape",
+    "name": "Numbers on a neck, an inch apart",
+    "against": [
+     "sole",
+     "finch"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": "note:ta_tape"
+   },
+   {
+    "id": "ta_x_chalk",
+    "name": "Violets, on an ironmonger",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "note:ta_chalk"
+   },
+   {
+    "id": "ta_x_gloves",
+    "name": "A pair of gloves that fits",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "note:ta_gloves"
+   },
+   {
+    "id": "ta_x_box",
+    "name": "\"With the compliments of the house\"",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "presence",
+     "murder"
+    ],
+    "when": "note:ta_box"
+   },
+   {
+    "id": "ta_x_pattern",
+    "name": "A pattern for one man, with three ticks",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "murder",
+     "presence"
+    ],
+    "when": "note:ta_pattern",
+    "tainted_when": "act:forced_hamper",
+    "challenge": {
+     "q": "You broke my lock, dear. What did you use?",
+     "truth": "\"A hairpin.\" \"That's *my* hairpin,\" says Miss Sole, and she's right, and it's put on the table next to the pattern, and nobody will look at either.",
+     "lie": "\"It was open.\" She turns the lock over. It's scratched all the way round, and she shows it to Rook, and says nothing.",
+     "caught": "\"I lost the key on Monday,\" says Miss Sole. \"I haven't been able to open it myself.\"",
+     "caught_when": "hamper_forced"
+    }
+   },
+   {
+    "id": "ta_x_blue",
+    "name": "\"He can't be. I haven't done the gloves\"",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "motive",
+     "murder"
+    ],
+    "when": "sole_gloves"
+   },
+   {
+    "id": "ta_x_lise",
+    "name": "A blue dress that wants a cuff",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:ta_lise"
+   },
+   {
+    "id": "ta_x_jury",
+    "name": "Twelve hats, and three of them empty",
+    "against": [
+     "sole",
+     "farr"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": [
+     "note:ta_jury",
+     "note:ta_summons"
+    ]
+   },
+   {
+    "id": "ta_x_letter",
+    "name": "A letter from Farr's own pocket",
+    "against": [
+     "sole"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "farr_picked",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "And did he *give* you that?",
+     "truth": "\"I took it.\" Rook says that it's lucky he's in no position to complain, and then has to think about whether that's true.",
+     "lie": "\"He showed me.\" Finch says faintly that Mr Farr had been looking for it everywhere.",
+     "caught": "\"He'd never,\" says Finch. \"He's been turning out my shop for it since four.\""
+    }
+   },
+   {
+    "id": "ta_x_ledger",
+    "name": "A four that's been made into a six",
+    "against": [
+     "finch"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": "note:ta_ledger"
+   },
+   {
+    "id": "ta_x_size",
+    "name": "It's his size",
+    "against": [
+     "farr"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": [
+     "note:ta_shoulder",
+     "note:ta_ledger"
+    ]
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "sole",
+  "words": {
+   "ask": "Somebody rings for beginners, and they all come: Finch, Mrs Udall, and Rook in the doorway. They stand between the rails, as if they were waiting to go on. Margit Sole doesn't look up from her cuff. \"Places,\" she says.",
+   "wait": "Not yet.",
+   "put": "What do you hold up?",
+   "done": "Curtain.",
+   "cross": "Margit Sole bites off a thread, and looks at %s.\\n\\n\"%s\"",
+   "lie": "Embroider it"
+  },
+  "in_place": true
+ }
+}

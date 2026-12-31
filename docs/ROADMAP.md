@@ -12,7 +12,7 @@ Commit and push after every numbered item. Each one leaves the game playable, so
 | 2 | Lesser killer: Mr. Tuesday | 25 min | every outcome reached, only the true theory fits |
 | 3 | The Tailor | 25 min | same |
 | 4 | The Landlord | 25 min | same |
-| 4b | **The chess killer** (player's request, 31 Dec): a fifth lesser serial killer. A real, playable chess board against the suspects; how they play is evidence. Winning earns something; never required, so non-players can solve it too | 45 min | legal chess, both routes solve it |
+| 2b (next) | **The chess killer** (player's request, 31 Dec; he plays at about 1000 on chess.com, measured): a fifth lesser serial killer. A real, playable chess board against the suspects; how they play is evidence. Winning earns something; never required, so non-players can solve it too | 45 min | legal chess, both routes solve it |
 | 5 | The Understudy (last: it leans on the main case) | 25 min | same |
 | 6 | Main chapters 1-4 | 1 h | each can be finished or failed, and the story goes on |
 | 7 | The offer and the double life | 45 min | refuse, accept and pretend all play through |
@@ -86,3 +86,9 @@ First picks, for most effect per hour: first impressions, say it wrong on purpos
 - One small case timed, with a note on whether it felt fair.
 - Whether the car, lock picking and starting volume feel right.
 - Later, a yes to allowing the free asset sites, for better textures and sounds.
+
+## Movement gap (found 31 Dec, the player asked)
+People blink, breathe, look at you, move their mouths and show tells, but they stand or sit where the case puts them. Nobody walks and hands hardly move while talking. Do this right after the current killers, before the main chapters:
+1. A walk cycle on the existing bones, people going from place to place in a room (scene data: `goes`), and entering or leaving.
+2. Hand gestures while speaking, by mood: open, point, count, wring, wave off. Used hands show tells too.
+3. Silas's own hands seen more often: picking up, writing, knocking.

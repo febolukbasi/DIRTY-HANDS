@@ -1,0 +1,37 @@
+{
+ "name": "Margit Sole",
+ "voice": "alto_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.6,
+  "skin": "#d2a88e",
+  "age": 0.64,
+  "width": 0.92,
+  "cheek": 1.1,
+  "nose": 1.06,
+  "lips": 0.9,
+  "hair": "topbun",
+  "hair_c": "#3c3432",
+  "brow_thick": 0.35,
+  "iris": "#4a4438",
+  "curl": 0.6,
+  "knuckle": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#26242c",
+   "length": 0.3,
+   "legs": "#1e1c22",
+   "shoes": "#161418",
+   "collar_c": "#8a8074",
+   "apron": "#5a5248"
+  }
+ },
+ "noticed": [
+  "Are you admiring me, or the pins?",
+  "Hold still. There. It was a hair.",
+  "I look at people for a living. You get used to it."
+ ]
+}

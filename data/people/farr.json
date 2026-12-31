@@ -1,0 +1,36 @@
+{
+ "name": "Julian Farr",
+ "voice": "tenor_smooth",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.86,
+  "skin": "#dcb096",
+  "age": 0.32,
+  "width": 0.98,
+  "jaw": 1.06,
+  "chin": 1.1,
+  "nose": 1.0,
+  "lips": 1.08,
+  "hair": "slick",
+  "hair_c": "#4a3020",
+  "brow_thick": 0.5,
+  "iris": "#5a7c70",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#3c5468",
+   "legs": "#8a8270",
+   "shirt": "#e2dccc",
+   "tie": "#2a3a4a",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "Go on. Everybody wants to.",
+  "You're looking for it, aren't you? They all look for it.",
+  "My good side's both of them."
+ ]
+}

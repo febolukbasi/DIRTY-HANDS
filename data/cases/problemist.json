@@ -1,0 +1,802 @@
+{
+ "notes": {
+  "pr_board": "Dr Vane's board. White's been mated. Black's rook's pawn has gone up one square, to h6, and both of the queens are off.",
+  "pr_three": "Shaw's board, and Crale's. Black wins them both. The same rook's pawn is up the same one square, and there isn't a queen on either.",
+  "pr_king": "Vane's fingers are on his own king. He tipped it over himself. He knew that he'd lost, and he was polite about it.",
+  "pr_missed": "Mr Strand says there was a quicker win in the middle of the Crale game, and Black didn't see it. \"It's a club player's game. It's *worse* than mine.\"",
+  "pr_clock": "The chess clock on Vane's table. White used eleven minutes. Black used an hour and fifty.",
+  "pr_fast": "Miss Marr's never used more than six minutes on a game. There's a sign up asking her to slow down.",
+  "pr_tea": "Vane's tea: lemon, two sugars, and the spoon in the left. His housekeeper says that he only ever has coffee at home.",
+  "pr_leaf": "Under the lemon the tea smells green, like the wrong end of a garden.",
+  "pr_ring": "There's a wet ring on the leather of Vane's desk. It's from a round tin tray. His own are silver, and they're square.",
+  "pr_tray": "Round tin trays, by the club urn. It's a rack for six, and there are five.",
+  "pr_urn": "A list, pinned up by the urn, of how everybody takes it. \"Dr V: lemon, 2, spoon L.\" It's in a very careful hand.",
+  "pr_struck": "The club's match book. Three friendlies in twenty years, \"v. N. Pike\", won by Pike, and all three struck out. \"Does not count.\" Initialled: Shaw. Crale. Vane.",
+  "pr_sheets": "The Christmas knockout, on the noticeboard. N. Pike, out in round one. Third move: rook's pawn, one square. Ninth: queens off.",
+  "pr_played": "I've played Pike. He put his rook's pawn up one square, \"so that nothing can get in\", and he looks for a way to swap the queens. He's not bad. He's not good. He takes ages.",
+  "pr_letter": "What Mr Strand got in the post: a position, and a line of capitals. \"THE RESULT IS CORRECT. KINDLY PRINT.\" There's a tea ring on it.",
+  "pr_barred": "Committee minutes. \"Miss Marr's application for the first team was declined, for the third time. Shaw, Crale, Vane.\"",
+  "pr_book": "Pike's own scorebook. He has everyone he plays sign for the result. The last three signatures are Shaw, Crale and Vane. The dates are the nights they died.",
+  "pr_snap": "I told Pike that it didn't count. His hand went flat on the board, and every single piece jumped.",
+  "g_misprint": "A letter to the chess column, unsigned. \"Sir: the late Mr Alder's last game is recorded wrongly. He did not resign. He was interrupted. I was present. It is a small thing, but it is the only record that he has.\""
+ },
+ "conclusions": [
+  {
+   "id": "same",
+   "question": "games",
+   "statement": "It's the same man, all three times. He shuts the door on move three, and he can't stand having the queens about.",
+   "from": [
+    "pr_board",
+    "pr_three",
+    "pr_sheets",
+    "pr_played"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "problems",
+   "question": "games",
+   "statement": "They're problems. Somebody's composed them, and he's using people to frame them.",
+   "from": [
+    "pr_three",
+    "pr_letter",
+    "pr_board"
+   ]
+  },
+  {
+   "id": "average",
+   "question": "howgood",
+   "statement": "He isn't a genius. He's slow, he's careful, and he's about average.",
+   "from": [
+    "pr_missed",
+    "pr_clock",
+    "pr_played",
+    "pr_sheets"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "master",
+   "question": "howgood",
+   "statement": "You'd have to be a master to beat all three of them.",
+   "from": [
+    "pr_three",
+    "pr_king",
+    "pr_letter"
+   ]
+  },
+  {
+   "id": "count",
+   "question": "why",
+   "statement": "He beat them all once, fairly, and they told him that it didn't count. So he's asked for a return game.",
+   "from": [
+    "pr_struck",
+    "pr_letter",
+    "pr_king",
+    "pr_book",
+    "pr_snap"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "barred",
+   "question": "why",
+   "statement": "They kept somebody out of the first team, and this is what that costs.",
+   "from": [
+    "pr_barred",
+    "pr_struck"
+   ]
+  },
+  {
+   "id": "pike",
+   "question": "who",
+   "statement": "Norris Pike. Nobody ever thinks of the man who does the tea, and he's always thought of them.",
+   "from": [
+    "pr_tea",
+    "pr_urn",
+    "pr_tray",
+    "pr_struck",
+    "pr_sheets",
+    "pr_book",
+    "pr_played"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "ilse",
+   "question": "who",
+   "statement": "Ilse Marr. She's better than the lot of them, and they wouldn't let her in.",
+   "from": [
+    "pr_barred",
+    "pr_three",
+    "pr_king"
+   ]
+  },
+  {
+   "id": "strand",
+   "question": "who",
+   "statement": "Leopold Strand. He writes chess problems. He's run out of paper.",
+   "from": [
+    "pr_letter",
+    "pr_missed",
+    "pr_leaf"
+   ]
+  }
+ ],
+ "hints": {
+  "games": [
+   "inez: Never mind who won. What's the same?",
+   "inez: I don't play. But if I'd three photographs of one burglar's boots, I'd look at the boots."
+  ],
+  "howgood": [
+   "inez: Everyone here says that it's a genius. Ask them if they'd have played it.",
+   "inez: Look at how long he took."
+  ],
+  "why": [
+   "inez: Who'd be proud of beating them? Who'd have to be?",
+   "inez: They'll have written it down. These people write *everything* down."
+  ],
+  "who": [
+   "inez: Who was here all three nights, and isn't on anybody's list?",
+   "inez: Have some tea."
+  ],
+  "none": [
+   "inez: There's a dead man and a board. Start with whichever you like better."
+  ]
+ },
+ "report": {
+  "same": "inez: So he's got habits. Good. I like it when they've got habits.",
+  "problems": "inez: A problem's got one answer, I looked it up. This has got a dead doctor.",
+  "average": "inez: That's going to upset the *Courier*. They've had a psychologist.",
+  "master": "inez: Or you'd have to have poisoned them first. It's a sort of handicap.",
+  "count": "inez: Three words. \"Does not count.\" ... People ought to be careful.",
+  "barred": "inez: She'd have done it in six minutes, and gone to work.",
+  "pike": "inez: He brought me a cup when I came in. He'd *asked* somebody how I take it.",
+  "ilse": "inez: She's angry with them. She came to the funerals, though. She stood at the back.",
+  "strand": "inez: He's vain enough. But he'd have signed it."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "THE PROBLEMIST DID THE TEA",
+   "press": "Mr Norris Pike, steward of the Vesper Chess Club, was charged yesterday with three murders. He asked that his results against Col. Shaw, Miss Crale and Dr Vane be entered in the club's record. The committee, of which one member is left, has not replied.",
+   "line": "He found an ordinary man, by assuming that he was one.",
+   "after": [
+    "add k_standing 2",
+    "set k_pike_caught"
+   ]
+  },
+  "collapse": {
+   "title": "CHESS CLUB STEWARD RELEASED",
+   "press": "Mr Norris Pike is back at the urn. \"He never said a word about it,\" said Mr A. Kettering. \"He'd even remembered how I take it.\"",
+   "line": "He had the right man, and moved too soon.",
+   "after": [
+    "add k_standing -1",
+    "set k_pike_free"
+   ]
+  },
+  "wrong": {
+   "title": "A PLAYER IS CHARGED",
+   "press": "One of the city's finest chess minds was charged yesterday over the Problemist murders. The police said that they had always been looking for a genius. Tea was served.",
+   "line": "He mistook the opponent.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_pike_free"
+   ]
+  },
+  "open": {
+   "title": "GENIUS STILL AT LARGE",
+   "press": "Police have no suspect in the Problemist murders. Mr L. Strand has renewed his offer of a guinea. A fourth position is expected.",
+   "line": "He left the board as it was.",
+   "after": [
+    "set k_pike_free"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "vane",
+   "label": "Constable's Row, Dr Vane's",
+   "when": "!at_vane",
+   "do": [
+    "time 8",
+    "set at_vane",
+    "clear at_club",
+    "goto vane_study"
+   ],
+   "say": "It's a street full of doctors. They've all got their lights on, and none of them's looking out."
+  },
+  {
+   "id": "club",
+   "label": "The Vesper Chess Club, over the fishmonger's",
+   "when": "!at_club",
+   "do": [
+    "time 8",
+    "clear at_vane",
+    "set at_club",
+    "goto chess_club"
+   ],
+   "say": "Up two flights, over Tansy's Wet Fish. You get used to it, says the sign."
+  }
+ ],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Problemist",
+ "subtitle": "Constable's Row, White to move",
+ "clock": "20:40",
+ "begin": [
+  "add nerve_ketter 9",
+  "add nerve_strand 8",
+  "set at_vane"
+ ],
+ "card": "Three of the best chess players in Vesper had been found dead at their own boards. The *Courier* said that the positions were the work of a genius. It printed one, with a prize.",
+ "start_scene": "vane_study",
+ "chess": {
+  "with": "pike",
+  "pose": "sit",
+  "board": "club_board",
+  "seat": [
+   0,
+   -0.527,
+   -0.85
+  ],
+  "man": {
+   "depth": 2,
+   "noise": 32,
+   "slip": 0.05,
+   "luft": true,
+   "swap": true
+  },
+  "seen": [
+   "set chess_played",
+   "note pr_played"
+  ],
+  "win": [
+   "set chess_won",
+   "set k_beat_pike",
+   "note pr_book"
+  ],
+  "loss": [
+   "set chess_lost"
+  ],
+  "draw": [
+   "set chess_drawn"
+  ],
+  "lines": {
+   "start": "It's you to start, sir. Take as long as you like. I shall.",
+   "resume": "I've not touched it. I dusted round it.",
+   "early": [
+    "You're looking at my rook's pawn. It's so that nothing can get in.",
+    "I like to have that shut. You never know who's about."
+   ],
+   "check": [
+    "That's check, sir. I'm sorry.",
+    "Check. You'll have seen that.",
+    "I think that's check, isn't it?"
+   ],
+   "back": "Of course, sir. I didn't see a thing.",
+   "leave": "We'll leave it just there, then. Nobody'll touch it.",
+   "win": [
+    "... Well, now. That's me done. That was very nicely played, sir.",
+    "silas: It was close.",
+    "No, no. It counts. It always counts.",
+    "Would you sign for it? I have everybody sign. It's only so that there's a record.",
+    "silas: (He opens a small green book, and turns it round to face me, and gives me the pencil. I look for a space. I look at the names above it.)"
+   ],
+   "loss": [
+    "I think that's mine, sir. If you'll look. Yes.",
+    "It was a good game. I'll write it up later. You don't mind if I write it up?",
+    "silas: Why would I mind?",
+    "Some do."
+   ],
+   "draw": [
+    "Nobody's, then. Half each. I've always thought that was nice.",
+    "I'll put it down as a half. I'm very careful with the halves."
+   ]
+  }
+ },
+ "recon": {
+  "scene": "vane_study",
+  "truth": {
+   "who": "pike",
+   "door": "asked",
+   "weapon": "tea",
+   "after": "finish"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who sat in the other chair?",
+    "options": [
+     [
+      "strand",
+      "Mr Strand"
+     ],
+     [
+      "ilse",
+      "Miss Marr"
+     ],
+     [
+      "pike",
+      "Mr Pike"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did they get in?",
+    "options": [
+     [
+      "broke",
+      "They broke in"
+     ],
+     [
+      "asked",
+      "He let them in, and hardly noticed"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What killed him?",
+    "options": [
+     [
+      "dart",
+      "A dart. It was in the paper"
+     ],
+     [
+      "tea",
+      "The tea"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And while he was dying?",
+    "options": [
+     [
+      "ran",
+      "They ran"
+     ],
+     [
+      "pose",
+      "They set up a chess problem"
+     ],
+     [
+      "finish",
+      "They finished the game"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "broke"
+    },
+    "beat": 0,
+    "show": "door",
+    "text": "The figure forces the door, carrying a tray, with a cup on it. It doesn't spill any. I don't know why it's bothering."
+   },
+   {
+    "when": {
+     "weapon": "dart"
+    },
+    "beat": 1,
+    "show": "cup",
+    "text": "The dart flies in very nicely. Then the figure takes out a lemon, and puts two sugars in, for a man who's already dead."
+   },
+   {
+    "when": {
+     "who": "ilse"
+    },
+    "beat": 1,
+    "show": "clock",
+    "text": "Ilse sits down. She's won in six minutes. The clock sits there for another hour and three-quarters, waiting for somebody slower."
+   },
+   {
+    "when": {
+     "who": "strand"
+    },
+    "beat": 1,
+    "show": "cup",
+    "text": "Strand brings him tea. He's got it wrong. He's put milk in. He's never once noticed how anybody takes it."
+   },
+   {
+    "when": {
+     "after": "ran"
+    },
+    "beat": 2,
+    "show": "board",
+    "text": "They run. The board stays as it was, with the game half played. But it isn't. It's finished."
+   },
+   {
+    "when": {
+     "after": "pose"
+    },
+    "beat": 2,
+    "show": "king",
+    "text": "The figure sets up a pretty problem, piece by piece. And then the dead man reaches out, and lays down his own king. He'd only do that for a real one."
+   }
+  ],
+  "paths": {
+   "broke": [
+    [
+     2.6,
+     0,
+     1.5
+    ],
+    [
+     1.0,
+     0,
+     1.3
+    ],
+    [
+     0.1,
+     0,
+     0.95
+    ]
+   ],
+   "asked": [
+    [
+     2.6,
+     0,
+     1.5
+    ],
+    [
+     1.0,
+     0,
+     1.3
+    ],
+    [
+     0.1,
+     0,
+     0.95
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "pike": "stand",
+   "strand": "clasp",
+   "ilse": "cross"
+  },
+  "sounds": {
+   "finish": "put_down",
+   "pose": "put_down",
+   "ran": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -1.9,
+     1.7,
+     1.9
+    ],
+    "look": [
+     1.2,
+     1.0,
+     1.2
+    ]
+   },
+   {
+    "cam": [
+     1.6,
+     1.6,
+     -0.9
+    ],
+    "look": [
+     -0.4,
+     0.8,
+     0.3
+    ]
+   },
+   {
+    "cam": [
+     1.0,
+     1.5,
+     -1.5
+    ],
+    "look": [
+     -0.4,
+     0.6,
+     0.2
+    ]
+   }
+  ],
+  "marks": {
+   "door": [
+    [
+     1.6,
+     1.5,
+     0.6
+    ],
+    [
+     3.2,
+     1.1,
+     1.5
+    ]
+   ],
+   "cup": [
+    [
+     -0.6,
+     0.95,
+     -0.1
+    ],
+    [
+     -0.83,
+     0.55,
+     -0.6
+    ]
+   ],
+   "clock": [
+    [
+     0.35,
+     0.85,
+     -0.2
+    ],
+    [
+     -0.13,
+     0.58,
+     -0.45
+    ]
+   ],
+   "board": [
+    [
+     -0.2,
+     1.05,
+     0.2
+    ],
+    [
+     -0.5,
+     0.55,
+     -0.45
+    ]
+   ],
+   "king": [
+    [
+     0.1,
+     1.1,
+     -0.1
+    ],
+    [
+     -0.5,
+     0.6,
+     -0.7
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. The figure comes in with a tray, and the doctor doesn't look up. They sit. It takes a very long time. Near the end the doctor's hand won't do as it's told, and the figure moves his pieces for him, wherever he points. Then it turns a small book round, and holds the pencil till he's got hold of it.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "chess_club",
+  "accusable": [
+   [
+    "pike",
+    "Norris Pike"
+   ],
+   [
+    "ilse",
+    "Ilse Marr"
+   ],
+   [
+    "strand",
+    "Leopold Strand"
+   ],
+   [
+    "ketter",
+    "Ambrose Kettering"
+   ],
+   [
+    "nobody",
+    "\"A genius. Unknown.\""
+   ]
+  ],
+  "charge": {
+   "pike": {
+    "elements": [
+     "murder",
+     "presence",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "pr_x_games",
+    "name": "Three boards, and the Christmas knockout. One rook's pawn",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": [
+     "note:pr_board",
+     "note:pr_three",
+     "note:pr_sheets"
+    ]
+   },
+   {
+    "id": "pr_x_mygame",
+    "name": "The same rook's pawn, on this board, in front of me",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": [
+     "note:pr_played",
+     "note:pr_three"
+    ]
+   },
+   {
+    "id": "pr_x_tea",
+    "name": "Lemon, two, and the spoon on the left",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "murder",
+     "presence"
+    ],
+    "when": [
+     "note:pr_tea",
+     "note:pr_urn"
+    ]
+   },
+   {
+    "id": "pr_x_leaf",
+    "name": "What's under the lemon, and a missing tray",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:pr_leaf",
+     "note:pr_tray",
+     "note:pr_ring"
+    ]
+   },
+   {
+    "id": "pr_x_struck",
+    "name": "\"Does not count,\" three times",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:pr_struck"
+   },
+   {
+    "id": "pr_x_snap",
+    "name": "Every piece on the board jumped",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:pr_snap"
+   },
+   {
+    "id": "pr_x_book",
+    "name": "His scorebook, and who's signed it",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "presence",
+     "motive",
+     "murder"
+    ],
+    "when": "note:pr_book",
+    "tainted_when": [
+     "act:forced_cupboard",
+     "!chess_won"
+    ],
+    "challenge": {
+     "q": "That was *locked*, sir. Did you ask me?",
+     "truth": "\"I didn't.\" He nods. \"You'd only to ask,\" he says. Kettering says that a gentleman doesn't go in another man's cupboard, and for once somebody minds what's done to Norris Pike.",
+     "lie": "\"You left it open.\" He's locked it every night for twenty-two years. He doesn't say so. He just looks at the key.",
+     "caught": "\"He never leaves it open,\" says Ilse. \"He never leaves *anything*.\" She sounds sorry to say it.",
+     "caught_when": "ilse_book"
+    }
+   },
+   {
+    "id": "pr_x_bishop",
+    "name": "\"Oh, that's a pity. The bishop.\"",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "pike_bishop"
+   },
+   {
+    "id": "pr_x_ticket",
+    "name": "A bus ticket to Constable's Row",
+    "against": [
+     "pike"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "pike_picked",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "Is that out of my waistcoat?",
+     "truth": "\"Yes.\" He holds out his hand for it. \"I'd have shown you,\" he says. \"I keep them all.\"",
+     "lie": "\"It was on the floor.\" He looks at the floor. He swept it at six. Everyone watches him not say so.",
+     "caught": "\"I'd swept,\" says Pike quietly, and Rook looks, and he had."
+    }
+   },
+   {
+    "id": "pr_x_barred",
+    "name": "Three votes against",
+    "against": [
+     "ilse"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": "note:pr_barred"
+   },
+   {
+    "id": "pr_x_problem",
+    "name": "A letter, and a man who prints them",
+    "against": [
+     "strand"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": [
+     "note:pr_letter",
+     "note:pr_leaf"
+    ]
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "pike",
+  "words": {
+   "ask": "One small bell, and all of the clocks stop. Kettering, Strand and Ilse come and stand round the board by the urn. Pike brings everybody a cup, and everybody takes one. Then Rook says, \"I shouldn't,\" and nobody does.",
+   "wait": "Not yet.",
+   "put": "What do you put on the board?",
+   "done": "That's time.",
+   "cross": "Norris Pike puts down his tray, and squares it to the edge of the table. He looks at %s.\\n\\n\"%s\"",
+   "lie": "Try a bluff"
+  },
+  "in_place": true
+ }
+}

@@ -135,6 +135,9 @@ func handle(p: Dictionary, _i: int) -> void:
 			return
 		note({"note": x["use"]["note"]} if x["use"].has("note") else {})
 		act(x["use"].get("do", []))
+		if "emit chess" in x["use"].get("do", []):
+			act(c["chess"].get("seen", []))
+			act(c["chess"][["win", "loss", "loss", "draw"].pick_random()])
 	if x.has("lock") and randf() < 0.4:
 		act(x["lock"]["do"])
 	if x.has("take") and randf() < 0.6:

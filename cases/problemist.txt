@@ -1,0 +1,485 @@
+# SPOILERS. LESSER KILLER: THE PROBLEMIST. Norris Pike, who does the tea at the Vesper Chess Club. He's an ordinary player (about 1000). Once each, in twenty years, he beat Colonel Shaw, Edith Crale and Dr Vane in friendlies, and each said it "didn't count". He visits with tea the way they like it, asks for a return game, and makes them play it out while the foxglove works. He wins, because they're dying. He writes the result down. They sign.
+# Everybody clever thinks that the boards are a genius's problems. They're just an average man's games: rook's pawn one square on move three or so, queens off as soon as he can, and a missed mate.
+# The board in the club is playable. He plays exactly like that. Win: he hands over his scorebook to be signed, and the dead have signed it. Lose, and say "that didn't count": he shows himself.
+# Guest trace: g_misprint. A reader's letter to the chess column, correcting the record of a dead man's game. No contractions.
+@case
+title: The Problemist
+subtitle: Constable's Row, White to move
+clock: 20:40
+begin: set at_vane
+start: vane_study
+card: Three of the best chess players in Vesper had been found dead at their own boards. The *Courier* said that the positions were the work of a genius. It printed one, with a prize.
+@notes
+pr_board: Dr Vane's board. White's been mated. Black's rook's pawn has gone up one square, to h6, and both of the queens are off.
+pr_three: Shaw's board, and Crale's. Black wins them both. The same rook's pawn is up the same one square, and there isn't a queen on either.
+pr_king: Vane's fingers are on his own king. He tipped it over himself. He knew that he'd lost, and he was polite about it.
+pr_missed: Mr Strand says there was a quicker win in the middle of the Crale game, and Black didn't see it. "It's a club player's game. It's *worse* than mine."
+pr_clock: The chess clock on Vane's table. White used eleven minutes. Black used an hour and fifty.
+pr_fast: Miss Marr's never used more than six minutes on a game. There's a sign up asking her to slow down.
+pr_tea: Vane's tea: lemon, two sugars, and the spoon in the left. His housekeeper says that he only ever has coffee at home.
+pr_leaf: Under the lemon the tea smells green, like the wrong end of a garden.
+pr_ring: There's a wet ring on the leather of Vane's desk. It's from a round tin tray. His own are silver, and they're square.
+pr_tray: Round tin trays, by the club urn. It's a rack for six, and there are five.
+pr_urn: A list, pinned up by the urn, of how everybody takes it. "Dr V: lemon, 2, spoon L." It's in a very careful hand.
+pr_struck: The club's match book. Three friendlies in twenty years, "v. N. Pike", won by Pike, and all three struck out. "Does not count." Initialled: Shaw. Crale. Vane.
+pr_sheets: The Christmas knockout, on the noticeboard. N. Pike, out in round one. Third move: rook's pawn, one square. Ninth: queens off.
+pr_played: I've played Pike. He put his rook's pawn up one square, "so that nothing can get in", and he looks for a way to swap the queens. He's not bad. He's not good. He takes ages.
+pr_letter: What Mr Strand got in the post: a position, and a line of capitals. "THE RESULT IS CORRECT. KINDLY PRINT." There's a tea ring on it.
+pr_barred: Committee minutes. "Miss Marr's application for the first team was declined, for the third time. Shaw, Crale, Vane."
+pr_book: Pike's own scorebook. He has everyone he plays sign for the result. The last three signatures are Shaw, Crale and Vane. The dates are the nights they died.
+pr_snap: I told Pike that it didn't count. His hand went flat on the board, and every single piece jumped.
+g_misprint: A letter to the chess column, unsigned. "Sir: the late Mr Alder's last game is recorded wrongly. He did not resign. He was interrupted. I was present. It is a small thing, but it is the only record that he has."
+@concl
+same | games | *! | pr_board pr_three pr_sheets pr_played | It's the same man, all three times. He shuts the door on move three, and he can't stand having the queens about.
+problems | games | | pr_three pr_letter pr_board | They're problems. Somebody's composed them, and he's using people to frame them.
+average | howgood | *! | pr_missed pr_clock pr_played pr_sheets | He isn't a genius. He's slow, he's careful, and he's about average.
+master | howgood | | pr_three pr_king pr_letter | You'd have to be a master to beat all three of them.
+count | why | *! | pr_struck pr_letter pr_king pr_book pr_snap | He beat them all once, fairly, and they told him that it didn't count. So he's asked for a return game.
+barred | why | | pr_barred pr_struck | They kept somebody out of the first team, and this is what that costs.
+pike | who | *! | pr_tea pr_urn pr_tray pr_struck pr_sheets pr_book pr_played | Norris Pike. Nobody ever thinks of the man who does the tea, and he's always thought of them.
+ilse | who | | pr_barred pr_three pr_king | Ilse Marr. She's better than the lot of them, and they wouldn't let her in.
+strand | who | | pr_letter pr_missed pr_leaf | Leopold Strand. He writes chess problems. He's run out of paper.
+@hints
+games: Never mind who won. What's the same?;;I don't play. But if I'd three photographs of one burglar's boots, I'd look at the boots.
+howgood: Everyone here says that it's a genius. Ask them if they'd have played it.;;Look at how long he took.
+why: Who'd be proud of beating them? Who'd have to be?;;They'll have written it down. These people write *everything* down.
+who: Who was here all three nights, and isn't on anybody's list?;;Have some tea.
+none: There's a dead man and a board. Start with whichever you like better.
+@report
+same: So he's got habits. Good. I like it when they've got habits.
+problems: A problem's got one answer, I looked it up. This has got a dead doctor.
+average: That's going to upset the *Courier*. They've had a psychologist.
+master: Or you'd have to have poisoned them first. It's a sort of handicap.
+count: Three words. "Does not count." ... People ought to be careful.
+barred: She'd have done it in six minutes, and gone to work.
+pike: He brought me a cup when I came in. He'd *asked* somebody how I take it.
+ilse: She's angry with them. She came to the funerals, though. She stood at the back.
+strand: He's vain enough. But he'd have signed it.
+@travel
+vane | Constable's Row, Dr Vane's | when: !at_vane | do: time 8; set at_vane; clear at_club; goto vane_study | say: It's a street full of doctors. They've all got their lights on, and none of them's looking out.
+club | The Vesper Chess Club, over the fishmonger's | when: !at_club | do: time 8; clear at_vane; set at_club; goto chess_club | say: Up two flights, over Tansy's Wet Fish. You get used to it, says the sign.
+@talk pike nerve=99 nolawyer
+> open
+pike: Norris Pike. I only do the tea. You'll want one. It's milk, isn't it, and none? I asked.
+> again
+pike: It's still hot.
+> ask job | How long have you been here?
+pike: Twenty-two years. I do the urn, the coal and the clocks. I know how all of them take it. {tell smile_late}
+silas: And how they play?
+pike: You can't help seeing, when you're going round with a tray.
+> ask dead | You knew all three of them.
+pike: Colonel Shaw, milk first. Miss Crale, black, and she'd let it go cold. Dr Vane, lemon and two. {tell hand_still}
+pike: They were very good players. Everybody says.
+> ask nights | Where were you, those nights?
+pike: Here. I lock up. {tell eyes_away} {lie .5} You could ask anybody if they saw me.
+silas: Would they have?
+pike: ... No. I don't suppose so. {tell smile_late}
+> ask game | Do you play, Mr Pike?
+pike: Me? No. I put them away. {tell eyes_away} {lie .6}
+>> silence
+pike: ... I know the moves. {tell lean_forward}
+silas: There's a board free.
+pike: You'd not mind? Most people'd mind. You have the white. The visitor ought to have the white. {do set pike_plays}
+>> flatter
+pike: Well. If there's nobody waiting for the board. {tell smile_late} You have the white. {do set pike_plays}
+>> charm
+pike: You'd not mind? {tell lean_forward} You have the white, then. I'll be black. I'm generally black. {do set pike_plays}
+> ask struck | You beat Dr Vane once. | when: note:pr_struck
+pike: The ninth of March, eleven years ago. Forty-four moves. {tell breath_hold}
+silas: He crossed it out.
+pike: He said that he'd been thinking about his dinner. {tell hand_still} They're very busy men.
+> ask didnt | That didn't count, you know. Our game. | when: chess_played | do: method bluff 1; note pr_snap
+pike: ... I beg your pardon? {tell breath_hold}
+silas: I wasn't really trying.
+pike: (His hand comes down flat on the board. All the pieces jump.) {narr}
+pike: It *does* count. You sat down. You had the white. If you sit down and you play then it *counts*. {tell shoulders_up} They all wrote it down in the end. {do set pike_snapped}
+silas: Who did?
+pike: ... I'll get a cloth. {tell eyes_away}
+> fallback charm
+pike: You're very kind. Mind, it's hot.
+> fallback provoke
+pike: I expect you're right. {tell hand_still}
+> fallback flatter
+pike: Oh, I'm nobody, sir. {tell smile_late}
+> fallback silence
+pike: (He wipes a table that's already clean.) {tell eyes_away}
+> fallback lie
+pike: If you say so, sir. I'll write it down.
+> show pr_tea pr_urn
+pike: They like it done right. It's not much to ask. {tell hand_still}
+> show pr_tray
+pike: Somebody'll have borrowed it. {tell swallow} {lie .7}
+> show pr_letter
+pike: They *are* correct. The results. {tell lean_forward} I should think. From what I've seen in the paper.
+> show pr_missed
+pike: Where? {tell breath_hold} ... Oh. The bishop. Oh, that's a pity. {tell swallow} {do set pike_bishop}
+silas: I hadn't said which game.
+> show *
+pike: I couldn't tell you, sir. I only do the tea.
+@talk ilse nerve=99 nolawyer
+> open
+ilse: Ilse Marr. I've got twenty minutes, and then I've got eleven tables. Ask me something quick.
+> again
+ilse: Quicker than that.
+> ask play | You're good.
+ilse: I'm the best player in this city. That's not boasting. There's a chart.
+ilse: I'm not on it.
+> ask barred | Why aren't you in the first team? | when: note:pr_barred
+ilse: Three reasons. They're all dead. {tell lean_forward}
+ilse: You can write that down. I've already said it to the policewoman. She laughed.
+> ask fair | Would you have killed them?
+ilse: I *beat* them. Every week. In front of everyone. What would I want to go and do it in private for? {tell shoulders_up}
+> ask boards | What do you make of the three boards?
+ilse: Dull. {tell eyes_away} Look. Rook's pawn, one square, every time. It doesn't do anything! It's what you play when you're frightened of something and you don't know what.
+silas: Who plays like that?
+ilse: Everyone. Everyone's uncle. {do set ilse_dull}
+> ask pike | Have you ever played Mr Pike?
+ilse: Norris? Once. Most people won't. He's slow. He's *so* slow. But he thanked me, and he asked me to sign his book. {tell smile_late} {do set ilse_book}
+ilse: I think it's the only time that anybody's kept one of mine.
+> fallback charm
+ilse: I get that with the soup.
+> fallback provoke
+ilse: You'll have to do better. I'm a waitress.
+> fallback flatter
+ilse: Yes. I know.
+> fallback silence
+ilse: That's nine seconds. You've lost on time.
+> fallback lie
+ilse: Bad move.
+> show pr_board pr_three
+ilse: No queens. {tell lean_forward} He can't bear them, can he? He'd swap his own mother off.
+> show pr_clock
+ilse: An hour and fifty? For *that*? I'd have been home. I'd have had a bath.
+> show pr_struck
+ilse: They did that to Norris? {tell breath_hold} ... They used to do it to me.
+> show *
+ilse: It's not a chess thing. I only do chess things.
+@talk strand nerve=8 lawyer="My brother-in-law's in chambers. He's a *dreadful* player, but he's in chambers."
+> open
+strand: Leopold Strand. "Black and White", every Thursday. You'll have seen it. It's by the crossword.
+> again
+strand: White to play and answer in three.
+> ask letter | How did you get the positions?
+strand: By post. The morning after, each time. I took them for a *reader*. {tell swallow} I printed the first one. I offered a guinea.
+silas: Did anybody win it?
+strand: Four people. {tell eyes_away} One was a vicar.
+> ask genius | You wrote that he was a genius.
+strand: One has to say *something*. It's eight hundred words. {tell lean_back}
+>> silence
+strand: ... I set the Crale game up again last night, from her sheet. {tell swallow} There's a win in the middle of it. A child would see it. He didn't. He stopped to take something back. {jot pr_missed}
+>> flatter
+strand: Well, as you've an eye. There's a quicker win in the Crale game, and he misses it completely. He stops to take something *back*. {jot pr_missed} I couldn't very well print that. I'd said "genius".
+> ask where | Where were you when Dr Vane died?
+strand: At my desk, composing. It's a mate in five. It's got a knight in it that'll make you *weep*. {tell smile_late}
+silas: Can anyone vouch for you?
+strand: The knight. {tell eyes_away}
+> ask old | Do readers often write in?
+strand: They do nothing else. There's a drawer. They're all furious, apart from one. {tell breath_hold} He's only ever *accurate*. I find that I don't care for it. {do set strand_drawer}
+> fallback charm
+strand: I'm often told that I'm funnier in print.
+> fallback provoke
+strand: I shall put you in as a pawn.
+> fallback flatter
+strand: You're a reader! {tell smile_late}
+> fallback silence
+strand: ... It's your move, I think. {tell eyes_away}
+> fallback lie
+strand: Unsound. But pretty.
+> show pr_leaf
+strand: Is that what it *was*? It said in the paper that it was a dart. I said that it was a dart. {tell swallow}
+> show *
+strand: Could I use that? No? Thursday, then.
+@talk ketter nerve=9 lawyer="The club retains a man. He plays on board six."
+> open
+ketter: Ambrose Kettering, President. County champion. Twice. We're all rather shaken. One keeps looking round the table, and doing sums.
+> again
+ketter: There's a minute's silence at nine. It'll come off somebody's clock.
+> ask three | Tell me about the three.
+ketter: Boards one, two and three. I'm four. {tell swallow} I've asked if we could *skip* a number.
+> ask committee | They were the committee?
+ketter: Shaw, Crale, Vane, and the chair. Somebody has to keep up standards. {tell lean_back}
+> ask pike | What about Mr Pike?
+ketter: Who? {tell eyes_away}
+silas: He's holding your cup.
+ketter: Oh, *Norris*. Salt of the earth. Can't play, poor chap. Beat Rupert once, by accident. We had it struck out, to spare his feelings.
+silas: Whose?
+ketter: ... D'you know, I'm not sure. {tell swallow} {do set ketter_feelings}
+> ask member | Is he a member?
+ketter: He's staff. {tell eyes_away} One doesn't like to mention it. He does ask, every Christmas.
+> fallback charm
+ketter: You'd make a decent board nine.
+> fallback provoke
+ketter: I've been insulted by grandmasters.
+> fallback flatter
+ketter: Twice, yes. {tell smile_late}
+> fallback silence
+ketter: Your clock's running.
+> fallback lie
+ketter: Hm. I'd want to see that written down.
+> show pr_struck
+ketter: Yes, that's my ruling. It's quite usual. One can't have the tea-man on the *board*. {tell shoulders_up}
+> show pr_barred
+ketter: It wasn't personal. There's only the one lavatory.
+> show *
+ketter: Not my department. Try the committee. ... Ah.
+@talk inez
+> open
+inez: Three champions, three boards. The papers call him The Problemist. I've had eleven letters from people who've solved it.
+> again
+inez: I learned how the horse moves. I don't agree with it.
+> ask view | What do you think?
+inez: I think that everybody's very keen for it to be a genius. It's more flattering. Nobody wants to be killed by someone ordinary.
+> ask pike | What do you make of the tea man?
+inez: What tea man? {tell breath_hold} ... Oh, *don't* look at me like that. I've got a cup in my hand. I know.
+> ask play | Should I be playing chess on duty?
+inez: Is he any good?
+silas: He's about average.
+inez: Then you'll have a nice time. {if chess_won}
+inez: So he'll beat you. Ask him nicely. Some of them get talkative. {if !chess_won}
+> ask end | I want them all round that board.
+inez: There's a bell on the president's table. It means that your time's up.
+> fallback charm
+inez: Check.
+> fallback provoke
+inez: I'll take your bishop off you.
+> fallback flatter
+inez: It's the coat.
+> fallback silence
+inez: Is this a tactic?
+> fallback lie
+inez: That's not how the horse moves.
+> show *
+inez: Looks like a clue. I could be wrong. I thought that the castle was a *hat*.
+@person pike Norris Pike | tenor_soft | stand sit
+{"sex":"m","h":1.71,"skin":"#d9b39d","age":0.6,"width":0.96,"jaw":0.94,"chin":0.92,"nose":1.02,"ruddy":0.7,"hair":"sides","hair_c":"#8a8076","brow_thick":0.4,"iris":"#6a7478","curl":0.5,"outfit":{"kind":"vest","color":"#c6beaa","legs":"#3a3834","vest_c":"#5a4a38","shirt":"#c6beaa","tie":"#3c3a36","buttons":4}}
+Is it too strong?;;There's nothing to see, sir. There never is.;;People don't, as a rule.
+@person ilse Ilse Marr | alto_dry | cross
+{"sex":"f","h":1.7,"skin":"#e0baa2","age":0.24,"width":0.9,"jaw":0.95,"cheek":1.12,"nose":1.06,"lips":0.95,"hair":"bob","hair_c":"#c0a070","brow_thick":0.45,"brow_c":"#8a6c44","iris":"#3f6a78","curl":0.5,"outfit":{"kind":"dress","color":"#1f2024","length":0.3,"legs":"#1a1a1e","shoes":"#141214","collar_c":"#e4dfd2","apron":"#dcd6c8"}}
+What? Have I got soup on me?;;You're thinking. I can hear it.;;Four seconds.
+@person strand Leopold Strand | tenor_smooth | clasp
+{"sex":"m","h":1.76,"skin":"#d4aa94","age":0.46,"width":0.9,"jaw":0.86,"chin":0.95,"nose":1.2,"hair":"slick","hair_c":"#2a2422","moustache":true,"beard_c":"#2a2422","brow_thick":0.35,"iris":"#5a4a34","curl":0.5,"outfit":{"kind":"suit","color":"#4a3a4e","legs":"#3a2e3e","shirt":"#d8d0c4","tie":"#c09a3a","buttons":2}}
+My left's better.;;You've read me! Haven't you?;;Is it the tie? It's a *joke* tie.
+@person ketter Ambrose Kettering | bass_plum | clasp
+{"sex":"m","h":1.8,"skin":"#dba58c","age":0.72,"width":1.08,"jaw":1.05,"nose":1.14,"fat":0.4,"ruddy":1.5,"hair":"sides","hair_c":"#e0dace","beard":true,"beard_c":"#d8d2c6","brow_thick":0.9,"iris":"#54646e","curl":0.45,"build":1.1,"outfit":{"kind":"jacket","color":"#4c5240","legs":"#3c3e38","shirt":"#d6d0c0","tie":"#6a2a2a","buttons":3}}
+I don't resign, if that's what you're waiting for.;;It's only port.;;Twice. County.
+@person rupert Dr Rupert Vane |  | sit
+{"sex":"m","h":1.78,"skin":"#cbb8a4","age":0.66,"width":0.96,"jaw":1.0,"nose":1.1,"hair":"slick","hair_c":"#b4aea2","brow_thick":0.5,"iris":"#5a6264","dead":true,"curl":0.4,"outfit":{"kind":"jacket","color":"#5a2a2c","legs":"#26262a","shirt":"#d8d2c4","buttons":2}}
+...;;...;;...
+@scene vane_study
+name Constable's Row
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 2.3,1.9,45
+enter silas: He's got a fire laid, a good chair, and a man who's mated him in a room with nobody else in it.
+env sky=#1c2832 ambient=#5c4e3e ambient_energy=0.55 fog=0.02 fog_color=#c09a6a exposure=1.05
+room 0,0 6.4x5.4 h=3.1 wall=wallpaper_red floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.5 fill=door id=vane_out
+ name The study door
+ travel Leave
+open n -1.9 fill=window_tall light=4
+fire 1.7,0.6,-2.1 e=3.6 r=6
+lamp -0.5,2.1,-0.2 e=4.6 r=6.5
+lamp -2.5,1.25,1.3 e=1.8 r=3.5
+lamp_ceiling -0.5,3.1,-0.2
+fireplace 1.7,0,-2.5
+rug_big -0.4,0,-0.4 s=0.9
+tea_table -0.5,0,-0.45 rot=0 s=1.05
+chess_board -0.5,0.527,-0.45 rot=180 fen=5r2/2p2p2/1p2k2p/6p1/1p5P/5n2/7r/7K id=vane_board
+ name Dr Vane's board
+ fixed
+ look Ebony and boxwood. It's good. There are pieces lined up on both sides, like guests who've been asked to leave.
+ d 0,0.05,0,0.35 note pr_board
+bentwood_chair -0.5,0,-1.2
+person rupert sit -0.5,-1.15 yaw=0 look_at_player=false head_turn=0.75,0.1,0.25
+ head He's been crying, or his eyes ran. They do, with some of them.
+ hand_r note pr_king
+bentwood_chair -0.5,0,0.45 rot=180
+ name The other chair
+chess_clock -0.17,0.527,-0.45 rot=90 id=vclock
+ name The chess clock
+ look Two faces, both stopped. It doesn't care who's dead.
+ d 0,0.07,0,0.2 note pr_clock
+teacup -0.83,0.527,-0.6 rot=-70 id=vane_cup
+ name A cup of tea
+ look It's half gone.
+ d 0,0.04,0,0.15 note pr_tea
+ smell Lemon. | note pr_leaf
+desk -2.4,0,0.8 rot=90
+tray_mark -2.35,0.761,0.75 aim=true id=ring
+ name A mark on the leather
+ fixed
+ look It's a perfect circle, and it's bigger than a cup.
+ d 0,0,0,0.3 note pr_ring
+lamp_table -2.5,0.757,1.3 s=0.7
+paper_sheet -2.3,0.757,0.35 rot=70 id=house_note
+ name A note from the housekeeper
+ look "Doctor. Your coffee's on the stove. I've gone to my sister. There's been no milk OR lemons since Tuesday, I did say. Mrs G."
+bookshelf 0.2,0,2.5 rot=180
+bookshelf -1.0,0,2.5 rot=180
+armchair 2.2,0,-0.9 rot=-60
+person inez pockets 1.1,0.75 yaw=70
+ hand_l She's holding a knight by its ears.
+@scene chess_club
+name The Vesper Chess Club
+ambience rain_window
+music parlor
+floor_sound wood
+spawn 3.6,2.3,60
+enter silas: Nobody looks up. There've been three murders, and I'm still an interruption.
+env sky=#18222c ambient=#54503e ambient_energy=0.46 fog=0.024 fog_color=#c2b48a exposure=1.05
+room 0,0 9.6x6.6 h=3.2 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 2.1 fill=door id=club_out
+ name The stairs
+ travel Go down
+open n -2.6 fill=window_factory light=4
+open n 2.2 fill=window_factory light=4
+lamp -1.7,2.1,0.5 e=3.6 r=5.5
+lamp 1.6,2.1,0.9 e=3.2 r=5.5
+lamp 3.6,1.7,-2.0 e=2.2 r=4.5
+lamp_ceiling -1.7,3.2,0.5
+lamp_ceiling 1.6,3.2,0.9
+tea_table -1.7,0,0.5 s=1.05
+chess_board -1.7,0.527,0.5 fen=rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR id=club_board
+ name An empty board
+ fixed
+ look It's the one by the urn. The varnish has worn off on the black side.
+ use Sit down and play Mr Pike | do: emit chess | when: pike_plays
+bentwood_chair -1.7,0,-0.35
+bentwood_chair -1.7,0,1.35 rot=180
+chess_clock -1.33,0.527,0.5 rot=90
+tea_table 1.35,0,0.55 s=1.05
+chess_board 1.1,0.527,0.55 s=0.8 fen=6k1/1p6/7p/2p1n2P/4n1p1/6b1/5rK1/1r6 id=board_shaw
+ name Colonel Shaw's board
+ fixed
+ look Set up again just as he was found. Somebody's put a card by it: PLEASE DO NOT IMPROVE.
+ d 0,0.05,0,0.3 note pr_three
+chess_board 1.6,0.527,0.55 s=0.8 fen=6k1/1p3p2/7p/8/5b2/5b2/1r6/2r2K2 id=board_crale
+ name Edith Crale's board
+ fixed
+ look There's a flower on the edge of it. It's been put where a bishop went.
+ d 0,0.05,0,0.3 note pr_three
+bentwood_chair 1.35,0,-0.3
+bentwood_chair 1.35,0,1.4 rot=180
+counter -4.0,0,-1.4 rot=90
+tea_urn -4.05,1.02,-1.5 rot=90 id=urn
+ name The urn
+ fixed
+ look It's polished so well that I can see everybody in the room in it. I'm rather small.
+tray_rack -4.0,1.02,-0.85 rot=90 id=trays
+ name Tin trays
+ look Round. You could take a man's tea quite a long way on one.
+ d 0,0.08,0,0.3 note pr_tray
+clip_paper -4.76,1.55,-1.5 rot=90 id=takes
+ name A list
+ fixed
+ look Forty-one names. Forty-one ways to have a cup of tea.
+ d 0,0,0,0.25 note pr_urn
+cupboard_x -4.5,0,1.2 rot=90 id=pike_cup
+ name The tea cupboard
+ fixed
+ look It's got a good lock on it, for a cupboard with biscuits in.
+ lock 4 | note pr_book; act forced_cupboard; method breakin 1; set cupboard_forced
+corkboard -0.4,1.25,-3.22 id=notices
+ name The noticeboard
+ fixed
+ look The ladder, the subs, and somebody's lost a queen.
+ d -0.35,0.45,0.02,0.3 note pr_sheets
+ d 0.35,0.45,0.02,0.3 note pr_fast
+desk 3.6,0,-1.9 rot=0
+guest_book 3.4,0.757,-1.85 rot=8 id=matchbook
+ name The match book
+ look Every game since the club began. It weighs as much as a child.
+ d 0,0.03,0,0.3 note pr_struck
+ open Find the minutes, at the back | note pr_barred
+bell_counter 3.95,0.757,-1.75 id=bell
+ name The president's bell
+ look For when somebody's time's up.
+ hearing Ring it, and tell them all to stop their clocks
+envelope 4.1,0.757,-2.05 rot=20 id=postcard
+ name An envelope, for L. Strand
+ look It's been round the whole room. There's a thumb on it from every board.
+ open Take it out | note pr_letter
+folder_x 3.0,0.757,-2.05 rot=-12 id=readers
+ name Letters to "Black and White"
+ look Strand's brought his readers with him. He says that they're a comfort.
+ open Read one that isn't in green ink | note g_misprint
+bookshelf 0.9,0,-3.12
+person pike stand -3.1,-0.5 yaw=60
+ hand_l There's a tea towel over his arm, folded into eight squares by eight.
+ hand_r He's got a pencil behind his thumb. It's sharpened at both ends.
+ pocket A white pawn, very worn. A pencil. A bus ticket to Constable's Row. | do: act pickpocket; method breakin 1; set pike_picked | caught: pike: Did you want something, sir? You'd only to ask. Nobody does.
+person ilse cross 0.2,-1.4 yaw=20
+ hand_l There's an order pad in her apron. The top one's an opening.
+person strand clasp 2.6,1.3 yaw=30
+ hand_r Ink on the cuff. He's written "zugzwang" on it so that he can spell it.
+person ketter clasp 2.5,-1.0 yaw=10
+ chest There are two medals on his watch chain. He's turned them so that they catch the light.
+@chess
+{"with":"pike","pose":"sit","board":"club_board","seat":[0,-0.527,-0.85],
+"man":{"depth":2,"noise":32,"slip":0.05,"luft":true,"swap":true},
+"seen":["set chess_played","note pr_played"],
+"win":["set chess_won","set k_beat_pike","note pr_book"],"loss":["set chess_lost"],"draw":["set chess_drawn"],
+"lines":{
+"start":"It's you to start, sir. Take as long as you like. I shall.",
+"resume":"I've not touched it. I dusted round it.",
+"early":["You're looking at my rook's pawn. It's so that nothing can get in.","I like to have that shut. You never know who's about."],
+"check":["That's check, sir. I'm sorry.","Check. You'll have seen that.","I think that's check, isn't it?"],
+"back":"Of course, sir. I didn't see a thing.",
+"leave":"We'll leave it just there, then. Nobody'll touch it.",
+"win":["... Well, now. That's me done. That was very nicely played, sir.","silas: It was close.","No, no. It counts. It always counts.","Would you sign for it? I have everybody sign. It's only so that there's a record.","silas: (He opens a small green book, and turns it round to face me, and gives me the pencil. I look for a space. I look at the names above it.)"],
+"loss":["I think that's mine, sir. If you'll look. Yes.","It was a good game. I'll write it up later. You don't mind if I write it up?","silas: Why would I mind?","Some do."],
+"draw":["Nobody's, then. Half each. I've always thought that was nice.","I'll put it down as a half. I'm very careful with the halves."]}}
+@recon
+{"scene":"vane_study","truth":{"who":"pike","door":"asked","weapon":"tea","after":"finish"},"slots":[
+{"id":"who","ask":"Who sat in the other chair?","options":[["strand","Mr Strand"],["ilse","Miss Marr"],["pike","Mr Pike"]]},
+{"id":"door","ask":"How did they get in?","options":[["broke","They broke in"],["asked","He let them in, and hardly noticed"]]},
+{"id":"weapon","ask":"What killed him?","options":[["dart","A dart. It was in the paper"],["tea","The tea"]]},
+{"id":"after","ask":"And while he was dying?","options":[["ran","They ran"],["pose","They set up a chess problem"],["finish","They finished the game"]]}],
+"misfits":[
+{"when":{"door":"broke"},"beat":0,"show":"door","text":"The figure forces the door, carrying a tray, with a cup on it. It doesn't spill any. I don't know why it's bothering."},
+{"when":{"weapon":"dart"},"beat":1,"show":"cup","text":"The dart flies in very nicely. Then the figure takes out a lemon, and puts two sugars in, for a man who's already dead."},
+{"when":{"who":"ilse"},"beat":1,"show":"clock","text":"Ilse sits down. She's won in six minutes. The clock sits there for another hour and three-quarters, waiting for somebody slower."},
+{"when":{"who":"strand"},"beat":1,"show":"cup","text":"Strand brings him tea. He's got it wrong. He's put milk in. He's never once noticed how anybody takes it."},
+{"when":{"after":"ran"},"beat":2,"show":"board","text":"They run. The board stays as it was, with the game half played. But it isn't. It's finished."},
+{"when":{"after":"pose"},"beat":2,"show":"king","text":"The figure sets up a pretty problem, piece by piece. And then the dead man reaches out, and lays down his own king. He'd only do that for a real one."}],
+"paths":{"broke":[[2.6,0,1.5],[1.0,0,1.3],[0.1,0,0.95]],"asked":[[2.6,0,1.5],[1.0,0,1.3],[0.1,0,0.95]]},
+"figures":{},"poses":{"pike":"stand","strand":"clasp","ilse":"cross"},"sounds":{"finish":"put_down","pose":"put_down","ran":"open"},
+"beats":[{"cam":[-1.9,1.7,1.9],"look":[1.2,1.0,1.2]},{"cam":[1.6,1.6,-0.9],"look":[-0.4,0.8,0.3]},{"cam":[1.0,1.5,-1.5],"look":[-0.4,0.6,0.2]}],
+"marks":{"door":[[1.6,1.5,0.6],[3.2,1.1,1.5]],"cup":[[-0.6,0.95,-0.1],[-0.83,0.55,-0.6]],"clock":[[0.35,0.85,-0.2],[-0.13,0.58,-0.45]],"board":[[-0.2,1.05,0.2],[-0.5,0.55,-0.45]],"king":[[0.1,1.1,-0.1],[-0.5,0.6,-0.7]]},
+"fits":{"text":"Nothing argues. The figure comes in with a tray, and the doctor doesn't look up. They sit. It takes a very long time. Near the end the doctor's hand won't do as it's told, and the figure moves his pieces for him, wherever he points. Then it turns a small book round, and holds the pencil till he's got hold of it.","do":["set recon_fits"]}}
+@hearing chess_club
+guilty pike
+words ask | One small bell, and all of the clocks stop. Kettering, Strand and Ilse come and stand round the board by the urn. Pike brings everybody a cup, and everybody takes one. Then Rook says, "I shouldn't," and nobody does.
+words wait | Not yet.
+words put | What do you put on the board?
+words done | That's time.
+words cross | Norris Pike puts down his tray, and squares it to the edge of the table. He looks at %s.\n\n"%s"
+words lie | Try a bluff
+accuse pike | Norris Pike
+accuse ilse | Ilse Marr
+accuse strand | Leopold Strand
+accuse ketter | Ambrose Kettering
+accuse nobody | "A genius. Unknown."
+charge pike | murder presence motive | clean | collapse
+charge * | presence motive | wrong | open
+nocharge open
+x pr_x_games | Three boards, and the Christmas knockout. One rook's pawn | pike | presence | when: note:pr_board; note:pr_three; note:pr_sheets
+x pr_x_mygame | The same rook's pawn, on this board, in front of me | pike | presence | when: note:pr_played; note:pr_three
+x pr_x_tea | Lemon, two, and the spoon on the left | pike | murder presence | when: note:pr_tea; note:pr_urn
+x pr_x_leaf | What's under the lemon, and a missing tray | pike | murder | when: note:pr_leaf; note:pr_tray; note:pr_ring
+x pr_x_struck | "Does not count," three times | pike | motive | when: note:pr_struck
+x pr_x_snap | Every piece on the board jumped | pike | motive | when: note:pr_snap
+x pr_x_book | His scorebook, and who's signed it | pike | presence motive murder | when: note:pr_book | tainted: act:forced_cupboard; !chess_won
+q That was *locked*, sir. Did you ask me? | "I didn't." He nods. "You'd only to ask," he says. Kettering says that a gentleman doesn't go in another man's cupboard, and for once somebody minds what's done to Norris Pike. | "You left it open." He's locked it every night for twenty-two years. He doesn't say so. He just looks at the key. | "He never leaves it open," says Ilse. "He never leaves *anything*." She sounds sorry to say it.
+caught ilse_book
+x pr_x_bishop | "Oh, that's a pity. The bishop." | pike | presence | when: pike_bishop
+x pr_x_ticket | A bus ticket to Constable's Row | pike | presence | when: pike_picked | tainted: act:pickpocket
+q Is that out of my waistcoat? | "Yes." He holds out his hand for it. "I'd have shown you," he says. "I keep them all." | "It was on the floor." He looks at the floor. He swept it at six. Everyone watches him not say so. | "I'd swept," says Pike quietly, and Rook looks, and he had.
+x pr_x_barred | Three votes against | ilse | motive presence | when: note:pr_barred
+x pr_x_problem | A letter, and a man who prints them | strand | motive presence | when: note:pr_letter; note:pr_leaf
+@outcomes
+clean | THE PROBLEMIST DID THE TEA | Mr Norris Pike, steward of the Vesper Chess Club, was charged yesterday with three murders. He asked that his results against Col. Shaw, Miss Crale and Dr Vane be entered in the club's record. The committee, of which one member is left, has not replied. | He found an ordinary man, by assuming that he was one. | after: add k_standing 2; set k_pike_caught
+collapse | CHESS CLUB STEWARD RELEASED | Mr Norris Pike is back at the urn. "He never said a word about it," said Mr A. Kettering. "He'd even remembered how I take it." | He had the right man, and moved too soon. | after: add k_standing -1; set k_pike_free
+wrong | A PLAYER IS CHARGED | One of the city's finest chess minds was charged yesterday over the Problemist murders. The police said that they had always been looking for a genius. Tea was served. | He mistook the opponent. | after: set k_wrong_jailed; set k_pike_free
+open | GENIUS STILL AT LARGE | Police have no suspect in the Problemist murders. Mr L. Strand has renewed his offer of a guinea. A fourth position is expected. | He left the board as it was. | after: set k_pike_free

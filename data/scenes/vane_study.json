@@ -1,0 +1,391 @@
+{
+ "env": {
+  "sky": "#1c2832",
+  "ambient": "#5c4e3e",
+  "ambient_energy": 0.55,
+  "fog": 0.02,
+  "fog_color": "#c09a6a",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    6.4,
+    5.4
+   ],
+   "h": 3.1,
+   "wall": "wallpaper_red",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.5,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "vane_out",
+     "x_": {
+      "name": "The study door",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": -1.9,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -1.9,
+    1.9103999999999999,
+    -5.2
+   ],
+   "to": [
+    -1.14,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 4.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "fire",
+   "at": [
+    1.7,
+    0.6,
+    -2.1
+   ],
+   "color": "#ff7a33",
+   "energy": 3.6,
+   "range": 6.0,
+   "shadow": false
+  },
+  {
+   "type": "omni",
+   "at": [
+    -0.5,
+    2.1,
+    -0.2
+   ],
+   "color": "#ffb46b",
+   "energy": 4.6,
+   "range": 6.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.5,
+    1.25,
+    1.3
+   ],
+   "color": "#ffb46b",
+   "energy": 1.8,
+   "range": 3.5,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    -0.5,
+    3.1,
+    -0.2
+   ]
+  },
+  {
+   "m": "fireplace",
+   "at": [
+    1.7,
+    0.0,
+    -2.5
+   ]
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    -0.4,
+    0.0,
+    -0.4
+   ],
+   "s": 0.9
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    -0.5,
+    0.0,
+    -0.45
+   ],
+   "rot": 0.0,
+   "s": 1.05
+  },
+  {
+   "m": "chess_board",
+   "at": [
+    -0.5,
+    0.527,
+    -0.45
+   ],
+   "rot": 180.0,
+   "fen": "5r2/2p2p2/1p2k2p/6p1/1p5P/5n2/7r/7K",
+   "id": "vane_board",
+   "x": {
+    "name": "Dr Vane's board",
+    "fixed": true,
+    "look": "Ebony and boxwood. It's good. There are pieces lined up on both sides, like guests who've been asked to leave.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.05,
+       0.0
+      ],
+      "r": 0.35,
+      "note": "pr_board"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.5,
+    0.0,
+    -1.2
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.5,
+    0.0,
+    0.45
+   ],
+   "rot": 180.0,
+   "x": {
+    "name": "The other chair"
+   }
+  },
+  {
+   "m": "chess_clock",
+   "at": [
+    -0.17,
+    0.527,
+    -0.45
+   ],
+   "rot": 90.0,
+   "id": "vclock",
+   "x": {
+    "name": "The chess clock",
+    "look": "Two faces, both stopped. It doesn't care who's dead.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.07,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "pr_clock"
+     }
+    ]
+   }
+  },
+  {
+   "m": "teacup",
+   "at": [
+    -0.83,
+    0.527,
+    -0.6
+   ],
+   "rot": -70.0,
+   "id": "vane_cup",
+   "x": {
+    "name": "A cup of tea",
+    "look": "It's half gone.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.04,
+       0.0
+      ],
+      "r": 0.15,
+      "note": "pr_tea"
+     }
+    ],
+    "smell": {
+     "say": "Lemon.",
+     "note": "pr_leaf"
+    }
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    -2.4,
+    0.0,
+    0.8
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "tray_mark",
+   "at": [
+    -2.35,
+    0.761,
+    0.75
+   ],
+   "aim": true,
+   "id": "ring",
+   "x": {
+    "name": "A mark on the leather",
+    "fixed": true,
+    "look": "It's a perfect circle, and it's bigger than a cup.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.3,
+      "note": "pr_ring"
+     }
+    ]
+   }
+  },
+  {
+   "m": "lamp_table",
+   "at": [
+    -2.5,
+    0.757,
+    1.3
+   ],
+   "s": 0.7
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    -2.3,
+    0.757,
+    0.35
+   ],
+   "rot": 70.0,
+   "id": "house_note",
+   "x": {
+    "name": "A note from the housekeeper",
+    "look": "\"Doctor. Your coffee's on the stove. I've gone to my sister. There's been no milk OR lemons since Tuesday, I did say. Mrs G.\""
+   }
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    0.2,
+    0.0,
+    2.5
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    -1.0,
+    0.0,
+    2.5
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "armchair",
+   "at": [
+    2.2,
+    0.0,
+    -0.9
+   ],
+   "rot": -60.0
+  }
+ ],
+ "people": [
+  {
+   "who": "rupert",
+   "pose": "sit",
+   "at": [
+    -0.5,
+    0,
+    -1.15
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "head_turn": [
+    0.75,
+    0.1,
+    0.25
+   ],
+   "details": {
+    "head": {
+     "say": "He's been crying, or his eyes ran. They do, with some of them."
+    },
+    "hand_r": {
+     "note": "pr_king"
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.1,
+    0,
+    0.75
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "details": {
+    "hand_l": {
+     "say": "She's holding a knight by its ears."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: He's got a fire laid, a good chair, and a man who's mated him in a room with nobody else in it."
+ ],
+ "name": "Constable's Row",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.3,
+   0,
+   1.9
+  ],
+  "yaw": 45.0
+ }
+}

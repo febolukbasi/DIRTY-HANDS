@@ -477,6 +477,8 @@ func tour(id: String) -> void:
 	var c: Dictionary = DB.cases[id]
 	await until(walking, id)
 	await staged(c)
+	if c.has("chess"):
+		await chess(c)
 	for s: String in DB.scenes:
 		if not _belongs(s, id):
 			continue
@@ -495,6 +497,51 @@ func tour(id: String) -> void:
 				await chat(p["who"])
 		if State.data.outcome != "":
 			break
+
+
+## A few real moves against him, leave, come back to the same position, then win one and give one up.
+func chess(c: Dictionary) -> void:
+	for t: Array in [["r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1", 3, 97862], ["8/2p5/3p4/KP5r/1R3p1k/8/4P1P1/8 w - - 0 1", 3, 2812], ["rnbq1k1r/pp1Pbppp/2p5/8/2B5/8/PPP1NnPP/RNBQK2R w KQ - 1 8", 2, 1486]]:
+		ok(Chess.new(t[0]).perft(t[1]) == t[2], "the rules of chess: %s" % t[0])
+	var k: Dictionary = c["chess"]
+	var home: String = ""
+	for s: String in DB.scenes:
+		for p: Dictionary in DB.scenes[s].get("props", []):
+			if p.get("id", "") == k["board"]:
+				home = s
+	g.enter(home)
+	await until(func() -> bool: return walking() and State.data.scene_id == home, "the chess table")
+	var sit: Callable = func() -> ChessTable:
+		var t: ChessTable = ChessTable.new()
+		t.start(g)
+		return t
+	var t: ChessTable = sit.call()
+	await until(func() -> bool: return not t.busy, "pieces set out")
+	for m: String in ["e2e4", "g1f3", "f1e2"]:
+		await t.touch(Chess.square(m.substr(0, 2)))
+		await t.touch(Chess.square(m.substr(2, 2)))
+		await until(func() -> bool: return not t.busy, "his reply")
+	ok(t.log_text.size() == 6, "three moves each: %s" % [t.log_text])
+	t.back()
+	ok(t.log_text.size() == 4 and t.men.size() >= 30, "a move taken back")
+	var was: String = t.rules.fen()
+	t.leave()
+	await until(walking, "getting up from the board")
+	ok(State.data.flags.get("chess_fen", "") == was, "the position is kept")
+	State.data.flags["chess_fen"] = "6k1/5ppp/8/8/8/8/P7/K3R3 w - - 0 30"
+	State.data.flags["chess_log"] = "e4 e5"
+	t = sit.call()
+	await until(func() -> bool: return not t.busy, "sitting down again")
+	await t.touch(Chess.square("e1"))
+	await t.touch(Chess.square("e8"))
+	await until(walking, "winning")
+	ok(State.data.flags.has("chess_won") and not State.data.flags.has("chess_fen"), "mate wins it")
+	t = sit.call()
+	await until(func() -> bool: return not t.busy, "another game")
+	ok(t.log_text.is_empty(), "a fresh board")
+	t.finish("loss", "resign")
+	await until(walking, "giving up")
+	ok(State.data.flags.has("chess_lost"), "a king laid down loses it")
 
 
 ## The true theory has to play out clean, every other one has to snag, and the room must come back afterwards.

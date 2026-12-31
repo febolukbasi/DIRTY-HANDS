@@ -1,0 +1,39 @@
+{
+ "name": "Ambrose Kettering",
+ "voice": "bass_plum",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.8,
+  "skin": "#dba58c",
+  "age": 0.72,
+  "width": 1.08,
+  "jaw": 1.05,
+  "nose": 1.14,
+  "fat": 0.4,
+  "ruddy": 1.5,
+  "hair": "sides",
+  "hair_c": "#e0dace",
+  "beard": true,
+  "beard_c": "#d8d2c6",
+  "brow_thick": 0.9,
+  "iris": "#54646e",
+  "curl": 0.45,
+  "build": 1.1,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#4c5240",
+   "legs": "#3c3e38",
+   "shirt": "#d6d0c0",
+   "tie": "#6a2a2a",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "I don't resign, if that's what you're waiting for.",
+  "It's only port.",
+  "Twice. County."
+ ]
+}

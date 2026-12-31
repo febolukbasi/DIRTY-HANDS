@@ -1,0 +1,38 @@
+{
+ "name": "Ilse Marr",
+ "voice": "alto_dry",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.7,
+  "skin": "#e0baa2",
+  "age": 0.24,
+  "width": 0.9,
+  "jaw": 0.95,
+  "cheek": 1.12,
+  "nose": 1.06,
+  "lips": 0.95,
+  "hair": "bob",
+  "hair_c": "#c0a070",
+  "brow_thick": 0.45,
+  "brow_c": "#8a6c44",
+  "iris": "#3f6a78",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#1f2024",
+   "length": 0.3,
+   "legs": "#1a1a1e",
+   "shoes": "#141214",
+   "collar_c": "#e4dfd2",
+   "apron": "#dcd6c8"
+  }
+ },
+ "noticed": [
+  "What? Have I got soup on me?",
+  "You're thinking. I can hear it.",
+  "Four seconds."
+ ]
+}

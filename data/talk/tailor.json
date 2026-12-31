@@ -1,0 +1,766 @@
+{
+ "sole": {
+  "nerve": 99,
+  "open": [
+   "sole: Margit Sole, Wardrobe. Mind the pins. Stand up straight, it's bad for the coat."
+  ],
+  "again": [
+   "sole: You've one shoulder higher than the other. It's from the bag. It's all right. Everybody has something."
+  ],
+  "topics": [
+   {
+    "id": "work",
+    "ask": "How long have you been here?",
+    "lines": [
+     "sole: Thirty-one years. Kings, mostly. I've dressed eleven Hamlets. None of them could stand up straight either."
+    ]
+   },
+   {
+    "id": "coat",
+    "ask": "Could you tell me who made this?",
+    "when": "note:ta_fit",
+    "lines": [
+     {
+      "t": "sole: (She turns back the lapel. She does it as if it might wake up.)",
+      "narr": true
+     },
+     {
+      "t": "sole: Somebody who took their time.",
+      "tell": "hand_still",
+      "lie": 0.4
+     },
+     "silas: Is it good?",
+     {
+      "t": "sole: It's the best thing they ever did. You can see.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "lise",
+    "ask": "Who's the blue dress for?",
+    "when": {
+     "any": [
+      "note:ta_lise",
+      "note:ta_programme"
+     ]
+    },
+    "lines": [
+     {
+      "t": "sole: My daughter. It only wants a cuff.",
+      "tell": "breath_hold"
+     },
+     "silas: When did she...",
+     {
+      "t": "sole: Three years in April. At six o'clock. She'd come out for a sandwich.",
+      "tell": "swallow"
+     },
+     {
+      "t": "sole: They found the man. He'd her blood on his sleeve, and he said that it was wine. I looked at it for a *week*. I know what wine looks like. I'm in Wardrobe.",
+      "do": [
+       "set sole_lise"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "trial",
+    "ask": "Were you there for the verdict?",
+    "when": "sole_lise",
+    "lines": [
+     {
+      "t": "sole: Every day. I sat behind him. He's got a low left shoulder. You'd never see it from the front.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "sole: The foreman stood up in a hat with a *feather*.",
+      "do": [
+       "set sole_trial"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "made",
+    "ask": "Miss Sole. Did you make him a suit?",
+    "when": [
+     "believe:oneman",
+     "sole_trial"
+    ],
+    "lines": [
+     {
+      "t": "sole: I'd have made it whatever they said. If they'd hanged him, he'd have wanted something decent.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "sole: Then they let him go, and I'd got it all cut out. You can't waste good cloth.",
+      "tell": "eyes_away",
+      "do": [
+       "set sole_cloth"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bluff",
+    "ask": "Farr's dead. It was a motor accident, this afternoon. They're burying him in his blue.",
+    "when": {
+     "any": [
+      "note:ta_box",
+      "note:ta_pattern",
+      "believe:oneman"
+     ]
+    },
+    "do": [
+     "method bluff 1",
+     "note ta_blue"
+    ],
+    "lines": [
+     {
+      "t": "sole: In *blue*?",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "sole: He can't be. I haven't done the gloves.",
+      "tell": "swallow"
+     },
+     "silas: What gloves, Miss Sole?",
+     {
+      "t": "sole: ... You've a thread loose. Stand still.",
+      "tell": "hand_still",
+      "do": [
+       "set sole_gloves"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gentle",
+    "ask": "You could stop. There are nine more of them.",
+    "when": "believe:margit",
+    "lines": [
+     {
+      "t": "sole: No. Mrs Udall said no for two days. She wrote to me. She's got her gloves.",
+      "tell": "swallow"
+     },
+     {
+      "t": "sole: And the rest were only tired. I do know that. I know what tired looks like. It was only the three who *laughed*.",
+      "tell": "breath_hold",
+      "do": [
+       "set sole_three"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "sole: Arms up."
+   ],
+   "provoke": [
+    "sole: I've been shouted at by tenors, dear."
+   ],
+   "flatter": [
+    "sole: It's only sewing."
+   ],
+   "silence": [
+    {
+     "t": "sole: (She threads a needle. She doesn't look at it.)",
+     "tell": "hand_still"
+    }
+   ],
+   "lie": [
+    {
+     "t": "sole: You've gone pink at the collar.",
+     "tell": "eyes_away"
+    }
+   ]
+  },
+  "show": {
+   "ta_gloves": {
+    "lines": [
+     {
+      "t": "sole: Do they fit? ... I only had her hands to go by. She held on to the rail.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ta_tape": {
+    "lines": [
+     {
+      "t": "sole: That'll be an old tape. They get stiff.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "g_cushion": {
+    "lines": [
+     {
+      "t": "sole: Such a nice man. He'd a cushion he took everywhere. I went on for an hour about Lise, and he never said that he was sorry. He only got me to go back over things, to be sure that he'd got them right.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "sole: That wants pressing."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "finch": {
+  "nerve": 8,
+  "open": [
+   "finch: Abel Finch. Forty-two long. I do beg your pardon, it's a habit."
+  ],
+  "again": [
+   "finch: Would sir care to stand away from the tweeds?"
+  ],
+  "topics": [
+   {
+    "id": "coat",
+    "ask": "Is this one of yours?",
+    "when": "note:ta_fit",
+    "lines": [
+     {
+      "t": "finch: (He touches it. He takes his hand away again.)",
+      "narr": true
+     },
+     {
+      "t": "finch: I wish that it was. But look: *poppers*. I should be drummed out.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "farr",
+    "ask": "Is Julian Farr a customer?",
+    "when": {
+     "any": [
+      "note:ta_summons",
+      "note:ta_ledger",
+      "note:ta_jury"
+     ]
+    },
+    "lines": [
+     {
+      "t": "finch: He was. One doesn't discuss a gentleman's measurements.",
+      "tell": "swallow"
+     },
+     "silas: His left shoulder drops an inch.",
+     {
+      "t": "finch: ... One *pads* it.",
+      "tell": "eyes_away",
+      "do": [
+       "set finch_shoulder"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "court",
+    "ask": "You gave evidence for him.",
+    "when": {
+     "any": [
+      "note:ta_ledger",
+      "note:ta_jury",
+      "sole_lise"
+     ]
+    },
+    "lines": [
+     {
+      "t": "finch: I said that I was fitting him at six. It's in the book.",
+      "tell": "hand_still",
+      "lie": 0.7,
+      "jot": "ta_alibi"
+     }
+    ]
+   },
+   {
+    "id": "six",
+    "ask": "That's been a four.",
+    "when": [
+     "note:ta_ledger",
+     "note:ta_alibi"
+    ],
+    "lines": [
+     {
+      "t": "finch: It's my writing. It's an unsteady...",
+      "tell": "swallow"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "finch: He owed me ninety pounds. I've a *son*. He said that if he hanged I'd never see it. He paid me the day after. In an envelope.",
+        "tell": "breath_hold",
+        "jot": "ta_lied",
+        "do": [
+         "set k_finch_told"
+        ]
+       },
+       {
+        "t": "finch: I've not been able to do a left shoulder since.",
+        "tell": "worry"
+       }
+      ]
+     },
+     "charm": {
+      "lines": [
+       {
+        "t": "finch: I should so like to tell somebody. It was four o'clock. It was four, and he paid me the next day.",
+        "jot": "ta_lied",
+        "tell": "breath_hold",
+        "do": [
+         "set k_finch_told"
+        ]
+       }
+      ]
+     },
+     "provoke": {
+      "lines": [
+       {
+        "t": "finch: Six! I said six and I'll say it again!",
+        "tell": "shoulders_up",
+        "lie": 0.9
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "swear",
+    "ask": "Will you say that to a judge?",
+    "when": "k_finch_told",
+    "lines": [
+     {
+      "t": "finch: Perjury's two years. ... I expect that they'll let me sew.",
+      "tell": "swallow",
+      "do": [
+       "set finch_swear"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "finch: Sir has a very *forgiving* back."
+   ],
+   "provoke": [
+    "finch: I'll thank you to unhand the gaberdine."
+   ],
+   "flatter": [
+    {
+     "t": "finch: One does one's best with what comes in.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    {
+     "t": "finch: ... Thirty-four inside leg.",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "finch: If sir says so."
+   ]
+  },
+  "show": {
+   "ta_photos": {
+    "lines": [
+     {
+      "t": "finch: It's all to the same block. Forty chest, thirty-six sleeve, left... Oh, dear God.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_poppers": {
+    "lines": [
+     "finch: That's not a tailor. A tailor wants it to stay *on*."
+    ]
+   },
+   "ta_hem": {
+    "lines": [
+     "finch: That's not a tailor. A tailor wants it to stay *on*."
+    ]
+   },
+   "*": {
+    "lines": [
+     "finch: It isn't cloth, sir. I only really know cloth."
+    ]
+   }
+  },
+  "lawyer": "I shall say nothing without my son. He's the *and Son*."
+ },
+ "farr": {
+  "nerve": 8,
+  "open": [
+   "farr: Julian Farr. Yes, *that* one. Not guilty, thank you, how are you?"
+  ],
+  "again": [
+   "farr: Still not guilty."
+  ],
+  "topics": [
+   {
+    "id": "three",
+    "ask": "Three of your jury are dead.",
+    "lines": [
+     {
+      "t": "farr: I know. I sent flowers. They were such good listeners.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "suit",
+    "ask": "Somebody's been making you a suit.",
+    "when": "believe:oneman",
+    "lines": [
+     {
+      "t": "farr: Me? I haven't ordered any... What sort of a suit?",
+      "tell": "breath_hold"
+     },
+     "silas: The sort you don't sit down in."
+    ]
+   },
+   {
+    "id": "fitting",
+    "ask": "Are you expecting to be measured for anything?",
+    "when": "farr_here",
+    "lines": [
+     {
+      "t": "farr: There's a woman who does theatricals. Eight o'clock. She wrote me *such* a letter. No charge, for the publicity.",
+      "tell": "smile_late",
+      "do": [
+       "set farr_fitting"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "choice",
+    "ask": "(He's going to go to that fitting.)",
+    "when": [
+     "farr_fitting",
+     {
+      "any": [
+       "note:ta_box",
+       "believe:margit"
+      ]
+     }
+    ],
+    "choices": [
+     {
+      "label": "Don't go. She's the mother.",
+      "lines": [
+       {
+        "t": "farr: Whose?",
+        "tell": "breath_hold"
+       },
+       "silas: He really didn't know. He'd had to think.",
+       {
+        "t": "farr: ... Oh. *Lise.* Good Lord. Well. I'm obliged to you. I seem to be lucky in my juries.",
+        "tell": "smile_late",
+        "do": [
+         "set farr_warned"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "I should wear something clean.",
+      "lines": [
+       {
+        "t": "farr: Ha! I always do.",
+        "tell": "smile_late"
+       },
+       {
+        "t": "silas: I looked at my watch, and I didn't say anything else. It took no effort at all.",
+        "narr": true,
+        "do": [
+         "set farr_sent",
+         "set k_sent_farr"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "You're not going anywhere. You're under Inspector Rook's feet till nine.",
+      "lines": [
+       {
+        "t": "farr: On what *grounds*?",
+        "tell": "shoulders_up"
+       },
+       {
+        "t": "silas: She'll think of some. She's very creative.",
+        "do": [
+         "set farr_kept",
+         "time 15"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "her",
+    "ask": "What was her name?",
+    "lines": [
+     "farr: Whose?",
+     "silas: The girl.",
+     {
+      "t": "farr: ... It was three years ago.",
+      "tell": "eyes_away",
+      "do": [
+       "set farr_forgot"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "farr: Aren't we getting on!"
+   ],
+   "provoke": [
+    "farr: Careful. I've been *acquitted*."
+   ],
+   "flatter": [
+    {
+     "t": "farr: I know. It's a curse.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    {
+     "t": "farr: I can do this all day, you know. I did it for a week.",
+     "tell": "smile_late"
+    }
+   ],
+   "lie": [
+    "farr: Are we telling stories? I'm good at those."
+   ]
+  },
+  "show": {
+   "ta_ledger": {
+    "lines": [
+     {
+      "t": "farr: Finch has a tremor. Poor old boy. It'd be cruel to put him on a stand.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "ta_lied": {
+    "lines": [
+     {
+      "t": "farr: Finch has a tremor. Poor old boy. It'd be cruel to put him on a stand.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "farr: Is that evidence? Do be careful with it. They do like to drop it."
+    ]
+   }
+  },
+  "lawyer": "I've got a marvellous lawyer. You'll remember him. Everybody does."
+ },
+ "udall": {
+  "nerve": 99,
+  "open": [
+   {
+    "t": "udall: Constance Udall. I teach the piano. I was number seven.",
+    "tell": "swallow"
+   }
+  ],
+  "again": [
+   "udall: I count them, you know. When I'm trying to go to sleep. There were twelve."
+  ],
+  "topics": [
+   {
+    "id": "jury",
+    "ask": "What happened in that room?",
+    "lines": [
+     {
+      "t": "udall: I said guilty for two days. Then it was Christmas Eve. Mr Lamb had his ovens on, and Miss Vince had a train. They laughed, Mr Orme did an impression of the mother. And I thought: well, I'm only one old woman.",
+      "tell": "worry"
+     },
+     {
+      "t": "udall: I put up my hand. I've got that hand at the end of my arm. I have to look at it.",
+      "tell": "breath_hold",
+      "do": [
+       "set udall_hand"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "ask": "Why did they believe him?",
+    "lines": [
+     {
+      "t": "udall: The tailor. He was being measured, he said, at six o'clock. You don't think that a *tailor* would...",
+      "jot": "ta_alibi"
+     }
+    ]
+   },
+   {
+    "id": "gloves",
+    "ask": "Those are lovely gloves.",
+    "lines": [
+     {
+      "t": "udall: They came in the post, with no name. I'd written to her, you see. To say sorry. I've got very wide hands, and nothing ever fits.",
+      "jot": "ta_gloves",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "safe",
+    "ask": "I don't think you're in danger.",
+    "when": "note:ta_gloves",
+    "lines": [
+     {
+      "t": "udall: Oh, I know that. It's far worse, isn't it? She's forgiven me.",
+      "tell": "worry"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "udall: You'd have been a good second violin."
+   ],
+   "provoke": [
+    "udall: Yes. I think that quite often."
+   ],
+   "flatter": [
+    "udall: Don't, please."
+   ],
+   "silence": [
+    {
+     "t": "udall: (Her fingers go, on her knee. It's a scale.)",
+     "narr": true
+    }
+   ],
+   "lie": [
+    "udall: That was a wrong note, dear."
+   ]
+  },
+  "show": {
+   "ta_jury": {
+    "lines": [
+     {
+      "t": "udall: That's me, with the umbrella. I'm the only one who isn't smiling.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "udall: I'm no use. I'm so sorry. I'm never any use *at the time*."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Cecil Orme, nails and paraffin. Never been to a dance in his life. That's silk, Silas."
+  ],
+  "again": [
+   "inez: I've had forty people offer me money for the coat."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     {
+      "t": "inez: Somebody loves this. Not him. *This*. It gives me the creeps, how nicely it's been done.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "farr",
+    "ask": "Tell me about Rex and Farr.",
+    "when": {
+     "any": [
+      "note:ta_summons",
+      "note:ta_jury"
+     ]
+    },
+    "lines": [
+     {
+      "t": "inez: He did it. I was a sergeant. I had the sleeve in my hand. He had a tailor.",
+      "tell": "hand_still"
+     },
+     "silas: And you can't try him twice.",
+     {
+      "t": "inez: Not for that.",
+      "do": [
+       "set inez_perjury"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bring",
+    "ask": "Can you get Farr to stay put?",
+    "when": {
+     "any": [
+      "note:ta_ledger",
+      "believe:oneman",
+      "note:ta_jury"
+     ]
+    },
+    "lines": [
+     {
+      "t": "inez: I can get him to come and be charming at us. I'll have him at Finch's.",
+      "do": [
+       "set farr_here"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want everybody down in Wardrobe.",
+    "lines": [
+     "inez: There's a call bell. They'll all come when that goes. They can't help it, they're theatre people. Even the police stand up straighter."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: It's the coat."
+   ],
+   "provoke": [
+    "inez: I'll take you in at the waist."
+   ],
+   "flatter": [
+    "inez: It's *also* the coat."
+   ],
+   "silence": [
+    "inez: You're letting the damp in."
+   ],
+   "lie": [
+    "inez: That's coming apart at the seams."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Very nice. Does it come in a forty?"
+    ]
+   }
+  }
+ }
+}

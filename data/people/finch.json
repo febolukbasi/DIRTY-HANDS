@@ -1,0 +1,36 @@
+{
+ "name": "Abel Finch",
+ "voice": "tenor_dry",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.66,
+  "skin": "#dab49e",
+  "age": 0.74,
+  "width": 0.88,
+  "jaw": 0.86,
+  "chin": 0.85,
+  "nose": 1.14,
+  "hair": "sides",
+  "hair_c": "#cfc8bc",
+  "brow_thick": 0.3,
+  "iris": "#5c6a72",
+  "curl": 0.55,
+  "knuckle": 0.6,
+  "outfit": {
+   "kind": "suit",
+   "color": "#23262e",
+   "legs": "#23262e",
+   "shirt": "#e0dcd0",
+   "tie": "#4a4e58",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "Has sir seen something in my lapel?",
+  "I've a tape round my neck. I know. I sleep in it.",
+  "Sir stares like a customs officer."
+ ]
+}
