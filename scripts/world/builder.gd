@@ -15,6 +15,7 @@ var casters: Array[Light3D] = []
 var shade_t: float = 0.0
 var water: MeshInstance3D
 var data: Dictionary
+var dressing: Dressing
 
 
 static func v3(a: Variant, d: Vector3 = Vector3.ZERO) -> Vector3:
@@ -58,6 +59,12 @@ func build(d: Dictionary, st: StateData) -> Node3D:
 		probe.blend_distance = 0.6
 		root.add_child(probe)
 	return root
+
+
+## Everything nobody will be asked about.
+func dress(d: Dictionary, scene: String) -> void:
+	dressing = Dressing.new()
+	dressing.dress(self, d, scene)
 
 
 func _auto_probes(d: Dictionary) -> Array:

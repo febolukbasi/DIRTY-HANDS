@@ -142,6 +142,7 @@ func enter(scene: String, keep_place: bool = false) -> void:
 		d = City.at_hour(d, st())
 	builder = Builder.new()
 	world = builder.build(d, st())
+	builder.dress(d, scene)
 	add_child(world)
 	Loader.settle(scene)
 	if d.has("city"):

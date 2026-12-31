@@ -30,6 +30,8 @@ func _ready() -> void:
 			{"type": "spot", "at": [-1.8, 2.6, 2.6], "to": [i * 0.4 - 0.4, 1.3, 0], "color": "#ffd2a0", "energy": 7, "range": 9, "angle": 45, "shadow": true, "fog": 0},
 			{"type": "spot", "at": [i * 0.8 + 1.6, 2.0, 1.2], "to": [i * 0.4 - 0.4, 1.3, 0], "color": "#9cc4dd", "energy": 3, "range": 9, "angle": 45, "fog": 0}]}
 	add_child(b.build(sd, State.data))
+	if not OS.get_cmdline_user_args().has("bare"):
+		b.dress(sd, a["scene"])
 	print("built ", Time.get_ticks_msec())
 	if a.has("noprobe"):
 		for pn: Node in find_children("*", "ReflectionProbe", true, false):

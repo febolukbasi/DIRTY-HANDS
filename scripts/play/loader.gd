@@ -18,6 +18,8 @@ static func files(scene: String) -> Array[String]:
 		var hat: String = (DB.people.get(p["who"], {}) as Dictionary).get("look", {}).get("hat", "")
 		if hat != "":
 			_put(out, "res://assets/models/%s.glb" % hat)
+	for f: String in Dressing.files(scene):
+		_put(out, f)
 	return out
 
 

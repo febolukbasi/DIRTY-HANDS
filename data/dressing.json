@@ -1,0 +1,46 @@
+{
+ "about": "Set dressing: things that belong to a place and mean nothing. Never interactive, never over a real object. Which set a room gets, and how much of it.",
+ "sets": {
+  "home": {"wall": ["d_print_a","d_print_c","d_plates","d_barometer","d_calendar","d_shelf","d_print_b","d_thermometer","d_sconce"], "low": ["d_socket","d_vent"], "floor": ["d_newspapers","d_magrack","d_footstool","d_logbasket","d_boxes","d_broom"], "top": ["d_books","d_ashtray","d_matches","d_letters","d_candle","d_spools","d_doily","d_papers","d_string","d_tin","d_apples"], "curtain": ["d_curtains"], "sill": ["d_pots","d_bottles"], "wear": 0.8, "beams": true},
+  "poor": {"wall": ["d_calendar","d_pipes","d_shelf","d_print_c","d_hooks","d_thermometer"], "low": ["d_socket","d_meter","d_vent"], "floor": ["d_newspapers","d_boxes","d_mousetrap","d_mopbucket","d_coal","d_suitcase","d_broom"], "top": ["d_ashtray","d_matches","d_books","d_tin","d_jam","d_letters","d_papers","d_candle","d_string"], "curtain": ["d_curtains","d_nets"], "sill": ["d_bottles","d_pots"], "wear": 1.6},
+  "grand": {"wall": ["d_sconce","d_print_b","d_sconce","d_print_a","d_barometer"], "low": ["d_vent"], "floor": ["d_spittoon","d_footstool","d_pail_sand"], "top": ["d_ashtray","d_matches","d_doily","d_letters","d_books","d_inkwell"], "curtain": ["d_curtains_red"], "sill": ["d_pots"], "wear": 0.35},
+  "office": {"wall": ["d_notices","d_calendar","d_print_c","d_shelf","d_hooks","d_thermometer","d_pipes"], "low": ["d_socket","d_vent","d_socket"], "floor": ["d_boxes","d_boxfiles","d_newspapers","d_paperballs","d_pail_sand"], "top": ["d_papers","d_pencils","d_inkwell","d_stamps","d_ashtray","d_letters","d_boxfiles","d_matches","d_books","d_papers"], "curtain": ["d_blind"], "sill": ["d_pots","d_bottles"], "wear": 1.0},
+  "law": {"wall": ["d_print_b","d_sconce","d_print_a","d_barometer"], "low": ["d_vent","d_socket"], "floor": ["d_boxfiles","d_pail_sand","d_spittoon"], "top": ["d_papers","d_inkwell","d_books","d_ashtray","d_letters","d_pencils","d_stamps"], "curtain": ["d_blind","d_curtains_red"], "sill": ["d_pots"], "wear": 0.5},
+  "public": {"wall": ["d_notices","d_firebucket","d_extinguisher","d_pipes","d_notices","d_calendar"], "low": ["d_vent","d_socket"], "floor": ["d_mopbucket","d_paperballs","d_pail_sand","d_newspapers","d_broom","d_boxes"], "top": ["d_papers","d_pencils","d_ashtray","d_stamps","d_matches"], "curtain": ["d_blind"], "sill": ["d_bottles"], "wear": 1.3},
+  "work": {"wall": ["d_shelf","d_pipes","d_hooks","d_calendar","d_extinguisher","d_shelf"], "low": ["d_vent","d_meter","d_socket"], "floor": ["d_boxes","d_mopbucket","d_broom","d_boards","d_coal","d_paperballs"], "top": ["d_tools","d_oilcan","d_brushes","d_string","d_tin","d_matches","d_ashtray"], "curtain": [], "sill": ["d_bottles"], "wear": 1.8},
+  "kitchen": {"wall": ["d_shelf","d_plates","d_calendar","d_hooks","d_shelf","d_thermometer"], "low": ["d_socket","d_vent"], "floor": ["d_mopbucket","d_broom","d_coal","d_boxes","d_mousetrap"], "top": ["d_cruet","d_salt","d_jam","d_tin","d_apples","d_matches","d_string"], "curtain": ["d_nets"], "sill": ["d_pots"], "wear": 1.1},
+  "church": {"wall": ["d_sconce","d_notices","d_sconce"], "low": ["d_vent"], "floor": ["d_boxes","d_newspapers"], "top": ["d_candle","d_books","d_matches"], "curtain": [], "sill": ["d_pots"], "wear": 1.2},
+  "clinic": {"wall": ["d_notices","d_pipes","d_thermometer","d_calendar"], "low": ["d_vent","d_socket"], "floor": ["d_mopbucket"], "top": ["d_tin","d_papers","d_pencils"], "curtain": ["d_blind"], "sill": ["d_bottles"], "wear": 0.8},
+  "shell": {"wall": [], "low": ["d_socket","d_vent"], "floor": [], "top": [], "curtain": ["d_curtains"], "sill": [], "wear": 0.4}
+ },
+ "scenes": {
+  "acre_office": "law", "agency": "office", "apartment": "poor", "offer_flat": "poor", "last_flat": "poor", "arcade": "public", "assize": "law", "ballroom": "grand", "blue_room": "shell", "silas_room": "shell", "room_six": "shell",
+  "boathouse": "work", "cells": "public", "chapel": "church", "parish_room": "church", "vestry": "church", "chess_club": "public", "corinthian_kitchen": "kitchen", "larch_kitchen": "kitchen", "tolley_kitchen": "kitchen",
+  "coroner_room": "law", "court": "law", "jury_room": "public", "dead_letters": "office", "lost_office": "office", "mutual": "office", "pension_office": "office", "records_room": "office", "station": "office",
+  "dressing": "work", "ferry_hall": "public", "finch_shop": "work", "wardrobe_room": "work", "garden_room": "home", "ghost_train": "work", "pier_workshop": "work", "larch_shed": "work", "stage": "work",
+  "grand_corridor": "grand", "grand_lobby": "grand", "hallam_landing": "grand", "hallam_room": "home", "nye_hall": "home", "guest_shop": "public", "moll_room": "home", "orme_flat": "poor", "parlor": "home",
+  "laundry": "work", "morgue": "clinic", "rook_flat": "poor", "rook_flat6": "poor", "sloane_study": "home", "vane_study": "home", "strake_office": "law", "strake_dead": "law", "tram_waiting": "public", "sleeper": "none"
+ },
+ "outdoors": {
+  "street": {"wires": [[-28,6.6,0],[-10,6.8,0],[14,6.6,0],[34,6.8,0],[-20,6.7,-44],[24,6.7,-44]], "scatter": [
+    {"m": ["d_manhole"], "box": [-38,-0.8,38,0.8], "n": 6, "y": 0.001}, {"m": ["d_manhole"], "box": [-38,-44.8,38,-43.2], "n": 5, "y": 0.001},
+    {"m": ["d_drain"], "box": [-38,3.05,38,3.15], "n": 7, "y": 0.001}, {"m": ["d_drain"], "box": [-38,-3.15,38,-3.05], "n": 7, "y": 0.001},
+    {"m": ["d_leaves","d_leaves","d_wetpaper"], "box": [-46,3.0,46,5.6], "n": 24, "y": 0.062}, {"m": ["d_leaves","d_wetpaper"], "box": [-39,-5.7,39,-3.5], "n": 20, "y": 0.062},
+    {"m": ["d_pigeon"], "box": [-6,3.7,2,5.0], "n": 7, "y": 0.06}, {"m": ["d_pigeon"], "box": [14,-5.2,20,-3.7], "n": 5, "y": 0.06},
+    {"m": ["d_postbox","d_hydrant","d_bollard","d_bollard"], "box": [-38,3.62,38,3.7], "n": 16, "y": 0.06, "rot": 180}, {"m": ["d_bollard","d_hydrant"], "box": [-38,-3.7,38,-3.62], "n": 12, "y": 0.06}]},
+  "seafront": {"scatter": [
+    {"m": ["d_bench"], "box": [-28,-3.0,28,-2.9], "n": 5, "y": 0.07, "rot": 180}, {"m": ["d_lifebelt"], "box": [-28,-4.93,28,-4.92], "n": 4, "y": 0.75},
+    {"m": ["d_pots_sea","d_nets_sea","d_buoy","d_pots_sea"], "box": [-30,-4.2,-19,-1.9], "n": 7, "y": 0.07, "rot": "any"}, {"m": ["d_gull"], "box": [-28,-4.6,28,-2.0], "n": 14, "y": 0.07, "rot": "any"},
+    {"m": ["d_gull"], "box": [22.4,-20,25.6,-8], "n": 6, "y": 0.1, "rot": "any"}, {"m": ["d_deckchairs"], "box": [6,3.9,20,4.4], "n": 3, "y": 0.06, "rot": 180},
+    {"m": ["d_drain"], "box": [-28,3.35,28,3.42], "n": 6, "y": 0.001}, {"m": ["d_wetpaper","d_leaves"], "box": [-28,-1.4,28,5.8], "n": 18, "y": 0.071}, {"m": ["d_bollard"], "box": [-28,3.75,28,3.8], "n": 8, "y": 0.06}]},
+  "larks_hill": {"scatter": [
+    {"m": ["d_hedgebits"], "box": [-26,-5.9,26,-5.85], "n": 13, "y": 0.35}, {"m": ["d_hedgebits"], "box": [-26,5.85,26,5.9], "n": 13, "y": 0.35},
+    {"m": ["d_birdbath","d_planter"], "box": [-24,-7.4,24,-6.6], "n": 6, "y": 0.06}, {"m": ["d_birdbath","d_planter"], "box": [-24,6.6,24,7.4], "n": 6, "y": 0.06},
+    {"m": ["d_leaves"], "box": [-26,-4.6,26,4.6], "n": 28, "y": 0.062, "rot": "any"}, {"m": ["d_postbox","d_bollard","d_hydrant"], "box": [-24,3.1,24,3.2], "n": 5, "y": 0.06, "rot": 180},
+    {"m": ["d_drain"], "box": [-24,-2.8,24,-2.7], "n": 6, "y": 0.001}, {"m": ["d_pigeon"], "box": [4,-4.6,9,-3.2], "n": 5, "y": 0.06, "rot": "any"}, {"m": ["d_bicycle"], "box": [-20,-5.0,20,-4.95], "n": 2, "y": 0.06}]},
+  "hallam_garden": {"scatter": [{"m": ["d_leaves"], "box": [-10,-4,10,6], "n": 16, "y": 0.004, "rot": "any"}, {"m": ["d_birdbath","d_planter","d_bench"], "box": [-9,-3.2,9,-2.4], "n": 4, "y": 0.0}]},
+  "platform": {"scatter": [{"m": ["d_wetpaper","d_leaves","d_paperballs"], "box": [-13,0.5,13,4.6], "n": 14, "y": 0.006, "rot": "any"}, {"m": ["d_pigeon"], "box": [-10,1,10,4], "n": 6, "y": 0.004, "rot": "any"}, {"m": ["d_suitcase","d_boxes","d_firebucket"], "box": [-13,4.6,13,4.9], "n": 5, "y": 0.0, "rot": 180}]},
+  "hall_porch": {"scatter": [{"m": ["d_nets_sea","d_buoy","d_pots_sea"], "box": [-3.9,-3.3,-3.2,1.0], "n": 2, "y": 0.0, "rot": "any"}, {"m": ["d_gull"], "box": [-3,-3,3.6,3], "n": 3, "y": 0.0, "rot": "any"}, {"m": ["d_wetpaper","d_leaves"], "box": [-4,-3.4,4,3], "n": 5, "y": 0.003, "rot": "any"}]},
+  "harrow_pier": {"scatter": [{"m": ["d_gull"], "box": [-1.8,-7.6,1.8,-3], "n": 2, "y": 0.0, "rot": "any"}, {"m": ["d_wetpaper"], "box": [-1.8,-6,1.8,6], "n": 3, "y": 0.003, "rot": "any"}, {"m": ["d_lifebelt"], "box": [2.05,4,2.06,4.4], "n": 1, "y": 0.75, "rot": -90}]}
+ }
+}

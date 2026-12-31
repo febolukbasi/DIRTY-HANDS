@@ -1045,5 +1045,305 @@ def car(m):
         m.part('lamp_'+n,(s*.5,-1.95,.76)).lathe('steel',[(0,.24),(.08,.2),(.115,.08),(.12,0),(.105,-.005)],s*.52,-1.98,.76,'y',28).lathe('headlight',[(0,-.03),(.07,-.02),(.105,0)],s*.52,-1.98,.76,'y',28)
     m.part('windscreen',(0,-.4,1.2)).box('glass_car',0,-.37,.99,1.14,.006,.5,.001,rx=-32)
     m.part('window_rear',(0,1.35,1.2)).box('glass_car',0,1.36,1.03,1.05,.006,.42,.001,rx=38)
+# ------------------------------------------------------------------ set dressing: things nobody looks at until they're missing
+@model
+def d_radiator(m):
+    for i in range(9): m.box('ivory',-.4+i*.1,-.09,.1,.075,.12,.56,.03)
+    m.tube('ivory',[(-.46,-.09,.17),(.46,-.09,.17)],.022).tube('ivory',[(-.46,-.09,.59),(.46,-.09,.59)],.022)
+    m.tube('iron',[(.46,-.09,.17),(.54,-.09,.17),(.54,-.09,0)],.012).lathe('brass',[(0,0),(.022,0),(.026,.03),(0,.04)],.54,-.09,.19,seg=10)
+    for x in(-.36,.36): m.box('iron',x,-.09,0,.05,.1,.1,.01)
+@model
+def d_socket(m): m.box('bakelite',0,-.012,0,.085,.024,.085,.008); [m.cyl('ink',x,-.027,z,.006,.004,ax='y',seg=8) for x,z in((-.018,.034),(.018,.034),(0,.06))]
+@model
+def d_switch(m): m.lathe('wood_dark',[(0,0),(.05,0),(.05,.014),(0,.016)],0,0,0,'y',20); m.at(0,0,0,180); m.at().lathe('brass',[(0,0),(.034,0),(.028,.02),(0,.024)],0,-.038,0,'y',18).cyl('brass',0,-.055,.004,.005,.02,ax='y',seg=8).tube('wool_brown',[(0,-.006,.045),(0,-.006,1.35)],.005,6)
+@model
+def d_vent(m):
+    m.box('iron',0,-.008,0,.26,.016,.17,.004)
+    for i in range(6): m.box('ink',0,-.018,.02+i*.024,.21,.006,.01,0)
+@model
+def d_pipes(m):
+    for x,r in((0,.022),(.07,.014)):
+        m.tube('enamel_white',[(x,-.05,0),(x,-.05,2.62)],r,10)
+        for z in(.5,1.5,2.4): m.lathe('iron',[(0,0),(r+.008,0),(r+.008,.025),(0,.025)],x,-.05,z,seg=12).box('iron',x,-.02,z,.014,.04,.02,.002)
+@model
+def d_meter(m): m.box('paint_green',0,-.1,0,.3,.2,.36,.02).box('dial',0,-.203,.2,.2,.004,.08,0).box('brass',0,-.2,.18,.22,.006,.12,.003).box('dial',0,-.206,.195,.19,.004,.09,0).tube('iron',[(-.09,-.1,.36),(-.09,-.1,.5),(-.09,-.02,.5)],.014).tube('iron',[(.09,-.1,.36),(.09,-.1,.6),(.09,-.02,.6)],.014)
+@model
+def d_calendar(m): m.box('paper',0,-.006,0,.22,.01,.3,0).box('enamel_red',0,-.013,.22,.18,.003,.05,0); [m.box('ink',-.075+i%7*.025,-.0125,.17-i//7*.033,.009,.002,.012,0) for i in range(31)]; m.cyl('brass',0,-.02,.29,.004,.02,ax='y',seg=8)
+@model
+def d_notices(m):
+    r=random.Random(4)
+    for i,(x,z,w,h) in enumerate(((-.2,.06,.2,.28),(.03,.0,.16,.22),(.05,.25,.22,.15),(.24,.08,.14,.2))):
+        m.box('paper' if i%2 else 'paper_dark',x,-.004-i*.002,z,w,.002,h,0,ry=r.uniform(-4,4)).ball('brass',x,-.012,z+h-.02,.006,seg=8)
+        for k in range(int(h/.035)-2): m.box('ink',x-w*.05,-.0062-i*.002,z+.03+k*.03,w*r.uniform(.5,.75),.0012,.005,0)
+@model
+def d_hooks(m):
+    m.box('wood_dark',0,-.012,.2,.62,.024,.09,.006)
+    for x in(-.22,0,.22): m.tube('brass',[(x,-.02,.26),(x,-.07,.26),(x,-.085,.29)],.006,8).ball('brass',x,-.087,.295,.01,seg=10).tube('brass',[(x,-.02,.225),(x,-.05,.2),(x,-.065,.22)],.005,8)
+    m.drape('wool_grey',-.22,-.07,.27,.16,.72,3,.025,3); m.lathe('wool_brown',[(.12,0),(.13,.03),(.09,.1),(0,.115)],.22,-.13,.2,seg=20)
+@model
+def d_extinguisher(m): m.lathe('enamel_red',[(0,0),(.075,0),(.078,.02),(.075,.4),(.03,.5),(.03,.54),(0,.54)],0,-.1,0,seg=22).lathe('brass',[(0,0),(.034,0),(.034,.04),(0,.05)],0,-.1,.54,seg=14).tube('rubber',[(.02,-.1,.56),(.1,-.13,.5),(.1,-.15,.3)],.009,8).box('iron',0,-.012,.3,.12,.024,.05,.004).box('paper',0,-.177,.18,.09,.003,.13,0)
+@model
+def d_firebucket(m): m.box('iron',0,-.01,.3,.05,.02,.06,.004).tube('iron',[(0,-.02,.33),(0,-.13,.33),(0,-.13,.3)],.007,8).lathe('enamel_red',[(0,0),(.085,0),(.125,.24),(.118,.24),(.08,.01),(0,.01)],0,-.14,0,seg=22).tube('iron',[(-.122,-.14,.235),(-.08,-.14,.31),(0,-.14,.335),(.08,-.14,.31),(.122,-.14,.235)],.004,6).lathe('dust',[(0,.19),(.11,.19),(0,.215)],0,-.14,0,seg=18)
+@model
+def d_shelf(m):
+    m.box('wood_mid',0,-.11,.0,.9,.22,.026,.005); [m.slab('wood_dark',[(0,0),(-.17,0),(0,-.17)],.022,x,-.0,.0,plane='yz') for x in(-.33,.33)]
+    r=random.Random(9); x=-.4
+    for i in range(8):
+        w=r.uniform(.035,.05); h=r.uniform(.09,.17); k=r.choice(['tin','jar','pot','box'])
+        if k=='tin': m.cyl(r.choice(['enamel_red','paint_green','copper_tin','enamel_green']),x+w,-.1,.026,w,h,seg=18).cyl('steel',x+w,-.1,.026+h,w*1.02,.012,seg=18)
+        elif k=='jar': m.lathe('glass_clear',[(0,0),(w,0),(w,h*.8),(w*.75,h*.9),(w*.75,h)],x+w,-.1,.026,seg=18).cyl(r.choice(['crumb','tea','dust','bone']),x+w,-.1,.03,w*.92,h*.55,seg=16).cyl('cork',x+w,-.1,.026+h*.97,w*.74,.025,seg=14)
+        elif k=='pot': m.lathe('china',[(0,0),(w*.8,0),(w*1.05,h*.6),(w*.9,h),(w*.8,h),(w*.8,.02),(0,.02)],x+w,-.1,.026,seg=20)
+        else: m.box(r.choice(['paper_dark','parcel','wood_pale']),x+w,-.1,.026,w*1.9,.12,h,.003,rz=r.uniform(-6,6))
+        x+=w*2+.014
+@model
+def d_sconce(m): m.lathe('brass',[(0,0),(.05,0),(.045,.02),(0,.03)],0,0,.0,'y',18); m.tube('brass',[(0,-.03,0),(0,-.1,-.05),(0,-.15,.0),(0,-.15,.05)],.008,8).lathe('brass',[(0,0),(.035,.01),(.02,.02),(0,.02)],0,-.15,.05,seg=16).lathe('shade',[(.05,.03),(.09,.15),(.088,.15),(.048,.03)],0,-.15,.05,seg=20).cyl('bulb',0,-.15,.07,.016,.07,seg=10)
+def _print(m,seed,w,h,fr):
+    r=random.Random(seed)
+    for a,b,c,d in((0,0,w+.08,.04),(0,h+.04,w+.08,.04)): m.box(fr,a,-.014,b,c,.028,d,.006)
+    for x in(-w/2-.02,w/2+.02): m.box(fr,x,-.014,.04,.04,.028,h,.006)
+    m.box('paper',0,-.008,.04,w,.006,h,0).box('paper_dark',0,-.0125,.04+h*.14,w*.72,.002,h*.72,0)
+    for i in range(7):
+        a=r.uniform(-.25,.25)*w; z=.04+h*r.uniform(.25,.6)
+        m.box(r.choice(['leaf','wool_navy','terracotta','wool_brown','ink']),a,-.0145,z,w*r.uniform(.05,.22),.0015,h*r.uniform(.03,.2),0,ry=r.uniform(-60,60))
+    m.box('glass_clear',0,-.02,.04,w,.002,h,0)
+@model
+def d_print_a(m): _print(m,1,.3,.4,'wood_dark')
+@model
+def d_print_b(m): _print(m,5,.46,.32,'gilt')
+@model
+def d_print_c(m): _print(m,8,.2,.26,'ebony')
+@model
+def d_plates(m):
+    for x,z,r_ in((-.2,.1,.1),(.0,.2,.125),(.21,.08,.1)): m.lathe('china',[(0,0),(r_*.6,0),(r_,.014),(r_,.02),(r_*.6,.008),(0,.008)],x,-.022,z,'y',26).lathe('wool_navy',[(r_*.8,0),(r_*.86,0),(r_*.86,.002),(r_*.8,.002)],x,-.026,z,'y',26)
+@model
+def d_barometer(m): m.slab('wood_dark',[(-.03,0),(-.09,.12),(-.09,.2),(-.04,.32),(-.035,.62),(0,.68),(.035,.62),(.04,.32),(.09,.2),(.09,.12),(.03,0)],.03,0,-.015,0).lathe('brass',[(0,0),(.075,0),(.075,.012),(0,.012)],0,-.045,.16,'y',26).lathe('dial',[(0,0),(.066,0),(.066,.003),(0,.003)],0,-.05,.16,'y',26).box('ink',0,-.054,.16,.004,.002,.055,0,ry=40).box('dial',0,-.032,.36,.022,.004,.2,0)
+@model
+def d_thermometer(m): m.box('enamel_white',0,-.004,0,.07,.008,.3,.004).box('enamel_red',0,-.0095,.05,.006,.003,.13,0).ball('enamel_red',0,-.01,.045,.008,seg=10); [m.box('ink',.014,-.009,.05+i*.022,.012 if i%2 else .02,.002,.002,0) for i in range(10)]
+@model
+def d_curtains(m):
+    m.tube('brass',[(-.92,-.09,.0),(.92,-.09,.0)],.012,10); [m.ball('brass',x,-.09,0,.026,seg=12) for x in(-.93,.93)]
+    m.drape('wool_brown',-.77,-.09,-.01,.3,2.02,4,.045,2).drape('wool_brown',.77,-.09,-.01,.3,2.02,4,.045,7)
+@model
+def d_curtains_red(m):
+    m.box('wood_dark',0,-.1,-.05,1.95,.18,.12,.01).drape('velvet_ox',-.77,-.1,-.02,.32,2.02,4,.05,2).drape('velvet_ox',.77,-.1,-.02,.32,2.02,4,.05,7)
+@model
+def d_nets(m): m.tube('brass',[(-.62,-.03,.0),(.62,-.03,.0)],.006,8).drape('lace',0,-.03,0,1.2,.78,12,.012,3)
+@model
+def d_blind(m):
+    m.cyl('wood_pale',-.6,-.05,0,.022,1.2,ax='x',seg=14).box('linen',0,-.032,-.52,1.16,.003,.53,0).box('wood_pale',0,-.034,-.535,1.18,.014,.022,.003).tube('linen',[(0,-.036,-.535),(0,-.036,-.68)],.002,5).ball('ivory',0,-.036,-.69,.012,seg=10)
+@model
+def d_pots(m):
+    r=random.Random(3)
+    for i,x in enumerate((-.34,.02,.33)):
+        s=r.uniform(.8,1.1); m.lathe('terracotta',[(0,0),(.05*s,0),(.068*s,.11*s),(.075*s,.11*s),(.075*s,.13*s),(.062*s,.13*s),(.055*s,.1*s),(0,.1*s)],x,0,0,seg=18).lathe('terracotta',[(0,0),(.075*s,.004),(.08*s,.018),(0,.012)],x,0,-.004,seg=18)
+        for k in range(9):
+            a=k*2.4; l=r.uniform(.08,.18); m.tube('leaf',[(x,0,.1*s),(x+math.cos(a)*l*.4,math.sin(a)*l*.3,.1*s+l*.8),(x+math.cos(a)*l*.8,math.sin(a)*l*.5,.1*s+l*(.9 if i else .4))],[.006,.012,.002],5)
+@model
+def d_bottles(m):
+    r=random.Random(6)
+    for i,x in enumerate((-.24,-.15,-.03,.09,.17)): s=r.uniform(.7,1.1); m.lathe(r.choice(['glass_green','glass_clear','glass_green']),[(0,0),(.034*s,0),(.036*s,.13*s),(.013,.18*s),(.013,.235*s),(.016,.24*s),(0,.24*s)],x,r.uniform(-.02,.02),0,seg=16)
+# on the floor
+@model
+def d_paperballs(m):
+    r=random.Random(2)
+    for i in range(3): m.soft('paper',r.uniform(-.14,.14),r.uniform(-.14,.14),0,.06,.055,.05,noise=.012,seed=i+3)
+@model
+def d_newspapers(m):
+    r=random.Random(5)
+    for i in range(9): m.box('paper' if i%3 else 'paper_dark',r.uniform(-.012,.012),r.uniform(-.012,.012),i*.022,.32,.24,.022,.006,rz=r.uniform(-4,4))
+    m.tube('rope',[(-.17,0,0),(-.172,0,.2),(0,0,.205),(.172,0,.2),(.17,0,0)],.003,5)
+@model
+def d_boxes(m):
+    m.box('parcel',0,0,0,.42,.34,.3,.008).box('paper_dark',0,-.0,.301,.43,.05,.002,0).box('parcel',.04,.02,.303,.32,.26,.2,.008,rz=14).box('paper',-.05,-.112,.37,.1,.002,.06,0,rz=14).box('parcel',.4,.05,0,.28,.26,.22,.008,rz=-9)
+@model
+def d_broom(m): m.at(0,-.07,0,-7).tube('wood_pale',[(0,0,.12),(0,0,1.36)],.012,10).box('wood_dark',0,0,.09,.28,.05,.045,.012).box('biscuit',0,0,0,.27,.045,.1,.012,taper=.92); m.at()
+@model
+def d_doormat(m): m.box('rope',0,0,0,.72,.44,.018,.008).box('wool_brown',0,0,.0175,.6,.32,.002,0)
+@model
+def d_cable(m): m.tube('wool_brown',[(-.9,0,.006),(-.6,-.06,.006),(-.3,.02,.006),(0,-.05,.006),(.35,.01,.006),(.62,-.03,.006),(.9,0,.006)],.005,6)
+@model
+def d_logbasket(m):
+    m.lathe('biscuit',[(0,0),(.19,0),(.24,.26),(.225,.26),(.18,.012),(0,.012)],seg=22); [m.lathe('rope',[(.2+i*.012,.04+i*.055),(.208+i*.012,.052+i*.055),(.2+i*.012,.064+i*.055)],seg=22) for i in range(4)]
+    r=random.Random(7)
+    for i in range(7): m.cyl('bark',-.17,r.uniform(-.11,.11),.1+i*.034,r.uniform(.026,.042),.34,ax='x',seg=9)
+@model
+def d_footstool(m): m.soft('velvet_green',0,0,.18,.42,.32,.13,puff=.2); [m.lathe('wood_dark',[(0,0),(.012,0),(.022,.1),(.018,.2),(0,.2)],x,y,0,seg=10) for x in(-.15,.15) for y in(-.11,.11)]
+@model
+def d_magrack(m):
+    for y in(-.1,.1): m.box('wood_dark',0,y,.06,.42,.014,.27,.004,rx=-8 if y<0 else 8)
+    m.box('wood_dark',0,0,.05,.42,.16,.014,.004); [m.box('wood_dark',x,0,0,.02,.24,.07,.004) for x in(-.2,.2)]
+    for i,c in enumerate(('paper','wool_navy','paper_dark','enamel_red','paper')): m.box(c,.01*i-.02,-.06+i*.028,.07,.3,.008,.3+.02*(i%2),0,rx=-6+i*3)
+@model
+def d_mopbucket(m): m.lathe('steel',[(0,0),(.12,0),(.155,.27),(.148,.27),(.115,.01),(0,.01)],seg=22).tube('steel',[(-.152,0,.26),(-.1,0,.36),(0,0,.395),(.1,0,.36),(.152,0,.26)],.004,6); m.at(.05,.0,.05,-9,6).tube('wood_pale',[(0,0,.1),(0,0,1.2)],.011,9).soft('linen',0,0,-.02,.16,.13,.16,noise=.03,seed=4); m.at()
+@model
+def d_coal(m):
+    m.lathe('iron',[(0,0),(.12,0),(.15,.12),(.16,.3),(.152,.3),(.14,.12),(.11,.01),(0,.01)],seg=20).tube('iron',[(-.155,0,.28),(0,0,.42),(.155,0,.28)],.007,8); r=random.Random(1)
+    for i in range(10): m.soft('char',r.uniform(-.09,.09),r.uniform(-.09,.09),.2+r.uniform(0,.06),.075,.065,.055,noise=.014,seed=i)
+@model
+def d_rug_small(m): m.box('rug',0,0,0,1.25,.72,.012,.005); [m.box('linen',s*.64,0,.002,.05,.7,.005,0) for s in(-1,1)]
+@model
+def d_mousetrap(m): m.box('wood_pale',0,0,0,.05,.1,.008,.002).tube('steel',[(-.018,.03,.012),(-.018,-.005,.012),(.018,-.005,.012),(.018,.03,.012)],.0015,5).box('biscuit',0,-.025,.008,.012,.012,.008,.002)
+@model
+def d_suitcase(m): m.box('leather_brown',0,0,0,.56,.18,.38,.02).tube('leather_brown',[(-.07,-.0,.38),(-.06,0,.42),(.06,0,.42),(.07,0,.38)],.009,8); [m.box('brass',x,-.092,.3,.035,.006,.03,.002) for x in(-.18,.18)]; [m.box('leather_black',x,0,-.001,.03,.186,.384,.004) for x in(-.2,.2)]; m.box('paper',.05,-.0925,.1,.1,.003,.07,0,ry=8).box('enamel_red',-.08,-.0925,.16,.07,.003,.05,0,ry=-12)
+@model
+def d_pail_sand(m): m.lathe('brass',[(0,0),(.1,0),(.13,.05),(.13,.36),(.12,.36),(.12,.05),(0,.03)],seg=22).lathe('dust',[(0,.32),(.12,.32),(0,.335)],seg=18); [m.tube('paper',[(x,y,.33),(x*1.2,y,.37)],.004,6) for x,y in((.03,.02),(-.04,.03),(.0,-.05))]
+@model
+def d_boxfiles(m):
+    for i in range(6): m.box(['paint_green','wool_grey','paper_dark','wool_navy','paint_green','parcel'][i],-.25+i*.09,0,0,.082,.27,.35,.004,rz=[0,0,1,0,-1,4][i]).box('paper',-.25+i*.09,-.1365,.2,.05,.002,.09,0).cyl('brass',-.25+i*.09,-.138,.08,.012,.003,ax='y',seg=12)
+@model
+def d_spittoon(m): m.lathe('brass',[(0,0),(.1,0),(.12,.05),(.06,.11),(.05,.13),(.13,.17),(.125,.175),(.045,.135),(0,.12)],seg=26)
+# on tables and desks
+@model
+def d_pencils(m):
+    m.lathe('china',[(0,0),(.034,0),(.036,.1),(.031,.1),(.03,.006),(0,.006)],seg=20); r=random.Random(8)
+    for i in range(6): a=i*1.1; m.tube(r.choice(['enamel_red','wood_pale','paint_green','ebony']),[(math.cos(a)*.012,math.sin(a)*.012,.01),(math.cos(a)*.034,math.sin(a)*.034,.17+r.uniform(-.02,.02))],.0036,6)
+@model
+def d_ashtray(m): m.lathe('glass_green',[(0,0),(.055,0),(.062,.028),(.052,.028),(.044,.01),(0,.01)],seg=26).lathe('dust',[(0,.011),(.035,.011),(0,.017)],seg=14); [m.tube('paper',[(math.cos(a)*.02,math.sin(a)*.02,.017),(math.cos(a)*.052,math.sin(a)*.052,.031)],.0038,7) for a in(.4,2.1,2.6)]
+@model
+def d_inkwell(m): m.box('wood_dark',0,0,0,.2,.11,.018,.006).box('glass_clear',-.05,.015,.018,.045,.045,.04,.008).lathe('brass',[(0,0),(.018,0),(.016,.012),(0,.018)],-.05,.015,.058,seg=14).tube('ebony',[(-.02,-.035,.022),(.09,-.028,.024)],.004,7)
+@model
+def d_papers(m):
+    r=random.Random(12)
+    for i in range(6): m.box('paper' if i%3 else 'paper_dark',r.uniform(-.02,.02),r.uniform(-.02,.02),i*.0016,.21,.29,.0014,0,rz=r.uniform(-14,14))
+@model
+def d_letters(m):
+    m.box('wood_dark',0,0,0,.2,.1,.014,.004); [m.box('wood_dark',0,y,.012,.2,.008,h,.003) for y,h in((-.04,.07),(.0,.1),(.042,.14))]; [m.box(c,x,y,.016,.15,.003,h,0,rx=4) for c,x,y,h in(('paper',.01,-.02,.11),('paper_dark',-.01,.012,.13),('paper',.015,.024,.12),('parcel',0,.03,.15))]
+@model
+def d_matches(m): m.box('paper_dark',0,0,0,.055,.036,.016,.001).box('enamel_red',0,0,.0162,.045,.028,.0006,0).tube('wood_pale',[(.05,-.01,.002),(.09,.006,.002)],.0012,5)
+@model
+def d_stamps(m): m.box('wood_dark',0,0,.0,.11,.06,.012,.003).box('ink_violet',0,0,.012,.095,.045,.003,0); [m.lathe('wood_mid',[(0,0),(.016,0),(.018,.012),(.008,.03),(.015,.055),(0,.066)],x,.07,0,seg=14) for x in(-.03,.02)]
+@model
+def d_books(m):
+    for i,(c,w,h) in enumerate((('leather_ox',.15,.03),('wool_navy',.17,.022),('paint_green',.14,.026))): z=[0,.031,.054][i]; m.box(c,0,0,z,w+.05,w,h,.003,rz=[0,9,-14][i]).box('paper',.004,0,z+.003,w+.046,w*.96,h-.006,0,rz=[0,9,-14][i])
+@model
+def d_tin(m): m.cyl('enamel_green',0,0,0,.04,.09,seg=24).cyl('steel',0,0,.09,.041,.014,seg=24).box('paper',0,-.0405,.025,.045,.002,.04,0)
+@model
+def d_jam(m): m.lathe('glass_clear',[(0,0),(.034,0),(.036,.07),(.03,.085),(.03,.1)],seg=20).cyl('velvet_ox',0,0,.003,.032,.05,seg=18).cyl('linen',0,0,.098,.036,.006,seg=18)
+@model
+def d_salt(m): [m.lathe('china',[(0,0),(.02,0),(.022,.04),(.012,.06),(.014,.07),(0,.076)],x,0,0,seg=16) for x in(-.03,.03)]
+@model
+def d_doily(m): m.lathe('lace',[(0,.001),(.13,.001),(.13,.002),(0,.002)],seg=30)
+@model
+def d_candle(m): m.lathe('brass',[(0,0),(.055,0),(.06,.012),(.014,.02),(.012,.05),(.018,.06),(0,.06)],seg=20).cyl('wax',0,0,.055,.011,.075,seg=14).tube('char',[(0,0,.13),(.003,0,.14)],.001,4).tube('brass',[(.055,0,.012),(.085,0,.03),(.06,0,.045)],.004,6)
+@model
+def d_string(m): m.ball('rope',0,0,.032,.036,.036,.032,seg=16); [m.tube('rope',[(math.cos(a+k)*.036*math.cos(k*.5),math.sin(a+k)*.036*math.cos(k*.5),.032+.031*math.sin(k*.5)) for k in[j*.5-3 for j in range(13)]],.0016,4) for a in(0,1.6,3.1)]; m.tube('rope',[(.034,0,.01),(.07,.02,.002),(.12,-.01,.002)],.0016,5)
+@model
+def d_spools(m): [m.lathe('wood_pale',[(0,0),(.016,0),(.016,.004),(.007,.008),(.007,.03),(.016,.034),(.016,.038),(0,.038)],x,y,0,seg=14).cyl(c,x,y,.007,.0125,.024,seg=14) for x,y,c in((-.03,0,'yarn_red'),(.015,.02,'wool_navy'),(.02,-.03,'linen'))]
+@model
+def d_cruet(m): m.lathe('glass_green',[(0,0),(.028,0),(.03,.11),(.012,.15),(.012,.18)],-.03,0,0,seg=16).cyl('cork',-.03,0,.176,.011,.02,seg=10).lathe('glass_clear',[(0,0),(.024,0),(.026,.08),(.01,.11),(.01,.13)],.04,.01,0,seg=16).cyl('tea',.04,.01,.003,.022,.05,seg=14)
+@model
+def d_tools(m): m.tube('steel',[(-.1,.02,.006),(.02,.03,.006)],.005,7).tube('enamel_red',[(.02,.03,.009),(.1,.036,.009)],.011,9).box('steel',-.03,-.05,.001,.17,.022,.006,.002,rz=12).cyl('steel',.09,-.05,0,.016,.012,seg=6).cyl('steel',.06,-.075,0,.012,.01,seg=6)
+@model
+def d_oilcan(m): m.lathe('copper_tin',[(0,0),(.05,0),(.052,.05),(.014,.1),(0,.1)],seg=20).tube('copper_tin',[(0,0,.095),(.02,0,.14),(.1,0,.2)],[.008,.006,.002],8)
+@model
+def d_brushes(m): m.lathe('steel',[(0,0),(.036,0),(.036,.1),(.032,.1),(.032,.006),(0,.006)],seg=18); [m.tube('wood_pale',[(0,0,.02),(math.cos(a)*.03,math.sin(a)*.03,.19)],.004,6).lathe('biscuit',[(0,0),(.007,0),(.009,.02),(0,.036)],math.cos(a)*.03,math.sin(a)*.03,.185,seg=8) for a in(.2,1.7,3,4.6)]
+@model
+def d_apples(m): m.lathe('china',[(0,0),(.06,0),(.115,.055),(.108,.055),(.055,.008),(0,.008)],seg=26); [m.ball(c,x,y,.05,.034,seg=14) for c,x,y in(('enamel_red',-.04,.02),('leaf',.035,.03),('enamel_red',.01,-.045))]
+# overhead
+@model
+def d_rose(m): m.lathe('plaster_cream',[(0,0),(.34,0),(.32,-.02),(.24,-.025),(.22,-.045),(.12,-.05),(.09,-.07),(0,-.075)],seg=36); m.at(); [m.ball('plaster_cream',math.cos(i*math.pi/6)*.27,math.sin(i*math.pi/6)*.27,-.022,.028,.028,.014,seg=10) for i in range(12)]
+@model
+def d_beam(m): m.box('wood_dark',0,0,-.16,.16,1,.16,.012)
+# out of doors
+@model
+def d_drain(m):
+    m.box('iron',0,0,-.01,.5,.34,.02,.004); [m.box('ink',-.2+i*.05,0,.0102,.024,.27,.002,0) for i in range(9)]
+@model
+def d_manhole(m): m.lathe('iron',[(0,.0),(.34,0),(.34,.012),(.31,.014),(.3,.009),(0,.009)],seg=36); [m.box('iron_rust',-.2+i%5*.1,-.2+i//5*.1,.008,.05,.05,.005,.001) for i in range(25) if abs(i%5-2)+abs(i//5-2)<4]
+@model
+def d_bollard(m): m.lathe('iron',[(0,0),(.13,0),(.13,.06),(.085,.12),(.075,.72),(.1,.76),(.1,.8),(.07,.86),(0,.9)],seg=18)
+@model
+def d_postbox(m): m.lathe('iron',[(0,0),(.25,0),(.25,.1),(.22,.12),(0,.12)],seg=28).lathe('enamel_red',[(.215,.12),(.215,1.36),(.25,1.38),(.25,1.43),(.2,1.5),(0,1.56)],seg=28).box('ink',0,-.212,1.2,.2,.02,.035,.004).box('enamel_white',0,-.214,.88,.13,.01,.17,.004).box('enamel_red',0,-.21,.3,.27,.03,.52,.01)
+@model
+def d_hydrant(m): m.box('iron',0,0,0,.24,.18,.03,.006).box('dial',0,-.02,.4,.17,.02,.17,.004).box('iron',0,0,0,.05,.03,.42,.004)
+@model
+def d_drainpipe(m):
+    m.tube('iron',[(0,-.07,9),(0,-.07,.25),(0,-.12,.1),(0,-.2,.06)],.045,10); [m.lathe('iron',[(0,0),(.058,0),(.058,.06),(0,.06)],0,-.07,z,seg=12) for z in(.6,2.4,4.2,6,7.8)]
+@model
+def d_posters(m):
+    r=random.Random(21); C=['paper','paper_dark','enamel_red','wool_navy','paint_green']
+    for i in range(6):
+        x=-.75+i%3*.72+r.uniform(-.05,.05); z=.0+i//3*.98; w=r.uniform(.5,.64); h=r.uniform(.72,.92); c=C[i%5]; m.box(c,x,-.004-.002*(i%2),z,w,.003,h,0,ry=r.uniform(-2,2))
+        k='ink' if c in('paper','paper_dark') else 'paper'; m.box(k,x,-.0085,z+h*.74,w*.8,.0015,h*.13,0).box(k,x,-.0085,z+h*.62,w*.55,.0015,h*.05,0).lathe(k,[(0,0),(w*.23,0),(w*.23,.0015),(0,.0015)],x,-.0085,z+h*.36,'y',20); [m.box(k,x,-.0085,z+h*(.07+.035*j),w*r.uniform(.4,.75),.0015,h*.014,0) for j in range(3)]
+@model
+def d_milk(m): [m.lathe('glass_clear',[(0,0),(.04,0),(.042,.14),(.022,.19),(.026,.23)],x,y,0,seg=16).cyl(c,x,y,.004,.037,h,seg=14) for x,y,c,h in((-.06,0,'enamel_white',.15),(.05,.03,'enamel_white',.15),(.02,-.08,'enamel_white',.004))]
+@model
+def d_sacks(m): [m.soft('parcel',x,y,z,w,.4,h,noise=.03,seed=i+1,rz=a).soft('parcel',x,y,z+h*.95,.12,.1,.12,noise=.02,seed=i) for i,(x,y,z,w,h,a) in enumerate(((0,0,0,.5,.55,10),(.48,.06,0,.44,.46,-20),(.2,.34,0,.46,.5,40)))]
+@model
+def d_leaves(m):
+    r=random.Random(31)
+    for i in range(26): m.box(r.choice(['leaf','bark','biscuit','wool_brown']),r.gauss(0,.4),r.gauss(0,.22),.001+i*.0004,.05,.035,.0008,0,rz=r.uniform(0,180))
+@model
+def d_wetpaper(m): m.box('paper',0,0,.001,.38,.28,.002,0,rz=20).box('paper_dark',.12,.1,.002,.3,.2,.002,0,rz=-35); [m.box('ink',-.02+k*.0,-.08+k*.03,.0036,.24,.006,.0006,0,rz=20) for k in range(6)]
+@model
+def d_pigeon(m): m.ball('wool_grey',0,0,.11,.05,.095,.055,seg=16).ball('wool_navy',0,-.075,.18,.028,.03,.03,seg=12).lathe('ink',[(0,0),(.007,0),(0,.022)],0,-.1,.178,'y',seg=6).box('wool_grey',0,.12,.095,.045,.1,.012,.004,rx=-14); [m.tube('terracotta',[(x,0,.07),(x,-.005,.003)],.004,5).box('terracotta',x,-.015,0,.018,.03,.004,0) for x in(-.02,.02)]; [m.ball('ink',x,-.09,.187,.004,seg=6) for x in(-.024,.024)]
+@model
+def d_gull(m): m.ball('enamel_white',0,0,.17,.065,.14,.07,seg=16).ball('enamel_white',0,-.12,.28,.038,.045,.04,seg=12).lathe('crumb',[(0,0),(.011,0),(.004,.035),(0,.04)],0,-.2,.272,'y',seg=8).box('wool_grey',0,.05,.18,.13,.22,.05,.02,rx=-8).box('ink',0,.19,.17,.05,.09,.012,.003,rx=-10); [m.tube('biscuit_pink',[(x,0,.12),(x,-.005,.003)],.006,5) for x in(-.028,.028)]; [m.ball('ink',x,-.145,.29,.005,seg=6) for x in(-.032,.032)]
+@model
+def d_planter(m):
+    m.box('stone_wet',0,0,0,.9,.36,.36,.02).box('dust',0,0,.34,.8,.28,.03,0); r=random.Random(17)
+    for i in range(16): m.soft('leaf',r.uniform(-.36,.36),r.uniform(-.11,.11),.34,.15,.14,r.uniform(.12,.24),noise=.05,seed=i)
+@model
+def d_windowbox(m):
+    m.box('paint_green',0,-.12,0,1.1,.18,.16,.01); r=random.Random(19)
+    for i in range(12): m.soft(r.choice(['leaf','leaf','blossom']),r.uniform(-.48,.48),-.12+r.uniform(-.05,.05),.13,.11,.1,r.uniform(.07,.15),noise=.04,seed=i)
+@model
+def d_awning(m):
+    for i in range(9): m.slab(['velvet_ox','linen'][i%2],[(0,0),(-1.1,-.5),(-1.1,-.68),(-1.09,-.68),(-1.09,-.49),(0,.02)],.3,-1.2+i*.3,0,0,plane='yz',b=0)
+@model
+def d_wires(m):
+    for y,z,s in((0,0,.55),(.1,.12,.7),(-.1,.05,.45)): m.tube('rubber',[(-7+i*1.4,y,z-s*(1-((i-5)/5.)**2)) for i in range(11)],.011,5)
+@model
+def d_bicycle(m):
+    for x in(-.52,.52): m.lathe('rubber',[(.31,-.014),(.335,-.014),(.335,.014),(.31,.014),(.31,-.014)],x,0,.335,'y',30).lathe('steel',[(0,-.03),(.02,-.03),(.02,.03),(0,.03)],x,0,.335,'y',10); [m.tube('steel',[(x,0,.335),(x+.31*math.cos(a),0,.335+.31*math.sin(a))],.0016,4) for x in(-.52,.52) for a in[i*math.pi/6 for i in range(12)]]
+    F=[((-.52,0,.335),(-.14,0,.8)),((-.52,0,.335),(-.02,0,.31)),((-.02,0,.31),(-.16,0,.86)),((-.02,0,.31),(.36,0,.74)),((-.14,0,.8),(.34,0,.8)),((.34,0,.88),(.4,0,.62)),((.4,0,.62),(.52,0,.335))]
+    [m.tube('paint_green',[a,b],.014,8) for a,b in F]; m.soft('leather_brown',-.17,0,.86,.24,.14,.06,puff=.3).tube('steel',[(.3,-.24,.95),(.36,-.2,.97),(.34,0,.9),(.36,.2,.97),(.3,.24,.95)],.011,8).lathe('steel',[(.075,-.004),(.09,-.004),(.09,.004),(.075,.004)],-.02,-.05,.31,'y',18)
+@model
+def d_ladder(m): m.at(0,-.4,0,-11); [m.box('wood_pale',x,0,0,.05,.03,2.9,.004) for x in(-.2,.2)]; [m.cyl('wood_pale',-.2,0,.25+i*.28,.014,.4,ax='x',seg=9) for i in range(10)]; m.at()
+@model
+def d_boards(m): [m.box(['wood_pale','wood_mid','wood_dark'][i%3],-.3+i*.13,-.12+i*.012,0,.12,.022,1.5+.23*(i*7%4),.003,rx=-6-i,ry=i-2) for i in range(5)]
+@model
+def d_cart(m):
+    m.box('wood_mid',0,0,.55,1.5,.8,.05,.008); [m.box('wood_mid',0,y,.6,1.5,.03,.24,.006) for y in(-.39,.39)]; m.box('wood_mid',-.74,0,.6,.03,.8,.24,.006)
+    for y in(-.46,.46): m.lathe('iron',[(.32,-.02),(.36,-.02),(.36,.02),(.32,.02),(.32,-.02)],.1,y,.36,'y',28).cyl('wood_dark',.1,y-.03,.36,.05,.06,ax='y',seg=12); [m.tube('wood_dark',[(.1,y,.36),(.1+.33*math.cos(a),y,.36+.33*math.sin(a))],.014,6) for a in[i*math.pi/4 for i in range(8)]]
+    [m.tube('wood_dark',[(.7,y,.58),(1.5,y,.72)],.02,8) for y in(-.3,.3)]; [m.box('wood_dark',.62,y,0,.05,.05,.56,.005) for y in(-.3,.3)]
+@model
+def d_bench(m): [m.box('wood_mid',0,-.1-i*.13,.42,1.6,.1,.03,.006) for i in range(3)]; [m.box('wood_mid',0,0,.58+i*.15,1.6,.03,.1,.006,rx=8) for i in range(2)]; [m.tube('iron',[(x,-.38,0),(x,-.36,.42),(x,-.04,.42),(x,.03,.86)],.02,8).tube('iron',[(x,0,0),(x,-.05,.42)],.02,8) for x in(-.68,.68)]
+@model
+def d_pots_sea(m):
+    for x,z,rz in((0,0,0),(.62,0,14),(.28,.36,-8)): m.at(x,0,z,rz=rz).box('wood_pale',0,0,0,.52,.4,.03,.004); [m.tube('biscuit',[(-.24+i*.16,-.19,.02),(-.24+i*.16,-.15,.26),(-.24+i*.16,0,.34),(-.24+i*.16,.15,.26),(-.24+i*.16,.19,.02)],.009,6) for i in range(4)]; [m.tube('rope',[(-.25,y,q),(.25,y,q)],.004,5) for y,q in((-.18,.1),(-.17,.2),(-.08,.31),(.08,.31),(.17,.2),(.18,.1))]
+    m.at()
+@model
+def d_nets_sea(m): m.soft('rope',0,0,0,1.3,.8,.3,noise=.13,seed=3); [m.ball('cork',-.5+i*.2,-.3+.12*math.sin(i*2),.2+.05*math.cos(i),.045,seg=10) for i in range(6)]
+@model
+def d_lifebelt(m): m.lathe('enamel_white',[(.22+.075*math.cos(a),.075*math.sin(a)) for a in[i*math.pi/6 for i in range(13)]],0,-.09,.0,'y',32); [m.lathe('enamel_red',[(.079*math.cos(b),-.045+.0*b) for b in(0,1)]+[(0,.045)],0,0,-50,'y',4) for _ in()]; [m.box('enamel_red',math.cos(a)*.22,-.09,math.sin(a)*.22-.085,.1,.17,.17,.05,ry=-math.degrees(a)) for a in(.785,2.356,3.927,5.498)]
+@model
+def d_buoy(m): m.ball('enamel_red',0,0,.22,.22,seg=20).lathe('iron',[(0,0),(.04,0),(.04,.08),(0,.08)],0,0,.43,seg=12).tube('rope',[(0,0,.5),(.2,.1,.1),(.5,.2,.01),(.7,0,.01)],.014,7)
+@model
+def d_deckchairs(m): [m.box('wood_pale',x,-.1-.05*i,0,.03,.03,1.1,.004,rx=-10) for i in range(3) for x in(-.27,.27)]; [m.box(['velvet_ox','wool_navy','paint_green'][i],0,-.1-.05*i,.12,.5,.02,.82,.004,rx=-10) for i in range(3)]
+@model
+def d_hedgebits(m): r=random.Random(23); [m.soft('leaf',-1.4+i*.2,r.uniform(-.08,.08),0,.34,.42,r.uniform(.42,.56),noise=.07,seed=i) for i in range(15)]
+@model
+def d_birdbath(m): m.lathe('stone_wet',[(0,0),(.17,0),(.16,.05),(.07,.12),(.06,.62),(.12,.68),(.28,.74),(.29,.79),(.26,.79),(.2,.74),(0,.73)],seg=26).lathe('puddle',[(0,.765),(.24,.765),(0,.766)],seg=24)
+@model
+def d_gaslamp(m): m.box('iron',0,-.02,.1,.05,.04,.3,.004).tube('iron',[(0,-.03,.34),(0,-.35,.42),(0,-.42,.38)],.014,8).lathe('shade_glow',[(0,0),(.055,.02),(.085,.2),(0,.2)],0,-.42,.12,seg=14).lathe('iron',[(.1,.2),(.08,.24),(.02,.34),(0,.36)],0,-.42,.12,seg=14)
+@model
+def d_steps(m): m.box('stone_wet',0,-.16,0,1.3,.32,.12,.012).box('iron',.52,-.2,.12,.16,.03,.1,.004)
+
+@model
+def d_shopfront(m):
+    """What's in a shop window at night: bars, shelves, and the shapes of things for sale."""
+    r=random.Random(41); W=3.5
+    for x in(-W/2,-W/6,W/6,W/2): m.box('wood_dark',x,-.09,0,.07,.05,1.9,.006)
+    m.box('wood_dark',0,-.09,1.42,W,.045,.05,.004)
+    for z in(.0,.52,.98):
+        m.box('wood_dark',0,-.075,z,W-.05,.03,.03,.003); x=-W/2+.12
+        while x<W/2-.16:
+            w=r.uniform(.05,.13); h=r.uniform(.12,.4); q=r.random()
+            if q<.45: m.lathe('ink',[(0,0),(w*.5,0),(w*.55,h*.55),(w*.2,h*.75),(w*.2,h),(0,h)],x,-.078,z+.03,seg=10)
+            elif q<.8: m.box(r.choice(['ink','wood_dark','leather_black']),x,-.078,z+.03,w,.03,h*.7,.004)
+            x+=w+r.uniform(.03,.16)
+    m.box('paper',.9,-.1,.72,.3,.004,.22,0,ry=4).box('ink',.9,-.103,.82,.22,.002,.045,0,ry=4)
+
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)
