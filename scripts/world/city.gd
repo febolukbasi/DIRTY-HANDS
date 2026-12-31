@@ -77,6 +77,13 @@ func start(g: Game, d: Dictionary) -> void:
 	info = d.get("city", {})
 	if info.has("loop"):
 		_traffic()
+	# He mentions the weather once, when it's changed. It's Vesper; it's the only small talk there is.
+	var seen: String = "k_weather_%d" % State.data.outcomes.size()
+	if d.has("city") and not State.data.flags.has(seen):
+		get_tree().create_timer(9.0, false).timeout.connect(func() -> void:
+			if is_instance_valid(game) and game.world == get_parent() and game.mode == Game.Mode.WALK:
+				State.data.flags[seen] = true
+				game.hud.say("silas", remark(State.data)))
 	for who: String in info.get("routes", {}):
 		if not game.builder.people.has(who):
 			continue

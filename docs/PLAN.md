@@ -35,15 +35,16 @@ Rendered: scripted camera shots through software Vulkan, inspected by eye.
 - Side obituaries: short, optional portraits of strangers, solved by noticing.
 - "Previously" recap when a save is loaded.
 
-## Where to pick up (saved 30 Dec, 21:10 UTC)
-- Done: opening, all twelve smaller cases (House Arrest, The Ninth Time, Dead by Eight, Every Clock in the Grand, Low Season, One More Outside, Something Borrowed, Berth Eleven, Twelve Angry Exhibits, By Hand, Regrets Only, The Lost Property Office), apartment, wall, station, a city block, driving, pause anywhere.
+## Where to pick up (saved 31 Dec, 22:00 UTC)
+- Also done since: five lesser killers, all eight main chapters, the offer, eleven endings, the city (traffic, weather, hours), set dressing, staged theories everywhere, Silas's hands, photo textures, effect step-down on High.
+- Next: the crazy version in `docs/ROADMAP.md` item 13, one at a time. Regenerating textures: `gen_textures.py`, then `photo_textures.py`.
+- `tests/run.sh` failed once at `pockets` with no message (31 Dec); 72 repeats and two full runs were clean. The script now prints the exit code and last lines if it happens again.
+- Done before that: opening, all twelve smaller cases (House Arrest, The Ninth Time, Dead by Eight, Every Clock in the Grand, Low Season, One More Outside, Something Borrowed, Berth Eleven, Twelve Angry Exhibits, By Hand, Regrets Only, The Lost Property Office), apartment, wall, station, a city block, driving, pause anywhere.
 - New cases are one text file each in `cases/`, compiled by `tools/build_cases.py`. Then run `gen_models.py` / `gen_people.py` for new names, `godot --headless --import`, `tests/run.sh`. Add the case to `tray` in `data/main.json`. `tests/run.sh` picks new cases up by itself.
-- Known gaps: `k_guest_page` and `k_chair_moved` are set in `cases/home.txt` after two and four closed cases: chapter 2 should take that over. Pictures of the staged reconstruction, newspaper, lock and saw screens have never been looked at.
-- Next: follow `docs/ROADMAP.md` in order, but only after the player says go.
+- Known gaps: `k_guest_page` and `k_chair_moved` are set in `cases/home.txt` after two and four closed cases: chapter 2 should take that over. Lock and saw screens have been looked at; a whole staging has not been watched in pictures.
 - Commit and push after every case, and at least every 30 minutes (player's request).
 
-## Twelve more smaller cases (ideas, spoiler-free; none is built)
-The player asked for these to be noted, not built. Answers are in SPOILERS.md, section 8b.
+## Twelve more smaller cases (spoiler-free premises; confirmed 31 Dec, to be built in the order in `ROADMAP.md`) Answers are in SPOILERS.md, section 8b.
 13. **The Understain**: a restorer cleans an old painting and finds a murder under it. It happened last week.
 14. **Dead Air**: a radio host is killed during his own live programme, and never stops talking.
 15. **The Twelve O'Clock Widow**: three widows arrive to identify one husband. They've brought sandwiches to share.

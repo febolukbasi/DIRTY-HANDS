@@ -1,5 +1,5 @@
 # Roadmap (spoiler-free)
-Written 30 Dec 2026. The player said go on 31 Dec. Items 1 and 2 are done.
+Written 30 Dec 2026. The player said go on 31 Dec. Items 1 to 12 are done; 13 is next.
 Read this and "Where to pick up" in `PLAN.md`; that is enough to start. Solutions are in `SPOILERS.md`.
 Times are my own working time, and are estimates.
 
@@ -12,7 +12,7 @@ Commit and push after every numbered item. Each one leaves the game playable, so
 | 2 | Lesser killer: Mr. Tuesday | 25 min | every outcome reached, only the true theory fits |
 | 3 | The Tailor | 25 min | same |
 | 4 | The Landlord | 25 min | same |
-| 2b (next) | **The chess killer** (player's request, 31 Dec; he plays at about 1000 on chess.com, measured): a fifth lesser serial killer. A real, playable chess board against the suspects; how they play is evidence. Winning earns something; never required, so non-players can solve it too | 45 min | legal chess, both routes solve it |
+| 2b | **The chess killer** (player's request, 31 Dec; he plays at about 1000 on chess.com, measured): a fifth lesser serial killer. A real, playable chess board against the suspects; how they play is evidence. Winning earns something; never required, so non-players can solve it too | 45 min | legal chess, both routes solve it |
 | 5 | The Understudy (last: it leans on the main case) | 25 min | same |
 | 6 | Main chapters 1-4 | 1 h | each can be finished or failed, and the story goes on |
 | 7 | The offer and the double life | 45 min | refuse, accept and pretend all play through |
@@ -21,9 +21,29 @@ Commit and push after every numbered item. Each one leaves the game playable, so
 | 10 | City: driving to cases, traffic, routines, day/night, weather | 1 h | a drive across town without a loading stall |
 | 11 (done) | Staging for the five older cases | 30 min | every theory tried, only the true one fits |
 | 12 | Better textures if the hosts get allowed, Windows build, polish | 30 min | build made; player tests it |
-| 13 | Extra cases 13-24 and the ideas below | 6 h | one at a time |
+| 13 | The crazy version (its own table below) | 5 h | one at a time |
 
 The offer (7) sits between the chapters because chapters 5-8 depend on the answer.
+
+## The crazy version (confirmed by the player, 31 Dec: "I also want the crazy version")
+Build in this order, once items 1-12 are closed. Test, commit and push after every line. Premises are in `PLAN.md`, answers in `SPOILERS.md` 8b.
+
+| # | What | Time | Status |
+|---|---|---|---|
+| C1 | "Story so far": a recap in Silas's voice when a save is loaded | 15 min | to do |
+| C2 | First impressions: a one-line obituary for anyone you meet | 20 min | to do |
+| C3 | Letters page in the newspaper, about your last case | 15 min | to do |
+| C4 | One thing moved in the apartment, and nothing says so | 15 min | to do |
+| C5 | Say it wrong on purpose, and see who corrects you | 25 min | to do |
+| C6 | Cases 13 and 14: The Understain, Dead Air | 24 min | to do |
+| C7 | Cases 15 and 16: The Twelve O'Clock Widow, A Good Address | 24 min | to do |
+| C8 | Cases 17 and 18: Second Helping, The Quiet Carriage of Bees | 24 min | to do |
+| C9 | Cases 19 and 20: Lot 19, The Man Who Won Twice | 24 min | to do |
+| C10 | Cases 21 and 22: Fog Signal, Understudies' Night | 24 min | to do |
+| C11 | Cases 23 and 24: Paid in Full, Last Orders | 24 min | to do |
+| C12 | Full recheck: every test, every new room in pictures, new Windows build | 60 min | to do |
+
+Every new case needs what the first twelve have: three clues per conclusion, a staged theory only the truth fits, set dressing, and a different puzzle.
 
 ## Working faster
 - Write two cases at a time, then do models, people, import and tests once for both.

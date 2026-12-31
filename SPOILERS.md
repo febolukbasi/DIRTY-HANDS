@@ -135,6 +135,11 @@ happened yet; Ch6 tests.
 10. **No Further Questions** (failure continuation): the case is never solved; Ansel retires. Silas writes his obituary years later and notices.
 
 ---
+11. **Insufficient** (added while building): right man, arrested with fewer than four clean proofs. It doesn't hold.
+
+As built, each case file starts with its own truth in comments (`cases/*.txt`), and that wins if this file disagrees. Main chapters are `cases/ch2.txt` to `ch8.txt`; chapter 1 is House Arrest.
+
+---
 # 5. OPENING: "THE WRONG TENSE"
 Parlor of 9 Tern Street, 16:20, rain. **Vera Lisle**, 58, "widow" of **Edmund Lisle**, 63, retired piano tuner. She called the
 Vesper Courier for an obituary. Silas is still at the paper (two years before the main game).
@@ -225,7 +230,7 @@ registered as destroyed + her blood (she nicked her left thumb on the clasp: she
 **The Tailor: MARGIT SOLE**, costume mistress at the old theater. Dresses victims in clothes made to the measurements of the person who *should* have died: jurors who acquitted her daughter's killer. Clues: French seams with a theatrical quick-change placket; chalk with orris root smell; measurements match the jury's vanity portrait. Guest: a pin cushion returned to the wrong side.
 **The Landlord: DESMOND ACRE**, set-dresser turned estate agent. He interviews lonely buyers about their childhood home, builds the room in vacant houses. Clues: the wallpaper pattern repeats where a real one would not; window looks on a painted view with wrong season; one toy every victim mentions having *lost*. Emotional hook: the victims were happy for ten minutes.
 **Mr. Tuesday: PERPETUA "PETTY" LOAM**, claims adjuster. Accidents that match exactly the actuarial mean. Clues: always on Tuesday as that is when premiums are posted; each victim had recently increased a policy; the ladder is always the *correct* ladder. Solve by finding that nothing is unusual.
-**The chess killer: THE PROBLEMIST** (player's request; not built yet). Leaves an unfinished chess position beside each victim. Playable board. Each suspect has a style the engine really follows; the killer's shows in his games whatever he says (always advances the king's rook pawn early, and never takes a queen that's offered). The crime-scene boards show the same habits. Win: he keeps his word and answers one question truthfully. Without winning: old score sheets carry the same habits.
+**The chess killer: THE PROBLEMIST** (player's request; built: cases/problemist.txt, killer Norris Pike). Leaves an unfinished chess position beside each victim. Playable board. Each suspect has a style the engine really follows; the killer's shows in his games whatever he says (always advances the king's rook pawn early, and never takes a queen that's offered). The crime-scene boards show the same habits. Win: he keeps his word and answers one question truthfully. Without winning: old score sheets carry the same habits.
 **The Understudy: CASPIAN VALE**, failed actor and tour guide on the Guest walking tour. Chair square-on, expensive, brought with him; writes obituaries with contractions. The Guest corrects his grammar and then his pulse.
 
 # 8. TWELVE SMALLER CASES (design)
