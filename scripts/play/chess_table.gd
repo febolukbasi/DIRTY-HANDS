@@ -84,9 +84,9 @@ func start(g: Game) -> void:
 	add_child(marks)
 	cam_back = game.player.cam.transform
 	fov_back = game.player.cam.fov
-	var eye: Vector3 = global_transform * Vector3(0.0, 0.56, 0.5)
-	game.player.cam.global_transform = Transform3D(Basis.looking_at(global_transform * Vector3(0.0, 0.06, -0.1) - eye), eye)
-	game.player.cam.fov = 52.0
+	var eye: Vector3 = global_transform * Vector3(0.0, 0.55, 0.6)
+	game.player.cam.global_transform = Transform3D(Basis.looking_at(global_transform * Vector3(0.0, 0.13, -0.4) - eye), eye)
+	game.player.cam.fov = 64.0
 	_paper()
 	game.mouse(true)
 	await game.hud.fade_to(0.0, 0.5)

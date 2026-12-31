@@ -347,7 +347,7 @@ chess_board -1.7,0.527,0.5 fen=rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR id=cl
  use Sit down and play Mr Pike | do: emit chess | when: pike_plays
 bentwood_chair -1.7,0,-0.35
 bentwood_chair -1.7,0,1.35 rot=180
-chess_clock -1.33,0.527,0.5 rot=90
+chess_clock -1.33,0.527,0.42 rot=-40
 tea_table 1.35,0,0.55 s=1.05
 chess_board 1.1,0.527,0.55 s=0.8 fen=6k1/1p6/7p/2p1n2P/4n1p1/6b1/5rK1/1r6 id=board_shaw
  name Colonel Shaw's board

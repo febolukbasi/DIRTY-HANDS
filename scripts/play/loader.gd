@@ -1,6 +1,6 @@
 class_name Loader
 extends RefCounted
-## Fetches a place's models and textures on other threads, so the picture never freezes while a scene changes.
+## Fetches a place's models and textures a few at a time behind the black, so sound and the pause key keep working.
 
 static var _asked: Array[String] = []
 static var _held: Dictionary = {}
@@ -47,18 +47,17 @@ static func ask_surfaces() -> void:
 
 static func _request(list: Array[String]) -> void:
 	for f: String in list:
-		if not _held.has(f) and not _asked.has(f) and ResourceLoader.load_threaded_request(f) == OK:
+		if not _held.has(f) and not _asked.has(f):
 			_asked.append(f)
 
 
-## Collects whatever has finished. True when nothing is still on its way.
-static func collect() -> bool:
-	# The tests run faster than the clock on the wall, so there they simply wait.
-	var now: bool = DisplayServer.get_name() == "headless"
-	for f: String in _asked.duplicate():
-		if now or ResourceLoader.load_threaded_get_status(f) != ResourceLoader.THREAD_LOAD_IN_PROGRESS:
-			_held[f] = ResourceLoader.load_threaded_get(f)
-			_asked.erase(f)
+## Fetches for about `ms`, then hands the frame back. True when nothing is left to fetch.
+## Deliberately on the main thread: the engine's threaded loading can lock up for good while a picture is being drawn.
+static func collect(ms: int = 25) -> bool:
+	var until: int = Time.get_ticks_msec() + ms
+	while not _asked.is_empty() and Time.get_ticks_msec() < until:
+		var f: String = _asked.pop_front()
+		_held[f] = load(f)
 	return _asked.is_empty()
 
 

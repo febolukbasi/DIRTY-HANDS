@@ -278,6 +278,8 @@ func next_case() -> void:
 func _process(dt: float) -> void:
 	var real: float = dt / maxf(Engine.time_scale, 0.01)
 	time += dt
+	if builder == null or hud.fade.color.a > 0.99:
+		Loader.collect(8)
 	if builder == null or busy:
 		return
 	builder.tick(time, st())
