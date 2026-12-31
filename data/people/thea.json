@@ -1,0 +1,35 @@
+{
+ "name": "Thea Pask",
+ "voice": "alto_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.67,
+  "skin": "#e2bda8",
+  "age": 0.26,
+  "width": 0.9,
+  "cheek": 1.08,
+  "nose": 1.08,
+  "lips": 1.0,
+  "hair": "long",
+  "hair_c": "#4a3a30",
+  "brow_thick": 0.45,
+  "iris": "#5c6e5a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#3c4a44",
+   "length": 0.34,
+   "legs": "#26262a",
+   "shoes": "#1a1818",
+   "collar_c": "#d8d2c4"
+  }
+ },
+ "noticed": [
+  "Have I got resin on me?",
+  "I look like her. People keep starting to say so.",
+  "...Sorry. I was counting rests."
+ ]
+}

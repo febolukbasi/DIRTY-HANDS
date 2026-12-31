@@ -1,0 +1,614 @@
+{
+ "corder": {
+  "nerve": 99,
+  "open": [
+   "corder: Ivy Corder. I'm so sorry. I'm the archivist. I'm sorry about the light."
+  ],
+  "again": [
+   "corder: I'm sorry. Was I in your way?"
+  ],
+  "topics": [
+   {
+    "id": "della",
+    "ask": "You knew my sister.",
+    "lines": [
+     {
+      "t": "corder: She had that desk. She used to sing the filing. I'd got used to it. It's been very... I dust it. I hope that you don't mind.",
+      "tell": "swallow",
+      "do": [
+       "set corder_della"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gap",
+    "ask": "There's a page missing.",
+    "when": "note:pt_gap",
+    "lines": [
+     {
+      "t": "corder: Is there? I'm sorry. Things do go.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "shake",
+    "ask": "You're frightened of that drawer.",
+    "when": "note:pt_corder",
+    "lines": [],
+    "press": {
+     "charm": {
+      "lines": [
+       {
+        "t": "corder: She gave me something to look after. She said, \"It's only till Monday, Ivy.\" She didn't come on the Monday.",
+        "tell": "breath_hold"
+       },
+       {
+        "t": "corder: I sing alto. It's in my hymn book, at \"Eternal Father\". I'm so sorry. I should have said. I was so *afraid*.",
+        "jot": "pt_carbon"
+       }
+      ]
+     },
+     "silence": {
+      "lines": [
+       {
+        "t": "corder: ... It's been two years. I open it at that page every Sunday, and everyone thinks that I'm holding the note.",
+        "tell": "worry",
+        "jot": "pt_carbon"
+       }
+      ]
+     },
+     "provoke": {
+      "lines": [
+       {
+        "t": "corder: I'm sorry! I'm sorry, I don't... I've got to see to the boiler.",
+        "tell": "shoulders_up"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "who",
+    "ask": "Who did she ask about it?",
+    "when": {
+     "any": [
+      "note:pt_carbon",
+      "note:pt_slip"
+     ]
+    },
+    "lines": [
+     {
+      "t": "corder: She said that she'd ask the one person who'd *know*. She went straight up. She was so pleased.",
+      "tell": "breath_hold"
+     },
+     "silas: Who?",
+     "corder: I'm sorry. She was humming. I didn't like to interrupt."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "corder: You've got her way of leaning on things."
+   ],
+   "provoke": [
+    "corder: I'm sorry."
+   ],
+   "flatter": [
+    "corder: Oh, no. No, I only put it back."
+   ],
+   "silence": [
+    "corder: I'm sorry, did you say something?"
+   ],
+   "lie": [
+    "corder: I'm sure that you're right."
+   ]
+  },
+  "show": {
+   "pt_slip": {
+    "lines": [
+     {
+      "t": "corder: She always wrote a joke on them. I've kept them all. I never got the jokes till later.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "corder: That's shelf nineteen. I'm sorry. It's all that I ever know about anything."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "strake": {
+  "nerve": 9,
+  "open": [
+   "strake: Aubrey Strake. I can give you eleven minutes. I've never been asked for twelve."
+  ],
+  "again": [
+   "strake: Nine."
+  ],
+  "topics": [
+   {
+    "id": "ferry",
+    "ask": "You acted for the ferry company.",
+    "lines": [
+     {
+      "t": "strake: With distinction. It was a terrible thing. We sent a wreath.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "page",
+    "ask": "You had a page taken out.",
+    "when": "note:pt_register",
+    "lines": [
+     {
+      "t": "strake: One page out of three hundred and forty. It's called *withdrawn as prejudicial*. It's in the register. I don't hide things, Mr Crane. I file them.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   {
+    "id": "what",
+    "ask": "What did it say?",
+    "when": {
+     "any": [
+      "note:pt_register",
+      "note:pt_gap"
+     ]
+    },
+    "lines": [
+     {
+      "t": "strake: I really couldn't tell you. It's nineteen years ago.",
+      "tell": "hand_still",
+      "lie": 0.3
+     }
+    ],
+    "press": {
+     "flatter": {
+      "ask": "You must've been very sure of yourself, to do it in the open.",
+      "lines": [
+       {
+        "t": "strake: That's the art. You never burn a thing. You put it somewhere that's too dull to look. I had a constable hold the door, and I gave him a cigar.",
+        "tell": "smile_late",
+        "do": [
+         "set strake_boast"
+        ]
+       }
+      ]
+     },
+     "silence": {
+      "lines": [
+       {
+        "t": "strake: ... Seven minutes.",
+        "tell": "eyes_away"
+       }
+      ]
+     },
+     "provoke": {
+      "lines": [
+       {
+        "t": "strake: One man had already hanged himself, Mr Crane. It'd hardly have done him any good.",
+        "tell": "shoulders_up",
+        "do": [
+         "set strake_wren"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "know",
+    "ask": "He'd already hanged himself, when you took it out?",
+    "when": "strake_wren",
+    "lines": [
+     {
+      "t": "strake: ... The day before. One tidies *afterwards*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "reporter",
+    "ask": "Who took it down?",
+    "lines": [
+     {
+      "t": "strake: Took what down? Oh, the *typist*. Do you know, I haven't the faintest. There's always one there. You don't look.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "danger",
+    "ask": "Mrs Pask's dead. You'll be on his list.",
+    "lines": [
+     {
+      "t": "strake: I've had letters. \"Kindly be available to correct your statement.\" I don't *make* statements.",
+      "tell": "swallow",
+      "do": [
+       "set k_strake_warned"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "strake: I charge for that."
+   ],
+   "provoke": [
+    "strake: I'd advise you to rephrase it."
+   ],
+   "flatter": [
+    {
+     "t": "strake: One has one's moments.",
+     "tell": "smile_late"
+    }
+   ],
+   "silence": [
+    "strake: I bill for this as well."
+   ],
+   "lie": [
+    "strake: I'd never let a client say that."
+   ]
+  },
+  "show": {
+   "pt_fee": {
+    "lines": [
+     {
+      "t": "strake: \"Tidying.\" That's a perfectly proper word. I'd like it back.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_carbon": {
+    "lines": [
+     {
+      "t": "strake: Where did you... That's a typist's copy of a *hearsay*. That's nothing at all. How many are there?",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "strake: Inadmissible. And dull."
+    ]
+   }
+  },
+  "lawyer": "I *am* a lawyer, Mr Crane. I'm the one that you'd be ringing."
+ },
+ "holloway": {
+  "nerve": 99,
+  "open": [
+   {
+    "t": "holloway: Crane. I came down for a file. I've not been down here for nineteen years.",
+    "tell": "eyes_away",
+    "lie": 0.8
+   }
+  ],
+  "again": [
+   "holloway: It was colder than this. I remember it as colder."
+  ],
+  "topics": [
+   {
+    "id": "sign",
+    "ask": "That's your signature.",
+    "when": "note:pt_register",
+    "lines": [
+     {
+      "t": "holloway: \"PC Holloway.\" I'd only just learned to do the double L.",
+      "tell": "swallow"
+     },
+     {
+      "t": "holloway: There was a pencil cross. He said, \"There, son.\" I held the door for him. It was propped open, Crane. It didn't *need* holding.",
+      "jot": "pt_holl"
+     }
+    ]
+   },
+   {
+    "id": "know",
+    "ask": "Did you know what it was?",
+    "lines": [
+     {
+      "t": "holloway: I knew that it was a page. I knew that he gave me a cigar. I'd carried nine of those coffins, and I smoked it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "swear",
+    "ask": "Will you say that aloud?",
+    "when": "note:pt_holl",
+    "lines": [],
+    "press": {
+     "charm": {
+      "lines": [
+       {
+        "t": "holloway: ... I've got a pension in two years. I've a wife who thinks I'm brave.",
+        "tell": "swallow",
+        "do": [
+         "set holloway_swears"
+        ]
+       },
+       "holloway: Get the typist to take it down, then. Before I think about it."
+      ]
+     },
+     "silence": {
+      "lines": [
+       {
+        "t": "holloway: Fourteen. Nine were mine to carry. Yes. All right. Yes.",
+        "tell": "breath_hold",
+        "do": [
+         "set holloway_swears"
+        ]
+       }
+      ]
+     },
+     "provoke": {
+      "ask": "You're still holding the door.",
+      "lines": [
+       {
+        "t": "holloway: Get out. Get out of my... It's not even my basement.",
+        "tell": "shoulders_up",
+        "do": [
+         "set k_holloway_cross"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "holloway: Not today, Crane."
+   ],
+   "provoke": [
+    "holloway: I've said it to the mirror. It didn't answer back either."
+   ],
+   "flatter": [
+    "holloway: I'm a man with a roof that leaks."
+   ],
+   "silence": [
+    "holloway: Yes. I know. I *know*."
+   ],
+   "lie": [
+    "holloway: You needn't be kind about it."
+   ]
+  },
+  "show": {
+   "pt_carbon": {
+    "lines": [
+     {
+      "t": "holloway: \"He tied the ropes he was told to tie.\" I cut him down. Wren. I was the one they sent. There was a lad there, just... writing something.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "holloway: Put it in the report. No. This time put it in the *report*."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "poole": {
+  "nerve": 99,
+  "open": [
+   "poole: Mr Crane. I come down for paper. It is the only quiet room in the building."
+  ],
+  "again": [
+   "poole: You are at her desk. I shall not disturb you."
+  ],
+  "topics": [
+   {
+    "id": "della",
+    "ask": "Did you know Della?",
+    "lines": [
+     {
+      "t": "poole: She corrected my spelling once. \"Practise\", with an S. She was right. Not many people read it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "who",
+    "ask": "She went to ask a reporter about this.",
+    "when": "note:pt_asked",
+    "lines": [
+     {
+      "t": "poole: There were four of us upon the rota. I expect that somebody will have been asked. I am sorry. It is a dreadful thing not to be able to say.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "silas: He says it slowly, and it's true, every word of it. I only notice that later.",
+      "narr": true,
+      "do": [
+       "set poole_careful"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pencil",
+    "ask": "(He's holding something out to me.)",
+    "lines": [
+     {
+      "t": "poole: She lent me this. I ought to have given it back. I have had it in my case. One does not know what the procedure is.",
+      "tell": "swallow"
+     },
+     "silas: It's got her teeth marks in it.",
+     {
+      "t": "poole: Yes.",
+      "jot": "pt_pencil",
+      "do": [
+       "set k_poole_pencil"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "ask": "Can a reporter tell, if a page goes missing?",
+    "lines": [
+     {
+      "t": "poole: Immediately. One has the notes. It is not our place to say. We certify what we took down. We are not asked what became of it.",
+      "tell": "breath_hold"
+     },
+     "silas: Doesn't that bother you?",
+     "poole: I beg your pardon?",
+     {
+      "t": "silas: I went round to his other side, and I asked it again.",
+      "narr": true
+     },
+     {
+      "t": "poole: Every day, Mr Crane.",
+      "do": [
+       "set poole_bothers"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "take",
+    "ask": "Would you take down a statement?",
+    "when": "holloway_swears",
+    "lines": [
+     {
+      "t": "poole: The captain's? ... Yes. I should like to. I have waited... One does wait, for that sort of thing. It is so seldom offered.",
+      "tell": "breath_hold",
+      "do": [
+       "set k_holloway_statement"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "poole: You put things very prettily. She did not."
+   ],
+   "provoke": [
+    "poole: I would sooner not have that in the record."
+   ],
+   "flatter": [
+    "poole: It is only accuracy."
+   ],
+   "silence": [
+    "poole: (No audible response.)"
+   ],
+   "lie": [
+    "poole: Is that what you would like it to say?"
+   ]
+  },
+  "show": {
+   "pt_obit": {
+    "lines": [
+     {
+      "t": "poole: I have read it. It is the only true thing that was ever printed about the matter. I have often wondered who had told you.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "silas: Nobody. I looked at a photograph of his hands. The knots were so *neat*.",
+      "narr": true
+     }
+    ]
+   },
+   "g_stitch": {
+    "lines": [
+     {
+      "t": "poole: Three hundred and forty. That is what was said. It is not what was kept.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "poole: It is exhibit nineteen. I typed the label."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: I've told them that it's a stocktake. You've got till somebody checks."
+  ],
+  "again": [
+   "inez: I'm not reading over your shoulder. I'm reading *near* it."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     {
+      "t": "inez: That she sat here, and found something, and was *pleased*. That's what I can't get round.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "captain",
+    "ask": "Holloway's name's on it.",
+    "when": "note:pt_register",
+    "lines": [
+     {
+      "t": "inez: I know. I've worked for him for eleven years. He gave me my stripes. He told me never to sign a thing that I hadn't read. I thought that he was being pompous.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "I want it on the record. All of it. Down here.",
+    "lines": [
+     {
+      "t": "inez: An inquiry, in a basement. He'll have to call it himself. There's a stamp on that table that says RECEIVED. Hit something with it. They'll come.",
+      "tell": "smile_late"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Read your book."
+   ],
+   "provoke": [
+    "inez: You're upset. I'll let you have that one."
+   ],
+   "flatter": [
+    "inez: It's the coat."
+   ],
+   "silence": [
+    "inez: I'm here."
+   ],
+   "lie": [
+    "inez: All right."
+   ]
+  },
+  "show": {
+   "pt_pencil": {
+    "lines": [
+     {
+      "t": "inez: He kept it for *two years*? That's the nicest thing that anybody's done in this building.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "inez: Copy it down. Copy *everything* down. Twice."
+    ]
+   }
+  }
+ }
+}

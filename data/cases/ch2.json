@@ -1,0 +1,704 @@
+{
+ "notes": {
+  "ec_chair": "One of her own chairs, facing her. It isn't quite square. It's turned by about fifteen degrees, with the left front leg a bit ahead.",
+  "ec_feet": "The chair's front feet have sunk further into the matting than the back ones. He didn't sit back. He leaned forward.",
+  "ec_dots": "Three dots in the spilt potting soil, in a triangle, about a foot apart. The police have put a card by them. CAMERA TRIPOD, OURS.",
+  "ec_square": "There's yellow pollen on everything, apart from one clean square on the seat of the chair.",
+  "ec_radio": "The wireless is off. But the dial's still turned up. It's been switched off at the wall.",
+  "ec_glasses": "Two glasses have been washed, and put away on the wrong shelf. They're still wet.",
+  "ec_drink": "The barley water smells of green stalks. Bunny says that it's oleander, and that there's one by the door with a twig gone.",
+  "ec_diary": "Her diary, for today. \"3.00, the court, re. correcting my statement. Be IN. Wear the pearls.\"",
+  "ec_door": "There's no damage to the door, the chain's been taken off, and there are two dents in the hall mat. She'd let somebody in, and stood back.",
+  "ec_page": "One typed page. \"Silas Crane, formerly of the *Vesper Courier*, who was able to describe anybody.\" It stops there. It isn't her obituary. It's mine.",
+  "ec_hers": "There's another page, under her hand. \"Honor Pask, who knew what her husband had done, and who was asked about it once, and who said.\"",
+  "ec_blotter": "The blotter's got one line in it, backwards. \"...I have always known that a page was taken out.\"",
+  "ec_judge": "A photograph: Mr Justice Pask, in his robes, on a quay. \"Harrow Ferry Inquest.\" She's turned it to face the wall.",
+  "ec_will": "Thea Pask gets the house. She'd asked for an advance on it on Sunday, and there'd been a scene.",
+  "ec_penn": "Dr Penn had signed \"heart\" on the certificate in four minutes, with his hat on. He'd been treating her for it for years.",
+  "ec_ticket": "Thea's tram ticket is punched 2.50, at the far end of the line. The conductor remembers the cello.",
+  "ec_call": "The exchange has a slip for a call to Mrs Pask at eleven. It's from a public box, in the courthouse hall."
+ },
+ "conclusions": [
+  {
+   "id": "asked",
+   "question": "in",
+   "statement": "He rang first. She put on her pearls, and she let him in, and she gave him a drink. She was *expecting* him.",
+   "from": [
+    "ec_diary",
+    "ec_door",
+    "ec_glasses",
+    "ec_call"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "house",
+   "question": "in",
+   "statement": "It's someone who lives in the house.",
+   "from": [
+    "ec_door",
+    "ec_glasses",
+    "ec_will"
+   ]
+  },
+  {
+   "id": "heard",
+   "question": "did",
+   "statement": "He turned off the wireless, he sat forward, and he let her talk. He'd come to hear something.",
+   "from": [
+    "ec_feet",
+    "ec_radio",
+    "ec_square",
+    "ec_hers",
+    "ec_blotter"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "posed",
+   "question": "did",
+   "statement": "He killed her, and then he set out a chair, for us.",
+   "from": [
+    "ec_chair",
+    "ec_page",
+    "ec_dots"
+   ]
+  },
+  {
+   "id": "ferry",
+   "question": "why",
+   "statement": "It's the Harrow Ferry. Something was taken out of the record, and she'd always known.",
+   "from": [
+    "ec_judge",
+    "ec_blotter",
+    "ec_hers",
+    "ec_diary"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "house2",
+   "question": "why",
+   "statement": "It's for the house.",
+   "from": [
+    "ec_will",
+    "ec_penn"
+   ]
+  },
+  {
+   "id": "him",
+   "question": "who",
+   "statement": "It's him. It's The Guest. I've been waiting for two years, and I'd thought that I'd feel something else.",
+   "from": [
+    "ec_page",
+    "ec_chair",
+    "ec_hers",
+    "ec_square",
+    "ec_dots"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "thea",
+   "question": "who",
+   "statement": "It's Thea Pask. She'd got the key, and she'd got the reason.",
+   "from": [
+    "ec_will",
+    "ec_glasses",
+    "ec_door"
+   ]
+  },
+  {
+   "id": "penn",
+   "question": "who",
+   "statement": "It's Dr Penn. He'd signed for it before she was cold.",
+   "from": [
+    "ec_penn",
+    "ec_drink"
+   ]
+  }
+ ],
+ "hints": {
+  "in": [
+   "inez: She'd got her pearls on. On a Thursday.",
+   "inez: Did he break in? Then who opened the door?"
+  ],
+  "did": [
+   "inez: Go and look at the chair. Not *at* it, Silas. Under it.",
+   "inez: It's very quiet in here. Has it been quiet all day?"
+  ],
+  "why": [
+   "inez: Why does a woman turn her husband to the wall?",
+   "inez: Somebody wanted her to correct something."
+  ],
+  "who": [
+   "inez: I'm not going to say it. I want you to say it, and then I want you to tell me why."
+  ],
+  "none": [
+   "inez: Take your time. I'm not going anywhere. I'm standing between you and the door, but that's a coincidence."
+  ]
+ },
+ "report": {
+  "asked": "inez: So he's somebody you'd put your pearls on for. That narrows it down to people who aren't you.",
+  "house": "inez: The daughter's got a key. I know. I've *met* the daughter.",
+  "heard": "inez: Heard what?",
+  "posed": "inez: That's what it says in every file I've got. \"Posed.\" You don't look as if you believe it.",
+  "ferry": "inez: That's nineteen years ago. There were fourteen people on that boat. The captain won't have it mentioned in the building.",
+  "house2": "inez: It's a nice house. I've seen people killed over a hedge.",
+  "him": "inez: ... All right. Come outside for a minute. No, come on. It isn't a request.",
+  "thea": "inez: She plays the cello. She was crying before we'd told her.",
+  "penn": "inez: He's lazy. I looked him up. He's been lazy for thirty years, and it's never been murder."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "\"THE GUEST\" RETURNS",
+   "press": "An inquest has found that Mrs Honor Pask was murdered by a person unknown. Her daughter left without a stain on her character. It is two years since the last chair.",
+   "line": "He'd waited for two years to be sure, and when he was sure, he saw to it first that somebody else could go home.",
+   "after": [
+    "set k_ch2",
+    "add k_standing 1",
+    "set k_thea_free",
+    "add k_main_clean 1"
+   ]
+  },
+  "collapse": {
+   "title": "CORONER SCORNS \"CHAIR\"",
+   "press": "The coroner in the Pask inquest has declined to find that a chair is evidence. Miss T. Pask has asked for it back.",
+   "line": "He was right. He said it badly, and it was taken down.",
+   "after": [
+    "set k_ch2",
+    "add k_standing -1",
+    "set k_thea_free"
+   ]
+  },
+  "wrong": {
+   "title": "A CHARGE IN THE PASK CASE",
+   "press": "A person known to Mrs Pask was charged yesterday with her murder. In the garden room on Marine Parade, a chair has been put back where it belongs.",
+   "line": "He was shown The Guest, and he pointed at somebody who was only in the room.",
+   "after": [
+    "set k_ch2",
+    "set k_wrong_jailed",
+    "set k_pask_jailed"
+   ]
+  },
+  "open": {
+   "title": "JUDGE'S WIDOW: HEART",
+   "press": "Mrs Honor Pask died of a heart complaint, an inquest has found. She'd been expecting company.",
+   "line": "He let it be called natural. He kept the page.",
+   "after": [
+    "set k_ch2"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "house",
+   "label": "Mrs Pask's, Marine Parade",
+   "when": "!at_house",
+   "do": [
+    "time 10",
+    "set at_house",
+    "clear at_inquest",
+    "goto garden_room"
+   ],
+   "say": "The curtains are drawn all the way along the Parade. There's a hand on every one of them."
+  },
+  {
+   "id": "inquest",
+   "label": "The coroner's room, at the courthouse",
+   "when": "!at_inquest",
+   "do": [
+    "time 10",
+    "set at_inquest",
+    "clear at_house",
+    "goto coroner_room"
+   ],
+   "say": "You go in past a public telephone box, and a sign that says SILENCE. Somebody's rung it, once, to complain."
+  }
+ ],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "An Empty Chair",
+ "subtitle": "Chapter two. Mrs Pask is at home",
+ "clock": "13:10",
+ "begin": [
+  "add nerve_penn 9",
+  "add nerve_thea 8",
+  "set at_house"
+ ],
+ "card": "For two years there'd been nothing. Then a judge's widow was found in her garden room, sitting up straight, with her earrings on. Opposite her there was a chair.",
+ "start_scene": "garden_room",
+ "recon": {
+  "scene": "garden_room",
+  "truth": {
+   "who": "guest",
+   "door": "asked",
+   "weapon": "oleander",
+   "after": "listen"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who sat in the chair?",
+    "options": [
+     [
+      "thea",
+      "Thea Pask"
+     ],
+     [
+      "penn",
+      "Dr Penn"
+     ],
+     [
+      "guest",
+      "Somebody that I can't see"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did they get in?",
+    "options": [
+     [
+      "key",
+      "With a key"
+     ],
+     [
+      "asked",
+      "She took the chain off"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What was in the glass?",
+    "options": [
+     [
+      "digitalis",
+      "Her own medicine"
+     ],
+     [
+      "oleander",
+      "A twig from by the door"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And for the next hour?",
+    "options": [
+     [
+      "left",
+      "Nobody was there"
+     ],
+     [
+      "pose",
+      "They set out the chair"
+     ],
+     [
+      "listen",
+      "They sat, and she talked"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "key"
+    },
+    "beat": 0,
+    "show": "head",
+    "text": "The key turns. She looks up, in her old cardigan. She hasn't put her pearls on. She only does that for the court."
+   },
+   {
+    "when": {
+     "who": "thea"
+    },
+    "beat": 0,
+    "show": "head",
+    "text": "Thea comes in, and there's a cello behind her, and it's on a tram. I can hear it. It's four miles away."
+   },
+   {
+    "when": {
+     "weapon": "digitalis"
+    },
+    "beat": 1,
+    "show": "plant",
+    "text": "The drops go in. By the door, a twig snaps off an oleander. There's nobody near it."
+   },
+   {
+    "when": {
+     "who": "penn"
+    },
+    "beat": 1,
+    "show": "head",
+    "text": "Dr Penn sits down. He gets up again. He's got a train."
+   },
+   {
+    "when": {
+     "after": "left"
+    },
+    "beat": 2,
+    "show": "chair",
+    "text": "The chair's empty. And its front feet go down into the matting, slowly, one after the other."
+   },
+   {
+    "when": {
+     "after": "pose"
+    },
+    "beat": 2,
+    "show": "radio",
+    "text": "The figure puts out the chair, for us to find. Behind it the wireless clicks off, at the wall. That wasn't for us. Somebody couldn't *hear*."
+   }
+  ],
+  "paths": {
+   "key": [
+    [
+     3.1,
+     0,
+     1.7
+    ],
+    [
+     1.4,
+     0,
+     1.2
+    ],
+    [
+     0.0,
+     0,
+     0.9
+    ]
+   ],
+   "asked": [
+    [
+     3.1,
+     0,
+     1.7
+    ],
+    [
+     1.4,
+     0,
+     1.2
+    ],
+    [
+     0.0,
+     0,
+     0.9
+    ]
+   ]
+  },
+  "figures": {
+   "guest": "nunn"
+  },
+  "poses": {
+   "thea": "clasp",
+   "penn": "clasp",
+   "guest": "stand"
+  },
+  "sounds": {
+   "listen": "put_down",
+   "pose": "put_down",
+   "left": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -2.6,
+     1.7,
+     2.0
+    ],
+    "look": [
+     1.2,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "cam": [
+     2.1,
+     1.6,
+     -0.3
+    ],
+    "look": [
+     -0.4,
+     0.9,
+     -0.5
+    ]
+   },
+   {
+    "cam": [
+     1.3,
+     1.4,
+     1.9
+    ],
+    "look": [
+     -0.7,
+     0.5,
+     -0.2
+    ]
+   }
+  ],
+  "marks": {
+   "head": [
+    [
+     0.0,
+     1.6,
+     -0.6
+    ],
+    [
+     -0.9,
+     1.2,
+     -0.95
+    ]
+   ],
+   "plant": [
+    [
+     1.1,
+     1.4,
+     -1.5
+    ],
+    [
+     1.5,
+     0.9,
+     -2.2
+    ]
+   ],
+   "chair": [
+    [
+     0.0,
+     0.8,
+     0.8
+    ],
+    [
+     -0.75,
+     0.05,
+     0.4
+    ]
+   ],
+   "radio": [
+    [
+     2.2,
+     1.4,
+     -1.2
+    ],
+    [
+     2.9,
+     0.9,
+     -1.9
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. She lets him in, and she stands back. I can't see his face. I can see that she isn't afraid of it. He turns the wireless off, and he moves the chair, only a bit. And then she talks, for an hour and a quarter. And he leans forward, so as not to miss a word.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "coroner_room",
+  "accusable": [
+   [
+    "guest",
+    "A person unknown. \"The Guest.\""
+   ],
+   [
+    "thea",
+    "Thea Pask"
+   ],
+   [
+    "penn",
+    "Dr Ivor Penn"
+   ],
+   [
+    "nobody",
+    "\"Natural causes.\""
+   ]
+  ],
+  "charge": {
+   "guest": {
+    "elements": [
+     "murder",
+     "presence",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "ec_x_pearls",
+    "name": "A diary, and a pair of earrings",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": [
+     "note:ec_diary",
+     "note:ec_door"
+    ]
+   },
+   {
+    "id": "ec_x_call",
+    "name": "A call from a public box",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "note:ec_call"
+   },
+   {
+    "id": "ec_x_twig",
+    "name": "A twig, and a glass that's been washed",
+    "against": [
+     "guest",
+     "thea"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:ec_drink",
+     "note:ec_glasses"
+    ]
+   },
+   {
+    "id": "ec_x_feet",
+    "name": "Two dents in the matting, deeper at the front",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "presence",
+     "murder"
+    ],
+    "when": "note:ec_feet"
+   },
+   {
+    "id": "ec_x_square",
+    "name": "A clean square on a dusty seat",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "note:ec_square"
+   },
+   {
+    "id": "ec_x_hers",
+    "name": "\"Who was asked about it once, and who said\"",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "motive",
+     "murder"
+    ],
+    "when": "note:ec_hers"
+   },
+   {
+    "id": "ec_x_ferry",
+    "name": "\"A page was taken out\"",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": [
+     "note:ec_blotter",
+     "note:ec_judge"
+    ]
+   },
+   {
+    "id": "ec_x_page",
+    "name": "A page with my own name on it",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "motive",
+     "murder"
+    ],
+    "when": "note:ec_page"
+   },
+   {
+    "id": "ec_x_ticket",
+    "name": "A ticket for a cello, punched at ten to three",
+    "against": [
+     "guest"
+    ],
+    "proves": [
+     "presence"
+    ],
+    "when": "note:ec_ticket",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "Miss Pask, did you give Mr Crane this ticket?",
+     "truth": "\"I took it out of her coat.\" Thea says that she'd have given it to me. The coroner says that this isn't the point, and it isn't.",
+     "lie": "\"She did.\" I look at Thea, and Thea looks at the coroner, and she says, \"Yes,\" for me, and goes pink. I've taught her how to do that. It took four seconds.",
+     "caught": "\"No,\" says Thea. \"But I'd like it to count. Can't it count?\""
+    }
+   },
+   {
+    "id": "ec_x_will",
+    "name": "A quarrel, on the Sunday",
+    "against": [
+     "thea"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": "note:ec_will"
+   },
+   {
+    "id": "ec_x_train",
+    "name": "Four minutes, with his hat on",
+    "against": [
+     "penn"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": "note:ec_penn"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "guest",
+  "words": {
+   "ask": "The coroner's got a cold. \"Mrs Pask's daughter had a key,\" he says, \"and she'd asked for money.\" Thea looks at her hands. By the window, the little machine starts up. You wouldn't know that it had. \"For the record,\" says Mr Poole. \"S, I, L, A, S.\"",
+   "wait": "Not yet.",
+   "put": "What do you put in front of the coroner?",
+   "done": "I've nothing else.",
+   "cross": "The coroner blows his nose, and he looks over the handkerchief at %s.\\n\\n\"%s\"",
+   "lie": "Tell him something tidier"
+  },
+  "in_place": true
+ }
+}

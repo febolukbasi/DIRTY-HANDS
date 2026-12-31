@@ -1,0 +1,441 @@
+{
+ "env": {
+  "sky": "#1c2022",
+  "ambient": "#5e5646",
+  "ambient_energy": 0.5,
+  "fog": 0.022,
+  "fog_color": "#c8ac7a",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    9.0,
+    6.6
+   ],
+   "h": 2.8,
+   "wall": "plaster_green",
+   "floor": "concrete",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 2.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "records_out",
+     "x_": {
+      "name": "The stairs up",
+      "use": {
+       "label": "Go up",
+       "travel": true
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    -2.6,
+    1.35,
+    0.95
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.6,
+    2.2,
+    -0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 3.0,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.2,
+    2.0,
+    -2.0
+   ],
+   "color": "#ffb46b",
+   "energy": 1.6,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.6,
+    2.8,
+    -0.4
+   ]
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    -3.6,
+    0.0,
+    -3.1
+   ]
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    -2.4,
+    0.0,
+    -3.1
+   ]
+  },
+  {
+   "m": "bookshelf",
+   "at": [
+    -1.2,
+    0.0,
+    -3.1
+   ]
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    0.6,
+    0.0,
+    -3.0
+   ]
+  },
+  {
+   "m": "card_cabinet",
+   "at": [
+    2.6,
+    0.0,
+    -3.0
+   ],
+   "id": "index",
+   "x": {
+    "name": "The index",
+    "fixed": true,
+    "look": "It's forty drawers of what other people thought was important.",
+    "open": {
+     "label": "Look up \"Gates\"",
+     "note": "pt_index"
+    }
+   }
+  },
+  {
+   "m": "drawer_box",
+   "at": [
+    3.9,
+    0.0,
+    -1.0
+   ],
+   "rot": -90.0,
+   "id": "wdrawer",
+   "x": {
+    "name": "The W drawer",
+    "fixed": true,
+    "look": "WARD to WRIGHT. The brass is worn bright.",
+    "open": {
+     "label": "Look for Wren",
+     "note": "pt_corder"
+    }
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    -2.8,
+    0.0,
+    1.2
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -2.05,
+    0.0,
+    1.2
+   ],
+   "rot": -90.0,
+   "id": "dchair",
+   "x": {
+    "name": "Della's chair",
+    "look": "It squeaks when you turn it to the left. She'd have turned it to the left.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "pt_chair"
+     }
+    ]
+   }
+  },
+  {
+   "m": "lamp_table",
+   "at": [
+    -3.0,
+    0.757,
+    0.7
+   ],
+   "s": 0.8
+  },
+  {
+   "m": "typewriter",
+   "at": [
+    -2.85,
+    0.757,
+    1.3
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "envelope",
+   "at": [
+    -2.6,
+    0.757,
+    0.85
+   ],
+   "rot": 70.0,
+   "id": "slip",
+   "x": {
+    "name": "A request slip",
+    "look": "It's been filled in, and stamped, and never collected.",
+    "open": {
+     "label": "Read it",
+     "note": "pt_slip"
+    }
+   }
+  },
+  {
+   "m": "jury_table",
+   "at": [
+    0.4,
+    0.0,
+    0.6
+   ]
+  },
+  {
+   "m": "ledger",
+   "at": [
+    0.0,
+    0.77,
+    0.6
+   ],
+   "rot": 6.0,
+   "id": "transcript",
+   "x": {
+    "name": "The Harrow Ferry transcript",
+    "look": "It weighs about the same as a life jacket.",
+    "open": {
+     "label": "Turn to page 212",
+     "do": [
+      "note pt_gap",
+      "set gap_seen"
+     ]
+    },
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.04,
+       0.1
+      ],
+      "r": 0.13,
+      "note": "pt_211"
+     },
+     {
+      "at": [
+       0.0,
+       0.04,
+       -0.1
+      ],
+      "r": 0.13,
+      "note": "pt_thread"
+     }
+    ]
+   }
+  },
+  {
+   "m": "clip_paper",
+   "at": [
+    0.55,
+    0.775,
+    0.5
+   ],
+   "rot": -14.0,
+   "id": "cert",
+   "x": {
+    "name": "The last sheet",
+    "look": "It's the stenographer's certificate. No one's ever read one of these. I'd say that's rather the point of them.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "g_stitch"
+     }
+    ]
+   }
+  },
+  {
+   "m": "guest_book",
+   "at": [
+    1.0,
+    0.77,
+    0.75
+   ],
+   "rot": 12.0,
+   "id": "visitors",
+   "x": {
+    "name": "The visitors' book",
+    "look": "It's mostly solicitors, and a man who comes in for the radiator.",
+    "open": {
+     "label": "Turn back two years",
+     "note": "pt_asked"
+    }
+   }
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    1.4,
+    0.77,
+    0.5
+   ],
+   "id": "stamp",
+   "x": {
+    "name": "A stamp, and a bell",
+    "look": "RECEIVED.",
+    "use": {
+     "label": "Hit it, hard, and call the inquiry",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "folder_x",
+   "at": [
+    -0.45,
+    0.77,
+    0.45
+   ],
+   "rot": -20.0,
+   "id": "cutting",
+   "x": {
+    "name": "A newspaper cutting",
+    "look": "It was folded into the back of the transcript. Someone's unfolded it a good many times.",
+    "open": {
+     "label": "Read it",
+     "do": [
+      "note pt_obit",
+      "note pt_survived"
+     ]
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "corder",
+   "pose": "clasp",
+   "at": [
+    -0.8,
+    0,
+    -1.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_r": {
+     "say": "They're shaking. She's put one inside the other to keep them both quiet."
+    }
+   }
+  },
+  {
+   "who": "poole",
+   "pose": "stand",
+   "at": [
+    -3.4,
+    0,
+    -1.0
+   ],
+   "look_at_player": true,
+   "yaw": 70.0,
+   "still": true,
+   "details": {
+    "hand_r": {
+     "say": "He's got a ream of paper under it. The hand's flat. When he lifts it up, it isn't quite still."
+    }
+   }
+  },
+  {
+   "who": "holloway",
+   "pose": "stand",
+   "at": [
+    2.7,
+    0,
+    0.0
+   ],
+   "look_at_player": true,
+   "yaw": 30.0,
+   "details": {
+    "chest": {
+     "say": "He's wearing his medals. He's put them on to come down to a basement."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.9,
+    0,
+    1.9
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {}
+  }
+ ],
+ "on_enter": [
+  "silas: Her desk's the one with the good lamp. I walk past it twice before I can stop."
+ ],
+ "name": "Records, lower ground floor",
+ "ambience": [
+  "room_tone"
+ ],
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   3.4,
+   0,
+   2.2
+  ],
+  "yaw": 50.0
+ }
+}

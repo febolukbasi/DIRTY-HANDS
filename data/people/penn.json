@@ -1,0 +1,37 @@
+{
+ "name": "Dr Ivor Penn",
+ "voice": "bass_plum",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.75,
+  "skin": "#d8a68c",
+  "age": 0.64,
+  "width": 1.04,
+  "jaw": 1.0,
+  "nose": 1.18,
+  "fat": 0.45,
+  "ruddy": 1.6,
+  "hair": "sides",
+  "hair_c": "#a49a8c",
+  "brow_thick": 0.7,
+  "iris": "#5e6a70",
+  "curl": 0.45,
+  "build": 1.06,
+  "outfit": {
+   "kind": "suit",
+   "color": "#3a3632",
+   "legs": "#3a3632",
+   "shirt": "#d4ccbc",
+   "tie": "#5a3a2a",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "It's gout. It's only gout.",
+  "You're a watcher. Bad for the eyes.",
+  "My hat? I'm just going."
+ ]
+}

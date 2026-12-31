@@ -21,7 +21,7 @@ func _ready() -> void:
 	add_child(cam)
 	cam.fov = 13.5
 	cam.look_at_from_position(Vector3(0, 1.1, 9.0), Vector3(0, 0.95, 0))
-	var list: Array = [["hobb", "stand", 60, 0.0], ["hobb", "stand", 60, 1.6], ["lunn", "cross", 60, 3.1], ["sole", "clasp", 60, 1.6], ["hobb", "stand", 0, -1], ["vale", "clasp", 0, -2], ["acre", "clasp", 0, -3], ["inez", "pockets", 0, -1]]
+	var list: Array = [["hobb", "stand", 60, 0.0], ["hobb", "stand", 60, 1.6], ["lunn", "cross", 60, 3.1], ["sole", "clasp", 60, 1.6], ["hobb", "stand", 0, -1], ["ketter", "clasp", 0, -2], ["acre", "clasp", 0, -3], ["inez", "pockets", 0, -1]]
 	var all: Array[Person] = []
 	for i: int in list.size():
 		var p: Person = Person.new()
@@ -30,6 +30,8 @@ func _ready() -> void:
 		p.position = Vector3(-3.5 + i, 0, 0)
 		p.rotation_degrees.y = list[i][2]
 		all.append(p)
+	# Needs --fixed-fps 60: nothing is drawn until everybody is in position.
+	RenderingServer.render_loop_enabled = false
 	for f: int in 40:
 		for i: int in all.size():
 			var m: Motion = all[i].motion
@@ -50,7 +52,8 @@ func _ready() -> void:
 		var m: Motion = all[i].motion
 		for h: String in m.want:
 			m.hands[h] = m.want[h]
-	for f: int in 2:
+	RenderingServer.render_loop_enabled = true
+	for f: int in 3:
 		for i: int in all.size():
 			if (list[i][3] as float) >= 0.0:
 				all[i].motion.walk = 1.0

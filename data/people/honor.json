@@ -1,0 +1,36 @@
+{
+ "name": "Mrs Honor Pask",
+ "voice": "",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.62,
+  "skin": "#d6c4b6",
+  "age": 0.8,
+  "width": 0.92,
+  "cheek": 1.1,
+  "nose": 1.08,
+  "lips": 0.85,
+  "hair": "bun",
+  "hair_c": "#dcd8ce",
+  "brow_thick": 0.3,
+  "iris": "#5c6e5a",
+  "dead": true,
+  "curl": 0.45,
+  "outfit": {
+   "kind": "dress",
+   "color": "#4a4258",
+   "length": 0.3,
+   "legs": "#2a2830",
+   "shoes": "#1a181c",
+   "collar_c": "#ece8de"
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

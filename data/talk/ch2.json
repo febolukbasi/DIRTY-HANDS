@@ -1,0 +1,522 @@
+{
+ "thea": {
+  "nerve": 8,
+  "open": [
+   "thea: Thea Pask. I'm the daughter. I'm the one that they're all being so careful with."
+  ],
+  "again": [
+   "thea: Is it time?"
+  ],
+  "topics": [
+   {
+    "id": "sunday",
+    "ask": "You'd quarrelled, on Sunday.",
+    "lines": [
+     {
+      "t": "thea: I wanted a hundred pounds, for a better cello. I said that she was only sitting on it. I said, \"What are you *waiting* for?\"",
+      "tell": "swallow",
+      "jot": "ec_will"
+     }
+    ]
+   },
+   {
+    "id": "where",
+    "ask": "Where were you at three o'clock?",
+    "lines": [
+     {
+      "t": "thea: On the tram. I'd got the cello. I had to buy it a ticket.",
+      "tell": "shoulders_up",
+      "jot": "ec_ticket"
+     }
+    ]
+   },
+   {
+    "id": "pearls",
+    "ask": "Did she often wear her pearls?",
+    "lines": [
+     {
+      "t": "thea: For church. And the *court*. She always dressed for the court. She said that it was manners, and that Daddy hadn't had any.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "father",
+    "ask": "Your father's facing the wall.",
+    "when": "note:ec_judge",
+    "lines": [
+     {
+      "t": "thea: She did that nineteen years ago. I was nine. I'd turn him round, and by teatime he'd be back.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "thea: She used to say, \"He knows what he's looking at.\"",
+      "do": [
+       "set thea_father"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phone",
+    "ask": "Did anybody ring?",
+    "lines": [
+     {
+      "t": "thea: At eleven. I picked it up. It was only the court. It was a nice voice. He said that he was sorry to be a nuisance.",
+      "tell": "hand_still"
+     },
+     "silas: Could you tell me anything else about it?",
+     {
+      "t": "thea: ... He said \"I beg your pardon?\" twice. It's a good line, too.",
+      "do": [
+       "set thea_voice"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "thea: Please don't be nice. I'm only just managing."
+   ],
+   "provoke": [
+    "thea: I've said that to myself already. I said it better."
+   ],
+   "flatter": [
+    "thea: I only play second desk."
+   ],
+   "silence": [
+    "thea: (Her left hand's moving. It's fingering something slow.)"
+   ],
+   "lie": [
+    "thea: Is that true? I'd really rather have the true ones."
+   ]
+  },
+  "show": {
+   "ec_page": {
+    "lines": [
+     {
+      "t": "thea: But that's *you*. Why've they left it with my mother?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_blotter": {
+    "lines": [
+     {
+      "t": "thea: That's her writing. It's what she said to Daddy, through the study door. I thought they were talking about a book.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "thea: I don't know. I was always at practice."
+    ]
+   }
+  },
+  "lawyer": "I've got the *right* to somebody, haven't I? Mummy would have known who."
+ },
+ "penn": {
+  "nerve": 9,
+  "open": [
+   "penn: Ivor Penn. Heart. She'd had it for years. I've been over all this with the sergeant."
+  ],
+  "again": [
+   "penn: Heart. It's still heart."
+  ],
+  "topics": [
+   {
+    "id": "four",
+    "ask": "You signed it in four minutes.",
+    "when": "note:ec_penn",
+    "lines": [
+     {
+      "t": "penn: One gets a feel for it. She was seventy. She was sitting up. One doesn't like to go *poking*.",
+      "tell": "eyes_away"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "penn: ... I had a train. All right? I'd got a train to catch, and she looked so *comfortable*.",
+        "tell": "swallow",
+        "do": [
+         "set penn_train"
+        ]
+       }
+      ]
+     },
+     "provoke": {
+      "lines": [
+       {
+        "t": "penn: I've signed for half this city, sir! Not one of them's complained!",
+        "tell": "shoulders_up"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "others",
+    "ask": "How many have you signed sitting up?",
+    "lines": [
+     {
+      "t": "penn: I don't keep a... There was a clerk. There was that shipping fellow. They were *old*. There was a chair out for visitors, both times. I thought it was nice.",
+      "tell": "worry"
+     },
+     "silas: Did you tell anyone?",
+     {
+      "t": "penn: Tell them *what*? That somebody'd had a visitor?",
+      "do": [
+       "set penn_chairs"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "oleander",
+    "ask": "It was oleander.",
+    "when": "note:ec_drink",
+    "lines": [
+     {
+      "t": "penn: Then it *was* the heart. It stops the heart. I was... broadly...",
+      "tell": "lean_back"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "penn: You've a touch of colour. Sleep more."
+   ],
+   "provoke": [
+    "penn: I shall write to somebody."
+   ],
+   "flatter": [
+    "penn: One does one's rounds."
+   ],
+   "silence": [
+    {
+     "t": "penn: ... Was there something else?",
+     "tell": "eyes_away"
+    }
+   ],
+   "lie": [
+    "penn: I'm sure that's quite in order."
+   ]
+  },
+  "show": {
+   "ec_chair": {
+    "lines": [
+     {
+      "t": "penn: Yes. It was like that. I moved it, to get my bag down. I put it back. I put it back the way that it was. One does.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "penn: That's not medical."
+    ]
+   }
+  },
+  "lawyer": "The Medical Defence people. They know my voice."
+ },
+ "bunny": {
+  "nerve": 99,
+  "open": [
+   "bunny: Silas! Sit down. Not *there*. Oh, you weren't going to. Good."
+  ],
+  "again": [
+   "bunny: She's got lovely teeth. I wish that I could tell her."
+  ],
+  "topics": [
+   {
+    "id": "cause",
+    "ask": "What killed her?",
+    "lines": [
+     {
+      "t": "bunny: Oleander. It's in the barley water. It's a big pink bush, it's by the door, and somebody's snapped off a twig. He didn't bring a *thing*.",
+      "tell": "smile_late",
+      "jot": "ec_drink"
+     }
+    ]
+   },
+   {
+    "id": "when",
+    "ask": "How long would it take?",
+    "lines": [
+     {
+      "t": "bunny: An hour. An hour and a half. She'd get tired, and a bit sick, and then she wouldn't be bothered. He must have sat there for the whole of it.",
+      "tell": "swallow"
+     },
+     "silas: Doing what?",
+     "bunny: Being good company, I think. She isn't frightened. I looked for it."
+    ]
+   },
+   {
+    "id": "well",
+    "ask": "Are you all right?",
+    "lines": [
+     {
+      "t": "bunny: Me? I had my sandwich in that chair. Before I *knew*. I thought that somebody'd put it out for me.",
+      "tell": "worry"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "bunny: You're a dear. You look dreadful."
+   ],
+   "provoke": [
+    "bunny: Oh, have a biscuit."
+   ],
+   "flatter": [
+    "bunny: It's only cutting."
+   ],
+   "silence": [
+    "bunny: I don't mind quiet. All my friends are quiet."
+   ],
+   "lie": [
+    "bunny: Fibber."
+   ]
+  },
+  "show": {
+   "ec_dots": {
+    "lines": [
+     {
+      "t": "bunny: Tripod. It's Odile's. Except that Odile hasn't been yet. ... That's funny.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "bunny: Ooh. I don't know. Can I keep it?"
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "poole": {
+  "nerve": 99,
+  "open": [
+   "poole: Mr Crane. I shall be taking the inquest down. I was so sorry to hear that it was you.",
+   "silas: It's Mrs Pask.",
+   "poole: Of course. I meant that you had been sent for."
+  ],
+  "again": [
+   "poole: There is a jug of water. I have put it on your side."
+  ],
+  "topics": [
+   {
+    "id": "how",
+    "ask": "How do you do this all day?",
+    "lines": [
+     {
+      "t": "poole: One does not listen to the meaning. One listens to the words. The meaning is somebody else's business.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "pask",
+    "ask": "Did you know Judge Pask?",
+    "lines": [
+     "poole: I took him down for eleven years. He was a very clear speaker. He was not always speaking clearly."
+    ]
+   },
+   {
+    "id": "kind",
+    "ask": "I don't think that I can read that page out.",
+    "lines": [
+     {
+      "t": "poole: No. It need not be read. It can go in as an exhibit, and be marked. Nobody would have to say it aloud.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "poole: I shall see to it. It is a small thing.",
+      "do": [
+       "set k_poole_kind"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "seat",
+    "ask": "I'll sit on this side, shall I?",
+    "lines": [
+     {
+      "t": "poole: If you would. The other is no use to me at all.",
+      "tell": "smile_late"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "poole: That is well put. I have it."
+   ],
+   "provoke": [
+    "poole: I beg your pardon? You were on my left."
+   ],
+   "flatter": [
+    "poole: I only type, Mr Crane."
+   ],
+   "silence": [
+    "poole: (He waits. His fingers rest upon the keys, and they do not move.)"
+   ],
+   "lie": [
+    "poole: Shall I put that down?"
+   ]
+  },
+  "show": {
+   "ec_hers": {
+    "lines": [
+     {
+      "t": "poole: \"Who was asked about it once, and who said.\" It is very plain. I should not have thought that there was anything to correct.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "poole: It has not been entered yet. When it is entered, I shall know what it is."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: I came in, and I saw the chair, and I rang you. I want you to know that I thought about not ringing."
+  ],
+  "again": [
+   "inez: You're allowed to go and stand in the garden. I've been twice."
+  ],
+  "topics": [
+   {
+    "id": "view",
+    "ask": "What do you think?",
+    "lines": [
+     {
+      "t": "inez: That it's been two years. I kept your sister's file in my bottom drawer. The one that sticks. I told you that it was the drawer.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "page",
+    "ask": "He's writing about me.",
+    "when": "note:ec_page",
+    "lines": [
+     {
+      "t": "inez: It's one line. \"Who *was* able.\" He's put you in the past tense, Silas.",
+      "tell": "breath_hold"
+     },
+     "silas: I noticed. It's what I'd have done.",
+     {
+      "t": "inez: You're sleeping at mine.",
+      "do": [
+       "set k_inez_worried"
+      ]
+     },
+     "silas: You've got one bed and a mangle.",
+     "inez: Then *I'm* sleeping at yours."
+    ]
+   },
+   {
+    "id": "tell",
+    "ask": "(I could tell her about the envelope.)",
+    "when": [
+     "note:ec_page",
+     "!k_told_envelope"
+    ],
+    "choices": [
+     {
+      "label": "He wrote to me before, the day before Della died. I didn't open it till the morning after.",
+      "lines": [
+       {
+        "t": "inez: ... You said that it came on the fourteenth. It's in your *statement*.",
+        "tell": "breath_hold"
+       },
+       "silas: It came on the thirteenth. I put a cup on it.",
+       {
+        "t": "inez: (She doesn't say anything. She gets out her notebook, and she looks at it, and she puts it away.)",
+        "narr": true
+       },
+       {
+        "t": "inez: Thank you. I'd wondered when.",
+        "tell": "swallow",
+        "do": [
+         "set k_told_envelope",
+         "add k_inez_trust 2"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "He sent me the facts about Della. It came the day that she died.",
+      "lines": [
+       {
+        "t": "inez: On the fourteenth. I know. It's in your statement.",
+        "tell": "hand_still"
+       },
+       {
+        "t": "silas: She waited, for about as long as it takes to say something else. I didn't say it.",
+        "narr": true,
+        "do": [
+         "set k_lied_della",
+         "add k_lies_to_inez 1"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "ask": "We'd better have the inquest.",
+    "lines": [
+     "inez: He'll want to hang it on the daughter. She's here, and *he* isn't. There's a book on the coroner's table that you sign."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Don't. Not in this room."
+   ],
+   "provoke": [
+    "inez: Go on. If it helps."
+   ],
+   "flatter": [
+    "inez: Drink some water."
+   ],
+   "silence": [
+    "inez: Yes."
+   ],
+   "lie": [
+    "inez: Try that again, when we're outside."
+   ]
+  },
+  "show": {
+   "ec_dots": {
+    "lines": [
+     {
+      "t": "inez: \"Camera tripod, ours.\" That card's been on every scene that I've worked. Odile's only just parked.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "inez: I see it. I don't know what it is. But I see it."
+    ]
+   }
+  }
+ }
+}

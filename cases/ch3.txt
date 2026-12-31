@@ -1,0 +1,388 @@
+# SPOILERS. MAIN CHAPTER 3: PAGE 212. The courthouse records room, where Della worked. Page 212 of the Harrow Ferry inquest is gone. The true page (typed from what was said) had a witness saying the company ordered the gates chained, and that Tobias Wren only did as he was told. Somebody took it out in the week of the inquest and closed up the numbers in the index. Della found the gap two years ago, and left her carbon of the real line with Ivy Corder, the archivist, who's been too frightened to say so.
+# "Who took 212": the truth is two steps. Nineteen years ago the company's solicitor, Aubrey Strake, had it struck out, and Constable Holloway signed for it. Then Corder hid Della's copy. The Guest typed the original. Poole helps Silas, sincerely: he gives him Della's pencil.
+# Hearing: an internal inquiry in the records room about who removed the page. Guilty: strake.
+@case
+title: Page 212
+subtitle: Chapter three. Records, lower ground floor
+clock: 10:20
+begin: set at_records
+start: records_room
+card: The page numbers went from 211 to 213. Two years ago a junior clerk had noticed, and she'd filled in a slip to ask for the one in between. Then she'd gone home. The clerk's name was Della Crane.
+@notes
+pt_gap: The Harrow Ferry transcript goes from page 211 to page 213. There's no tear. The binding's been opened, and sewn up again.
+pt_thread: The thread's green where the page is missing. It's red all the way through the rest. Green's what solicitors use.
+pt_slip: Della's request slip. "Page 212, please. (It's not lost. Somebody's *lost* it.)" It's got her full stop on it, like a little hole.
+pt_index: The index says, "Gates, chaining of: 212." Nobody ever thinks to take a thing out of the index.
+pt_211: The bottom of page 211. "Q. And who told you to chain the gates? A. We were" And then it's page 213, and they're talking about the weather.
+pt_register: The register of alterations, nineteen years back. "One page withdrawn as prejudicial. A. Strake, for the Company. Witnessed, PC Holloway."
+pt_fee: A receipt, used as a bookmark. "Harrow Steam Packet Co. to A. Strake, for *tidying*, 200 gns."
+pt_holl: Captain Holloway says that he held the door, and he signed where the pencil cross was. He was twenty-four. He never read it.
+pt_chair: Della's desk. The chair's been pushed in, and it's been dusted. Somebody's kept it nice for two years.
+pt_carbon: A carbon copy, on Della's typewriter. "A. We were told to by the Company. Tobias tied the ropes he was told to tie." It was in the archivist's hymn book.
+pt_corder: Miss Corder's hands shake whenever she's near the W drawer. She says it's the cold. It's a warm room.
+pt_obit: One of my own, nineteen years old. "Tobias Wren, deckhand. He tied the ropes he was told to tie." I was twenty-three, and somebody'd let me print it. How did I *know* that?
+pt_survived: Tobias Wren's obituary, the last line. "He leaves a wife, formerly Poole, and one son."
+pt_asked: The visitors' book, two years ago, 12 October. "D. Crane, to see the reporter." It doesn't say which.
+pt_pencil: Della's pencil. It's been bitten at one end. Mr Poole had kept it in his case for two years, because he hadn't liked to throw it away.
+g_stitch: The stenographer's certificate at the back of the transcript. "I certify that this is a true record of 340 pages." There are 339. He'd have known. He'd have counted.
+@concl
+cut | gone | *! | pt_gap pt_thread pt_index pt_register | It wasn't lost. It was taken out, properly, with a needle, by somebody who was allowed to.
+lost | gone | | pt_gap pt_corder pt_slip | It's been stolen, and lately.
+order | said | *! | pt_211 pt_index pt_carbon pt_obit | "We were told to by the Company." That was the line. They chained the gates because they were told to, and then they blamed the deckhand.
+wren | said | | pt_211 pt_survived | It said that Wren did it. They took it out to be kind.
+strake | who | *! | pt_register pt_thread pt_fee pt_holl | Aubrey Strake took it out, for the Company, for two hundred guineas. He called it tidying.
+corder | who | | pt_corder pt_carbon pt_gap | Ivy Corder took it. It was in her hymn book.
+holloway | who | | pt_register pt_holl | It was Holloway. His name's on it.
+della | dell | *! | pt_slip pt_asked pt_carbon pt_chair | She'd found it. She'd copied it out, and she'd gone and asked somebody about it. And two days later he sat down in front of her.
+unlucky | dell | | pt_slip pt_chair | It's got nothing to do with Della. She only worked here.
+@hints
+gone: That's a very neat hole, for a theft.;;They're lawyers. They'll have written down that they did it.
+said: What's the last thing on 211? Read it like a person, and then finish it.;;Has nobody ever printed it? Not anywhere?
+who: Somebody was paid. Somebody signed. And somebody's been frightened for two years. They needn't all be the same person.
+dell: Go and sit at her desk. I'll be over here. I'll be looking at the shelves.
+none: You needn't be clever today. Only read it.
+@report
+cut: Allowed to. God. That's worse, isn't it?
+lost: I don't think anyone's been in that box for years. Look at the dust.
+order: Fourteen people. And it was a *memo*.
+wren: Then why's it cost two hundred guineas?
+strake: He's got a wing at the hospital named after him.
+corder: She's sixty-eight, and she says sorry to the lift.
+holloway: ... He's going to have to look at me every morning. I don't know which of us I'm sorrier for.
+della: She was good, wasn't she? I never met her. I only ever met... I'm sorry. Yes. She was good.
+unlucky: You don't believe that. You've got your hand on her chair.
+@travel
+records | Records, under the courthouse | when: !at_records | do: time 8; set at_records; clear at_strake; goto records_room | say: You go down, and it gets warmer, and it smells of my sister's cardigan.
+strake | Strake and Partners, the Exchange | when: !at_strake | do: time 8; set at_strake; clear at_records; goto strake_office | say: There's a model of a ship in the front window. It's got its gates open.
+@talk corder nerve=99 nolawyer
+> open
+corder: Ivy Corder. I'm so sorry. I'm the archivist. I'm sorry about the light.
+> again
+corder: I'm sorry. Was I in your way?
+> ask della | You knew my sister.
+corder: She had that desk. {tell swallow} She used to sing the filing. I'd got used to it. It's been very... I dust it. I hope that you don't mind. {do set corder_della}
+> ask gap | There's a page missing. | when: note:pt_gap
+corder: Is there? {tell hand_still} {lie .7} I'm sorry. Things do go.
+> ask shake | You're frightened of that drawer. | when: note:pt_corder
+>> charm
+corder: She gave me something to look after. {tell breath_hold} She said, "It's only till Monday, Ivy." She didn't come on the Monday.
+corder: I sing alto. It's in my hymn book, at "Eternal Father". {jot pt_carbon} I'm so sorry. I should have said. I was so *afraid*.
+>> silence
+corder: ... It's been two years. {tell worry} I open it at that page every Sunday, and everyone thinks that I'm holding the note. {jot pt_carbon}
+>> provoke
+corder: I'm sorry! {tell shoulders_up} I'm sorry, I don't... I've got to see to the boiler.
+> ask who | Who did she ask about it? | when: note:pt_carbon / note:pt_slip
+corder: She said that she'd ask the one person who'd *know*. {tell breath_hold} She went straight up. She was so pleased.
+silas: Who?
+corder: I'm sorry. She was humming. I didn't like to interrupt.
+> fallback charm
+corder: You've got her way of leaning on things.
+> fallback provoke
+corder: I'm sorry.
+> fallback flatter
+corder: Oh, no. No, I only put it back.
+> fallback silence
+corder: I'm sorry, did you say something?
+> fallback lie
+corder: I'm sure that you're right.
+> show pt_slip
+corder: She always wrote a joke on them. {tell swallow} I've kept them all. I never got the jokes till later.
+> show *
+corder: That's shelf nineteen. I'm sorry. It's all that I ever know about anything.
+@talk strake nerve=9 lawyer="I *am* a lawyer, Mr Crane. I'm the one that you'd be ringing."
+> open
+strake: Aubrey Strake. I can give you eleven minutes. I've never been asked for twelve.
+> again
+strake: Nine.
+> ask ferry | You acted for the ferry company.
+strake: With distinction. {tell smile_late} It was a terrible thing. We sent a wreath.
+> ask page | You had a page taken out. | when: note:pt_register
+strake: One page out of three hundred and forty. It's called *withdrawn as prejudicial*. It's in the register. I don't hide things, Mr Crane. I file them. {tell lean_back}
+> ask what | What did it say? | when: note:pt_register / note:pt_gap
+strake: I really couldn't tell you. {tell hand_still} {lie .3} It's nineteen years ago.
+>> flatter | ask: You must've been very sure of yourself, to do it in the open.
+strake: That's the art. {tell smile_late} You never burn a thing. You put it somewhere that's too dull to look. I had a constable hold the door, and I gave him a cigar. {do set strake_boast}
+>> silence
+strake: ... Seven minutes. {tell eyes_away}
+>> provoke
+strake: One man had already hanged himself, Mr Crane. It'd hardly have done him any good. {tell shoulders_up} {do set strake_wren}
+> ask know | He'd already hanged himself, when you took it out? | when: strake_wren
+strake: ... The day before. {tell breath_hold} One tidies *afterwards*.
+> ask reporter | Who took it down?
+strake: Took what down? Oh, the *typist*. {tell eyes_away} Do you know, I haven't the faintest. There's always one there. You don't look.
+> ask danger | Mrs Pask's dead. You'll be on his list.
+strake: I've had letters. "Kindly be available to correct your statement." {tell swallow} I don't *make* statements. {do set k_strake_warned}
+> fallback charm
+strake: I charge for that.
+> fallback provoke
+strake: I'd advise you to rephrase it.
+> fallback flatter
+strake: One has one's moments. {tell smile_late}
+> fallback silence
+strake: I bill for this as well.
+> fallback lie
+strake: I'd never let a client say that.
+> show pt_fee
+strake: "Tidying." {tell swallow} That's a perfectly proper word. I'd like it back.
+> show pt_carbon
+strake: Where did you... {tell breath_hold} That's a typist's copy of a *hearsay*. That's nothing at all. {tell shoulders_up} How many are there?
+> show *
+strake: Inadmissible. And dull.
+@talk holloway nerve=99 nolawyer
+> open
+holloway: Crane. I came down for a file. {tell eyes_away} {lie .8} I've not been down here for nineteen years.
+> again
+holloway: It was colder than this. I remember it as colder.
+> ask sign | That's your signature. | when: note:pt_register
+holloway: "PC Holloway." I'd only just learned to do the double L. {tell swallow}
+holloway: There was a pencil cross. He said, "There, son." I held the door for him. It was propped open, Crane. It didn't *need* holding. {jot pt_holl}
+> ask know | Did you know what it was?
+holloway: I knew that it was a page. {tell breath_hold} I knew that he gave me a cigar. I'd carried nine of those coffins, and I smoked it.
+> ask swear | Will you say that aloud? | when: note:pt_holl
+>> charm
+holloway: ... I've got a pension in two years. {tell swallow} I've a wife who thinks I'm brave. {do set holloway_swears}
+holloway: Get the typist to take it down, then. Before I think about it.
+>> silence
+holloway: Fourteen. {tell breath_hold} Nine were mine to carry. Yes. All right. Yes. {do set holloway_swears}
+>> provoke | ask: You're still holding the door.
+holloway: Get out. {tell shoulders_up} Get out of my... It's not even my basement. {do set k_holloway_cross}
+> fallback charm
+holloway: Not today, Crane.
+> fallback provoke
+holloway: I've said it to the mirror. It didn't answer back either.
+> fallback flatter
+holloway: I'm a man with a roof that leaks.
+> fallback silence
+holloway: Yes. I know. I *know*.
+> fallback lie
+holloway: You needn't be kind about it.
+> show pt_carbon
+holloway: "He tied the ropes he was told to tie." {tell breath_hold} I cut him down. Wren. I was the one they sent. There was a lad there, just... writing something.
+> show *
+holloway: Put it in the report. No. This time put it in the *report*.
+@talk poole nolawyer
+> open
+poole: Mr Crane. I come down for paper. It is the only quiet room in the building.
+> again
+poole: You are at her desk. I shall not disturb you.
+> ask della | Did you know Della?
+poole: She corrected my spelling once. "Practise", with an S. She was right. {tell eyes_away} Not many people read it.
+> ask who | She went to ask a reporter about this. | when: note:pt_asked
+poole: There were four of us upon the rota. {tell hand_still} I expect that somebody will have been asked. I am sorry. It is a dreadful thing not to be able to say.
+silas: He says it slowly, and it's true, every word of it. I only notice that later. {narr} {do set poole_careful}
+> ask pencil | (He's holding something out to me.)
+poole: She lent me this. I ought to have given it back. {tell swallow} I have had it in my case. One does not know what the procedure is.
+silas: It's got her teeth marks in it.
+poole: Yes. {jot pt_pencil} {do set k_poole_pencil}
+> ask count | Can a reporter tell, if a page goes missing?
+poole: Immediately. One has the notes. {tell breath_hold} It is not our place to say. We certify what we took down. We are not asked what became of it.
+silas: Doesn't that bother you?
+poole: I beg your pardon?
+silas: I went round to his other side, and I asked it again. {narr}
+poole: Every day, Mr Crane. {do set poole_bothers}
+> ask take | Would you take down a statement? | when: holloway_swears
+poole: The captain's? {tell breath_hold} ... Yes. I should like to. I have waited... One does wait, for that sort of thing. It is so seldom offered. {do set k_holloway_statement}
+> fallback charm
+poole: You put things very prettily. She did not.
+> fallback provoke
+poole: I would sooner not have that in the record.
+> fallback flatter
+poole: It is only accuracy.
+> fallback silence
+poole: (No audible response.)
+> fallback lie
+poole: Is that what you would like it to say?
+> show pt_obit
+poole: I have read it. {tell breath_hold} It is the only true thing that was ever printed about the matter. I have often wondered who had told you.
+silas: Nobody. I looked at a photograph of his hands. The knots were so *neat*. {narr}
+> show g_stitch
+poole: Three hundred and forty. {tell hand_still} That is what was said. It is not what was kept.
+> show *
+poole: It is exhibit nineteen. I typed the label.
+@talk inez
+> open
+inez: I've told them that it's a stocktake. You've got till somebody checks.
+> again
+inez: I'm not reading over your shoulder. I'm reading *near* it.
+> ask view | What do you think?
+inez: That she sat here, and found something, and was *pleased*. {tell eyes_away} That's what I can't get round.
+> ask captain | Holloway's name's on it. | when: note:pt_register
+inez: I know. {tell breath_hold} I've worked for him for eleven years. He gave me my stripes. He told me never to sign a thing that I hadn't read. I thought that he was being pompous.
+> ask end | I want it on the record. All of it. Down here.
+inez: An inquiry, in a basement. He'll have to call it himself. {tell smile_late} There's a stamp on that table that says RECEIVED. Hit something with it. They'll come.
+> fallback charm
+inez: Read your book.
+> fallback provoke
+inez: You're upset. I'll let you have that one.
+> fallback flatter
+inez: It's the coat.
+> fallback silence
+inez: I'm here.
+> fallback lie
+inez: All right.
+> show pt_pencil
+inez: He kept it for *two years*? {tell swallow} That's the nicest thing that anybody's done in this building.
+> show *
+inez: Copy it down. Copy *everything* down. Twice.
+@person corder Miss Ivy Corder | alto_soft | clasp
+{"sex":"f","h":1.55,"skin":"#dfc0ae","age":0.76,"width":0.88,"cheek":1.04,"nose":1.12,"lips":0.85,"hair":"bun","hair_c":"#b4aca0","brow_thick":0.25,"iris":"#6e7e86","curl":0.6,"knuckle":0.5,"outfit":{"kind":"dress","color":"#5a5648","length":0.3,"legs":"#36342e","shoes":"#1e1c1a","collar_c":"#d4cec0"}}
+I'm sorry. Is it my collar?;;I'm not used to being looked at. It's mostly boxes.;;Have I got you in a draught?
+@person strake Aubrey Strake | bass_plum | clasp
+{"sex":"m","h":1.82,"skin":"#d8ab94","age":0.7,"width":1.0,"jaw":1.04,"chin":1.1,"nose":1.16,"lips":0.8,"hair":"slick","hair_c":"#dcd8d0","brow_thick":0.6,"iris":"#6a7c8a","curl":0.4,"outfit":{"kind":"suit","color":"#26282e","legs":"#26282e","shirt":"#e6e2d8","tie":"#5a4a6a","buttons":3}}
+Take your time. It's your money.;;I'm told I've an honest face. I paid a man to tell me.;;Do I owe you something?
+@scene records_room
+name Records, lower ground floor
+ambience room_tone
+floor_sound stone
+spawn 3.4,2.2,50
+enter silas: Her desk's the one with the good lamp. I walk past it twice before I can stop.
+env sky=#1c2022 ambient=#5e5646 ambient_energy=0.5 fog=0.022 fog_color=#c8ac7a exposure=1.05
+room 0,0 9.0x6.6 h=2.8 wall=plaster_green floor=concrete ceil=plaster_cream dado=wood_dark
+open e 2.0 fill=door id=records_out
+ name The stairs up
+ travel Go up
+lamp -2.6,1.35,0.95 e=2.6 r=4.5
+lamp 0.6,2.2,-0.4 e=3.0 r=6
+lamp 3.2,2.0,-2.0 e=1.6 r=4
+lamp_ceiling 0.6,2.8,-0.4
+bookshelf -3.6,0,-3.1
+bookshelf -2.4,0,-3.1
+bookshelf -1.2,0,-3.1
+shelf_parcels 0.6,0,-3.0
+card_cabinet 2.6,0,-3.0 id=index
+ name The index
+ fixed
+ look It's forty drawers of what other people thought was important.
+ open Look up "Gates" | note pt_index
+drawer_box 3.9,0,-1.0 rot=-90 id=wdrawer
+ name The W drawer
+ fixed
+ look WARD to WRIGHT. The brass is worn bright.
+ open Look for Wren | note pt_corder
+desk -2.8,0,1.2 rot=90
+bentwood_chair -2.05,0,1.2 rot=-90 id=dchair
+ name Della's chair
+ look It squeaks when you turn it to the left. She'd have turned it to the left.
+ d 0,0.5,0,0.4 note pt_chair
+lamp_table -3.0,0.757,0.7 s=0.8
+typewriter -2.85,0.757,1.3 rot=90
+envelope -2.6,0.757,0.85 rot=70 id=slip
+ name A request slip
+ look It's been filled in, and stamped, and never collected.
+ open Read it | note pt_slip
+jury_table 0.4,0,0.6
+ledger 0.0,0.77,0.6 rot=6 id=transcript
+ name The Harrow Ferry transcript
+ look It weighs about the same as a life jacket.
+ open Turn to page 212 | do: note pt_gap; set gap_seen
+ d 0.0,0.04,0.1,0.13 note pt_211
+ d 0.0,0.04,-0.1,0.13 note pt_thread
+clip_paper 0.55,0.775,0.5 rot=-14 id=cert
+ name The last sheet
+ look It's the stenographer's certificate. No one's ever read one of these. I'd say that's rather the point of them.
+ d 0,0,0,0.25 note g_stitch
+guest_book 1.0,0.77,0.75 rot=12 id=visitors
+ name The visitors' book
+ look It's mostly solicitors, and a man who comes in for the radiator.
+ open Turn back two years | note pt_asked
+bell_counter 1.4,0.77,0.5 id=stamp
+ name A stamp, and a bell
+ look RECEIVED.
+ hearing Hit it, hard, and call the inquiry
+folder_x -0.45,0.77,0.45 rot=-20 id=cutting
+ name A newspaper cutting
+ look It was folded into the back of the transcript. Someone's unfolded it a good many times.
+ open Read it | do: note pt_obit; note pt_survived
+person corder clasp -0.8,-1.6 yaw=20
+ hand_r They're shaking. She's put one inside the other to keep them both quiet.
+person poole stand -3.4,-1.0 yaw=70 still=true
+ hand_r He's got a ream of paper under it. The hand's flat. When he lifts it up, it isn't quite still.
+person holloway stand 2.7,0.0 yaw=30
+ chest He's wearing his medals. He's put them on to come down to a basement.
+person inez pockets 1.9,1.9 yaw=60
+@scene strake_office
+name Strake and Partners
+ambience rain_window
+floor_sound wood
+spawn 2.6,1.9,50
+enter silas: Everything in here has been chosen so that you'll notice it, except for one drawer.
+env sky=#7c8c96 ambient=#64584a ambient_energy=0.52 fog=0.014 fog_color=#c8a878 exposure=1.05
+room 0,0 7.0x5.4 h=3.2 wall=wood_wall floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.7 fill=door id=strake_out
+ name The outer office
+ travel Leave
+open n -1.6 fill=window_tall
+open n 1.4 fill=window_tall
+lamp 0.0,2.2,0.0 e=3.0 r=6
+lamp -2.4,1.5,1.4 e=1.8 r=4
+lamp_ceiling 0.0,3.2,0.0
+rug_big 0.0,0,0.2 s=0.9
+desk -0.2,0,-1.5
+armchair -0.2,0,0.6 rot=180
+guest_book -0.5,0.757,-1.45 rot=5 id=register
+ name The register of alterations
+ look It ought to be in the courthouse. He's got it on his desk, like a visitors' book.
+ open Find the week of the inquest | note pt_register
+safe_x 2.8,0,-2.0 rot=-20 id=drawer
+ name A small safe
+ fixed
+ look It says FISHING on it.
+ lock 5 | note pt_fee; act forced_strake; method breakin 1; set strake_forced
+sewing_machine -2.6,0,1.6 rot=60 id=binder
+ name A binder's machine
+ fixed
+ look It's for sewing up briefs. There's a reel on it, and it's green.
+ d 0,0.95,0,0.4 note pt_thread
+picture_frame 0.0,1.6,-2.66
+bookshelf -2.9,0,-2.5
+person strake clasp -0.2,-2.15 yaw=0
+ hand_r He's got a signet ring on. It's a little ship.
+@recon
+{"scene":"records_room","truth":{"who":"strake","door":"then","weapon":"needle","after":"copied"},"slots":[
+{"id":"who","ask":"Who took out page 212?","options":[["corder","Miss Corder"],["holloway","The constable"],["strake","The Company's solicitor"]]},
+{"id":"door","ask":"When?","options":[["late","Two years ago"],["then","In the week of the inquest"]]},
+{"id":"weapon","ask":"How was it done?","options":[["tore","It was torn out"],["needle","With a needle, and a signature"]]},
+{"id":"after","ask":"And what did Della do?","options":[["nothing","Nothing. She put it back"],["took","She took it home"],["copied","She found out what it said"]]}],
+"misfits":[
+{"when":{"door":"late"},"beat":0,"show":"book","text":"The figure opens the box. A cloud of dust comes up that's nineteen years thick. It would've left fingerprints in that. There aren't any."},
+{"when":{"who":"corder"},"beat":0,"show":"book","text":"Miss Corder picks up the needle. She pricks herself. She says sorry to the thread."},
+{"when":{"who":"holloway"},"beat":1,"show":"book","text":"The constable stands there with the needle. He doesn't know what it's for. He's holding a door."},
+{"when":{"weapon":"tore"},"beat":1,"show":"book","text":"The page comes out with a rip. But when I look at the binding there's no edge. There's just a line of very good stitches."},
+{"when":{"after":"nothing"},"beat":2,"show":"desk","text":"Della puts it back, and she goes home, and nobody ever has to sit down in front of her. I watch that one twice."},
+{"when":{"after":"took"},"beat":2,"show":"desk","text":"She puts it in her bag. There's nothing to put. It'd gone when she was twelve years old."}],
+"paths":{"late":[[3.8,0,2.0],[2.2,0,1.8],[0.6,0,1.6]],"then":[[3.8,0,2.0],[2.2,0,1.8],[0.6,0,1.6]]},
+"figures":{},"poses":{"strake":"clasp","corder":"clasp","holloway":"stand"},"sounds":{"copied":"paper","took":"open","nothing":"put_down"},
+"beats":[{"cam":[-1.8,1.7,2.4],"look":[1.0,1.0,1.4]},{"cam":[-1.0,1.5,2.0],"look":[0.4,0.8,0.8]},{"cam":[-0.6,1.6,2.6],"look":[-2.6,0.8,1.0]}],
+"marks":{"book":[[0.4,1.4,1.2],[0.0,0.82,0.6]],"desk":[[-1.6,1.3,1.8],[-2.7,0.85,1.0]]},
+"fits":{"text":"Nothing argues. He comes down with a young policeman to hold the door. He sits, and unpicks it, and sews it up again, and hums. Then the light changes. My sister's at her desk with her chin on her hand. She's got two pages, and there's a hole between them, and she grins at it. She pulls out a sheet of carbon, and she begins to type.","do":["set recon_fits"]}}
+@hearing records_room
+guilty strake
+words ask | The stamp comes down on Holloway's own form. They all come: Strake, with his watch out, and Miss Corder, saying sorry to the stairs. Mr Poole sets up his machine at the end of the table, and asks if I would mind standing on his right. "Inquiry into a missing page," says the captain. He's got his medals on.
+words wait | Not yet.
+words put | What goes into the record?
+words done | That's all of it.
+words cross | Strake looks at his watch, and then at %s.\n\n"%s"
+words lie | Tidy it
+accuse strake | Aubrey Strake
+accuse corder | Ivy Corder
+accuse holloway | Captain Holloway
+accuse nobody | "Mislaid."
+charge strake | murder presence motive | clean | collapse
+charge * | presence motive | wrong | open
+nocharge open
+x pt_x_register | "Withdrawn as prejudicial. A. Strake" | strake | murder presence | when: note:pt_register
+x pt_x_thread | Green thread, in a red book | strake | presence murder | when: note:pt_thread
+x pt_x_index | "Gates, chaining of: 212" | strake | murder | when: note:pt_index; note:pt_211
+x pt_x_fee | Two hundred guineas, for tidying | strake | motive | when: note:pt_fee | tainted: act:forced_strake
+q That was in a locked safe, Mr Crane. How do you come to have it? | "I opened it." "With what?" says Strake, and I put the pick down on the table, and Mr Poole asks me how it's spelled. | "It was on your desk." He smiles. He's waited for that. "Then it can't have been in my safe," he says. "So which of us is mistaken?" It's all being taken down. | "It said *fishing* on it," says Rook. "I saw him do it. I'm sorry."
+x pt_x_day | "One tidies *afterwards*" | strake | motive presence | when: strake_wren
+x pt_x_boast | A constable, and a cigar | strake | presence motive | when: strake_boast
+x pt_x_holl | "It didn't need holding" | strake holloway | presence murder | when: holloway_swears
+x pt_x_carbon | "We were told to by the Company" | strake | motive murder | when: note:pt_carbon
+x pt_x_hymn | It was in her hymn book | corder | presence motive | when: note:pt_carbon; note:pt_corder
+x pt_x_sign | PC Holloway, on the dotted line | holloway | presence motive | when: note:pt_register; note:pt_holl
+@outcomes
+clean | HARROW FERRY: THE GATES WERE CHAINED BY ORDER | Nineteen years after fourteen people drowned, a page has been put back. "We were told to by the Company." Mr A. Strake has resigned from the hospital board. Tobias Wren, deckhand, has been cleared. | He put a page back. It had cost his sister her life, and it took him an afternoon. | after: set k_ch3; add k_standing 1; set k_ferry_public; add k_main_clean 1
+collapse | FERRY PAGE "MISLAID" | An inquiry into a missing page of the Harrow Ferry transcript has ended in confusion. Mr A. Strake was gracious about it. | He'd found the page, and he let them lose it again. | after: set k_ch3; add k_standing -1
+wrong | A CLERK, AND A MISSING PAGE | A long-serving member of the courthouse staff has been suspended over a page that went missing nineteen years ago. Mr A. Strake described it as a very sad day. | He went to find out who'd wronged his sister, and he punished somebody who'd been kind to her. | after: set k_ch3; set k_wrong_jailed; set k_corder_hurt
+open | RECORDS CLOSED FOR STOCKTAKING | The courthouse records room is closed until further notice. | He read it, and he put it back, and he didn't tell anyone. That made two of them. | after: set k_ch3

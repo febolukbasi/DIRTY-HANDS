@@ -1,0 +1,36 @@
+{
+ "name": "Miss Ivy Corder",
+ "voice": "alto_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.55,
+  "skin": "#dfc0ae",
+  "age": 0.76,
+  "width": 0.88,
+  "cheek": 1.04,
+  "nose": 1.12,
+  "lips": 0.85,
+  "hair": "bun",
+  "hair_c": "#b4aca0",
+  "brow_thick": 0.25,
+  "iris": "#6e7e86",
+  "curl": 0.6,
+  "knuckle": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#5a5648",
+   "length": 0.3,
+   "legs": "#36342e",
+   "shoes": "#1e1c1a",
+   "collar_c": "#d4cec0"
+  }
+ },
+ "noticed": [
+  "I'm sorry. Is it my collar?",
+  "I'm not used to being looked at. It's mostly boxes.",
+  "Have I got you in a draught?"
+ ]
+}

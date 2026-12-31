@@ -1,0 +1,402 @@
+# SPOILERS. MAIN CHAPTER 2: AN EMPTY CHAIR. Honor Pask, widow of the judge who sat on the Harrow Ferry inquest. The Guest (Ansel Poole) rang her as "the court", to correct a statement. She let him in. He sat, he took it down, and there was oleander in the barley water. Page one of Silas's own obituary is left for him.
+# He can't be named yet. The good result is the inquest finding for a person unknown, and clearing the daughter. Poole takes the inquest down. He's kind.
+@case
+title: An Empty Chair
+subtitle: Chapter two. Mrs Pask is at home
+clock: 13:10
+begin: set at_house
+start: garden_room
+card: For two years there'd been nothing. Then a judge's widow was found in her garden room, sitting up straight, with her earrings on. Opposite her there was a chair.
+@notes
+ec_chair: One of her own chairs, facing her. It isn't quite square. It's turned by about fifteen degrees, with the left front leg a bit ahead.
+ec_feet: The chair's front feet have sunk further into the matting than the back ones. He didn't sit back. He leaned forward.
+ec_dots: Three dots in the spilt potting soil, in a triangle, about a foot apart. The police have put a card by them. CAMERA TRIPOD, OURS.
+ec_square: There's yellow pollen on everything, apart from one clean square on the seat of the chair.
+ec_radio: The wireless is off. But the dial's still turned up. It's been switched off at the wall.
+ec_glasses: Two glasses have been washed, and put away on the wrong shelf. They're still wet.
+ec_drink: The barley water smells of green stalks. Bunny says that it's oleander, and that there's one by the door with a twig gone.
+ec_diary: Her diary, for today. "3.00, the court, re. correcting my statement. Be IN. Wear the pearls."
+ec_door: There's no damage to the door, the chain's been taken off, and there are two dents in the hall mat. She'd let somebody in, and stood back.
+ec_page: One typed page. "Silas Crane, formerly of the *Vesper Courier*, who was able to describe anybody." It stops there. It isn't her obituary. It's mine.
+ec_hers: There's another page, under her hand. "Honor Pask, who knew what her husband had done, and who was asked about it once, and who said."
+ec_blotter: The blotter's got one line in it, backwards. "...I have always known that a page was taken out."
+ec_judge: A photograph: Mr Justice Pask, in his robes, on a quay. "Harrow Ferry Inquest." She's turned it to face the wall.
+ec_will: Thea Pask gets the house. She'd asked for an advance on it on Sunday, and there'd been a scene.
+ec_penn: Dr Penn had signed "heart" on the certificate in four minutes, with his hat on. He'd been treating her for it for years.
+ec_ticket: Thea's tram ticket is punched 2.50, at the far end of the line. The conductor remembers the cello.
+ec_call: The exchange has a slip for a call to Mrs Pask at eleven. It's from a public box, in the courthouse hall.
+@concl
+asked | in | *! | ec_diary ec_door ec_glasses ec_call | He rang first. She put on her pearls, and she let him in, and she gave him a drink. She was *expecting* him.
+house | in | | ec_door ec_glasses ec_will | It's someone who lives in the house.
+heard | did | *! | ec_feet ec_radio ec_square ec_hers ec_blotter | He turned off the wireless, he sat forward, and he let her talk. He'd come to hear something.
+posed | did | | ec_chair ec_page ec_dots | He killed her, and then he set out a chair, for us.
+ferry | why | *! | ec_judge ec_blotter ec_hers ec_diary | It's the Harrow Ferry. Something was taken out of the record, and she'd always known.
+house2 | why | | ec_will ec_penn | It's for the house.
+him | who | *! | ec_page ec_chair ec_hers ec_square ec_dots | It's him. It's The Guest. I've been waiting for two years, and I'd thought that I'd feel something else.
+thea | who | | ec_will ec_glasses ec_door | It's Thea Pask. She'd got the key, and she'd got the reason.
+penn | who | | ec_penn ec_drink | It's Dr Penn. He'd signed for it before she was cold.
+@hints
+in: She'd got her pearls on. On a Thursday.;;Did he break in? Then who opened the door?
+did: Go and look at the chair. Not *at* it, Silas. Under it.;;It's very quiet in here. Has it been quiet all day?
+why: Why does a woman turn her husband to the wall?;;Somebody wanted her to correct something.
+who: I'm not going to say it. I want you to say it, and then I want you to tell me why.
+none: Take your time. I'm not going anywhere. I'm standing between you and the door, but that's a coincidence.
+@report
+asked: So he's somebody you'd put your pearls on for. That narrows it down to people who aren't you.
+house: The daughter's got a key. I know. I've *met* the daughter.
+heard: Heard what?
+posed: That's what it says in every file I've got. "Posed." You don't look as if you believe it.
+ferry: That's nineteen years ago. There were fourteen people on that boat. The captain won't have it mentioned in the building.
+house2: It's a nice house. I've seen people killed over a hedge.
+him: ... All right. Come outside for a minute. No, come on. It isn't a request.
+thea: She plays the cello. She was crying before we'd told her.
+penn: He's lazy. I looked him up. He's been lazy for thirty years, and it's never been murder.
+@travel
+house | Mrs Pask's, Marine Parade | when: !at_house | do: time 10; set at_house; clear at_inquest; goto garden_room | say: The curtains are drawn all the way along the Parade. There's a hand on every one of them.
+inquest | The coroner's room, at the courthouse | when: !at_inquest | do: time 10; set at_inquest; clear at_house; goto coroner_room | say: You go in past a public telephone box, and a sign that says SILENCE. Somebody's rung it, once, to complain.
+@talk thea nerve=8 lawyer="I've got the *right* to somebody, haven't I? Mummy would have known who."
+> open
+thea: Thea Pask. I'm the daughter. I'm the one that they're all being so careful with.
+> again
+thea: Is it time?
+> ask sunday | You'd quarrelled, on Sunday.
+thea: I wanted a hundred pounds, for a better cello. {tell swallow} I said that she was only sitting on it. I said, "What are you *waiting* for?" {jot ec_will}
+> ask where | Where were you at three o'clock?
+thea: On the tram. I'd got the cello. {tell shoulders_up} I had to buy it a ticket. {jot ec_ticket}
+> ask pearls | Did she often wear her pearls?
+thea: For church. And the *court*. {tell breath_hold} She always dressed for the court. She said that it was manners, and that Daddy hadn't had any.
+> ask father | Your father's facing the wall. | when: note:ec_judge
+thea: She did that nineteen years ago. {tell eyes_away} I was nine. I'd turn him round, and by teatime he'd be back.
+thea: She used to say, "He knows what he's looking at." {do set thea_father}
+> ask phone | Did anybody ring?
+thea: At eleven. I picked it up. It was only the court. {tell hand_still} It was a nice voice. He said that he was sorry to be a nuisance.
+silas: Could you tell me anything else about it?
+thea: ... He said "I beg your pardon?" twice. It's a good line, too. {do set thea_voice}
+> fallback charm
+thea: Please don't be nice. I'm only just managing.
+> fallback provoke
+thea: I've said that to myself already. I said it better.
+> fallback flatter
+thea: I only play second desk.
+> fallback silence
+thea: (Her left hand's moving. It's fingering something slow.)
+> fallback lie
+thea: Is that true? I'd really rather have the true ones.
+> show ec_page
+thea: But that's *you*. {tell breath_hold} Why've they left it with my mother?
+> show ec_blotter
+thea: That's her writing. It's what she said to Daddy, through the study door. I thought they were talking about a book. {tell swallow}
+> show *
+thea: I don't know. I was always at practice.
+@talk penn nerve=9 lawyer="The Medical Defence people. They know my voice."
+> open
+penn: Ivor Penn. Heart. She'd had it for years. I've been over all this with the sergeant.
+> again
+penn: Heart. It's still heart.
+> ask four | You signed it in four minutes. | when: note:ec_penn
+penn: One gets a feel for it. {tell eyes_away} She was seventy. She was sitting up. One doesn't like to go *poking*.
+>> silence
+penn: ... I had a train. {tell swallow} All right? I'd got a train to catch, and she looked so *comfortable*. {do set penn_train}
+>> provoke
+penn: I've signed for half this city, sir! Not one of them's complained! {tell shoulders_up}
+> ask others | How many have you signed sitting up?
+penn: I don't keep a... {tell breath_hold} There was a clerk. There was that shipping fellow. They were *old*. {tell worry} There was a chair out for visitors, both times. I thought it was nice.
+silas: Did you tell anyone?
+penn: Tell them *what*? That somebody'd had a visitor? {do set penn_chairs}
+> ask oleander | It was oleander. | when: note:ec_drink
+penn: Then it *was* the heart. {tell lean_back} It stops the heart. I was... broadly...
+> fallback charm
+penn: You've a touch of colour. Sleep more.
+> fallback provoke
+penn: I shall write to somebody.
+> fallback flatter
+penn: One does one's rounds.
+> fallback silence
+penn: ... Was there something else? {tell eyes_away}
+> fallback lie
+penn: I'm sure that's quite in order.
+> show ec_chair
+penn: Yes. It was like that. {tell swallow} I moved it, to get my bag down. I put it back. I put it back the way that it was. One does.
+> show *
+penn: That's not medical.
+@talk bunny nolawyer
+> open
+bunny: Silas! Sit down. Not *there*. Oh, you weren't going to. Good.
+> again
+bunny: She's got lovely teeth. I wish that I could tell her.
+> ask cause | What killed her?
+bunny: Oleander. {tell smile_late} It's in the barley water. {jot ec_drink} It's a big pink bush, it's by the door, and somebody's snapped off a twig. He didn't bring a *thing*.
+> ask when | How long would it take?
+bunny: An hour. An hour and a half. She'd get tired, and a bit sick, and then she wouldn't be bothered. {tell swallow} He must have sat there for the whole of it.
+silas: Doing what?
+bunny: Being good company, I think. She isn't frightened. I looked for it.
+> ask well | Are you all right?
+bunny: Me? I had my sandwich in that chair. {tell worry} Before I *knew*. I thought that somebody'd put it out for me.
+> fallback charm
+bunny: You're a dear. You look dreadful.
+> fallback provoke
+bunny: Oh, have a biscuit.
+> fallback flatter
+bunny: It's only cutting.
+> fallback silence
+bunny: I don't mind quiet. All my friends are quiet.
+> fallback lie
+bunny: Fibber.
+> show ec_dots
+bunny: Tripod. It's Odile's. Except that Odile hasn't been yet. {tell breath_hold} ... That's funny.
+> show *
+bunny: Ooh. I don't know. Can I keep it?
+@talk poole nolawyer
+> open
+poole: Mr Crane. I shall be taking the inquest down. I was so sorry to hear that it was you.
+silas: It's Mrs Pask.
+poole: Of course. I meant that you had been sent for.
+> again
+poole: There is a jug of water. I have put it on your side.
+> ask how | How do you do this all day?
+poole: One does not listen to the meaning. One listens to the words. The meaning is somebody else's business. {tell hand_still}
+> ask pask | Did you know Judge Pask?
+poole: I took him down for eleven years. He was a very clear speaker. He was not always speaking clearly.
+> ask kind | I don't think that I can read that page out.
+poole: No. {tell eyes_away} It need not be read. It can go in as an exhibit, and be marked. Nobody would have to say it aloud.
+poole: I shall see to it. It is a small thing. {do set k_poole_kind}
+> ask seat | I'll sit on this side, shall I?
+poole: If you would. {tell smile_late} The other is no use to me at all.
+> fallback charm
+poole: That is well put. I have it.
+> fallback provoke
+poole: I beg your pardon? You were on my left.
+> fallback flatter
+poole: I only type, Mr Crane.
+> fallback silence
+poole: (He waits. His fingers rest upon the keys, and they do not move.)
+> fallback lie
+poole: Shall I put that down?
+> show ec_hers
+poole: "Who was asked about it once, and who said." {tell breath_hold} It is very plain. I should not have thought that there was anything to correct.
+> show *
+poole: It has not been entered yet. When it is entered, I shall know what it is.
+@talk inez
+> open
+inez: I came in, and I saw the chair, and I rang you. I want you to know that I thought about not ringing.
+> again
+inez: You're allowed to go and stand in the garden. I've been twice.
+> ask view | What do you think?
+inez: That it's been two years. {tell eyes_away} I kept your sister's file in my bottom drawer. The one that sticks. I told you that it was the drawer.
+> ask page | He's writing about me. | when: note:ec_page
+inez: It's one line. {tell breath_hold} "Who *was* able." He's put you in the past tense, Silas.
+silas: I noticed. It's what I'd have done.
+inez: You're sleeping at mine. {do set k_inez_worried}
+silas: You've got one bed and a mangle.
+inez: Then *I'm* sleeping at yours.
+> ask tell | (I could tell her about the envelope.) | when: note:ec_page; !k_told_envelope
+> choice He wrote to me before, the day before Della died. I didn't open it till the morning after.
+inez: ... You said that it came on the fourteenth. {tell breath_hold} It's in your *statement*.
+silas: It came on the thirteenth. I put a cup on it.
+inez: (She doesn't say anything. She gets out her notebook, and she looks at it, and she puts it away.) {narr}
+inez: Thank you. {tell swallow} I'd wondered when. {do set k_told_envelope; add k_inez_trust 2}
+> choice He sent me the facts about Della. It came the day that she died.
+inez: On the fourteenth. I know. {tell hand_still} It's in your statement.
+silas: She waited, for about as long as it takes to say something else. I didn't say it. {narr} {do set k_lied_della; add k_lies_to_inez 1}
+> ask end | We'd better have the inquest.
+inez: He'll want to hang it on the daughter. She's here, and *he* isn't. There's a book on the coroner's table that you sign.
+> fallback charm
+inez: Don't. Not in this room.
+> fallback provoke
+inez: Go on. If it helps.
+> fallback flatter
+inez: Drink some water.
+> fallback silence
+inez: Yes.
+> fallback lie
+inez: Try that again, when we're outside.
+> show ec_dots
+inez: "Camera tripod, ours." That card's been on every scene that I've worked. {tell breath_hold} Odile's only just parked.
+> show *
+inez: I see it. I don't know what it is. But I see it.
+@person thea Thea Pask | alto_soft | clasp
+{"sex":"f","h":1.67,"skin":"#e2bda8","age":0.26,"width":0.9,"cheek":1.08,"nose":1.08,"lips":1.0,"hair":"long","hair_c":"#4a3a30","brow_thick":0.45,"iris":"#5c6e5a","curl":0.5,"outfit":{"kind":"dress","color":"#3c4a44","length":0.34,"legs":"#26262a","shoes":"#1a1818","collar_c":"#d8d2c4"}}
+Have I got resin on me?;;I look like her. People keep starting to say so.;;...Sorry. I was counting rests.
+@person penn Dr Ivor Penn | bass_plum | clasp
+{"sex":"m","h":1.75,"skin":"#d8a68c","age":0.64,"width":1.04,"jaw":1.0,"nose":1.18,"fat":0.45,"ruddy":1.6,"hair":"sides","hair_c":"#a49a8c","brow_thick":0.7,"iris":"#5e6a70","curl":0.45,"build":1.06,"outfit":{"kind":"suit","color":"#3a3632","legs":"#3a3632","shirt":"#d4ccbc","tie":"#5a3a2a","buttons":2}}
+It's gout. It's only gout.;;You're a watcher. Bad for the eyes.;;My hat? I'm just going.
+@person honor Mrs Honor Pask |  | sit
+{"sex":"f","h":1.62,"skin":"#d6c4b6","age":0.8,"width":0.92,"cheek":1.1,"nose":1.08,"lips":0.85,"hair":"bun","hair_c":"#dcd8ce","brow_thick":0.3,"iris":"#5c6e5a","dead":true,"curl":0.45,"outfit":{"kind":"dress","color":"#4a4258","length":0.3,"legs":"#2a2830","shoes":"#1a181c","collar_c":"#ece8de"}}
+...;;...;;...
+@scene garden_room
+name The garden room, Marine Parade
+ambience rain_window
+floor_sound stone
+spawn 2.9,1.9,50
+enter silas: I see her earrings first. Then I see what she's looking at, and I find that I've stopped, with one foot in the room.
+env sky=#8a9a9e ambient=#6a7068 ambient_energy=0.6 fog=0.02 fog_color=#b8c4b0 exposure=1.05
+room 0,0 7.4x5.4 h=3.0 wall=plaster_green floor=tile_floor ceil=plaster_cream
+open e 1.7 fill=door id=garden_out
+ name The hall door
+ travel Leave
+ d 0.0,0.05,0.2,0.6 note ec_door
+open n -2.2 fill=window_factory light=7
+open n 0.4 fill=window_factory light=8
+open n 2.7 fill=window_tall light=5
+lamp 2.6,1.6,-1.0 e=1.6 r=4
+bentwood_chair -0.9,0,-1.05
+person honor sit -0.9,-1.0 yaw=0 look_at_player=false head_turn=0.12,0.0,0.03
+ head She's got pearls in her ears, and her eyes are nearly shut. She looks like somebody who's got to the end of a letter.
+ hand_r note ec_hers
+ hand_l There's nothing in it. It's lying open, on her knee, as if she'd just finished explaining.
+bentwood_chair -0.75,0,0.55 rot=195 id=chair
+ name A chair
+ fixed
+ look It's a garden chair. It matches hers. It's the most ordinary thing in the world, and I've got to hold on to the door.
+ d 0,0.46,0,0.24 note ec_square
+ d 0,0.8,0.1,0.3 note ec_chair
+ d 0,0.05,0.2,0.28 note ec_feet
+floor_dots -0.62,0.004,0.18 id=dots aim=true
+ name Spilt soil
+ fixed
+ look Somebody's knocked a pot. There's a card, on a little stand.
+ d 0,0,0,0.4 note ec_dots
+paper_sheet -0.75,0.475,0.55 rot=15 id=page
+ name A typed page
+ look It's been left on the seat, facing the door. It's been left for whoever'd be sent for.
+ d 0,0.01,0,0.25 note ec_page
+tea_table 0.4,0,-1.3 s=0.8
+teacup 0.35,0.42,-1.3 s=0.9
+teapot 0.55,0.42,-1.35 id=jug
+ name Barley water
+ look There's a third of it left. There's a slice of lemon, and a very small leaf.
+ smell It smells of green stalks, and sugar. | note ec_drink
+radio 2.9,0.72,-1.9 rot=-30 id=wireless
+ name A wireless
+ look It's a good one. I put my hand on it. It's cold.
+ d 0,0.12,0.1,0.25 note ec_radio
+side_table 2.9,0,-1.9 rot=-30
+cupboard_x -3.3,0,0.7 rot=90 id=glasses
+ name The glass cupboard
+ fixed
+ look It's all in order, by size.
+ open Open it | note ec_glasses
+desk 1.9,0,1.95 rot=180
+guest_book 1.6,0.757,1.9 rot=170 id=diary
+ name Her diary
+ look It's got a pencil down the spine.
+ open Find today | note ec_diary
+clip_paper 2.05,0.765,1.85 rot=180 id=blotter
+ name The blotter
+ fixed
+ look There are nineteen years of letters in it, all on top of one another. There's one line that's still wet enough to read.
+ d 0,0,0,0.25 note ec_blotter
+picture_frame -2.0,1.5,2.66 rot=180 id=judge
+ name A picture, face to the wall
+ look There's dust on the back of it. There's none on the hook.
+ open Turn it round | note ec_judge
+plant -3.0,0,-1.9
+plant 3.2,0,0.4
+plant -3.1,0,2.0
+plant 1.5,0,-2.2 id=oleander
+ name An oleander
+ fixed
+ look It's covered in pink flowers. One twig's been broken off. It was done neatly, as you would for a buttonhole.
+person inez pockets 1.5,0.3 yaw=60
+ hand_r She's got her notebook out, and she hasn't written anything in it.
+person bunny clasp -2.4,-0.4 yaw=60
+ hand_l She's folded up her sandwich paper, very small.
+@scene coroner_room
+name The coroner's room
+ambience room_tone
+floor_sound wood
+spawn 3.2,2.3,50
+enter silas: Two rows of chairs, a jug, and a man at a little machine who stands up when I come in. Nobody else has.
+env sky=#8496a0 ambient=#6a604e ambient_energy=0.55 fog=0.016 fog_color=#c8b48c exposure=1.05
+room 0,0 8.6x6.4 h=3.4 wall=plaster_cream floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 2.2 fill=door id=room_out
+ name The courthouse hall
+ travel Leave
+open n -2.0 fill=window_tall light=6
+open n 1.6 fill=window_tall light=6
+lamp 0.0,2.4,0.0 e=2.8 r=6
+lamp_ceiling 0.0,3.4,0.0
+desk 0.2,0,-2.0
+guest_book 0.0,0.757,-1.95 id=register
+ name The coroner's register
+ look He's written "Pask, H., heart" in it, and he's left a space, in case.
+ hearing Sign it, and open the inquest
+folder_x 0.55,0.757,-2.0 rot=10 id=cert
+ name A death certificate
+ look It's still got the creases from Dr Penn's pocket.
+ open Read it | note ec_penn
+clipboard -0.35,0.757,-2.05 rot=-12 id=exchange
+ name A slip from the exchange
+ look Rook's asked for the day's calls. There were four.
+ d 0,0.02,0,0.3 note ec_call
+tea_table -1.6,0,-1.6
+stenotype -1.6,0.527,-1.6 rot=15 id=steno
+ name A stenotype
+ fixed
+ look It's a little black machine with too few keys. It doesn't make a sound. I'd never thought about that.
+bentwood_chair -1.9,0,-2.3 rot=20
+cushion -1.9,0.46,-2.3 rot=20
+bentwood_chair -2.2,0,1.0 rot=180
+bentwood_chair -1.4,0,1.0 rot=180
+bentwood_chair -0.6,0,1.0 rot=180
+bentwood_chair 0.2,0,1.0 rot=180
+wall_clock 0.2,2.2,-3.17
+flag 3.6,0,-2.6
+person poole stand -2.55,-1.4 yaw=60 still=true
+ hand_r It's a good hand, very clean. He's resting it flat on the lid of the machine, as if one of them was tired.
+ chest His tie's straight. He's got a spare pencil, and it's sharp. I can't think of anything else to say about him.
+person thea clasp 0.9,0.2 yaw=40
+ hand_l The fingertips are like leather. The rest of it's about twelve years old.
+ pocket A tram ticket, and another one. The second's marked CELLO. | note ec_ticket | do: act pickpocket; method breakin 1 | caught: thea: You could have just *asked*.
+person penn clasp 2.4,-1.0 yaw=20
+ chest He's got a watch out. He's got his hat in the other hand.
+@recon
+{"scene":"garden_room","truth":{"who":"guest","door":"asked","weapon":"oleander","after":"listen"},"slots":[
+{"id":"who","ask":"Who sat in the chair?","options":[["thea","Thea Pask"],["penn","Dr Penn"],["guest","Somebody that I can't see"]]},
+{"id":"door","ask":"How did they get in?","options":[["key","With a key"],["asked","She took the chain off"]]},
+{"id":"weapon","ask":"What was in the glass?","options":[["digitalis","Her own medicine"],["oleander","A twig from by the door"]]},
+{"id":"after","ask":"And for the next hour?","options":[["left","Nobody was there"],["pose","They set out the chair"],["listen","They sat, and she talked"]]}],
+"misfits":[
+{"when":{"door":"key"},"beat":0,"show":"head","text":"The key turns. She looks up, in her old cardigan. She hasn't put her pearls on. She only does that for the court."},
+{"when":{"who":"thea"},"beat":0,"show":"head","text":"Thea comes in, and there's a cello behind her, and it's on a tram. I can hear it. It's four miles away."},
+{"when":{"weapon":"digitalis"},"beat":1,"show":"plant","text":"The drops go in. By the door, a twig snaps off an oleander. There's nobody near it."},
+{"when":{"who":"penn"},"beat":1,"show":"head","text":"Dr Penn sits down. He gets up again. He's got a train."},
+{"when":{"after":"left"},"beat":2,"show":"chair","text":"The chair's empty. And its front feet go down into the matting, slowly, one after the other."},
+{"when":{"after":"pose"},"beat":2,"show":"radio","text":"The figure puts out the chair, for us to find. Behind it the wireless clicks off, at the wall. That wasn't for us. Somebody couldn't *hear*."}],
+"paths":{"key":[[3.1,0,1.7],[1.4,0,1.2],[0.0,0,0.9]],"asked":[[3.1,0,1.7],[1.4,0,1.2],[0.0,0,0.9]]},
+"figures":{"guest":"nunn"},"poses":{"thea":"clasp","penn":"clasp","guest":"stand"},"sounds":{"listen":"put_down","pose":"put_down","left":"open"},
+"beats":[{"cam":[-2.6,1.7,2.0],"look":[1.2,1.0,0.9]},{"cam":[2.1,1.6,-0.3],"look":[-0.4,0.9,-0.5]},{"cam":[1.3,1.4,1.9],"look":[-0.7,0.5,-0.2]}],
+"marks":{"head":[[0.0,1.6,-0.6],[-0.9,1.2,-0.95]],"plant":[[1.1,1.4,-1.5],[1.5,0.9,-2.2]],"chair":[[0.0,0.8,0.8],[-0.75,0.05,0.4]],"radio":[[2.2,1.4,-1.2],[2.9,0.9,-1.9]]},
+"fits":{"text":"Nothing argues. She lets him in, and she stands back. I can't see his face. I can see that she isn't afraid of it. He turns the wireless off, and he moves the chair, only a bit. And then she talks, for an hour and a quarter. And he leans forward, so as not to miss a word.","do":["set recon_fits"]}}
+@hearing coroner_room
+guilty guest
+words ask | The coroner's got a cold. "Mrs Pask's daughter had a key," he says, "and she'd asked for money." Thea looks at her hands. By the window, the little machine starts up. You wouldn't know that it had. "For the record," says Mr Poole. "S, I, L, A, S."
+words wait | Not yet.
+words put | What do you put in front of the coroner?
+words done | I've nothing else.
+words cross | The coroner blows his nose, and he looks over the handkerchief at %s.\n\n"%s"
+words lie | Tell him something tidier
+accuse guest | A person unknown. "The Guest."
+accuse thea | Thea Pask
+accuse penn | Dr Ivor Penn
+accuse nobody | "Natural causes."
+charge guest | murder presence motive | clean | collapse
+charge * | presence motive | wrong | open
+nocharge open
+x ec_x_pearls | A diary, and a pair of earrings | guest | presence | when: note:ec_diary; note:ec_door
+x ec_x_call | A call from a public box | guest | presence | when: note:ec_call
+x ec_x_twig | A twig, and a glass that's been washed | guest thea | murder | when: note:ec_drink; note:ec_glasses
+x ec_x_feet | Two dents in the matting, deeper at the front | guest | presence murder | when: note:ec_feet
+x ec_x_square | A clean square on a dusty seat | guest | presence | when: note:ec_square
+x ec_x_hers | "Who was asked about it once, and who said" | guest | motive murder | when: note:ec_hers
+x ec_x_ferry | "A page was taken out" | guest | motive | when: note:ec_blotter; note:ec_judge
+x ec_x_page | A page with my own name on it | guest | motive murder | when: note:ec_page
+x ec_x_ticket | A ticket for a cello, punched at ten to three | guest | presence | when: note:ec_ticket | tainted: act:pickpocket
+q Miss Pask, did you give Mr Crane this ticket? | "I took it out of her coat." Thea says that she'd have given it to me. The coroner says that this isn't the point, and it isn't. | "She did." I look at Thea, and Thea looks at the coroner, and she says, "Yes," for me, and goes pink. I've taught her how to do that. It took four seconds. | "No," says Thea. "But I'd like it to count. Can't it count?"
+x ec_x_will | A quarrel, on the Sunday | thea | motive presence | when: note:ec_will
+x ec_x_train | Four minutes, with his hat on | penn | presence motive | when: note:ec_penn
+@outcomes
+clean | "THE GUEST" RETURNS | An inquest has found that Mrs Honor Pask was murdered by a person unknown. Her daughter left without a stain on her character. It is two years since the last chair. | He'd waited for two years to be sure, and when he was sure, he saw to it first that somebody else could go home. | after: set k_ch2; add k_standing 1; set k_thea_free; add k_main_clean 1
+collapse | CORONER SCORNS "CHAIR" | The coroner in the Pask inquest has declined to find that a chair is evidence. Miss T. Pask has asked for it back. | He was right. He said it badly, and it was taken down. | after: set k_ch2; add k_standing -1; set k_thea_free
+wrong | A CHARGE IN THE PASK CASE | A person known to Mrs Pask was charged yesterday with her murder. In the garden room on Marine Parade, a chair has been put back where it belongs. | He was shown The Guest, and he pointed at somebody who was only in the room. | after: set k_ch2; set k_wrong_jailed; set k_pask_jailed
+open | JUDGE'S WIDOW: HEART | Mrs Honor Pask died of a heart complaint, an inquest has found. She'd been expecting company. | He let it be called natural. He kept the page. | after: set k_ch2

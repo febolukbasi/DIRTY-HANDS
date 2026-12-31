@@ -1,0 +1,526 @@
+{
+ "env": {
+  "sky": "#8a9a9e",
+  "ambient": "#6a7068",
+  "ambient_energy": 0.6,
+  "fog": 0.02,
+  "fog_color": "#b8c4b0",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    7.4,
+    5.4
+   ],
+   "h": 3.0,
+   "wall": "plaster_green",
+   "floor": "tile_floor",
+   "ceil": "plaster_cream",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.7,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "garden_out",
+     "x_": {
+      "name": "The hall door",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      },
+      "details": [
+       {
+        "at": [
+         0.0,
+         0.05,
+         0.2
+        ],
+        "r": 0.6,
+        "note": "ec_door"
+       }
+      ]
+     }
+    },
+    {
+     "side": "n",
+     "x": -2.2,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    },
+    {
+     "side": "n",
+     "x": 0.4,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    },
+    {
+     "side": "n",
+     "x": 2.7,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -2.2,
+    1.9060000000000001,
+    -5.2
+   ],
+   "to": [
+    -1.32,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 7.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    0.4,
+    1.9060000000000001,
+    -5.2
+   ],
+   "to": [
+    0.24,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 8.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    2.7,
+    1.9103999999999999,
+    -5.2
+   ],
+   "to": [
+    1.62,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 5.0,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.6,
+    1.6,
+    -1.0
+   ],
+   "color": "#ffb46b",
+   "energy": 1.6,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.9,
+    0.0,
+    -1.05
+   ]
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.75,
+    0.0,
+    0.55
+   ],
+   "rot": 195.0,
+   "id": "chair",
+   "x": {
+    "name": "A chair",
+    "fixed": true,
+    "look": "It's a garden chair. It matches hers. It's the most ordinary thing in the world, and I've got to hold on to the door.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.46,
+       0.0
+      ],
+      "r": 0.24,
+      "note": "ec_square"
+     },
+     {
+      "at": [
+       0.0,
+       0.8,
+       0.1
+      ],
+      "r": 0.3,
+      "note": "ec_chair"
+     },
+     {
+      "at": [
+       0.0,
+       0.05,
+       0.2
+      ],
+      "r": 0.28,
+      "note": "ec_feet"
+     }
+    ]
+   }
+  },
+  {
+   "m": "floor_dots",
+   "at": [
+    -0.62,
+    0.004,
+    0.18
+   ],
+   "id": "dots",
+   "aim": true,
+   "x": {
+    "name": "Spilt soil",
+    "fixed": true,
+    "look": "Somebody's knocked a pot. There's a card, on a little stand.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "ec_dots"
+     }
+    ]
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    -0.75,
+    0.475,
+    0.55
+   ],
+   "rot": 15.0,
+   "id": "page",
+   "x": {
+    "name": "A typed page",
+    "look": "It's been left on the seat, facing the door. It's been left for whoever'd be sent for.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.01,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "ec_page"
+     }
+    ]
+   }
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    0.4,
+    0.0,
+    -1.3
+   ],
+   "s": 0.8
+  },
+  {
+   "m": "teacup",
+   "at": [
+    0.35,
+    0.42,
+    -1.3
+   ],
+   "s": 0.9
+  },
+  {
+   "m": "teapot",
+   "at": [
+    0.55,
+    0.42,
+    -1.35
+   ],
+   "id": "jug",
+   "x": {
+    "name": "Barley water",
+    "look": "There's a third of it left. There's a slice of lemon, and a very small leaf.",
+    "smell": {
+     "say": "It smells of green stalks, and sugar.",
+     "note": "ec_drink"
+    }
+   }
+  },
+  {
+   "m": "radio",
+   "at": [
+    2.9,
+    0.72,
+    -1.9
+   ],
+   "rot": -30.0,
+   "id": "wireless",
+   "x": {
+    "name": "A wireless",
+    "look": "It's a good one. I put my hand on it. It's cold.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.12,
+       0.1
+      ],
+      "r": 0.25,
+      "note": "ec_radio"
+     }
+    ]
+   }
+  },
+  {
+   "m": "side_table",
+   "at": [
+    2.9,
+    0.0,
+    -1.9
+   ],
+   "rot": -30.0
+  },
+  {
+   "m": "cupboard_x",
+   "at": [
+    -3.3,
+    0.0,
+    0.7
+   ],
+   "rot": 90.0,
+   "id": "glasses",
+   "x": {
+    "name": "The glass cupboard",
+    "fixed": true,
+    "look": "It's all in order, by size.",
+    "open": {
+     "label": "Open it",
+     "note": "ec_glasses"
+    }
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    1.9,
+    0.0,
+    1.95
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "guest_book",
+   "at": [
+    1.6,
+    0.757,
+    1.9
+   ],
+   "rot": 170.0,
+   "id": "diary",
+   "x": {
+    "name": "Her diary",
+    "look": "It's got a pencil down the spine.",
+    "open": {
+     "label": "Find today",
+     "note": "ec_diary"
+    }
+   }
+  },
+  {
+   "m": "clip_paper",
+   "at": [
+    2.05,
+    0.765,
+    1.85
+   ],
+   "rot": 180.0,
+   "id": "blotter",
+   "x": {
+    "name": "The blotter",
+    "fixed": true,
+    "look": "There are nineteen years of letters in it, all on top of one another. There's one line that's still wet enough to read.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "ec_blotter"
+     }
+    ]
+   }
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    -2.0,
+    1.5,
+    2.66
+   ],
+   "rot": 180.0,
+   "id": "judge",
+   "x": {
+    "name": "A picture, face to the wall",
+    "look": "There's dust on the back of it. There's none on the hook.",
+    "open": {
+     "label": "Turn it round",
+     "note": "ec_judge"
+    }
+   }
+  },
+  {
+   "m": "plant",
+   "at": [
+    -3.0,
+    0.0,
+    -1.9
+   ]
+  },
+  {
+   "m": "plant",
+   "at": [
+    3.2,
+    0.0,
+    0.4
+   ]
+  },
+  {
+   "m": "plant",
+   "at": [
+    -3.1,
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "m": "plant",
+   "at": [
+    1.5,
+    0.0,
+    -2.2
+   ],
+   "id": "oleander",
+   "x": {
+    "name": "An oleander",
+    "fixed": true,
+    "look": "It's covered in pink flowers. One twig's been broken off. It was done neatly, as you would for a buttonhole."
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "honor",
+   "pose": "sit",
+   "at": [
+    -0.9,
+    0,
+    -1.0
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "head_turn": [
+    0.12,
+    0.0,
+    0.03
+   ],
+   "details": {
+    "head": {
+     "say": "She's got pearls in her ears, and her eyes are nearly shut. She looks like somebody who's got to the end of a letter."
+    },
+    "hand_r": {
+     "note": "ec_hers"
+    },
+    "hand_l": {
+     "say": "There's nothing in it. It's lying open, on her knee, as if she'd just finished explaining."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.5,
+    0,
+    0.3
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_r": {
+     "say": "She's got her notebook out, and she hasn't written anything in it."
+    }
+   }
+  },
+  {
+   "who": "bunny",
+   "pose": "clasp",
+   "at": [
+    -2.4,
+    0,
+    -0.4
+   ],
+   "look_at_player": true,
+   "yaw": 60.0,
+   "details": {
+    "hand_l": {
+     "say": "She's folded up her sandwich paper, very small."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: I see her earrings first. Then I see what she's looking at, and I find that I've stopped, with one foot in the room."
+ ],
+ "name": "The garden room, Marine Parade",
+ "ambience": [
+  "rain_window"
+ ],
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   2.9,
+   0,
+   1.9
+  ],
+  "yaw": 50.0
+ }
+}

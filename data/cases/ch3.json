@@ -1,0 +1,663 @@
+{
+ "notes": {
+  "pt_gap": "The Harrow Ferry transcript goes from page 211 to page 213. There's no tear. The binding's been opened, and sewn up again.",
+  "pt_thread": "The thread's green where the page is missing. It's red all the way through the rest. Green's what solicitors use.",
+  "pt_slip": "Della's request slip. \"Page 212, please. (It's not lost. Somebody's *lost* it.)\" It's got her full stop on it, like a little hole.",
+  "pt_index": "The index says, \"Gates, chaining of: 212.\" Nobody ever thinks to take a thing out of the index.",
+  "pt_211": "The bottom of page 211. \"Q. And who told you to chain the gates? A. We were\" And then it's page 213, and they're talking about the weather.",
+  "pt_register": "The register of alterations, nineteen years back. \"One page withdrawn as prejudicial. A. Strake, for the Company. Witnessed, PC Holloway.\"",
+  "pt_fee": "A receipt, used as a bookmark. \"Harrow Steam Packet Co. to A. Strake, for *tidying*, 200 gns.\"",
+  "pt_holl": "Captain Holloway says that he held the door, and he signed where the pencil cross was. He was twenty-four. He never read it.",
+  "pt_chair": "Della's desk. The chair's been pushed in, and it's been dusted. Somebody's kept it nice for two years.",
+  "pt_carbon": "A carbon copy, on Della's typewriter. \"A. We were told to by the Company. Tobias tied the ropes he was told to tie.\" It was in the archivist's hymn book.",
+  "pt_corder": "Miss Corder's hands shake whenever she's near the W drawer. She says it's the cold. It's a warm room.",
+  "pt_obit": "One of my own, nineteen years old. \"Tobias Wren, deckhand. He tied the ropes he was told to tie.\" I was twenty-three, and somebody'd let me print it. How did I *know* that?",
+  "pt_survived": "Tobias Wren's obituary, the last line. \"He leaves a wife, formerly Poole, and one son.\"",
+  "pt_asked": "The visitors' book, two years ago, 12 October. \"D. Crane, to see the reporter.\" It doesn't say which.",
+  "pt_pencil": "Della's pencil. It's been bitten at one end. Mr Poole had kept it in his case for two years, because he hadn't liked to throw it away.",
+  "g_stitch": "The stenographer's certificate at the back of the transcript. \"I certify that this is a true record of 340 pages.\" There are 339. He'd have known. He'd have counted."
+ },
+ "conclusions": [
+  {
+   "id": "cut",
+   "question": "gone",
+   "statement": "It wasn't lost. It was taken out, properly, with a needle, by somebody who was allowed to.",
+   "from": [
+    "pt_gap",
+    "pt_thread",
+    "pt_index",
+    "pt_register"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "lost",
+   "question": "gone",
+   "statement": "It's been stolen, and lately.",
+   "from": [
+    "pt_gap",
+    "pt_corder",
+    "pt_slip"
+   ]
+  },
+  {
+   "id": "order",
+   "question": "said",
+   "statement": "\"We were told to by the Company.\" That was the line. They chained the gates because they were told to, and then they blamed the deckhand.",
+   "from": [
+    "pt_211",
+    "pt_index",
+    "pt_carbon",
+    "pt_obit"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "wren",
+   "question": "said",
+   "statement": "It said that Wren did it. They took it out to be kind.",
+   "from": [
+    "pt_211",
+    "pt_survived"
+   ]
+  },
+  {
+   "id": "strake",
+   "question": "who",
+   "statement": "Aubrey Strake took it out, for the Company, for two hundred guineas. He called it tidying.",
+   "from": [
+    "pt_register",
+    "pt_thread",
+    "pt_fee",
+    "pt_holl"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "corder",
+   "question": "who",
+   "statement": "Ivy Corder took it. It was in her hymn book.",
+   "from": [
+    "pt_corder",
+    "pt_carbon",
+    "pt_gap"
+   ]
+  },
+  {
+   "id": "holloway",
+   "question": "who",
+   "statement": "It was Holloway. His name's on it.",
+   "from": [
+    "pt_register",
+    "pt_holl"
+   ]
+  },
+  {
+   "id": "della",
+   "question": "dell",
+   "statement": "She'd found it. She'd copied it out, and she'd gone and asked somebody about it. And two days later he sat down in front of her.",
+   "from": [
+    "pt_slip",
+    "pt_asked",
+    "pt_carbon",
+    "pt_chair"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "unlucky",
+   "question": "dell",
+   "statement": "It's got nothing to do with Della. She only worked here.",
+   "from": [
+    "pt_slip",
+    "pt_chair"
+   ]
+  }
+ ],
+ "hints": {
+  "gone": [
+   "inez: That's a very neat hole, for a theft.",
+   "inez: They're lawyers. They'll have written down that they did it."
+  ],
+  "said": [
+   "inez: What's the last thing on 211? Read it like a person, and then finish it.",
+   "inez: Has nobody ever printed it? Not anywhere?"
+  ],
+  "who": [
+   "inez: Somebody was paid. Somebody signed. And somebody's been frightened for two years. They needn't all be the same person."
+  ],
+  "dell": [
+   "inez: Go and sit at her desk. I'll be over here. I'll be looking at the shelves."
+  ],
+  "none": [
+   "inez: You needn't be clever today. Only read it."
+  ]
+ },
+ "report": {
+  "cut": "inez: Allowed to. God. That's worse, isn't it?",
+  "lost": "inez: I don't think anyone's been in that box for years. Look at the dust.",
+  "order": "inez: Fourteen people. And it was a *memo*.",
+  "wren": "inez: Then why's it cost two hundred guineas?",
+  "strake": "inez: He's got a wing at the hospital named after him.",
+  "corder": "inez: She's sixty-eight, and she says sorry to the lift.",
+  "holloway": "inez: ... He's going to have to look at me every morning. I don't know which of us I'm sorrier for.",
+  "della": "inez: She was good, wasn't she? I never met her. I only ever met... I'm sorry. Yes. She was good.",
+  "unlucky": "inez: You don't believe that. You've got your hand on her chair."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "HARROW FERRY: THE GATES WERE CHAINED BY ORDER",
+   "press": "Nineteen years after fourteen people drowned, a page has been put back. \"We were told to by the Company.\" Mr A. Strake has resigned from the hospital board. Tobias Wren, deckhand, has been cleared.",
+   "line": "He put a page back. It had cost his sister her life, and it took him an afternoon.",
+   "after": [
+    "set k_ch3",
+    "add k_standing 1",
+    "set k_ferry_public",
+    "add k_main_clean 1"
+   ]
+  },
+  "collapse": {
+   "title": "FERRY PAGE \"MISLAID\"",
+   "press": "An inquiry into a missing page of the Harrow Ferry transcript has ended in confusion. Mr A. Strake was gracious about it.",
+   "line": "He'd found the page, and he let them lose it again.",
+   "after": [
+    "set k_ch3",
+    "add k_standing -1"
+   ]
+  },
+  "wrong": {
+   "title": "A CLERK, AND A MISSING PAGE",
+   "press": "A long-serving member of the courthouse staff has been suspended over a page that went missing nineteen years ago. Mr A. Strake described it as a very sad day.",
+   "line": "He went to find out who'd wronged his sister, and he punished somebody who'd been kind to her.",
+   "after": [
+    "set k_ch3",
+    "set k_wrong_jailed",
+    "set k_corder_hurt"
+   ]
+  },
+  "open": {
+   "title": "RECORDS CLOSED FOR STOCKTAKING",
+   "press": "The courthouse records room is closed until further notice.",
+   "line": "He read it, and he put it back, and he didn't tell anyone. That made two of them.",
+   "after": [
+    "set k_ch3"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "records",
+   "label": "Records, under the courthouse",
+   "when": "!at_records",
+   "do": [
+    "time 8",
+    "set at_records",
+    "clear at_strake",
+    "goto records_room"
+   ],
+   "say": "You go down, and it gets warmer, and it smells of my sister's cardigan."
+  },
+  {
+   "id": "strake",
+   "label": "Strake and Partners, the Exchange",
+   "when": "!at_strake",
+   "do": [
+    "time 8",
+    "set at_strake",
+    "clear at_records",
+    "goto strake_office"
+   ],
+   "say": "There's a model of a ship in the front window. It's got its gates open."
+  }
+ ],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Page 212",
+ "subtitle": "Chapter three. Records, lower ground floor",
+ "clock": "10:20",
+ "begin": [
+  "add nerve_strake 9",
+  "set at_records"
+ ],
+ "card": "The page numbers went from 211 to 213. Two years ago a junior clerk had noticed, and she'd filled in a slip to ask for the one in between. Then she'd gone home. The clerk's name was Della Crane.",
+ "start_scene": "records_room",
+ "recon": {
+  "scene": "records_room",
+  "truth": {
+   "who": "strake",
+   "door": "then",
+   "weapon": "needle",
+   "after": "copied"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who took out page 212?",
+    "options": [
+     [
+      "corder",
+      "Miss Corder"
+     ],
+     [
+      "holloway",
+      "The constable"
+     ],
+     [
+      "strake",
+      "The Company's solicitor"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "When?",
+    "options": [
+     [
+      "late",
+      "Two years ago"
+     ],
+     [
+      "then",
+      "In the week of the inquest"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "How was it done?",
+    "options": [
+     [
+      "tore",
+      "It was torn out"
+     ],
+     [
+      "needle",
+      "With a needle, and a signature"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And what did Della do?",
+    "options": [
+     [
+      "nothing",
+      "Nothing. She put it back"
+     ],
+     [
+      "took",
+      "She took it home"
+     ],
+     [
+      "copied",
+      "She found out what it said"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "door": "late"
+    },
+    "beat": 0,
+    "show": "book",
+    "text": "The figure opens the box. A cloud of dust comes up that's nineteen years thick. It would've left fingerprints in that. There aren't any."
+   },
+   {
+    "when": {
+     "who": "corder"
+    },
+    "beat": 0,
+    "show": "book",
+    "text": "Miss Corder picks up the needle. She pricks herself. She says sorry to the thread."
+   },
+   {
+    "when": {
+     "who": "holloway"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "The constable stands there with the needle. He doesn't know what it's for. He's holding a door."
+   },
+   {
+    "when": {
+     "weapon": "tore"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "The page comes out with a rip. But when I look at the binding there's no edge. There's just a line of very good stitches."
+   },
+   {
+    "when": {
+     "after": "nothing"
+    },
+    "beat": 2,
+    "show": "desk",
+    "text": "Della puts it back, and she goes home, and nobody ever has to sit down in front of her. I watch that one twice."
+   },
+   {
+    "when": {
+     "after": "took"
+    },
+    "beat": 2,
+    "show": "desk",
+    "text": "She puts it in her bag. There's nothing to put. It'd gone when she was twelve years old."
+   }
+  ],
+  "paths": {
+   "late": [
+    [
+     3.8,
+     0,
+     2.0
+    ],
+    [
+     2.2,
+     0,
+     1.8
+    ],
+    [
+     0.6,
+     0,
+     1.6
+    ]
+   ],
+   "then": [
+    [
+     3.8,
+     0,
+     2.0
+    ],
+    [
+     2.2,
+     0,
+     1.8
+    ],
+    [
+     0.6,
+     0,
+     1.6
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "strake": "clasp",
+   "corder": "clasp",
+   "holloway": "stand"
+  },
+  "sounds": {
+   "copied": "paper",
+   "took": "open",
+   "nothing": "put_down"
+  },
+  "beats": [
+   {
+    "cam": [
+     -1.8,
+     1.7,
+     2.4
+    ],
+    "look": [
+     1.0,
+     1.0,
+     1.4
+    ]
+   },
+   {
+    "cam": [
+     -1.0,
+     1.5,
+     2.0
+    ],
+    "look": [
+     0.4,
+     0.8,
+     0.8
+    ]
+   },
+   {
+    "cam": [
+     -0.6,
+     1.6,
+     2.6
+    ],
+    "look": [
+     -2.6,
+     0.8,
+     1.0
+    ]
+   }
+  ],
+  "marks": {
+   "book": [
+    [
+     0.4,
+     1.4,
+     1.2
+    ],
+    [
+     0.0,
+     0.82,
+     0.6
+    ]
+   ],
+   "desk": [
+    [
+     -1.6,
+     1.3,
+     1.8
+    ],
+    [
+     -2.7,
+     0.85,
+     1.0
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. He comes down with a young policeman to hold the door. He sits, and unpicks it, and sews it up again, and hums. Then the light changes. My sister's at her desk with her chin on her hand. She's got two pages, and there's a hole between them, and she grins at it. She pulls out a sheet of carbon, and she begins to type.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "records_room",
+  "accusable": [
+   [
+    "strake",
+    "Aubrey Strake"
+   ],
+   [
+    "corder",
+    "Ivy Corder"
+   ],
+   [
+    "holloway",
+    "Captain Holloway"
+   ],
+   [
+    "nobody",
+    "\"Mislaid.\""
+   ]
+  ],
+  "charge": {
+   "strake": {
+    "elements": [
+     "murder",
+     "presence",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "presence",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "pt_x_register",
+    "name": "\"Withdrawn as prejudicial. A. Strake\"",
+    "against": [
+     "strake"
+    ],
+    "proves": [
+     "murder",
+     "presence"
+    ],
+    "when": "note:pt_register"
+   },
+   {
+    "id": "pt_x_thread",
+    "name": "Green thread, in a red book",
+    "against": [
+     "strake"
+    ],
+    "proves": [
+     "presence",
+     "murder"
+    ],
+    "when": "note:pt_thread"
+   },
+   {
+    "id": "pt_x_index",
+    "name": "\"Gates, chaining of: 212\"",
+    "against": [
+     "strake"
+    ],
+    "proves": [
+     "murder"
+    ],
+    "when": [
+     "note:pt_index",
+     "note:pt_211"
+    ]
+   },
+   {
+    "id": "pt_x_fee",
+    "name": "Two hundred guineas, for tidying",
+    "against": [
+     "strake"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:pt_fee",
+    "tainted_when": "act:forced_strake",
+    "challenge": {
+     "q": "That was in a locked safe, Mr Crane. How do you come to have it?",
+     "truth": "\"I opened it.\" \"With what?\" says Strake, and I put the pick down on the table, and Mr Poole asks me how it's spelled.",
+     "lie": "\"It was on your desk.\" He smiles. He's waited for that. \"Then it can't have been in my safe,\" he says. \"So which of us is mistaken?\" It's all being taken down.",
+     "caught": "\"It said *fishing* on it,\" says Rook. \"I saw him do it. I'm sorry.\""
+    }
+   },
+   {
+    "id": "pt_x_day",
+    "name": "\"One tidies *afterwards*\"",
+    "against": [
+     "strake"
+    ],
+    "proves": [
+     "motive",
+     "presence"
+    ],
+    "when": "strake_wren"
+   },
+   {
+    "id": "pt_x_boast",
+    "name": "A constable, and a cigar",
+    "against": [
+     "strake"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": "strake_boast"
+   },
+   {
+    "id": "pt_x_holl",
+    "name": "\"It didn't need holding\"",
+    "against": [
+     "strake",
+     "holloway"
+    ],
+    "proves": [
+     "presence",
+     "murder"
+    ],
+    "when": "holloway_swears"
+   },
+   {
+    "id": "pt_x_carbon",
+    "name": "\"We were told to by the Company\"",
+    "against": [
+     "strake"
+    ],
+    "proves": [
+     "motive",
+     "murder"
+    ],
+    "when": "note:pt_carbon"
+   },
+   {
+    "id": "pt_x_hymn",
+    "name": "It was in her hymn book",
+    "against": [
+     "corder"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": [
+     "note:pt_carbon",
+     "note:pt_corder"
+    ]
+   },
+   {
+    "id": "pt_x_sign",
+    "name": "PC Holloway, on the dotted line",
+    "against": [
+     "holloway"
+    ],
+    "proves": [
+     "presence",
+     "motive"
+    ],
+    "when": [
+     "note:pt_register",
+     "note:pt_holl"
+    ]
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "strake",
+  "words": {
+   "ask": "The stamp comes down on Holloway's own form. They all come: Strake, with his watch out, and Miss Corder, saying sorry to the stairs. Mr Poole sets up his machine at the end of the table, and asks if I would mind standing on his right. \"Inquiry into a missing page,\" says the captain. He's got his medals on.",
+   "wait": "Not yet.",
+   "put": "What goes into the record?",
+   "done": "That's all of it.",
+   "cross": "Strake looks at his watch, and then at %s.\\n\\n\"%s\"",
+   "lie": "Tidy it"
+  },
+  "in_place": true
+ }
+}

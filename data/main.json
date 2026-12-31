@@ -13,7 +13,10 @@
     "g_cushion",
     "g_nursery",
     "g_angle",
-    "un_heard"
+    "un_heard",
+    "ec_chair",
+    "ec_feet",
+    "ec_radio"
    ],
    "true": true
   },
@@ -34,7 +37,8 @@
    "from": [
     "h_dots",
     "z_odile",
-    "z_photo_ferry"
+    "z_photo_ferry",
+    "ec_dots"
    ],
    "true": true,
    "min": 2
@@ -58,7 +62,9 @@
     "z_rota",
     "z_photo_ferry",
     "g_misprint",
-    "g_correct"
+    "g_correct",
+    "g_stitch",
+    "pt_asked"
    ],
    "true": true
   },
@@ -73,12 +79,27 @@
     "g_poole",
     "g_slip",
     "g_fund",
-    "g_table"
+    "g_table",
+    "ec_blotter",
+    "pt_carbon",
+    "pt_survived"
    ],
    "true": true
   }
  ],
  "tray": [
+  {
+   "id": "ch2",
+   "label": "Marine Parade. Mrs Pask",
+   "when": "done:house_arrest",
+   "blurb": "There's nothing written on this one. Rook's put her hand flat on it, and she hasn't let go."
+  },
+  {
+   "id": "ch3",
+   "label": "Records, lower ground floor",
+   "when": "k_ch2",
+   "blurb": "A request slip, two years old. The handwriting's Della's."
+  },
   {
    "id": "landlord",
    "label": "Fennel Street. To let",
@@ -250,6 +271,22 @@
     "!k_understudy_dead"
    ],
    "t": "...Mr Caspian Vale appeared before magistrates. He was asked twice to stop, and once to speak up."
+  },
+  {
+   "when": "k_ferry_public",
+   "t": "...fourteen wreaths were put into the harbor this morning, and then a fifteenth. The fifteenth had a rope round it, very neatly tied."
+  },
+  {
+   "when": "k_pask_jailed",
+   "t": "...the Conservatoire orchestra played last night with an empty chair at the second desk of the cellos."
+  },
+  {
+   "when": "k_ch2",
+   "t": "...a run on door chains has been reported by ironmongers all over the city. And on barley water, which is being returned."
+  },
+  {
+   "when": "k_corder_hurt",
+   "t": "...Miss I. Corder, late of the courthouse, asks us to say that she's sorry for any trouble."
   }
  ],
  "obituary": [
@@ -295,6 +332,18 @@
   {
    "when": "k_left_vale",
    "t": "He saw that a man was going to die for his vanity. He looked at a chair, and he said nothing. It was heard."
+  },
+  {
+   "when": "k_ch2",
+   "t": "He was shown a chair, and he did not sit in it."
+  },
+  {
+   "when": "k_ferry_public",
+   "t": "He restored one page to the record. It was in order."
+  },
+  {
+   "when": "k_corder_hurt",
+   "t": "He took a post away from a woman who had dusted his sister's chair."
   }
  ]
 }
