@@ -1,5 +1,5 @@
 # Roadmap (spoiler-free)
-Written 30 Dec 2026. Nothing here is built. **Wait for the player's "go" before starting any of it.**
+Written 30 Dec 2026. The player said go on 31 Dec. Items 1 and 2 are done.
 Read this and "Where to pick up" in `PLAN.md`; that is enough to start. Solutions are in `SPOILERS.md`.
 Times are my own working time, and are estimates.
 
@@ -12,6 +12,7 @@ Commit and push after every numbered item. Each one leaves the game playable, so
 | 2 | Lesser killer: Mr. Tuesday | 25 min | every outcome reached, only the true theory fits |
 | 3 | The Tailor | 25 min | same |
 | 4 | The Landlord | 25 min | same |
+| 4b | **The chess killer** (player's request, 31 Dec): a fifth lesser serial killer. A real, playable chess board against the suspects; how they play is evidence. Winning earns something; never required, so non-players can solve it too | 45 min | legal chess, both routes solve it |
 | 5 | The Understudy (last: it leans on the main case) | 25 min | same |
 | 6 | Main chapters 1-4 | 1 h | each can be finished or failed, and the story goes on |
 | 7 | The offer and the double life | 45 min | refuse, accept and pretend all play through |
@@ -33,6 +34,7 @@ The offer (7) sits between the chapters because chapters 5-8 depend on the answe
 - Main chapters should use the same case file format. Extend the compiler once, at item 6, not per chapter.
 
 ## Optimization
+Done 31 Dec: people models halved (292 to about 150 MB; no visible change), textures compressed with mipmaps (about 510 to 170 MB on the card), places load in the background, shadow budget per preset, still faces and people behind you cost less. Godot already draws repeated props together, so O4 isn't needed.
 Known from the code: SDFGI, occluders, a visibility range and automatic resolution scaling exist. There is no
 MultiMesh, no threaded loading and no baked light. `assets/models` is 292 MB.
 Frame rate has never been measured on a real graphics card, so the order below is a guess until the player runs

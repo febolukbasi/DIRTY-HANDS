@@ -520,7 +520,7 @@ person boon stand 0.6,1.5 yaw=60
 {"when":{"after":"help"},"beat":2,"show":"slipper","text":"They go for help. Nobody comes to say so. And there's a third shoe."}],
 "paths":{"blown":[[0.9,0,1.6],[0.5,0,1.0],[-0.9,0,0.9]],"asked":[[0.9,0,1.6],[0.5,0,1.0],[-0.9,0,0.9]]},
 "figures":{"nobody":"loam"},"poses":{"loam":"clasp","dudley":"clasp"},"sounds":{"dress":"put_down","ran":"open","help":"open"},
-"beats":[{"cam":[2.4,1.7,-0.9],"look":[0.6,0.9,1.0]},{"cam":[1.4,1.6,-0.8],"look":[-0.9,1.0,0.8]},{"cam":[1.6,1.6,0.8],"look":[0.4,0.3,-0.1]}],
+"beats":[{"cam":[2.4,1.7,-0.9],"look":[0.6,0.9,1.0]},{"cam":[1.4,1.6,-0.8],"look":[-0.9,1.0,0.8]},{"cam":[2.3,1.7,-1.5],"look":[-0.2,0.6,0.5]}],
 "marks":{"bulb":[[1.0,1.7,1.0],[0,2.5,0.2]],"cups":[[1.5,1.2,0.4],[2.2,0.62,1.0]],"door":[[-0.5,1.1,0.2],[-1.6,0.7,0.95]],"ladder":[[0.9,1.2,1.2],[0.1,0.2,0.5]],"slipper":[[0.7,0.8,0.3],[0.95,0.03,-0.35]]},
 "fits":{"text":"Nothing argues. The figure says goodbye, and closes the door behind it. It waits on the step, and counts. Then it comes back in, all at once, like somebody who's forgotten her umbrella. Afterwards it puts down a slipper, and stands back, and moves it an inch.","do":["set recon_fits"]}}
 @hearing mutual
