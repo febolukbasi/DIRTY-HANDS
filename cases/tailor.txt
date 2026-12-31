@@ -30,6 +30,7 @@ ta_box: A flat box, tied up and ready to go. "J. Farr, Esq. With the compliments
 ta_gloves: Mrs Udall's gloves came in the post, with no name. They're the same stitch as the coat. They fit her perfectly.
 ta_blue: Miss Sole, when I told her he was to be buried in blue: "He can't be. I haven't done the gloves."
 g_cushion: In the wardrobe order book: "One cushion, square, re-covered. Gentleman waited. Asked me to go on talking while I sewed. Kept turning the same ear, like a bird."
+ta_shirt: I mixed up the baker and the librarian for Miss Sole. "She'd the shirt," she said. "He'd the trousers." It's never been in the paper who had what.
 @concl
 oneman | whose | *! | ta_shoulder ta_photos ta_ledger ta_pattern ta_box | It's one suit, cut for one man, and he's never had it on. It's Julian Farr's.
 insult | whose | | ta_fit ta_photos | They don't fit because he doesn't care. He's making fun of them.
@@ -37,7 +38,7 @@ stage | maker | *! | ta_poppers ta_hem ta_studs ta_block ta_chalk | It's costume
 shop | maker | | ta_chalk ta_ledger ta_fit | That's Savile Row stitching, or near it. It's Finch's shop.
 jury | why | *! | ta_summons ta_jury ta_alibi ta_lise ta_programme | They let Farr go. So they're wearing what he ought to have been buried in.
 grudge | why | | ta_summons ta_jury ta_shoulder | Farr's killing the people who sat and looked at him for a week.
-margit | who | *! | ta_lise ta_programme ta_block ta_pattern ta_box ta_blue ta_gloves | Margit Sole. It was her daughter.
+margit | who | *! | ta_lise ta_programme ta_block ta_pattern ta_box ta_blue ta_gloves ta_shirt | Margit Sole. It was her daughter.
 finch | who | | ta_ledger ta_alibi ta_chalk | Abel Finch. He's cleaning up after his own lie.
 farr | who | | ta_shoulder ta_ledger ta_jury ta_box | Julian Farr. It's his size, after all.
 @hints
@@ -111,6 +112,12 @@ sole: That'll be an old tape. {tell hand_still} They get stiff. {lie .6}
 sole: Such a nice man. He'd a cushion he took everywhere. I went on for an hour about Lise, and he never said that he was sorry. He only got me to go back over things, to be sure that he'd got them right. {tell breath_hold}
 > show *
 sole: That wants pressing.
+> wrong ta_photos
+silas: The baker was in the dress shirt, and the librarian had the trousers.
+sole: She'd the shirt. He'd the trousers. He'd never have got the shirt done up. {tell hand_still}
+silas: It wasn't in the paper, who had what.
+sole: No. Well. You can tell a thirty-eight chest from a photograph, if they print one. {jot ta_shirt}
+silas: They didn't.
 @talk finch nerve=8 lawyer="I shall say nothing without my son. He's the *and Son*."
 > open
 finch: Abel Finch. Forty-two long. I do beg your pardon, it's a habit.

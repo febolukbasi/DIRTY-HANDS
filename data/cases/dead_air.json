@@ -1,0 +1,663 @@
+{
+ "notes": {
+  "d_cold": "Quane had a cold. There's linctus, there's a steam kettle, there are eleven handkerchiefs. On the air tonight he was as clear as a bell.",
+  "d_weather": "Tonight's script, page one. \"A dry, still evening, and the lamps are very fine on the water.\" It's been raining since noon.",
+  "d_almanac": "The weather card on the wall. Yesterday: dry, light airs. Today: rain, heavy, from twelve.",
+  "d_caller": "Mrs Orrin of Gannet Row rang in at half past nine, and they put her through. \"He talked straight over me. I said, it's my birthday, and he said, how *very* true.\"",
+  "d_curl": "Fine black curls in the disc room bin, like liquorice. It's lacquer. It's what comes off when you cut a record.",
+  "d_sleeves": "Four sleeves, numbered 1 to 4 in blue pencil. No title. They're the only ones in the room without one. They're empty.",
+  "d_melted": "Something black in the boiler-room bucket, still soft. It's got a hole in the middle of it.",
+  "d_tea": "His tea. It's full, it's stone cold, and the biscuit's still dry in the saucer. Queenie brings it at a quarter to nine, every night. He drinks it at once, for his throat.",
+  "d_bunny": "Bunny's put him at half past eight, or a bit after. \"Unless he was broadcasting from the Other Side, and with that voice I wouldn't rule it out.\"",
+  "d_cord": "He's been strangled with a microphone lead. It's been coiled up again afterwards, over and under, the way they're taught.",
+  "d_switch": "On the control desk, the line switch is set to DISC. It ought to be set to TWO.",
+  "d_key": "There's one key to the disc room, on a hook in the control box. Dace signs for it. He signed for it at ten past eight.",
+  "d_cuff": "There are little black curls in the wool of Dace's cardigan, round the cuffs.",
+  "d_script": "Dace's copy of the script. There are three red lines ruled across it, at 14.50, 29.50 and 44.50. \"CH.\" is written by each of them.",
+  "d_letter": "From the Northern Network, to B. Quane. \"We're delighted. You'll naturally bring the programme with you, and your own producer isn't required.\"",
+  "d_queenie": "Queenie Bright did the sound effects tonight from the box, on the second microphone. She always looks at his hands for the cue. Tonight Dace had pulled the blind down. \"He said that Basil had a headache.\"",
+  "d_lorne": "Percy Lorne reads the news at ten. He's been waiting eleven years for Quane to lose his voice.",
+  "d_ten": "I told Dace that the first change must have been at ten past nine. \"Ten to,\" he said. \"I mean, ten to the quarter.\" Nobody had told him there'd been one.",
+  "g_pause": "The station has every programme typed up, by the Shorthand Agency. Tonight's is here already. At 9.15 and 9.30, in brackets: \"(Change of disc.)\" Nobody in the building had heard it."
+ },
+ "conclusions": [
+  {
+   "id": "recorded",
+   "question": "voice",
+   "statement": "He wasn't on the air tonight. That was last night's rehearsal, on four sides of a record.",
+   "from": [
+    "d_cold",
+    "d_weather",
+    "d_almanac",
+    "d_caller",
+    "d_curl",
+    "d_sleeves",
+    "d_melted",
+    "g_pause"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "live",
+   "question": "voice",
+   "statement": "It was Quane, all right. He was killed the minute he'd said good night.",
+   "from": [
+    "d_queenie",
+    "d_lorne",
+    "d_tea"
+   ]
+  },
+  {
+   "id": "early",
+   "question": "time",
+   "statement": "He was dead before he said good evening. Whoever did it needed it to look like ten.",
+   "from": [
+    "d_tea",
+    "d_bunny",
+    "d_cord",
+    "d_queenie",
+    "d_switch"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "late",
+   "question": "time",
+   "statement": "It was after ten. They'd all been listening to him until then.",
+   "from": [
+    "d_lorne",
+    "d_letter"
+   ]
+  },
+  {
+   "id": "dace",
+   "question": "who",
+   "statement": "Clement Dace. He changed the record every quarter of an hour, and he had a whole city for an alibi.",
+   "from": [
+    "d_key",
+    "d_cuff",
+    "d_script",
+    "d_letter",
+    "d_switch",
+    "d_ten"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "lorne",
+   "question": "who",
+   "statement": "Lorne wanted the chair. He couldn't wait for it to get cold.",
+   "from": [
+    "d_lorne",
+    "d_cord"
+   ]
+  }
+ ],
+ "hints": {
+  "voice": [
+   "inez: I listened to it in the car. I had the wipers going. What did he say about the weather?",
+   "inez: He's got eleven handkerchiefs. Did he sound to you like a man with eleven handkerchiefs?"
+  ],
+  "time": [
+   "inez: Have you ever known a man with a sore throat let his tea go cold?",
+   "inez: Ask Bunny. No. Ask Bunny *slowly*, he's enjoying himself."
+  ],
+  "who": [
+   "inez: There's one key to that disc room. Somebody will have signed for it, they're very keen on signing.",
+   "inez: Have a look at people's sleeves."
+  ],
+  "none": [
+   "inez: Begin with the cup. Then look at page one, and look out of the window."
+  ]
+ },
+ "report": {
+  "recorded": "inez: I said good night to him. In the car. I said it *out loud*.",
+  "live": "inez: With a cold like that? I've heard foghorns with more range.",
+  "early": "inez: So we've had an hour of a dead man telling us to wrap up warm.",
+  "late": "inez: That's what somebody's paid a great deal for us to think.",
+  "dace": "inez: Sixty thousand witnesses, and he made every one of them himself.",
+  "lorne": "inez: He's wanted that chair for eleven years. He'd have killed him for the *second* week."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "PRODUCER HELD: STAR WAS DEAD \"BEFORE HE SAID GOOD EVENING\"",
+   "press": "Mr Clement Dace of Station 2VR was charged last night with the murder of Mr Basil Quane. Sixty thousand listeners have been asked not to come forward. Mr P. Lorne will take over the programme. It is understood that he coughed.",
+   "line": "At 2VR he looked out of the window while everybody else was listening.",
+   "after": [
+    "add k_standing 1",
+    "set k_lorne_nine"
+   ]
+  },
+  "collapse": {
+   "title": "2VR: \"THE SHOW GOES ON\"",
+   "press": "The police have withdrawn. Mr Clement Dace, who has produced \"Good Evening, Vesper\" for eleven years, will present it himself, using what he calls \"a wealth of material\".",
+   "line": "At 2VR he ran out of time.",
+   "after": [
+    "add k_standing -1",
+    "set k_dace_free"
+   ]
+  },
+  "wrong": {
+   "title": "ARREST AT RADIO STATION",
+   "press": "A member of staff has been charged with the murder of Mr Basil Quane. Mr C. Dace told listeners that it was \"the last person you'd think of\", and played some Elgar.",
+   "line": "At 2VR he believed what he heard.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_dace_free"
+   ]
+  },
+  "open": {
+   "title": "GOOD NIGHT, BASIL QUANE",
+   "press": "Mr Quane died last night, moments after wishing the city good night. Listeners have remarked on how well he sounded. The station will repeat some favourite programmes. They are said to be very lifelike.",
+   "line": "At 2VR he said good night, and left the light on.",
+   "after": [
+    "set k_dace_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Dead Air",
+ "subtitle": "Station 2VR, the top of the Exchange building",
+ "clock": "22:20",
+ "card": "Basil Quane said good evening to Vesper at nine o'clock, as he has every night for eleven years. He said good night to it at ten. At a minute past, somebody went in with his coat, and he'd been dead for over an hour.",
+ "start_scene": "studio_two",
+ "recon": {
+  "scene": "studio_two",
+  "truth": {
+   "who": "dace",
+   "door": "before",
+   "weapon": "cord",
+   "after": "discs"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who did it?",
+    "options": [
+     [
+      "queenie",
+      "Queenie Bright"
+     ],
+     [
+      "lorne",
+      "Percy Lorne"
+     ],
+     [
+      "dace",
+      "Clement Dace"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "When?",
+    "options": [
+     [
+      "before",
+      "Before the programme"
+     ],
+     [
+      "during",
+      "While he was on the air"
+     ],
+     [
+      "later",
+      "After ten"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "How?",
+    "options": [
+     [
+      "cord",
+      "With the microphone lead"
+     ],
+     [
+      "tea",
+      "Something in the tea"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And who was talking?",
+    "options": [
+     [
+      "alive",
+      "He was, right to the end"
+     ],
+     [
+      "lorne",
+      "Lorne, doing the voice"
+     ],
+     [
+      "discs",
+      "A record"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "queenie"
+    },
+    "beat": 1,
+    "show": "control",
+    "text": "Queenie does it. Then she sits down and plays the hooves, and somebody else has to change the line over, with the key that she's never signed for."
+   },
+   {
+    "when": {
+     "who": "lorne"
+    },
+    "beat": 1,
+    "show": "control",
+    "text": "Lorne does it. At half past eight he was gargling in front of nine people. The man on the lift hasn't got him up here until ten to ten."
+   },
+   {
+    "when": {
+     "door": "during"
+    },
+    "beat": 0,
+    "show": "tea",
+    "text": "He's killed in the middle of a sentence. He'd have drunk his tea by then. It's still full, and it's got a dry biscuit."
+   },
+   {
+    "when": {
+     "door": "later"
+    },
+    "beat": 0,
+    "show": "tea",
+    "text": "He says good night, and somebody comes in. His tea's been sitting by him for an hour and a quarter, for his throat, and he hasn't touched it."
+   },
+   {
+    "when": {
+     "weapon": "tea"
+    },
+    "beat": 1,
+    "show": "cord",
+    "text": "He drinks it. But the cup's full. And somebody's strangled him as well, to be on the safe side."
+   },
+   {
+    "when": {
+     "after": "alive"
+    },
+    "beat": 2,
+    "show": "script",
+    "text": "He's alive, and he looks out at the rain, and he says that it's a dry, still evening."
+   },
+   {
+    "when": {
+     "after": "lorne"
+    },
+    "beat": 2,
+    "show": "script",
+    "text": "Lorne does the voice. Then he runs down a corridor and reads the fatstock prices in his own, at the same minute. He doesn't know about the seagull, either."
+   }
+  ],
+  "paths": {
+   "before": [
+    [
+     2.9,
+     0,
+     1.6
+    ],
+    [
+     1.2,
+     0,
+     0.2
+    ],
+    [
+     -0.2,
+     0,
+     -1.9
+    ]
+   ],
+   "during": [
+    [
+     2.9,
+     0,
+     1.6
+    ],
+    [
+     1.2,
+     0,
+     0.2
+    ],
+    [
+     -0.2,
+     0,
+     -1.9
+    ]
+   ],
+   "later": [
+    [
+     2.9,
+     0,
+     1.6
+    ],
+    [
+     1.2,
+     0,
+     0.2
+    ],
+    [
+     -0.2,
+     0,
+     -1.9
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "queenie": "clasp",
+   "lorne": "stand",
+   "dace": "stand"
+  },
+  "sounds": {
+   "discs": "pick_up",
+   "alive": "open",
+   "lorne": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -2.2,
+     1.7,
+     1.0
+    ],
+    "look": [
+     0.6,
+     1.1,
+     -0.4
+    ]
+   },
+   {
+    "cam": [
+     0.7,
+     1.5,
+     -0.2
+    ],
+    "look": [
+     -0.8,
+     1.1,
+     -1.7
+    ]
+   },
+   {
+    "cam": [
+     1.2,
+     1.7,
+     0.6
+    ],
+    "look": [
+     2.6,
+     1.0,
+     -1.8
+    ]
+   }
+  ],
+  "marks": {
+   "control": [
+    [
+     1.3,
+     1.5,
+     -0.9
+    ],
+    [
+     2.6,
+     0.9,
+     -1.7
+    ]
+   ],
+   "tea": [
+    [
+     0.1,
+     1.3,
+     -0.6
+    ],
+    [
+     -0.5,
+     0.78,
+     -1.35
+    ]
+   ],
+   "cord": [
+    [
+     0.8,
+     1.0,
+     -0.7
+    ],
+    [
+     0.15,
+     0.05,
+     -1.5
+    ]
+   ],
+   "script": [
+    [
+     -1.0,
+     1.4,
+     -0.5
+    ],
+    [
+     -1.02,
+     0.76,
+     -1.42
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. It's twenty to nine. He coils up the lead, over and under. He pulls down the blind. Then he goes next door and puts on the first side, and for an hour he sits and listens to him, and points.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "studio_two",
+  "accusable": [
+   [
+    "dace",
+    "Clement Dace"
+   ],
+   [
+    "lorne",
+    "Percy Lorne"
+   ],
+   [
+    "queenie",
+    "Queenie Bright"
+   ],
+   [
+    "nobody",
+    "\"He died as he lived. On time.\""
+   ]
+  ],
+  "charge": {
+   "dace": {
+    "elements": [
+     "recorded",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "recorded",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "d_x_weather",
+    "name": "A dry, still evening, in the rain",
+    "against": [
+     "dace"
+    ],
+    "proves": [
+     "recorded"
+    ],
+    "when": "note:d_weather"
+   },
+   {
+    "id": "d_x_cold",
+    "name": "Eleven handkerchiefs, and a voice like a bell",
+    "against": [
+     "dace",
+     "lorne"
+    ],
+    "proves": [
+     "recorded"
+    ],
+    "when": "note:d_cold"
+   },
+   {
+    "id": "d_x_birthday",
+    "name": "\"How very true\"",
+    "against": [
+     "dace",
+     "lorne",
+     "queenie"
+    ],
+    "proves": [
+     "recorded"
+    ],
+    "when": "note:d_caller"
+   },
+   {
+    "id": "d_x_curls",
+    "name": "Black curls in a bin, and four empty sleeves",
+    "against": [
+     "dace"
+    ],
+    "proves": [
+     "recorded"
+    ],
+    "when": [
+     "note:d_curl",
+     "note:d_sleeves"
+    ]
+   },
+   {
+    "id": "d_x_key",
+    "name": "One key, and one name in the book",
+    "against": [
+     "dace"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:d_key"
+   },
+   {
+    "id": "d_x_cuff",
+    "name": "Lacquer, in a cardigan",
+    "against": [
+     "dace"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:d_cuff"
+   },
+   {
+    "id": "d_x_red",
+    "name": "Three red lines, ten seconds before the quarter",
+    "against": [
+     "dace"
+    ],
+    "proves": [
+     "hand",
+     "recorded"
+    ],
+    "when": "note:d_script"
+   },
+   {
+    "id": "d_x_broke",
+    "name": "\"It won't. I put the poker through it.\"",
+    "against": [
+     "dace"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "dace_broke",
+    "tainted_when": "discs_play",
+    "challenge": {
+     "q": "Mr Crane told my client that a record had survived. Has one?",
+     "truth": "\"No. I made it up.\" Rook writes it down. The bench doesn't care for it, but the poker's still in the bucket, and so is the hole.",
+     "lie": "\"There were pieces.\" It passes. The red light hums.",
+     "caught": "\"There weren't any pieces,\" says Queenie. \"I looked. I wanted one to keep.\"",
+     "caught_when": "note:d_melted"
+    }
+   },
+   {
+    "id": "d_x_letter",
+    "name": "\"Your own producer isn't required.\"",
+    "against": [
+     "dace"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:d_letter"
+   },
+   {
+    "id": "d_x_water",
+    "name": "Eleven years outside a door, with a glass of water",
+    "against": [
+     "lorne"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:d_lorne"
+   },
+   {
+    "id": "d_x_blind",
+    "name": "The blind was down",
+    "against": [
+     "dace",
+     "queenie"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:d_queenie"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "dace",
+  "words": {
+   "ask": "The red light comes on. Nobody can help it: they all stand up straight. \"Good evening, Vesper,\" says Rook. \"It's only us.\"",
+   "wait": "Not yet.",
+   "put": "What goes out?",
+   "done": "And that's good night.",
+   "cross": "Mr Dace has shut his eyes. He's listening to %s.\\n\\n\"%s\"",
+   "lie": "Lie, on the air"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_lorne 9",
+  "add nerve_dace 8"
+ ]
+}

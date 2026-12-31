@@ -255,7 +255,7 @@ func opening() -> void:
 		if g.talk_ui.playing:
 			await press("touch")
 		elif g.talk_ui.npc != "":
-			var b: Array = buttons(g.talk_ui.list).filter(func(x: Button) -> bool: return not x.text.begins_with("Show") and not x.text.begins_with("That's all"))
+			var b: Array = buttons(g.talk_ui.list).filter(func(x: Button) -> bool: return not x.text.begins_with("Show") and not x.text.begins_with("Read them") and not x.text.begins_with("That's all"))
 			if b.is_empty():
 				await press("cancel")
 			else:

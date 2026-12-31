@@ -248,7 +248,25 @@
     ]
    }
   },
-  "lawyer": "I shall need a solicitor with *presence*."
+  "lawyer": "I shall need a solicitor with *presence*.",
+  "wrong": {
+   "un_wax": {
+    "lines": [
+     "silas: They found him with the desk lamp on.",
+     {
+      "t": "vale: A *lamp*? It'd be flat as a plate! It was a candle. It was low, it came up under the chin, it...",
+      "tell": "lean_back"
+     },
+     "silas: Go on.",
+     {
+      "t": "vale: ... That's how *I* do it. On the tour.",
+      "jot": "un_candle",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   }
+  }
  },
  "plumb": {
   "nerve": 99,

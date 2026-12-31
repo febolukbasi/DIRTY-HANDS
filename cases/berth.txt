@@ -22,8 +22,9 @@ r_dust: Mr Lane's hands are scrubbed pink. There's coal dust in his ears.
 r_mail: The registered mail sack's been opened, and wired shut again by somebody who's done it often.
 r_note: Oakes's notebook: "Mail short again. Always L.S. nights. Will put it to him at Harrow."
 r_tweedy: The Reverend Tweedy was in the corridor at half past two with a bag that moved.
+r_clip: I told Mr Lane that the conductor had torn his ticket. "Clipped," he said. "We don't tear them." We.
 @concl
-conductor | eleven | *! | r_neck r_legs r_minutes r_bed r_dust r_star | Mr Lane isn't a passenger. He's the second conductor, without his uniform.
+conductor | eleven | *! | r_neck r_legs r_minutes r_bed r_dust r_star r_clip | Mr Lane isn't a passenger. He's the second conductor, without his uniform.
 dodger | eleven | | r_ticket r_count r_bed | Mr Lane's a fare-dodger, and he picked a bad night for it.
 coal | oakes | *! | r_change r_coal r_cap r_jem | Oakes never got off at Harrow. He's under the coal.
 home | oakes | | r_change r_star r_count | Oakes got off at Harrow, went home, and forgot to sign.
@@ -83,6 +84,11 @@ lane: Buttons. I couldn't say. Gloves are more my... {tell swallow}
 lane: I burn easily. {tell hand_still} {lie .6}
 > show *
 lane: You want Lost Property.
+> wrong r_ticket
+silas: Your ticket. The conductor says that he tore it in half and gave it back to you.
+lane: Clipped. We don't tear them. {tell hand_still}
+silas: We?
+lane: One picks up the lingo. I travel a good deal. {jot r_clip} {tell swallow} {lie .5}
 @talk firth nerve=9
 > open
 firth: Odette Firth. I write crime novels. I'd like to say straight away that this isn't one of mine. Mine have a butler.

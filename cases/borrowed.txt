@@ -24,8 +24,9 @@ b_spoon: One silver spoon in the caterer's knife roll. It's engraved with a B.
 b_refs: Her references. Five households, one handwriting.
 b_kit: Kit Fennel, nineteen. Left on a baker's step in a flour basket, with half a sixpence.
 b_two: They each asked me about the baker's lad before they asked about the dead man.
+b_shell: I told the caterer that we'd found her piping bag, with the star nozzle. "Shell," she said. "Number three." She hadn't asked where we'd found it.
 @concl
-below | cake | *! | b_outside b_inside b_hatch b_knees b_nozzle | He was put in from underneath, and sealed up from the inside by somebody who then left by the hatch.
+below | cake | *! | b_outside b_inside b_hatch b_knees b_nozzle b_shell | He was put in from underneath, and sealed up from the inside by somebody who then left by the hatch.
 side | cake | | b_hector b_wini b_outside | He was pushed in through the side, and iced over.
 shield | confess | *! | b_hector b_wini b_two b_kit b_photo b_sticks | They're both lying. Each of them thinks Kit did it, and each of them thinks he's theirs.
 one_true | confess | | b_hector b_wini b_wound | One of them's telling the truth, and the other's showing off.
@@ -183,6 +184,11 @@ adela: That's a serving spoon. B for "big". {tell breath_hold} {lie .8}
 adela: I dropped something. {tell swallow}
 > show *
 adela: Not on the clean side.
+> wrong b_nozzle
+silas: We've found a piping bag. It's got the star nozzle on.
+adela: Shell. That's a number three. You'd never get that edge from a star. {tell lean_back}
+silas: What edge?
+adela: ... Any edge. In general. {jot b_shell} {tell breath_hold}
 @talk inez
 > open
 inez: I've two murderers and I don't believe either of them. The bride wants to know if she can have the top tier.

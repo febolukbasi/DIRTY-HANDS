@@ -224,7 +224,28 @@
     ]
    }
   },
-  "no_lawyer": true
+  "no_lawyer": true,
+  "wrong": {
+   "pr_king": {
+    "lines": [
+     "silas: Dr Vane never finished his last game. They were heading for a draw.",
+     {
+      "t": "pike: It was mate.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "pike: He put his king down. He was very decent about it.",
+      "jot": "pr_corrected"
+     },
+     "silas: Who told you that?",
+     {
+      "t": "pike: It'll have been in the column. Would you like a biscuit?",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   }
+  }
  },
  "ilse": {
   "nerve": 99,

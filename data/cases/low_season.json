@@ -15,7 +15,8 @@
   "l_may": "The ride's been shut since the third of May. \"Mechanical\", says the sign.",
   "l_dent": "The back of his skull's stove in, low down, in a curve. The front bumper of car three has the same curve.",
   "l_mrs_gantz": "Mrs Gantz pays no compensation. It's painted on a board over the ticket office, in gold.",
-  "l_spanner": "A big spanner, missing from the shadow-board."
+  "l_spanner": "A big spanner, missing from the shadow-board.",
+  "l_beeswax": "I said somebody had been going over the Captain with floor polish. Wilf was hurt. \"It's beeswax. He'd have hated floor polish.\""
  },
  "conclusions": [
   {
@@ -27,7 +28,8 @@
     "l_boots",
     "l_wax",
     "l_dummy",
-    "l_dust"
+    "l_dust",
+    "l_beeswax"
    ],
    "true": true,
    "essential": true

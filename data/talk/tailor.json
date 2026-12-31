@@ -208,7 +208,24 @@
     ]
    }
   },
-  "no_lawyer": true
+  "no_lawyer": true,
+  "wrong": {
+   "ta_photos": {
+    "lines": [
+     "silas: The baker was in the dress shirt, and the librarian had the trousers.",
+     {
+      "t": "sole: She'd the shirt. He'd the trousers. He'd never have got the shirt done up.",
+      "tell": "hand_still"
+     },
+     "silas: It wasn't in the paper, who had what.",
+     {
+      "t": "sole: No. Well. You can tell a thirty-eight chest from a photograph, if they print one.",
+      "jot": "ta_shirt"
+     },
+     "silas: They didn't."
+    ]
+   }
+  }
  },
  "finch": {
   "nerve": 8,

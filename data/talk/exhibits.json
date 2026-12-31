@@ -408,7 +408,25 @@
     ]
    }
   },
-  "lawyer": "I am my own lawyer, Mr Crane. I'm told I'm very good."
+  "lawyer": "I am my own lawyer, Mr Crane. I'm told I'm very good.",
+  "wrong": {
+   "e_burgled": {
+    "lines": [
+     "silas: Bream's been burgled. On the nineteenth of May. They took one knife.",
+     {
+      "t": "rusk: The ninth.",
+      "tell": "blink_fast"
+     },
+     "silas: He never reported it.",
+     {
+      "t": "rusk: ... Then I must have it from you. You're a careless man with a date, Mr Crane.",
+      "jot": "e_ninth",
+      "tell": "smile_late",
+      "lie": 0.5
+     }
+    ]
+   }
+  }
  },
  "poole": {
   "nerve": 99,

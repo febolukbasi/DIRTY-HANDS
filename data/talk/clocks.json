@@ -136,6 +136,24 @@
      "vail: I'll have someone see to it."
     ]
    }
+  },
+  "wrong": {
+   "g_c305": {
+    "lines": [
+     "silas: Your own clock, upstairs. It stopped at ten past two.",
+     {
+      "t": "vail: Five past three.",
+      "tell": "hand_still"
+     },
+     "silas: I thought you were asleep.",
+     {
+      "t": "vail: One's told these things. By the staff.",
+      "jot": "g_corrected",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   }
   }
  },
  "countess": {

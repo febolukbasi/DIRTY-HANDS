@@ -17,7 +17,8 @@
   "g_pawn": "Three pawn tickets, C. Vail, behind the fire notice.",
   "g_rudd": "Rudd was at the card tables until one. He's lost his samples, his case and his commission.",
   "g_countess": "The Countess was selling her earrings in the kitchen. To the cook. She's from Leeds.",
-  "g_poole": "Room 6's clock came with him. It hasn't gone for nineteen years. He says he likes to know where he is."
+  "g_poole": "Room 6's clock came with him. It hasn't gone for nineteen years. He says he likes to know where he is.",
+  "g_corrected": "I told Vail that his clock had stopped at ten past two. \"Five past three,\" he said. He'd been asleep since midnight."
  },
  "conclusions": [
   {
@@ -78,7 +79,8 @@
     "g_polish",
     "g_asleep",
     "g_safe",
-    "g_pawn"
+    "g_pawn",
+    "g_corrected"
    ],
    "true": true,
    "essential": true

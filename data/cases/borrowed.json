@@ -16,7 +16,8 @@
   "b_spoon": "One silver spoon in the caterer's knife roll. It's engraved with a B.",
   "b_refs": "Her references. Five households, one handwriting.",
   "b_kit": "Kit Fennel, nineteen. Left on a baker's step in a flour basket, with half a sixpence.",
-  "b_two": "They each asked me about the baker's lad before they asked about the dead man."
+  "b_two": "They each asked me about the baker's lad before they asked about the dead man.",
+  "b_shell": "I told the caterer that we'd found her piping bag, with the star nozzle. \"Shell,\" she said. \"Number three.\" She hadn't asked where we'd found it."
  },
  "conclusions": [
   {
@@ -28,7 +29,8 @@
     "b_inside",
     "b_hatch",
     "b_knees",
-    "b_nozzle"
+    "b_nozzle",
+    "b_shell"
    ],
    "true": true,
    "essential": true

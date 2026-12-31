@@ -211,7 +211,23 @@
     ]
    }
   },
-  "no_lawyer": true
+  "no_lawyer": true,
+  "wrong": {
+   "t_dose": {
+    "lines": [
+     "silas: There's a sum in your library book. It's the dose for somebody of fourteen stone.",
+     {
+      "t": "tull: Nine. I checked it twice.",
+      "tell": "blink_fast"
+     },
+     {
+      "t": "tull: ... Fourteen. Yes. I'm fourteen. He'd have done it for fourteen.",
+      "jot": "t_nine",
+      "tell": "swallow"
+     }
+    ]
+   }
+  }
  },
  "coral": {
   "nerve": 12,

@@ -18,23 +18,33 @@ func _ready() -> void:
 		var style: int = randi() % 3
 		# Three players with principles: one goes by the book, one tells the truth, one goes over entirely. The rest do as they please.
 		var shun: Array[String] = []
-		if n % 5 == 0:
+		var kind: int = n % 5
+		if kind == 0:
 			style = 0
 			shun = ["act forced", "act killed", "act burned", "k_lies_to_inez", "outcome no_further", "outcome alone", "outcome insufficient", "k_told_mara", "named_"]
-		elif n % 5 == 1:
+		elif kind == 1:
 			style = 0
 			shun = ["k_lied_della", "k_told_vera_joke", "k_told_vera_lie", "act killed", "outcome no_further", "outcome insufficient", "outcome certified", "outcome readback", "outcome hostile", "named_"]
-		elif n % 5 == 2:
-			shun = ["outcome refused", "outcome saved", "outcome staged", "outcome framed", "act killed_guest", "outcome no_further", "outcome insufficient", "outcome certified", "outcome correction", "k_told_mara", "named_", "told_rook", "outcome people"]
+		elif kind == 2:
+			shun = ["outcome refused", "outcome saved", "outcome staged", "outcome framed", "act killed_guest", "outcome no_further", "outcome insufficient", "outcome certified", "outcome correction", "k_told_mara", "named_", "set told_rook", "outcome people"]
 		for id: String in ORDER:
 			if id == "home":
 				_home(st)
 				continue
-			var b: Bot = Bot.new()
-			b.st = st
-			b.fresh = false
-			b.shun = shun
-			o = b.run(id, style, {})
+			# Whoever goes over entirely knows what he wants, and reloads the chapter until he gets it.
+			var want: String = {"ch5": "k_joined", "ch6": "k_killed_moll", "ch8": "act:sat_beside"}.get(id, "") if kind == 2 else ""
+			var before: Dictionary = JSON.parse_string(JSON.stringify(st.to_dict())) if want != "" else {}
+			for go: int in (12 if want != "" else 1):
+				if go > 0:
+					st = StateData.new()
+					st.from_dict(before.duplicate(true))
+				var b: Bot = Bot.new()
+				b.st = st
+				b.fresh = false
+				b.shun = shun
+				o = b.run(id, style, {})
+				if want == "" or Rules.check(want, st):
+					break
 			if o == "":
 				print("FAIL  the story stopped in ", id)
 				get_tree().quit(1)

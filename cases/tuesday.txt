@@ -32,6 +32,7 @@ tu_fourteen: Miss Loam: "It comes out at fourteen. It always comes out. That's t
 tu_quire: There's a new Model 4 stepladder in Mr Quire's corner, under his lamp. It's behind the door.
 tu_fifth: Mr Quire fell from a stepladder at half past four. It was a Tuesday. The black line's gone up by one, and the ink's dry.
 g_table: A folder marked UNLIKELY. Nine quiet deaths in thirteen years, all natural, all paid. In pencil: "All of them witnesses. Same ferry. One in four million. Somebody ought to look."
+tu_left: I told Miss Loam that Mr Nye had lost his right slipper. "Left," she said. "It's always the left. It's the one you step off with."
 @concl
 staged | acc | *! | tu_slipper tu_leaflet tu_bulb tu_wax tu_soda tu_fig5 | These aren't accidents. They're illustrations.
 luck | acc | | tu_ladder tu_oldladder tu_bulb | It's bad luck, twice. That's all that luck is.
@@ -39,7 +40,7 @@ back | how | *! | tu_dent tu_bell tu_wax tu_cups | Somebody came to tea, said go
 faulty | how | | tu_ladder tu_leaflet tu_order | There's something wrong with the ladders, and the Mutual's giving them away.
 table | why | *! | tu_chart tu_short tu_fourteen | The year was running short of accidents. Somebody's been making up the number.
 money | why | | tu_policy_n tu_policy_t | It's for the insurance money. It's always for the insurance money.
-loam | who | *! | tu_stamp tu_order tu_policy_n tu_policy_t tu_lefts | Miss Loam. She had the claim stamped before there was anything to claim for.
+loam | who | *! | tu_stamp tu_order tu_policy_n tu_policy_t tu_lefts tu_left | Miss Loam. She had the claim stamped before there was anything to claim for.
 dudley | who | | tu_policy_n tu_cups | Dudley Nye. Four hundred pounds, and he's already spent it.
 quire | who | | tu_chart tu_short | Mr Quire. They're his figures, and he likes them to be right.
 @hints
@@ -120,6 +121,11 @@ loam: Did he? ... Well, somebody has to. {tell swallow}
 loam: Oh, that. That's not one of mine. That's not *anybody's*. It's quite the worst thing in the building. {tell breath_hold}
 > show *
 loam: That seems about right.
+> wrong tu_slipper
+silas: He'd lost his right slipper.
+loam: Left. It's always the left. It's the one you step off with. {tell smile_late}
+silas: Is that in the tables?
+loam: It's in the *drawer*. ... The drawer with the tables in. {jot tu_left} {tell blink_fast}
 @talk quire nerve=99 nolawyer
 > open
 quire: Osbert Quire, actuary. I wrote the letter. Would you mind closing that? Not all the way.

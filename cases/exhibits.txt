@@ -19,12 +19,13 @@ e_pledge: Mott's pledge book. "S.R. One wig, one gown, one gold watch. £40." Th
 e_dolly: Dolly says Mott was expecting "the gentleman with the wig". Her barrister told her not to mention it.
 e_brief: Rusk's brief, tied in pink tape. There's a strip torn off the last page.
 g_ear: The stenographer sits to the left of the witness box, turned side-on. He gets every word with his right ear.
+e_ninth: I told Rusk that Bream had been burgled on the nineteenth. "The ninth," he said. Bream has never told a soul but me.
 @concl
 swapped | knife | *! | e_mark e_burgled e_parcel e_sorry | It's Bream's knife. Whoever took it sent him a different one, so he'd never say it was gone.
 mistaken | knife | | e_mark e_burgled e_seal | Bream's muddled. His knife came home, and he's had eleven days of courtroom sandwiches.
 early | words | *! | e_readback e_seal e_ransome e_nick | Rusk described the nick on Tuesday. Nobody could've seen it until Thursday.
 gossip | words | | e_readback e_ransome | Some constable told Rusk about the nick. Constables do.
-rusk | who | *! | e_tape e_pledge e_dolly e_brief e_sorry | Rusk killed Mott, and then took the job of defending the girl, so he could lose.
+rusk | who | *! | e_tape e_pledge e_dolly e_brief e_sorry e_ninth | Rusk killed Mott, and then took the job of defending the girl, so he could lose.
 dolly | who | | e_dolly e_pledge e_seal | Dolly did it. She was standing over him with it in her hand.
 @hints
 knife: He's got two knives, and he's only ever made one of them.;;How would you stop a man reporting a burglary?
@@ -166,6 +167,11 @@ rusk: S.R. Half of Vesper is S.R. {tell hand_still} {lie .7}
 rusk: Pink tape. Congratulations. You've arrested the entire Bar. {tell swallow}
 > show *
 rusk: Inadmissible. I say that in my sleep.
+> wrong e_burgled
+silas: Bream's been burgled. On the nineteenth of May. They took one knife.
+rusk: The ninth. {tell blink_fast}
+silas: He never reported it.
+rusk: ... Then I must have it from you. You're a careless man with a date, Mr Crane. {jot e_ninth} {tell smile_late} {lie .5}
 @talk poole nolawyer
 > open
 poole: Mr Crane. I am correcting today's pages. Would you mind coming round to this side?

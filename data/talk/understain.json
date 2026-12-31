@@ -1,0 +1,461 @@
+{
+ "cosima": {
+  "nerve": 99,
+  "open": [
+   "cosima: Mind the wet one. Cosima Wray. I'm the Daughter. Wray's upstairs, he's ninety, he's asleep in a cardinal.",
+   "silas: In a cardinal.",
+   "cosima: The robe. It's warm. Come and see my dead man."
+  ],
+  "again": [
+   "cosima: I've left him uncovered. It seemed rude not to."
+  ],
+  "topics": [
+   {
+    "id": "him",
+    "ask": "How did you find him?",
+    "lines": [
+     {
+      "t": "cosima: It came in as a sunset. \"View of the Strand\", if you please, by nobody. I started where I was told, and I got a shoe.",
+      "tell": "lean_forward"
+     },
+     "cosima: You don't get many shoes in a sunset."
+    ]
+   },
+   {
+    "id": "old",
+    "ask": "How old is it?",
+    "lines": [
+     {
+      "t": "cosima: It's pretending to be 1780. That's a varnish, and some soot, and a lot of cheek. But I'll tell you what I can't get over.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "cosima: The sunset's soft. I could spread it on toast. But *he's* hard. Six weeks, at the least. Oil doesn't hurry for anybody.",
+      "jot": "a_hard"
+     }
+    ]
+   },
+   {
+    "id": "corner",
+    "ask": "Who told you where to start?",
+    "lines": [
+     {
+      "t": "cosima: Mr Amory. He brought it in on the Monday. \"The bottom left-hand corner first, if you'd be so good.\" They don't, as a rule. They generally say \"carefully\".",
+      "jot": "a_corner"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "cosima: ... He watched me write it down. He asked if I could manage it by Wednesday.",
+        "tell": "worry"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "amory",
+    "ask": "Had he looked at it?",
+    "lines": [
+     "cosima: He said he hadn't. He said he'd bought it in a job lot, for the frame. It's not much of a frame."
+    ]
+   },
+   {
+    "id": "odd",
+    "ask": "Do people ask you for odd things?",
+    "lines": [
+     "cosima: They ask me to take out husbands. That's most of it. And there was one who wanted something put *in*. It's in the docket book. I didn't care for him. I couldn't tell you why. He was so polite."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "cosima: You've got lovely bones. I'd have to take off a good deal to get to them."
+   ],
+   "provoke": [
+    "cosima: I've been shouted at by a bishop. It was over a nipple."
+   ],
+   "flatter": [
+    "cosima: It's only cotton wool and patience."
+   ],
+   "silence": [
+    "cosima: That's nice. Most people talk when they see me with a scalpel."
+   ],
+   "lie": [
+    "cosima: There's something under that. I'd need a swab."
+   ]
+  },
+  "show": {
+   "a_rail": {
+    "lines": [
+     {
+      "t": "cosima: There's a spindle out! I thought he'd got lazy. ... So it's a picture of how it *was*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "a_joiner": {
+    "lines": [
+     {
+      "t": "cosima: There's a spindle out! I thought he'd got lazy. ... So it's a picture of how it *was*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "a_copies": {
+    "lines": [
+     "cosima: Lot nine? I cleaned lot nine. I said to him, this is very *fresh*. He said it had been kept out of the light."
+    ]
+   },
+   "*": {
+    "lines": [
+     "cosima: Hold it up to the window. No. It doesn't say anything to me."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "hale": {
+  "nerve": 9,
+  "open": [
+   "hale: I didn't do it. I did *do* it. I did the picture. I didn't do *it*.",
+   "silas: Mr Hale.",
+   "hale: Linus. Please don't touch the stove. It isn't lit, but I like to pretend."
+  ],
+  "again": [
+   "hale: Do you think they'll let me have it back? It's the only thing I've ever sold."
+  ],
+  "topics": [
+   {
+    "id": "order",
+    "ask": "Who asked you for it?",
+    "lines": [
+     {
+      "t": "hale: It came in the post. \"A dead man at the foot of a stair, in the old style.\" Twenty guineas! I'd have done a dead *horse*. I never saw who.",
+      "jot": "a_hale",
+      "tell": "shoulders_up"
+     },
+     "hale: It said to use Mr Fell's stair, as it was picturesque. The boy let me in. I gave him a drawing of his sister."
+    ]
+   },
+   {
+    "id": "when",
+    "ask": "When did you paint it?",
+    "lines": [
+     "hale: Last month. I had it done by the 14th, and somebody sent a van. It's in the rent book, I write everything in there. I've got more rent book than rent."
+    ]
+   },
+   {
+    "id": "thursday",
+    "ask": "Where were you on Thursday?",
+    "lines": [
+     {
+      "t": "hale: Here. In bed, in my coat. I've nobody to say so. I've got a mouse.",
+      "tell": "worry"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "You drew a dead man, and there he is. Dead.",
+      "lines": [
+       {
+        "t": "hale: I *know*! I saw it in the paper. I thought, that's my arm. I was *pleased* with that arm.",
+        "tell": "breath_hold"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "model",
+    "ask": "Who sat for him?",
+    "lines": [
+     {
+      "t": "hale: Me. In the mirror, on the floor. It's my watch, too. Well, it was my watch. I put it at ten past four as that's when the light went.",
+      "tell": "smile_late",
+      "do": [
+       "set hale_watch"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "hale: Would you like a drawing? I could do you in charcoal, there's plenty of that."
+   ],
+   "provoke": [
+    "hale: I've been told. I've been told by *critics*."
+   ],
+   "flatter": [
+    "hale: Did you see the shoe? Everybody goes for the arm, but it's the *shoe*."
+   ],
+   "silence": [
+    "hale: ... Would you mind holding that? That's a wonderful line, from the ear."
+   ],
+   "lie": [
+    "hale: Is that a way of saying you didn't like it?"
+   ]
+  },
+  "show": {
+   "a_sketch": {
+    "lines": [
+     {
+      "t": "hale: That's what he sent. I remember that it made my wrist hurt to look at. It's all the wrong way round.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "a_hard": {
+    "lines": [
+     "hale: Lead white, and a bit of cobalt. It'd be like *iron* by now. Is that good? Is that good for me?"
+    ]
+   },
+   "*": {
+    "lines": [
+     "hale: I've only got the one lamp. Would you read it out?"
+    ]
+   }
+  },
+  "lawyer": "I want a solicitor. I can't pay him. I could *draw* him."
+ },
+ "amory": {
+  "nerve": 8,
+  "open": [
+   "amory: Julius Amory. Fell and Amory. Amory, now, I suppose. One hasn't had the heart to ring the signwriter."
+  ],
+  "again": [
+   "amory: You've arrested the boy, I take it? No? You're very thorough."
+  ],
+  "topics": [
+   {
+    "id": "fell",
+    "ask": "Tell me about Mr Fell.",
+    "lines": [
+     {
+      "t": "amory: Edgar had an eye. I had the ear. He found the pictures, and I found the people. Twenty-two years.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "picture",
+    "ask": "The picture. Where did you get it?",
+    "lines": [
+     {
+      "t": "amory: A job lot. I bought it for the frame. I don't believe I ever looked at it.",
+      "tell": "hand_still",
+      "lie": 0.6
+     },
+     "silas: But you'd like her to begin in the corner.",
+     {
+      "t": "amory: It looked *dirty* there.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   },
+   {
+    "id": "hale",
+    "ask": "You think that Hale did it.",
+    "lines": [
+     {
+      "t": "amory: How else would he know? It's all there. The hat, the watch, the poor man's arm. He must have stood over him with a *sketchbook*.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "amory: They're like that. One's heard of cases.",
+      "lie": 0.5
+     }
+    ]
+   },
+   {
+    "id": "thursday",
+    "ask": "Where were you on Thursday, at ten past four?",
+    "lines": [
+     {
+      "t": "amory: At the Exchange, with eleven other people. I made a point of it. ... I make a point of it every Thursday.",
+      "tell": "swallow",
+      "do": [
+       "set amory_alibi"
+      ]
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "amory: You'll find that they all remember. I dropped a tray.",
+        "tell": "smile_late",
+        "lie": 0.4
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "copies",
+    "ask": "Lots four, nine, seventeen and twenty-two.",
+    "when": "note:a_copies",
+    "lines": [
+     {
+      "t": "amory: ... Edgar was tired. He saw fakes everywhere, at the end. He'd have said that you were one.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "left",
+    "ask": "Would you sign this for me?",
+    "when": "note:a_sketch",
+    "do": [
+     "set amory_left",
+     "note a_left"
+    ],
+    "lines": [
+     {
+      "t": "amory: With pleasure. What is it?",
+      "tell": "smile_late"
+     },
+     "silas: It's a blank sheet. I only wanted to see which hand you'd use."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "amory: You're wasted on the police. Do you know anyone who collects?"
+   ],
+   "provoke": [
+    "amory: I've been called a crook by better men. They've generally wanted a discount."
+   ],
+   "flatter": [
+    "amory: One has a certain feeling for people. It's the same as for porcelain."
+   ],
+   "silence": [
+    "amory: Quite. ... It's a good quiet, that. Early, I'd say."
+   ],
+   "lie": [
+    "amory: I've sold too many of those to buy one."
+   ]
+  },
+  "show": {
+   "a_hard": {
+    "lines": [
+     {
+      "t": "amory: Miss Wray's very gifted. But she's a *cleaner*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "a_hat": {
+    "lines": [
+     {
+      "t": "amory: He must have borrowed it.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "amory: It has no provenance, Mr Crane."
+    ]
+   }
+  },
+  "lawyer": "My solicitor buys from me. He'll be along.",
+  "wrong": {
+   "a_corner": {
+    "lines": [
+     "silas: So there he was, all that time, under a seascape.",
+     {
+      "t": "amory: A sunset. In the corner, under the rocks.",
+      "tell": "hand_still"
+     },
+     "silas: I thought you'd never looked at it.",
+     {
+      "t": "amory: ... She'll have described it to me.",
+      "jot": "a_said",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   }
+  }
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: I've got a dead man, and an oil painting of him. I've got the wrong one on the slab.",
+   "silas: Who's saying what?",
+   "inez: The partner says it's the painter. The painter says it's the best thing he ever did. She says I'm standing in her light."
+  ],
+  "again": [
+   "inez: I asked how much it was worth. She said it depends who hangs."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What do we know about Thursday?",
+    "lines": [
+     "inez: Edgar Fell, picture dealer, sixty. The shop boy found him at six, at the foot of his own stairs. Watch at ten past four. Bunny gives it the whole afternoon, he'd not be tied down. The gallery's through there. It's just as it was, bar him."
+    ]
+   },
+   {
+    "id": "bunny",
+    "ask": "What did Bunny say about the head?",
+    "lines": [
+     {
+      "t": "inez: One blow, behind the left ear. But the stairs would've been on his right. Bunny says that he'd have needed to fall *up*.",
+      "jot": "a_wound"
+     }
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I'd like everybody in the gallery.",
+    "lines": [
+     "inez: There's a gavel on the desk. It's what they'd do for a chair."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: You can have that framed."
+   ],
+   "provoke": [
+    "inez: I'll have *you* framed."
+   ],
+   "flatter": [
+    "inez: Is that oil, or just varnish?"
+   ],
+   "silence": [
+    "inez: Landscape. With idiot."
+   ],
+   "lie": [
+    "inez: School of Crane. It's a copy."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Put it with the others. And don't lean on the cardinal."
+    ]
+   }
+  }
+ }
+}

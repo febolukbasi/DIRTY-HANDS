@@ -475,7 +475,24 @@
     ]
    }
   },
-  "lawyer": "I am a solicitor, Mr Crane. I shall retain myself."
+  "lawyer": "I am a solicitor, Mr Crane. I shall retain myself.",
+  "wrong": {
+   "n_open": {
+    "lines": [
+     "silas: Whoever's in there was hit in the face.",
+     {
+      "t": "crake: The back of the head, surely.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "crake: That's to say, if there *is* anybody. One's mind runs on.",
+      "jot": "n_back",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   }
+  }
  },
  "inez": {
   "nerve": 99,

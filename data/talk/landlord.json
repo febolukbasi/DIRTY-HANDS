@@ -288,7 +288,23 @@
     ]
    }
   },
-  "no_lawyer": true
+  "no_lawyer": true,
+  "wrong": {
+   "la_rabbit": {
+    "lines": [
+     "silas: There was a toy bear tucked in with her.",
+     {
+      "t": "acre: The rabbit. She never had a bear.",
+      "tell": "smile_late"
+     },
+     "silas: You've a good memory for a customer.",
+     {
+      "t": "acre: It's the whole of the job, Mr Crane. Do they tell you, and do you listen.",
+      "jot": "la_ear"
+     }
+    ]
+   }
+  }
  },
  "hobb": {
   "nerve": 9,

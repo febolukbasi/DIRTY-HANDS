@@ -1,0 +1,610 @@
+{
+ "notes": {
+  "a_match": "The picture and the police photograph. Same stair, same man, same arm flung out. Even the hat's in the same place. Nobody dies that neatly.",
+  "a_hard": "Miss Wray's scraper won't mark the dead man. The sunset on top comes off like butter. \"That's six weeks old underneath, at the least. Oil doesn't hurry.\"",
+  "a_rail": "In the picture there's a spindle missing from the stair, the fourth one up. On the real stair there isn't.",
+  "a_joiner": "Joiner's bill, on the gallery spike. \"To one new spindle, fourth up. Fitted the 2nd.\" Fell died on the 19th.",
+  "a_paid": "Hale's rent book. Nothing, nothing, nothing, and then on the 8th of last month, twenty guineas. \"Dead man on stairs. In the old style. (!)\"",
+  "a_watch": "In the picture, his watch says ten past four. In the photograph, his watch says ten past four. It's going now. Nothing's broken. Somebody pulled the pin out, and set it.",
+  "a_hat": "The hat in the photograph's a size seven. The rest of Fell's hats, on the pegs, are seven and a half.",
+  "a_lamp": "Broken lamp glass at the foot of the stair, and a clean dry floor. A lamp's got a pint of oil in it.",
+  "a_wound": "One blow, behind the left ear, says Bunny. The stairs are on his right.",
+  "a_corner": "Amory asked for the picture to be cleaned \"in the bottom left-hand corner first\". That's where the dead man was.",
+  "a_sketch": "The sketch that came with the order. Pencil, no name. All the shading leans the wrong way: it's a left-handed man's.",
+  "a_left": "Amory's sale book. He shades in the little pictures by the lots. It all leans the wrong way.",
+  "a_copies": "Fell's list, in his own hand. \"Sold as right, and wrong: lots 4, 9, 17, 22. All J.A.'s. Ask him Thursday.\"",
+  "a_hale": "Hale never saw who'd ordered it. It came by post. He was told to use Fell's own stair, as \"a picturesque example\", and shown it by the shop boy.",
+  "a_said": "I told Amory that the dead man had been under a seascape. \"A sunset,\" he said. \"In the corner, under the rocks.\" He'd told Miss Wray he'd never looked at it.",
+  "g_second": "Miss Wray's docket book. \"Interior, lady seated. Client asks for a second chair to be painted in, opposite hers. Would not say why. Kept turning his head to hear me scrape. Declined.\""
+ },
+ "conclusions": [
+  {
+   "id": "before",
+   "question": "when",
+   "statement": "It was painted weeks before he died. It isn't a picture of a murder. It's a plan of one.",
+   "from": [
+    "a_hard",
+    "a_rail",
+    "a_joiner",
+    "a_paid"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "witness",
+   "question": "when",
+   "statement": "Whoever painted it had seen the body. He'd have had to be there.",
+   "from": [
+    "a_match",
+    "a_watch",
+    "a_hat"
+   ]
+  },
+  {
+   "id": "arranged",
+   "question": "body",
+   "statement": "He didn't fall. Somebody killed him, and then laid him out to look like the picture.",
+   "from": [
+    "a_match",
+    "a_watch",
+    "a_hat",
+    "a_lamp",
+    "a_wound"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "fell",
+   "question": "body",
+   "statement": "He fell down his own stairs in the dark, with a lamp in his hand.",
+   "from": [
+    "a_lamp",
+    "a_rail"
+   ]
+  },
+  {
+   "id": "amory",
+   "question": "who",
+   "statement": "Julius Amory ordered it, and copied it, and sent it to be found. The painter was meant to hang for it.",
+   "from": [
+    "a_corner",
+    "a_sketch",
+    "a_left",
+    "a_copies",
+    "a_said"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "hale",
+   "question": "who",
+   "statement": "Hale painted it, and Hale did it. He was proud of it.",
+   "from": [
+    "a_paid",
+    "a_match",
+    "a_hale"
+   ]
+  }
+ ],
+ "hints": {
+  "when": [
+   "inez: Ask her how long paint takes to dry. I did. I was there twenty minutes.",
+   "inez: Look at the stairs. Then look at the stairs in the picture."
+  ],
+  "body": [
+   "inez: If you'd broken a lamp, what would you be standing in?",
+   "inez: He's got four hats on those pegs. Try one on."
+  ],
+  "who": [
+   "inez: Somebody wanted this found. Who told her where to start?",
+   "inez: Compare the shading. No, with the other one. In the sale book."
+  ],
+  "none": [
+   "inez: Start with the picture. Then go next door and stand where he's lying."
+  ]
+ },
+ "report": {
+  "before": "inez: So he had it done to order. With a *deposit*.",
+  "witness": "inez: Then the painter's our man. That's convenient. I don't like convenient.",
+  "arranged": "inez: He was posed. Like a bowl of fruit.",
+  "fell": "inez: With a dry floor and somebody else's hat.",
+  "amory": "inez: He brought it in himself, and asked for a receipt.",
+  "hale": "inez: He can't afford turpentine. If he'd killed a dealer, he'd have taken the till."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "DEALER HELD: DEATH \"PAINTED TO ORDER\"",
+   "press": "Mr Julius Amory was charged yesterday with the murder of his partner, Mr Edgar Fell. The court will be asked to look at a picture. Its painter, Mr L. Hale, has had offers for it from three collectors and a pudding manufacturer.",
+   "line": "In Exchange Street he noticed that the paint was dry.",
+   "after": [
+    "add k_standing 1",
+    "set k_hale_free"
+   ]
+  },
+  "collapse": {
+   "title": "GALLERY TO REOPEN",
+   "press": "Mr Julius Amory has received an apology. The firm will hold its usual sale on Thursday. The picture known as \"The Understain\" has been withdrawn by its owner.",
+   "line": "In Exchange Street he knew what he liked, and could not say why.",
+   "after": [
+    "add k_standing -1",
+    "set k_amory_free"
+   ]
+  },
+  "wrong": {
+   "title": "PAINTER CHARGED IN GALLERY DEATH",
+   "press": "An arrest has been made in the matter of Mr Edgar Fell. Mr J. Amory, the surviving partner, said that there had always been something about the boy's work. He has bought the rest of it.",
+   "line": "In Exchange Street he admired the frame.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_amory_free"
+   ]
+  },
+  "open": {
+   "title": "A FALL IN EXCHANGE STREET",
+   "press": "Mr Edgar Fell died last Thursday on his own stairs. A curious old painting said to resemble the scene was the talk of the trade for a day. Miss C. Wray has gone on cleaning it, \"to see if there's anyone else\".",
+   "line": "In Exchange Street he left a man hanging.",
+   "after": [
+    "set k_amory_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Understain",
+ "subtitle": "Wray and Daughter, picture restorers",
+ "clock": "10:10",
+ "card": "Under two coats of brown varnish and a bad sunset, Cosima Wray found a dead man at the foot of a spiral stair. She thought it was rather good. Then she saw the newspaper. It had happened last Thursday.",
+ "start_scene": "wray_studio",
+ "recon": {
+  "scene": "fell_gallery",
+  "truth": {
+   "who": "amory",
+   "door": "shop",
+   "weapon": "behind",
+   "after": "pose"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who did it?",
+    "options": [
+     [
+      "hale",
+      "Linus Hale"
+     ],
+     [
+      "cosima",
+      "Miss Wray"
+     ],
+     [
+      "amory",
+      "Julius Amory"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Where did it happen?",
+    "options": [
+     [
+      "stair",
+      "On the stairs"
+     ],
+     [
+      "shop",
+      "At his desk, with his back turned"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "How?",
+    "options": [
+     [
+      "fell",
+      "He fell"
+     ],
+     [
+      "behind",
+      "Hit from behind"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And the picture?",
+    "options": [
+     [
+      "drawn",
+      "Drawn from the body, afterwards"
+     ],
+     [
+      "pose",
+      "Painted first. The body was laid out to match"
+     ],
+     [
+      "chance",
+      "Chance"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "hale"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "The painter does it. He's right-handed. All the shading in that sale book leans the other way, and so did the sketch he was sent."
+   },
+   {
+    "when": {
+     "who": "cosima"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "She does it, and then finds it herself, and rings us up. She'd never sold him a thing. It isn't her lots on that list."
+   },
+   {
+    "when": {
+     "door": "stair"
+    },
+    "beat": 0,
+    "show": "glass",
+    "text": "He comes down in the dark, and he drops the lamp. There's a pint of oil in a lamp. The floor's as dry as a biscuit."
+   },
+   {
+    "when": {
+     "weapon": "fell"
+    },
+    "beat": 1,
+    "show": "stair",
+    "text": "He falls, and he hits the left side of his head on a stair that's on his right."
+   },
+   {
+    "when": {
+     "after": "drawn"
+    },
+    "beat": 2,
+    "show": "stair",
+    "text": "Somebody draws what's there. But there are all the spindles, and in the picture there's one missing. It was mended on the 2nd."
+   },
+   {
+    "when": {
+     "after": "chance"
+    },
+    "beat": 2,
+    "show": "hat",
+    "text": "It's chance. So a man who takes a seven and a half has died in a size seven, exactly where the painter had put it."
+   }
+  ],
+  "paths": {
+   "stair": [
+    [
+     2.0,
+     0,
+     1.2
+    ],
+    [
+     1.6,
+     0,
+     0.4
+    ],
+    [
+     1.5,
+     0,
+     -0.4
+    ]
+   ],
+   "shop": [
+    [
+     -3.0,
+     0,
+     1.4
+    ],
+    [
+     -1.8,
+     0,
+     0.2
+    ],
+    [
+     -1.2,
+     0,
+     -1.8
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "hale": "stand",
+   "cosima": "cross",
+   "amory": "clasp"
+  },
+  "sounds": {
+   "pose": "put_down",
+   "drawn": "scribble",
+   "chance": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     1.0,
+     1.8,
+     2.2
+    ],
+    "look": [
+     -1.0,
+     1.0,
+     -0.8
+    ]
+   },
+   {
+    "cam": [
+     0.6,
+     1.6,
+     -0.6
+    ],
+    "look": [
+     -1.3,
+     1.0,
+     -2.2
+    ]
+   },
+   {
+    "cam": [
+     -0.4,
+     1.9,
+     0.9
+    ],
+    "look": [
+     1.7,
+     0.4,
+     -0.9
+    ]
+   }
+  ],
+  "marks": {
+   "book": [
+    [
+     -0.9,
+     1.4,
+     -1.9
+    ],
+    [
+     -1.6,
+     0.76,
+     -2.7
+    ]
+   ],
+   "glass": [
+    [
+     0.4,
+     1.3,
+     0.1
+    ],
+    [
+     1.35,
+     0,
+     -0.9
+    ]
+   ],
+   "stair": [
+    [
+     0.7,
+     1.6,
+     0.3
+    ],
+    [
+     2.7,
+     1.1,
+     -1.9
+    ]
+   ],
+   "hat": [
+    [
+     1.2,
+     1.0,
+     0.6
+    ],
+    [
+     1.95,
+     0.05,
+     -0.25
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. He hits him at the desk, and he takes his time over the rest. The arm, the watch, the lamp out of the store. He gets down on his knees to put the hat right. He's got the sketch in his other hand, to check.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "fell_gallery",
+  "accusable": [
+   [
+    "amory",
+    "Julius Amory"
+   ],
+   [
+    "hale",
+    "Linus Hale"
+   ],
+   [
+    "cosima",
+    "Cosima Wray"
+   ],
+   [
+    "nobody",
+    "\"He fell. Put the hammer down.\""
+   ]
+  ],
+  "charge": {
+   "amory": {
+    "elements": [
+     "method",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "method",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "a_x_hard",
+    "name": "A dead man, six weeks dry",
+    "against": [
+     "amory"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": "note:a_hard"
+   },
+   {
+    "id": "a_x_rail",
+    "name": "One spindle, mended on the 2nd",
+    "against": [
+     "amory"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": [
+     "note:a_rail",
+     "note:a_joiner"
+    ]
+   },
+   {
+    "id": "a_x_pose",
+    "name": "A borrowed hat, and a lamp with no oil in it",
+    "against": [
+     "amory"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": [
+     "note:a_hat",
+     "note:a_lamp"
+    ]
+   },
+   {
+    "id": "a_x_match",
+    "name": "The picture, and the photograph",
+    "against": [
+     "hale"
+    ],
+    "proves": [
+     "method",
+     "motive"
+    ],
+    "when": "note:a_match"
+   },
+   {
+    "id": "a_x_twenty",
+    "name": "Twenty guineas, for a dead man",
+    "against": [
+     "hale"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:a_paid"
+   },
+   {
+    "id": "a_x_sketch",
+    "name": "Two sketches, both shaded by a left-handed man",
+    "against": [
+     "amory"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": [
+     "note:a_sketch",
+     "note:a_left"
+    ]
+   },
+   {
+    "id": "a_x_corner",
+    "name": "\"The bottom left-hand corner first\"",
+    "against": [
+     "amory"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:a_corner"
+   },
+   {
+    "id": "a_x_said",
+    "name": "\"Under the rocks.\" He'd never looked at it",
+    "against": [
+     "amory"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:a_said"
+   },
+   {
+    "id": "a_x_copies",
+    "name": "Four lots, sold as right, and wrong",
+    "against": [
+     "amory"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:a_copies",
+    "tainted_when": [
+     "act:picked_safe",
+     "act:pickpocket"
+    ],
+    "challenge": {
+     "q": "That was in my partner's safe. How did you come by it?",
+     "truth": "\"I opened it.\" He's right to object, and he does it beautifully. The list goes back in the safe.",
+     "lie": "\"It was open.\" It passes. There's a clock ticking, and nobody looks at me.",
+     "caught": "\"The boy locks it every night,\" says Miss Wray. \"I've heard him do it, through the wall. He *sings*.\"",
+     "caught_when": "fsafe_open"
+    }
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "amory",
+  "words": {
+   "ask": "I bring the gavel down. It's louder than I'd meant. Everybody looks at the floor by the stairs, and then at anything else. \"Lot one,\" says Rook.",
+   "wait": "Not yet.",
+   "put": "What do you put up?",
+   "done": "Sold.",
+   "cross": "Mr Amory holds it up to the light, and is sorry about %s.\\n\\n\"%s\"",
+   "lie": "Lie, with a straight face"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_amory 8",
+  "add nerve_hale 9"
+ ]
+}

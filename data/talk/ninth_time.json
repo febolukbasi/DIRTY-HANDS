@@ -173,6 +173,22 @@
      "leonard: I'm sure it means something. Things did, around him."
     ]
    }
+  },
+  "wrong": {
+   "m_wax": {
+    "lines": [
+     "silas: The catch was jammed. Somebody had packed it with chewing gum.",
+     {
+      "t": "leonard: Wax. Gum gives.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "leonard: ... I'd imagine. I'm not a mechanical man.",
+      "jot": "m_said_wax",
+      "tell": "swallow"
+     }
+    ]
+   }
   }
  },
  "lottie": {

@@ -1,0 +1,36 @@
+{
+ "name": "Cosima Wray",
+ "voice": "alto_dry",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.65,
+  "skin": "#d6ae96",
+  "age": 0.55,
+  "width": 0.95,
+  "cheek": 1.08,
+  "nose": 1.15,
+  "jaw": 1.0,
+  "hair": "topbun",
+  "hair_c": "#8a5a3a",
+  "brow_thick": 0.5,
+  "iris": "#5a7a6a",
+  "curl": 0.6,
+  "glasses": true,
+  "outfit": {
+   "kind": "dress",
+   "color": "#5e6a5c",
+   "length": 0.3,
+   "legs": "#2c2a28",
+   "shoes": "#2a2420",
+   "apron": "#a49c86"
+  }
+ },
+ "noticed": [
+  "Don't move. No. It's gone.",
+  "You've had that nose repaired. It's good work.",
+  "There's always something underneath."
+ ]
+}

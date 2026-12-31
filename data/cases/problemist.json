@@ -18,7 +18,8 @@
   "pr_barred": "Committee minutes. \"Miss Marr's application for the first team was declined, for the third time. Shaw, Crale, Vane.\"",
   "pr_book": "Pike's own scorebook. He has everyone he plays sign for the result. The last three signatures are Shaw, Crale and Vane. The dates are the nights they died.",
   "pr_snap": "I told Pike that it didn't count. His hand went flat on the board, and every single piece jumped.",
-  "g_misprint": "A letter to the chess column, unsigned. \"Sir: the late Mr Alder's last game is recorded wrongly. He did not resign. He was interrupted. I was present. It is a small thing, but it is the only record that he has.\""
+  "g_misprint": "A letter to the chess column, unsigned. \"Sir: the late Mr Alder's last game is recorded wrongly. He did not resign. He was interrupted. I was present. It is a small thing, but it is the only record that he has.\"",
+  "pr_corrected": "I told Pike that Dr Vane had stopped in a drawn position. \"It was mate,\" he said. \"He put his king down.\" Then he offered me a biscuit."
  },
  "conclusions": [
   {
@@ -101,7 +102,8 @@
     "pr_struck",
     "pr_sheets",
     "pr_book",
-    "pr_played"
+    "pr_played",
+    "pr_corrected"
    ],
    "true": true,
    "essential": true

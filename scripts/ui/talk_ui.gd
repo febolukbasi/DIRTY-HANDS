@@ -154,6 +154,7 @@ func _menu() -> void:
 			list.add_child(Look.choice(label, 29, func() -> void: _ask(tp), "hand", Look.INK, w))
 		if not State.data.notes.is_empty():
 			list.add_child(Look.choice("Show them something from the notebook...", 26, func() -> void: game.notebook.open(true), "hand", Look.FADED, w))
+			list.add_child(Look.choice("Read them a note, and get it wrong...", 26, func() -> void: game.notebook.open(true, true), "hand", Look.FADED, w))
 	list.add_child(Look.choice("That's all, for now.", 26, finish, "hand", Look.FADED, w))
 	sheet.visible = true
 	sheet.reset_size()
@@ -181,8 +182,8 @@ func _ask(tp: Dictionary) -> void:
 	_play(lines)
 
 
-func present(note: String) -> void:
-	_play(talk.show(note))
+func present(note: String, wrongly: bool = false) -> void:
+	_play(talk.wrong(note) if wrongly else talk.show(note))
 
 
 func finish(back: bool = true) -> void:

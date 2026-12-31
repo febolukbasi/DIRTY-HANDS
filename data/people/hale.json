@@ -1,0 +1,35 @@
+{
+ "name": "Linus Hale",
+ "voice": "tenor_young",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.84,
+  "skin": "#dcbaa6",
+  "age": 0.18,
+  "width": 0.86,
+  "jaw": 0.94,
+  "cheek": 1.14,
+  "nose": 1.12,
+  "hair": "messy",
+  "hair_c": "#4a3a2a",
+  "brow_thick": 0.4,
+  "iris": "#6a7a8a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#5a5040",
+   "legs": "#3a3830",
+   "shirt": "#b8b2a0",
+   "tie": "#7a4a2a",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "You've got an interesting forehead.",
+  "Is it the paint? It doesn't come off.",
+  "I was better looking in the picture."
+ ]
+}

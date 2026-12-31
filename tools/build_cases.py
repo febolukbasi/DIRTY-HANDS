@@ -144,9 +144,9 @@ def talk(lines,out,hdr):
         elif ln.startswith('>'):
             p=flds(ln[1:]); w=p[0].split()
             if w[0]=='ask': q=opts(p[2:]); top={"id":w[1],"ask":p[1],**q,"lines":[]}; t['topics'].append(top); dst=top['lines']
-            elif w[0]=='show':
+            elif w[0] in('show','wrong'):
                 q=opts(p[1:]); e={**q,"lines":[]}; dst=e['lines']
-                for n in w[1:]: t['show'][n]=e
+                for n in w[1:]: t.setdefault(w[0],{})[n]=e
             elif w[0]=='fallback': dst=t['fallback'].setdefault(w[1],[])
             elif w[0] in('open','again'): dst=t[w[0]]
             else: die('talk '+ln)

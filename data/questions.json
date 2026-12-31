@@ -17,6 +17,8 @@
 "tuesday":{"q":{"acc":"Are these accidents?","how":"How was it done?","why":"Who needs an accident?","who":"So who is it?"},"end":"The chart, at the Vesper Mutual. Ask for the quarterly meeting."},
 "understudy":{"q":{"which":"Is it him?","what":"What's wrong with this picture?","why":"What did somebody get out of it?","who":"So who is it?"},"end":"The tour bell, at the Guest Walk."},
 "problemist":{"q":{"games":"Who were they playing?","howgood":"How good is he?","why":"What's he want from them?","who":"So who is it?"},"end":"The president's bell, at the chess club. Or I could just sit down and play him."},
+"understain":{"q":{"when":"How old's the paint?","body":"What's wrong with the way he's lying?","who":"Who wanted this picture found?"},"end":"The gavel, on the desk in the gallery."},
+"dead_air":{"q":{"voice":"What's wrong with the programme?","time":"When did he really die?","who":"Who could have done that, and nobody notice?"},"end":"The control desk, in studio two. There's a red light."},
 "ch2":{"q":{"in":"How did he get in?","did":"What happened in that hour?","why":"Why her?","who":"Is it him, this time?"},"end":"The coroner's register. Sign it, and open the inquest."},
 "ch3":{"q":{"gone":"Where did page 212 go?","said":"What did it say?","who":"Who wanted it gone?","dell":"What did Della find?"},"end":"The stamp and the bell, in Records. Call the inquiry."},
 "ch4":{"q":{"did":"Who sat here with him?","boy":"What about the boy?","knows":"How does he know what I'll do?"},"end":"The remand book, in the cells."},

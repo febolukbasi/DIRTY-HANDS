@@ -225,6 +225,16 @@
    "id": "pockets",
    "label": "Mercer Street. Somebody else's coat",
    "blurb": "Five pockets, five confessions. One of them's bad."
+  },
+  {
+   "id": "understain",
+   "label": "Exchange Street. A picture of it",
+   "blurb": "There's a photograph, and there's an oil painting. Rook's written \"which came first?\" and underlined it."
+  },
+  {
+   "id": "dead_air",
+   "label": "2VR. Good evening, Vesper",
+   "blurb": "He died at half past eight. Rook heard him say good night at ten."
   }
  ],
  "radio": [
@@ -647,6 +657,16 @@
   {
    "t": "I don't hold with obituaries. They only ever tell you about people when it's too late to be nice to them.",
    "by": "\"STILL HERE\", aged 91"
+  },
+  {
+   "case": "understain",
+   "t": "I have scraped a corner of the picture in our hall. There was nothing under it. There is now nothing on top of it either.",
+   "by": "\"REGRETFUL\", The Crescent"
+  },
+  {
+   "case": "dead_air",
+   "t": "Mr Quane told me to wrap up warm. I should like to know who it was that I did it for.",
+   "by": "(Mrs) V. Orrin, Gannet Row"
   }
  ]
 }

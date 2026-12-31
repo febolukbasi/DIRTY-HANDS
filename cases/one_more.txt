@@ -21,10 +21,11 @@ o_plaster: Dora's plastering: a trowel in the housekeeping cupboard, two years d
 o_bruise: A photograph of the wedding. The bride's got her gloves on indoors, and she's holding one wrist.
 o_search: Edwin has a private detective's card in his pocketbook. "Re: whereabouts of wife."
 o_edwin_wants: It was Edwin who had his mother write to us.
+o_cat: I told Dora that I supposed the second tray was for the cat. "She has the fish on a Friday," she said. They haven't got a cat.
 @concl
 room | windows | *! | o_five o_four o_paper o_warm o_scrape o_curtain | There's a fifth room upstairs. Somebody has papered over the way in.
 box_room | windows | | o_five o_four o_plaster | A box room, boarded up for the draughts. Every house has one.
-clara | who_takes | *! | o_tray o_accounts o_letter o_books o_curtain | Clara Hallam never left. She's behind the bookcase, and she's running the house.
+clara | who_takes | *! | o_tray o_accounts o_letter o_books o_curtain o_cat | Clara Hallam never left. She's behind the bookcase, and she's running the house.
 dora | who_takes | | o_tray o_books o_plaster | The housekeeper's been helping herself.
 hiding | why | *! | o_bruise o_edwin o_search o_edwin_wants o_letter | She's not a prisoner. She's hiding from her husband, and he's hired us to find her.
 held | why | | o_edwin o_paper o_plaster | They've walled her in.
@@ -139,6 +140,11 @@ dora: You'll want to get on.
 dora: I'm sure I couldn't say.
 > show *
 dora: I'll put that back where it goes, shall I?
+> wrong o_tray
+silas: Two trays. One for Mrs Hallam, and I suppose the other's for the cat.
+dora: She has the fish on a Friday, and she won't have it with bones in. {tell blink_fast}
+silas: The cat.
+dora: ... Yes. {jot o_cat} {tell hand_still}
 @talk clara nolawyer
 > open
 clara: You pulled "Sermons". ... Did he send you?

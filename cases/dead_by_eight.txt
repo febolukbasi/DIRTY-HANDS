@@ -22,10 +22,11 @@ t_hugh_tea: Hugh called at four, to have it out. He stood the whole time. He nev
 t_hugh_shop: Penrose sells rat paste. The book's signed for each tin. No Tull in it this year.
 t_hugh_sale: A tin of rat paste gone from Penrose's shelf at the last stock-take.
 t_blue: The antidote's a blue pigment, says the book. Any hospital has it. If they know what to ask for.
+t_nine: I read Tull the sum in the margin, and called it fourteen stone. "Nine," he said. He's fourteen. I've seen his chair.
 @concl
 own_cup | whose_cup | *! | t_cups t_sugar t_coral_sugar t_dose | He drank his wife's tea. Whatever was in it was for her.
 his_cup | whose_cup | | t_cups t_hugh_tea t_love | It was meant for him. It found him.
-himself | who_mixed | *! | t_book t_dose t_tin t_gloves t_diary | Tull measured it out himself.
+himself | who_mixed | *! | t_book t_dose t_tin t_gloves t_diary t_nine | Tull measured it out himself.
 chemist | who_mixed | | t_love t_hugh_sale t_twice t_hugh_tea | The chemist did it. He had the tin, the reason and the afternoon.
 wife | who_mixed | | t_cups t_love t_coral_sugar | Coral poured.
 planned | why_call | *! | t_typed t_twice t_diary t_hugh_tea | He'd written the accusation before the tea was made. First it was her death he was going to pin on Hugh. Now it's his.
@@ -95,6 +96,10 @@ tull: That's private. That's... a man may do sums. {tell breath_hold}
 tull: I type in the mornings. It might have said anything, at a quarter past eleven. {tell swallow}
 > show *
 tull: Put it with my statement.
+> wrong t_dose
+silas: There's a sum in your library book. It's the dose for somebody of fourteen stone.
+tull: Nine. I checked it twice. {tell blink_fast}
+tull: ... Fourteen. Yes. I'm fourteen. He'd have done it for fourteen. {jot t_nine} {tell swallow}
 @talk coral nerve=12
 > open
 coral: I'm ironing. He'll want a shirt, for the hospital. He won't let them take him.

@@ -1,0 +1,381 @@
+# SPOILERS. Julius Amory had Linus Hale paint "a dead man at the foot of a stair" six weeks ago, killed Edgar Fell last Thursday, and laid him out to match. He had the picture painted over and sent to be cleaned, so that it would be found and the painter hanged for it: only somebody who'd seen the body could have painted it. But oil paint takes weeks to go hard. The picture came first.
+# Guest trace: g_second. Repair docket: a client asked for a second chair to be painted INTO an interior, opposite the lady.
+@case
+title: The Understain
+subtitle: Wray and Daughter, picture restorers
+clock: 10:10
+start: wray_studio
+card: Under two coats of brown varnish and a bad sunset, Cosima Wray found a dead man at the foot of a spiral stair. She thought it was rather good. Then she saw the newspaper. It had happened last Thursday.
+@notes
+a_match: The picture and the police photograph. Same stair, same man, same arm flung out. Even the hat's in the same place. Nobody dies that neatly.
+a_hard: Miss Wray's scraper won't mark the dead man. The sunset on top comes off like butter. "That's six weeks old underneath, at the least. Oil doesn't hurry."
+a_rail: In the picture there's a spindle missing from the stair, the fourth one up. On the real stair there isn't.
+a_joiner: Joiner's bill, on the gallery spike. "To one new spindle, fourth up. Fitted the 2nd." Fell died on the 19th.
+a_paid: Hale's rent book. Nothing, nothing, nothing, and then on the 8th of last month, twenty guineas. "Dead man on stairs. In the old style. (!)"
+a_watch: In the picture, his watch says ten past four. In the photograph, his watch says ten past four. It's going now. Nothing's broken. Somebody pulled the pin out, and set it.
+a_hat: The hat in the photograph's a size seven. The rest of Fell's hats, on the pegs, are seven and a half.
+a_lamp: Broken lamp glass at the foot of the stair, and a clean dry floor. A lamp's got a pint of oil in it.
+a_wound: One blow, behind the left ear, says Bunny. The stairs are on his right.
+a_corner: Amory asked for the picture to be cleaned "in the bottom left-hand corner first". That's where the dead man was.
+a_sketch: The sketch that came with the order. Pencil, no name. All the shading leans the wrong way: it's a left-handed man's.
+a_left: Amory's sale book. He shades in the little pictures by the lots. It all leans the wrong way.
+a_copies: Fell's list, in his own hand. "Sold as right, and wrong: lots 4, 9, 17, 22. All J.A.'s. Ask him Thursday."
+a_hale: Hale never saw who'd ordered it. It came by post. He was told to use Fell's own stair, as "a picturesque example", and shown it by the shop boy.
+a_said: I told Amory that the dead man had been under a seascape. "A sunset," he said. "In the corner, under the rocks." He'd told Miss Wray he'd never looked at it.
+g_second: Miss Wray's docket book. "Interior, lady seated. Client asks for a second chair to be painted in, opposite hers. Would not say why. Kept turning his head to hear me scrape. Declined."
+@concl
+before | when | *! | a_hard a_rail a_joiner a_paid | It was painted weeks before he died. It isn't a picture of a murder. It's a plan of one.
+witness | when | | a_match a_watch a_hat | Whoever painted it had seen the body. He'd have had to be there.
+arranged | body | *! | a_match a_watch a_hat a_lamp a_wound | He didn't fall. Somebody killed him, and then laid him out to look like the picture.
+fell | body | | a_lamp a_rail | He fell down his own stairs in the dark, with a lamp in his hand.
+amory | who | *! | a_corner a_sketch a_left a_copies a_said | Julius Amory ordered it, and copied it, and sent it to be found. The painter was meant to hang for it.
+hale | who | | a_paid a_match a_hale | Hale painted it, and Hale did it. He was proud of it.
+@hints
+when: Ask her how long paint takes to dry. I did. I was there twenty minutes.;;Look at the stairs. Then look at the stairs in the picture.
+body: If you'd broken a lamp, what would you be standing in?;;He's got four hats on those pegs. Try one on.
+who: Somebody wanted this found. Who told her where to start?;;Compare the shading. No, with the other one. In the sale book.
+none: Start with the picture. Then go next door and stand where he's lying.
+@report
+before: So he had it done to order. With a *deposit*.
+witness: Then the painter's our man. That's convenient. I don't like convenient.
+arranged: He was posed. Like a bowl of fruit.
+fell: With a dry floor and somebody else's hat.
+amory: He brought it in himself, and asked for a receipt.
+hale: He can't afford turpentine. If he'd killed a dealer, he'd have taken the till.
+@talk cosima nerve=99 nolawyer
+> open
+cosima: Mind the wet one. Cosima Wray. I'm the Daughter. Wray's upstairs, he's ninety, he's asleep in a cardinal.
+silas: In a cardinal.
+cosima: The robe. It's warm. Come and see my dead man.
+> again
+cosima: I've left him uncovered. It seemed rude not to.
+> ask him | How did you find him?
+cosima: It came in as a sunset. "View of the Strand", if you please, by nobody. I started where I was told, and I got a shoe. {tell lean_forward}
+cosima: You don't get many shoes in a sunset.
+> ask old | How old is it?
+cosima: It's pretending to be 1780. That's a varnish, and some soot, and a lot of cheek. But I'll tell you what I can't get over. {tell breath_hold}
+cosima: The sunset's soft. I could spread it on toast. But *he's* hard. Six weeks, at the least. Oil doesn't hurry for anybody. {jot a_hard}
+> ask corner | Who told you where to start?
+cosima: Mr Amory. He brought it in on the Monday. "The bottom left-hand corner first, if you'd be so good." They don't, as a rule. They generally say "carefully". {jot a_corner}
+>> silence
+cosima: ... He watched me write it down. He asked if I could manage it by Wednesday. {tell worry}
+> ask amory | Had he looked at it?
+cosima: He said he hadn't. He said he'd bought it in a job lot, for the frame. It's not much of a frame.
+> ask odd | Do people ask you for odd things?
+cosima: They ask me to take out husbands. That's most of it. And there was one who wanted something put *in*. It's in the docket book. I didn't care for him. I couldn't tell you why. He was so polite.
+> fallback charm
+cosima: You've got lovely bones. I'd have to take off a good deal to get to them.
+> fallback provoke
+cosima: I've been shouted at by a bishop. It was over a nipple.
+> fallback flatter
+cosima: It's only cotton wool and patience.
+> fallback silence
+cosima: That's nice. Most people talk when they see me with a scalpel.
+> fallback lie
+cosima: There's something under that. I'd need a swab.
+> show a_rail a_joiner
+cosima: There's a spindle out! I thought he'd got lazy. ... So it's a picture of how it *was*. {tell breath_hold}
+> show a_copies
+cosima: Lot nine? I cleaned lot nine. I said to him, this is very *fresh*. He said it had been kept out of the light.
+> show *
+cosima: Hold it up to the window. No. It doesn't say anything to me.
+@talk hale nerve=9 lawyer="I want a solicitor. I can't pay him. I could *draw* him."
+> open
+hale: I didn't do it. I did *do* it. I did the picture. I didn't do *it*.
+silas: Mr Hale.
+hale: Linus. Please don't touch the stove. It isn't lit, but I like to pretend.
+> again
+hale: Do you think they'll let me have it back? It's the only thing I've ever sold.
+> ask order | Who asked you for it?
+hale: It came in the post. "A dead man at the foot of a stair, in the old style." Twenty guineas! I'd have done a dead *horse*. I never saw who. {jot a_hale} {tell shoulders_up}
+hale: It said to use Mr Fell's stair, as it was picturesque. The boy let me in. I gave him a drawing of his sister.
+> ask when | When did you paint it?
+hale: Last month. I had it done by the 14th, and somebody sent a van. It's in the rent book, I write everything in there. I've got more rent book than rent.
+> ask thursday | Where were you on Thursday?
+hale: Here. In bed, in my coat. I've nobody to say so. {tell worry} I've got a mouse.
+>> provoke | ask: You drew a dead man, and there he is. Dead.
+hale: I *know*! {tell breath_hold} I saw it in the paper. I thought, that's my arm. I was *pleased* with that arm.
+> ask model | Who sat for him?
+hale: Me. In the mirror, on the floor. It's my watch, too. Well, it was my watch. I put it at ten past four as that's when the light went. {tell smile_late} {do set hale_watch}
+> fallback charm
+hale: Would you like a drawing? I could do you in charcoal, there's plenty of that.
+> fallback provoke
+hale: I've been told. I've been told by *critics*.
+> fallback flatter
+hale: Did you see the shoe? Everybody goes for the arm, but it's the *shoe*.
+> fallback silence
+hale: ... Would you mind holding that? That's a wonderful line, from the ear.
+> fallback lie
+hale: Is that a way of saying you didn't like it?
+> show a_sketch
+hale: That's what he sent. I remember that it made my wrist hurt to look at. It's all the wrong way round. {tell lean_forward}
+> show a_hard
+hale: Lead white, and a bit of cobalt. It'd be like *iron* by now. Is that good? Is that good for me?
+> show *
+hale: I've only got the one lamp. Would you read it out?
+@talk amory nerve=8 lawyer="My solicitor buys from me. He'll be along."
+> open
+amory: Julius Amory. Fell and Amory. Amory, now, I suppose. One hasn't had the heart to ring the signwriter.
+> again
+amory: You've arrested the boy, I take it? No? You're very thorough.
+> ask fell | Tell me about Mr Fell.
+amory: Edgar had an eye. I had the ear. He found the pictures, and I found the people. Twenty-two years. {tell eyes_away}
+> ask picture | The picture. Where did you get it?
+amory: A job lot. I bought it for the frame. I don't believe I ever looked at it. {tell hand_still} {lie .6}
+silas: But you'd like her to begin in the corner.
+amory: It looked *dirty* there. {tell swallow} {lie .5}
+> ask hale | You think that Hale did it.
+amory: How else would he know? It's all there. The hat, the watch, the poor man's arm. He must have stood over him with a *sketchbook*. {tell lean_forward}
+amory: They're like that. One's heard of cases. {lie .5}
+> ask thursday | Where were you on Thursday, at ten past four?
+amory: At the Exchange, with eleven other people. I made a point of it. ... I make a point of it every Thursday. {tell swallow} {do set amory_alibi}
+>> silence
+amory: You'll find that they all remember. I dropped a tray. {tell smile_late} {lie .4}
+> ask copies | Lots four, nine, seventeen and twenty-two. | when: note:a_copies
+amory: ... Edgar was tired. He saw fakes everywhere, at the end. He'd have said that you were one. {tell breath_hold} {lie .7}
+> ask left | Would you sign this for me? | when: note:a_sketch | do: set amory_left; note a_left
+amory: With pleasure. What is it? {tell smile_late}
+silas: It's a blank sheet. I only wanted to see which hand you'd use.
+> fallback charm
+amory: You're wasted on the police. Do you know anyone who collects?
+> fallback provoke
+amory: I've been called a crook by better men. They've generally wanted a discount.
+> fallback flatter
+amory: One has a certain feeling for people. It's the same as for porcelain.
+> fallback silence
+amory: Quite. ... It's a good quiet, that. Early, I'd say.
+> fallback lie
+amory: I've sold too many of those to buy one.
+> show a_hard
+amory: Miss Wray's very gifted. But she's a *cleaner*. {tell swallow}
+> show a_hat
+amory: He must have borrowed it. {tell hand_still} {lie .7}
+> show *
+amory: It has no provenance, Mr Crane.
+> wrong a_corner
+silas: So there he was, all that time, under a seascape.
+amory: A sunset. In the corner, under the rocks. {tell hand_still}
+silas: I thought you'd never looked at it.
+amory: ... She'll have described it to me. {jot a_said} {tell swallow} {lie .6}
+@talk inez
+> open
+inez: I've got a dead man, and an oil painting of him. I've got the wrong one on the slab.
+silas: Who's saying what?
+inez: The partner says it's the painter. The painter says it's the best thing he ever did. She says I'm standing in her light.
+> again
+inez: I asked how much it was worth. She said it depends who hangs.
+> ask case | What do we know about Thursday?
+inez: Edgar Fell, picture dealer, sixty. The shop boy found him at six, at the foot of his own stairs. Watch at ten past four. Bunny gives it the whole afternoon, he'd not be tied down. The gallery's through there. It's just as it was, bar him.
+> ask bunny | What did Bunny say about the head?
+inez: One blow, behind the left ear. But the stairs would've been on his right. Bunny says that he'd have needed to fall *up*. {jot a_wound}
+> ask hint | What would you do? | hint
+> ask report | This is what I think. | report
+> ask end | I'd like everybody in the gallery.
+inez: There's a gavel on the desk. It's what they'd do for a chair.
+> fallback charm
+inez: You can have that framed.
+> fallback provoke
+inez: I'll have *you* framed.
+> fallback flatter
+inez: Is that oil, or just varnish?
+> fallback silence
+inez: Landscape. With idiot.
+> fallback lie
+inez: School of Crane. It's a copy.
+> show *
+inez: Put it with the others. And don't lean on the cardinal.
+@person cosima Cosima Wray | alto_dry | cross
+{"sex":"f","h":1.65,"skin":"#d6ae96","age":0.55,"width":0.95,"cheek":1.08,"nose":1.15,"jaw":1.0,"hair":"topbun","hair_c":"#8a5a3a","brow_thick":0.5,"iris":"#5a7a6a","curl":0.6,"glasses":true,"outfit":{"kind":"dress","color":"#5e6a5c","length":0.3,"legs":"#2c2a28","shoes":"#2a2420","apron":"#a49c86"}}
+Don't move. No. It's gone.;;You've had that nose repaired. It's good work.;;There's always something underneath.
+@person hale Linus Hale | tenor_young | stand
+{"sex":"m","h":1.84,"skin":"#dcbaa6","age":0.18,"width":0.86,"jaw":0.94,"cheek":1.14,"nose":1.12,"hair":"messy","hair_c":"#4a3a2a","brow_thick":0.4,"iris":"#6a7a8a","curl":0.5,"outfit":{"kind":"jacket","color":"#5a5040","legs":"#3a3830","shirt":"#b8b2a0","tie":"#7a4a2a","buttons":2}}
+You've got an interesting forehead.;;Is it the paint? It doesn't come off.;;I was better looking in the picture.
+@person amory Julius Amory | tenor_smooth | clasp
+{"sex":"m","h":1.77,"skin":"#d4a890","age":0.58,"width":1.0,"jaw":1.02,"nose":1.1,"fat":0.25,"hair":"slick","hair_c":"#c4beb2","brow_thick":0.35,"iris":"#4a5a5a","curl":0.35,"outfit":{"kind":"coat","color":"#3a2a3a","length":0.36,"legs":"#28242c","shirt":"#dcd6c8","tie":"#a07a3a"}}
+You're looking for the signature. It's generally at the bottom.;;Seen anything that you like?;;I'm told that I photograph well.
+@scene wray_studio
+name Wray and Daughter, the studio
+ambience rain_roof
+music parlor
+floor_sound wood
+spawn 3.0,1.9,50
+from fell_gallery 3.6,0.6,80
+enter silas: Turpentine, cotton wool, and forty faces turned to the wall. It's like the green room at a wake.
+env sky=#6a7680 ambient=#66645c ambient_energy=0.6 fog=0.016 fog_color=#d0ccb8 exposure=1.05
+room 0,0 8.6x6.0 h=3.4 wall=plaster_cream floor=floor_wood ceil=wood_pale dado=wood_mid
+open n -1.6 fill=window_factory
+open n 1.6 fill=window_factory
+open e 0.6 fill=door id=to_gallery
+ name The gallery door
+ use Go next door, to Fell and Amory | do: goto fell_gallery; time 1 | sound: open
+lamp 0,2.6,0.4 e=3.6 r=8
+lamp 2.8,2.4,2.2 e=2.2 r=4.5
+lamp -2.6,2.0,-0.6 e=2.6 r=4.5 c=#ffe2b8
+lamp_ceiling 0,3.4,0.4
+easel_x -2.4,0,-0.9 rot=30
+pic -2.38,1.06,-0.86 name=understain w=0.98 h=0.735 rot=30 id=picture
+ name "View of the Strand"
+ fixed
+ look It's a sunset, and not a good one. In the bottom left-hand corner she's cleaned a window in it, the size of a tea tray. There's a stair in there. There's a man at the bottom of it.
+ d -0.24,0.33,0.03,0.09 note a_rail
+ d -0.08,0.13,0.03,0.09 note a_watch | when: held_photo
+ use Hold the police photograph up beside it | when: held_photo; !note:a_match | do: note a_match
+workbench -0.4,0,-2.3 id=bench
+stepladder 3.6,0,-2.3 rot=-40
+d_jam -0.9,0.865,-2.3 rot=20
+book_stack 0.1,0.865,-2.4 rot=15
+clipboard 0.25,0.865,-2.12 rot=-12 id=photo
+ name The police photograph
+ look Odile's. Edgar Fell, face up, at the foot of his stairs. She's got the light just right. She always does.
+ d 0.03,0,0.04,0.09 note a_hat | when: held_hats
+ledger -0.62,0.865,-2.12 rot=8 id=dockets
+ name The docket book
+ look Every picture that's come in, and what's been done to it. "Husband removed." "Husband removed." "Husband put back."
+ open Read back through it | note g_second
+paper_sheet -2.0,0.555,1.6 rot=-15 s=0.7 id=order
+ name The order for the picture
+ look Typed. "One dead man, at the foot of a stair. In the old style. Sketch enclosed." The sketch's pinned to it.
+ d 0,0,0.02,0.2 note a_sketch
+tea_table -2.0,0,1.6 rot=10
+ledger -1.75,0.505,1.7 rot=30 id=rentbook
+ name Mr Hale's rent book
+ look He's brought it with him, to prove something. It mostly proves he's cold.
+ open Look at last month | note a_paid
+canvas_back -4.05,0,2.3 rot=80 rx=-10
+canvas_back -3.9,0,2.0 rot=96 rx=-14 s=0.8
+canvas_back 1.9,0,-2.75 rx=-12
+canvas_back 2.5,0,-2.7 rot=-8 rx=-14 s=0.7
+picture_frame 1.2,0.0,-2.75 rot=-8 rx=-10
+picture_frame -4.25,1.5,-1.2 rot=90
+pic -4.230,1.740,-1.200 name=ferry w=0.6 h=0.45 rot=90
+picture_frame 0.0,1.5,2.96 rot=180
+pic 0.000,1.740,2.940 name=sea w=0.6 h=0.45 rot=180
+dress_form 3.6,0,2.4 rot=-130
+bentwood_chair -1.2,0,1.9 rot=160
+person cosima cross -1.25,-1.3 yaw=30
+ hand_r There's paint in the creases, seven or eight centuries of it.
+ head She's got a swab behind her ear, like a clerk with a pencil.
+person hale stand 0.9,1.2 yaw=60
+ hand_r Blue under the nails, and a hole in the glove. He's right-handed: the callus is on that side.
+ feet There's newspaper in his shoes. It's last week's.
+person inez pockets 2.2,-0.9 yaw=-30
+ head She's got her back to the pictures. She says they started it.
+@scene fell_gallery
+name Fell and Amory, the gallery
+ambience rain_window clock
+music parlor
+floor_sound wood
+spawn -3.6,0.6,-80
+enter silas: Everything's got a price on, except the bit of floor where he was.
+env sky=#5a6a76 ambient=#5e564c ambient_energy=0.5 fog=0.02 fog_color=#d0b88a exposure=1.05
+room 0,0 9.0x6.8 h=4.0 wall=velvet_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open w 0.6 fill=door id=to_studio
+ name The studio door
+ use Go back to the studio | do: goto wray_studio; time 1 | sound: open
+open s -1.8 fill=window_tall
+open s 1.8 fill=window_tall
+lamp 0,2.8,0.4 e=4 r=8.5
+lamp 2.4,2.2,-1.6 e=2.6 r=5
+lamp_ceiling 0,4.0,0.4
+stairs_spiral 2.7,0,-2.0 id=stair
+ name The spiral stair
+ fixed
+ look Up to the store. It's iron and oak, and very picturesque. You'd need to be very tired, or very helped.
+ d 0.75,0.95,0.55,0.35 One spindle's a different colour from the rest. It's the fourth one up. It's new.
+glass_bits 1.35,0.003,-0.9 id=lampglass
+ name A broken lamp
+ fixed
+ look It's where he dropped it. That's what it's for, anyhow.
+ d 0,0,0,0.4 note a_lamp
+hat 1.95,0.0,-0.25 rot=40 id=hat_floor
+ name The hat
+ look They've left it for me, with a little flag on it. Size seven.
+bolt_shelf -4.2,0,-2.0 rot=90
+coat_stand -3.4,0,-3.2
+hat -3.62,1.75,-3.16 id=hats
+ name Mr Fell's hats
+ look Four of them, on pegs. I tried one on. It came down over my ears. They're all seven and a half.
+hat_felt -3.2,1.75,-3.16
+desk -1.4,0,-2.7
+ledger -1.65,0.76,-2.7 rot=6 id=salebook
+ name The sale book
+ look Mr Amory's hand. He does a little drawing by each lot, so that he'll know it again.
+ open Look at the drawings | note a_left | when: note:a_sketch
+paper_sheet -1.0,0.76,-2.62 rot=-10 s=0.6 id=spike
+ name The bills
+ look Candles, string, a man to see about the damp.
+ d 0,0,0,0.2 note a_joiner
+gavel_x -1.3,0.76,-2.5 rot=30 id=gavel
+ name The gavel
+ look Going, it says to me. Going.
+ hearing Bring everyone in, and bring it down
+safe_x 0.1,0,-3.05 id=fellsafe
+ name Mr Fell's safe
+ fixed
+ look It's a good one. He didn't trust the lock on the door, or whoever else had the key.
+ lock 3 | set fsafe_open; act picked_safe; method breakin 1
+ open Read what he'd put away | note a_copies | when: fsafe_open
+canvas_back 4.2,0,-0.4 rot=-90 rx=-12
+picture_frame -4.38,1.42,2.2 rot=90
+pic -4.360,1.660,2.200 name=harbor w=0.6 h=0.45 rot=90
+picture_frame 4.38,1.5,1.4 rot=-90
+pic 4.360,1.740,1.400 name=bird w=0.6 h=0.45 rot=-90
+picture_frame -1.4,1.8,-3.36
+pic -1.400,2.040,-3.340 name=sea w=0.6 h=0.45 rot=0
+picture_frame 0.6,1.8,-3.36
+pic 0.600,2.040,-3.340 name=harbor w=0.6 h=0.45 rot=0
+chair_plush 3.6,0,2.4 rot=-140
+plant -3.7,0,2.7 s=1.2
+person amory clasp -0.4,0.9 yaw=20
+ head Every hair's been told where to go.
+ hand_l A signet ring, and a dent on the finger beside it, where the pencil sits.
+ pocket A folded note. "Julius. Thursday, four o'clock, about the lots. E." | note a_copies | do: act pickpocket | caught: amory: That's a *very* good coat, Mr Crane. Do take your hand out of it.
+@recon
+{"scene":"fell_gallery","truth":{"who":"amory","door":"shop","weapon":"behind","after":"pose"},"slots":[
+{"id":"who","ask":"Who did it?","options":[["hale","Linus Hale"],["cosima","Miss Wray"],["amory","Julius Amory"]]},
+{"id":"door","ask":"Where did it happen?","options":[["stair","On the stairs"],["shop","At his desk, with his back turned"]]},
+{"id":"weapon","ask":"How?","options":[["fell","He fell"],["behind","Hit from behind"]]},
+{"id":"after","ask":"And the picture?","options":[["drawn","Drawn from the body, afterwards"],["pose","Painted first. The body was laid out to match"],["chance","Chance"]]}],
+"misfits":[
+{"when":{"who":"hale"},"beat":1,"show":"book","text":"The painter does it. He's right-handed. All the shading in that sale book leans the other way, and so did the sketch he was sent."},
+{"when":{"who":"cosima"},"beat":1,"show":"book","text":"She does it, and then finds it herself, and rings us up. She'd never sold him a thing. It isn't her lots on that list."},
+{"when":{"door":"stair"},"beat":0,"show":"glass","text":"He comes down in the dark, and he drops the lamp. There's a pint of oil in a lamp. The floor's as dry as a biscuit."},
+{"when":{"weapon":"fell"},"beat":1,"show":"stair","text":"He falls, and he hits the left side of his head on a stair that's on his right."},
+{"when":{"after":"drawn"},"beat":2,"show":"stair","text":"Somebody draws what's there. But there are all the spindles, and in the picture there's one missing. It was mended on the 2nd."},
+{"when":{"after":"chance"},"beat":2,"show":"hat","text":"It's chance. So a man who takes a seven and a half has died in a size seven, exactly where the painter had put it."}],
+"paths":{"stair":[[2.0,0,1.2],[1.6,0,0.4],[1.5,0,-0.4]],"shop":[[-3.0,0,1.4],[-1.8,0,0.2],[-1.2,0,-1.8]]},
+"figures":{},"poses":{"hale":"stand","cosima":"cross","amory":"clasp"},"sounds":{"pose":"put_down","drawn":"scribble","chance":"open"},
+"beats":[{"cam":[1.0,1.8,2.2],"look":[-1.0,1.0,-0.8]},{"cam":[0.6,1.6,-0.6],"look":[-1.3,1.0,-2.2]},{"cam":[-0.4,1.9,0.9],"look":[1.7,0.4,-0.9]}],
+"marks":{"book":[[-0.9,1.4,-1.9],[-1.6,0.76,-2.7]],"glass":[[0.4,1.3,0.1],[1.35,0,-0.9]],"stair":[[0.7,1.6,0.3],[2.7,1.1,-1.9]],"hat":[[1.2,1.0,0.6],[1.95,0.05,-0.25]]},
+"fits":{"text":"Nothing argues. He hits him at the desk, and he takes his time over the rest. The arm, the watch, the lamp out of the store. He gets down on his knees to put the hat right. He's got the sketch in his other hand, to check.","do":["set recon_fits"]}}
+@hearing fell_gallery
+guilty amory
+words ask | I bring the gavel down. It's louder than I'd meant. Everybody looks at the floor by the stairs, and then at anything else. "Lot one," says Rook.
+words wait | Not yet.
+words put | What do you put up?
+words done | Sold.
+words cross | Mr Amory holds it up to the light, and is sorry about %s.\n\n"%s"
+words lie | Lie, with a straight face
+accuse amory | Julius Amory
+accuse hale | Linus Hale
+accuse cosima | Cosima Wray
+accuse nobody | "He fell. Put the hammer down."
+charge amory | method hand motive | clean | collapse
+charge * | method motive | wrong | open
+nocharge open
+x a_x_hard | A dead man, six weeks dry | amory | method | when: note:a_hard
+x a_x_rail | One spindle, mended on the 2nd | amory | method | when: note:a_rail; note:a_joiner
+x a_x_pose | A borrowed hat, and a lamp with no oil in it | amory | method | when: note:a_hat; note:a_lamp
+x a_x_match | The picture, and the photograph | hale | method motive | when: note:a_match
+x a_x_twenty | Twenty guineas, for a dead man | hale | motive | when: note:a_paid
+x a_x_sketch | Two sketches, both shaded by a left-handed man | amory | hand | when: note:a_sketch; note:a_left
+x a_x_corner | "The bottom left-hand corner first" | amory | hand | when: note:a_corner
+x a_x_said | "Under the rocks." He'd never looked at it | amory | hand | when: note:a_said
+x a_x_copies | Four lots, sold as right, and wrong | amory | motive | when: note:a_copies | tainted: act:picked_safe; act:pickpocket
+q That was in my partner's safe. How did you come by it? | "I opened it." He's right to object, and he does it beautifully. The list goes back in the safe. | "It was open." It passes. There's a clock ticking, and nobody looks at me. | "The boy locks it every night," says Miss Wray. "I've heard him do it, through the wall. He *sings*."
+caught fsafe_open
+@outcomes
+clean | DEALER HELD: DEATH "PAINTED TO ORDER" | Mr Julius Amory was charged yesterday with the murder of his partner, Mr Edgar Fell. The court will be asked to look at a picture. Its painter, Mr L. Hale, has had offers for it from three collectors and a pudding manufacturer. | In Exchange Street he noticed that the paint was dry. | after: add k_standing 1; set k_hale_free
+collapse | GALLERY TO REOPEN | Mr Julius Amory has received an apology. The firm will hold its usual sale on Thursday. The picture known as "The Understain" has been withdrawn by its owner. | In Exchange Street he knew what he liked, and could not say why. | after: add k_standing -1; set k_amory_free
+wrong | PAINTER CHARGED IN GALLERY DEATH | An arrest has been made in the matter of Mr Edgar Fell. Mr J. Amory, the surviving partner, said that there had always been something about the boy's work. He has bought the rest of it. | In Exchange Street he admired the frame. | after: set k_wrong_jailed; set k_amory_free
+open | A FALL IN EXCHANGE STREET | Mr Edgar Fell died last Thursday on his own stairs. A curious old painting said to resemble the scene was the talk of the trade for a day. Miss C. Wray has gone on cleaning it, "to see if there's anyone else". | In Exchange Street he left a man hanging. | after: set k_amory_free

@@ -1,0 +1,36 @@
+{
+ "name": "Percy Lorne",
+ "voice": "bass_plum",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.82,
+  "skin": "#dab49e",
+  "age": 0.44,
+  "width": 0.98,
+  "jaw": 1.12,
+  "chin": 1.1,
+  "nose": 1.0,
+  "hair": "slick",
+  "hair_c": "#2c241e",
+  "brow_thick": 0.55,
+  "iris": "#54646e",
+  "curl": 0.35,
+  "moustache": true,
+  "outfit": {
+   "kind": "coat",
+   "color": "#17181c",
+   "length": 0.34,
+   "legs": "#17181c",
+   "shirt": "#e0dcd0",
+   "tie": "#141416"
+  }
+ },
+ "noticed": [
+  "Good evening.",
+  "Is it the profile? They never see it. It's such a waste.",
+  "(He clears his throat, in case.)"
+ ]
+}

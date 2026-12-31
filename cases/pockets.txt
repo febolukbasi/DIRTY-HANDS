@@ -22,12 +22,13 @@ t_nametape: Sewn into the collar of the grey coat: N. GAGE. The top button's bee
 t_button: A grey horn button, in the turn-up of Thorne's trousers. He hasn't noticed it.
 t_memo: In the lining of the coat, in pencil: "Number 14. New brake blocks signed for. None fitted. Ask B.T. where the money is."
 g_slip: An umbrella, handed in two years ago. There's a slip in the folds. "Records request: Harrow Ferry inquest, p. 212. D. Crane. 11 October."
+t_fourteen: I told Thorne that the note was about the brakes on number forty. "Fourteen," he said. I hadn't shown him the note.
 @concl
 clerk | wrote | *! | t_hand t_tube t_grille t_pockets | Miss Fray wrote them. She hears what's said in the waiting room, and she can't say it herself.
 owners | wrote | | t_pockets t_fare t_fifth | Five guilty people have been using that coat as a confessional.
 pushed | fell | *! | t_boot t_photo t_report t_thorne | Gage had one leg three inches shorter than the other. He never took a stair two at a time in his life.
 slipped | fell | | t_report t_photo | A lame man, a wet staircase. It was an accident.
-thorne | who | *! | t_again t_fifth t_button t_memo t_nametape | Thorne pushed him, over the brake money, and then sat out there practising how to be sorry.
+thorne | who | *! | t_again t_fifth t_button t_memo t_nametape t_fourteen | Thorne pushed him, over the brake money, and then sat out there practising how to be sorry.
 nan | who | | t_fare t_nametape t_fifth | Nan Pitkin did it. Gage had found out about the fare box.
 @hints
 wrote: Five confessions and one pen.;;She's been there eleven years. Has anyone ever asked her anything?
@@ -173,6 +174,11 @@ thorne: People leave all sorts. {tell breath_hold} {lie .7}
 thorne: The man was a fantasist. {tell swallow} {lie .8}
 > show *
 thorne: Miss Fray will give you a receipt.
+> wrong t_memo
+silas: He'd written himself a note. It's about the brakes on number forty.
+thorne: Fourteen. We haven't got a forty. {tell lean_back}
+silas: How many have you got?
+thorne: ... Thirty-one. {jot t_fourteen} {tell breath_hold}
 @talk inez
 > open
 inez: One coat, five confessions. I've arrested one of them already. He voted twice.

@@ -1,0 +1,456 @@
+{
+ "dace": {
+  "nerve": 8,
+  "open": [
+   {
+    "t": "dace: Clement Dace. I produce. That's to say, I sit behind the glass, and I point.",
+    "tell": "shoulders_up"
+   },
+   "dace: He was marvellous tonight. I keep thinking it. He was never better."
+  ],
+  "again": [
+   "dace: You'll forgive me if I look at the clock. It's eleven years. One gets it in the legs."
+  ],
+  "topics": [
+   {
+    "id": "tonight",
+    "ask": "What happened tonight?",
+    "lines": [
+     {
+      "t": "dace: Nothing. That's what's so awful. He went in at half past eight. He read. I pointed. He said good night at ten, the light went off, and Queenie took his coat in.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "dace: You can ask anyone. You can ask *Vesper*.",
+        "tell": "smile_late"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "blind",
+    "ask": "You had the blind down.",
+    "lines": [
+     {
+      "t": "dace: Basil had a headache. He didn't care to be looked at.",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "disc",
+    "ask": "Who uses the disc room?",
+    "lines": [
+     {
+      "t": "dace: Nobody, really. The odd overture. I may have looked in for a bit of Elgar.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   {
+    "id": "weather",
+    "ask": "He said it was a dry evening.",
+    "when": "note:d_weather",
+    "lines": [
+     {
+      "t": "dace: Did he? One writes these things in the afternoon.",
+      "tell": "swallow"
+     },
+     "silas: It was raining in the afternoon.",
+     {
+      "t": "dace: ... One writes them the afternoon *before*.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "leaving",
+    "ask": "He was leaving, wasn't he?",
+    "when": "note:d_letter",
+    "lines": [
+     {
+      "t": "dace: He'd mentioned it. I was thrilled for him.",
+      "tell": "smile_late",
+      "lie": 0.8
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "\"Your own producer isn't required.\"",
+      "lines": [
+       {
+        "t": "dace: I *made* him! He was reading the fatstock prices! I told him to slow down. I told him to say \"you\". Eleven years I've stood there and pointed, and he's never once looked up!",
+        "tell": "lean_forward",
+        "do": [
+         "set dace_cross"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "trap",
+    "ask": "We've found the records. They're melted, but there's one side that'll still play.",
+    "when": [
+     "believe:recorded",
+     "note:d_melted"
+    ],
+    "do": [
+     "say dace discs_play",
+     "method bluff 1"
+    ],
+    "lines": [
+     {
+      "t": "dace: It won't. I put the poker through it.",
+      "tell": "hand_still"
+     },
+     "silas: ...",
+     {
+      "t": "dace: That's what you do. With... with faulty stock.",
+      "tell": "swallow",
+      "do": [
+       "set dace_broke"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "dace: That's a very nice voice. It's a little nasal. Have you ever thought of slowing down?"
+   ],
+   "provoke": [
+    "dace: Can we take that again, from the top?"
+   ],
+   "flatter": [
+    "dace: One tries not to be noticed. It's rather the point."
+   ],
+   "silence": [
+    {
+     "t": "dace: We don't do that here. After four seconds, somebody rings up.",
+     "tell": "worry"
+    }
+   ],
+   "lie": [
+    "dace: That didn't sound true. I'd do it again, and *smile*."
+   ]
+  },
+  "show": {
+   "d_cuff": {
+    "lines": [
+     {
+      "t": "dace: It's fluff.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "d_script": {
+    "lines": [
+     {
+      "t": "dace: They're for the music. \"CH.\" It's... charm. More charm.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "dace: I don't think we've time for that."
+    ]
+   }
+  },
+  "lawyer": "We'll go to some music, I think. And then a solicitor.",
+  "wrong": {
+   "d_sleeves": {
+    "lines": [
+     "silas: Four sides. So the first change would've come at ten past nine.",
+     {
+      "t": "dace: Ten to. I mean, ten seconds to the quarter.",
+      "tell": "hand_still"
+     },
+     "silas: The first change of what?",
+     {
+      "t": "dace: ... Of mood.",
+      "jot": "d_ten",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   }
+  }
+ },
+ "queenie": {
+  "nerve": 99,
+  "open": [
+   "queenie: Queenie Bright. Effects. That was me, the thunder. Not the real one, the one on Tuesday.",
+   "silas: It was very good.",
+   {
+    "t": "queenie: It's a tin tray. ... He's still got his slippers on. He always did it in his slippers.",
+    "tell": "breath_hold"
+   }
+  ],
+  "again": [
+   "queenie: I've got gravel here, if you'd like to walk on some. People find it helps."
+  ],
+  "topics": [
+   {
+    "id": "found",
+    "ask": "You found him.",
+    "lines": [
+     {
+      "t": "queenie: I took his coat in. He was sat with his back to me. I said, \"That was a lovely one, Mr Quane.\" And I put it round him. And it fell *off*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "tea",
+    "ask": "You took him his tea?",
+    "lines": [
+     {
+      "t": "queenie: Quarter to nine. Mr Dace took it off me at the door. He said Basil was resting his eyes. He always has it *down* him by ten to, it's for his throat.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "cue",
+    "ask": "How do you know when to come in?",
+    "lines": [
+     {
+      "t": "queenie: I look at his hands. He does a little finger, for the horses. But the blind was down. Mr Dace did my cues, through the glass.",
+      "jot": "d_queenie"
+     },
+     "queenie: He was early with the horses. Mr Dace was. I came in with the hooves, and Basil was still on about the *milk*."
+    ]
+   },
+   {
+    "id": "rows",
+    "ask": "Did anybody not get on with him?",
+    "lines": [
+     {
+      "t": "queenie: They all loved him. That's not the same. Mr Lorne used to stand outside the door with a glass of water, in case.",
+      "jot": "d_lorne"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "queenie: Go on. I'm sixty-one, and I've got a coconut in each hand."
+   ],
+   "provoke": [
+    "queenie: (She shuts a very small door, on a very small box. It's extremely final.)"
+   ],
+   "flatter": [
+    "queenie: It's all in the wrist, my love."
+   ],
+   "silence": [
+    "queenie: That's what it's like out there. I always think so. All that listening."
+   ],
+   "lie": [
+    "queenie: I make noises for a living. I know a tin tray when I hear one."
+   ]
+  },
+  "show": {
+   "d_weather": {
+    "lines": [
+     {
+      "t": "queenie: \"The lamps are very fine on the water.\" ... That's *last night's*. We did a run-through. I did him a seagull.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "d_curl": {
+    "lines": [
+     "queenie: That's off a blank. They cut them here, for the archive. You get it everywhere, it's like Christmas trees."
+    ]
+   },
+   "*": {
+    "lines": [
+     "queenie: I don't know what that'd sound like."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "lorne": {
+  "nerve": 9,
+  "open": [
+   "lorne: This is Percy Lorne. ... I beg your pardon. Force of habit. I'm Percy Lorne."
+  ],
+  "again": [
+   "lorne: Here is the... Yes?"
+  ],
+  "topics": [
+   {
+    "id": "news",
+    "ask": "You went on at ten?",
+    "lines": [
+     {
+      "t": "lorne: From studio one, with the headlines. I didn't know. I read out that there'd been a mild night for the time of year. I read out the *fatstock*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "chair",
+    "ask": "You wanted his programme.",
+    "lines": [
+     {
+      "t": "lorne: Every night for eleven years, I've stood outside that door in case he coughed. He never coughed.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "lorne: He coughed all *day* today. I thought, this is it. I had my hair cut. And then on he came, like honey.",
+      "jot": "d_cold"
+     }
+    ]
+   },
+   {
+    "id": "where",
+    "ask": "Where were you at half past eight?",
+    "lines": [
+     "lorne: In the canteen, gargling. There were nine people there. They've asked me not to do it again."
+    ]
+   },
+   {
+    "id": "call",
+    "ask": "Did anybody ring in?",
+    "lines": [
+     {
+      "t": "lorne: Mrs Orrin, she's a regular. The girl on the board put her through. She rang back in *tears*. \"He talked straight over me,\" she said. \"I said it's my birthday, and he said, how very true.\"",
+      "jot": "d_caller"
+     }
+    ]
+   },
+   {
+    "id": "leaving",
+    "ask": "Did you know that he was leaving?",
+    "lines": [
+     {
+      "t": "lorne: Leaving? You mean if I'd just waited until the *spring*...",
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "lorne: And now, the weather. Warm, I think. Isn't it?"
+   ],
+   "provoke": [
+    "lorne: I shall pause there, for station identification."
+   ],
+   "flatter": [
+    "lorne: Do you think so? They say that I've a good voice for bad news."
+   ],
+   "silence": [
+    "lorne: ... Vesper. ... Two-V-R. ... I'm so sorry. I can't leave them."
+   ],
+   "lie": [
+    "lorne: I couldn't read that out. Not without a second source."
+   ]
+  },
+  "show": {
+   "d_letter": {
+    "lines": [
+     {
+      "t": "lorne: \"Your own producer isn't required.\" Oh, *Clement*. He keeps Basil's old scripts, you know. Under his bed.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "lorne: Is that for the late bulletin?"
+    ]
+   }
+  },
+  "lawyer": "I'll read a prepared statement. Somebody will have to prepare it."
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: I was listening to him. In the car. He told me to wrap up warm.",
+   "silas: He'd been dead since before the kettle boiled.",
+   "inez: Then it was good of him."
+  ],
+  "again": [
+   "inez: They want to know if they can go back on. They've got a brass band in the corridor."
+  ],
+  "topics": [
+   {
+    "id": "bunny",
+    "ask": "What does Bunny say?",
+    "lines": [
+     {
+      "t": "inez: Half past eight, or a bit after. I said, but we all heard him. He said, \"Then either I'm wrong or he's *ever* so good.\"",
+      "jot": "d_bunny"
+     }
+    ]
+   },
+   {
+    "id": "who",
+    "ask": "Who was on this floor?",
+    "lines": [
+     "inez: Dace, behind the glass. Queenie, in the effects box. Lorne came up at ten to ten. There's a man on the lift, and he counts. So it's one of three."
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I'd like the red light on.",
+    "lines": [
+     "inez: On the desk, in there. You've got till the band comes in."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Keep it clean. We might be live."
+   ],
+   "provoke": [
+    "inez: And now, a word from our sponsor."
+   ],
+   "flatter": [
+    "inez: You've a face for this."
+   ],
+   "silence": [
+    "inez: Four seconds. That's the record, I'm told."
+   ],
+   "lie": [
+    "inez: I'm getting some interference."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Read it into the microphone. No. *Don't*."
+    ]
+   }
+  }
+ }
+}

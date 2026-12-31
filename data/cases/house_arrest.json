@@ -84,6 +84,7 @@
   "h_square": "Clean square in the dust on the seat. Something folded was put there, and somebody on top of it.",
   "h_dots": "Three small dots in the dust in front of the chair. A triangle, about a foot a side.",
   "h_transcript": "Gideon's deposition, certified copy. Twenty-five lines to the page. \"(No audible response.)\" -- eleven times. He must have been a riot.",
+  "h_cut": "I told Miss Bellamy that the strap had been cut off him. \"Unlocked,\" she said. \"There isn't a mark on it.\" Nobody's let her near him since he was found.",
   "h_lefthand": "Handed her a pen. She took it with her left."
  },
  "conclusions": [
@@ -197,7 +198,7 @@
     "h_blood",
     "h_crumbs",
     "h_nell_voice"
-   ],
+   , "h_cut"],
    "true": true,
    "essential": true
   },

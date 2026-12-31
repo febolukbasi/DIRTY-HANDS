@@ -239,7 +239,24 @@
     ]
    }
   },
-  "no_lawyer": true
+  "no_lawyer": true,
+  "wrong": {
+   "tu_slipper": {
+    "lines": [
+     "silas: He'd lost his right slipper.",
+     {
+      "t": "loam: Left. It's always the left. It's the one you step off with.",
+      "tell": "smile_late"
+     },
+     "silas: Is that in the tables?",
+     {
+      "t": "loam: It's in the *drawer*. ... The drawer with the tables in.",
+      "jot": "tu_left",
+      "tell": "blink_fast"
+     }
+    ]
+   }
+  }
  },
  "quire": {
   "nerve": 99,

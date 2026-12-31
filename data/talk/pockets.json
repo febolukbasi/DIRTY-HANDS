@@ -504,7 +504,24 @@
     ]
    }
   },
-  "lawyer": "The Company has a solicitor for this sort of thing. I'll have him sent up."
+  "lawyer": "The Company has a solicitor for this sort of thing. I'll have him sent up.",
+  "wrong": {
+   "t_memo": {
+    "lines": [
+     "silas: He'd written himself a note. It's about the brakes on number forty.",
+     {
+      "t": "thorne: Fourteen. We haven't got a forty.",
+      "tell": "lean_back"
+     },
+     "silas: How many have you got?",
+     {
+      "t": "thorne: ... Thirty-one.",
+      "jot": "t_fourteen",
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  }
  },
  "inez": {
   "nerve": 99,

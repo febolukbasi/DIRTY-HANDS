@@ -15,7 +15,8 @@
   "t_nametape": "Sewn into the collar of the grey coat: N. GAGE. The top button's been torn off, and taken some cloth with it.",
   "t_button": "A grey horn button, in the turn-up of Thorne's trousers. He hasn't noticed it.",
   "t_memo": "In the lining of the coat, in pencil: \"Number 14. New brake blocks signed for. None fitted. Ask B.T. where the money is.\"",
-  "g_slip": "An umbrella, handed in two years ago. There's a slip in the folds. \"Records request: Harrow Ferry inquest, p. 212. D. Crane. 11 October.\""
+  "g_slip": "An umbrella, handed in two years ago. There's a slip in the folds. \"Records request: Harrow Ferry inquest, p. 212. D. Crane. 11 October.\"",
+  "t_fourteen": "I told Thorne that the note was about the brakes on number forty. \"Fourteen,\" he said. I hadn't shown him the note."
  },
  "conclusions": [
   {
@@ -72,7 +73,8 @@
     "t_fifth",
     "t_button",
     "t_memo",
-    "t_nametape"
+    "t_nametape",
+    "t_fourteen"
    ],
    "true": true,
    "essential": true

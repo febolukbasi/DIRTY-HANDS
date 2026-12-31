@@ -8,6 +8,7 @@ var left: VBoxContainer
 var right: VBoxContainer
 var picked: Array[String] = []
 var showing: bool = false
+var wrongly: bool = false
 var head: Label
 var scroll: ScrollContainer
 var opened: int = 0
@@ -56,8 +57,9 @@ func _ready() -> void:
 			right = inner
 
 
-func open(show_mode: bool = false) -> void:
+func open(show_mode: bool = false, wrong_mode: bool = false) -> void:
 	showing = show_mode
+	wrongly = wrong_mode
 	picked.clear()
 	if not showing:
 		game.set_mode(Game.Mode.PAGE)
@@ -100,7 +102,7 @@ func _fill() -> void:
 func _tick(id: String) -> void:
 	if showing:
 		root.visible = false
-		game.talk_ui.present(id)
+		game.talk_ui.present(id, wrongly)
 		return
 	if picked.has(id):
 		picked.erase(id)
@@ -116,7 +118,9 @@ func _tick(id: String) -> void:
 func _right() -> void:
 	Look.clear(right)
 	if showing:
-		right.add_child(Look.label("Show %s which?" % DB.person_name(game.talk_ui.npc), 34, "hand", Look.FADED, 560))
+		right.add_child(Look.label(("Get which one wrong, for %s?" if wrongly else "Show %s which?") % DB.person_name(game.talk_ui.npc), 34, "hand", Look.FADED, 560))
+		if wrongly:
+			right.add_child(Look.label("I read it out with one small thing changed. Most people let it go. It's the ones who can't.", 27, "hand", Look.FADED, 560))
 		right.add_child(Look.choice("Never mind.", 30, close, "hand", Look.INK))
 		return
 	var st: StateData = State.data

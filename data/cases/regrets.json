@@ -13,7 +13,8 @@
   "n_type": "Mr Crake typed the eulogy himself. Every e is chipped.",
   "n_oil": "Crake told the inquest: \"He took the dinghy out at nine, in his yellow oilskin. I waved.\"",
   "n_shop": "Miss Penhale: \"The oilskin? He'd only bought it that afternoon. He was going to show me at breakfast.\"",
-  "n_dinghy": "Imogen Penhale found the dinghy the next day, still tied up. Mr Crake told her she was mistaken, on account of grief."
+  "n_dinghy": "Imogen Penhale found the dinghy the next day, still tied up. Mr Crake told her she was mistaken, on account of grief.",
+  "n_back": "I told Crake that the man in the box had been hit in the face. \"The back, surely,\" he said. He'd asked nobody if there was a man in the box."
  },
  "conclusions": [
   {
@@ -69,7 +70,8 @@
     "n_open",
     "n_oil",
     "n_shop",
-    "n_dinghy"
+    "n_dinghy",
+    "n_back"
    ],
    "true": true,
    "essential": true

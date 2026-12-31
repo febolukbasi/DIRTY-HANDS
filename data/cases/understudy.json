@@ -16,7 +16,8 @@
   "un_dot": "Dot Plumb does the tea and the tickets. She typed the handbills. She says that Mr Vale did \"a bit of typing of his own\" on Tuesday, with the door shut.",
   "un_wax": "Wax, from a candle, all round Sloane's chair. He'd lit it. He'd lit it from *below*.",
   "g_correct": "Vale's page, corrected in pencil. \"Who's\" is \"who has\". \"Wasn't\" is \"was not\". At the bottom, neatly: \"Q. Do you wish to add anything? A. (No audible response.)\"",
-  "g_angle": "Vale's plush chair's been moved. It isn't square any more. It's round by about fifteen degrees, as if whoever sat there wanted one side of his head nearer."
+  "g_angle": "Vale's plush chair's been moved. It isn't square any more. It's round by about fifteen degrees, as if whoever sat there wanted one side of his head nearer.",
+  "un_candle": "I told Vale that Sloane's desk lamp had been left on. \"A *lamp*?\" he said. \"It'd be flat as a plate. It was a candle. From below.\""
  },
  "conclusions": [
   {
@@ -101,7 +102,8 @@
     "un_five",
     "un_dot",
     "un_detail",
-    "un_poster"
+    "un_poster",
+    "un_candle"
    ],
    "true": true,
    "essential": true

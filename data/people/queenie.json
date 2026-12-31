@@ -1,0 +1,36 @@
+{
+ "name": "Queenie Bright",
+ "voice": "alto_warm",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.55,
+  "skin": "#c89a80",
+  "age": 0.72,
+  "width": 1.05,
+  "cheek": 1.15,
+  "nose": 1.05,
+  "fat": 0.35,
+  "hair": "curls",
+  "hair_c": "#b8b0a4",
+  "brow_thick": 0.4,
+  "iris": "#4a3a2c",
+  "curl": 0.6,
+  "glasses": true,
+  "outfit": {
+   "kind": "dress",
+   "color": "#6a3a44",
+   "length": 0.26,
+   "legs": "#2e2a2c",
+   "shoes": "#2a2224",
+   "collar_c": "#d8ceb8"
+  }
+ },
+ "noticed": [
+  "Listen. That's your knee.",
+  "You breathe very nicely. I could use that for a dog.",
+  "I'm all right. I'm just quiet."
+ ]
+}

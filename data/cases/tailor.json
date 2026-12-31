@@ -20,7 +20,8 @@
   "ta_box": "A flat box, tied up and ready to go. \"J. Farr, Esq. With the compliments of the house.\" White gloves, a white tie, and a lily.",
   "ta_gloves": "Mrs Udall's gloves came in the post, with no name. They're the same stitch as the coat. They fit her perfectly.",
   "ta_blue": "Miss Sole, when I told her he was to be buried in blue: \"He can't be. I haven't done the gloves.\"",
-  "g_cushion": "In the wardrobe order book: \"One cushion, square, re-covered. Gentleman waited. Asked me to go on talking while I sewed. Kept turning the same ear, like a bird.\""
+  "g_cushion": "In the wardrobe order book: \"One cushion, square, re-covered. Gentleman waited. Asked me to go on talking while I sewed. Kept turning the same ear, like a bird.\"",
+  "ta_shirt": "I mixed up the baker and the librarian for Miss Sole. \"She'd the shirt,\" she said. \"He'd the trousers.\" It's never been in the paper who had what."
  },
  "conclusions": [
   {
@@ -105,7 +106,8 @@
     "ta_pattern",
     "ta_box",
     "ta_blue",
-    "ta_gloves"
+    "ta_gloves",
+    "ta_shirt"
    ],
    "true": true,
    "essential": true

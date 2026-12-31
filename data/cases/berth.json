@@ -15,7 +15,8 @@
   "r_dust": "Mr Lane's hands are scrubbed pink. There's coal dust in his ears.",
   "r_mail": "The registered mail sack's been opened, and wired shut again by somebody who's done it often.",
   "r_note": "Oakes's notebook: \"Mail short again. Always L.S. nights. Will put it to him at Harrow.\"",
-  "r_tweedy": "The Reverend Tweedy was in the corridor at half past two with a bag that moved."
+  "r_tweedy": "The Reverend Tweedy was in the corridor at half past two with a bag that moved.",
+  "r_clip": "I told Mr Lane that the conductor had torn his ticket. \"Clipped,\" he said. \"We don't tear them.\" We."
  },
  "conclusions": [
   {
@@ -28,7 +29,8 @@
     "r_minutes",
     "r_bed",
     "r_dust",
-    "r_star"
+    "r_star",
+    "r_clip"
    ],
    "true": true,
    "essential": true

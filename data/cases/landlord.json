@@ -18,7 +18,8 @@
   "la_slip": "Mr Acre said that she looked \"so small in it\". The police have kept the room out of the papers. I hadn't said that it was big.",
   "la_draught": "Sister Lunn's cupboard: chloral, for sleeping. Agnes Toll had been signed for a week's worth. So had half the street.",
   "la_mine": "He's built mine. It's across the hall from an empty kitchen, and it's got my name on the door in chalk. There's warm milk by the bed.",
-  "g_nursery": "One little chair too many. All the rest have got a shadow painted on the floor for them. This one hasn't, and it's been turned, a bit, towards the bed."
+  "g_nursery": "One little chair too many. All the rest have got a shadow painted on the floor for them. This one hasn't, and it's been turned, a bit, towards the bed.",
+  "la_ear": "I told Acre there'd been a toy bear in the bed. \"The rabbit,\" he said, ever so gently. \"She never had a bear.\""
  },
  "conclusions": [
   {
@@ -101,7 +102,8 @@
     "la_slip",
     "la_blanket",
     "la_blank",
-    "la_mine"
+    "la_mine",
+    "la_ear"
    ],
    "true": true,
    "essential": true

@@ -115,6 +115,33 @@ func show(note: String) -> Array[Dictionary]:
 	return out
 
 
+## Read somebody a note with one thing wrong in it. Whoever wasn't there will let it pass. Whoever was, now and then, can't bear to.
+func wrong(note: String) -> Array[Dictionary]:
+	st.clock += 2
+	st.method["lie"] = float(st.method.get("lie", 0.0)) + 0.5
+	var e: Dictionary = d.get("wrong", {}).get(note, {})
+	var key: String = "misread_%s_%s" % [npc, note]
+	var out: Array[Dictionary] = []
+	if not e.is_empty() and Rules.check(e.get("when"), st):
+		out = resolve(e["lines"])
+		if not st.flags.has(key):
+			Rules.apply(e.get("do", []), st)
+	elif npc == "inez":
+		out = resolve(["silas: I'm going to read you one of these.", "inez: That's not what it says. I can see it from here. Do it to somebody who doesn't know you."])
+	else:
+		out.append({"who": "", "t": "I read it out, with one thing wrong in it."})
+		out.append({"who": "", "t": SHRUGS[absi(hash(npc + note)) % SHRUGS.size()]})
+	st.flags[key] = true
+	_check_nerve(out)
+	return out
+
+
+const SHRUGS: PackedStringArray = [
+	"They nodded. People will nod at anything, if it's read out.", "Nothing. Either they don't know, or they know what I'm doing.",
+	"They waited for the rest of it.", "They said how sad. It wasn't that sort of note.", "Not a flicker. I felt rather silly.",
+	"They looked at the notebook, not at me. But they let it go by."]
+
+
 func leave() -> void:
 	st.vars["visits_" + npc] = st.num("visits_" + npc) + 1
 

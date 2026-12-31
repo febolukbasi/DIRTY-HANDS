@@ -24,12 +24,13 @@ g_pawn: Three pawn tickets, C. Vail, behind the fire notice.
 g_rudd: Rudd was at the card tables until one. He's lost his samples, his case and his commission.
 g_countess: The Countess was selling her earrings in the kitchen. To the cook. She's from Leeds.
 g_poole: Room 6's clock came with him. It hasn't gone for nineteen years. He says he likes to know where he is.
+g_corrected: I told Vail that his clock had stopped at ten past two. "Five past three," he said. He'd been asleep since midnight.
 @concl
 register | clocks | *! | g_hooked g_c1140 g_c115 g_c305 g_book g_register | Emil stopped each clock when its owner really came past it. It's a register nobody could sign for him.
 fault | clocks | | g_lobby g_c212 g_c115 g_c1140 | They're old clocks. When the big one went, the rest gave up.
 struck | fell | *! | g_ladder g_key g_wound g_lobby | He didn't fall. Someone came up behind him at twenty past three.
 fell_off | fell | | g_lobby g_wound g_book | He was up there with the clock, and it was a long way down.
-vail | who | *! | g_c305 g_polish g_asleep g_safe g_pawn | Vail was on the stairs at five past three, with something out of the safe.
+vail | who | *! | g_c305 g_polish g_asleep g_safe g_pawn g_corrected | Vail was on the stairs at five past three, with something out of the safe.
 rudd | who | | g_c115 g_rudd g_register | Rudd needed money, and Emil had the keys.
 countess | who | | g_c1140 g_countess g_register | The Countess had a title to protect.
 @hints
@@ -84,6 +85,11 @@ silas: This one only needed once.
 vail: I'm a tactile man. I touch the rail. {tell hand_still} {lie .6}
 > show *
 vail: I'll have someone see to it.
+> wrong g_c305
+silas: Your own clock, upstairs. It stopped at ten past two.
+vail: Five past three. {tell hand_still}
+silas: I thought you were asleep.
+vail: One's told these things. By the staff. {jot g_corrected} {tell eyes_away} {lie .5}
 @talk countess nerve=9
 > open
 countess: Ottoline, Countess of Brandt-Hallau. You may sit. I shan't.

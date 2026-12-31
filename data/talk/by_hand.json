@@ -267,7 +267,24 @@
     ]
    }
   },
-  "lawyer": "I'd like that in writing. And then I'd like a solicitor to read it to me."
+  "lawyer": "I'd like that in writing. And then I'd like a solicitor to read it to me.",
+  "wrong": {
+   "y_ring": {
+    "lines": [
+     "silas: We think it was kept in a hatbox.",
+     {
+      "t": "ledbetter: You'd never keep it in a hatbox. It'd turn.",
+      "tell": "eyes_away"
+     },
+     "silas: What would you keep it in?",
+     {
+      "t": "ledbetter: I'd have to look that up. There'll be a form.",
+      "jot": "y_jar",
+      "tell": "swallow"
+     }
+    ]
+   }
+  }
  },
  "pym": {
   "nerve": 9,

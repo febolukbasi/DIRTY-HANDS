@@ -1,0 +1,35 @@
+{
+ "name": "Julius Amory",
+ "voice": "tenor_smooth",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.77,
+  "skin": "#d4a890",
+  "age": 0.58,
+  "width": 1.0,
+  "jaw": 1.02,
+  "nose": 1.1,
+  "fat": 0.25,
+  "hair": "slick",
+  "hair_c": "#c4beb2",
+  "brow_thick": 0.35,
+  "iris": "#4a5a5a",
+  "curl": 0.35,
+  "outfit": {
+   "kind": "coat",
+   "color": "#3a2a3a",
+   "length": 0.36,
+   "legs": "#28242c",
+   "shirt": "#dcd6c8",
+   "tie": "#a07a3a"
+  }
+ },
+ "noticed": [
+  "You're looking for the signature. It's generally at the bottom.",
+  "Seen anything that you like?",
+  "I'm told that I photograph well."
+ ]
+}

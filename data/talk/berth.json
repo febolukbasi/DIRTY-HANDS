@@ -151,7 +151,25 @@
     ]
    }
   },
-  "lawyer": "I believe I'm entitled to a solicitor. I believe it's on the back of the ticket."
+  "lawyer": "I believe I'm entitled to a solicitor. I believe it's on the back of the ticket.",
+  "wrong": {
+   "r_ticket": {
+    "lines": [
+     "silas: Your ticket. The conductor says that he tore it in half and gave it back to you.",
+     {
+      "t": "lane: Clipped. We don't tear them.",
+      "tell": "hand_still"
+     },
+     "silas: We?",
+     {
+      "t": "lane: One picks up the lingo. I travel a good deal.",
+      "jot": "r_clip",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   }
+  }
  },
  "firth": {
   "nerve": 9,

@@ -13,7 +13,8 @@
   "y_rota": "The cleaning rota. Friday evenings, pension office: H. Marsh.",
   "y_pym": "Mrs Pym: \"He went in his chair, on a Thursday. It seemed a shame, with Friday so close.\"",
   "y_nunn": "Dr Nunn's certificates. Enoch Sallow, examined yearly, \"in unchanged health.\" That's one way to put it.",
-  "g_fund": "Harrow Ferry Relief Fund, old payments. Fourteen families signed for theirs. One envelope's still here: \"Wren, widow of. Returned unopened.\""
+  "g_fund": "Harrow Ferry Relief Fund, old payments. Fourteen families signed for theirs. One envelope's still here: \"Wren, widow of. Returned unopened.\"",
+  "y_jar": "I told Ledbetter that we thought it had been kept in a hatbox. \"You'd never keep it in a hatbox,\" he said. \"It'd turn.\""
  },
  "conclusions": [
   {
@@ -48,7 +49,8 @@
     "y_ring",
     "y_ink",
     "y_split",
-    "y_ledger"
+    "y_ledger",
+    "y_jar"
    ],
    "true": true,
    "essential": true

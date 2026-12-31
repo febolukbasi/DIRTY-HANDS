@@ -347,6 +347,23 @@
      "dora: I'll put that back where it goes, shall I?"
     ]
    }
+  },
+  "wrong": {
+   "o_tray": {
+    "lines": [
+     "silas: Two trays. One for Mrs Hallam, and I suppose the other's for the cat.",
+     {
+      "t": "dora: She has the fish on a Friday, and she won't have it with bones in.",
+      "tell": "blink_fast"
+     },
+     "silas: The cat.",
+     {
+      "t": "dora: ... Yes.",
+      "jot": "o_cat",
+      "tell": "hand_still"
+     }
+    ]
+   }
   }
  },
  "clara": {

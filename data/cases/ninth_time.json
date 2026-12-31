@@ -19,7 +19,8 @@
   "m_fire": "Kirk was to be let go at the end of the run. Nineteen years.",
   "m_demo": "Asked how he gets out of the cabinet, the double showed me the wrong side of the lid.",
   "m_bow": "The double bowed when somebody dropped a tray. All the way down, with the hand.",
-  "m_ring": "Ozimund's opal ring, in the double's waistcoat pocket."
+  "m_ring": "Ozimund's opal ring, in the double's waistcoat pocket.",
+  "m_said_wax": "I told the double that the catch was jammed with chewing gum. \"Wax,\" he said. \"Gum gives.\" Nobody had told him it was jammed at all."
  },
  "conclusions": [
   {
@@ -58,7 +59,8 @@
     "m_catch",
     "m_wax",
     "m_stub",
-    "m_kirk_wax"
+    "m_kirk_wax",
+    "m_said_wax"
    ],
    "true": true,
    "essential": true

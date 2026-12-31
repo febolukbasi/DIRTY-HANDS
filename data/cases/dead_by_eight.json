@@ -14,7 +14,8 @@
   "t_hugh_tea": "Hugh called at four, to have it out. He stood the whole time. He never went near the tray.",
   "t_hugh_shop": "Penrose sells rat paste. The book's signed for each tin. No Tull in it this year.",
   "t_hugh_sale": "A tin of rat paste gone from Penrose's shelf at the last stock-take.",
-  "t_blue": "The antidote's a blue pigment, says the book. Any hospital has it. If they know what to ask for."
+  "t_blue": "The antidote's a blue pigment, says the book. Any hospital has it. If they know what to ask for.",
+  "t_nine": "I read Tull the sum in the margin, and called it fourteen stone. \"Nine,\" he said. He's fourteen. I've seen his chair."
  },
  "conclusions": [
   {
@@ -49,7 +50,8 @@
     "t_dose",
     "t_tin",
     "t_gloves",
-    "t_diary"
+    "t_diary",
+    "t_nine"
    ],
    "true": true,
    "essential": true

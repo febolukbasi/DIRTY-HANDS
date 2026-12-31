@@ -22,7 +22,8 @@
   "tu_fourteen": "Miss Loam: \"It comes out at fourteen. It always comes out. That's the lovely thing about it.\"",
   "tu_quire": "There's a new Model 4 stepladder in Mr Quire's corner, under his lamp. It's behind the door.",
   "tu_fifth": "Mr Quire fell from a stepladder at half past four. It was a Tuesday. The black line's gone up by one, and the ink's dry.",
-  "g_table": "A folder marked UNLIKELY. Nine quiet deaths in thirteen years, all natural, all paid. In pencil: \"All of them witnesses. Same ferry. One in four million. Somebody ought to look.\""
+  "g_table": "A folder marked UNLIKELY. Nine quiet deaths in thirteen years, all natural, all paid. In pencil: \"All of them witnesses. Same ferry. One in four million. Somebody ought to look.\"",
+  "tu_left": "I told Miss Loam that Mr Nye had lost his right slipper. \"Left,\" she said. \"It's always the left. It's the one you step off with.\""
  },
  "conclusions": [
   {
@@ -103,7 +104,8 @@
     "tu_order",
     "tu_policy_n",
     "tu_policy_t",
-    "tu_lefts"
+    "tu_lefts",
+    "tu_left"
    ],
    "true": true,
    "essential": true

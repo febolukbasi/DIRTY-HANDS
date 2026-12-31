@@ -27,6 +27,7 @@ un_dot: Dot Plumb does the tea and the tickets. She typed the handbills. She say
 un_wax: Wax, from a candle, all round Sloane's chair. He'd lit it. He'd lit it from *below*.
 g_correct: Vale's page, corrected in pencil. "Who's" is "who has". "Wasn't" is "was not". At the bottom, neatly: "Q. Do you wish to add anything? A. (No audible response.)"
 g_angle: Vale's plush chair's been moved. It isn't square any more. It's round by about fifteen degrees, as if whoever sat there wanted one side of his head nearer.
+un_candle: I told Vale that Sloane's desk lamp had been left on. "A *lamp*?" he said. "It'd be flat as a plate. It was a candle. From below."
 @concl
 copy | which | *! | un_chair un_page un_real un_gum un_scrape g_correct | It isn't him. It's somebody *doing* him, and doing him badly.
 real | which | | un_chair un_page un_pell | It's The Guest. There's the chair, and there's the page.
@@ -34,7 +35,7 @@ show | what | *! | un_wax un_chair un_scrape un_gum un_early | It's been staged.
 hurry | what | | un_scrape un_gum un_page | It's a real one that went wrong. He was interrupted.
 notice | why | *! | un_poster un_five un_ledger un_early | He got a bad notice, five times. And business was slack.
 fame | why | | un_pell un_ledger un_poster | Somebody's selling pamphlets.
-vale | who | *! | un_stock un_early un_five un_dot un_detail un_poster | Caspian Vale. He's told the story every night at eight, with gestures, and he finally wanted a better part.
+vale | who | *! | un_stock un_early un_five un_dot un_detail un_poster un_candle | Caspian Vale. He's told the story every night at eight, with gestures, and he finally wanted a better part.
 pell | who | | un_pell un_page un_real | Lucian Pell. He'd his answer ready before there was a question.
 plumb | who | | un_dot un_ledger un_stock | Dot Plumb. She typed it. She's kept that shop going on her own.
 @hints
@@ -117,6 +118,11 @@ vale: One was damaged. {tell eyes_away} {lie .8} A lady from Marl went straight 
 vale: The printer's a very *forward* man. {tell swallow}
 > show *
 vale: I could use that. Is it spoken for?
+> wrong un_wax
+silas: They found him with the desk lamp on.
+vale: A *lamp*? It'd be flat as a plate! It was a candle. It was low, it came up under the chin, it... {tell lean_back}
+silas: Go on.
+vale: ... That's how *I* do it. On the tour. {jot un_candle} {tell swallow} {lie .6}
 @talk plumb nerve=99 nolawyer
 > open
 plumb: Dot Plumb. Tickets, teas and towels. It's a shilling. It's sixpence if you've been bereaved.

@@ -1,0 +1,600 @@
+{
+ "env": {
+  "sky": "#2a3440",
+  "ambient": "#5a5248",
+  "ambient_energy": 0.5,
+  "fog": 0.018,
+  "fog_color": "#c8a878",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    8.0,
+    5.6
+   ],
+   "h": 3.0,
+   "wall": "wool_brown",
+   "floor": "floor_wood",
+   "ceil": "canvas_paint",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "w",
+     "x": 1.4,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_disc",
+     "x_": {
+      "name": "The disc room door",
+      "use": {
+       "label": "Go through to the disc room",
+       "do": [
+        "goto disc_room",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": 2.4,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    2.4,
+    1.9060000000000001,
+    -5.3
+   ],
+   "to": [
+    1.44,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.5,
+    0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 3.4,
+   "range": 7.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.4,
+    2.2,
+    2.2
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -0.9,
+    1.4,
+    -1.2
+   ],
+   "color": "#ffcf8e",
+   "energy": 2.2,
+   "range": 3.4,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.2,
+    1.9,
+    0.0
+   ],
+   "color": "#ff5a48",
+   "energy": 1.5,
+   "range": 3.5,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    3.0,
+    0.4
+   ]
+  },
+  {
+   "m": "sign_onair",
+   "at": [
+    3.95,
+    2.35,
+    0.0
+   ],
+   "rot": -90.0,
+   "id": "onair",
+   "x": {
+    "name": "The red light",
+    "fixed": true,
+    "look": "ON AIR. It's off. It went off at ten, and everybody breathed out."
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    -0.9,
+    0.0,
+    -1.3
+   ]
+  },
+  {
+   "m": "microphone_x",
+   "at": [
+    -0.9,
+    0.76,
+    -1.1
+   ],
+   "rot": 180.0,
+   "id": "mic",
+   "x": {
+    "name": "His microphone",
+    "fixed": true,
+    "look": "It's got a dent in the top, where he used to tap his ring on it, for luck. The lead's been changed."
+   }
+  },
+  {
+   "m": "lamp_table",
+   "at": [
+    -1.4,
+    0.76,
+    -1.4
+   ]
+  },
+  {
+   "m": "teacup",
+   "at": [
+    -0.5,
+    0.76,
+    -1.35
+   ],
+   "rot": 40.0,
+   "id": "tea",
+   "x": {
+    "name": "His tea",
+    "look": "In the good cup. It's got a rose on it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.0
+      ],
+      "r": 0.1,
+      "note": "d_tea"
+     }
+    ]
+   }
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -0.9,
+    0.0,
+    -1.95
+   ]
+  },
+  {
+   "m": "clipboard",
+   "at": [
+    -1.02,
+    0.76,
+    -1.42
+   ],
+   "rot": 6.0,
+   "id": "script",
+   "x": {
+    "name": "Tonight's script",
+    "look": "\"Good evening, Vesper. It's only me.\"",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       -0.05
+      ],
+      "r": 0.16,
+      "note": "d_weather"
+     }
+    ]
+   }
+  },
+  {
+   "m": "gin_bottle",
+   "at": [
+    -0.3,
+    0.76,
+    -1.5
+   ],
+   "s": 0.7,
+   "id": "linctus",
+   "x": {
+    "name": "A bottle of linctus",
+    "look": "\"One teaspoon, for the voice.\" There's a ring where there used to be a full one.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.08,
+       0.0
+      ],
+      "r": 0.15,
+      "note": "d_cold"
+     }
+    ]
+   }
+  },
+  {
+   "m": "kettle",
+   "at": [
+    0.5,
+    0.69,
+    -2.35
+   ],
+   "rot": 30.0,
+   "s": 0.9
+  },
+  {
+   "m": "side_table",
+   "at": [
+    0.5,
+    0.0,
+    -2.35
+   ]
+  },
+  {
+   "m": "cable_coil",
+   "at": [
+    0.15,
+    0.0,
+    -1.5
+   ],
+   "rot": 20.0,
+   "id": "cord",
+   "x": {
+    "name": "A microphone lead",
+    "look": "It's coiled up nicely, by his feet. It's still got a bit of his collar in it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.03,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "d_cord"
+     }
+    ]
+   }
+  },
+  {
+   "m": "control_desk",
+   "at": [
+    2.6,
+    0.0,
+    -1.7
+   ],
+   "rot": -90.0,
+   "id": "control",
+   "x": {
+    "name": "The control desk",
+    "fixed": true,
+    "look": "On the other side of the glass from him, for eleven years. The arm of the chair's worn through, where Dace leans to point.",
+    "details": [
+     {
+      "at": [
+       0.1,
+       0.85,
+       0.1
+      ],
+      "r": 0.3,
+      "note": "d_switch"
+     }
+    ],
+    "use": {
+     "label": "Put the red light on, and bring them all in",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "clipboard",
+   "at": [
+    2.45,
+    0.96,
+    -2.35
+   ],
+   "rot": 70.0,
+   "id": "producers",
+   "x": {
+    "name": "The producer's copy",
+    "look": "It's the same script, in a different hand. He's marked every breath.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.02
+      ],
+      "r": 0.16,
+      "note": "d_script"
+     }
+    ]
+   }
+  },
+  {
+   "m": "effects_table",
+   "at": [
+    -2.6,
+    0.0,
+    -1.9
+   ],
+   "rot": 20.0,
+   "id": "effects",
+   "x": {
+    "name": "Queenie's table",
+    "fixed": true,
+    "look": "Coconuts, a tin tray, a very small door. All of life's here, if you shut your eyes."
+   }
+  },
+  {
+   "m": "wall_chart",
+   "at": [
+    0.9,
+    1.35,
+    -2.72
+   ],
+   "s": 0.55,
+   "id": "almanac",
+   "x": {
+    "name": "The weather card",
+    "fixed": true,
+    "look": "Somebody writes it up every day at noon.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.02
+      ],
+      "r": 0.4,
+      "note": "d_almanac"
+     }
+    ]
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    -2.9,
+    0.555,
+    1.95
+   ],
+   "rot": 20.0,
+   "s": 0.8,
+   "id": "transcript",
+   "x": {
+    "name": "Tonight's transcript",
+    "look": "Forty pages, typed, in an envelope from the Shorthand Agency. It was on the mat by a quarter past ten. That's quick.",
+    "open": {
+     "label": "Read through it",
+     "note": "g_pause"
+    }
+   }
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    -2.9,
+    0.0,
+    1.9
+   ],
+   "rot": 5.0
+  },
+  {
+   "m": "armchair",
+   "at": [
+    -3.2,
+    0.0,
+    0.4
+   ],
+   "rot": 80.0
+  },
+  {
+   "m": "d_palm",
+   "at": [
+    3.4,
+    0.0,
+    2.3
+   ]
+  },
+  {
+   "m": "coat_stand",
+   "at": [
+    1.9,
+    0.0,
+    2.45
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "overcoat",
+   "at": [
+    1.9,
+    0.0,
+    2.4
+   ],
+   "rot": 180.0,
+   "id": "hiscoat",
+   "x": {
+    "name": "Basil Quane's coat",
+    "fixed": true,
+    "look": "Camel, with a velvet collar. Queenie brings it in to him at a minute past ten. They've hung it up again.",
+    "open": {
+     "label": "Go through the pockets",
+     "say": "A letter. It's been opened and folded a great many times.",
+     "note": "d_letter"
+    }
+   }
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    -0.4,
+    0.004,
+    0.3
+   ],
+   "rot": 4.0
+  },
+  {
+   "m": "music_stand_x",
+   "at": [
+    0.9,
+    0.0,
+    2.5
+   ],
+   "s": 0.8,
+   "rot": 180.0
+  }
+ ],
+ "people": [
+  {
+   "who": "quane",
+   "pose": "sit",
+   "at": [
+    -0.9,
+    0,
+    -1.82
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "head_turn": [
+    0.3,
+    0.25,
+    0.1
+   ],
+   "details": {
+    "head": {
+     "say": "He looks as if he's waiting for his cue."
+    },
+    "hand_r": {
+     "say": "A signet ring, and a pencil. He'd got as far as underlining \"good\"."
+    },
+    "feet": {
+     "say": "Slippers. Tartan. He's got a hole in the left one."
+    }
+   }
+  },
+  {
+   "who": "queenie",
+   "pose": "clasp",
+   "at": [
+    -1.9,
+    0,
+    -0.6
+   ],
+   "look_at_player": true,
+   "yaw": 40.0,
+   "details": {
+    "hand_r": {
+     "say": "She's holding a coconut. I don't think she knows."
+    }
+   }
+  },
+  {
+   "who": "lorne",
+   "pose": "stand",
+   "at": [
+    1.2,
+    0,
+    1.5
+   ],
+   "look_at_player": true,
+   "yaw": 10.0,
+   "details": {
+    "head": {
+     "say": "He's had his hair cut today. It's very recent. There's some on his collar."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.4,
+    0,
+    -0.7
+   ],
+   "look_at_player": true,
+   "yaw": -10.0,
+   "details": {
+    "head": {
+     "say": "She's got her voice down. It's that sort of room."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: It's the quietest room I've ever been in. You can hear your own opinions."
+ ],
+ "name": "Station 2VR, studio two",
+ "ambience": [
+  "rain_window"
+ ],
+ "music": "",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.9,
+   0,
+   1.7
+  ],
+  "yaw": 55.0
+ },
+ "spawns": {
+  "disc_room": {
+   "at": [
+    -3.2,
+    0,
+    1.4
+   ],
+   "yaw": -60.0
+  }
+ }
+}

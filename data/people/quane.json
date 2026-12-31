@@ -1,0 +1,37 @@
+{
+ "name": "Basil Quane",
+ "voice": "",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.75,
+  "skin": "#c4b2a4",
+  "age": 0.6,
+  "width": 1.08,
+  "fat": 0.5,
+  "jaw": 1.0,
+  "nose": 1.12,
+  "hair": "sides",
+  "hair_c": "#a49a8c",
+  "brow_thick": 0.6,
+  "iris": "#5a6468",
+  "dead": true,
+  "curl": 0.45,
+  "outfit": {
+   "kind": "vest",
+   "color": "#d4ccbc",
+   "legs": "#3a3630",
+   "vest_c": "#6a3a30",
+   "shirt": "#d4ccbc",
+   "tie": "#30404a",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

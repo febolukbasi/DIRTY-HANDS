@@ -22,8 +22,9 @@ l_may: The ride's been shut since the third of May. "Mechanical", says the sign.
 l_dent: The back of his skull's stove in, low down, in a curve. The front bumper of car three has the same curve.
 l_mrs_gantz: Mrs Gantz pays no compensation. It's painted on a board over the ticket office, in gold.
 l_spanner: A big spanner, missing from the shadow-board.
+l_beeswax: I said somebody had been going over the Captain with floor polish. Wilf was hurt. "It's beeswax. He'd have hated floor polish."
 @concl
-is_dickie | captain | *! | l_filling l_boots l_wax l_dummy l_dust | The Hanged Captain is Dickie Sands. He's been here all summer, and people have paid to scream at him.
+is_dickie | captain | *! | l_filling l_boots l_wax l_dummy l_dust l_beeswax | The Hanged Captain is Dickie Sands. He's been here all summer, and people have paid to scream at him.
 prop_man | captain | | l_filling l_wax l_boots | Somebody bought a cheap skeleton from a medical school. It's nasty, but it isn't murder.
 wilf_wrote | letters | *! | l_thursday l_hand l_wages l_sent | Wilf wrote the notes, drew the wage, and sent every penny to Dickie's mother.
 wilf_stole | letters | | l_wages l_thursday l_letters | Wilf's been living on a dead man's wage.
@@ -82,6 +83,10 @@ wilf: Did he? He never said. He doesn't... he never said. {tell swallow}
 wilf: He'd hate to be dusty. {tell breath_hold} {do set wilf_slip}
 > show *
 wilf: I'd have to ask Mrs Gantz.
+> wrong l_wax
+silas: Somebody's been going over the Captain with floor polish.
+wilf: It's *beeswax*. It's good beeswax. He'd have hated floor polish. {tell eyes_away}
+wilf: ... It would. It'd have been bad for it. {jot l_beeswax} {tell swallow}
 @talk gantz nerve=8 lawyer="My solicitor owns a third of this pier. Talk to him."
 > open
 gantz: Florence Gantz. Prop. That's "proprietor", not what you're looking at.

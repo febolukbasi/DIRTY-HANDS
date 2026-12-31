@@ -20,10 +20,11 @@ y_rota: The cleaning rota. Friday evenings, pension office: H. Marsh.
 y_pym: Mrs Pym: "He went in his chair, on a Thursday. It seemed a shame, with Friday so close."
 y_nunn: Dr Nunn's certificates. Enoch Sallow, examined yearly, "in unchanged health." That's one way to put it.
 g_fund: Harrow Ferry Relief Fund, old payments. Fourteen families signed for theirs. One envelope's still here: "Wren, widow of. Returned unopened."
+y_jar: I told Ledbetter that we thought it had been kept in a hatbox. "You'd never keep it in a hatbox," he said. "It'd turn."
 @concl
 stamp | why | *! | y_ink y_ledger y_split y_pym y_nunn | Enoch Sallow's been dead for seven years, and they've been drawing his pension with his thumb.
 threat | why | | y_labels y_real y_wax | Someone's choosing victims. The hand's a warning, and these six are next.
-clerk | kept | *! | y_ring y_ink y_split y_ledger | It lived in Ledbetter's cupboard, in a jar. He was the one who used it.
+clerk | kept | *! | y_ring y_ink y_split y_ledger y_jar | It lived in Ledbetter's cupboard, in a jar. He was the one who used it.
 doctor | kept | | y_nunn y_real | The doctor kept it. It's a doctor's sort of souvenir.
 sister | sent | *! | y_wick y_rota y_photo y_thumb y_labels | Hettie Marsh is Enoch's sister. She found him while she was dusting.
 inside | sent | | y_labels y_split y_wax | One of the six sent them, to frighten the others into a bigger share.
@@ -113,6 +114,11 @@ ledbetter: Ink. A big bottle of ink. {tell swallow} {lie .7}
 ledbetter: That's a tea club. {tell hand_still} {lie .8}
 > show *
 ledbetter: Wrong counter.
+> wrong y_ring
+silas: We think it was kept in a hatbox.
+ledbetter: You'd never keep it in a hatbox. It'd turn. {tell eyes_away}
+silas: What would you keep it in?
+ledbetter: I'd have to look that up. There'll be a form. {jot y_jar} {tell swallow}
 @talk pym nerve=9
 > open
 pym: Olive Pym. I let rooms. Clean ones. I opened it at breakfast, in front of the lodgers.

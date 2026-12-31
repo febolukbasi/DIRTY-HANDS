@@ -150,7 +150,23 @@
     ]
    }
   },
-  "no_lawyer": true
+  "no_lawyer": true,
+  "wrong": {
+   "l_wax": {
+    "lines": [
+     "silas: Somebody's been going over the Captain with floor polish.",
+     {
+      "t": "wilf: It's *beeswax*. It's good beeswax. He'd have hated floor polish.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "wilf: ... It would. It'd have been bad for it.",
+      "jot": "l_beeswax",
+      "tell": "swallow"
+     }
+    ]
+   }
+  }
  },
  "gantz": {
   "nerve": 8,

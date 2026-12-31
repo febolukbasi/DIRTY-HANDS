@@ -1,0 +1,381 @@
+# SPOILERS. Clement Dace, the producer, killed Basil Quane at about twenty to nine and played last night's rehearsal off discs, a quarter of an hour a side, from the disc room. The weather in it is yesterday's. Quane was leaving for the network and taking the programme with him.
+# Guest trace: g_pause. The Agency's transcript of the broadcast marks "(Change of disc.)" at 9.15 and 9.30. The typist heard what nobody in the building did.
+@case
+title: Dead Air
+subtitle: Station 2VR, the top of the Exchange building
+clock: 22:20
+start: studio_two
+card: Basil Quane said good evening to Vesper at nine o'clock, as he has every night for eleven years. He said good night to it at ten. At a minute past, somebody went in with his coat, and he'd been dead for over an hour.
+@notes
+d_cold: Quane had a cold. There's linctus, there's a steam kettle, there are eleven handkerchiefs. On the air tonight he was as clear as a bell.
+d_weather: Tonight's script, page one. "A dry, still evening, and the lamps are very fine on the water." It's been raining since noon.
+d_almanac: The weather card on the wall. Yesterday: dry, light airs. Today: rain, heavy, from twelve.
+d_caller: Mrs Orrin of Gannet Row rang in at half past nine, and they put her through. "He talked straight over me. I said, it's my birthday, and he said, how *very* true."
+d_curl: Fine black curls in the disc room bin, like liquorice. It's lacquer. It's what comes off when you cut a record.
+d_sleeves: Four sleeves, numbered 1 to 4 in blue pencil. No title. They're the only ones in the room without one. They're empty.
+d_melted: Something black in the boiler-room bucket, still soft. It's got a hole in the middle of it.
+d_tea: His tea. It's full, it's stone cold, and the biscuit's still dry in the saucer. Queenie brings it at a quarter to nine, every night. He drinks it at once, for his throat.
+d_bunny: Bunny's put him at half past eight, or a bit after. "Unless he was broadcasting from the Other Side, and with that voice I wouldn't rule it out."
+d_cord: He's been strangled with a microphone lead. It's been coiled up again afterwards, over and under, the way they're taught.
+d_switch: On the control desk, the line switch is set to DISC. It ought to be set to TWO.
+d_key: There's one key to the disc room, on a hook in the control box. Dace signs for it. He signed for it at ten past eight.
+d_cuff: There are little black curls in the wool of Dace's cardigan, round the cuffs.
+d_script: Dace's copy of the script. There are three red lines ruled across it, at 14.50, 29.50 and 44.50. "CH." is written by each of them.
+d_letter: From the Northern Network, to B. Quane. "We're delighted. You'll naturally bring the programme with you, and your own producer isn't required."
+d_queenie: Queenie Bright did the sound effects tonight from the box, on the second microphone. She always looks at his hands for the cue. Tonight Dace had pulled the blind down. "He said that Basil had a headache."
+d_lorne: Percy Lorne reads the news at ten. He's been waiting eleven years for Quane to lose his voice.
+d_ten: I told Dace that the first change must have been at ten past nine. "Ten to," he said. "I mean, ten to the quarter." Nobody had told him there'd been one.
+g_pause: The station has every programme typed up, by the Shorthand Agency. Tonight's is here already. At 9.15 and 9.30, in brackets: "(Change of disc.)" Nobody in the building had heard it.
+@concl
+recorded | voice | *! | d_cold d_weather d_almanac d_caller d_curl d_sleeves d_melted g_pause | He wasn't on the air tonight. That was last night's rehearsal, on four sides of a record.
+live | voice | | d_queenie d_lorne d_tea | It was Quane, all right. He was killed the minute he'd said good night.
+early | time | *! | d_tea d_bunny d_cord d_queenie d_switch | He was dead before he said good evening. Whoever did it needed it to look like ten.
+late | time | | d_lorne d_letter | It was after ten. They'd all been listening to him until then.
+dace | who | *! | d_key d_cuff d_script d_letter d_switch d_ten | Clement Dace. He changed the record every quarter of an hour, and he had a whole city for an alibi.
+lorne | who | | d_lorne d_cord | Lorne wanted the chair. He couldn't wait for it to get cold.
+@hints
+voice: I listened to it in the car. I had the wipers going. What did he say about the weather?;;He's got eleven handkerchiefs. Did he sound to you like a man with eleven handkerchiefs?
+time: Have you ever known a man with a sore throat let his tea go cold?;;Ask Bunny. No. Ask Bunny *slowly*, he's enjoying himself.
+who: There's one key to that disc room. Somebody will have signed for it, they're very keen on signing.;;Have a look at people's sleeves.
+none: Begin with the cup. Then look at page one, and look out of the window.
+@report
+recorded: I said good night to him. In the car. I said it *out loud*.
+live: With a cold like that? I've heard foghorns with more range.
+early: So we've had an hour of a dead man telling us to wrap up warm.
+late: That's what somebody's paid a great deal for us to think.
+dace: Sixty thousand witnesses, and he made every one of them himself.
+lorne: He's wanted that chair for eleven years. He'd have killed him for the *second* week.
+@talk dace nerve=8 lawyer="We'll go to some music, I think. And then a solicitor."
+> open
+dace: Clement Dace. I produce. That's to say, I sit behind the glass, and I point. {tell shoulders_up}
+dace: He was marvellous tonight. I keep thinking it. He was never better.
+> again
+dace: You'll forgive me if I look at the clock. It's eleven years. One gets it in the legs.
+> ask tonight | What happened tonight?
+dace: Nothing. That's what's so awful. He went in at half past eight. He read. I pointed. He said good night at ten, the light went off, and Queenie took his coat in. {tell hand_still} {lie .6}
+>> silence
+dace: You can ask anyone. You can ask *Vesper*. {tell smile_late}
+> ask blind | You had the blind down.
+dace: Basil had a headache. He didn't care to be looked at. {tell swallow} {lie .6}
+> ask disc | Who uses the disc room?
+dace: Nobody, really. The odd overture. I may have looked in for a bit of Elgar. {tell eyes_away} {lie .5}
+> ask weather | He said it was a dry evening. | when: note:d_weather
+dace: Did he? One writes these things in the afternoon. {tell swallow}
+silas: It was raining in the afternoon.
+dace: ... One writes them the afternoon *before*. {tell breath_hold} {lie .7}
+> ask leaving | He was leaving, wasn't he? | when: note:d_letter
+dace: He'd mentioned it. I was thrilled for him. {tell smile_late} {lie .8}
+>> provoke | ask: "Your own producer isn't required."
+dace: I *made* him! He was reading the fatstock prices! I told him to slow down. I told him to say "you". Eleven years I've stood there and pointed, and he's never once looked up! {tell lean_forward} {do set dace_cross}
+> ask trap | We've found the records. They're melted, but there's one side that'll still play. | when: believe:recorded; note:d_melted | do: say dace discs_play; method bluff 1
+dace: It won't. I put the poker through it. {tell hand_still}
+silas: ...
+dace: That's what you do. With... with faulty stock. {tell swallow} {do set dace_broke}
+> fallback charm
+dace: That's a very nice voice. It's a little nasal. Have you ever thought of slowing down?
+> fallback provoke
+dace: Can we take that again, from the top?
+> fallback flatter
+dace: One tries not to be noticed. It's rather the point.
+> fallback silence
+dace: We don't do that here. After four seconds, somebody rings up. {tell worry}
+> fallback lie
+dace: That didn't sound true. I'd do it again, and *smile*.
+> show d_cuff
+dace: It's fluff. {tell hand_still} {lie .8}
+> show d_script
+dace: They're for the music. "CH." It's... charm. More charm. {tell swallow} {lie .8}
+> show *
+dace: I don't think we've time for that.
+> wrong d_sleeves
+silas: Four sides. So the first change would've come at ten past nine.
+dace: Ten to. I mean, ten seconds to the quarter. {tell hand_still}
+silas: The first change of what?
+dace: ... Of mood. {jot d_ten} {tell breath_hold} {lie .7}
+@talk queenie nerve=99 nolawyer
+> open
+queenie: Queenie Bright. Effects. That was me, the thunder. Not the real one, the one on Tuesday.
+silas: It was very good.
+queenie: It's a tin tray. ... He's still got his slippers on. He always did it in his slippers. {tell breath_hold}
+> again
+queenie: I've got gravel here, if you'd like to walk on some. People find it helps.
+> ask found | You found him.
+queenie: I took his coat in. He was sat with his back to me. I said, "That was a lovely one, Mr Quane." And I put it round him. {tell swallow} And it fell *off*.
+> ask tea | You took him his tea?
+queenie: Quarter to nine. Mr Dace took it off me at the door. He said Basil was resting his eyes. He always has it *down* him by ten to, it's for his throat. {tell worry}
+> ask cue | How do you know when to come in?
+queenie: I look at his hands. He does a little finger, for the horses. But the blind was down. Mr Dace did my cues, through the glass. {jot d_queenie}
+queenie: He was early with the horses. Mr Dace was. I came in with the hooves, and Basil was still on about the *milk*.
+> ask rows | Did anybody not get on with him?
+queenie: They all loved him. That's not the same. Mr Lorne used to stand outside the door with a glass of water, in case. {jot d_lorne}
+> fallback charm
+queenie: Go on. I'm sixty-one, and I've got a coconut in each hand.
+> fallback provoke
+queenie: (She shuts a very small door, on a very small box. It's extremely final.)
+> fallback flatter
+queenie: It's all in the wrist, my love.
+> fallback silence
+queenie: That's what it's like out there. I always think so. All that listening.
+> fallback lie
+queenie: I make noises for a living. I know a tin tray when I hear one.
+> show d_weather
+queenie: "The lamps are very fine on the water." ... That's *last night's*. We did a run-through. I did him a seagull. {tell breath_hold}
+> show d_curl
+queenie: That's off a blank. They cut them here, for the archive. You get it everywhere, it's like Christmas trees.
+> show *
+queenie: I don't know what that'd sound like.
+@talk lorne nerve=9 lawyer="I'll read a prepared statement. Somebody will have to prepare it."
+> open
+lorne: This is Percy Lorne. ... I beg your pardon. Force of habit. I'm Percy Lorne.
+> again
+lorne: Here is the... Yes?
+> ask news | You went on at ten?
+lorne: From studio one, with the headlines. I didn't know. I read out that there'd been a mild night for the time of year. I read out the *fatstock*. {tell swallow}
+> ask chair | You wanted his programme.
+lorne: Every night for eleven years, I've stood outside that door in case he coughed. He never coughed. {tell eyes_away}
+lorne: He coughed all *day* today. I thought, this is it. I had my hair cut. And then on he came, like honey. {jot d_cold}
+> ask where | Where were you at half past eight?
+lorne: In the canteen, gargling. There were nine people there. They've asked me not to do it again.
+> ask call | Did anybody ring in?
+lorne: Mrs Orrin, she's a regular. The girl on the board put her through. She rang back in *tears*. "He talked straight over me," she said. "I said it's my birthday, and he said, how very true." {jot d_caller}
+> ask leaving | Did you know that he was leaving?
+lorne: Leaving? {tell breath_hold} You mean if I'd just waited until the *spring*...
+> fallback charm
+lorne: And now, the weather. Warm, I think. Isn't it?
+> fallback provoke
+lorne: I shall pause there, for station identification.
+> fallback flatter
+lorne: Do you think so? They say that I've a good voice for bad news.
+> fallback silence
+lorne: ... Vesper. ... Two-V-R. ... I'm so sorry. I can't leave them.
+> fallback lie
+lorne: I couldn't read that out. Not without a second source.
+> show d_letter
+lorne: "Your own producer isn't required." Oh, *Clement*. He keeps Basil's old scripts, you know. Under his bed. {tell worry}
+> show *
+lorne: Is that for the late bulletin?
+@talk inez
+> open
+inez: I was listening to him. In the car. He told me to wrap up warm.
+silas: He'd been dead since before the kettle boiled.
+inez: Then it was good of him.
+> again
+inez: They want to know if they can go back on. They've got a brass band in the corridor.
+> ask bunny | What does Bunny say?
+inez: Half past eight, or a bit after. I said, but we all heard him. He said, "Then either I'm wrong or he's *ever* so good." {jot d_bunny}
+> ask who | Who was on this floor?
+inez: Dace, behind the glass. Queenie, in the effects box. Lorne came up at ten to ten. There's a man on the lift, and he counts. So it's one of three.
+> ask hint | What would you do? | hint
+> ask report | This is what I think. | report
+> ask end | I'd like the red light on.
+inez: On the desk, in there. You've got till the band comes in.
+> fallback charm
+inez: Keep it clean. We might be live.
+> fallback provoke
+inez: And now, a word from our sponsor.
+> fallback flatter
+inez: You've a face for this.
+> fallback silence
+inez: Four seconds. That's the record, I'm told.
+> fallback lie
+inez: I'm getting some interference.
+> show *
+inez: Read it into the microphone. No. *Don't*.
+@person dace Clement Dace | tenor_neat | stand
+{"sex":"m","h":1.72,"skin":"#d6ae98","age":0.5,"width":0.92,"jaw":0.92,"chin":0.95,"nose":1.08,"hair":"sides","hair_c":"#6a5c4c","brow_thick":0.4,"iris":"#5e6a72","curl":0.45,"glasses":true,"outfit":{"kind":"jacket","color":"#6e6248","legs":"#3a3a3c","shirt":"#d6d0c0","tie":"#4a3a5a","buttons":4}}
+In five. In four.;;You're a little close to the microphone.;;I'm generally behind glass.
+@person queenie Queenie Bright | alto_warm | clasp
+{"sex":"f","h":1.55,"skin":"#c89a80","age":0.72,"width":1.05,"cheek":1.15,"nose":1.05,"fat":0.35,"hair":"curls","hair_c":"#b8b0a4","brow_thick":0.4,"iris":"#4a3a2c","curl":0.6,"glasses":true,"outfit":{"kind":"dress","color":"#6a3a44","length":0.26,"legs":"#2e2a2c","shoes":"#2a2224","collar_c":"#d8ceb8"}}
+Listen. That's your knee.;;You breathe very nicely. I could use that for a dog.;;I'm all right. I'm just quiet.
+@person lorne Percy Lorne | bass_plum | stand
+{"sex":"m","h":1.82,"skin":"#dab49e","age":0.44,"width":0.98,"jaw":1.12,"chin":1.1,"nose":1.0,"hair":"slick","hair_c":"#2c241e","brow_thick":0.55,"iris":"#54646e","curl":0.35,"moustache":true,"outfit":{"kind":"coat","color":"#17181c","length":0.34,"legs":"#17181c","shirt":"#e0dcd0","tie":"#141416"}}
+Good evening.;;Is it the profile? They never see it. It's such a waste.;;(He clears his throat, in case.)
+@person quane Basil Quane |  | sit
+{"sex":"m","h":1.75,"skin":"#c4b2a4","age":0.6,"width":1.08,"fat":0.5,"jaw":1.0,"nose":1.12,"hair":"sides","hair_c":"#a49a8c","brow_thick":0.6,"iris":"#5a6468","dead":true,"curl":0.45,"outfit":{"kind":"vest","color":"#d4ccbc","legs":"#3a3630","vest_c":"#6a3a30","shirt":"#d4ccbc","tie":"#30404a","buttons":4}}
+...;;...;;...
+@scene studio_two
+name Station 2VR, studio two
+ambience rain_window
+music
+floor_sound wood
+spawn 2.9,1.7,55
+from disc_room -3.2,1.4,-60
+enter silas: It's the quietest room I've ever been in. You can hear your own opinions.
+env sky=#2a3440 ambient=#5a5248 ambient_energy=0.5 fog=0.018 fog_color=#c8a878 exposure=1.05
+room 0,0 8.0x5.6 h=3.0 wall=wool_brown floor=floor_wood ceil=canvas_paint dado=wood_dark
+open w 1.4 fill=door id=to_disc
+ name The disc room door
+ use Go through to the disc room | do: goto disc_room; time 1 | sound: open
+open n 2.4 fill=window_factory
+lamp 0,2.5,0.4 e=3.4 r=7
+lamp 2.4,2.2,2.2 e=2.0 r=4.5
+lamp -0.9,1.4,-1.2 e=2.2 r=3.4 c=#ffcf8e
+lamp 3.2,1.9,0.0 e=1.5 r=3.5 c=#ff5a48
+lamp_ceiling 0,3.0,0.4
+sign_onair 3.95,2.35,0.0 rot=-90 id=onair
+ name The red light
+ fixed
+ look ON AIR. It's off. It went off at ten, and everybody breathed out.
+desk -0.9,0,-1.3
+microphone_x -0.9,0.76,-1.1 rot=180 id=mic
+ name His microphone
+ fixed
+ look It's got a dent in the top, where he used to tap his ring on it, for luck. The lead's been changed.
+lamp_table -1.4,0.76,-1.4
+teacup -0.5,0.76,-1.35 rot=40 id=tea
+ name His tea
+ look In the good cup. It's got a rose on it.
+ d 0,0.03,0,0.1 note d_tea
+bentwood_chair -0.9,0,-1.95
+clipboard -1.02,0.76,-1.42 rot=6 id=script
+ name Tonight's script
+ look "Good evening, Vesper. It's only me."
+ d 0,0,-0.05,0.16 note d_weather
+gin_bottle -0.3,0.76,-1.5 s=0.7 id=linctus
+ name A bottle of linctus
+ look "One teaspoon, for the voice." There's a ring where there used to be a full one.
+ d 0,0.08,0,0.15 note d_cold
+kettle 0.5,0.69,-2.35 rot=30 s=0.9
+side_table 0.5,0,-2.35
+cable_coil 0.15,0.0,-1.5 rot=20 id=cord
+ name A microphone lead
+ look It's coiled up nicely, by his feet. It's still got a bit of his collar in it.
+ d 0,0.03,0,0.25 note d_cord
+control_desk 2.6,0,-1.7 rot=-90 id=control
+ name The control desk
+ fixed
+ look On the other side of the glass from him, for eleven years. The arm of the chair's worn through, where Dace leans to point.
+ d 0.1,0.85,0.1,0.3 note d_switch
+ hearing Put the red light on, and bring them all in
+clipboard 2.45,0.96,-2.35 rot=70 id=producers
+ name The producer's copy
+ look It's the same script, in a different hand. He's marked every breath.
+ d 0,0,0.02,0.16 note d_script
+effects_table -2.6,0,-1.9 rot=20 id=effects
+ name Queenie's table
+ fixed
+ look Coconuts, a tin tray, a very small door. All of life's here, if you shut your eyes.
+wall_chart 0.9,1.35,-2.72 s=0.55 id=almanac
+ name The weather card
+ fixed
+ look Somebody writes it up every day at noon.
+ d 0,0.3,0.02,0.4 note d_almanac
+paper_sheet -2.9,0.555,1.95 rot=20 s=0.8 id=transcript
+ name Tonight's transcript
+ look Forty pages, typed, in an envelope from the Shorthand Agency. It was on the mat by a quarter past ten. That's quick.
+ open Read through it | note g_pause
+tea_table -2.9,0,1.9 rot=5
+armchair -3.2,0,0.4 rot=80
+d_palm 3.4,0,2.3
+coat_stand 1.9,0,2.45 rot=180
+overcoat 1.9,0,2.4 rot=180 id=hiscoat
+ name Basil Quane's coat
+ fixed
+ look Camel, with a velvet collar. Queenie brings it in to him at a minute past ten. They've hung it up again.
+ open Go through the pockets: A letter. It's been opened and folded a great many times. | note d_letter
+rug_big -0.4,0.004,0.3 rot=4
+music_stand_x 0.9,0,2.5 s=0.8 rot=180
+person quane sit -0.9,-1.82 yaw=0 look_at_player=false head_turn=0.3,0.25,0.1
+ head He looks as if he's waiting for his cue.
+ hand_r A signet ring, and a pencil. He'd got as far as underlining "good".
+ feet Slippers. Tartan. He's got a hole in the left one.
+person queenie clasp -1.9,-0.6 yaw=40
+ hand_r She's holding a coconut. I don't think she knows.
+person lorne stand 1.2,1.5 yaw=10
+ head He's had his hair cut today. It's very recent. There's some on his collar.
+person inez pockets 1.4,-0.7 yaw=-10
+ head She's got her voice down. It's that sort of room.
+@scene disc_room
+name Station 2VR, the disc room
+ambience cold_hum
+music
+floor_sound wood
+spawn 1.9,1.3,60
+enter silas: There are ten thousand records, and somebody's put them in order. I'd like to meet whoever that was.
+env sky=#2a3440 ambient=#54504a ambient_energy=0.5 fog=0.016 fog_color=#c8b084 exposure=1.05
+room 0,0 5.8x4.4 h=2.7 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.1 fill=door id=to_studio
+ name The studio door
+ use Go back to the studio | do: goto studio_two; time 1 | sound: open
+lamp 0,2.2,0 e=3.4 r=6
+lamp_ceiling 0,2.7,0
+turntables_x -0.9,0,-1.7 id=decks
+ name Two turntables
+ fixed
+ look Side by side, so that you can start one as the other runs out. The left one's still warm.
+bookshelf -2.7,0,-0.4 rot=90
+bookshelf -2.7,0,0.9 rot=90
+card_cabinet 1.2,0,-1.85
+sleeves_x 0.55,0.0,-1.8 rot=8 id=sleeves
+ name Some record sleeves
+ look On the floor, against the cabinet, behind a pile of Elgar.
+ d 0,0.18,0.02,0.25 note d_sleeves
+bin 2.4,0,-1.7 id=bin
+ name The bin
+ look Pencil shavings, an apple core, and what looks like somebody's hair.
+ d 0,0.5,0,0.35 note d_curl
+d_firebucket -2.3,0,1.8 id=bucket
+ name A fire bucket
+ look It's meant to be sand. There's something in it.
+ d 0,0.2,0,0.3 note d_melted
+key_board 2.86,1.3,-0.4 rot=-90 id=keybook
+ name The key book
+ fixed
+ look One hook. One key. One name, over and over.
+ d 0,0.2,0.02,0.4 note d_key
+stepladder 0.9,0,1.7 rot=170
+person dace stand 0.4,0.3 yaw=60
+ head He mouths along when you talk. He's half a word ahead.
+ hand_r note d_cuff
+@recon
+{"scene":"studio_two","truth":{"who":"dace","door":"before","weapon":"cord","after":"discs"},"slots":[
+{"id":"who","ask":"Who did it?","options":[["queenie","Queenie Bright"],["lorne","Percy Lorne"],["dace","Clement Dace"]]},
+{"id":"door","ask":"When?","options":[["before","Before the programme"],["during","While he was on the air"],["later","After ten"]]},
+{"id":"weapon","ask":"How?","options":[["cord","With the microphone lead"],["tea","Something in the tea"]]},
+{"id":"after","ask":"And who was talking?","options":[["alive","He was, right to the end"],["lorne","Lorne, doing the voice"],["discs","A record"]]}],
+"misfits":[
+{"when":{"who":"queenie"},"beat":1,"show":"control","text":"Queenie does it. Then she sits down and plays the hooves, and somebody else has to change the line over, with the key that she's never signed for."},
+{"when":{"who":"lorne"},"beat":1,"show":"control","text":"Lorne does it. At half past eight he was gargling in front of nine people. The man on the lift hasn't got him up here until ten to ten."},
+{"when":{"door":"during"},"beat":0,"show":"tea","text":"He's killed in the middle of a sentence. He'd have drunk his tea by then. It's still full, and it's got a dry biscuit."},
+{"when":{"door":"later"},"beat":0,"show":"tea","text":"He says good night, and somebody comes in. His tea's been sitting by him for an hour and a quarter, for his throat, and he hasn't touched it."},
+{"when":{"weapon":"tea"},"beat":1,"show":"cord","text":"He drinks it. But the cup's full. And somebody's strangled him as well, to be on the safe side."},
+{"when":{"after":"alive"},"beat":2,"show":"script","text":"He's alive, and he looks out at the rain, and he says that it's a dry, still evening."},
+{"when":{"after":"lorne"},"beat":2,"show":"script","text":"Lorne does the voice. Then he runs down a corridor and reads the fatstock prices in his own, at the same minute. He doesn't know about the seagull, either."}],
+"paths":{"before":[[2.9,0,1.6],[1.2,0,0.2],[-0.2,0,-1.9]],"during":[[2.9,0,1.6],[1.2,0,0.2],[-0.2,0,-1.9]],"later":[[2.9,0,1.6],[1.2,0,0.2],[-0.2,0,-1.9]]},
+"figures":{},"poses":{"queenie":"clasp","lorne":"stand","dace":"stand"},"sounds":{"discs":"pick_up","alive":"open","lorne":"open"},
+"beats":[{"cam":[-2.2,1.7,1.0],"look":[0.6,1.1,-0.4]},{"cam":[0.7,1.5,-0.2],"look":[-0.8,1.1,-1.7]},{"cam":[1.2,1.7,0.6],"look":[2.6,1.0,-1.8]}],
+"marks":{"control":[[1.3,1.5,-0.9],[2.6,0.9,-1.7]],"tea":[[0.1,1.3,-0.6],[-0.5,0.78,-1.35]],"cord":[[0.8,1.0,-0.7],[0.15,0.05,-1.5]],"script":[[-1.0,1.4,-0.5],[-1.02,0.76,-1.42]]},
+"fits":{"text":"Nothing argues. It's twenty to nine. He coils up the lead, over and under. He pulls down the blind. Then he goes next door and puts on the first side, and for an hour he sits and listens to him, and points.","do":["set recon_fits"]}}
+@hearing studio_two
+guilty dace
+words ask | The red light comes on. Nobody can help it: they all stand up straight. "Good evening, Vesper," says Rook. "It's only us."
+words wait | Not yet.
+words put | What goes out?
+words done | And that's good night.
+words cross | Mr Dace has shut his eyes. He's listening to %s.\n\n"%s"
+words lie | Lie, on the air
+accuse dace | Clement Dace
+accuse lorne | Percy Lorne
+accuse queenie | Queenie Bright
+accuse nobody | "He died as he lived. On time."
+charge dace | recorded hand motive | clean | collapse
+charge * | recorded motive | wrong | open
+nocharge open
+x d_x_weather | A dry, still evening, in the rain | dace | recorded | when: note:d_weather
+x d_x_cold | Eleven handkerchiefs, and a voice like a bell | dace lorne | recorded | when: note:d_cold
+x d_x_birthday | "How very true" | dace lorne queenie | recorded | when: note:d_caller
+x d_x_curls | Black curls in a bin, and four empty sleeves | dace | recorded | when: note:d_curl; note:d_sleeves
+x d_x_key | One key, and one name in the book | dace | hand | when: note:d_key
+x d_x_cuff | Lacquer, in a cardigan | dace | hand | when: note:d_cuff
+x d_x_red | Three red lines, ten seconds before the quarter | dace | hand recorded | when: note:d_script
+x d_x_broke | "It won't. I put the poker through it." | dace | hand | when: dace_broke | tainted: discs_play
+q Mr Crane told my client that a record had survived. Has one? | "No. I made it up." Rook writes it down. The bench doesn't care for it, but the poker's still in the bucket, and so is the hole. | "There were pieces." It passes. The red light hums. | "There weren't any pieces," says Queenie. "I looked. I wanted one to keep."
+caught note:d_melted
+x d_x_letter | "Your own producer isn't required." | dace | motive | when: note:d_letter
+x d_x_water | Eleven years outside a door, with a glass of water | lorne | motive | when: note:d_lorne
+x d_x_blind | The blind was down | dace queenie | hand | when: note:d_queenie
+@outcomes
+clean | PRODUCER HELD: STAR WAS DEAD "BEFORE HE SAID GOOD EVENING" | Mr Clement Dace of Station 2VR was charged last night with the murder of Mr Basil Quane. Sixty thousand listeners have been asked not to come forward. Mr P. Lorne will take over the programme. It is understood that he coughed. | At 2VR he looked out of the window while everybody else was listening. | after: add k_standing 1; set k_lorne_nine
+collapse | 2VR: "THE SHOW GOES ON" | The police have withdrawn. Mr Clement Dace, who has produced "Good Evening, Vesper" for eleven years, will present it himself, using what he calls "a wealth of material". | At 2VR he ran out of time. | after: add k_standing -1; set k_dace_free
+wrong | ARREST AT RADIO STATION | A member of staff has been charged with the murder of Mr Basil Quane. Mr C. Dace told listeners that it was "the last person you'd think of", and played some Elgar. | At 2VR he believed what he heard. | after: set k_wrong_jailed; set k_dace_free
+open | GOOD NIGHT, BASIL QUANE | Mr Quane died last night, moments after wishing the city good night. Listeners have remarked on how well he sounded. The station will repeat some favourite programmes. They are said to be very lifelike. | At 2VR he said good night, and left the light on. | after: set k_dace_free

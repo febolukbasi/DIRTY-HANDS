@@ -29,6 +29,7 @@ pr_barred: Committee minutes. "Miss Marr's application for the first team was de
 pr_book: Pike's own scorebook. He has everyone he plays sign for the result. The last three signatures are Shaw, Crale and Vane. The dates are the nights they died.
 pr_snap: I told Pike that it didn't count. His hand went flat on the board, and every single piece jumped.
 g_misprint: A letter to the chess column, unsigned. "Sir: the late Mr Alder's last game is recorded wrongly. He did not resign. He was interrupted. I was present. It is a small thing, but it is the only record that he has."
+pr_corrected: I told Pike that Dr Vane had stopped in a drawn position. "It was mate," he said. "He put his king down." Then he offered me a biscuit.
 @concl
 same | games | *! | pr_board pr_three pr_sheets pr_played | It's the same man, all three times. He shuts the door on move three, and he can't stand having the queens about.
 problems | games | | pr_three pr_letter pr_board | They're problems. Somebody's composed them, and he's using people to frame them.
@@ -36,7 +37,7 @@ average | howgood | *! | pr_missed pr_clock pr_played pr_sheets | He isn't a gen
 master | howgood | | pr_three pr_king pr_letter | You'd have to be a master to beat all three of them.
 count | why | *! | pr_struck pr_letter pr_king pr_book pr_snap | He beat them all once, fairly, and they told him that it didn't count. So he's asked for a return game.
 barred | why | | pr_barred pr_struck | They kept somebody out of the first team, and this is what that costs.
-pike | who | *! | pr_tea pr_urn pr_tray pr_struck pr_sheets pr_book pr_played | Norris Pike. Nobody ever thinks of the man who does the tea, and he's always thought of them.
+pike | who | *! | pr_tea pr_urn pr_tray pr_struck pr_sheets pr_book pr_played pr_corrected | Norris Pike. Nobody ever thinks of the man who does the tea, and he's always thought of them.
 ilse | who | | pr_barred pr_three pr_king | Ilse Marr. She's better than the lot of them, and they wouldn't let her in.
 strand | who | | pr_letter pr_missed pr_leaf | Leopold Strand. He writes chess problems. He's run out of paper.
 @hints
@@ -116,6 +117,12 @@ pike: Where? {tell breath_hold} ... Oh. The bishop. Oh, that's a pity. {tell swa
 silas: I hadn't said which game.
 > show *
 pike: I couldn't tell you, sir. I only do the tea.
+> wrong pr_king
+silas: Dr Vane never finished his last game. They were heading for a draw.
+pike: It was mate. {tell hand_still}
+pike: He put his king down. He was very decent about it. {jot pr_corrected}
+silas: Who told you that?
+pike: It'll have been in the column. Would you like a biscuit? {tell eyes_away} {lie .5}
 @talk ilse nerve=99 nolawyer
 > open
 ilse: Ilse Marr. I've got twenty minutes, and then I've got eleven tables. Ask me something quick.

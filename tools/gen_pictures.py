@@ -40,3 +40,16 @@ for i in range(11):
 x=694; d.polygon([(x-32,470),(x-22,330),(x+22,330),(x+34,470)],fill=50); d.ellipse([x-22,284,x+10,328],fill=190); d.pieslice([x-24,278,x+12,316],180,360,fill=60); d.rectangle([x-62,398,x-22,414],fill=24); [d.line([(x-42,414),(x-42+k,486)],fill=24,width=3) for k in(-22,0,22)]
 im=im.filter(ImageFilter.GaussianBlur(1.8)); a=np.asarray(im,float)+np.random.default_rng(2).normal(0,9,(H,W)); yy,xx=np.mgrid[0:H,0:W]; a*=1-.35*(((xx/W-.5)**2+(yy/H-.5)**2)*2)
 c=np.stack([a*1.02,a*.95,a*.82],2); c[:26]=c[-26:]=[214,204,182]; c[:,:26]=c[:,-26:]=[214,204,182]; save(Image.fromarray(np.clip(c,0,255).astype(np.uint8)),'ferry')
+
+# "View of the Strand": a bad sunset, with a window cleaned in the bottom left-hand corner
+im=sky((128,70,52),(214,150,72),330); d=ImageDraw.Draw(im); d.ellipse([470,250,560,340],fill=(236,190,110)); d.rectangle([0,330,W,H],fill=(74,56,58))
+for i in range(30): y=336+i*8; d.line([(380-i*6,y),(660+i*4,y+2)],fill=(180-i*3,116-i*2,70),width=2)
+d.polygon([(0,300),(90,280),(210,350),(330,430),(360,H),(0,H)],fill=(48,38,38)); im=strokes(im,8)
+d=ImageDraw.Draw(im); d.polygon([(22,286),(300,276),(322,420),(310,552),(40,560),(16,430)],fill=(70,62,52)); d.polygon([(30,470),(312,462),(306,548),(44,554)],fill=(104,84,58))
+d.rectangle([96,286,108,474],fill=(30,28,28))
+for i in range(8): x=104+i*7; y=462-i*24; d.polygon([(100,y),(100+88-i*6,y-10),(100+88-i*6,y-2),(100,y+10)],fill=(134-i*7,104-i*6,70-i*4))
+for i in range(7):
+    if i!=3: x=182-i*6; y=452-i*24; d.line([(x,y),(x+2,y-52)],fill=(28,26,26),width=4)
+d.line([(186,402),(146,262+20)],fill=(28,26,26),width=5)
+d.polygon([(150,500),(230,488),(246,522),(166,536)],fill=(38,40,52)); d.polygon([(226,490),(300,476),(304,488),(236,512)],fill=(34,32,34)); d.polygon([(230,508),(298,522),(294,534),(228,524)],fill=(30,28,30)); d.ellipse([122,496,156,528],fill=(206,172,146)); d.ellipse([118,494,142,520],fill=(80,66,54)); d.line([(168,496),(196,464),(226,452)],fill=(40,42,54),width=11); d.ellipse([222,444,238,458],fill=(210,176,148)); d.ellipse([206,452,216,462],fill=(224,210,150)); d.ellipse([256,440,296,456],fill=(26,24,24)); d.rectangle([266,430,286,448],fill=(26,24,24))
+a=np.asarray(im.filter(ImageFilter.GaussianBlur(.8)),float)+np.random.default_rng(4).normal(0,5,(H,W,3)); save(Image.fromarray(np.clip(a,0,255).astype(np.uint8)),'understain')

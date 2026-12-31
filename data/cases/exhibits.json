@@ -12,7 +12,8 @@
   "e_pledge": "Mott's pledge book. \"S.R. One wig, one gown, one gold watch. £40.\" Then every month: \"Pays for quiet.\"",
   "e_dolly": "Dolly says Mott was expecting \"the gentleman with the wig\". Her barrister told her not to mention it.",
   "e_brief": "Rusk's brief, tied in pink tape. There's a strip torn off the last page.",
-  "g_ear": "The stenographer sits to the left of the witness box, turned side-on. He gets every word with his right ear."
+  "g_ear": "The stenographer sits to the left of the witness box, turned side-on. He gets every word with his right ear.",
+  "e_ninth": "I told Rusk that Bream had been burgled on the nineteenth. \"The ninth,\" he said. Bream has never told a soul but me."
  },
  "conclusions": [
   {
@@ -69,7 +70,8 @@
     "e_pledge",
     "e_dolly",
     "e_brief",
-    "e_sorry"
+    "e_sorry",
+    "e_ninth"
    ],
    "true": true,
    "essential": true

@@ -1,0 +1,494 @@
+{
+ "env": {
+  "sky": "#5a6a76",
+  "ambient": "#5e564c",
+  "ambient_energy": 0.5,
+  "fog": 0.02,
+  "fog_color": "#d0b88a",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    9.0,
+    6.8
+   ],
+   "h": 4.0,
+   "wall": "velvet_green",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "w",
+     "x": 0.6,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_studio",
+     "x_": {
+      "name": "The studio door",
+      "use": {
+       "label": "Go back to the studio",
+       "do": [
+        "goto wray_studio",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "s",
+     "x": -1.8,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    },
+    {
+     "side": "s",
+     "x": 1.8,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    -1.8,
+    1.9103999999999999,
+    5.9
+   ],
+   "to": [
+    -1.08,
+    0.2,
+    -0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    1.8,
+    1.9103999999999999,
+    5.9
+   ],
+   "to": [
+    1.08,
+    0.2,
+    -0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.8,
+    0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 4.0,
+   "range": 8.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.4,
+    2.2,
+    -1.6
+   ],
+   "color": "#ffb46b",
+   "energy": 2.6,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    4.0,
+    0.4
+   ]
+  },
+  {
+   "m": "stairs_spiral",
+   "at": [
+    2.7,
+    0.0,
+    -2.0
+   ],
+   "id": "stair",
+   "x": {
+    "name": "The spiral stair",
+    "fixed": true,
+    "look": "Up to the store. It's iron and oak, and very picturesque. You'd need to be very tired, or very helped.",
+    "details": [
+     {
+      "at": [
+       0.75,
+       0.95,
+       0.55
+      ],
+      "r": 0.35,
+      "say": "One spindle's a different colour from the rest. It's the fourth one up. It's new."
+     }
+    ]
+   }
+  },
+  {
+   "m": "glass_bits",
+   "at": [
+    1.35,
+    0.003,
+    -0.9
+   ],
+   "id": "lampglass",
+   "x": {
+    "name": "A broken lamp",
+    "fixed": true,
+    "look": "It's where he dropped it. That's what it's for, anyhow.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.4,
+      "note": "a_lamp"
+     }
+    ]
+   }
+  },
+  {
+   "m": "hat",
+   "at": [
+    1.95,
+    0.0,
+    -0.25
+   ],
+   "rot": 40.0,
+   "id": "hat_floor",
+   "x": {
+    "name": "The hat",
+    "look": "They've left it for me, with a little flag on it. Size seven."
+   }
+  },
+  {
+   "m": "bolt_shelf",
+   "at": [
+    -4.2,
+    0.0,
+    -2.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "coat_stand",
+   "at": [
+    -3.4,
+    0.0,
+    -3.2
+   ]
+  },
+  {
+   "m": "hat",
+   "at": [
+    -3.62,
+    1.75,
+    -3.16
+   ],
+   "id": "hats",
+   "x": {
+    "name": "Mr Fell's hats",
+    "look": "Four of them, on pegs. I tried one on. It came down over my ears. They're all seven and a half."
+   }
+  },
+  {
+   "m": "hat_felt",
+   "at": [
+    -3.2,
+    1.75,
+    -3.16
+   ]
+  },
+  {
+   "m": "desk",
+   "at": [
+    -1.4,
+    0.0,
+    -2.7
+   ]
+  },
+  {
+   "m": "ledger",
+   "at": [
+    -1.65,
+    0.76,
+    -2.7
+   ],
+   "rot": 6.0,
+   "id": "salebook",
+   "x": {
+    "name": "The sale book",
+    "look": "Mr Amory's hand. He does a little drawing by each lot, so that he'll know it again.",
+    "open": {
+     "label": "Look at the drawings",
+     "note": "a_left",
+     "when": "note:a_sketch"
+    }
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    -1.0,
+    0.76,
+    -2.62
+   ],
+   "rot": -10.0,
+   "s": 0.6,
+   "id": "spike",
+   "x": {
+    "name": "The bills",
+    "look": "Candles, string, a man to see about the damp.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "a_joiner"
+     }
+    ]
+   }
+  },
+  {
+   "m": "gavel_x",
+   "at": [
+    -1.3,
+    0.76,
+    -2.5
+   ],
+   "rot": 30.0,
+   "id": "gavel",
+   "x": {
+    "name": "The gavel",
+    "look": "Going, it says to me. Going.",
+    "use": {
+     "label": "Bring everyone in, and bring it down",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "safe_x",
+   "at": [
+    0.1,
+    0.0,
+    -3.05
+   ],
+   "id": "fellsafe",
+   "x": {
+    "name": "Mr Fell's safe",
+    "fixed": true,
+    "look": "It's a good one. He didn't trust the lock on the door, or whoever else had the key.",
+    "lock": {
+     "pins": 3,
+     "do": [
+      "set fsafe_open",
+      "act picked_safe",
+      "method breakin 1"
+     ]
+    },
+    "open": {
+     "label": "Read what he'd put away",
+     "note": "a_copies",
+     "when": "fsafe_open"
+    }
+   }
+  },
+  {
+   "m": "canvas_back",
+   "at": [
+    4.2,
+    0.0,
+    -0.4
+   ],
+   "rot": -90.0,
+   "rx": -12.0
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    -4.38,
+    1.42,
+    2.2
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "pic",
+   "at": [
+    -4.36,
+    1.66,
+    2.2
+   ],
+   "w": 0.6,
+   "h": 0.45,
+   "rot": 90.0,
+   "pic": "harbor"
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    4.38,
+    1.5,
+    1.4
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "pic",
+   "at": [
+    4.36,
+    1.74,
+    1.4
+   ],
+   "w": 0.6,
+   "h": 0.45,
+   "rot": -90.0,
+   "pic": "bird"
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    -1.4,
+    1.8,
+    -3.36
+   ]
+  },
+  {
+   "m": "pic",
+   "at": [
+    -1.4,
+    2.04,
+    -3.34
+   ],
+   "w": 0.6,
+   "h": 0.45,
+   "rot": 0.0,
+   "pic": "sea"
+  },
+  {
+   "m": "picture_frame",
+   "at": [
+    0.6,
+    1.8,
+    -3.36
+   ]
+  },
+  {
+   "m": "pic",
+   "at": [
+    0.6,
+    2.04,
+    -3.34
+   ],
+   "w": 0.6,
+   "h": 0.45,
+   "rot": 0.0,
+   "pic": "harbor"
+  },
+  {
+   "m": "chair_plush",
+   "at": [
+    3.6,
+    0.0,
+    2.4
+   ],
+   "rot": -140.0
+  },
+  {
+   "m": "plant",
+   "at": [
+    -3.7,
+    0.0,
+    2.7
+   ],
+   "s": 1.2
+  }
+ ],
+ "people": [
+  {
+   "who": "amory",
+   "pose": "clasp",
+   "at": [
+    -0.4,
+    0,
+    0.9
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "head": {
+     "say": "Every hair's been told where to go."
+    },
+    "hand_l": {
+     "say": "A signet ring, and a dent on the finger beside it, where the pencil sits."
+    }
+   },
+   "pocket": {
+    "say": "A folded note. \"Julius. Thursday, four o'clock, about the lots. E.\"",
+    "do": [
+     "act pickpocket"
+    ],
+    "caught": "amory: That's a *very* good coat, Mr Crane. Do take your hand out of it.",
+    "note": "a_copies"
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Everything's got a price on, except the bit of floor where he was."
+ ],
+ "name": "Fell and Amory, the gallery",
+ "ambience": [
+  "rain_window",
+  "clock"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   -3.6,
+   0,
+   0.6
+  ],
+  "yaw": -80.0
+ }
+}

@@ -186,6 +186,10 @@ func talk(who: String) -> void:
 			jot(t.press(ways.pick_random()))
 		if not st.notes.is_empty() and randf() < 0.45:
 			jot(t.show(st.notes.keys().pick_random()))
+		if not (t.d.get("wrong", {}) as Dictionary).is_empty() and randf() < 0.3:
+			var w: String = (t.d["wrong"] as Dictionary).keys().pick_random()
+			if st.notes.has(w):
+				jot(t.wrong(w))
 	t.leave()
 	st.gossip([], c.get("contradictions", []))
 

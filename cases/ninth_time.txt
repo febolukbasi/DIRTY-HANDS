@@ -27,10 +27,11 @@ m_fire: Kirk was to be let go at the end of the run. Nineteen years.
 m_demo: Asked how he gets out of the cabinet, the double showed me the wrong side of the lid.
 m_bow: The double bowed when somebody dropped a tray. All the way down, with the hand.
 m_ring: Ozimund's opal ring, in the double's waistcoat pocket.
+m_said_wax: I told the double that the catch was jammed with chewing gum. "Wax," he said. "Gum gives." Nobody had told him it was jammed at all.
 @concl
 is_double | who_dead | *! | m_ear m_poster m_callus m_bruise m_soft m_rabbit m_bow m_demo | The man on the stage isn't Ozimund. He's the man who does the work.
 is_oz | who_dead | | m_costume m_bruise m_callus m_cramp | It's Ozimund. He should have stopped at eight.
-waxed | how | *! | m_catch m_wax m_stub m_kirk_wax | The catch was waxed shut, after six, by someone with a candle and a key to the lid.
+waxed | how | *! | m_catch m_wax m_stub m_kirk_wax m_said_wax | The catch was waxed shut, after six, by someone with a candle and a key to the lid.
 cramped | how | | m_catch m_cramp m_bruise | The cold got him. He never reached the catch.
 new_man | why | *! | m_policy m_offer m_debts m_ring | Ozimund's debts die with him, and Leonard Pike gets eight thousand. So it's a good night to be Leonard Pike.
 love | why | | m_row m_offer m_debts | Lottie had had enough of him, and aimed higher than a dove.
@@ -90,6 +91,10 @@ leonard: Ears. {tell breath_hold}
 leonard: I suppose nobody looks at a double's ears. That's rather the point of us. {tell swallow}
 > show *
 leonard: I'm sure it means something. Things did, around him.
+> wrong m_wax
+silas: The catch was jammed. Somebody had packed it with chewing gum.
+leonard: Wax. Gum gives. {tell hand_still}
+leonard: ... I'd imagine. I'm not a mechanical man. {jot m_said_wax} {tell swallow}
 @talk lottie nerve=8
 > open
 lottie: Lottie Vane. I hand him things and point. I've been pointing for six years.

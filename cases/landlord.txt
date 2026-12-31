@@ -29,6 +29,7 @@ la_slip: Mr Acre said that she looked "so small in it". The police have kept the
 la_draught: Sister Lunn's cupboard: chloral, for sleeping. Agnes Toll had been signed for a week's worth. So had half the street.
 la_mine: He's built mine. It's across the hall from an empty kitchen, and it's got my name on the door in chalk. There's warm milk by the bed.
 g_nursery: One little chair too many. All the rest have got a shadow painted on the floor for them. This one hasn't, and it's been turned, a bit, towards the bed.
+la_ear: I told Acre there'd been a toy bear in the bed. "The rabbit," he said, ever so gently. "She never had a bear."
 @concl
 told | how | *! | la_side la_big la_form la_lost | It isn't her room. It's how she *remembered* it. So he only had her word to build it from. She told him.
 there | how | | la_rabbit la_wall la_smile | It's perfect. He must have been there. It's somebody from back then.
@@ -36,7 +37,7 @@ scenery | maker | *! | la_flat la_window la_wall la_hobb | It's a set. It's been
 painter | maker | | la_window la_hobb la_flat | Hobb painted it. So he built it, too.
 gift | why | *! | la_smile la_rabbit la_blanket la_blank la_milk | He isn't punishing them. It's a present. It's the one that nobody ever gave him, and he won't let them wake up from it.
 money | why | | la_three la_keys la_draught | It's a swindle. They sign, they sleep, and he keeps the deposit.
-acre | who | *! | la_form la_keys la_slip la_blanket la_blank la_mine | Desmond Acre. He asked them, and he listened, and he wrote it all down.
+acre | who | *! | la_form la_keys la_slip la_blanket la_blank la_mine la_ear | Desmond Acre. He asked them, and he listened, and he wrote it all down.
 hobb | who | | la_window la_hobb la_flat | Gus Hobb. It's his paint, it's his canvas, and he knew what was in the window.
 lunn | who | | la_draught la_milk la_smile | Sister Lunn. It's her chloral, and that's how a nurse makes a bed.
 @hints
@@ -128,6 +129,11 @@ acre: No, it was on the *right*. She told... {tell breath_hold} One would think.
 acre: One has to test the form. {tell eyes_away} It wasn't applicable.
 > show *
 acre: That'd go nicely on a mantelpiece.
+> wrong la_rabbit
+silas: There was a toy bear tucked in with her.
+acre: The rabbit. She never had a bear. {tell smile_late}
+silas: You've a good memory for a customer.
+acre: It's the whole of the job, Mr Crane. Do they tell you, and do you listen. {jot la_ear}
 @talk hobb nerve=9 lawyer="I'll want my brother-in-law. He's a plasterer, but he's a hard man."
 > open
 hobb: Gus Hobb. Skies, mostly. I'm touching up his sign.

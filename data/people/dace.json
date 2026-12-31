@@ -1,0 +1,36 @@
+{
+ "name": "Clement Dace",
+ "voice": "tenor_neat",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#d6ae98",
+  "age": 0.5,
+  "width": 0.92,
+  "jaw": 0.92,
+  "chin": 0.95,
+  "nose": 1.08,
+  "hair": "sides",
+  "hair_c": "#6a5c4c",
+  "brow_thick": 0.4,
+  "iris": "#5e6a72",
+  "curl": 0.45,
+  "glasses": true,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#6e6248",
+   "legs": "#3a3a3c",
+   "shirt": "#d6d0c0",
+   "tie": "#4a3a5a",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "In five. In four.",
+  "You're a little close to the microphone.",
+  "I'm generally behind glass."
+ ]
+}

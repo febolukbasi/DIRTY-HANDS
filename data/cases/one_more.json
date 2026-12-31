@@ -14,7 +14,8 @@
   "o_plaster": "Dora's plastering: a trowel in the housekeeping cupboard, two years dry.",
   "o_bruise": "A photograph of the wedding. The bride's got her gloves on indoors, and she's holding one wrist.",
   "o_search": "Edwin has a private detective's card in his pocketbook. \"Re: whereabouts of wife.\"",
-  "o_edwin_wants": "It was Edwin who had his mother write to us."
+  "o_edwin_wants": "It was Edwin who had his mother write to us.",
+  "o_cat": "I told Dora that I supposed the second tray was for the cat. \"She has the fish on a Friday,\" she said. They haven't got a cat."
  },
  "conclusions": [
   {
@@ -51,7 +52,8 @@
     "o_accounts",
     "o_letter",
     "o_books",
-    "o_curtain"
+    "o_curtain",
+    "o_cat"
    ],
    "true": true,
    "essential": true
