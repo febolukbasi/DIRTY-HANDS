@@ -334,7 +334,8 @@ func _light(l: Dictionary) -> void:
 		li.position = v3(l["at"])
 	li.light_color = Color(l["color"] as String)
 	li.light_energy = l["energy"]
-	li.light_specular = 0.35  # shiny floors, not mirrors: glare hides things
+	# Shiny floors, not mirrors: the glare from a window or a work lamp can hide a clue.
+	li.light_specular = 0.05 if li is SpotLight3D else 0.35
 	li.shadow_enabled = l.get("shadow", false)
 	if li.shadow_enabled:
 		casters.append(li)

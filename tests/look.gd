@@ -64,6 +64,19 @@ func _ready() -> void:
 			g.hands.t = 1.0
 			g.hud.reveal = 999.0
 			await snap(a["out"], 5)
+		"glare":
+			# Is it the shine or the brightness? One picture each.
+			g.hud.fade.visible = false
+			g.player.place(g.player.global_position, float(a.get("yaw", "0")))
+			await snap(a["out"] + "_0all.png", 2)
+			var spots: Array[Node] = g.world.find_children("*", "SpotLight3D", true, false)
+			for n: Node in spots:
+				(n as Light3D).light_specular = 0.0
+			await snap(a["out"] + "_1noshine.png", 2)
+			for n: Node in spots:
+				(n as Light3D).light_specular = 0.35
+				(n as Light3D).light_energy *= 0.35
+			await snap(a["out"] + "_2dimmer.png", 2)
 		"arms":
 			# Every pose of Silas's hands, one picture each: out_name.png
 			var ar: Arms = g.hands.arms
