@@ -3,6 +3,7 @@ extends CanvasLayer
 ## Always-on layer: the dot, subtitles, the scribble that shows you wrote something, fades.
 
 signal line_done
+signal wrote
 
 var dot: Control
 var dot_open: float = 0.0
@@ -136,6 +137,7 @@ func write(text: String) -> void:
 	scribble_label.text = text
 	scribble.reset_size()
 	scribble_t = 3.4
+	wrote.emit()
 	Sound.play("scribble", -8.0)
 
 

@@ -91,4 +91,4 @@ First picks, for most effect per hour: first impressions, say it wrong on purpos
 People blink, breathe, look at you, move their mouths and show tells, but they stand or sit where the case puts them. Nobody walks and hands hardly move while talking. Do this right after the current killers, before the main chapters:
 1. A walk cycle on the existing bones, people going from place to place in a room (scene data: `goes`), and entering or leaving.
 2. Hand gestures while speaking, by mood: open, point, count, wring, wave off. Used hands show tells too.
-3. Silas's own hands seen more often: picking up, writing, knocking.
+3. (done) Silas's own hands: `tools/gen_arms.py` makes them, `scripts/play/arms.gd` moves them, `tests/look.tscn part=arms` takes their picture.

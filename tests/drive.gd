@@ -486,6 +486,11 @@ func hub() -> void:
 	await frames(90)
 	Input.action_release("forward")
 	ok(g.player.position.distance_to(from) > 1.5, "and can walk the street")
+	g.hands.arms.write()
+	await frames(40)
+	ok((g.hands.arms.arms["r"]["node"] as Node3D).visible and (g.hands.arms.tools["pencil"] as Node3D).visible, "his hands come up to write")
+	await frames(120)
+	ok(not (g.hands.arms.arms["r"]["node"] as Node3D).visible and not (g.hands.arms.tools["book"] as Node3D).visible, "and go away again")
 	await chat("pip")
 	var mc: Prop = g.builder.props["my_car"]
 	var stood: Vector3 = mc.global_position
@@ -493,6 +498,11 @@ func hub() -> void:
 	await frames(25)
 	await click(g.hands.list, "Get in")
 	ok(g.mode == Game.Mode.DRIVE, "Silas gets in the car")
+	await frames(40)
+	var arms: Arms = g.hands.arms
+	for q: String in ["l", "r"]:
+		var gap: float = (arms.arms[q]["node"] as Node3D).global_position.distance_to(arms.wheel.global_position)
+		ok((arms.arms[q]["node"] as Node3D).visible and gap < 0.34, "a hand on the wheel (%.2f m)" % gap)
 	Input.action_press("forward")
 	await frames(120)
 	ok(mc.global_position.distance_to(stood) > 5.0, "and drives it (%.1f m)" % mc.global_position.distance_to(stood))

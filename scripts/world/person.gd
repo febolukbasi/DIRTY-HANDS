@@ -84,13 +84,19 @@ func setup(d: Dictionary) -> void:
 		goal["jaw"] = 0.45
 
 
-func _material(kind: String) -> ShaderMaterial:
+## The same paint, for anybody who only needs an arm.
+static func paint(kind: String) -> ShaderMaterial:
 	var sm: ShaderMaterial = ShaderMaterial.new()
 	sm.shader = load("res://assets/shaders/person.gdshader")
 	sm.set_shader_parameter("kind", {"person_skin": 0.0, "person_cloth": 0.5, "person_hair": 1.0}.get(kind, 0.5))
 	for k: Array in [["skin", "skin"], ["cloth", "wool_grey"], ["hair", "hair"]]:
 		sm.set_shader_parameter(k[0] + "_a", Mats.tex(k[1], "albedo"))
 		sm.set_shader_parameter(k[0] + "_n", Mats.tex(k[1], "normal"))
+	return sm
+
+
+func _material(kind: String) -> ShaderMaterial:
+	var sm: ShaderMaterial = paint(kind)
 	sm.set_shader_parameter("wet", 1.0 if data.get("wet", false) else 0.0)
 	sm.set_shader_parameter("pallor", 1.0 if dead else 0.0)
 	mats.append(sm)

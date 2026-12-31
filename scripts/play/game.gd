@@ -40,6 +40,7 @@ func _ready() -> void:
 	hands = Hands.new()
 	hands.game = self
 	add_child(hands)
+	hud.wrote.connect(func() -> void: hands.arms.write())
 	talk_ui = TalkUI.new()
 	talk_ui.game = self
 	add_child(talk_ui)
@@ -289,7 +290,10 @@ func _process(dt: float) -> void:
 	time += dt
 	if builder == null or hud.fade.color.a > 0.99:
 		Loader.collect(8)
-	if builder == null or busy:
+	if builder == null:
+		return
+	if busy:
+		hands.arms.tick(real)
 		return
 	builder.tick(time, st())
 	builder.follow(player.cam.global_position)
@@ -299,6 +303,7 @@ func _process(dt: float) -> void:
 	match mode:
 		Mode.WALK: _walk(real)
 		Mode.HOLD: hands.hold_process(real)
+	hands.arms.tick(real)
 	_focus(real)
 	st().player = {"at": [player.global_position.x, player.global_position.y, player.global_position.z], "yaw": player.yaw, "pitch": player.pitch}
 
@@ -424,6 +429,7 @@ func pocket(p: Person) -> bool:
 		return false
 	var to: Vector3 = (player.global_position - p.global_position) * Vector3(1, 0, 1)
 	st().flags["picked_" + p.who] = true
+	hands.arms.reach(p.global_position + Vector3.UP * 0.95)
 	if to.normalized().dot(p.global_basis.z) > 0.25:
 		State.apply(["set caught_pickpocket", "add nerve_%s -1" % p.who, "add warm_%s -2" % p.who, "act pickpocket"])
 		p.tell("lean_back")

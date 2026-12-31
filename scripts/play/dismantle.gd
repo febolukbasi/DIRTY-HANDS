@@ -39,6 +39,7 @@ func unscrew() -> void:
 		return
 	State.data.clock += int(d.get("screws", 2))
 	Sound.play("pin_set", -4.0, 0.7)
+	game.hands.arms.reach(game.hands.last_point)
 	_come_off(d, 0.35)
 
 
@@ -48,6 +49,7 @@ func hit() -> void:
 		return
 	var n: int = int(force.get(aimed_part, 0)) + 1
 	force[aimed_part] = n
+	game.hands.arms.swing(game.hands.last_point, "crowbar")
 	game.player.shake = 1.0
 	var st: StateData = State.data
 	st.vars["smashed_" + prop.id()] = st.num("smashed_" + prop.id()) + 1

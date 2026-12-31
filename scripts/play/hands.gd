@@ -19,10 +19,17 @@ var compare: Prop
 var hits: Dictionary = {}
 var work: Control
 var apart: Dismantle
+var arms: Arms
+## The held thing's middle and size, in its own space.
+var centre: Vector3 = Vector3.ZERO
+var extent: Vector3 = Vector3.ZERO
 var last_point: Vector3 = Vector3.ZERO
 
 
 func _ready() -> void:
+	arms = Arms.new()
+	arms.game = game
+	game.player.cam.add_child(arms)
 	layer = CanvasLayer.new()
 	layer.layer = 6
 	add_child(layer)
@@ -56,6 +63,8 @@ func pick(p: Prop) -> void:
 	from = p.global_transform
 	cam_from = game.player.cam.global_transform
 	var sz: float = maxf(p.size.x, maxf(p.size.y, p.size.z)) * p.model.scale.x
+	centre = _centre()
+	extent = size_of(p)
 	dist = clampf(sz * 1.35, 0.22, 0.85)
 	if fixed:
 		var hit: Dictionary = game.aimed()
@@ -83,6 +92,7 @@ func _menu() -> void:
 	if i.has("open"):
 		_verb(i["open"].get("label", "Open it"), func() -> void:
 			Sound.play("open", -6.0)
+			arms.reach(held.global_transform * centre if not fixed else last_point_or_middle(), "l")
 			_result(i["open"]))
 	if i.has("smell"):
 		_verb("Smell it", func() -> void:
@@ -108,6 +118,7 @@ func _menu() -> void:
 				_name_part())
 	if i.has("take"):
 		_verb("Pocket it", func() -> void:
+			arms.reach(held.global_transform * centre)
 			State.apply(i["take"])
 			if i.has("take_say"):
 				game.say_raw(i["take_say"])
@@ -160,6 +171,11 @@ func _use() -> void:
 	if not Rules.check(u.get("when"), State.data):
 		game.say_raw(u.get("else_say", "silas: No."))
 		return
+	if fixed:
+		if str(u["label"]).begins_with("Knock"):
+			arms.knock(last_point_or_middle())
+		else:
+			arms.reach(last_point_or_middle())
 	if u.has("sound"):
 		Sound.play(u["sound"])
 	if u.get("travel", false):
@@ -192,6 +208,12 @@ func _use() -> void:
 		game.enter(scene)
 	else:
 		game.after_change()
+
+
+## Where the player last pointed on this thing, if that's still on it.
+func last_point_or_middle() -> Vector3:
+	var p: Vector3 = _under_cursor()
+	return p if p != Vector3.INF else held.global_transform * centre
 
 
 func _jot() -> void:
@@ -292,6 +314,14 @@ func _centre() -> Vector3:
 
 
 static func centre_of(prop: Prop) -> Vector3:
+	return _box_of(prop).get_center()
+
+
+static func size_of(prop: Prop) -> Vector3:
+	return _box_of(prop).size
+
+
+static func _box_of(prop: Prop) -> AABB:
 	var b: AABB = AABB()
 	var first: bool = true
 	for n: Node in prop.model.find_children("*", "MeshInstance3D", true, false):
@@ -299,7 +329,7 @@ static func centre_of(prop: Prop) -> Vector3:
 		var a: AABB = Builder._rel(mi, prop) * mi.get_aabb()
 		b = a if first else b.merge(a)
 		first = false
-	return b.get_center()
+	return b
 
 
 func drop(quiet: bool = false) -> void:
@@ -361,6 +391,7 @@ func _saw(_b: Dictionary) -> void:
 		hold.global_position = held.global_position + Vector3(0, 0.12, 0.02)
 		hold.rotation = Vector3(0, 0, 0)
 		hold.add_child(blade)
+		arms.saw = blade
 		cam.global_transform = Transform3D(Basis.looking_at(held.global_position - (held.global_position + Vector3(0.5, 0.55, 0.42))), held.global_position + Vector3(0.5, 0.55, 0.42))
 	else:
 		var k: Vector3 = Vector3(2.6, 0.95, -1.1)
@@ -393,8 +424,10 @@ func _force(b: Dictionary) -> void:
 		return
 	var key: String = held.id() + str(b["label"])
 	hits[key] = int(hits.get(key, 0)) + 1
-	Sound.play(b.get("sound", "metal_hit"))
-	game.player.shake = 1.0
+	arms.swing(last_point_or_middle(), str(b.get("needs", "")))
+	get_tree().create_timer(Arms.blow(), false).timeout.connect(func() -> void:
+		Sound.play(b.get("sound", "metal_hit"))
+		game.player.shake = 1.0)
 	State.data.vars["clock_frac"] = 0.0
 	var need: int = b.get("hits", 3)
 	if not fixed:

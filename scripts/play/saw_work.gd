@@ -38,7 +38,7 @@ func _process(dt: float) -> void:
 	if signf(side) != signf(last) and absf(side) > 0.55:
 		stroke()
 	if blade != null:
-		blade.position.z = side * 0.09
+		blade.position.x = side * 0.09  # across the leg
 		blade.position.y = -depth * 0.085
 	if secs > limit * 0.65 and not warned:
 		warned = true

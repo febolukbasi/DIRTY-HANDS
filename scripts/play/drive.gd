@@ -13,6 +13,8 @@ var look: Vector2 = Vector2.ZERO
 var was_layer: int = 4
 var lights: Array[SpotLight3D] = []
 var bumped: float = 0.0
+var column: Node3D
+var rim: Node3D
 var ready_to_leave: bool = false
 
 
@@ -38,7 +40,46 @@ func start(g: Game, p: Prop) -> void:
 		car.add_child(l)
 		lights.append(l)
 	_glass(false)
+	_wheel()
 	g.hud.hint.text = "[W / S] go, stop, reverse    [A / D] steer    [E] get out"
+
+
+## Something to hold.
+func _wheel() -> void:
+	column = Node3D.new()
+	column.transform = Transform3D(Basis.looking_at(Vector3(0, -0.42, 1)), Vector3(-0.36, 1.0, 0.08))
+	car.add_child(column)
+	rim = Node3D.new()
+	column.add_child(rim)
+	var ring: MeshInstance3D = MeshInstance3D.new()
+	var tm: TorusMesh = TorusMesh.new()
+	tm.inner_radius = 0.172
+	tm.outer_radius = 0.198
+	tm.rings = 40
+	tm.ring_segments = 10
+	ring.mesh = tm
+	ring.rotation.x = PI / 2
+	ring.material_override = Mats.surface("bakelite")
+	rim.add_child(ring)
+	for i: int in 3:
+		var sp: MeshInstance3D = MeshInstance3D.new()
+		var bm: BoxMesh = BoxMesh.new()
+		bm.size = Vector3(0.018, 0.17, 0.008)
+		sp.mesh = bm
+		sp.material_override = Mats.surface("steel")
+		var b: Basis = Basis(Vector3.BACK, TAU / 3 * i)
+		sp.transform = Transform3D(b, b * Vector3(0, 0.09, 0))
+		rim.add_child(sp)
+	var hub: MeshInstance3D = MeshInstance3D.new()
+	var cm: CylinderMesh = CylinderMesh.new()
+	cm.top_radius = 0.032
+	cm.bottom_radius = 0.036
+	cm.height = 0.05
+	hub.mesh = cm
+	hub.rotation.x = PI / 2
+	hub.material_override = Mats.surface("bakelite")
+	rim.add_child(hub)
+	game.hands.arms.wheel = rim
 
 
 ## From inside, the panes would only hide the road.
@@ -103,6 +144,7 @@ func _process(dt: float) -> void:
 	var pad: Vector2 = Input.get_vector("look_left", "look_right", "look_up", "look_down")
 	look = (look - pad * dt * 2.0).clamp(Vector2(-1.9, -0.6), Vector2(1.9, 0.4))
 	var sway: float = 1.0 if Settings.g("sway") else 0.0
+	rim.rotation.z = -wheel * 0.75
 	var hum: float = sin(game.time * 31.0) * 0.0012 * minf(1.0, absf(speed)) * sway
 	var cam: Camera3D = game.player.cam
 	cam.global_transform = car.global_transform * Transform3D(Basis(Vector3.UP, PI + look.x) * Basis(Vector3.RIGHT, look.y - 0.06), Vector3(-0.36, 1.3 + hum, -0.42))
@@ -134,6 +176,8 @@ func stop() -> void:
 func _leave(at: Vector3) -> void:
 	for l: SpotLight3D in lights:
 		l.queue_free()
+	column.queue_free()
+	game.hands.arms.wheel = null
 	_glass(true)
 	car.home = car.transform
 	State.data.vars["k_car_x"] = car.position.x

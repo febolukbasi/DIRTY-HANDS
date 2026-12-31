@@ -64,6 +64,56 @@ func _ready() -> void:
 			g.hands.t = 1.0
 			g.hud.reveal = 999.0
 			await snap(a["out"], 5)
+		"arms":
+			# Every pose of Silas's hands, one picture each: out_name.png
+			var ar: Arms = g.hands.arms
+			g.hud.fade.visible = false
+			g.player.place(g.player.global_position, float(a.get("yaw", "0")))
+			var at: Vector3 = g.player.cam.global_position - g.player.cam.global_basis.z * 0.75
+			for k: String in (a.get("which", "write,reach,knock,swing,hold,lock") as String).split(","):
+				var secs: float = 0.75
+				match k:
+					"write": ar.write()
+					"reach": ar.reach(at)
+					"knock":
+						ar.knock(at)
+						secs = 0.5
+					"swing":
+						ar.swing(at, "crowbar")
+						secs = 0.09
+					"hit":
+						ar.swing(at, "crowbar")
+						secs = 0.2
+					"lock":
+						g.hands.pick(g.builder.props[a["who"]])
+						g.hands._lock({"pins": 4, "do": []})
+					"saw", "saw2":
+						if k == "saw":
+							g.hands.pick(g.builder.props[a["who"]])
+							g.hands._saw({})
+						var sw: SawWork = g.hands.work as SawWork
+						sw.side = -0.9 if k == "saw" else 0.9
+						sw.depth = 0.4
+						await get_tree().process_frame
+					"wheel":
+						var car: Prop = g.builder.props["my_car"]
+						var dr: Drive = Drive.new()
+						g.world.add_child(dr)
+						dr.start(g, car)
+						await get_tree().process_frame
+						await get_tree().process_frame
+					_:
+						g.hands.drop(true)
+						g.hands.pick(g.builder.props[k])
+						g.hands.t = 1.0
+						g.hands.hold_process(0.01)
+						if a.has("jot"):
+							ar.write()
+				for f: int in int(secs * 60.0):
+					ar.tick(1.0 / 60.0)
+				g.hud.reveal = 999.0
+				await snap("%s_%s.png" % [a["out"], k], 2)
+				ar.calm()
 		"drive":
 			g.hands.held = g.builder.props["my_car"]
 			var d: Drive = Drive.new()
