@@ -1,0 +1,37 @@
+{
+ "name": "Absalom Quirk",
+ "voice": "",
+ "poses": [
+  "slump"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.74,
+  "skin": "#bbb0a6",
+  "age": 0.54,
+  "width": 1.1,
+  "jaw": 1.08,
+  "cheek": 0.98,
+  "nose": 1.08,
+  "fat": 0.3,
+  "hair": "short",
+  "hair_c": "#4a4238",
+  "brow_thick": 0.6,
+  "iris": "#55504a",
+  "dead": true,
+  "curl": 0.5,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#3a3028",
+   "legs": "#332b24",
+   "shirt": "#cfc4ac",
+   "tie": "#6a3a2a",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

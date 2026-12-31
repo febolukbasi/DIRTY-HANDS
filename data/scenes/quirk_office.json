@@ -1,0 +1,368 @@
+{
+ "env": {
+  "sky": "#6a6e76",
+  "ambient": "#6a6254",
+  "ambient_energy": 0.7,
+  "fog": 0.02,
+  "fog_color": "#a89c88",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    6.0,
+    9.0
+   ],
+   "h": 3.4,
+   "wall": "wallpaper_green",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "e",
+     "x": 2.0,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    5.5,
+    1.9103999999999999,
+    2.0
+   ],
+   "to": [
+    -0.6,
+    0.2,
+    1.2
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "counter",
+   "at": [
+    0.0,
+    0.0,
+    -1.4
+   ],
+   "rot": 0.0,
+   "id": "counter",
+   "x": {
+    "name": "The counter",
+    "look": "High, worn along the customer's edge and not along his. There's a brass rule let into the top for measuring nothing in particular.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.5,
+       0.3
+      ],
+      "r": 0.4,
+      "note": "p_body"
+     }
+    ]
+   }
+  },
+  {
+   "m": "ledger",
+   "at": [
+    0.6,
+    1.12,
+    -1.6
+   ],
+   "rot": -12.0,
+   "id": "debtbook",
+   "x": {
+    "name": "The debt book",
+    "look": "Forty-one names. Forty of them have PAID IN FULL across the page, in the same round hand, with Saturday's date.",
+    "open": {
+     "label": "Go through it",
+     "note": "p_book"
+    },
+    "details": [
+     {
+      "at": [
+       -0.1,
+       0.02,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "p_left"
+     },
+     {
+      "at": [
+       0.12,
+       0.02,
+       0.05
+      ],
+      "r": 0.2,
+      "note": "p_one"
+     }
+    ]
+   }
+  },
+  {
+   "m": "coin_bags",
+   "at": [
+    -2.0,
+    0.0,
+    -3.0
+   ],
+   "rot": 14.0,
+   "id": "coins",
+   "x": {
+    "name": "Bags of coin",
+    "look": "Forty-one of them, and the counted columns behind, in fifteens. It is a great deal of money and none of it is worth more than a shilling.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.0
+      ],
+      "r": 0.5,
+      "note": "p_coins"
+     },
+     {
+      "at": [
+       0.4,
+       0.26,
+       0.1
+      ],
+      "r": 0.3,
+      "note": "g_counted"
+     }
+    ],
+    "smell": {
+     "say": "Copper, and wet sacking, and somebody's kitchen."
+    }
+   }
+  },
+  {
+   "m": "stove",
+   "at": [
+    2.1,
+    0.0,
+    -3.2
+   ],
+   "rot": -40.0,
+   "id": "stove",
+   "x": {
+    "name": "The stove",
+    "look": "Gone out, and raked over. There's a brass eyelet in the ash, and the corner of a page that didn't burn.",
+    "open": {
+     "label": "Rake it out",
+     "note": "p_bag"
+    }
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    2.0,
+    0.0,
+    1.6
+   ],
+   "rot": -30.0
+  },
+  {
+   "m": "d_cabinet",
+   "at": [
+    -2.3,
+    0.0,
+    0.4
+   ],
+   "rot": 90.0,
+   "id": "drawer",
+   "x": {
+    "name": "Quirk's drawer",
+    "look": "Rent books, a pistol with no cartridges, and a death certificate folded small, for a woman buried in 1931.",
+    "open": {
+     "label": "Open it",
+     "note": "p_cert"
+    }
+   }
+  },
+  {
+   "m": "safe_x",
+   "at": [
+    -2.2,
+    0.0,
+    -1.6
+   ],
+   "rot": 80.0
+  },
+  {
+   "m": "bolt_shelf",
+   "at": [
+    2.74,
+    1.5,
+    -0.6
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    0.0,
+    0.0,
+    -0.4
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "d_inkwell",
+   "at": [
+    1.0,
+    1.12,
+    -1.5
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "d_tin",
+   "at": [
+    -0.8,
+    1.12,
+    -1.5
+   ]
+  },
+  {
+   "m": "wall_clock",
+   "at": [
+    -2.9,
+    2.0,
+    -2.0
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "d_notices",
+   "at": [
+    2.9,
+    1.7,
+    0.6
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "bin",
+   "at": [
+    1.8,
+    0.0,
+    3.4
+   ],
+   "rot": -20.0,
+   "id": "alleybin",
+   "x": {
+    "name": "The alley bin, dragged in",
+    "look": "Ash, a cabbage, and a dress glove for a left hand, in kid, with violet ink on the forefinger.",
+    "open": {
+     "label": "Go through it",
+     "note": "p_glove"
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "quirk",
+   "pose": "slump",
+   "at": [
+    0.0,
+    0,
+    -1.0
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "head_turn": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "details": {
+    "head": {
+     "note": "p_body"
+    },
+    "hand_r": {
+     "say": "His own hand is open on the counter, palm up, as though he were still waiting to be paid."
+    }
+   }
+  },
+  {
+   "who": "verrall",
+   "pose": "stand",
+   "at": [
+    1.6,
+    0,
+    0.6
+   ],
+   "look_at_player": true,
+   "yaw": -150.0,
+   "details": {
+    "hand_l": {
+     "say": "There's violet ink on the forefinger of his left hand, and he is wearing one glove and holding the other."
+    }
+   },
+   "pocket": {
+    "say": "A key to Quirk's back door, filed down, and a receipt for a glove.",
+    "do": [
+     "act pickpocket"
+    ],
+    "caught": "verrall: Take your hand out of my coat. I'll have your name and your superintendent's.",
+    "note": "p_glove"
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    -1.2,
+    0,
+    1.6
+   ],
+   "look_at_player": true,
+   "yaw": -20.0,
+   "details": {
+    "head": {
+     "say": "She's counting a column of pennies, and she has started again twice."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: A narrow shop with a high counter, a stove, and a man across the counter who spent his life on the other side of it."
+ ],
+ "name": "Quirk's, the counting shop",
+ "ambience": [
+  "rain_window",
+  "clock"
+ ],
+ "music": "obituary",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   4.0
+  ],
+  "yaw": 180.0
+ }
+}

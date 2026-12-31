@@ -112,3 +112,24 @@ People blink, breathe, look at you, move their mouths and show tells, but they s
 1. A walk cycle on the existing bones, people going from place to place in a room (scene data: `goes`), and entering or leaving.
 2. Hand gestures while speaking, by mood: open, point, count, wring, wave off. Used hands show tells too.
 3. (done) Silas's own hands: `tools/gen_arms.py` makes them, `scripts/play/arms.gd` moves them, `tests/look.tscn part=arms` takes their picture.
+
+## Off-the-shelf tools: what was looked at, and why most of it isn't here
+
+A list of twenty game-development repositories was suggested (31 Dec). Almost all of it is a
+browser/JavaScript stack and cannot be used in a native Godot 4 game; where it can, Godot
+already ships the mature version. Recorded so nobody evaluates it twice.
+
+| Suggested | Verdict here |
+| --- | --- |
+| Three.js, Babylon.js, PlayCanvas, LittleJS, Q1K3 | Engines. We are on Godot 4.8, Forward+. Not applicable. |
+| Rapier (physics) | Godot ships Jolt, which we already use. |
+| pmndrs/postprocessing | Godot's WorldEnvironment does bloom, DoF, grading, grain; already in the quality presets. |
+| LYGIA shaders | **Licence is not permissive.** Do not use: this project is CC0/original only. |
+| WebGL fluid, Spark (gaussian splats), Procedural Terrains, EZ-Tree | Web/GPU-web only, or need an asset pipeline we don't have. Our trees and terrain are generated in `tools/gen_models.py`. |
+| WaveFunctionCollapse | **Worth doing.** The algorithm (not the code) suits generating varied city blocks and filler interiors instead of placing every building by hand. Planned with the city stage; MIT, and a from-scratch solver is about 120 lines of typed GDScript. |
+| ZzFX | Same idea as our own synthesis: sounds are generated in `tools/gen_audio.py`, voices in `scripts/world/voice_synth.gd`. |
+| Camera Controls, anime.js, nipplejs, Trystero, vite-plugin-singlefile | Web UI, mobile joystick, P2P, web bundling. None apply to a single-player desktop build. |
+
+The point behind the list is right and is already the rule here: prefer the engine's own mature
+systems and properly licensed assets over writing everything from scratch, and check the licence
+before anything ships.

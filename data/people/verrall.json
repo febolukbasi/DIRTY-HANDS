@@ -1,0 +1,37 @@
+{
+ "name": "Dr Ambrose Verrall",
+ "voice": "tenor_neat",
+ "poses": [
+  "stand",
+  "pockets"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.71,
+  "skin": "#d8ac90",
+  "age": 0.5,
+  "width": 0.98,
+  "jaw": 1.0,
+  "cheek": 1.02,
+  "nose": 1.04,
+  "hair": "short",
+  "hair_c": "#6a6058",
+  "brow_thick": 0.5,
+  "iris": "#4a5a62",
+  "curl": 0.4,
+  "glasses": true,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2a2c30",
+   "length": 0.36,
+   "legs": "#2a2a2e",
+   "shirt": "#dad4c4",
+   "tie": "#4a2a30"
+  }
+ },
+ "noticed": [
+  "I've a surgery at ten.",
+  "It's a trade like any other.",
+  "Four hundred a year, I sign."
+ ]
+}

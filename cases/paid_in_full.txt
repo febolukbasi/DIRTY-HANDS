@@ -1,0 +1,348 @@
+# SPOILERS. The moneylender Absalom Quirk is dead. Overnight, every debt in his book is paid off in small coins by Mrs Tench, housekeeper to the Reverend Loam, who had been bled for eleven years over a thing she will not name, and who wanted everybody else out from under it. She did not kill him. The killer is the one debtor whose debt she did NOT pay: Dr Verrall, because she knew what he was being bled for, and would not buy him out of it.
+# Guest trace: g_counted. In Quirk's back room the coins are stacked in columns of fifteen, and one column is one short. Somebody sat and counted them after he died, and took a single penny.
+@case
+title: Paid in Full
+subtitle: Quirk's, on Saltmarket Row
+clock: 08:50
+start: quirk_office
+card: Absalom Quirk, moneylender, was killed in his back room on Friday night. By Saturday morning every debt in his book had been paid in full, in coppers and silver, by somebody who would not give a name.
+@notes
+p_body: Quirk, face down across his own counter, hit from the front by somebody he let in and stood talking to. There's no mark on the door and no mark on him but the one.
+p_coins: The back room: forty-one bags of coin, counted into columns. Pennies, threepences, the odd half-crown. A clerk's year of coppers, carried in on one night.
+p_book: The debt book. Every page but one has PAID IN FULL across it in a round, careful, left-handed hand, and the date, and no name.
+p_left: The hand that wrote PAID IN FULL is left-handed: the strokes drag the wrong way and the ink's smeared along the bottom of each letter.
+p_one: One page is not marked. Dr Ambrose Verrall, two hundred and twelve pounds, eleven years of it, and the interest written in Quirk's hand in a column that goes down two pages.
+p_tench: Mrs Tench, housekeeper to the Reverend Loam, is left-handed, and has a blister on the inside of her right thumb, which is where a coin bag's string sits when you carry forty of them.
+p_box: The parish poor box has been emptied and refilled, twice, and the Reverend's cashbook shows eleven years of small sums going out and nothing coming in.
+p_eleven: Mrs Tench has worked at the vicarage for eleven years. Quirk's book has the Reverend's name in it for eleven years, in sums of two and three pounds, paid on the nail.
+p_why: She will not say what Quirk had over the Reverend. She says: "It is not mine to give away, and it would not help you, and you will not get it."
+p_verrall: Dr Verrall was in Quirk's book for two hundred and twelve pounds, and the sums do not look like a doctor's debts. They look like one payment, over and over, going up.
+p_cert: Quirk kept a certificate of death in the drawer, signed by Verrall, for a woman who was buried in 1931 and was seen in Margate in 1933.
+p_bag: In the stove, the charred ring of a coin bag's brass eyelet, and the half-burnt corner of the page that would have been Verrall's, if somebody had got that far.
+p_glove: A dress glove, left hand, right-hand pair gone, in the alley bin behind Quirk's. Kid leather, size small for a man, with a doctor's violet ink on the forefinger.
+p_said: Verrall said "across the counter" before anybody had told him where Quirk was found or how.
+p_night: The Reverend was at the vestry meeting until ten and walked home with two churchwardens. Mrs Tench was in the kitchen, with the range going, and the baker's boy saw her at half past eleven, carrying bags.
+g_counted: The coins in the back room are in columns of fifteen. One column has fourteen. Somebody sat down after it was over and counted them all, and took a single penny away.
+@concl
+housekeeper | payer | *! | p_left p_tench p_book p_box | Mrs Tench paid them. Eleven years of a poor box and a careful hand, in one night.
+reverend | payer | | p_box p_eleven | The Reverend. It's his cashbook and his money.
+spared | spared | *! | p_one p_verrall p_cert | One debt she did not pay: Verrall's. She knew what his was for, and she would not buy him out of it.
+missed | spared | | p_one p_bag | She ran out of money before she got to the last page.
+verrall | who | *! | p_glove p_said p_bag p_cert | Verrall killed him. He came for the certificate, and he was still looking for it when the coins came in.
+tench | who | | p_tench p_coins | Mrs Tench. She was there that night with forty bags.
+@hints
+payer: The writing's the same on every page. Look at how the ink sits.;;Who in this parish handles small coins all year?
+spared: Count the pages that aren't marked. There's only one.;;It isn't a doctor's kind of debt. Look at what he signed.
+who: Somebody was at that stove, and they were in a hurry.;;Ask who told anybody how he was found.
+none: Start with the book. Not the figures: the handwriting.
+@report
+housekeeper: In coppers, in one night, and she'll not say why.
+reverend: He was at a vestry meeting until ten, with two churchwardens.
+spared: She knew what the doctor was paying for, and she let him keep paying.
+missed: She had eleven pounds left in the last bag.
+verrall: He burned the page and missed the drawer.
+tench: She brought money in. Nobody brings money to a murder.
+@talk tench nerve=11 nolawyer
+> open
+tench: Mrs Tench. Housekeeper. I've two chickens on and I'd rather this was before eleven.
+> again
+tench: Is it paid? All of it? That's all I want to hear.
+> ask coins | You carried that money in.
+tench: ... I did. {tell breath_hold} Four journeys, and the last one in the rain.
+silas: Where does a housekeeper get forty bags of coin?
+tench: Eleven years of putting it by, and a poor box that has been emptied by a worse man than me. {jot p_box}
+> ask why | Why pay a dead man's book?
+tench: Because it does not die with him. {tell lean_forward} It goes to whoever buys it, and it would have been bought by Friday week, and then they'd all start again, every one of them, for another eleven years.
+> ask loam | What did Quirk have over the Reverend? | when: note:p_eleven
+tench: It is not mine to give away. {jot p_why} {tell hand_still}
+silas: It'll come out.
+tench: Then it will come out without me. I've carried it eleven years and I'd not put it down now, with him sitting in the vestry praying about it.
+> ask hand | You write with your left hand.
+tench: I do. {tell swallow} I wrote PAID IN FULL on every page I could, and I'd do it again, and you can have my hand on a form for it. {jot p_left}
+> ask verrall | One page you didn't mark.
+tench: No. {tell lean_forward} {jot p_one}
+silas: Why not his?
+tench: Because I know what the doctor was paying for, and a woman is buried in that churchyard under a stone that cost eleven pounds, and she was in Margate in 1933 eating an ice. {jot p_cert} {do set tench_told}
+tench: Let him pay. Let him pay till he's old.
+> ask night | What did you see that night?
+tench: The light was on in the back and the door was on the latch, and I put the bags on the counter and I did the book, and I did not look at him more than I had to. {jot p_night} {tell swallow}
+silas: He was already dead.
+tench: He was. I'm not sorry and I'll not pretend to be, and I'd have brought the money just the same.
+> fallback charm
+tench: I've a vicar for that.
+> fallback provoke
+tench: I've been shouted at by better and bled by worse.
+> fallback flatter
+tench: It's arithmetic and legs.
+> fallback silence
+tench: (She waits with her hands folded. She has waited eleven years.)
+> fallback lie
+tench: That's not true, and you've been in the kitchen long enough to know it.
+> show p_glove
+tench: That's not mine. Look at the size of my hands. {tell breath_hold}
+> show g_counted
+tench: I counted in fifteens. {tell worry} Every column, fifteen. I'd not leave one short. I'd not be able to.
+> show *
+tench: Put it down there, I've flour on me.
+@talk verrall nerve=7 lawyer="I shall have Pryor. He did my partnership and he can do this."
+> open
+verrall: Ambrose Verrall. I signed the certificate this morning, for your people. Blunt instrument, across the counter, no defence at all. {tell smile_late}
+silas: Across the counter?
+verrall: ... That's where they found him, isn't it? {tell swallow} {jot p_said} {lie .6}
+> again
+verrall: I've a surgery at ten and a woman in labour on Hope Street.
+> ask debt | Two hundred and twelve pounds.
+verrall: Every man has debts. {tell hand_still} {lie .5}
+silas: Not in one payment, going up, for eleven years.
+verrall: ... A doctor's life is more expensive than people think. {tell eyes_away} {lie .7}
+> ask cert | The certificate in his drawer. | when: note:p_cert
+verrall: I sign four hundred of those a year. {tell breath_hold} {lie .8}
+silas: This one's for a woman who was seen in Margate two years after you buried her.
+verrall: That is a *clerical* matter. {tell lean_forward}
+silas: It's a clerical matter that cost you two hundred and twelve pounds.
+verrall: (He takes his glasses off, which is the first honest thing he has done this morning.) {do set verrall_cross}
+> ask glove | Where's the other glove?
+verrall: I lose gloves constantly. Ask my wife, if you can find her sober. {tell hand_still} {lie .8}
+> ask stove | Somebody was burning paper in his stove.
+verrall: Then it will be the man who owed him most, won't it. {tell swallow} {lie .7}
+>> provoke | ask: You went through the book page by page, didn't you, and the coins came in while you were still at it.
+verrall: Forty bags! {tell lean_forward} Forty bags of pennies coming in through the *door* while I'm on my knees at a stove! Do you know what that sounds like, in a dead man's shop?
+verrall: ... (He puts his glasses back on.) {do set verrall_said}
+> fallback charm
+verrall: You'd have made a very good doctor. You've the manner.
+> fallback provoke
+verrall: I've told four hundred families their mothers were dead. Try again.
+> fallback flatter
+verrall: It's a trade like any other.
+> fallback silence
+verrall: (He looks at his watch twice, and both times it is the same time.)
+> fallback lie
+verrall: That is not clinically possible.
+> show p_bag
+verrall: Everybody burns paper. It's a cold shop. {tell swallow} {lie .8}
+> show p_one
+verrall: Then I'm the only honest man in the parish, because I'm the only one who still owes him. {tell smile_late}
+> show *
+verrall: I'd want to see that in a better light, with my glasses.
+> wrong p_cert
+silas: A woman buried in 1933, then.
+verrall: 1931. {tell hand_still}
+silas: And seen in Margate in 1933. You've a better memory for her than you'd like.
+verrall: ... (Nothing.) {tell breath_hold}
+@talk loam nerve=9 nolawyer
+> open
+loam: Loam. Vicar of St Chad's. I have been expecting somebody since Saturday morning and I have not slept.
+> again
+loam: Is she all right? Mrs Tench. Is she all right?
+> ask money | Your cashbook, Reverend.
+loam: Eleven years of small sums, going out. {jot p_eleven} {tell swallow} I have been paying Absalom Quirk two pounds a week since 1925 and I have told myself a great many things about why.
+> ask what | What did he have?
+loam: (A long time.) A letter. {tell breath_hold} Not mine. I have never in my life done the thing he said I did, and I paid him anyway, because the saying of it would have been enough. That is the whole of my courage, and you have it now.
+> ask tench | And Mrs Tench?
+loam: She found out in the second year and she has never once mentioned it to me. {tell swallow} She has kept my house and my shame in the same cupboard for nine years.
+loam: And on Saturday morning she came in with her boots soaked and she said: it's done, and it's all of it, and I said done, Mrs Tench? and she said all of it.
+> ask night | Friday night?
+loam: Vestry meeting until ten, and I walked home with Carrick and Pennefather, who disagree with me about everything including that. {jot p_night}
+> fallback charm
+loam: You are very kind and I am very tired.
+> fallback provoke
+loam: I have been doing that to myself for eleven years.
+> fallback flatter
+loam: Please don't.
+> fallback silence
+loam: (He holds the edge of the table as though the room were moving.)
+> fallback lie
+loam: I should know. I have been lying since 1925.
+> show p_box
+loam: The poor box. {tell breath_hold} Oh, Mrs Tench.
+silas: It went back in, twice.
+loam: She would. She would put it back twice and still think she'd stolen it.
+> show *
+loam: I'd rather not touch it.
+@talk inez
+> open
+inez: A moneylender murdered on Friday, and by Saturday every man in this parish is out of debt. I've had three people in to thank us.
+> again
+inez: The book's forty-one names. Forty of them are clear.
+> ask case | What have we got?
+inez: Absalom Quirk, fifty-four, hit once across the counter by somebody he'd let in. {jot p_body}
+inez: And forty-one bags of coin in the back room that nobody will admit to carrying. {jot p_coins}
+> ask book | What's in the book?
+inez: Everything, and PAID IN FULL across all of it in the same hand. {jot p_book} Rook's rule: when somebody does a great kindness in the middle of a murder, find out what it costs them.
+> ask verrall | What's in the book against the doctor?
+inez: Two hundred and twelve pounds, over eleven years, and it doesn't read like a doctor's debts. {jot p_verrall} It reads like one payment that kept going up.
+> ask hint | What would you do? | hint
+> ask report | This is what I think. | report
+> ask end | Get them all into the shop.
+inez: Into the shop? With the coins still in there?
+silas: Especially with the coins still in there.
+> fallback charm
+inez: Save it for the vicar.
+> fallback provoke
+inez: There's a woman out there who paid forty-one debts and kept her own.
+> fallback flatter
+inez: Mm.
+> fallback silence
+inez: (She looks at the columns of coin, and starts counting one, and stops.)
+> fallback lie
+inez: Not in a parish this size.
+> show *
+inez: Bag it and label it, and don't lose any of it, for God's sake.
+@person tench Mrs Tench | alto_low | stand clasp
+{"sex":"f","h":1.6,"skin":"#d4a88e","age":0.62,"width":1.08,"cheek":1.1,"nose":1.04,"jaw":1.04,"fat":0.25,"hair":"bun","hair_c":"#8e867c","brow_thick":0.5,"iris":"#4a5248","curl":0.5,"outfit":{"kind":"dress","color":"#3a3a36","legs":"#2e2e2c","shirt":"#d6cec0","buttons":7}}
+I've two chickens on.;;It's done, and it's all of it.;;I'd do it again before dinner.
+@person verrall Dr Ambrose Verrall | tenor_neat | stand pockets
+{"sex":"m","h":1.71,"skin":"#d8ac90","age":0.5,"width":0.98,"jaw":1.0,"cheek":1.02,"nose":1.04,"hair":"short","hair_c":"#6a6058","brow_thick":0.5,"iris":"#4a5a62","curl":0.4,"glasses":true,"outfit":{"kind":"coat","color":"#2a2c30","length":0.36,"legs":"#2a2a2e","shirt":"#dad4c4","tie":"#4a2a30"}}
+I've a surgery at ten.;;It's a trade like any other.;;Four hundred a year, I sign.
+@person loam Reverend Loam | bass_tired | sit stand
+{"sex":"m","h":1.76,"skin":"#d0a68c","age":0.7,"width":0.94,"jaw":0.96,"cheek":1.06,"nose":1.1,"hair":"sides","hair_c":"#cac4ba","brow_thick":0.45,"iris":"#5a6a6a","curl":0.4,"outfit":{"kind":"coat","color":"#232325","length":0.4,"legs":"#232325","shirt":"#e2ded2","tie":"#232325"}}
+I have not slept.;;Is she all right?;;I have been lying since 1925.
+@person quirk Absalom Quirk |  | slump
+{"sex":"m","h":1.74,"skin":"#bbb0a6","age":0.54,"width":1.1,"jaw":1.08,"cheek":0.98,"nose":1.08,"fat":0.3,"hair":"short","hair_c":"#4a4238","brow_thick":0.6,"iris":"#55504a","dead":true,"curl":0.5,"outfit":{"kind":"jacket","color":"#3a3028","legs":"#332b24","shirt":"#cfc4ac","tie":"#6a3a2a","buttons":3}}
+...;;...;;...
+@travel
+shop | Quirk's, Saltmarket Row | when: !at_shop | do: time 5; set at_shop; clear at_vicarage; goto quirk_office | say: There is still a man outside looking at the shutters as though they might open.
+vicarage | The vicarage kitchen, St Chad's | when: !at_vicarage | do: time 6; set at_vicarage; clear at_shop; goto vicarage_kitchen | say: Past the church, where two men are arguing quietly about a gutter.
+@scene quirk_office
+name Quirk's, the counting shop
+ambience rain_window clock
+music obituary
+floor_sound wood
+spawn 0,4.0,180
+enter silas: A narrow shop with a high counter, a stove, and a man across the counter who spent his life on the other side of it.
+env sky=#6a6e76 ambient=#6a6254 ambient_energy=0.7 fog=0.02 fog_color=#a89c88 exposure=1.05
+room 0,0 6.0x9.0 h=3.4 wall=wallpaper_green floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 2.0 fill=window_tall
+counter 0,0,-1.4 rot=0 id=counter
+ name The counter
+ look High, worn along the customer's edge and not along his. There's a brass rule let into the top for measuring nothing in particular.
+ d 0,0.5,0.3,0.4 note p_body
+ledger 0.6,1.12,-1.6 rot=-12 id=debtbook
+ name The debt book
+ look Forty-one names. Forty of them have PAID IN FULL across the page, in the same round hand, with Saturday's date.
+ open Go through it | note p_book
+ d -0.1,0.02,0,0.2 note p_left
+ d 0.12,0.02,0.05,0.2 note p_one
+coin_bags -2.0,0,-3.0 rot=14 id=coins
+ name Bags of coin
+ look Forty-one of them, and the counted columns behind, in fifteens. It is a great deal of money and none of it is worth more than a shilling.
+ d 0,0.3,0,0.5 note p_coins
+ d 0.4,0.26,0.1,0.3 note g_counted
+ smell Copper, and wet sacking, and somebody's kitchen.
+stove 2.1,0,-3.2 rot=-40 id=stove
+ name The stove
+ look Gone out, and raked over. There's a brass eyelet in the ash, and the corner of a page that didn't burn.
+ open Rake it out | note p_bag
+desk 2.0,0,1.6 rot=-30
+d_cabinet -2.3,0,0.4 rot=90 id=drawer
+ name Quirk's drawer
+ look Rent books, a pistol with no cartridges, and a death certificate folded small, for a woman buried in 1931.
+ open Open it | note p_cert
+safe_x -2.2,0,-1.6 rot=80
+bolt_shelf 2.74,1.5,-0.6 rot=-90
+chair_wood 0,0,-0.4 rot=0
+d_inkwell 1.0,1.12,-1.5 rot=20
+d_tin -0.8,1.12,-1.5
+wall_clock -2.9,2.0,-2.0 rot=90
+d_notices 2.9,1.7,0.6 rot=-90
+bin 1.8,0,3.4 rot=-20 id=alleybin
+ name The alley bin, dragged in
+ look Ash, a cabbage, and a dress glove for a left hand, in kid, with violet ink on the forefinger.
+ open Go through it | note p_glove
+person quirk slump 0,-1.0 yaw=0 look_at_player=false head_turn=0,0.1,0
+ head note p_body
+ hand_r His own hand is open on the counter, palm up, as though he were still waiting to be paid.
+person verrall stand 1.6,0.6 yaw=-150
+ hand_l There's violet ink on the forefinger of his left hand, and he is wearing one glove and holding the other.
+ pocket A key to Quirk's back door, filed down, and a receipt for a glove. | note p_glove | do: act pickpocket | caught: verrall: Take your hand out of my coat. I'll have your name and your superintendent's.
+person inez pockets -1.2,1.6 yaw=-20
+ head She's counting a column of pennies, and she has started again twice.
+@scene vicarage_kitchen
+name St Chad's, the vicarage kitchen
+ambience rain_roof clock
+music parlor
+floor_sound stone
+spawn 0,3.4,180
+enter silas: A warm kitchen, two chickens going, and the cleanest poor box in the diocese.
+env sky=#6e7278 ambient=#7a6e5c ambient_energy=0.9 fog=0.015 fog_color=#b0a48c exposure=1.1
+room 0,0 6.0x7.0 h=3.0 wall=plaster_cream floor=tile_floor ceil=wood_dark dado=wood_mid
+open n 1.6 fill=window_tall
+lamp 0,2.6,0 e=2.8 r=9 c=#ffd49a
+lamp -1.8,1.6,-2.2 e=1.6 r=4
+range -2.2,0,-2.4 rot=60
+tea_table 0.2,0,-0.2 rot=6
+chair_wood -0.8,0,0.6 rot=170
+chair_wood 1.2,0,0.6 rot=190
+poor_box 2.6,1.1,-2.6 rot=-40 id=poorbox
+ name The parish poor box
+ look Emptied, and filled again, and emptied, and filled again. The lock has been opened with the proper key every time, and the key is on her belt.
+ d 0,0.1,0,0.3 note p_box
+cashbook 0.4,0.78,-0.4 rot=-14 id=cashbook
+ name The Reverend's cashbook
+ look Eleven years of small sums going out on a Tuesday, with no name beside them, in a hand that is ashamed of itself.
+ open Read the Tuesdays | note p_eleven
+d_dresser -2.74,0,0.8 rot=90
+d_plates -2.5,1.5,0.8 rot=90
+d_jars 2.74,1.6,0.4 rot=-90
+d_laundry 1.8,0,2.6 rot=-30
+d_bread_board 0.9,0.78,-0.6 rot=20
+teapot -0.2,0.78,-0.1 rot=-20
+person tench stand -1.4,-1.2 yaw=-40
+ hand_r note p_tench
+ hand_l Ink on the side of the left little finger, the way it gets on a left-handed writer and nobody else.
+ chest An apron, with the string tied in front because her shoulder is bad.
+person loam sit 1.2,0.4 yaw=170
+ head He looks at the door every time anybody passes it.
+ hand_l A cup he has not drunk from and is not going to.
+@recon
+{"scene":"quirk_office","truth":{"who":"verrall","door":"back","weapon":"rule","after":"stove"},"slots":[
+{"id":"who","ask":"Who was in here with him?","options":[["tench","Mrs Tench"],["loam","Reverend Loam"],["verrall","Dr Verrall"]]},
+{"id":"door","ask":"How did they get in?","options":[["front","In at the front, like a customer"],["back","The back door, with a filed key"]]},
+{"id":"weapon","ask":"What was it done with?","options":[["rule","The brass rule off the counter"],["bag","A bag of coin"]]},
+{"id":"after","ask":"And afterwards?","options":[["stove","They went through the book and burned a page"],["left","They left at once"],["counted","They counted the coins"]]}],
+"misfits":[
+{"when":{"who":"tench"},"beat":1,"show":"coins","text":"Mrs Tench. She came in at half past eleven with four journeys of coin and wrote PAID IN FULL on forty pages, which is two hours' work beside a man she had just killed."},
+{"when":{"who":"loam"},"beat":1,"show":"counter","text":"The Reverend. He was in the vestry until ten with two churchwardens who agree about nothing, and they both say it."},
+{"when":{"door":"front"},"beat":0,"show":"counter","text":"In at the front. The front door's bolt was shot from the inside, and it was still shot when the constable came."},
+{"when":{"weapon":"bag"},"beat":1,"show":"counter","text":"A bag of coin. The wound is a narrow edge, two inches long, and a bag of pennies makes a very different mark."},
+{"when":{"after":"left"},"beat":2,"show":"stove","text":"They leave at once. Then who raked the stove out and left a brass eyelet and the corner of a page in the ash?"},
+{"when":{"after":"counted"},"beat":2,"show":"coins","text":"They count the coins. The coins did not arrive until half past eleven, and whoever was at that stove was gone before the bags came in."}],
+"paths":{"back":[[2.2,0,3.6],[1.6,0,1.0],[0.4,0,-0.6]],"front":[[0,0,4.0],[0.2,0,1.4],[0.4,0,-0.6]]},
+"figures":{},"poses":{"tench":"stand","loam":"stand","verrall":"stand"},"sounds":{"rule":"metal_hit","bag":"put_down","stove":"creak"},
+"beats":[{"cam":[2.4,1.7,1.6],"look":[0.2,1.2,-1.4]},{"cam":[-1.8,1.6,0.2],"look":[0.4,1.2,-1.4]},{"cam":[0.6,1.6,0.4],"look":[2.1,0.8,-3.0]}],
+"marks":{"counter":[[1.2,1.3,-1.0],[0.2,1.2,-1.4]],"coins":[[-1.2,0.9,-2.2],[-2.0,0.4,-3.0]],"stove":[[1.2,1.1,-2.4],[2.1,0.5,-3.2]]},
+"fits":{"text":"Nothing argues. He lets himself in at the back with a key he had filed for the purpose, and he asks once more, and Quirk laughs at him across his own counter, and the brass rule is there under his hand. Then he goes through the book on his knees at the stove, looking for one page out of forty-one, and while he is still looking a woman comes in at the front with four journeys of coin and writes PAID IN FULL on all the others.","do":["set recon_fits"]}}
+@hearing quirk_office
+guilty verrall
+words ask | We have it in the shop, with the coins still stacked behind us, because a room with forty-one bags of pennies in it makes people say things they would not say in an office.
+words wait | Not yet.
+words put | What do you put to them?
+words done | That's the lot.
+words cross | %s turns round. Behind them the columns of coin stand there in their fifteens, and one of them is short.\n\n"%s"
+words lie | Lie, with the money still counted behind you
+accuse verrall | Dr Verrall
+accuse tench | Mrs Tench
+accuse loam | Reverend Loam
+accuse nobody | "A thief, disturbed."
+charge verrall | spared hand motive | clean | collapse
+charge * | spared hand | wrong | open
+nocharge open
+x p_x_one | One page not marked | verrall tench | spared | when: note:p_one
+x p_x_cert | A certificate for a woman seen in Margate | verrall | spared | when: note:p_cert
+x p_x_verrall | Two hundred and twelve pounds, going up | verrall | spared | when: note:p_verrall
+x p_x_glove | A left glove, with violet ink on the forefinger | verrall | hand | when: note:p_glove | tainted: act:pickpocket
+q You took the key out of my coat. | "I went through his pockets." The key goes back across the counter and Pryor writes something down twice. | "He had it out, turning it over." It stands. | "He never had it out," says Pryor. "My client has had his hands in front of him since he came in."
+caught note:p_bag
+x p_x_said | "Across the counter," before anybody said so | verrall | hand | when: note:p_said
+x p_x_bag | A brass eyelet and a burnt corner in the stove | verrall | hand | when: note:p_bag
+x p_x_debt | Eleven years of one payment, going up | verrall | motive | when: note:p_verrall
+x p_x_book | PAID IN FULL on forty pages | tench | spared | when: note:p_book
+x p_x_left | A left-handed hand, dragging the ink | tench | hand | when: note:p_left
+x p_x_coins | Forty-one bags, carried in four journeys | tench | hand | when: note:p_coins
+x p_x_box | A poor box emptied and filled, twice | tench loam | motive | when: note:p_box
+x p_x_eleven | Eleven years of Tuesdays | loam | motive | when: note:p_eleven
+@outcomes
+clean | DOCTOR CHARGED OVER MONEYLENDER | Dr Ambrose Verrall has been charged with the murder of Absalom Quirk, moneylender, of Saltmarket Row. The Registrar General has asked for the exhumation of a grave at St Chad's. The forty-one debts in Mr Quirk's book remain discharged, and no proceedings are contemplated against the person who discharged them. | On Saltmarket Row he found the one debt nobody paid. | after: add k_standing 2; set k_tench_safe
+collapse | NO CHARGE OVER SALTMARKET DEATH | The case concerning the death of Mr A. Quirk has been discontinued. Dr A. Verrall has returned to his practice. A parish housekeeper has been asked to account for forty-one bags of coin and has declined. | On Saltmarket Row he could not show whose hand it was. | after: add k_standing -1; set k_verrall_free
+wrong | HOUSEKEEPER CHARGED OVER MONEYLENDER | Mrs E. Tench, housekeeper at St Chad's vicarage, has been charged with the murder of Absalom Quirk. The Reverend Loam has resigned his living. Dr A. Verrall gave evidence as to the deceased's injuries. | On Saltmarket Row he charged the one who brought the money. | after: set k_wrong_jailed; set k_tench_jailed; set k_verrall_free
+open | MONEYLENDER'S DEBTS DISCHARGED | Mr Absalom Quirk was found dead at his premises on Saltmarket Row. No charge has been made. The debts recorded in his book have all been paid, by a person who has not come forward, and the parish is said to be in excellent spirits. | On Saltmarket Row he left it paid and unanswered. | after: set k_verrall_free

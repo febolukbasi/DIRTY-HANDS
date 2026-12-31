@@ -275,6 +275,11 @@
    "id": "understudies",
    "label": "Lantern Street. The waxworks",
    "blurb": "Bevin's have put up a murder nobody has reported. Rook says go before the queue does."
+  },
+  {
+   "id": "paid_in_full",
+   "label": "Saltmarket Row. The moneylender",
+   "blurb": "Quirk is dead and nobody in the parish owes a penny. Rook would like to know who is that pleased about it."
   }
  ],
  "radio": [
@@ -747,6 +752,11 @@
    "case": "understudies",
    "t": "I have modelled for forty-one years and I have never once been asked where a face came from. I should like that to change.",
    "by": "J. Goss, Modeller"
+  },
+  {
+   "case": "paid_in_full",
+   "t": "Whoever it was that settled my husband's book on Saturday: we are not people who can say thank you in a newspaper, so this is it.",
+   "by": "A reader, Saltmarket Row"
   }
  ]
 }

@@ -1,0 +1,642 @@
+{
+ "notes": {
+  "p_body": "Quirk, face down across his own counter, hit from the front by somebody he let in and stood talking to. There's no mark on the door and no mark on him but the one.",
+  "p_coins": "The back room: forty-one bags of coin, counted into columns. Pennies, threepences, the odd half-crown. A clerk's year of coppers, carried in on one night.",
+  "p_book": "The debt book. Every page but one has PAID IN FULL across it in a round, careful, left-handed hand, and the date, and no name.",
+  "p_left": "The hand that wrote PAID IN FULL is left-handed: the strokes drag the wrong way and the ink's smeared along the bottom of each letter.",
+  "p_one": "One page is not marked. Dr Ambrose Verrall, two hundred and twelve pounds, eleven years of it, and the interest written in Quirk's hand in a column that goes down two pages.",
+  "p_tench": "Mrs Tench, housekeeper to the Reverend Loam, is left-handed, and has a blister on the inside of her right thumb, which is where a coin bag's string sits when you carry forty of them.",
+  "p_box": "The parish poor box has been emptied and refilled, twice, and the Reverend's cashbook shows eleven years of small sums going out and nothing coming in.",
+  "p_eleven": "Mrs Tench has worked at the vicarage for eleven years. Quirk's book has the Reverend's name in it for eleven years, in sums of two and three pounds, paid on the nail.",
+  "p_why": "She will not say what Quirk had over the Reverend. She says: \"It is not mine to give away, and it would not help you, and you will not get it.\"",
+  "p_verrall": "Dr Verrall was in Quirk's book for two hundred and twelve pounds, and the sums do not look like a doctor's debts. They look like one payment, over and over, going up.",
+  "p_cert": "Quirk kept a certificate of death in the drawer, signed by Verrall, for a woman who was buried in 1931 and was seen in Margate in 1933.",
+  "p_bag": "In the stove, the charred ring of a coin bag's brass eyelet, and the half-burnt corner of the page that would have been Verrall's, if somebody had got that far.",
+  "p_glove": "A dress glove, left hand, right-hand pair gone, in the alley bin behind Quirk's. Kid leather, size small for a man, with a doctor's violet ink on the forefinger.",
+  "p_said": "Verrall said \"across the counter\" before anybody had told him where Quirk was found or how.",
+  "p_night": "The Reverend was at the vestry meeting until ten and walked home with two churchwardens. Mrs Tench was in the kitchen, with the range going, and the baker's boy saw her at half past eleven, carrying bags.",
+  "g_counted": "The coins in the back room are in columns of fifteen. One column has fourteen. Somebody sat down after it was over and counted them all, and took a single penny away."
+ },
+ "conclusions": [
+  {
+   "id": "housekeeper",
+   "question": "payer",
+   "statement": "Mrs Tench paid them. Eleven years of a poor box and a careful hand, in one night.",
+   "from": [
+    "p_left",
+    "p_tench",
+    "p_book",
+    "p_box"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "reverend",
+   "question": "payer",
+   "statement": "The Reverend. It's his cashbook and his money.",
+   "from": [
+    "p_box",
+    "p_eleven"
+   ]
+  },
+  {
+   "id": "spared",
+   "question": "spared",
+   "statement": "One debt she did not pay: Verrall's. She knew what his was for, and she would not buy him out of it.",
+   "from": [
+    "p_one",
+    "p_verrall",
+    "p_cert"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "missed",
+   "question": "spared",
+   "statement": "She ran out of money before she got to the last page.",
+   "from": [
+    "p_one",
+    "p_bag"
+   ]
+  },
+  {
+   "id": "verrall",
+   "question": "who",
+   "statement": "Verrall killed him. He came for the certificate, and he was still looking for it when the coins came in.",
+   "from": [
+    "p_glove",
+    "p_said",
+    "p_bag",
+    "p_cert"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "tench",
+   "question": "who",
+   "statement": "Mrs Tench. She was there that night with forty bags.",
+   "from": [
+    "p_tench",
+    "p_coins"
+   ]
+  }
+ ],
+ "hints": {
+  "payer": [
+   "inez: The writing's the same on every page. Look at how the ink sits.",
+   "inez: Who in this parish handles small coins all year?"
+  ],
+  "spared": [
+   "inez: Count the pages that aren't marked. There's only one.",
+   "inez: It isn't a doctor's kind of debt. Look at what he signed."
+  ],
+  "who": [
+   "inez: Somebody was at that stove, and they were in a hurry.",
+   "inez: Ask who told anybody how he was found."
+  ],
+  "none": [
+   "inez: Start with the book. Not the figures: the handwriting."
+  ]
+ },
+ "report": {
+  "housekeeper": "inez: In coppers, in one night, and she'll not say why.",
+  "reverend": "inez: He was at a vestry meeting until ten, with two churchwardens.",
+  "spared": "inez: She knew what the doctor was paying for, and she let him keep paying.",
+  "missed": "inez: She had eleven pounds left in the last bag.",
+  "verrall": "inez: He burned the page and missed the drawer.",
+  "tench": "inez: She brought money in. Nobody brings money to a murder."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "DOCTOR CHARGED OVER MONEYLENDER",
+   "press": "Dr Ambrose Verrall has been charged with the murder of Absalom Quirk, moneylender, of Saltmarket Row. The Registrar General has asked for the exhumation of a grave at St Chad's. The forty-one debts in Mr Quirk's book remain discharged, and no proceedings are contemplated against the person who discharged them.",
+   "line": "On Saltmarket Row he found the one debt nobody paid.",
+   "after": [
+    "add k_standing 2",
+    "set k_tench_safe"
+   ]
+  },
+  "collapse": {
+   "title": "NO CHARGE OVER SALTMARKET DEATH",
+   "press": "The case concerning the death of Mr A. Quirk has been discontinued. Dr A. Verrall has returned to his practice. A parish housekeeper has been asked to account for forty-one bags of coin and has declined.",
+   "line": "On Saltmarket Row he could not show whose hand it was.",
+   "after": [
+    "add k_standing -1",
+    "set k_verrall_free"
+   ]
+  },
+  "wrong": {
+   "title": "HOUSEKEEPER CHARGED OVER MONEYLENDER",
+   "press": "Mrs E. Tench, housekeeper at St Chad's vicarage, has been charged with the murder of Absalom Quirk. The Reverend Loam has resigned his living. Dr A. Verrall gave evidence as to the deceased's injuries.",
+   "line": "On Saltmarket Row he charged the one who brought the money.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_tench_jailed",
+    "set k_verrall_free"
+   ]
+  },
+  "open": {
+   "title": "MONEYLENDER'S DEBTS DISCHARGED",
+   "press": "Mr Absalom Quirk was found dead at his premises on Saltmarket Row. No charge has been made. The debts recorded in his book have all been paid, by a person who has not come forward, and the parish is said to be in excellent spirits.",
+   "line": "On Saltmarket Row he left it paid and unanswered.",
+   "after": [
+    "set k_verrall_free"
+   ]
+  }
+ },
+ "travel": [
+  {
+   "id": "shop",
+   "label": "Quirk's, Saltmarket Row",
+   "when": "!at_shop",
+   "do": [
+    "time 5",
+    "set at_shop",
+    "clear at_vicarage",
+    "goto quirk_office"
+   ],
+   "say": "There is still a man outside looking at the shutters as though they might open."
+  },
+  {
+   "id": "vicarage",
+   "label": "The vicarage kitchen, St Chad's",
+   "when": "!at_vicarage",
+   "do": [
+    "time 6",
+    "set at_vicarage",
+    "clear at_shop",
+    "goto vicarage_kitchen"
+   ],
+   "say": "Past the church, where two men are arguing quietly about a gutter."
+  }
+ ],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Paid in Full",
+ "subtitle": "Quirk's, on Saltmarket Row",
+ "clock": "08:50",
+ "card": "Absalom Quirk, moneylender, was killed in his back room on Friday night. By Saturday morning every debt in his book had been paid in full, in coppers and silver, by somebody who would not give a name.",
+ "start_scene": "quirk_office",
+ "recon": {
+  "scene": "quirk_office",
+  "truth": {
+   "who": "verrall",
+   "door": "back",
+   "weapon": "rule",
+   "after": "stove"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who was in here with him?",
+    "options": [
+     [
+      "tench",
+      "Mrs Tench"
+     ],
+     [
+      "loam",
+      "Reverend Loam"
+     ],
+     [
+      "verrall",
+      "Dr Verrall"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did they get in?",
+    "options": [
+     [
+      "front",
+      "In at the front, like a customer"
+     ],
+     [
+      "back",
+      "The back door, with a filed key"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What was it done with?",
+    "options": [
+     [
+      "rule",
+      "The brass rule off the counter"
+     ],
+     [
+      "bag",
+      "A bag of coin"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And afterwards?",
+    "options": [
+     [
+      "stove",
+      "They went through the book and burned a page"
+     ],
+     [
+      "left",
+      "They left at once"
+     ],
+     [
+      "counted",
+      "They counted the coins"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "tench"
+    },
+    "beat": 1,
+    "show": "coins",
+    "text": "Mrs Tench. She came in at half past eleven with four journeys of coin and wrote PAID IN FULL on forty pages, which is two hours' work beside a man she had just killed."
+   },
+   {
+    "when": {
+     "who": "loam"
+    },
+    "beat": 1,
+    "show": "counter",
+    "text": "The Reverend. He was in the vestry until ten with two churchwardens who agree about nothing, and they both say it."
+   },
+   {
+    "when": {
+     "door": "front"
+    },
+    "beat": 0,
+    "show": "counter",
+    "text": "In at the front. The front door's bolt was shot from the inside, and it was still shot when the constable came."
+   },
+   {
+    "when": {
+     "weapon": "bag"
+    },
+    "beat": 1,
+    "show": "counter",
+    "text": "A bag of coin. The wound is a narrow edge, two inches long, and a bag of pennies makes a very different mark."
+   },
+   {
+    "when": {
+     "after": "left"
+    },
+    "beat": 2,
+    "show": "stove",
+    "text": "They leave at once. Then who raked the stove out and left a brass eyelet and the corner of a page in the ash?"
+   },
+   {
+    "when": {
+     "after": "counted"
+    },
+    "beat": 2,
+    "show": "coins",
+    "text": "They count the coins. The coins did not arrive until half past eleven, and whoever was at that stove was gone before the bags came in."
+   }
+  ],
+  "paths": {
+   "back": [
+    [
+     2.2,
+     0,
+     3.6
+    ],
+    [
+     1.6,
+     0,
+     1.0
+    ],
+    [
+     0.4,
+     0,
+     -0.6
+    ]
+   ],
+   "front": [
+    [
+     0,
+     0,
+     4.0
+    ],
+    [
+     0.2,
+     0,
+     1.4
+    ],
+    [
+     0.4,
+     0,
+     -0.6
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "tench": "stand",
+   "loam": "stand",
+   "verrall": "stand"
+  },
+  "sounds": {
+   "rule": "metal_hit",
+   "bag": "put_down",
+   "stove": "creak"
+  },
+  "beats": [
+   {
+    "cam": [
+     2.4,
+     1.7,
+     1.6
+    ],
+    "look": [
+     0.2,
+     1.2,
+     -1.4
+    ]
+   },
+   {
+    "cam": [
+     -1.8,
+     1.6,
+     0.2
+    ],
+    "look": [
+     0.4,
+     1.2,
+     -1.4
+    ]
+   },
+   {
+    "cam": [
+     0.6,
+     1.6,
+     0.4
+    ],
+    "look": [
+     2.1,
+     0.8,
+     -3.0
+    ]
+   }
+  ],
+  "marks": {
+   "counter": [
+    [
+     1.2,
+     1.3,
+     -1.0
+    ],
+    [
+     0.2,
+     1.2,
+     -1.4
+    ]
+   ],
+   "coins": [
+    [
+     -1.2,
+     0.9,
+     -2.2
+    ],
+    [
+     -2.0,
+     0.4,
+     -3.0
+    ]
+   ],
+   "stove": [
+    [
+     1.2,
+     1.1,
+     -2.4
+    ],
+    [
+     2.1,
+     0.5,
+     -3.2
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. He lets himself in at the back with a key he had filed for the purpose, and he asks once more, and Quirk laughs at him across his own counter, and the brass rule is there under his hand. Then he goes through the book on his knees at the stove, looking for one page out of forty-one, and while he is still looking a woman comes in at the front with four journeys of coin and writes PAID IN FULL on all the others.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "quirk_office",
+  "accusable": [
+   [
+    "verrall",
+    "Dr Verrall"
+   ],
+   [
+    "tench",
+    "Mrs Tench"
+   ],
+   [
+    "loam",
+    "Reverend Loam"
+   ],
+   [
+    "nobody",
+    "\"A thief, disturbed.\""
+   ]
+  ],
+  "charge": {
+   "verrall": {
+    "elements": [
+     "spared",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "spared",
+     "hand"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "p_x_one",
+    "name": "One page not marked",
+    "against": [
+     "verrall",
+     "tench"
+    ],
+    "proves": [
+     "spared"
+    ],
+    "when": "note:p_one"
+   },
+   {
+    "id": "p_x_cert",
+    "name": "A certificate for a woman seen in Margate",
+    "against": [
+     "verrall"
+    ],
+    "proves": [
+     "spared"
+    ],
+    "when": "note:p_cert"
+   },
+   {
+    "id": "p_x_verrall",
+    "name": "Two hundred and twelve pounds, going up",
+    "against": [
+     "verrall"
+    ],
+    "proves": [
+     "spared"
+    ],
+    "when": "note:p_verrall"
+   },
+   {
+    "id": "p_x_glove",
+    "name": "A left glove, with violet ink on the forefinger",
+    "against": [
+     "verrall"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:p_glove",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "You took the key out of my coat.",
+     "truth": "\"I went through his pockets.\" The key goes back across the counter and Pryor writes something down twice.",
+     "lie": "\"He had it out, turning it over.\" It stands.",
+     "caught": "\"He never had it out,\" says Pryor. \"My client has had his hands in front of him since he came in.\"",
+     "caught_when": "note:p_bag"
+    }
+   },
+   {
+    "id": "p_x_said",
+    "name": "\"Across the counter,\" before anybody said so",
+    "against": [
+     "verrall"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:p_said"
+   },
+   {
+    "id": "p_x_bag",
+    "name": "A brass eyelet and a burnt corner in the stove",
+    "against": [
+     "verrall"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:p_bag"
+   },
+   {
+    "id": "p_x_debt",
+    "name": "Eleven years of one payment, going up",
+    "against": [
+     "verrall"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:p_verrall"
+   },
+   {
+    "id": "p_x_book",
+    "name": "PAID IN FULL on forty pages",
+    "against": [
+     "tench"
+    ],
+    "proves": [
+     "spared"
+    ],
+    "when": "note:p_book"
+   },
+   {
+    "id": "p_x_left",
+    "name": "A left-handed hand, dragging the ink",
+    "against": [
+     "tench"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:p_left"
+   },
+   {
+    "id": "p_x_coins",
+    "name": "Forty-one bags, carried in four journeys",
+    "against": [
+     "tench"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:p_coins"
+   },
+   {
+    "id": "p_x_box",
+    "name": "A poor box emptied and filled, twice",
+    "against": [
+     "tench",
+     "loam"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:p_box"
+   },
+   {
+    "id": "p_x_eleven",
+    "name": "Eleven years of Tuesdays",
+    "against": [
+     "loam"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:p_eleven"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "verrall",
+  "words": {
+   "ask": "We have it in the shop, with the coins still stacked behind us, because a room with forty-one bags of pennies in it makes people say things they would not say in an office.",
+   "wait": "Not yet.",
+   "put": "What do you put to them?",
+   "done": "That's the lot.",
+   "cross": "%s turns round. Behind them the columns of coin stand there in their fifteens, and one of them is short.\\n\\n\"%s\"",
+   "lie": "Lie, with the money still counted behind you"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_loam 9",
+  "add nerve_verrall 7",
+  "add nerve_tench 11"
+ ]
+}

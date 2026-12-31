@@ -1,38 +1,36 @@
 {
- "name": "Perpetua Loam",
- "voice": "alto_warm",
+ "name": "Reverend Loam",
+ "voice": "bass_tired",
  "poses": [
-  "clasp"
+  "sit",
+  "stand"
  ],
  "look": {
-  "sex": "f",
-  "h": 1.62,
-  "skin": "#dcb09a",
-  "age": 0.58,
-  "width": 1.02,
-  "cheek": 1.14,
-  "nose": 0.96,
-  "lips": 0.95,
-  "fat": 0.25,
-  "ruddy": 0.9,
-  "hair": "topbun",
-  "hair_c": "#9a8f84",
-  "brow_thick": 0.3,
-  "iris": "#5c7488",
-  "curl": 0.55,
-  "build": 1.04,
-  "hat": "hat_felt",
+  "sex": "m",
+  "h": 1.76,
+  "skin": "#d0a68c",
+  "age": 0.7,
+  "width": 0.94,
+  "jaw": 0.96,
+  "cheek": 1.06,
+  "nose": 1.1,
+  "hair": "sides",
+  "hair_c": "#cac4ba",
+  "brow_thick": 0.45,
+  "iris": "#5a6a6a",
+  "curl": 0.4,
   "outfit": {
-   "kind": "suit",
-   "color": "#6c5a4e",
-   "legs": "#5c4c42",
-   "shirt": "#dcd2c0",
-   "buttons": 3
+   "kind": "coat",
+   "color": "#232325",
+   "length": 0.4,
+   "legs": "#232325",
+   "shirt": "#e2ded2",
+   "tie": "#232325"
   }
  },
  "noticed": [
-  "Have I got a crumb, dear?",
-  "That's all right. People like to look.",
-  "I'm five foot four. It's the average."
+  "I have not slept.",
+  "Is she all right?",
+  "I have been lying since 1925."
  ]
 }

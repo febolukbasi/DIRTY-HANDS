@@ -1,0 +1,36 @@
+{
+ "name": "Mrs Tench",
+ "voice": "alto_low",
+ "poses": [
+  "stand",
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.6,
+  "skin": "#d4a88e",
+  "age": 0.62,
+  "width": 1.08,
+  "cheek": 1.1,
+  "nose": 1.04,
+  "jaw": 1.04,
+  "fat": 0.25,
+  "hair": "bun",
+  "hair_c": "#8e867c",
+  "brow_thick": 0.5,
+  "iris": "#4a5248",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#3a3a36",
+   "legs": "#2e2e2c",
+   "shirt": "#d6cec0",
+   "buttons": 7
+  }
+ },
+ "noticed": [
+  "I've two chickens on.",
+  "It's done, and it's all of it.",
+  "I'd do it again before dinner."
+ ]
+}

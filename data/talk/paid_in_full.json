@@ -1,0 +1,473 @@
+{
+ "tench": {
+  "nerve": 11,
+  "open": [
+   "tench: Mrs Tench. Housekeeper. I've two chickens on and I'd rather this was before eleven."
+  ],
+  "again": [
+   "tench: Is it paid? All of it? That's all I want to hear."
+  ],
+  "topics": [
+   {
+    "id": "coins",
+    "ask": "You carried that money in.",
+    "lines": [
+     {
+      "t": "tench: ... I did. Four journeys, and the last one in the rain.",
+      "tell": "breath_hold"
+     },
+     "silas: Where does a housekeeper get forty bags of coin?",
+     {
+      "t": "tench: Eleven years of putting it by, and a poor box that has been emptied by a worse man than me.",
+      "jot": "p_box"
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "ask": "Why pay a dead man's book?",
+    "lines": [
+     {
+      "t": "tench: Because it does not die with him. It goes to whoever buys it, and it would have been bought by Friday week, and then they'd all start again, every one of them, for another eleven years.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "loam",
+    "ask": "What did Quirk have over the Reverend?",
+    "when": "note:p_eleven",
+    "lines": [
+     {
+      "t": "tench: It is not mine to give away.",
+      "jot": "p_why",
+      "tell": "hand_still"
+     },
+     "silas: It'll come out.",
+     "tench: Then it will come out without me. I've carried it eleven years and I'd not put it down now, with him sitting in the vestry praying about it."
+    ]
+   },
+   {
+    "id": "hand",
+    "ask": "You write with your left hand.",
+    "lines": [
+     {
+      "t": "tench: I do. I wrote PAID IN FULL on every page I could, and I'd do it again, and you can have my hand on a form for it.",
+      "tell": "swallow",
+      "jot": "p_left"
+     }
+    ]
+   },
+   {
+    "id": "verrall",
+    "ask": "One page you didn't mark.",
+    "lines": [
+     {
+      "t": "tench: No.",
+      "tell": "lean_forward",
+      "jot": "p_one"
+     },
+     "silas: Why not his?",
+     {
+      "t": "tench: Because I know what the doctor was paying for, and a woman is buried in that churchyard under a stone that cost eleven pounds, and she was in Margate in 1933 eating an ice.",
+      "jot": "p_cert",
+      "do": [
+       "set tench_told"
+      ]
+     },
+     "tench: Let him pay. Let him pay till he's old."
+    ]
+   },
+   {
+    "id": "night",
+    "ask": "What did you see that night?",
+    "lines": [
+     {
+      "t": "tench: The light was on in the back and the door was on the latch, and I put the bags on the counter and I did the book, and I did not look at him more than I had to.",
+      "jot": "p_night",
+      "tell": "swallow"
+     },
+     "silas: He was already dead.",
+     "tench: He was. I'm not sorry and I'll not pretend to be, and I'd have brought the money just the same."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "tench: I've a vicar for that."
+   ],
+   "provoke": [
+    "tench: I've been shouted at by better and bled by worse."
+   ],
+   "flatter": [
+    "tench: It's arithmetic and legs."
+   ],
+   "silence": [
+    "tench: (She waits with her hands folded. She has waited eleven years.)"
+   ],
+   "lie": [
+    "tench: That's not true, and you've been in the kitchen long enough to know it."
+   ]
+  },
+  "show": {
+   "p_glove": {
+    "lines": [
+     {
+      "t": "tench: That's not mine. Look at the size of my hands.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "g_counted": {
+    "lines": [
+     {
+      "t": "tench: I counted in fifteens. Every column, fifteen. I'd not leave one short. I'd not be able to.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "tench: Put it down there, I've flour on me."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "verrall": {
+  "nerve": 7,
+  "open": [
+   {
+    "t": "verrall: Ambrose Verrall. I signed the certificate this morning, for your people. Blunt instrument, across the counter, no defence at all.",
+    "tell": "smile_late"
+   },
+   "silas: Across the counter?",
+   {
+    "t": "verrall: ... That's where they found him, isn't it?",
+    "tell": "swallow",
+    "jot": "p_said",
+    "lie": 0.6
+   }
+  ],
+  "again": [
+   "verrall: I've a surgery at ten and a woman in labour on Hope Street."
+  ],
+  "topics": [
+   {
+    "id": "debt",
+    "ask": "Two hundred and twelve pounds.",
+    "lines": [
+     {
+      "t": "verrall: Every man has debts.",
+      "tell": "hand_still",
+      "lie": 0.5
+     },
+     "silas: Not in one payment, going up, for eleven years.",
+     {
+      "t": "verrall: ... A doctor's life is more expensive than people think.",
+      "tell": "eyes_away",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "cert",
+    "ask": "The certificate in his drawer.",
+    "when": "note:p_cert",
+    "lines": [
+     {
+      "t": "verrall: I sign four hundred of those a year.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     },
+     "silas: This one's for a woman who was seen in Margate two years after you buried her.",
+     {
+      "t": "verrall: That is a *clerical* matter.",
+      "tell": "lean_forward"
+     },
+     "silas: It's a clerical matter that cost you two hundred and twelve pounds.",
+     {
+      "t": "verrall: (He takes his glasses off, which is the first honest thing he has done this morning.)",
+      "do": [
+       "set verrall_cross"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "glove",
+    "ask": "Where's the other glove?",
+    "lines": [
+     {
+      "t": "verrall: I lose gloves constantly. Ask my wife, if you can find her sober.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   {
+    "id": "stove",
+    "ask": "Somebody was burning paper in his stove.",
+    "lines": [
+     {
+      "t": "verrall: Then it will be the man who owed him most, won't it.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "You went through the book page by page, didn't you, and the coins came in while you were still at it.",
+      "lines": [
+       {
+        "t": "verrall: Forty bags! Forty bags of pennies coming in through the *door* while I'm on my knees at a stove! Do you know what that sounds like, in a dead man's shop?",
+        "tell": "lean_forward"
+       },
+       {
+        "t": "verrall: ... (He puts his glasses back on.)",
+        "do": [
+         "set verrall_said"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "verrall: You'd have made a very good doctor. You've the manner."
+   ],
+   "provoke": [
+    "verrall: I've told four hundred families their mothers were dead. Try again."
+   ],
+   "flatter": [
+    "verrall: It's a trade like any other."
+   ],
+   "silence": [
+    "verrall: (He looks at his watch twice, and both times it is the same time.)"
+   ],
+   "lie": [
+    "verrall: That is not clinically possible."
+   ]
+  },
+  "show": {
+   "p_bag": {
+    "lines": [
+     {
+      "t": "verrall: Everybody burns paper. It's a cold shop.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   },
+   "p_one": {
+    "lines": [
+     {
+      "t": "verrall: Then I'm the only honest man in the parish, because I'm the only one who still owes him.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "verrall: I'd want to see that in a better light, with my glasses."
+    ]
+   }
+  },
+  "lawyer": "I shall have Pryor. He did my partnership and he can do this.",
+  "wrong": {
+   "p_cert": {
+    "lines": [
+     "silas: A woman buried in 1933, then.",
+     {
+      "t": "verrall: 1931.",
+      "tell": "hand_still"
+     },
+     "silas: And seen in Margate in 1933. You've a better memory for her than you'd like.",
+     {
+      "t": "verrall: ... (Nothing.)",
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  }
+ },
+ "loam": {
+  "nerve": 9,
+  "open": [
+   "loam: Loam. Vicar of St Chad's. I have been expecting somebody since Saturday morning and I have not slept."
+  ],
+  "again": [
+   "loam: Is she all right? Mrs Tench. Is she all right?"
+  ],
+  "topics": [
+   {
+    "id": "money",
+    "ask": "Your cashbook, Reverend.",
+    "lines": [
+     {
+      "t": "loam: Eleven years of small sums, going out. I have been paying Absalom Quirk two pounds a week since 1925 and I have told myself a great many things about why.",
+      "jot": "p_eleven",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "what",
+    "ask": "What did he have?",
+    "lines": [
+     {
+      "t": "loam: (A long time.) A letter. Not mine. I have never in my life done the thing he said I did, and I paid him anyway, because the saying of it would have been enough. That is the whole of my courage, and you have it now.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "tench",
+    "ask": "And Mrs Tench?",
+    "lines": [
+     {
+      "t": "loam: She found out in the second year and she has never once mentioned it to me. She has kept my house and my shame in the same cupboard for nine years.",
+      "tell": "swallow"
+     },
+     "loam: And on Saturday morning she came in with her boots soaked and she said: it's done, and it's all of it, and I said done, Mrs Tench? and she said all of it."
+    ]
+   },
+   {
+    "id": "night",
+    "ask": "Friday night?",
+    "lines": [
+     {
+      "t": "loam: Vestry meeting until ten, and I walked home with Carrick and Pennefather, who disagree with me about everything including that.",
+      "jot": "p_night"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "loam: You are very kind and I am very tired."
+   ],
+   "provoke": [
+    "loam: I have been doing that to myself for eleven years."
+   ],
+   "flatter": [
+    "loam: Please don't."
+   ],
+   "silence": [
+    "loam: (He holds the edge of the table as though the room were moving.)"
+   ],
+   "lie": [
+    "loam: I should know. I have been lying since 1925."
+   ]
+  },
+  "show": {
+   "p_box": {
+    "lines": [
+     {
+      "t": "loam: The poor box. Oh, Mrs Tench.",
+      "tell": "breath_hold"
+     },
+     "silas: It went back in, twice.",
+     "loam: She would. She would put it back twice and still think she'd stolen it."
+    ]
+   },
+   "*": {
+    "lines": [
+     "loam: I'd rather not touch it."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: A moneylender murdered on Friday, and by Saturday every man in this parish is out of debt. I've had three people in to thank us."
+  ],
+  "again": [
+   "inez: The book's forty-one names. Forty of them are clear."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What have we got?",
+    "lines": [
+     {
+      "t": "inez: Absalom Quirk, fifty-four, hit once across the counter by somebody he'd let in.",
+      "jot": "p_body"
+     },
+     {
+      "t": "inez: And forty-one bags of coin in the back room that nobody will admit to carrying.",
+      "jot": "p_coins"
+     }
+    ]
+   },
+   {
+    "id": "book",
+    "ask": "What's in the book?",
+    "lines": [
+     {
+      "t": "inez: Everything, and PAID IN FULL across all of it in the same hand. Rook's rule: when somebody does a great kindness in the middle of a murder, find out what it costs them.",
+      "jot": "p_book"
+     }
+    ]
+   },
+   {
+    "id": "verrall",
+    "ask": "What's in the book against the doctor?",
+    "lines": [
+     {
+      "t": "inez: Two hundred and twelve pounds, over eleven years, and it doesn't read like a doctor's debts. It reads like one payment that kept going up.",
+      "jot": "p_verrall"
+     }
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "Get them all into the shop.",
+    "lines": [
+     "inez: Into the shop? With the coins still in there?",
+     "silas: Especially with the coins still in there."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Save it for the vicar."
+   ],
+   "provoke": [
+    "inez: There's a woman out there who paid forty-one debts and kept her own."
+   ],
+   "flatter": [
+    "inez: Mm."
+   ],
+   "silence": [
+    "inez: (She looks at the columns of coin, and starts counting one, and stops.)"
+   ],
+   "lie": [
+    "inez: Not in a parish this size."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Bag it and label it, and don't lose any of it, for God's sake."
+    ]
+   }
+  }
+ }
+}

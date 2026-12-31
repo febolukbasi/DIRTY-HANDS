@@ -1718,5 +1718,55 @@ def bench(m):
     m.box('wood_pale',0,0,.84,1.6,.6,.045,.008); [m.tube('wood_mid',[(x,y,0),(x,y,.84)],.03,6) for x in(-.7,.7) for y in(-.22,.22)]
     m.box('wood_mid',0,0,.3,1.4,.5,.025,.004)
 
+@model
+def coin_bags(m):
+    r=random.Random(21)
+    for i in range(9):
+        x=r.uniform(-.5,.5); y=r.uniform(-.34,.34); h=r.uniform(.1,.16)
+        m.soft('parcel',x,y,h*.6,.1,.1,h*.7).tube('rope',[(x,y,h*1.1),(x+.02,y,h*1.3)],.006,4)
+    # Counted columns, in fifteens, on the boards beside them.
+    for c in range(6):
+        n=15 if c!=3 else 14
+        for k in range(n): m.cyl(('copper_tin','silver')[c%2],.72+c*.075,-.3+0,.006+k*.0135,.0145,.013,seg=12)
+@model
+def poor_box(m):
+    m.box('wood_dark',0,0,0,.2,.16,.26,.008).box('iron',0,0,.13,.21,.17,.012,.004).box('iron',0,-.081,.0,.06,.004,.26,0)
+    m.box('jet',0,0,.136,.07,.012,.008,0).cyl('brass',0,-.085,-.05,.016,.01,ax='y',seg=10)
+    m.box('paper',0,-.082,.06,.1,.002,.06,0)
+@model
+def cashbook(m):
+    m.box('leather_black',0,0,0,.26,.34,.035,.004).box('paper',0,.004,.036,.24,.31,.006,.002)
+    for i in range(9): m.box('ink',-.06,.1-i*.03,.04,.1,.002,.002,0)
+@model
+def d_jars(m):
+    r=random.Random(31)
+    m.box('wood_mid',0,0,0,1.0,.26,.028,.005)
+    for i in range(6):
+        h=r.uniform(.12,.2); m.lathe('glass_clear',[(0,0),(.045,0),(.05,h*.8),(.03,h*.92),(.034,h),(0,h)],-.4+i*.16,r.uniform(-.03,.03),.028,seg=14)
+        m.cyl('tea',-.4+i*.16,r.uniform(-.03,.03),.03,.042,h*.6,seg=14)
+@model
+def d_laundry(m):
+    m.lathe('wood_pale',[(0,0),(.26,0),(.3,.36),(.28,.4),(0,.4)],seg=20)
+    r=random.Random(33)
+    for i in range(5): m.soft(('linen','canvas_paint')[i%2],r.uniform(-.12,.12),r.uniform(-.12,.12),.4+r.uniform(0,.06),.16,.14,.05)
+@model
+def d_bread_board(m):
+    m.box('wood_pale',0,0,0,.34,.22,.018,.004).lathe('crumb',[(0,0),(.09,.01),(.1,.05),(.06,.075),(0,.08)],.02,0,.018,seg=16)
+    m.box('steel',-.13,.08,.02,.18,.02,.004,.001,rz=12).box('wood_dark',-.24,.08,.02,.08,.022,.014,.003,rz=12)
+
+@model
+def stove(m):
+    m.lathe('jet',[(0,0),(.28,0),(.26,.1),(.24,.56),(.28,.6),(.26,.64),(.2,.66),(0,.66)],seg=18)
+    m.cyl('jet',0,0,.66,.07,.9,seg=12).box('iron',0,-.25,.3,.2,.02,.18,.006)
+    m.cyl('ember',0,-.252,.3,.05,.012,ax='y',seg=10).box('brass',0,-.27,.2,.06,.012,.012,.002)
+@model
+def range(m):
+    m.box('jet',0,0,.44,1.1,.62,.88,.01).box('iron',0,0,.9,1.16,.66,.04,.006)
+    for x in(-.3,.0,.3): m.cyl('iron',x,.1,.925,.11,.012,seg=16)
+    m.box('iron',-.3,-.32,.5,.42,.03,.34,.006).cyl('brass',-.3,-.35,.5,.02,.03,ax='y',seg=10)
+    m.box('iron',.3,-.32,.5,.4,.03,.3,.006).cyl('ember',.3,-.345,.5,.1,.008,ax='y',seg=12)
+    m.cyl('jet',.46,0,1.3,.07,.8,seg=12)
+    m.box('steel',0,0,1.04,.9,.5,.012,.003); [m.tube('steel',[(x,y,.94),(x,y,1.04)],.012,5) for x in(-.4,.4) for y in(-.2,.2)]
+
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)
