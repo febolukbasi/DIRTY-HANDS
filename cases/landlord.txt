@@ -317,6 +317,11 @@ stencil -2.0,1.0,-2.67 id=boats
  fixed
  look They're all sailing the same way.
  d 0,0,0,0.5 note la_wall
+stencil -0.4,2.1,-2.67
+stencil -2.2,2.2,-2.67
+stencil -3.07,1.1,-0.9 rot=90
+stencil -3.07,2.3,-0.2 rot=90
+stencil 3.07,1.9,0.2 rot=-90
 trunk_box -2.4,0,0.2 rot=90 s=1.2
 bentwood_chair -2.3,0,-1.5 rot=35 s=0.62
 bentwood_chair -1.4,0,0.8 rot=170 s=0.62 id=nurs
@@ -328,7 +333,7 @@ tray_files 1.7,0,1.9 rot=20 id=rook_file
  look She wouldn't put it on the furniture.
  open Look at the photographs | note la_three
 rug_big 0.3,0,0.6 s=0.8
-person inez pockets 1.5,0.3 yaw=30
+person inez pockets 2.5,-0.7 yaw=-30
  feet She's wiped them.
 person walter clasp -0.9,1.7 yaw=70
  hand_r He keeps putting his hand out for a rail. It'd have been about there, if he'd been four.
@@ -421,6 +426,9 @@ teacup -0.75,0.85,-1.85 s=1.2 id=mymilk
  look It's still warm.
  smell Nutmeg, and pear drops. | note la_mine
 night_light -0.95,0.85,-2.0 s=1.2
+stencil -1.5,1.9,-2.37
+stencil 0.1,2.4,-2.37
+stencil -2.77,1.5,0.3 rot=90
 rug_big 0.2,0,0.7 s=0.7
 person acre sit -1.6,0.35 yaw=60
  hand_l He's got a book open on his knee. He's found the page.

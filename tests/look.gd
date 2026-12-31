@@ -90,6 +90,13 @@ func _ready() -> void:
 			ct.touch(5 + 32)
 			await get_tree().create_timer(1.0).timeout
 			await snap(a["out"], 4)
+		"room":
+			var q: PackedFloat64Array = (a["cam"] as String).split_floats(",")
+			g.player.set_physics_process(false)
+			g.set_process(false)
+			g.player.cam.look_at_from_position(Vector3(q[0], q[1], q[2]), Vector3(q[3], q[4], q[5]))
+			g.player.cam.fov = q[6]
+			await snap(a["out"], 5)
 		"pause":
 			g.menu.stop()
 			await snap(a["out"], 4)

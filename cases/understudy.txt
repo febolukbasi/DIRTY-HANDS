@@ -329,6 +329,11 @@ bell_counter 0.8,1.02,-1.5 id=bell
  look "Walkers! Gather *close*."
  hearing Ring it, and let them all gather
 curtain -1.6,0,-2.9 s=1.0
+rug_big 0.0,0,1.2 s=0.9
+bentwood_chair -3.4,0,1.2 rot=90
+bentwood_chair -3.4,0,1.9 rot=84
+bentwood_chair -2.7,0,1.25 rot=95
+bentwood_chair -2.7,0,1.95 rot=90
 bentwood_chair -2.6,0,-1.5
  when vale_dead
 chair_plush -2.6,0,0.1 rot=195 id=his
