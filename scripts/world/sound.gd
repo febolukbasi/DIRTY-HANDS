@@ -143,18 +143,35 @@ func voice(who: String, text: String, secs: float) -> void:
 		cache[path] = load(path)
 		play(path, 0.0, 1.0, "Voice")
 		return
-	var kind: String = DB.people.get(who, {}).get("voice", "tenor")
-	var bank: String = "low" if kind.begins_with("bass") else ("high" if kind.begins_with("alto") else "mid")
-	var pitch: float = 0.92 + 0.16 * float(hash(who) % 100) / 100.0
+	var kind: String = DB.people.get(who, {}).get("voice", "")
+	var p: Dictionary = VoiceSynth.profile(kind, who)
 	var mine: int = babble
-	var n: int = mini(int(text.length() / 3.4), int(secs / 0.15))
+	# One syllable to about every three and a half letters, and never faster than the line.
+	var n: int = mini(int(text.length() / 3.4), int(secs / 0.14))
+	var step: float = 0.13 * float(p["len"])
+	var asked: bool = text.ends_with("?")
 	for i: int in n:
 		if mine != babble or not is_inside_tree():
 			return
-		var ch: String = text.substr(mini(int(i * 3.4), text.length() - 1), 1)
-		if not ch in [" ", ".", ",", "-", "?"]:
-			play("voice_%s_%d" % [bank, ch.unicode_at(0) % 6], -19.0, pitch * (1.0 + 0.05 * sin(i * 0.9)), "Voice")
-		await get_tree().create_timer(0.11 + (0.12 if ch in [".", ",", "-", "?"] else 0.0), false).timeout
+		var at: int = mini(int(i * 3.4), text.length() - 1)
+		var ch: String = text.substr(at, 1)
+		var part: float = float(i) / float(maxi(n - 1, 1))
+		# Statements fall away; questions turn up at the end; commas lift a little.
+		# Quantised, so the bank of baked syllables stays small.
+		var lift: float = snappedf((0.5 * part if asked else -0.35 * part) + (0.12 if ch == "," else 0.0), 0.1)
+		if not ch in [" ", ".", ",", "-", "?", "!", ";", ":"]:
+			var w: AudioStreamWAV = VoiceSynth.blip(p, ch.unicode_at(0) % 5, lift)
+			var pl: AudioStreamPlayer = AudioStreamPlayer.new()
+			pl.stream = w
+			pl.volume_db = -14.0 + randf_range(-1.5, 1.5)
+			pl.pitch_scale = 1.0 + randf_range(-0.03, 0.03)
+			pl.bus = "Voice"
+			pl.process_mode = Node.PROCESS_MODE_PAUSABLE
+			add_child(pl)
+			pl.finished.connect(pl.queue_free)
+			pl.play()
+		# A full stop is worth a breath; a comma half of one.
+		await get_tree().create_timer(step + (0.16 if ch in [".", "?", "!"] else (0.09 if ch in [",", ";", ":", "-"] else 0.0)), false).timeout
 
 
 func _process(dt: float) -> void:

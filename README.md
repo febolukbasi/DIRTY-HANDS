@@ -69,7 +69,7 @@ None of this can be checked where the game is built, because there is no graphic
 - **Original procedural assets**, made by scripts in `tools/`. The exception is the grain in 21 textures, which comes from CC0 photos (Poly Haven), recoloured to match. See `docs/ASSETS.md` for what could be swapped and where.
 - **Painterly, slightly crooked people** instead of weak realism. Silas is the exception: he looks normal.
 - **High preset with FSR 2 quality upscaling and dynamic resolution** by default, so the picture gives way before the frame rate does. If half size still isn't enough, reflections, bounce and fog go one at a time. Turn both off in Options for native resolution.
-- **Unvoiced lines murmur.** Real recordings can go in `assets/voice/<person>/<md5 of the line>.ogg`.
+- **Everyone has a voice, and nobody is recorded.** Each person's voice is built as they speak, from their own pitch and timbre: low and round, dry and quick, breathy, hoarse. Lines fall at a full stop and rise at a question mark. Real recordings can be dropped in later at `assets/voice/<person>/<md5 of the line>.ogg`, and are used instead of the built one wherever they exist. Turn them down or off under Settings, Voices.
 - **Clocks run while you walk and handle things**, not while you read, talk or link notes. Talking costs a set amount.
 - **Reduced gore** keeps the event and hides the picture.
 - **Case files are data.** A new case is one text file in `cases/`, compiled into `data/` by `tools/build_cases.py`. The two first cases are JSON only.
