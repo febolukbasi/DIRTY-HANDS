@@ -64,6 +64,21 @@ func _ready() -> void:
 			g.hands.t = 1.0
 			g.hud.reveal = 999.0
 			await snap(a["out"], 5)
+		"lives":
+			g.hud.fade.visible = false
+			for w: String in ["nell", "teddy", "gus"]:
+				State.data.flags["met_" + w] = true
+			Lives.write(State.data, "nell", Lives.offers("nell")[0][1], Lives.offers("nell")[1][2])
+			g.pages.people()
+			if a.has("book"):
+				await snap(a["out"] + "_people.png", 3)
+				g.pages.sum_up("teddy", "")
+				await snap(a["out"] + "_sum.png", 3)
+			State.data.outcomes = {"opening": "saved", "ninth_time": "collapse"}
+			g.pages.recap()
+			await snap(a["out"] + "_recap.png", 3)
+			g.pages.letters()
+			await snap(a["out"] + "_letters.png", 3)
 		"glare":
 			# Is it the shine or the brightness? One picture each.
 			g.hud.fade.visible = false

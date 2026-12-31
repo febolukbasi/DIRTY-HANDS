@@ -46,6 +46,7 @@ Nothing tells you what matters. Look closely, write it down, then tick notes aga
 - [x] Set dressing: small things, furniture and wear in every room and street
 - [x] The city: Constitution Street, the seafront and Larks Hill, with traffic, walkers, day and night, and changing weather
 - [ ] Driving all the way to a case: you still pick cases from the tray, and the trip is a line of text
+- [x] One-line obituaries for people you meet, a letters page, and a story so far when you load
 - [ ] Extra cases 13-24 and the extra ideas in `docs/ROADMAP.md`
 
 ## Test on your own PC

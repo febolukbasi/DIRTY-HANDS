@@ -459,5 +459,194 @@
    "when": "k_lied_on_record>=1",
    "t": "He swore to things. Some of them were so."
   }
+ ],
+ "letters": [
+  {
+   "case": "house_arrest",
+   "t": "may I suggest that if the police can lock a thing to a man's ankle, they can lock it to his hat as well, and then we should at least know where his head was?",
+   "by": "\"PRACTICAL\", Larks Hill"
+  },
+  {
+   "case": "house_arrest",
+   "t": "I have used the Pellucid for eleven years and never had a button missing. I think that ought to be said, in the circumstances.",
+   "by": "(Mrs) D. Tarrant, Fennel Street"
+  },
+  {
+   "case": "ninth_time",
+   "t": "I was in row F. I should like it known that I clapped. We all did. It went on for some time.",
+   "by": "NAME WITHHELD"
+  },
+  {
+   "case": "dead_by_eight",
+   "t": "it is very wrong of a man to ring up about his own murder and tie up the line. My sister was trying to get through about a cat.",
+   "by": "\"FAIR'S FAIR\", Tern Street"
+  },
+  {
+   "case": "clocks",
+   "t": "every clock in my house is also wrong, and nobody has sent a detective.",
+   "by": "H. Bly, Gannet Row"
+  },
+  {
+   "case": "low_season",
+   "t": "I took my late husband on that ghost train in the year it opened. He said the captain was the only convincing thing in it. He was generally wrong, so I have kept the ticket.",
+   "by": "(Mrs) O. Penn, Marine Parade"
+  },
+  {
+   "case": "one_more",
+   "t": "I have now counted my windows from the garden and from the stairs. I make it fourteen and thirteen. Please advise.",
+   "by": "\"WORRIED\", Larks Hill"
+  },
+  {
+   "case": "borrowed",
+   "t": "with regard to the size of modern wedding cakes: I said this would happen.",
+   "by": "\"SENSE\", The Crescent"
+  },
+  {
+   "case": "berth",
+   "t": "the railway has never once arrived with more than I asked for. I congratulate it.",
+   "by": "J. Orr, season ticket holder"
+  },
+  {
+   "case": "exhibits",
+   "t": "I served on a jury once. I recognised the judge's umbrella. It was mine. I said nothing, and it has been on my conscience.",
+   "by": "\"TWELVE\", County Square"
+  },
+  {
+   "case": "by_hand",
+   "t": "what sort of person has a hand delivered? I ask seriously. The parcel rate is a disgrace.",
+   "by": "\"POSTMISTRESS (RETIRED)\""
+  },
+  {
+   "case": "regrets",
+   "t": "if a gentleman attends his own funeral, does he count towards the ham?",
+   "by": "CATERER, St Osyth's"
+  },
+  {
+   "case": "pockets",
+   "t": "I lost a coat on the number nine in April. It had nothing in the pockets. I should now like to withdraw my claim.",
+   "by": "\"NO TROUBLE\", Tolley Street"
+  },
+  {
+   "case": "tailor",
+   "t": "my husband has not been so well dressed in his life as that ironmonger, and I have told him so.",
+   "by": "(Mrs) P. Finch-Lowe"
+  },
+  {
+   "case": "landlord",
+   "t": "your description of the bedroom made me cry. I should like to know if the wallpaper is still to be had.",
+   "by": "\"BED FOURTEEN\""
+  },
+  {
+   "case": "tuesday",
+   "t": "having read your paper I have put away my ladder. I have now fallen over it.",
+   "by": "A. Crome, Gannet Row"
+  },
+  {
+   "case": "understudy",
+   "t": "I took the walking tour. It was a shilling. The real one would not have used the word \"fiend\".",
+   "by": "\"REGULAR READER\""
+  },
+  {
+   "case": "problemist",
+   "t": "Black wins? I have looked at the diagram for two evenings. Black is asleep.",
+   "by": "\"ROOK'S PAWN\", Constable's Row"
+  },
+  {
+   "case": "ch2",
+   "t": "I have thrown out our dining chairs. All eight. My wife says that it is an overreaction. She said it standing up.",
+   "by": "\"BETTER SAFE\", Marine Parade"
+  },
+  {
+   "case": "ch3",
+   "t": "my aunt sat on the Harrow Ferry jury. She used to say that the only man in the room who listened was the one paid to.",
+   "by": "\"NIECE\", Harbor Street"
+  },
+  {
+   "case": "ch4",
+   "t": "I read the court reports at breakfast, all of them. You would be astonished what people will say in front of anybody.",
+   "by": "\"EGGS\", The Exchange"
+  },
+  {
+   "case": "ch6",
+   "t": "I wish to complain about the noise on the front. There was none. I couldn't sleep.",
+   "by": "\"PASCOE'S, UPSTAIRS\""
+  },
+  {
+   "case": "ch7",
+   "t": "if everybody knows who it is, would somebody kindly tell the rest of us? I have a lodger.",
+   "by": "\"ANXIOUS\""
+  },
+  {
+   "when": "act:pickpocket",
+   "t": "a well-dressed man stood behind me at the tram stop and I have not seen my spectacle case since. He had a very pleasant voice. I would know it again.",
+   "by": "\"BLIND WITHOUT THEM\""
+  },
+  {
+   "when": "act:wrecked_car",
+   "t": "is it now police practice to take a motor car to pieces in the street? If so, mine makes a knocking noise.",
+   "by": "G. Tolley, Constitution Street"
+  },
+  {
+   "when": "act:sawed_foot",
+   "t": "I am told by somebody at the mortuary that they count them now. In my day it was taken for granted.",
+   "by": "\"OLD SCHOOL\""
+  },
+  {
+   "when": "k_lied_on_record>=1",
+   "t": "I sat in the gallery and watched Mr Crane take the oath. He held the book as if it were a menu.",
+   "by": "\"PUBLIC BENCHES\""
+  },
+  {
+   "when": "k_honest_on_record>=1",
+   "t": "I sat in the gallery on the day Mr Crane told the truth. Nobody knew where to look.",
+   "by": "\"PUBLIC BENCHES\""
+  },
+  {
+   "when": "k_wrong_jailed",
+   "t": "the person your Mr Crane sent to prison is my neighbour's cousin. I have started taking in the milk. Somebody has to.",
+   "by": "\"NEXT DOOR\""
+  },
+  {
+   "when": "k_ferry_public",
+   "t": "thank you for page two hundred and twelve. I have waited nineteen years to be able to say \"I told you so\" to the right people. They are mostly dead.",
+   "by": "\"HARROW\""
+  },
+  {
+   "when": "k_told_della",
+   "t": "Miss Della Crane found my mother's marriage lines in ten minutes, and would not take a biscuit. I have been meaning to write for two years.",
+   "by": "\"GRATEFUL\", Records"
+  },
+  {
+   "t": "why is it always raining in your photographs?",
+   "by": "\"JUST ASKING\""
+  },
+  {
+   "t": "Mr Crane wrote my father's notice, years ago. He put that Father \"bore company with patience.\" We have never agreed on whose side he was.",
+   "by": "THE MISSES ALDER"
+  },
+  {
+   "t": "there is a police motor parked outside the pie shop every day from one until ten past two. If I were a murderer I should find that useful.",
+   "by": "\"NOT A MURDERER\""
+  },
+  {
+   "t": "nobody ever writes to say when nothing has happened. Nothing has happened. I thought you ought to have it on file.",
+   "by": "\"THURSDAY\""
+  },
+  {
+   "t": "I wish to correct last week's letter from \"THURSDAY\". It was Friday.",
+   "by": "\"ACCURATE\""
+  },
+  {
+   "t": "what became of the crossword?",
+   "by": "\"SEVEN DOWN\""
+  },
+  {
+   "t": "in reply to \"SEVEN DOWN\": it's under the murder.",
+   "by": "\"SIX ACROSS\""
+  },
+  {
+   "t": "I don't hold with obituaries. They only ever tell you about people when it's too late to be nice to them.",
+   "by": "\"STILL HERE\", aged 91"
+  }
  ]
 }

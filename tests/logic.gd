@@ -20,6 +20,7 @@ func _ready() -> void:
 		clues(id)
 		play(id)
 	saves()
+	lives()
 	Sound.ambience(["sea"])
 	for f: int in 400:
 		Sound._process(1.0 / 60.0)
@@ -127,3 +128,42 @@ func saves() -> void:
 	ok(State.load_game("test"), "loading")
 	ok(JSON.stringify(JSON.parse_string(JSON.stringify(State.data.to_dict()))) == a, "save and load give the same state")
 	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://saves/test.json"))
+
+
+## The recap, the one-liners, the letters and the thing that moves.
+func lives() -> void:
+	var st: StateData = StateData.new()
+	st.begin_case("house_arrest", DB.cases["house_arrest"])
+	ok(Lives.met(DB.cases["house_arrest"], st).is_empty(), "nobody to sum up before anybody's been met")
+	st.flags["met_nell"] = true
+	ok(Lives.met(DB.cases["house_arrest"], st) == ["nell"], "then there is")
+	for who: String in DB.people:
+		var o: Array = Lives.offers(who)
+		var seen: Dictionary = {}
+		for t: String in o[0] + o[1]:
+			seen[t] = true
+		ok(seen.size() == 13, "thirteen different phrases for " + who)
+	Lives.write(st, "nell", Lives.WHO[0], Lives.AND[0])
+	st.lines["nell"]["back"] = true
+	var again: StateData = StateData.new()
+	again.from_dict(JSON.parse_string(JSON.stringify(st.to_dict())))
+	ok(again.lines["nell"]["t"] == st.lines["nell"]["t"] and again.lines["nell"]["back"], "a line survives saving")
+	ok(Lives.tally(again).contains("took back every one"), "and is counted at the end")
+	ok(not Lives.so_far(again, DB.cases["house_arrest"]).is_empty(), "there is a story so far")
+	var all: Array = DB.main["letters"]
+	var first: Array[Dictionary] = Lives.letters(st, all)
+	ok(first.size() == 3 and first[0]["case"] == "house_arrest", "letters about this case come first")
+	for l: Dictionary in first:
+		st.flags[Lives.letter_key(l)] = true
+	for l: Dictionary in Lives.letters(st, all):
+		ok(not first.has(l), "no letter is printed twice")
+	for l: Dictionary in all:
+		ok(not l.has("case") or DB.cases.has(l["case"]), "a letter about a real case")
+	var spots: Dictionary = {}
+	for n: int in 26:
+		st.outcomes["x%d" % n] = "clean"
+		spots[Lives.moved_now(st)] = true
+	ok(spots.size() >= 5, "different things move, and sometimes nothing does")
+	var ids: Array = (DB.scenes["apartment"]["props"] as Array).map(func(p: Dictionary) -> String: return p.get("id", ""))
+	for k: String in Lives.MOVED:
+		ok(ids.has(k), "the flat has a " + k)

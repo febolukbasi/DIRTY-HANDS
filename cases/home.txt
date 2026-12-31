@@ -33,6 +33,16 @@ inez: Still here. So am I. Draw your own conclusions.
 inez: There's coffee. I wouldn't.
 > ask work | What have you got for me? | repeat
 inez: Same tray as always. Top of my desk. Take one, sign nothing.
+> ask moved | Things are moving about in my flat. | when: k_noticed_moved>=1
+inez: Things.
+silas: One thing. One at a time. It's very restrained.
+inez: Has anything been taken?
+silas: No. That's what I don't like.
+inez: ... I'll have the lock changed. Tonight. Don't argue. {do set k_new_lock}
+> ask moved2 | It's still happening. | when: k_noticed_moved>=2; k_new_lock
+inez: It's a new lock, Silas. It's a good one. I chose it.
+silas: I know. It's been used beautifully.
+inez: Then put something of your own out of place, and see if it's put back. {tell hand_still}
 > ask laundry_c | About the laundry. | when: outcome:house_arrest:clean
 inez: She asked for a pen when they booked her. Left hand. The sergeant nearly wept.
 inez: That was good work. Don't make me say it again, I haven't the face for it.

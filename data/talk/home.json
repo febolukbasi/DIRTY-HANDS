@@ -18,6 +18,39 @@
     ]
    },
    {
+    "id": "moved",
+    "ask": "Things are moving about in my flat.",
+    "when": "k_noticed_moved>=1",
+    "lines": [
+     "inez: Things.",
+     "silas: One thing. One at a time. It's very restrained.",
+     "inez: Has anything been taken?",
+     "silas: No. That's what I don't like.",
+     {
+      "t": "inez: ... I'll have the lock changed. Tonight. Don't argue.",
+      "do": [
+       "set k_new_lock"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "moved2",
+    "ask": "It's still happening.",
+    "when": [
+     "k_noticed_moved>=2",
+     "k_new_lock"
+    ],
+    "lines": [
+     "inez: It's a new lock, Silas. It's a good one. I chose it.",
+     "silas: I know. It's been used beautifully.",
+     {
+      "t": "inez: Then put something of your own out of place, and see if it's put back.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
     "id": "laundry_c",
     "ask": "About the laundry.",
     "when": "outcome:house_arrest:clean",

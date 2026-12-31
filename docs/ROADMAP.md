@@ -30,10 +30,10 @@ Build in this order, once items 1-12 are closed. Test, commit and push after eve
 
 | # | What | Time | Status |
 |---|---|---|---|
-| C1 | "Story so far": a recap in Silas's voice when a save is loaded | 15 min | to do |
-| C2 | First impressions: a one-line obituary for anyone you meet | 20 min | to do |
-| C3 | Letters page in the newspaper, about your last case | 15 min | to do |
-| C4 | One thing moved in the apartment, and nothing says so | 15 min | to do |
+| C1 | "Story so far": a recap in Silas's voice when a save is loaded | 15 min | done |
+| C2 | First impressions: a one-line obituary for anyone you meet | 20 min | done |
+| C3 | Letters page in the newspaper, about your last case | 15 min | done |
+| C4 | One thing moved in the apartment, and nothing says so | 15 min | done |
 | C5 | Say it wrong on purpose, and see who corrects you | 25 min | to do |
 | C6 | Cases 13 and 14: The Understain, Dead Air | 24 min | to do |
 | C7 | Cases 15 and 16: The Twelve O'Clock Widow, A Good Address | 24 min | to do |

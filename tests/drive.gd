@@ -267,6 +267,7 @@ func opening() -> void:
 				g.talk_ui.start("edmund")
 	ok(State.data.outcome == "saved", "the best ending of the opening plays")
 	await until(func() -> bool: return buttons(g.pages.body).size() > 0 and g.pages.root.visible, "the newspaper")
+	await click(g.pages.body, "Letters to the editor")
 	await click(g.pages.body, "Turn the page")
 	await click(g.pages.body, "Go on")
 	await until(walking, "the next case")
@@ -288,6 +289,14 @@ func laundry() -> void:
 	await rummage(["street_door", "car"])
 	for who: String in ["nell", "teddy", "gus", "iris", "pell"]:
 		await chat(who)
+	g.pages.people()
+	await frames(3)
+	await click(g.pages.body, DB.person_name("nell"))
+	await click(g.pages.body, "...")
+	await click(g.pages.body, "...")
+	ok(State.data.lines.has("nell"), "Silas sums Nell up in a line")
+	await click(g.pages.body, "Close the book")
+	await until(walking, "and goes back to work")
 	State.apply(["item screwdriver", "item crowbar"])
 	var car: Prop = g.builder.props["car"]
 	g.hands.pick(car)

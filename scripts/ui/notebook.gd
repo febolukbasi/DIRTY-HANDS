@@ -132,6 +132,10 @@ func _right() -> void:
 		right.add_child(Look.label("And what else?", 32, "hand", Look.FADED, 560))
 	else:
 		right.add_child(Look.label("Tick two or more things that belong together.", 28, "hand", Look.FADED, 560))
+	if picked.is_empty() and not Lives.met(game.case(), st).is_empty():
+		right.add_child(Look.choice("Sum somebody up in a line.", 28, func() -> void:
+			root.visible = false
+			game.pages.people(), "hand", Look.INK))
 	if not st.beliefs.is_empty():
 		right.add_child(Look.label("\nWhat I think, today:", 24, "type", Look.FADED))
 		for q: String in st.beliefs:

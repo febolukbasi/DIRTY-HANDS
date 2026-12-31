@@ -39,6 +39,8 @@ var wall: Dictionary = {}
 ## Every note ever written: id -> case. Free jottings keep their own text.
 var archive: Dictionary = {}
 var old_words: Dictionary = {}
+## One line for anybody he's summed up: who -> {t, case, was, back}. "back" means he took it back.
+var lines: Dictionary = {}
 
 
 func num(k: String) -> float:
@@ -183,7 +185,7 @@ func begin_case(id: String, data: Dictionary) -> void:
 
 const FIELDS: PackedStringArray = ["case_id", "scene_id", "clock", "flags", "vars", "notes", "jottings", "beliefs",
 	"changed_mind", "items", "knowledge", "claims", "acts", "method", "outcomes", "outcome", "pending_scene",
-	"pending_case", "player", "props", "wall", "archive", "old_words"]
+	"pending_case", "player", "props", "wall", "archive", "old_words", "lines"]
 
 
 func to_dict() -> Dictionary:

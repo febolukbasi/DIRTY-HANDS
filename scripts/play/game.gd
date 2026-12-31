@@ -153,6 +153,14 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	if scene == "apartment" and st().flags.has("k_guest_page") and st().outcomes.size() % 3 == 0 and not st().flags.has("k_touched_%d" % st().outcomes.size()):
 		if WallPage.disturb(st()):
 			st().flags["k_touched_%d" % st().outcomes.size()] = true
+	if scene == "apartment":
+		var it: String = Lives.moved_now(st())
+		if builder.props.has(it):
+			var mv: Prop = builder.props[it]
+			mv.position += Vector3(0.05, 0, 0.0)
+			mv.rotation.y += deg_to_rad(105.0)
+			mv.home = mv.transform
+			mv.set_meta("moved", it)
 	if builder.props.has("wall"):
 		WallPage.dress(builder.props["wall"], st())
 	if builder.props.has("my_car") and st().flags.has("k_car_moved"):
@@ -468,6 +476,9 @@ func jot_person(a: Dictionary) -> void:
 func jot_prop(p: Prop, point: Vector3) -> void:
 	var local: Vector3 = p.model.global_transform.affine_inverse() * point
 	var d: Dictionary = p.detail_at(local, st())
+	if d.is_empty() and p.has_meta("moved"):
+		var seen: String = "k_saw_moved_%d" % st().outcomes.size()
+		d = {"say": Lives.MOVED[p.get_meta("moved")], "do": [] if st().flags.has(seen) else ["set " + seen, "add k_noticed_moved 1"]}
 	if d.is_empty():
 		var n: String = str(p.info.get("name", "Something"))
 		hud.say("silas", ["%s. It has nothing further to add." % n, "%s, this side. No comment." % n, "I've looked at that. It looked back."][hash(n + str(snappedf(local.x + local.y, 0.05))) % 3])

@@ -112,8 +112,11 @@ func recap() -> void:
 	_page(0.96)
 	var st: StateData = State.data
 	var v: VBoxContainer = _column(Vector2.ZERO, 760, true)
-	v.add_child(Look.label("PREVIOUSLY", 26, "type", Look.FADED))
-	v.add_child(Look.label("%s, %s." % [game.case().get("title", ""), Rules.format_time(st.clock)], 40, "hand"))
+	v.add_child(Look.label("THE STORY SO FAR", 26, "type", Look.FADED))
+	for l: String in Lives.so_far(st, game.case()):
+		v.add_child(Look.label(l, 31, "hand", Look.INK, 740))
+	if not st.notes.is_empty():
+		v.add_child(Look.label("The last things I wrote down:", 24, "type", Look.FADED))
 	var ids: Array = st.notes.keys()
 	ids.sort_custom(func(a: String, b: String) -> bool: return st.notes[a] > st.notes[b])
 	for i: int in mini(3, ids.size()):
@@ -210,7 +213,59 @@ func newspaper(o: Dictionary) -> void:
 	v.add_child(Look.label(o["press"], 31, "book", Look.INK, 840))
 	v.add_child(Look.label("\nSilas Crane, unfinished:", 22, "type", Look.FADED))
 	v.add_child(Look.label(o["line"], 30, "type", Look.INK, 840))
+	if not Lives.letters(State.data, DB.main.get("letters", [])).is_empty():
+		v.add_child(Look.choice("Letters to the editor", 34, letters, "hand", Look.INK))
 	v.add_child(Look.choice("Turn the page", 34, after_page, "hand", Look.RED))
+	Look.grab_first.call_deferred(v)
+
+
+## The public has opinions. Some are even about the right thing.
+func letters() -> void:
+	var ls: Array[Dictionary] = Lives.letters(State.data, DB.main.get("letters", []))
+	_page(1.0)
+	var v: VBoxContainer = _column(Vector2.ZERO, 860, true)
+	v.add_child(_mid(Look.label("LETTERS TO THE EDITOR", 44, "book")))
+	for l: Dictionary in ls:
+		State.data.flags[Lives.letter_key(l)] = true
+		v.add_child(Look.label("Sir, " + str(l["t"]), 26, "book", Look.INK, 840))
+		var by: Label = Look.label(str(l["by"]) + "\n", 21, "type", Look.FADED)
+		by.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+		v.add_child(by)
+	v.add_child(Look.choice("Turn the page", 34, after_page, "hand", Look.RED))
+	Look.grab_first.call_deferred(v)
+
+
+# --- one line each
+
+func people() -> void:
+	game.set_mode(Game.Mode.PAGE)
+	_page(0.55)
+	back = _resume
+	var st: StateData = State.data
+	var v: VBoxContainer = _column(Vector2.ZERO, 860, true)
+	v.add_child(Look.label("One line each. Old habit.", 26, "type", Look.FADED))
+	for who: String in Lives.met(game.case(), st):
+		var has: bool = st.lines.has(who)
+		v.add_child(Look.choice(str(st.lines[who]["t"]) if has else DB.person_name(who) + ", ...", 29, sum_up.bind(who, ""), "hand", Look.INK if has else Look.FADED, 840))
+	v.add_child(Look.choice("Close the book.", 28, _resume, "hand", Look.FADED))
+	Look.grab_first.call_deferred(v)
+
+
+func sum_up(who: String, first: String) -> void:
+	_page(0.55)
+	back = people
+	var v: VBoxContainer = _column(Vector2.ZERO, 860, true)
+	v.add_child(Look.label(DB.person_name(who) + "," + ("" if first == "" else " " + first + ","), 34, "type", Look.INK, 840))
+	var o: Array = Lives.offers(who)
+	for t: String in (o[0] if first == "" else o[1]):
+		v.add_child(Look.choice("... " + t, 30, func() -> void:
+			if first == "":
+				sum_up(who, t)
+			else:
+				Lives.write(State.data, who, first, t)
+				Sound.play("scribble")
+				people(), "hand", Look.INK, 840))
+	v.add_child(Look.choice("I don't know yet.", 27, people, "hand", Look.FADED))
 	Look.grab_first.call_deferred(v)
 
 
@@ -234,6 +289,15 @@ func after_page() -> void:
 	for c: Dictionary in game.case().get("conclusions", []):
 		if st.believes(c["id"]):
 			v.add_child(Look.label(("I thought: " if c.get("true", false) else "I thought, and I was wrong: ") + c["statement"], 29, "hand", Color("#27384a") if c.get("true", false) else Look.RED, 880))
+	var said: Array[String] = Lives.in_case(st, st.case_id)
+	if not said.is_empty():
+		v.add_child(Look.label("What I wrote when I met them:", 24, "type", Look.FADED))
+	for who: String in said:
+		var gone: bool = st.lines[who]["back"]
+		v.add_child(Look.choice(("(Taken back.)  " if gone else "") + str(st.lines[who]["t"]), 25, func() -> void:
+			st.lines[who]["back"] = not gone
+			Sound.play("scribble")
+			after_page(), "hand", Look.FADED if gone else Look.INK, 880))
 	var over: bool = game.case()["outcomes"][st.outcome].has("epitaph")
 	v.add_child(Look.choice("Go on", 36, last_obituary if over else game.next_case, "type"))
 	Look.grab_first.call_deferred(v)
@@ -248,6 +312,8 @@ func last_obituary() -> void:
 	Sound.music("obituary")
 	var ls: Array[String] = life_so_far(st)
 	ls.erase(str(o["line"]))
+	if Lives.tally(st) != "":
+		ls.append(Lives.tally(st))
 	ls.append(str(o["line"]))
 	_obituary_page(ls, 0, o)
 
