@@ -58,7 +58,8 @@ func run(case_id: String, n: int, notes: Dictionary) -> String:
 	if st.outcome == "" and c.has("deadline"):
 		st.clock = Rules.parse_time(c["deadline"]["time"])
 		tick()
-	elif st.outcome == "" and c.has("hearing"):
+	# A deadline that's been headed off still leaves the case to finish in the usual way.
+	if st.outcome == "" and c.has("hearing"):
 		deduce()
 		hear()
 	for k: String in st.notes:

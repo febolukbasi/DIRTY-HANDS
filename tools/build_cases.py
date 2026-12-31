@@ -186,7 +186,11 @@ def compile(path):
             for l in ls: p=flds(l); q=opts(p[1:]); q.setdefault('do',[]); c['events'].append({"at":p[0],**q})
         elif k=='outcomes':
             for l in ls: p=flds(l); q=opts(p[4:]); c['outcomes'][p[0]]={"title":p[1],"press":p[2],"line":p[3],**q}
-        elif k=='deadline': p=flds(ls[0]); c['deadline']={"time":p[0],"do":effs(p[1])}
+        elif k=='deadline':
+            p=flds(ls[0]); dl={"time":p[0],"do":effs(p[1])}; o=opts(p[2:])
+            # "when:" on a deadline means: only if it's still true when the clock gets there.
+            if 'when' in o: dl['do']=[{"if":o['when'],"do":dl['do']}]
+            c['deadline']=dl
         elif k=='hearing':
             H={"scene":a.strip() or 'court',"accusable":[],"charge":{},"exhibits":[],"no_charge":"open"}
             for l in ls:

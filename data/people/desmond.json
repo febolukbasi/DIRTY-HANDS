@@ -1,0 +1,36 @@
+{
+ "name": "Desmond Loyne",
+ "voice": "tenor_smooth",
+ "poses": [
+  "sit",
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.78,
+  "skin": "#d4ac94",
+  "age": 0.4,
+  "width": 0.98,
+  "jaw": 1.06,
+  "cheek": 0.98,
+  "nose": 1.04,
+  "hair": "slick",
+  "hair_c": "#3a2e24",
+  "brow_thick": 0.45,
+  "iris": "#55606a",
+  "curl": 0.35,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2a2c34",
+   "length": 0.36,
+   "legs": "#282a30",
+   "shirt": "#dcd6c6",
+   "tie": "#4a5a6a"
+  }
+ },
+ "noticed": [
+  "I'm only watching.",
+  "Is it my turn?",
+  "There's a draught where you're standing."
+ ]
+}

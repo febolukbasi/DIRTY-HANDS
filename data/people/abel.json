@@ -1,0 +1,35 @@
+{
+ "name": "Roy Abel",
+ "voice": "bass_tired",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.86,
+  "skin": "#8a5e44",
+  "age": 0.36,
+  "width": 1.14,
+  "jaw": 1.12,
+  "cheek": 1.04,
+  "nose": 1.08,
+  "hair": "short",
+  "hair_c": "#1c1814",
+  "brow_thick": 0.6,
+  "iris": "#3a2c24",
+  "curl": 0.9,
+  "outfit": {
+   "kind": "vest",
+   "color": "#7a7468",
+   "legs": "#3a3630",
+   "vest_c": "#43402e",
+   "shirt": "#7a7468",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "I've got to keep my hand up.",
+  "Don't stand in front of me.",
+  "It's nothing. It's the dust in here."
+ ]
+}

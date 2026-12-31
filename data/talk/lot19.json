@@ -1,0 +1,455 @@
+{
+ "abel": {
+  "nerve": 6,
+  "open": [
+   {
+    "t": "abel: Roy Abel. Porter. I'm bidding, so if you could...",
+    "tell": "shoulders_up"
+   },
+   "silas: You're bidding ninety-one pounds.",
+   "abel: Ninety-five, if he goes again."
+  ],
+  "again": [
+   "abel: Is it still on nineteen? Don't let them move it."
+  ],
+  "topics": [
+   {
+    "id": "bid",
+    "ask": "What do you want with it?",
+    "lines": [
+     {
+      "t": "abel: I like the mirrors.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "ask": "You earn thirty shillings a week.",
+    "lines": [
+     {
+      "t": "abel: I've got something coming.",
+      "tell": "eyes_away",
+      "lie": 0.7
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "abel: ... If I stop, it goes out the door on a van, and then it's somebody's spare room in Lychgate.",
+        "tell": "worry"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "carry",
+    "ask": "You carried it in.",
+    "lines": [
+     {
+      "t": "abel: Tuesday. Me and the boy.",
+      "tell": "breath_hold"
+     },
+     "silas: What did it weigh?",
+     {
+      "t": "abel: ... More than it should. I put three men in the book and then I crossed it out, because there wasn't three. There was me, and I slid it the last bit on my own.",
+      "jot": "l_weight"
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "ask": "Why didn't you say anything?",
+    "lines": [
+     {
+      "t": "abel: Say what? To who? I've done two year for warehouse breaking. I say \"there's a weight in that wardrobe\" and I'm stood in a yard with my hands up before I've finished the sentence.",
+      "tell": "lean_forward",
+      "jot": "l_record"
+     },
+     "abel: So I thought: I'll just not let it go. I'll bid. They'll have to open it to deliver it."
+    ]
+   },
+   {
+    "id": "knock",
+    "ask": "Did you knock on it?",
+    "lines": [
+     {
+      "t": "abel: Tuesday night. Twice. And it knocked back, the once, and I went outside and I was sick in the rain, and then I came in and started bidding.",
+      "tell": "swallow",
+      "jot": "l_tap"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "abel: Don't. I'll cry, and then I'll lose my place in the bidding."
+   ],
+   "provoke": [
+    "abel: I've been shouted at by better, in a worse room."
+   ],
+   "flatter": [
+    "abel: I carry things."
+   ],
+   "silence": [
+    "abel: (He keeps one hand up. He does not look away from the rostrum.)"
+   ],
+   "lie": [
+    "abel: People do lie to me. It's the face."
+   ]
+  },
+  "show": {
+   "l_key": {
+    "lines": [
+     {
+      "t": "abel: With the vendor. They always leave the key with us. Always.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "abel: I only carried it."
+    ]
+   }
+  },
+  "lawyer": "I've had a solicitor before. He was no use and he was very quick about it."
+ },
+ "vole": {
+  "nerve": 9,
+  "open": [
+   "vole: Marguerite Vole. I'm in the middle of a sale, Mr Crane, and I'm told you'd like to stop it.",
+   "silas: I'd like eleven minutes.",
+   "vole: You have nine."
+  ],
+  "again": [
+   "vole: Lot twenty-two is a harmonium. I shall take it slowly."
+  ],
+  "topics": [
+   {
+    "id": "lot",
+    "ask": "Tell me about lot nineteen.",
+    "lines": [
+     {
+      "t": "vole: Entered Tuesday, by a Mr Loyne, of Amber Row. Lot nineteen only, no reserve, which is unusual in a wardrobe.",
+      "jot": "l_vendor"
+     }
+    ]
+   },
+   {
+    "id": "commission",
+    "ask": "Who's bidding against the room?",
+    "lines": [
+     {
+      "t": "vole: A commission, left in writing. \"Mr Sparrow\". No address, which I don't care for, and no limit, which I care for even less.",
+      "jot": "l_sparrow"
+     }
+    ]
+   },
+   {
+    "id": "open",
+    "ask": "Open it.",
+    "lines": [
+     {
+      "t": "vole: I cannot open a lot that's under the hammer on the word of a man in a wet coat. Bring me the vendor's consent, or bring me your sergeant.",
+      "tell": "hand_still"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "Then knock it down to me.",
+      "lines": [
+       {
+        "t": "vole: You haven't got ninety-five pounds.",
+        "tell": "smile_late"
+       },
+       "silas: No. But the police have a van.",
+       "vole: ... I shall take a very long time over lot twenty."
+      ]
+     }
+    }
+   },
+   {
+    "id": "sheet",
+    "ask": "Why is there a sheet on it?",
+    "lines": [
+     {
+      "t": "vole: There isn't. There shouldn't be. We sheet nothing. People want to see the scratches, it's half the fun.",
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "vole: Four hundred a week I'm charming at. You're not in the catalogue."
+   ],
+   "provoke": [
+    "vole: I've sold a man's house out from under him while he sat in the front row."
+   ],
+   "flatter": [
+    "vole: It's only arithmetic, at speed."
+   ],
+   "silence": [
+    "vole: Are we bidding, or are we thinking?"
+   ],
+   "lie": [
+    "vole: Withdrawn."
+   ]
+  },
+  "show": {
+   "l_hand": {
+    "lines": [
+     {
+      "t": "vole: The same slope. And the sevens. That's the same hand, Mr Crane.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "vole: It's not in the catalogue."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "desmond": {
+  "nerve": 10,
+  "open": [
+   "desmond: Loyne. Desmond Loyne. Are you buying?",
+   "silas: Looking.",
+   "desmond: It's the only honest answer anybody gives in this room."
+  ],
+  "again": [
+   "desmond: Is it still going? I've rather lost track."
+  ],
+  "topics": [
+   {
+    "id": "wardrobe",
+    "ask": "It's your wardrobe.",
+    "lines": [
+     {
+      "t": "desmond: It was my mother's. It took up a room and it frightened the cat.",
+      "tell": "smile_late",
+      "lie": 0.5
+     }
+    ]
+   },
+   {
+    "id": "wife",
+    "ask": "Where's your wife, Mr Loyne?",
+    "lines": [
+     {
+      "t": "desmond: Her sister's, at Lychgate. She goes when we've had words.",
+      "tell": "hand_still",
+      "lie": 0.7
+     },
+     "silas: Her sister rang the station on Tuesday.",
+     {
+      "t": "desmond: ... Then she's gone somewhere else. She does that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "key",
+    "ask": "Where's the key to it?",
+    "lines": [
+     {
+      "t": "desmond: Lost years ago.",
+      "tell": "eyes_away",
+      "lie": 0.8
+     }
+    ]
+   },
+   {
+    "id": "sparrow",
+    "ask": "Who's Mr Sparrow?",
+    "lines": [
+     {
+      "t": "desmond: I've no idea. A dealer, I expect. They've all got names like that.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "You've bid your own lot up to ninety-one pounds.",
+      "lines": [
+       {
+        "t": "desmond: Why on earth would a man bid for his own wardrobe?",
+        "tell": "smile_late",
+        "lie": 0.6
+       },
+       "silas: Because then it never leaves the room, and nobody ever opens it, and in three days it's just a smell in a saleroom and nobody's to blame.",
+       {
+        "t": "desmond: (He looks at the clock.)",
+        "tell": "swallow",
+        "do": [
+         "set desmond_rattled"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "clock",
+    "ask": "You keep looking at the clock.",
+    "lines": [
+     {
+      "t": "desmond: I've a train.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "desmond: You're wasted here. The pictures went at eleven."
+   ],
+   "provoke": [
+    "desmond: I shall complain to somebody with a hat."
+   ],
+   "flatter": [
+    "desmond: One manages."
+   ],
+   "silence": [
+    "desmond: (He watches the rostrum, and his hand is quite still on his knee, and he does not look to his left at all.)"
+   ],
+   "lie": [
+    "desmond: Quite."
+   ]
+  },
+  "show": {
+   "l_air": {
+    "lines": [
+     {
+      "t": "desmond: Woodworm.",
+      "tell": "swallow",
+      "lie": 0.9
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "desmond: I don't know what that is."
+    ]
+   }
+  },
+  "lawyer": "I shall say nothing further without my solicitor, who is at this sale, buying a clock.",
+  "wrong": {
+   "l_vendor": {
+    "lines": [
+     "silas: Lot nineteen. Entered by you on Monday.",
+     {
+      "t": "desmond: Tuesday.",
+      "tell": "hand_still"
+     },
+     "silas: And how would you know, if it was carted off and forgotten?",
+     {
+      "t": "desmond: ... One remembers a Tuesday.",
+      "jot": "l_hand",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   }
+  }
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Nine minutes. Say it fast.",
+   "silas: There's somebody in lot nineteen.",
+   "inez: Then say it faster."
+  ],
+  "again": [
+   "inez: I've got two constables at the doors and a van outside. Give me a reason and I'll take the hinges off."
+  ],
+  "topics": [
+   {
+    "id": "open",
+    "ask": "Can we just open it?",
+    "lines": [
+     {
+      "t": "inez: Not without the vendor, the auctioneer, or a very good reason that I can write down afterwards. Get me one of the three.",
+      "jot": "l_key"
+     }
+    ]
+   },
+   {
+    "id": "vera",
+    "ask": "Who's missing?",
+    "lines": [
+     {
+      "t": "inez: Mrs Vera Loyne, thirty-one, of Amber Row. Reported Tuesday by a sister, filed by a sergeant who should know better.",
+      "jot": "l_vera"
+     }
+    ]
+   },
+   {
+    "id": "room",
+    "ask": "Who's in this room?",
+    "lines": [
+     {
+      "t": "inez: Ninety buyers, a porter with his hand up since lot twelve, and the vendor in the third row in a coat that cost more than the lot.",
+      "jot": "l_abel"
+     },
+     {
+      "t": "inez: The one in the third row is Loyne. He's not bid once, and he's looked at that clock eleven times.",
+      "jot": "l_desmond"
+     }
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "Stop the sale.",
+    "lines": [
+     "inez: Go up to the rostrum, then. They'll all look at you. That's rather the point of a rostrum."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Bid for it."
+   ],
+   "provoke": [
+    "inez: Not in a saleroom."
+   ],
+   "flatter": [
+    "inez: Going once."
+   ],
+   "silence": [
+    "inez: Going twice."
+   ],
+   "lie": [
+    "inez: Withdrawn."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Quickly."
+    ]
+   }
+  }
+ }
+}

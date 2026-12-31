@@ -1,0 +1,35 @@
+{
+ "name": "Marguerite Vole",
+ "voice": "alto_grand",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.7,
+  "skin": "#dcb49c",
+  "age": 0.48,
+  "width": 0.94,
+  "cheek": 1.02,
+  "nose": 1.08,
+  "jaw": 1.04,
+  "hair": "topbun",
+  "hair_c": "#2e2822",
+  "brow_thick": 0.5,
+  "iris": "#4a4238",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#3a2e2a",
+   "legs": "#2e2a28",
+   "shirt": "#dcd4c0",
+   "tie": "#6a2a2e",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "Am I bid?",
+  "I can see both your hands, and one of them is doing nothing.",
+  "Going once."
+ ]
+}

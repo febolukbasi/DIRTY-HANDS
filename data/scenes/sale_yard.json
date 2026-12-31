@@ -1,0 +1,233 @@
+{
+ "env": {
+  "sky": "#5c6a76",
+  "ambient": "#5e6468",
+  "ambient_energy": 0.7,
+  "fog": 0.028,
+  "fog_color": "#aeb6ba",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    10.0,
+    8.0
+   ],
+   "h": 6.0,
+   "wall": "brick",
+   "floor": "stone_wet",
+   "open": [
+    {
+     "side": "n",
+     "x": 0.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door_service",
+     "id": "to_sale",
+     "x_": {
+      "name": "The door in",
+      "use": {
+       "label": "Go back into the saleroom",
+       "do": [
+        "goto saleroom",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    3.4,
+    0.0
+   ],
+   "color": "#ffb46b",
+   "energy": 3.0,
+   "range": 10.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.0,
+    2.4,
+    -2.0
+   ],
+   "color": "#ffd49a",
+   "energy": 1.6,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "d_cart",
+   "at": [
+    2.6,
+    0.0,
+    -1.4
+   ],
+   "rot": 30.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -3.2,
+    0.0,
+    -1.0
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -2.6,
+    0.0,
+    -2.0
+   ],
+   "rot": -20.0
+  },
+  {
+   "m": "d_sacks",
+   "at": [
+    3.4,
+    0.0,
+    2.0
+   ],
+   "rot": 40.0
+  },
+  {
+   "m": "ledger",
+   "at": [
+    -1.0,
+    0.9,
+    1.4
+   ],
+   "rot": -10.0,
+   "id": "porterbook",
+   "x": {
+    "name": "The porters' book",
+    "look": "Who carried what, and with how many men. Abel signs with a cross. The weights are in his hand.",
+    "open": {
+     "label": "Look at Tuesday",
+     "note": "l_weight"
+    }
+   }
+  },
+  {
+   "m": "workbench",
+   "at": [
+    -1.0,
+    0.0,
+    1.4
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "d_tools",
+   "at": [
+    -4.9,
+    1.5,
+    0.6
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "wardrobe_back",
+   "at": [
+    3.6,
+    0.0,
+    -3.2
+   ],
+   "rot": 160.0,
+   "id": "backpanel",
+   "x": {
+    "name": "A wardrobe back, against the wall",
+    "look": "It's the twin of lot nineteen's, off a lot that didn't sell. Somebody's compared them: there's chalk on this one.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.3,
+       0.1
+      ],
+      "r": 0.35,
+      "note": "l_air"
+     }
+    ]
+   }
+  },
+  {
+   "m": "puddle",
+   "at": [
+    0.6,
+    0.005,
+    0.6
+   ],
+   "s": 0.9
+  },
+  {
+   "m": "puddle",
+   "at": [
+    -2.0,
+    0.005,
+    2.4
+   ],
+   "s": 1.2
+  },
+  {
+   "m": "d_drain",
+   "at": [
+    1.4,
+    0.0,
+    2.8
+   ]
+  },
+  {
+   "m": "d_bollard",
+   "at": [
+    -4.4,
+    0.0,
+    2.8
+   ]
+  },
+  {
+   "m": "d_notices",
+   "at": [
+    -4.9,
+    1.8,
+    -1.8
+   ],
+   "rot": 90.0
+  }
+ ],
+ "people": [],
+ "on_enter": [
+  "silas: Rain, straw, and the back of every beautiful thing in the sale."
+ ],
+ "name": "Vole and Pell, the loading yard",
+ "ambience": [
+  "rain_street"
+ ],
+ "music": "urgent",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   3.0
+  ],
+  "yaw": 180.0
+ }
+}

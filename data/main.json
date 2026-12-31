@@ -255,6 +255,11 @@
    "id": "bees",
    "label": "Candle Hill. A missing beekeeper",
    "blurb": "Reported by the post office, on account of the bees. Rook's written \"not a joke\"."
+  },
+  {
+   "id": "lot19",
+   "label": "Vole and Pell. Lot 19",
+   "blurb": "A porter rang, and then wouldn't say why. The sale starts at two."
   }
  ],
  "radio": [
@@ -707,6 +712,11 @@
    "case": "bees",
    "t": "Your correspondent says the bees \"stood guard\". They did nothing of the sort. They were going home. It is we who were slow.",
    "by": "J. Fipps, Candle Hill"
+  },
+  {
+   "case": "lot19",
+   "t": "I attend that saleroom every Thursday and have never once looked at what I was sitting beside.",
+   "by": "\"REGULAR\", Amber Row"
   }
  ]
 }

@@ -1553,5 +1553,28 @@ def spade_x(m):
 @model
 def d_candle(m): m.cyl('wax',0,0,0,.019,.11,seg=14).tube('ink',[(0,0,.11),(0,0,.125)],.0025,4).lathe('brass',[(0,0),(.07,0),(.075,.012),(.03,.016),(.028,.03),(0,.03)],0,0,-.005,seg=18)
 
+@model
+def wardrobe_x(m):
+    m.box('wood_dark',0,0,0,1.24,.58,1.94,.016).box('wood_dark',0,0,1.94,1.3,.62,.08,.012).slab('wood_dark',[(-.65,0),(.65,0),(.5,.14),(-.5,.14)],.62,0,0,2.02,.01,'xz')
+    for x in(-.3,.3): m.box('wood_mid',x,-.29,.1,.56,.03,1.74,.01).box('glass_lens',x,-.305,.14,.48,.006,1.62,0)
+    m.cyl('brass',.02,-.31,1.0,.016,.03,ax='y',seg=12).cyl('brass',-.02,-.31,1.0,.016,.03,ax='y',seg=12).box('brass',.03,-.308,.95,.04,.004,.07,.002)
+    m.box('paper',-.42,-.312,1.5,.1,.002,.07,0).box('ink',-.42,-.314,1.52,.05,.002,.03,0)
+    for x in(-.56,.56): m.box('wood_dark',x,0,-.04,.1,.56,.06,.01)
+@model
+def wardrobe_back(m):
+    m.box('wood_pale',0,0,0,1.2,.03,1.9,.008); [m.box('wood_mid',x,.022,0,.07,.025,1.9,.006) for x in(-.55,0,.55)]
+    for i in range(3): m.cyl('soot',-.2+i*.2,-.02,.12,.016,.06,ax='y',seg=10)
+    m.box('char_white',.3,-.018,.9,.3,.002,.2,0)
+@model
+def rostrum(m):
+    m.box('wood_dark',0,0,0,1.5,.9,1.1,.014).slab('wood_dark',[(-.4,0),(.4,0),(.4,.18),(-.4,.06)],1.5,0,0,1.1,.008,'yz').box('wood_mid',0,-.46,.3,1.4,.03,.6,.008)
+    m.box('wood_dark',0,.3,1.26,1.56,.56,.04,.008); m.box('brass',0,-.46,.62,1.3,.01,.03,.004)
+@model
+def bench_row(m):
+    for i in range(3):
+        x=-1.6+i*1.6
+        m.box('wood_mid',x,0,.42,1.5,.36,.04,.008); [m.box('wood_dark',x+s*.62,y,0,.06,.06,.42,.006) for s in(-1,1) for y in(-.14,.14)]
+        m.box('wood_mid',x,.2,.46,1.5,.04,.36,.008,rx=-10)
+
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)
