@@ -1,0 +1,616 @@
+{
+ "notes": {
+  "w_liver": "Mrs Penny says he was at home with her on Thursday. He'd had the liver, and he'd said it was a bit much.",
+  "w_liver2": "Mrs Pound says he was at home with *her* on Thursday. He'd had the liver, and he'd said it was a bit much.",
+  "w_sandwich": "Three packets in the basket. No crusts, no mustard, no cucumber. They've each got the right one, and nobody had to look.",
+  "w_photo": "A photograph from Mr Crown's shelf. Three women on a charabanc, with their arms round each other. \"Seafront, August.\" It's six years old. He isn't in it.",
+  "w_rota": "The calendar in his room's ruled in three colors, for the whole year. It's very fair. It isn't his writing. It's Mrs Penny's.",
+  "w_pictures": "Three ticket stubs from the Alhambra, Thursday, the nine o'clock house. Row F, 11, 12 and 13.",
+  "w_hole": "One wound, under the left arm. It's no wider than a pencil lead, and it goes a long way in. The doctor in the street had put it down as his heart. It was, by the end.",
+  "w_knit": "Mrs Pound's knitting. Steel needles, number twelve. They're as thick as my little finger, near enough.",
+  "w_ferrule": "There's a mended umbrella by his chair, with one rib missing. It's got a tin tag on it: \"K. 14.\"",
+  "w_wax": "A smear of black wax on his shirt, by the hole. It's cobbler's wax. You'd use it on thread, to keep the wet out.",
+  "w_tags": "All three wives' umbrellas have had the same man at them. Black waxed thread, and a little tin tag, \"K.\"",
+  "w_ring": "A jeweler's card, out of Norman's pocket. \"One ring, garnet. N. Keel. Third payment.\"",
+  "w_banns": "\"I publish the banns between Norman Keel, bachelor, and Elsie Crown, *widow*.\" It's dated for this Sunday. She wasn't a widow until Thursday.",
+  "w_docket": "Keel's docket book. \"No. 14. Mr Crown, 3 Tallow Court. Deliver Thursday, 9 p.m.\" It's been ticked, and then the tick's been scratched out.",
+  "w_phone": "Elsie slipped out of the picture for a quarter of an hour. She rang Norman, to say good night. Nobody answered. The other two have been worrying about that quarter of an hour ever since.",
+  "w_stick": "I said that the door upstairs must've been locked. \"It only sticks,\" said Norman. \"You have to lift it.\" He'd just told me he'd never been up.",
+  "g_sat": "Mrs Tapp's book, this morning. \"10.20. Gentleman for the deceased, no relation. Said he'd sit with him till the family came. 40 min.\" She thought he was police. The police thought he was family. He'd turned the chair round."
+ },
+ "conclusions": [
+  {
+   "id": "friends",
+   "question": "wives",
+   "statement": "They've known each other for years, and they like each other. All three are lying, and it's for the youngest.",
+   "from": [
+    "w_liver",
+    "w_liver2",
+    "w_sandwich",
+    "w_photo",
+    "w_rota",
+    "w_pictures"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "strangers",
+   "question": "wives",
+   "statement": "They only found out about each other today. One of them had found out sooner.",
+   "from": [
+    "w_liver",
+    "w_liver2",
+    "w_banns"
+   ]
+  },
+  {
+   "id": "rib",
+   "question": "how",
+   "statement": "He was killed with a rib out of an umbrella, sharpened. It came with the umbrella.",
+   "from": [
+    "w_hole",
+    "w_ferrule",
+    "w_wax",
+    "w_tags"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "needle",
+   "question": "how",
+   "statement": "It was a knitting needle. She's counting stitches now, down there, with the other one.",
+   "from": [
+    "w_hole",
+    "w_knit"
+   ]
+  },
+  {
+   "id": "norman",
+   "question": "who",
+   "statement": "Norman Keel. He was going to marry a widow, and he brought back an umbrella, and there was her husband.",
+   "from": [
+    "w_docket",
+    "w_banns",
+    "w_ring",
+    "w_wax",
+    "w_stick"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "elsie",
+   "question": "who",
+   "statement": "Elsie Crown. She'd fifteen minutes, and she was going to be married on somebody else's certificate.",
+   "from": [
+    "w_phone",
+    "w_banns"
+   ]
+  }
+ ],
+ "hints": {
+  "wives": [
+   "inez: Have you seen them with those sandwiches? I've been married, and he never knew about the mustard.",
+   "inez: Somebody's drawn up that calendar, and it wasn't a man who was hiding anything."
+  ],
+  "how": [
+   "inez: Whatever it was, it's not in the room. But something in the room's got a bit missing.",
+   "inez: Look at everybody's umbrella. It's what you'd do on a day like this."
+  ],
+  "who": [
+   "inez: Four people came to Tallow Court today. You've only been talking to three of them.",
+   "inez: He brings things *back*, doesn't he? Did he bring anything here?"
+  ],
+  "none": [
+   "inez: Have a sandwich. Then ask each of them where he was on Thursday, and don't laugh."
+  ]
+ },
+ "report": {
+  "friends": "inez: So there's a rota. I've worked in stations that weren't run this well.",
+  "strangers": "inez: They've got a joke about his feet. You don't get that in an hour.",
+  "rib": "inez: I've been carrying one of those about all my life.",
+  "needle": "inez: Bunny says it's too fat. He was very gallant about it.",
+  "norman": "inez: He's down there now, holding their coats.",
+  "elsie": "inez: Then why are the other two looking at her as if she might break?"
+ },
+ "outcomes": {
+  "clean": {
+   "title": "UMBRELLA MAN HELD: THREE WIDOWS IN COURT",
+   "press": "Mr Norman Keel was charged yesterday with the murder of Mr Arthur Penny, also Pound, also Crown. The three Mrs Pennys sat together, and shared a rug. They've taken a house on the seafront, and will be letting rooms.",
+   "line": "In Tallow Court he counted the sandwiches.",
+   "after": [
+    "add k_standing 1",
+    "set k_widows_house"
+   ]
+  },
+  "collapse": {
+   "title": "NO CHARGE IN TALLOW COURT",
+   "press": "Mr Norman Keel has been released with an apology. He's said that there are no hard feelings. The wedding will go ahead on Saturday week. The bride's two friends aren't expected.",
+   "line": "In Tallow Court he let it rain.",
+   "after": [
+    "add k_standing -1",
+    "set k_keel_free"
+   ]
+  },
+  "wrong": {
+   "title": "WIDOW CHARGED",
+   "press": "One of the three widows of Mr Arthur Crown has been charged with his murder. The other two have each confessed to it, twice. Mr N. Keel has been carrying the baskets to the prison.",
+   "line": "In Tallow Court he took one, and left two.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_keel_free"
+   ]
+  },
+  "open": {
+   "title": "HEART FAILURE, TALLOW COURT",
+   "press": "Mr Arthur Crown, who traveled in buttons, died last Thursday in his armchair. He leaves a widow. He leaves a widow. He leaves a widow.",
+   "line": "In Tallow Court he had an egg sandwich.",
+   "after": [
+    "set k_keel_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "The Twelve O'Clock Widow",
+ "subtitle": "Mrs Tapp's, rooms for gentlemen, Tallow Court",
+ "clock": "12:00",
+ "card": "A lodger at Mrs Tapp's was found dead in his armchair, and his wife was asked to come at noon to say that it was him. At noon, she did. So did the other two. They'd brought sandwiches.",
+ "start_scene": "tapp_parlor",
+ "recon": {
+  "scene": "crown_room",
+  "truth": {
+   "who": "keel",
+   "door": "in",
+   "weapon": "rib",
+   "after": "alibi"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who did it?",
+    "options": [
+     [
+      "dot",
+      "Mrs Penny"
+     ],
+     [
+      "elsie",
+      "Mrs Crown"
+     ],
+     [
+      "keel",
+      "Norman Keel"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did they get in?",
+    "options": [
+     [
+      "in",
+      "He let them in. They'd brought something back"
+     ],
+     [
+      "night",
+      "In the small hours, while he slept"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "With what?",
+    "options": [
+     [
+      "needle",
+      "A knitting needle"
+     ],
+     [
+      "rib",
+      "A rib from the umbrella"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "And three wives, with three alibis?",
+    "options": [
+     [
+      "alibi",
+      "To cover for the youngest"
+     ],
+     [
+      "plot",
+      "They'd planned it together"
+     ],
+     [
+      "jealous",
+      "Each of them blames the others"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "dot"
+    },
+    "beat": 1,
+    "show": "photo",
+    "text": "The first Mrs Penny does it. She'd ruled that calendar right up to next Christmas. She was in seat eleven, and she'd an ice."
+   },
+   {
+    "when": {
+     "who": "elsie"
+    },
+    "beat": 1,
+    "show": "book",
+    "text": "Elsie runs here from the picture-house, and back. It's a mile each way, she'd a quarter of an hour, and she'd have had to bring somebody else's docket book."
+   },
+   {
+    "when": {
+     "door": "night"
+    },
+    "beat": 0,
+    "show": "bed",
+    "text": "Somebody creeps in while he's asleep. The bed hasn't been slept in. He's in his chair, in his tie."
+   },
+   {
+    "when": {
+     "weapon": "needle"
+    },
+    "beat": 1,
+    "show": "brolly",
+    "text": "A number twelve needle goes in. It makes a hole that you could put your finger through. And there's still a rib gone from that umbrella."
+   },
+   {
+    "when": {
+     "after": "plot"
+    },
+    "beat": 2,
+    "show": "photo",
+    "text": "They plan it, the three of them, and they organize everything. And then they all say that he was somewhere different. Those women don't make that sort of mistake. They'd have had a *chart*."
+   },
+   {
+    "when": {
+     "after": "jealous"
+    },
+    "beat": 2,
+    "show": "photo",
+    "text": "They blame each other. There they are on a charabanc, blaming each other, with their arms round each other's necks."
+   }
+  ],
+  "paths": {
+   "in": [
+    [
+     2.3,
+     0,
+     1.0
+    ],
+    [
+     0.6,
+     0,
+     0.6
+    ],
+    [
+     -0.3,
+     0,
+     0.3
+    ]
+   ],
+   "night": [
+    [
+     2.3,
+     0,
+     1.0
+    ],
+    [
+     0.9,
+     0,
+     -0.2
+    ],
+    [
+     -0.2,
+     0,
+     0.1
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "dot": "clasp",
+   "elsie": "clasp",
+   "keel": "stand"
+  },
+  "sounds": {
+   "alibi": "put_down",
+   "plot": "page",
+   "jealous": "open"
+  },
+  "beats": [
+   {
+    "cam": [
+     -2.0,
+     1.7,
+     1.6
+    ],
+    "look": [
+     0.9,
+     1.0,
+     0.2
+    ]
+   },
+   {
+    "cam": [
+     0.9,
+     1.5,
+     0.9
+    ],
+    "look": [
+     -1.0,
+     0.9,
+     -0.6
+    ]
+   },
+   {
+    "cam": [
+     0.7,
+     1.6,
+     0.3
+    ],
+    "look": [
+     -0.9,
+     1.1,
+     -1.8
+    ]
+   }
+  ],
+  "marks": {
+   "photo": [
+    [
+     -0.7,
+     1.5,
+     -1.3
+    ],
+    [
+     -1.1,
+     1.3,
+     -2.2
+    ]
+   ],
+   "book": [
+    [
+     1.0,
+     1.4,
+     1.1
+    ],
+    [
+     1.3,
+     0.77,
+     1.9
+    ]
+   ],
+   "bed": [
+    [
+     0.7,
+     1.5,
+     0.1
+    ],
+    [
+     2.0,
+     0.5,
+     -1.3
+    ]
+   ],
+   "brolly": [
+    [
+     -0.9,
+     1.1,
+     0.3
+    ],
+    [
+     -1.6,
+     0.5,
+     -0.8
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. He knocks, and he lifts the door. He's brought it back, with a new handle. Arthur says something pleasant. Then Norman sees the photograph, and he's already got the pliers in his hand.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "crown_room",
+  "accusable": [
+   [
+    "keel",
+    "Norman Keel"
+   ],
+   [
+    "elsie",
+    "Elsie Crown"
+   ],
+   [
+    "dot",
+    "Dorothy Penny"
+   ],
+   [
+    "winnie",
+    "Winnie Pound"
+   ],
+   [
+    "nobody",
+    "\"It was his heart.\""
+   ]
+  ],
+  "charge": {
+   "keel": {
+    "elements": [
+     "method",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "hand",
+     "motive"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "w_x_rib",
+    "name": "An umbrella, with one rib missing",
+    "against": [
+     "keel"
+    ],
+    "proves": [
+     "method"
+    ],
+    "when": "note:w_ferrule"
+   },
+   {
+    "id": "w_x_wax",
+    "name": "Black wax, on a white shirt",
+    "against": [
+     "keel"
+    ],
+    "proves": [
+     "method",
+     "hand"
+    ],
+    "when": "note:w_wax"
+   },
+   {
+    "id": "w_x_needle",
+    "name": "Steel needles, number twelve",
+    "against": [
+     "winnie"
+    ],
+    "proves": [
+     "method",
+     "hand"
+    ],
+    "when": "note:w_knit"
+   },
+   {
+    "id": "w_x_docket",
+    "name": "\"Deliver Thursday, 9 p.m.\"",
+    "against": [
+     "keel"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:w_docket"
+   },
+   {
+    "id": "w_x_stick",
+    "name": "\"It only sticks. You have to lift it.\"",
+    "against": [
+     "keel"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:w_stick"
+   },
+   {
+    "id": "w_x_phone",
+    "name": "A quarter of an hour, and a wet hat",
+    "against": [
+     "elsie"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:w_phone"
+   },
+   {
+    "id": "w_x_banns",
+    "name": "A bachelor, and a \"widow\"",
+    "against": [
+     "keel",
+     "elsie"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:w_banns",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "That was in my coat. How did you get it?",
+     "truth": "\"I took it out.\" She looks at me as though I'd read it aloud. I have, now. The paper goes back in her pocket.",
+     "lie": "\"It fell out.\" It passes. Winnie hands somebody a handkerchief.",
+     "caught": "\"It didn't fall,\" says Dot. \"I pinned that pocket. I pin *all* her pockets.\"",
+     "caught_when": "note:w_sandwich"
+    }
+   },
+   {
+    "id": "w_x_ring",
+    "name": "A garnet ring, in installments",
+    "against": [
+     "keel"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:w_ring",
+    "tainted_when": "act:pickpocket",
+    "challenge": {
+     "q": "That was in my pocket. Did I say that you could look?",
+     "truth": "\"No.\" He nods. He'd like it back, he says, he's still paying for it.",
+     "lie": "\"It was on the floor.\" It passes. He looks at the floor.",
+     "caught": "\"I had hold of it,\" says Norman. \"I'd had hold of it all morning.\"",
+     "caught_when": "note:w_tags"
+    }
+   },
+   {
+    "id": "w_x_rota",
+    "name": "A calendar, in three colors",
+    "against": [
+     "dot",
+     "winnie"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:w_rota"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "keel",
+  "words": {
+   "ask": "They come up in a row. It's a small room, and they all stand on the same side of him. Mrs Pound straightens his tie. \"Well, that's him,\" says Mrs Penny. \"That's all of him.\"",
+   "wait": "Not yet.",
+   "put": "What do you put to them?",
+   "done": "That's the lot.",
+   "cross": "Somebody passes %s along the row. All three of them look at it, and then at Elsie.\\n\\n\"%s\"",
+   "lie": "Lie, like a husband"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_keel 9",
+  "add nerve_elsie 7",
+  "add nerve_winnie 8",
+  "add nerve_dot 11"
+ ]
+}

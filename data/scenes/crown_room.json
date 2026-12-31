@@ -1,0 +1,390 @@
+{
+ "env": {
+  "sky": "#5a6874",
+  "ambient": "#5c5448",
+  "ambient_energy": 0.5,
+  "fog": 0.018,
+  "fog_color": "#c0a880",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    5.8,
+    4.8
+   ],
+   "h": 2.7,
+   "wall": "wallpaper_blue",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_pale",
+   "open": [
+    {
+     "side": "e",
+     "x": 1.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_down",
+     "x_": {
+      "name": "The door",
+      "use": {
+       "label": "Lift it, and go back down",
+       "do": [
+        "goto tapp_parlor",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": 1.2,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    1.2,
+    1.9103999999999999,
+    -4.9
+   ],
+   "to": [
+    0.72,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.2,
+    0.2
+   ],
+   "color": "#ffb46b",
+   "energy": 3.0,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.9,
+    1.4,
+    -1.5
+   ],
+   "color": "#ffcf8e",
+   "energy": 2.0,
+   "range": 3.2,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    2.7,
+    0.2
+   ]
+  },
+  {
+   "m": "bed_iron",
+   "at": [
+    2.0,
+    0.0,
+    -1.3
+   ]
+  },
+  {
+   "m": "blanket_fold",
+   "at": [
+    2.0,
+    0.6,
+    -0.7
+   ]
+  },
+  {
+   "m": "rug_big",
+   "at": [
+    -0.8,
+    0.004,
+    0.2
+   ],
+   "s": 0.8
+  },
+  {
+   "m": "bentwood_chair",
+   "at": [
+    -1.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "m": "side_table",
+   "at": [
+    -1.75,
+    0.0,
+    -1.1
+   ]
+  },
+  {
+   "m": "lamp_table",
+   "at": [
+    -1.85,
+    0.61,
+    -1.2
+   ]
+  },
+  {
+   "m": "umbrella_big",
+   "at": [
+    -1.6,
+    0.1,
+    -0.75
+   ],
+   "rx": -14.0,
+   "id": "brolly",
+   "x": {
+    "name": "A mended umbrella",
+    "look": "It's his. It's got a button for a handle, a very big one. He'd have thought that was funny.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.6,
+       0.0
+      ],
+      "r": 0.35,
+      "note": "w_ferrule"
+     }
+    ]
+   }
+  },
+  {
+   "m": "fireplace",
+   "at": [
+    -0.6,
+    0.0,
+    -2.2
+   ]
+  },
+  {
+   "m": "candle_stub",
+   "at": [
+    -0.9,
+    1.2,
+    -2.25
+   ]
+  },
+  {
+   "m": "bell_x",
+   "at": [
+    -0.3,
+    1.2,
+    -2.2
+   ],
+   "id": "bell",
+   "x": {
+    "name": "A little brass bell",
+    "look": "\"RING FOR TEA.\" The clapper's been taken out. I should think that was Mrs Tapp.",
+    "use": {
+     "label": "Send down for everybody",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "photo_frame",
+   "at": [
+    -1.1,
+    1.2,
+    -2.22
+   ],
+   "rot": 10.0,
+   "id": "photo",
+   "x": {
+    "name": "A photograph",
+    "look": "He's got it where he can see it from the chair.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.12,
+       0.02
+      ],
+      "r": 0.16,
+      "note": "w_photo"
+     }
+    ]
+   }
+  },
+  {
+   "m": "calendar_x",
+   "at": [
+    -2.86,
+    1.3,
+    0.4
+   ],
+   "rot": 90.0,
+   "id": "rota",
+   "x": {
+    "name": "A calendar",
+    "fixed": true,
+    "look": "Red, green and blue. There's one white day a fortnight. It says \"ARTHUR. REST.\"",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.2,
+       0.02
+      ],
+      "r": 0.4,
+      "note": "w_rota"
+     }
+    ]
+   }
+  },
+  {
+   "m": "desk",
+   "at": [
+    1.0,
+    0.0,
+    1.95
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "drawer_box",
+   "at": [
+    0.6,
+    0.76,
+    1.95
+   ],
+   "rot": 180.0,
+   "id": "samples",
+   "x": {
+    "name": "A case of buttons",
+    "look": "Nine hundred gross, and he could've told you what every one of them was for."
+   }
+  },
+  {
+   "m": "ledger",
+   "at": [
+    1.35,
+    0.76,
+    1.9
+   ],
+   "rot": 170.0,
+   "id": "docketbook",
+   "x": {
+    "name": "A docket book, with a tin cover",
+    "look": "\"N. KEEL. UMBRELLAS RE-COVERED, RE-RIBBED, AND RETURNED.\" It was down behind the desk. He must have put it down to use both hands.",
+    "open": {
+     "label": "Look up number fourteen",
+     "note": "w_docket"
+    }
+   }
+  },
+  {
+   "m": "coat_stand",
+   "at": [
+    -2.5,
+    0.0,
+    1.8
+   ]
+  },
+  {
+   "m": "hat",
+   "at": [
+    -2.42,
+    1.75,
+    1.8
+   ]
+  },
+  {
+   "m": "suit_form",
+   "at": [
+    2.4,
+    0.0,
+    1.9
+   ],
+   "rot": -140.0
+  },
+  {
+   "m": "d_suitcase",
+   "at": [
+    -2.4,
+    0.0,
+    -1.8
+   ],
+   "rot": 70.0
+  }
+ ],
+ "people": [
+  {
+   "who": "arthur",
+   "pose": "sit",
+   "at": [
+    -1.0,
+    0,
+    -0.52
+   ],
+   "look_at_player": false,
+   "yaw": 0.0,
+   "head_turn": [
+    -0.2,
+    0.3,
+    0.12
+   ],
+   "details": {
+    "head": {
+     "say": "He looks a little put out. I don't think it hurt. I think that he was in the middle of being charming."
+    },
+    "chest": {
+     "note": "w_wax"
+    },
+    "feet": {
+     "say": "Odd socks. One's been darned in green, and one's been darned in blue. They'd each done one."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: One bed, one chair, one cup. I expect it was a rest."
+ ],
+ "name": "Mrs Tapp's, second floor back",
+ "ambience": [
+  "rain_roof"
+ ],
+ "music": "night",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   2.0,
+   0,
+   1.2
+  ],
+  "yaw": 60.0
+ }
+}

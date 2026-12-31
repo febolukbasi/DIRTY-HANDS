@@ -1,0 +1,580 @@
+{
+ "dot": {
+  "nerve": 11,
+  "open": [
+   {
+    "t": "dot: Dorothy Penny. I'm the first. I don't mean I got here first.",
+    "tell": "smile_late"
+   },
+   "silas: You all came together.",
+   "dot: In the one cab. It's *silly* not to."
+  ],
+  "again": [
+   "dot: Have you eaten? Winnie. He hasn't eaten."
+  ],
+  "topics": [
+   {
+    "id": "thursday",
+    "ask": "Where was your husband on Thursday?",
+    "lines": [
+     {
+      "t": "dot: At home. With me. He had the liver. He said it was a bit much.",
+      "tell": "hand_still",
+      "lie": 0.7,
+      "jot": "w_liver"
+     }
+    ]
+   },
+   {
+    "id": "others",
+    "ask": "When did you find out about the others?",
+    "lines": [
+     {
+      "t": "dot: Just now. In the cab. It was a dreadful shock.",
+      "tell": "eyes_away",
+      "lie": 0.8
+     },
+     "silas: You're sitting on her knitting.",
+     "dot: She won't mind. ... I shouldn't *think*."
+    ]
+   },
+   {
+    "id": "penny",
+    "ask": "What was he like?",
+    "lines": [
+     {
+      "t": "dot: He was in buttons. He was away a good deal, and he was very sorry about it. He was lovely in small amounts.",
+      "tell": "smile_late"
+     },
+     "dot: I've sometimes thought that if he'd been home all week, *I'd* have had to do it."
+    ]
+   },
+   {
+    "id": "rota",
+    "ask": "It's your handwriting, on his calendar.",
+    "when": "note:w_rota",
+    "do": [
+     "set dot_owned"
+    ],
+    "lines": [
+     {
+      "t": "dot: ... He kept double-booking Christmas.",
+      "tell": "breath_hold"
+     },
+     "dot: She was sat on the next bench, at the infirmary, with his hat. I said, that's my Arthur's hat. She said, no, it's *my* Arthur's. We had a cup of tea. Then we went and found the third. We thought she'd be a *hussy*. She was knitting him a balaclava."
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "dot: You mustn't think it of Elsie. She's only a girl. She was out of that picture-house for ten minutes.",
+        "tell": "worry",
+        "jot": "w_phone"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "dot: No, thank you. I've had a third of one, and it was plenty."
+   ],
+   "provoke": [
+    "dot: I've brought up two boys and a husband, on Mondays and Tuesdays. You'll have to shout."
+   ],
+   "flatter": [
+    "dot: It's only organizing."
+   ],
+   "silence": [
+    "dot: Arthur used to do that. It meant he'd broken something."
+   ],
+   "lie": [
+    "dot: That's what he'd have said. He'd have said it better."
+   ]
+  },
+  "show": {
+   "w_pictures": {
+    "lines": [
+     {
+      "t": "dot: Oh, *Winnie*. You kept them. We thought we'd better all say that he was in. One of us would be believed.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "w_ring": {
+    "lines": [
+     {
+      "t": "dot: He's paying it off. He's a good, steady boy. We picked him.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "dot: I'd ask Winnie. She keeps things."
+    ]
+   }
+  },
+  "lawyer": "I'd like a solicitor. We all would. We'll share."
+ },
+ "winnie": {
+  "nerve": 8,
+  "open": [
+   "winnie: Mrs Pound. Winnie. I'm the middle. I'm so sorry, I always cry at these. I cried at the *cab*."
+  ],
+  "again": [
+   "winnie: I've done you an egg one. You look like an egg."
+  ],
+  "topics": [
+   {
+    "id": "thursday",
+    "ask": "Where was your husband on Thursday?",
+    "lines": [
+     {
+      "t": "winnie: At home, with me! He'd had the liver. He said... he said that it was a bit much.",
+      "tell": "eyes_away",
+      "lie": 0.3,
+      "jot": "w_liver2"
+     },
+     "silas: It must have been a very big liver.",
+     "winnie: ... Dot *said* that you'd be funny."
+    ]
+   },
+   {
+    "id": "knitting",
+    "ask": "What are you knitting?",
+    "lines": [
+     {
+      "t": "winnie: It was a sleeve. I don't know what it is now. I've been sat here thinking, he's got no arm to put in it.",
+      "jot": "w_knit",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "elsie",
+    "ask": "Tell me about Elsie.",
+    "lines": [
+     {
+      "t": "winnie: She's twenty-six! He was sixty! We told him. We said, Arthur, that's enough now. So we thought, well, let's find her somebody nice. And there was Norman, doing my umbrella.",
+      "tell": "lean_forward"
+     },
+     "winnie: We told him that she was a widow. We thought that she *would* be, by and by. He'd a chest."
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "winnie: She went out in the middle of the picture. She came back with her hat all wet. I never said. Dot never said. I've not slept.",
+        "tell": "swallow",
+        "jot": "w_phone"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "wedding",
+    "ask": "Is somebody getting married? You've got confetti in your hat.",
+    "lines": [
+     {
+      "t": "winnie: Oh! We were *practicing*. It's on Saturday week. I've got the form somewhere, I was going to have it framed.",
+      "jot": "w_banns",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "ask": "Did he leave any money?",
+    "lines": [
+     "winnie: Thirty-one pounds, and nine hundred gross of buttons. We've divided it. I've got the *toggles*."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "winnie: Oh, he's lovely. Dot, isn't he lovely? He's trying to get round me."
+   ],
+   "provoke": [
+    "winnie: Please don't. I'll go, and then she'll go, and there's only the one handkerchief."
+   ],
+   "flatter": [
+    "winnie: It's the salad cream. I make it myself."
+   ],
+   "silence": [
+    "winnie: Knit one. ... Purl one. ... You'll have to stop looking at me, dear, I've lost count."
+   ],
+   "lie": [
+    "winnie: Is that true? It's just that I believe things. It's how all this started."
+   ]
+  },
+  "show": {
+   "w_photo": {
+    "lines": [
+     {
+      "t": "winnie: That's our August! We go every year. He thinks it's my sister's. ... Thought.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "w_hole": {
+    "lines": [
+     {
+      "t": "winnie: I can't look at that. It's so *small*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "winnie: Would you hold it further off? I've only got my wool glasses."
+    ]
+   }
+  },
+  "lawyer": "Dot says that I'm to have a solicitor. Which one's he?"
+ },
+ "elsie": {
+  "nerve": 7,
+  "open": [
+   "elsie: Mrs Crown. For now. I was the last. I'm generally the last, I'm always late for things."
+  ],
+  "again": [
+   "elsie: They're being so kind. I can't bear it. They keep *patting* me."
+  ],
+  "topics": [
+   {
+    "id": "thursday",
+    "ask": "Where was he on Thursday?",
+    "lines": [
+     {
+      "t": "elsie: At home. The liver. ... I can't even cook liver.",
+      "tell": "swallow",
+      "lie": 0.3
+     }
+    ]
+   },
+   {
+    "id": "pictures",
+    "ask": "Where were you on Thursday?",
+    "lines": [
+     {
+      "t": "elsie: At the pictures, the three of us. I went out to telephone Norman. It's a thing we do, he says good night, and I say it.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "elsie: It rang and rang. He told me afterwards that he'd been washing his hair.",
+      "jot": "w_phone"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "elsie: He's got ever such short hair.",
+        "tell": "worry"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "norman",
+    "ask": "Does Norman know about Arthur?",
+    "lines": [
+     {
+      "t": "elsie: I said that I was a widow. *They* said that I should say it. I was going to tell him. I was going to tell him after the cake.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "banns",
+    "ask": "You're getting married.",
+    "when": "note:w_banns",
+    "lines": [
+     {
+      "t": "elsie: On Saturday week. I'd have been arrested, wouldn't I? I thought, well, at least I'd have had the *morning*.",
+      "tell": "worry"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "elsie: I've got two already. I've got one, I mean. I haven't... Oh, dear."
+   ],
+   "provoke": [
+    "elsie: I know. I know it was. I'd say it too."
+   ],
+   "flatter": [
+    "elsie: Arthur said that. He'd got it off a button card."
+   ],
+   "silence": [
+    "elsie: ... Is it all right if I hold somebody's hand? It needn't be yours."
+   ],
+   "lie": [
+    "elsie: You looked just like him, then."
+   ]
+  },
+  "show": {
+   "w_docket": {
+    "lines": [
+     {
+      "t": "elsie: Number three, Tallow Court? But that's... he never told me that he'd been *here*. He carried my coat up to that door this morning, and he asked me which one it was.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "w_ferrule": {
+    "lines": [
+     {
+      "t": "elsie: That's his tag. That's Norman's. He does a tag for everyone, he's so *proud* of them.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "elsie: I'm sorry. I don't know what that is. I don't know what anything is."
+    ]
+   }
+  },
+  "lawyer": "I think that I'd better not say anything else. I'm sorry. Is that rude?"
+ },
+ "keel": {
+  "nerve": 9,
+  "open": [
+   "keel: Norman Keel. I'm not family. I drove. I'm just minding the umbrellas.",
+   "silas: That's your line, isn't it?",
+   {
+    "t": "keel: Repairs. People throw them away, you know. For *one rib*.",
+    "tell": "smile_late"
+   }
+  ],
+  "again": [
+   "keel: I've put yours to dry. It wants a stitch."
+  ],
+  "topics": [
+   {
+    "id": "arthur",
+    "ask": "Did you know Mr Crown?",
+    "lines": [
+     {
+      "t": "keel: No. Never met him. I was told he'd passed over some time ago.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "thursday",
+    "ask": "Where were you on Thursday night?",
+    "lines": [
+     {
+      "t": "keel: In. Washing my hair.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "keel: I do it on a Thursday.",
+        "tell": "eyes_away"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "lied",
+    "ask": "They told you that she was a widow.",
+    "lines": [
+     {
+      "t": "keel: They meant well. They're very kind women. They'd let you walk down an aisle, and stand there, in front of your *mother*... They meant well.",
+      "tell": "hand_still"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "They made a fool of you.",
+      "lines": [
+       {
+        "t": "keel: I did three umbrellas for nothing! I *measured* her for a ring with a bit of thread, while she was asleep on the tram! And he's sat there in his socks, and he says, \"Oh, are you the new one?\"",
+        "tell": "lean_forward",
+        "do": [
+         "set keel_cross"
+        ]
+       },
+       "silas: When did he say that?",
+       {
+        "t": "keel: ... I expect that he'd have said it.",
+        "tell": "breath_hold",
+        "lie": 0.8
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "docket",
+    "ask": "Number fourteen. You delivered it.",
+    "when": "note:w_docket",
+    "lines": [
+     {
+      "t": "keel: I left it on the step.",
+      "tell": "swallow",
+      "lie": 0.7
+     },
+     "silas: It's by his chair.",
+     "keel: He must have come down for it."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "keel: It's the handle I'd look at, if I were you. You can tell a man by his handle."
+   ],
+   "provoke": [
+    {
+     "t": "keel: I don't lose my temper. It's fiddly work. You can't.",
+     "tell": "hand_still"
+    }
+   ],
+   "flatter": [
+    "keel: It's just patience, and wax."
+   ],
+   "silence": [
+    "keel: It's easing off. ... No, it isn't."
+   ],
+   "lie": [
+    "keel: That won't hold. I'd put a double stitch in that."
+   ]
+  },
+  "show": {
+   "w_wax": {
+    "lines": [
+     {
+      "t": "keel: Everybody uses that. Cobblers. Sailors.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "w_ring": {
+    "lines": [
+     {
+      "t": "keel: That was in my *pocket*. It's a surprise. Don't tell her.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "keel: That's past mending."
+    ]
+   }
+  },
+  "lawyer": "I'll have somebody see to it, thank you. I don't do my own.",
+  "wrong": {
+   "w_ferrule": {
+    "lines": [
+     "silas: So whoever it was had to get through a locked door.",
+     {
+      "t": "keel: It isn't locked, it only sticks. You have to lift it.",
+      "tell": "hand_still"
+     },
+     "silas: You said you hadn't been up.",
+     {
+      "t": "keel: ... They all stick, in these houses.",
+      "jot": "w_stick",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   }
+  }
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: I asked for the wife. I got three. They've put a *cloth* on.",
+   "silas: Which one's he married to?",
+   "inez: The first. The other two have got very nice certificates."
+  ],
+  "again": [
+   "inez: The middle one's given my constable a scarf."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What have we got?",
+    "lines": [
+     "inez: Arthur Penny, Arthur Pound, Arthur Crown. He'd been going up in the world. He traveled in buttons, and he kept a room upstairs for his Sundays off. Mrs Tapp found him this morning. She says that he's been quiet since Thursday, and she'd thought it was nice."
+    ]
+   },
+   {
+    "id": "bunny",
+    "ask": "What does Bunny say?",
+    "lines": [
+     {
+      "t": "inez: Thursday, between nine and ten. The local man had written \"heart\". Bunny lifted up the arm.",
+      "jot": "w_hole"
+     }
+    ]
+   },
+   {
+    "id": "who",
+    "ask": "Who's the one with the coats?",
+    "lines": [
+     "inez: Boyfriend. The youngest's. I don't think it's come up in conversation yet."
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I'd like everybody upstairs.",
+    "lines": [
+     "inez: There's a bell on his mantelpiece. He must have used it for tea. I can't think that it ever worked."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: There's a waiting list, by the sound of it."
+   ],
+   "provoke": [
+    "inez: And you wonder why there's only the one of you."
+   ],
+   "flatter": [
+    "inez: Put it on the rota."
+   ],
+   "silence": [
+    "inez: Have a sandwich. It's an order."
+   ],
+   "lie": [
+    "inez: That's *good*. You should travel in buttons."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: I'd ask all three. Separately. If you can get them to *be* separate."
+    ]
+   }
+  }
+ }
+}

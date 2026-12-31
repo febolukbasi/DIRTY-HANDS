@@ -1,0 +1,38 @@
+{
+ "name": "Mortimer Grice",
+ "voice": "bass_gravel",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.78,
+  "skin": "#c89c86",
+  "age": 0.56,
+  "width": 1.12,
+  "jaw": 1.14,
+  "fat": 0.4,
+  "nose": 1.2,
+  "cheek": 1.06,
+  "hair": "sides",
+  "hair_c": "#4c443c",
+  "brow_thick": 0.8,
+  "iris": "#5a5040",
+  "curl": 0.4,
+  "stubble": true,
+  "outfit": {
+   "kind": "vest",
+   "color": "#8c8674",
+   "legs": "#34302c",
+   "vest_c": "#4e4434",
+   "shirt": "#8c8674",
+   "tie": "#2c2826",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "Seen enough? It's extra, looking.",
+  "I've a bad back. From the stairs.",
+  "What?"
+ ]
+}

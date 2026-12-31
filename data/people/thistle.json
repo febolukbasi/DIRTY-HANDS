@@ -1,0 +1,36 @@
+{
+ "name": "Bettina Thistle",
+ "voice": "alto_brisk",
+ "poses": [
+  "cross"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.6,
+  "skin": "#caa088",
+  "age": 0.58,
+  "width": 1.04,
+  "cheek": 1.1,
+  "nose": 1.04,
+  "jaw": 1.06,
+  "hair": "bun",
+  "hair_c": "#6a625c",
+  "brow_thick": 0.5,
+  "iris": "#4a5a4a",
+  "curl": 0.5,
+  "glasses": true,
+  "outfit": {
+   "kind": "dress",
+   "color": "#3a3a4c",
+   "length": 0.3,
+   "legs": "#2c2a2c",
+   "shoes": "#1c1a1c",
+   "collar_c": "#d6cec0"
+  }
+ },
+ "noticed": [
+  "I'm minuting this.",
+  "Twenty-two years, and nobody has ever seconded me first time.",
+  "Don't stand there. That's where the trolley comes."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Aubrey Lisle",
+ "voice": "",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.68,
+  "skin": "#c6b6aa",
+  "age": 0.88,
+  "width": 0.88,
+  "cheek": 1.02,
+  "jaw": 0.92,
+  "nose": 1.14,
+  "hair": "sides",
+  "hair_c": "#d4cec4",
+  "brow_thick": 0.5,
+  "iris": "#66727a",
+  "dead": true,
+  "curl": 0.6,
+  "outfit": {
+   "kind": "coat",
+   "color": "#4a4438",
+   "length": 0.34,
+   "legs": "#3a362e",
+   "shirt": "#d8d0be",
+   "tie": "#3c5a6a"
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

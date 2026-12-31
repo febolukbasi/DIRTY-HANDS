@@ -1,0 +1,455 @@
+{
+ "env": {
+  "sky": "#2a3440",
+  "ambient": "#6a6458",
+  "ambient_energy": 0.6,
+  "fog": 0.02,
+  "fog_color": "#c8bca0",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    9.0,
+    6.0
+   ],
+   "h": 3.2,
+   "wall": "tile_white",
+   "floor": "tile_floor",
+   "ceil": "plaster_cream",
+   "dado": "tile_white",
+   "open": [
+    {
+     "side": "w",
+     "x": 1.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_room",
+     "x_": {
+      "name": "The door to the private room",
+      "use": {
+       "label": "Go through to the private room",
+       "do": [
+        "goto vane_room",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "n",
+     "x": 2.6,
+     "w": 1.9,
+     "h": 1.3,
+     "y": 1.1,
+     "fill": "window_factory"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    2.6,
+    1.9060000000000001,
+    -5.5
+   ],
+   "to": [
+    1.56,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.8,
+    0.4
+   ],
+   "color": "#ffb46b",
+   "energy": 4.2,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -2.2,
+    2.0,
+    -1.8
+   ],
+   "color": "#ffe0b0",
+   "energy": 2.4,
+   "range": 4.5,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    3.0,
+    2.0,
+    1.6
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 4.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    3.2,
+    0.4
+   ]
+  },
+  {
+   "m": "counter",
+   "at": [
+    0.0,
+    0.0,
+    -1.2
+   ],
+   "id": "pass",
+   "x": {
+    "name": "The pass",
+    "fixed": true,
+    "look": "The lamps over it are still on. You could put your hand down and be sorry.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.9,
+       0.1
+      ],
+      "r": 0.4,
+      "note": "s_heat"
+     }
+    ]
+   }
+  },
+  {
+   "m": "knife_roll",
+   "at": [
+    -0.9,
+    1.02,
+    -1.25
+   ],
+   "rot": 10.0
+  },
+  {
+   "m": "biscuit_plate",
+   "at": [
+    0.7,
+    1.02,
+    -1.3
+   ],
+   "rot": -20.0,
+   "id": "plates",
+   "x": {
+    "name": "A stack of plates, scraped",
+    "look": "Thirteen came back. Twelve have the garnish fanned one way.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.06,
+       0.0
+      ],
+      "r": 0.18,
+      "note": "s_plate"
+     }
+    ]
+   }
+  },
+  {
+   "m": "basin",
+   "at": [
+    -2.6,
+    0.62,
+    -2.3
+   ],
+   "s": 0.8
+  },
+  {
+   "m": "sink",
+   "at": [
+    -2.6,
+    0.0,
+    -2.3
+   ]
+  },
+  {
+   "m": "bin",
+   "at": [
+    3.2,
+    0.0,
+    -2.2
+   ],
+   "id": "bin",
+   "x": {
+    "name": "The bin",
+    "look": "Trimmings, a glove, and a handful of leaves that have no business in a kitchen.",
+    "details": [
+     {
+      "at": [
+       -0.05,
+       0.5,
+       0.0
+      ],
+      "r": 0.25,
+      "note": "s_glove"
+     },
+     {
+      "at": [
+       0.08,
+       0.45,
+       0.03
+      ],
+      "r": 0.2,
+      "note": "s_oleander"
+     }
+    ]
+   }
+  },
+  {
+   "m": "workbench",
+   "at": [
+    1.6,
+    0.0,
+    2.0
+   ],
+   "rot": 180.0
+  },
+  {
+   "m": "ledger",
+   "at": [
+    1.35,
+    0.87,
+    2.0
+   ],
+   "rot": 170.0,
+   "id": "chefbook",
+   "x": {
+    "name": "Chef's book",
+    "look": "Orders, deliveries, and what she thought of people.",
+    "open": {
+     "label": "Read back a week",
+     "note": "s_soap"
+    }
+   }
+  },
+  {
+   "m": "paper_sheet",
+   "at": [
+    1.95,
+    0.87,
+    1.92
+   ],
+   "rot": -14.0,
+   "s": 0.7,
+   "id": "pad",
+   "x": {
+    "name": "An order pad",
+    "look": "She's written on the back of it, and gone over the words twice.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.2,
+      "note": "s_guild"
+     }
+    ]
+   }
+  },
+  {
+   "m": "shelf_parcels",
+   "at": [
+    -4.2,
+    1.4,
+    0.6
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "d_pots",
+   "at": [
+    -3.6,
+    0.0,
+    1.6
+   ],
+   "rot": 80.0
+  },
+  {
+   "m": "d_tools",
+   "at": [
+    3.6,
+    1.3,
+    -0.4
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "d_hooks",
+   "at": [
+    0.4,
+    2.0,
+    -2.92
+   ]
+  },
+  {
+   "m": "steam_press",
+   "at": [
+    -4.0,
+    0.0,
+    -1.0
+   ],
+   "rot": 90.0,
+   "s": 0.9
+  },
+  {
+   "m": "d_planter",
+   "at": [
+    4.1,
+    0.0,
+    2.5
+   ],
+   "rot": -40.0,
+   "id": "tub",
+   "x": {
+    "name": "A tub by the back door",
+    "look": "It's flowering, in November, in a kitchen yard. Somebody's taken cuttings, and not neatly."
+   }
+  },
+  {
+   "m": "coat_stand",
+   "at": [
+    -4.0,
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "m": "overcoat",
+   "at": [
+    -4.0,
+    0.0,
+    2.35
+   ],
+   "id": "hiscoat",
+   "x": {
+    "name": "A coat on the kitchen pegs",
+    "look": "Good cloth, and it doesn't belong to anyone in whites. It's been hung where it can be watched.",
+    "open": {
+     "label": "Go through the pockets",
+     "note": "s_nothing"
+    }
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "odette",
+   "pose": "slump",
+   "at": [
+    -0.2,
+    0,
+    -0.5
+   ],
+   "look_at_player": false,
+   "yaw": 20.0,
+   "head_turn": [
+    0.1,
+    0.2,
+    0.0
+   ],
+   "details": {
+    "head": {
+     "say": "Her eyes are open and her chin's up, as if she'd heard somebody come in the back way."
+    },
+    "hand_r": {
+     "say": "A tasting spoon, still in her fist. She never put it down in her life."
+    }
+   }
+  },
+  {
+   "who": "pike",
+   "pose": "stand",
+   "at": [
+    2.2,
+    0,
+    1.2
+   ],
+   "look_at_player": true,
+   "yaw": -40.0,
+   "details": {
+    "hand_r": {
+     "say": "Burns, cuts, and one glove. The right one."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.0,
+    0,
+    -1.9
+   ],
+   "look_at_player": true,
+   "yaw": -20.0,
+   "details": {
+    "head": {
+     "say": "She's keeping between me and the pass, which is tactful of her."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Every lamp on, every pan still warm, and nobody shouting. A kitchen with nobody shouting in it is the loneliest room there is."
+ ],
+ "name": "Vane's, the kitchen",
+ "ambience": [
+  "boiler",
+  "cold_hum"
+ ],
+ "music": "urgent",
+ "floor_sound": "tile",
+ "spawn": {
+  "at": [
+   2.9,
+   0,
+   1.9
+  ],
+  "yaw": 55.0
+ },
+ "spawns": {
+  "vane_room": {
+   "at": [
+    -3.2,
+    0,
+    1.4
+   ],
+   "yaw": -60.0
+  }
+ }
+}

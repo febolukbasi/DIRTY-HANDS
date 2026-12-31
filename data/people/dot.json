@@ -1,0 +1,36 @@
+{
+ "name": "Dorothy Penny",
+ "voice": "alto_brisk",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.66,
+  "skin": "#d8b09a",
+  "age": 0.66,
+  "width": 1.1,
+  "cheek": 1.02,
+  "nose": 1.1,
+  "jaw": 1.1,
+  "fat": 0.3,
+  "hair": "bun",
+  "hair_c": "#8f8a84",
+  "brow_thick": 0.5,
+  "iris": "#4e6474",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#2a2c34",
+   "length": 0.3,
+   "legs": "#2c2a2c",
+   "shoes": "#1c1a1c",
+   "shirt": "#cfc8b8"
+  }
+ },
+ "noticed": [
+  "Stand up straight, dear.",
+  "It's the hat. I know. It's Winnie's.",
+  "I'm not going to cry. It's Winnie's turn."
+ ]
+}

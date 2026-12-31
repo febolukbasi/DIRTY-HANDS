@@ -235,6 +235,21 @@
    "id": "dead_air",
    "label": "2VR. Good evening, Vesper",
    "blurb": "He died at half past eight. Rook heard him say good night at ten."
+  },
+  {
+   "id": "noon_widow",
+   "label": "Tallow Court. Next of kin, noon",
+   "blurb": "\"Wife to identify.\" Somebody's added an s. Somebody else has added \"bring a plate\"."
+  },
+  {
+   "id": "good_address",
+   "label": "1, Halcyon Place",
+   "blurb": "Rook's written \"WHERE?\" across the front, and then again on the back."
+  },
+  {
+   "id": "second_helping",
+   "label": "Vane's. The Guild dinner",
+   "blurb": "Eleven in hospital, one in the mortuary, and the review's already at the printer's."
   }
  ],
  "radio": [
@@ -667,6 +682,21 @@
    "case": "dead_air",
    "t": "Mr Quane told me to wrap up warm. I should like to know who it was that I did it for.",
    "by": "(Mrs) V. Orrin, Gannet Row"
+  },
+  {
+   "case": "noon_widow",
+   "t": "I should like to say, on behalf of husbands, that some of us are home every night, and nobody has ever put *us* in the newspaper.",
+   "by": "\"PRESENT\", Gannet Row"
+  },
+  {
+   "case": "good_address",
+   "t": "I posted a card to 1, Halcyon Place, to see what would happen. It has not come back.",
+   "by": "Miss P. Lacey, Dock Ward"
+  },
+  {
+   "case": "second_helping",
+   "t": "I have eaten at Vane's eleven times on Mr Scald's recommendation. I should like to know, now, what I was eating.",
+   "by": "\"SUBSCRIBER\", The Crescent"
   }
  ]
 }

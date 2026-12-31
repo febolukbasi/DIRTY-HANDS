@@ -1,0 +1,415 @@
+# SPOILERS. Arthur Penny/Pound/Crown had three wives. They found each other six years ago, like each other, and run his rota for him. Norman Keel, umbrella mender, engaged to the youngest (who'd told him she was a widow), delivered Arthur's mended umbrella on Thursday, saw the photograph on his shelf, and put a sharpened umbrella rib through him. The wives each think Elsie did it, and all three swear he was at home with them.
+# Guest trace: g_sat. A gentleman, no relation, asked to sit with the body until the family came. Forty minutes. He turned the chair round.
+@case
+title: The Twelve O'Clock Widow
+subtitle: Mrs Tapp's, rooms for gentlemen, Tallow Court
+clock: 12:00
+start: tapp_parlor
+card: A lodger at Mrs Tapp's was found dead in his armchair, and his wife was asked to come at noon to say that it was him. At noon, she did. So did the other two. They'd brought sandwiches.
+@notes
+w_liver: Mrs Penny says he was at home with her on Thursday. He'd had the liver, and he'd said it was a bit much.
+w_liver2: Mrs Pound says he was at home with *her* on Thursday. He'd had the liver, and he'd said it was a bit much.
+w_sandwich: Three packets in the basket. No crusts, no mustard, no cucumber. They've each got the right one, and nobody had to look.
+w_photo: A photograph from Mr Crown's shelf. Three women on a charabanc, with their arms round each other. "Seafront, August." It's six years old. He isn't in it.
+w_rota: The calendar in his room's ruled in three colors, for the whole year. It's very fair. It isn't his writing. It's Mrs Penny's.
+w_pictures: Three ticket stubs from the Alhambra, Thursday, the nine o'clock house. Row F, 11, 12 and 13.
+w_hole: One wound, under the left arm. It's no wider than a pencil lead, and it goes a long way in. The doctor in the street had put it down as his heart. It was, by the end.
+w_knit: Mrs Pound's knitting. Steel needles, number twelve. They're as thick as my little finger, near enough.
+w_ferrule: There's a mended umbrella by his chair, with one rib missing. It's got a tin tag on it: "K. 14."
+w_wax: A smear of black wax on his shirt, by the hole. It's cobbler's wax. You'd use it on thread, to keep the wet out.
+w_tags: All three wives' umbrellas have had the same man at them. Black waxed thread, and a little tin tag, "K."
+w_ring: A jeweler's card, out of Norman's pocket. "One ring, garnet. N. Keel. Third payment."
+w_banns: "I publish the banns between Norman Keel, bachelor, and Elsie Crown, *widow*." It's dated for this Sunday. She wasn't a widow until Thursday.
+w_docket: Keel's docket book. "No. 14. Mr Crown, 3 Tallow Court. Deliver Thursday, 9 p.m." It's been ticked, and then the tick's been scratched out.
+w_phone: Elsie slipped out of the picture for a quarter of an hour. She rang Norman, to say good night. Nobody answered. The other two have been worrying about that quarter of an hour ever since.
+w_stick: I said that the door upstairs must've been locked. "It only sticks," said Norman. "You have to lift it." He'd just told me he'd never been up.
+g_sat: Mrs Tapp's book, this morning. "10.20. Gentleman for the deceased, no relation. Said he'd sit with him till the family came. 40 min." She thought he was police. The police thought he was family. He'd turned the chair round.
+@concl
+friends | wives | *! | w_liver w_liver2 w_sandwich w_photo w_rota w_pictures | They've known each other for years, and they like each other. All three are lying, and it's for the youngest.
+strangers | wives | | w_liver w_liver2 w_banns | They only found out about each other today. One of them had found out sooner.
+rib | how | *! | w_hole w_ferrule w_wax w_tags | He was killed with a rib out of an umbrella, sharpened. It came with the umbrella.
+needle | how | | w_hole w_knit | It was a knitting needle. She's counting stitches now, down there, with the other one.
+norman | who | *! | w_docket w_banns w_ring w_wax w_stick | Norman Keel. He was going to marry a widow, and he brought back an umbrella, and there was her husband.
+elsie | who | | w_phone w_banns | Elsie Crown. She'd fifteen minutes, and she was going to be married on somebody else's certificate.
+@hints
+wives: Have you seen them with those sandwiches? I've been married, and he never knew about the mustard.;;Somebody's drawn up that calendar, and it wasn't a man who was hiding anything.
+how: Whatever it was, it's not in the room. But something in the room's got a bit missing.;;Look at everybody's umbrella. It's what you'd do on a day like this.
+who: Four people came to Tallow Court today. You've only been talking to three of them.;;He brings things *back*, doesn't he? Did he bring anything here?
+none: Have a sandwich. Then ask each of them where he was on Thursday, and don't laugh.
+@report
+friends: So there's a rota. I've worked in stations that weren't run this well.
+strangers: They've got a joke about his feet. You don't get that in an hour.
+rib: I've been carrying one of those about all my life.
+needle: Bunny says it's too fat. He was very gallant about it.
+norman: He's down there now, holding their coats.
+elsie: Then why are the other two looking at her as if she might break?
+@talk dot nerve=11 lawyer="I'd like a solicitor. We all would. We'll share."
+> open
+dot: Dorothy Penny. I'm the first. I don't mean I got here first. {tell smile_late}
+silas: You all came together.
+dot: In the one cab. It's *silly* not to.
+> again
+dot: Have you eaten? Winnie. He hasn't eaten.
+> ask thursday | Where was your husband on Thursday?
+dot: At home. With me. He had the liver. He said it was a bit much. {tell hand_still} {lie .7} {jot w_liver}
+> ask others | When did you find out about the others?
+dot: Just now. In the cab. It was a dreadful shock. {tell eyes_away} {lie .8}
+silas: You're sitting on her knitting.
+dot: She won't mind. ... I shouldn't *think*.
+> ask penny | What was he like?
+dot: He was in buttons. He was away a good deal, and he was very sorry about it. He was lovely in small amounts. {tell smile_late}
+dot: I've sometimes thought that if he'd been home all week, *I'd* have had to do it.
+> ask rota | It's your handwriting, on his calendar. | when: note:w_rota | do: set dot_owned
+dot: ... He kept double-booking Christmas. {tell breath_hold}
+dot: She was sat on the next bench, at the infirmary, with his hat. I said, that's my Arthur's hat. She said, no, it's *my* Arthur's. We had a cup of tea. Then we went and found the third. We thought she'd be a *hussy*. She was knitting him a balaclava.
+>> silence
+dot: You mustn't think it of Elsie. She's only a girl. She was out of that picture-house for ten minutes. {tell worry} {jot w_phone}
+> fallback charm
+dot: No, thank you. I've had a third of one, and it was plenty.
+> fallback provoke
+dot: I've brought up two boys and a husband, on Mondays and Tuesdays. You'll have to shout.
+> fallback flatter
+dot: It's only organizing.
+> fallback silence
+dot: Arthur used to do that. It meant he'd broken something.
+> fallback lie
+dot: That's what he'd have said. He'd have said it better.
+> show w_pictures
+dot: Oh, *Winnie*. You kept them. {tell swallow} We thought we'd better all say that he was in. One of us would be believed.
+> show w_ring
+dot: He's paying it off. He's a good, steady boy. We picked him. {tell smile_late}
+> show *
+dot: I'd ask Winnie. She keeps things.
+@talk winnie nerve=8 lawyer="Dot says that I'm to have a solicitor. Which one's he?"
+> open
+winnie: Mrs Pound. Winnie. I'm the middle. I'm so sorry, I always cry at these. I cried at the *cab*.
+> again
+winnie: I've done you an egg one. You look like an egg.
+> ask thursday | Where was your husband on Thursday?
+winnie: At home, with me! He'd had the liver. He said... {tell eyes_away} he said that it was a bit much. {lie .3} {jot w_liver2}
+silas: It must have been a very big liver.
+winnie: ... Dot *said* that you'd be funny.
+> ask knitting | What are you knitting?
+winnie: It was a sleeve. I don't know what it is now. I've been sat here thinking, he's got no arm to put in it. {jot w_knit} {tell worry}
+> ask elsie | Tell me about Elsie.
+winnie: She's twenty-six! He was sixty! We told him. We said, Arthur, that's enough now. So we thought, well, let's find her somebody nice. And there was Norman, doing my umbrella. {tell lean_forward}
+winnie: We told him that she was a widow. We thought that she *would* be, by and by. He'd a chest.
+>> silence
+winnie: She went out in the middle of the picture. She came back with her hat all wet. I never said. Dot never said. I've not slept. {tell swallow} {jot w_phone}
+> ask wedding | Is somebody getting married? You've got confetti in your hat.
+winnie: Oh! We were *practicing*. It's on Saturday week. I've got the form somewhere, I was going to have it framed. {jot w_banns} {tell smile_late}
+> ask money | Did he leave any money?
+winnie: Thirty-one pounds, and nine hundred gross of buttons. We've divided it. I've got the *toggles*.
+> fallback charm
+winnie: Oh, he's lovely. Dot, isn't he lovely? He's trying to get round me.
+> fallback provoke
+winnie: Please don't. I'll go, and then she'll go, and there's only the one handkerchief.
+> fallback flatter
+winnie: It's the salad cream. I make it myself.
+> fallback silence
+winnie: Knit one. ... Purl one. ... You'll have to stop looking at me, dear, I've lost count.
+> fallback lie
+winnie: Is that true? It's just that I believe things. It's how all this started.
+> show w_photo
+winnie: That's our August! We go every year. He thinks it's my sister's. {tell smile_late} ... Thought.
+> show w_hole
+winnie: {tell breath_hold} I can't look at that. It's so *small*.
+> show *
+winnie: Would you hold it further off? I've only got my wool glasses.
+@talk elsie nerve=7 lawyer="I think that I'd better not say anything else. I'm sorry. Is that rude?"
+> open
+elsie: Mrs Crown. For now. I was the last. I'm generally the last, I'm always late for things.
+> again
+elsie: They're being so kind. I can't bear it. They keep *patting* me.
+> ask thursday | Where was he on Thursday?
+elsie: At home. The liver. {tell swallow} {lie .3} ... I can't even cook liver.
+> ask pictures | Where were you on Thursday?
+elsie: At the pictures, the three of us. I went out to telephone Norman. It's a thing we do, he says good night, and I say it. {tell eyes_away}
+elsie: It rang and rang. He told me afterwards that he'd been washing his hair. {jot w_phone}
+>> silence
+elsie: He's got ever such short hair. {tell worry}
+> ask norman | Does Norman know about Arthur?
+elsie: I said that I was a widow. *They* said that I should say it. I was going to tell him. I was going to tell him after the cake. {tell hand_still}
+> ask banns | You're getting married. | when: note:w_banns
+elsie: On Saturday week. I'd have been arrested, wouldn't I? I thought, well, at least I'd have had the *morning*. {tell worry}
+> fallback charm
+elsie: I've got two already. I've got one, I mean. I haven't... Oh, dear.
+> fallback provoke
+elsie: I know. I know it was. I'd say it too.
+> fallback flatter
+elsie: Arthur said that. He'd got it off a button card.
+> fallback silence
+elsie: ... Is it all right if I hold somebody's hand? It needn't be yours.
+> fallback lie
+elsie: You looked just like him, then.
+> show w_docket
+elsie: Number three, Tallow Court? But that's... he never told me that he'd been *here*. {tell breath_hold} He carried my coat up to that door this morning, and he asked me which one it was.
+> show w_ferrule
+elsie: That's his tag. That's Norman's. He does a tag for everyone, he's so *proud* of them. {tell breath_hold}
+> show *
+elsie: I'm sorry. I don't know what that is. I don't know what anything is.
+@talk keel nerve=9 lawyer="I'll have somebody see to it, thank you. I don't do my own."
+> open
+keel: Norman Keel. I'm not family. I drove. I'm just minding the umbrellas.
+silas: That's your line, isn't it?
+keel: Repairs. People throw them away, you know. For *one rib*. {tell smile_late}
+> again
+keel: I've put yours to dry. It wants a stitch.
+> ask arthur | Did you know Mr Crown?
+keel: No. Never met him. I was told he'd passed over some time ago. {tell hand_still} {lie .6}
+> ask thursday | Where were you on Thursday night?
+keel: In. Washing my hair. {tell swallow} {lie .5}
+>> silence
+keel: I do it on a Thursday. {tell eyes_away}
+> ask lied | They told you that she was a widow.
+keel: They meant well. {tell hand_still} They're very kind women. They'd let you walk down an aisle, and stand there, in front of your *mother*... They meant well.
+>> provoke | ask: They made a fool of you.
+keel: I did three umbrellas for nothing! I *measured* her for a ring with a bit of thread, while she was asleep on the tram! And he's sat there in his socks, and he says, "Oh, are you the new one?" {tell lean_forward} {do set keel_cross}
+silas: When did he say that?
+keel: ... I expect that he'd have said it. {tell breath_hold} {lie .8}
+> ask docket | Number fourteen. You delivered it. | when: note:w_docket
+keel: I left it on the step. {tell swallow} {lie .7}
+silas: It's by his chair.
+keel: He must have come down for it.
+> fallback charm
+keel: It's the handle I'd look at, if I were you. You can tell a man by his handle.
+> fallback provoke
+keel: I don't lose my temper. It's fiddly work. You can't. {tell hand_still}
+> fallback flatter
+keel: It's just patience, and wax.
+> fallback silence
+keel: It's easing off. ... No, it isn't.
+> fallback lie
+keel: That won't hold. I'd put a double stitch in that.
+> show w_wax
+keel: Everybody uses that. Cobblers. Sailors. {tell swallow}
+> show w_ring
+keel: That was in my *pocket*. It's a surprise. Don't tell her. {tell worry}
+> show *
+keel: That's past mending.
+> wrong w_ferrule
+silas: So whoever it was had to get through a locked door.
+keel: It isn't locked, it only sticks. You have to lift it. {tell hand_still}
+silas: You said you hadn't been up.
+keel: ... They all stick, in these houses. {jot w_stick} {tell breath_hold} {lie .7}
+@talk inez
+> open
+inez: I asked for the wife. I got three. They've put a *cloth* on.
+silas: Which one's he married to?
+inez: The first. The other two have got very nice certificates.
+> again
+inez: The middle one's given my constable a scarf.
+> ask case | What have we got?
+inez: Arthur Penny, Arthur Pound, Arthur Crown. He'd been going up in the world. He traveled in buttons, and he kept a room upstairs for his Sundays off. Mrs Tapp found him this morning. She says that he's been quiet since Thursday, and she'd thought it was nice.
+> ask bunny | What does Bunny say?
+inez: Thursday, between nine and ten. The local man had written "heart". Bunny lifted up the arm. {jot w_hole}
+> ask who | Who's the one with the coats?
+inez: Boyfriend. The youngest's. I don't think it's come up in conversation yet.
+> ask hint | What would you do? | hint
+> ask report | This is what I think. | report
+> ask end | I'd like everybody upstairs.
+inez: There's a bell on his mantelpiece. He must have used it for tea. I can't think that it ever worked.
+> fallback charm
+inez: There's a waiting list, by the sound of it.
+> fallback provoke
+inez: And you wonder why there's only the one of you.
+> fallback flatter
+inez: Put it on the rota.
+> fallback silence
+inez: Have a sandwich. It's an order.
+> fallback lie
+inez: That's *good*. You should travel in buttons.
+> show *
+inez: I'd ask all three. Separately. If you can get them to *be* separate.
+@person dot Dorothy Penny | alto_brisk | clasp
+{"sex":"f","h":1.66,"skin":"#d8b09a","age":0.66,"width":1.1,"cheek":1.02,"nose":1.1,"jaw":1.1,"fat":0.3,"hair":"bun","hair_c":"#8f8a84","brow_thick":0.5,"iris":"#4e6474","curl":0.4,"outfit":{"kind":"coat","color":"#2a2c34","length":0.3,"legs":"#2c2a2c","shoes":"#1c1a1c","shirt":"#cfc8b8"}}
+Stand up straight, dear.;;It's the hat. I know. It's Winnie's.;;I'm not going to cry. It's Winnie's turn.
+@person winnie Winnie Pound | alto_warm | clasp
+{"sex":"f","h":1.54,"skin":"#dcae96","age":0.52,"width":1.14,"cheek":1.2,"nose":0.92,"fat":0.5,"hair":"curls","hair_c":"#9a5a38","brow_thick":0.35,"iris":"#5a4a30","curl":0.7,"outfit":{"kind":"dress","color":"#2e2a34","length":0.28,"legs":"#2c2a2c","shoes":"#1c1a1c","collar_c":"#cfc4b0"}}
+Have I got egg on me?;;You've a button loose. I could do that.;;I'm all right. I'm just leaking.
+@person elsie Elsie Crown | alto_soft | clasp
+{"sex":"f","h":1.62,"skin":"#e0bca8","age":0.12,"width":0.88,"cheek":1.0,"nose":0.95,"jaw":0.9,"hair":"bob","hair_c":"#c09a5a","brow_thick":0.3,"iris":"#5a7a86","curl":0.5,"outfit":{"kind":"dress","color":"#26262e","length":0.26,"legs":"#2c2a2c","shoes":"#1c1a1c","collar_c":"#d8d0c0"}}
+I borrowed it. The black. It's Dot's.;;Do I look guilty? I feel as if I look it.;;Oh. Sorry. Were you talking to me?
+@person keel Norman Keel | tenor_soft | stand
+{"sex":"m","h":1.74,"skin":"#d2a68e","age":0.24,"width":0.92,"jaw":0.98,"nose":1.02,"cheek":1.0,"hair":"short","hair_c":"#5a4632","brow_thick":0.45,"iris":"#5e6a5a","curl":0.4,"outfit":{"kind":"jacket","color":"#46483e","legs":"#34322e","shirt":"#ccc6b4","tie":"#5a2e34","buttons":3}}
+I'm not really here. I just drove.;;It's only wax. It doesn't come off.;;Can I take that for you?
+@person arthur Arthur Penny, Pound and Crown |  | sit
+{"sex":"m","h":1.7,"skin":"#c2b0a2","age":0.68,"width":1.0,"fat":0.35,"jaw":0.96,"nose":1.12,"hair":"sides","hair_c":"#b4aca0","brow_thick":0.5,"iris":"#5a6468","dead":true,"curl":0.6,"outfit":{"kind":"vest","color":"#cfc6b4","legs":"#3c3834","vest_c":"#4a5040","shirt":"#cfc6b4","tie":"#7a3a34","buttons":6}}
+...;;...;;...
+@scene tapp_parlor
+name Mrs Tapp's, the front parlor
+ambience rain_window clock
+music parlor
+floor_sound wood
+spawn 2.7,1.7,55
+from crown_room -3.0,1.2,-60
+enter silas: Three women in black, one tablecloth, and a smell of egg. I've been to worse funerals. I've been to worse *weddings*.
+env sky=#66747e ambient=#645a4c ambient_energy=0.55 fog=0.016 fog_color=#d0b890 exposure=1.05
+room 0,0 7.6x5.4 h=2.9 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_mid
+open w 1.2 fill=door id=to_up
+ name The door to the stairs
+ use Go up to Mr Crown's room | do: goto crown_room; time 1 | sound: open
+open s -1.6 fill=window_tall
+open s 1.6 fill=window_tall
+lamp 0,2.4,0.2 e=3.6 r=7
+lamp -2.8,1.5,-2.0 e=1.8 r=3.5 c=#ffcf8e
+lamp_ceiling 0,2.9,0.2
+rug_big 0,0.004,0.2
+fireplace 0,0,-2.5
+mantel_clock 0.0,1.2,-2.55
+tea_table -0.3,0,0.5 rot=6 s=1.25
+biscuit_plate -0.5,0.632,0.55 rot=20
+d_plates -0.02,0.632,0.35
+teacup -0.2,0.632,0.75 rot=70
+basin 1.6,0.61,-1.85 s=0.7 id=basket
+ name The sandwiches
+ look Three packets, in greaseproof. Somebody's written on them in pencil. They've packed one for the constable.
+ d 0,0.08,0,0.2 note w_sandwich
+side_table 1.6,0,-1.85
+umbrella_stand 3.4,0,-1.2 id=stand
+ name The umbrella stand
+ fixed
+ look Three wet umbrellas, side by side. They've been hung up in order of height.
+ d 0,0.4,0,0.3 note w_tags
+umbrella_big 3.36,0.05,-1.2 rz=6
+umbrella_small 3.44,0.05,-1.16 rz=-7 rot=40
+umbrella_small 3.42,0.05,-1.25 rz=3 rot=120
+armchair -2.2,0,-1.2 rot=50
+armchair 2.4,0,0.6 rot=-80
+side_table -1.4,0,-1.9
+knitting_x -1.4,0.61,-1.85 rot=30 id=knitting
+ name Mrs Pound's knitting
+ look It's a sleeve. It's gone on well past the elbow, and past the wrist, and past the point.
+ d 0.1,0.05,0,0.14 note w_knit
+handbag -0.62,0.0,1.05 rot=-20 id=bag
+ name Mrs Pound's handbag
+ look She's left it open. She leaves everything open.
+ open Look through it | note w_pictures
+guest_book 2.9,0.61,1.9 rot=-60 id=visitors
+ name Mrs Tapp's book
+ look Everybody who comes in, and when they went out. She'd have made a good policeman. She'd have made a good prison.
+ open Look at this morning | note g_sat
+side_table 2.9,0,1.9
+piano -3.3,0,-0.5 rot=90
+person dot clasp -1.1,-0.7 yaw=25
+ hand_l A wedding ring, worn thin. She's got a pencil behind it.
+person winnie clasp -1.9,0.7 yaw=60
+ hand_r There's salad cream on her cuff.
+ head She's cried all the powder off, and put it back on, and cried again.
+person elsie clasp 0.8,-0.9 yaw=10
+ hand_l She's turned her ring round, so that the stone's inside.
+ pocket A form from St Brannock's, folded very small. | note w_banns | do: act pickpocket | caught: elsie: Oh! That's... please don't let Dot see that.
+person keel stand 2.75,-0.35 yaw=-30
+ hand_r There's black under the nails. There's a new cut on the thumb, very neat, as if he'd slipped.
+ pocket A jeweler's card. | note w_ring | do: act pickpocket | caught: keel: I'm holding three ladies' coats, Mr Crane. I'd notice a fourth hand.
+person inez pockets 1.3,1.5 yaw=30
+ hand_l She's holding an egg sandwich, by the edge, as if it were evidence.
+@scene crown_room
+name Mrs Tapp's, second floor back
+ambience rain_roof
+music night
+floor_sound wood
+spawn 2.0,1.2,60
+enter silas: One bed, one chair, one cup. I expect it was a rest.
+env sky=#5a6874 ambient=#5c5448 ambient_energy=0.5 fog=0.018 fog_color=#c0a880 exposure=1.05
+room 0,0 5.8x4.8 h=2.7 wall=wallpaper_blue floor=floor_wood ceil=plaster_cream dado=wood_pale
+open e 1.0 fill=door id=to_down
+ name The door
+ use Lift it, and go back down | do: goto tapp_parlor; time 1 | sound: open
+open n 1.2 fill=window_tall
+lamp 0,2.2,0.2 e=3.0 r=6
+lamp -1.9,1.4,-1.5 e=2.0 r=3.2 c=#ffcf8e
+lamp_ceiling 0,2.7,0.2
+bed_iron 2.0,0,-1.3
+blanket_fold 2.0,0.6,-0.7
+rug_big -0.8,0.004,0.2 s=0.8
+bentwood_chair -1.0,0,-0.6
+side_table -1.75,0,-1.1
+lamp_table -1.85,0.61,-1.2
+umbrella_big -1.6,0.1,-0.75 rx=-14 id=brolly
+ name A mended umbrella
+ look It's his. It's got a button for a handle, a very big one. He'd have thought that was funny.
+ d 0,0.6,0,0.35 note w_ferrule
+fireplace -0.6,0,-2.2
+candle_stub -0.9,1.2,-2.25
+bell_x -0.3,1.2,-2.2 id=bell
+ name A little brass bell
+ look "RING FOR TEA." The clapper's been taken out. I should think that was Mrs Tapp.
+ hearing Send down for everybody
+photo_frame -1.1,1.2,-2.22 rot=10 id=photo
+ name A photograph
+ look He's got it where he can see it from the chair.
+ d 0,0.12,0.02,0.16 note w_photo
+calendar_x -2.86,1.3,0.4 rot=90 id=rota
+ name A calendar
+ fixed
+ look Red, green and blue. There's one white day a fortnight. It says "ARTHUR. REST."
+ d 0,0.2,0.02,0.4 note w_rota
+desk 1.0,0,1.95 rot=180
+drawer_box 0.6,0.76,1.95 rot=180 id=samples
+ name A case of buttons
+ look Nine hundred gross, and he could've told you what every one of them was for.
+ledger 1.35,0.76,1.9 rot=170 id=docketbook
+ name A docket book, with a tin cover
+ look "N. KEEL. UMBRELLAS RE-COVERED, RE-RIBBED, AND RETURNED." It was down behind the desk. He must have put it down to use both hands.
+ open Look up number fourteen | note w_docket
+coat_stand -2.5,0,1.8
+hat -2.42,1.75,1.8
+suit_form 2.4,0,1.9 rot=-140
+d_suitcase -2.4,0,-1.8 rot=70
+person arthur sit -1.0,-0.52 yaw=0 look_at_player=false head_turn=-0.2,0.3,0.12
+ head He looks a little put out. I don't think it hurt. I think that he was in the middle of being charming.
+ chest note w_wax
+ feet Odd socks. One's been darned in green, and one's been darned in blue. They'd each done one.
+@recon
+{"scene":"crown_room","truth":{"who":"keel","door":"in","weapon":"rib","after":"alibi"},"slots":[
+{"id":"who","ask":"Who did it?","options":[["dot","Mrs Penny"],["elsie","Mrs Crown"],["keel","Norman Keel"]]},
+{"id":"door","ask":"How did they get in?","options":[["in","He let them in. They'd brought something back"],["night","In the small hours, while he slept"]]},
+{"id":"weapon","ask":"With what?","options":[["needle","A knitting needle"],["rib","A rib from the umbrella"]]},
+{"id":"after","ask":"And three wives, with three alibis?","options":[["alibi","To cover for the youngest"],["plot","They'd planned it together"],["jealous","Each of them blames the others"]]}],
+"misfits":[
+{"when":{"who":"dot"},"beat":1,"show":"photo","text":"The first Mrs Penny does it. She'd ruled that calendar right up to next Christmas. She was in seat eleven, and she'd an ice."},
+{"when":{"who":"elsie"},"beat":1,"show":"book","text":"Elsie runs here from the picture-house, and back. It's a mile each way, she'd a quarter of an hour, and she'd have had to bring somebody else's docket book."},
+{"when":{"door":"night"},"beat":0,"show":"bed","text":"Somebody creeps in while he's asleep. The bed hasn't been slept in. He's in his chair, in his tie."},
+{"when":{"weapon":"needle"},"beat":1,"show":"brolly","text":"A number twelve needle goes in. It makes a hole that you could put your finger through. And there's still a rib gone from that umbrella."},
+{"when":{"after":"plot"},"beat":2,"show":"photo","text":"They plan it, the three of them, and they organize everything. And then they all say that he was somewhere different. Those women don't make that sort of mistake. They'd have had a *chart*."},
+{"when":{"after":"jealous"},"beat":2,"show":"photo","text":"They blame each other. There they are on a charabanc, blaming each other, with their arms round each other's necks."}],
+"paths":{"in":[[2.3,0,1.0],[0.6,0,0.6],[-0.3,0,0.3]],"night":[[2.3,0,1.0],[0.9,0,-0.2],[-0.2,0,0.1]]},
+"figures":{},"poses":{"dot":"clasp","elsie":"clasp","keel":"stand"},"sounds":{"alibi":"put_down","plot":"page","jealous":"open"},
+"beats":[{"cam":[-2.0,1.7,1.6],"look":[0.9,1.0,0.2]},{"cam":[0.9,1.5,0.9],"look":[-1.0,0.9,-0.6]},{"cam":[0.7,1.6,0.3],"look":[-0.9,1.1,-1.8]}],
+"marks":{"photo":[[-0.7,1.5,-1.3],[-1.1,1.3,-2.2]],"book":[[1.0,1.4,1.1],[1.3,0.77,1.9]],"bed":[[0.7,1.5,0.1],[2.0,0.5,-1.3]],"brolly":[[-0.9,1.1,0.3],[-1.6,0.5,-0.8]]},
+"fits":{"text":"Nothing argues. He knocks, and he lifts the door. He's brought it back, with a new handle. Arthur says something pleasant. Then Norman sees the photograph, and he's already got the pliers in his hand.","do":["set recon_fits"]}}
+@hearing crown_room
+guilty keel
+words ask | They come up in a row. It's a small room, and they all stand on the same side of him. Mrs Pound straightens his tie. "Well, that's him," says Mrs Penny. "That's all of him."
+words wait | Not yet.
+words put | What do you put to them?
+words done | That's the lot.
+words cross | Somebody passes %s along the row. All three of them look at it, and then at Elsie.\n\n"%s"
+words lie | Lie, like a husband
+accuse keel | Norman Keel
+accuse elsie | Elsie Crown
+accuse dot | Dorothy Penny
+accuse winnie | Winnie Pound
+accuse nobody | "It was his heart."
+charge keel | method hand motive | clean | collapse
+charge * | hand motive | wrong | open
+nocharge open
+x w_x_rib | An umbrella, with one rib missing | keel | method | when: note:w_ferrule
+x w_x_wax | Black wax, on a white shirt | keel | method hand | when: note:w_wax
+x w_x_needle | Steel needles, number twelve | winnie | method hand | when: note:w_knit
+x w_x_docket | "Deliver Thursday, 9 p.m." | keel | hand | when: note:w_docket
+x w_x_stick | "It only sticks. You have to lift it." | keel | hand | when: note:w_stick
+x w_x_phone | A quarter of an hour, and a wet hat | elsie | hand | when: note:w_phone
+x w_x_banns | A bachelor, and a "widow" | keel elsie | motive | when: note:w_banns | tainted: act:pickpocket
+q That was in my coat. How did you get it? | "I took it out." She looks at me as though I'd read it aloud. I have, now. The paper goes back in her pocket. | "It fell out." It passes. Winnie hands somebody a handkerchief. | "It didn't fall," says Dot. "I pinned that pocket. I pin *all* her pockets."
+caught note:w_sandwich
+x w_x_ring | A garnet ring, in installments | keel | motive | when: note:w_ring | tainted: act:pickpocket
+q That was in my pocket. Did I say that you could look? | "No." He nods. He'd like it back, he says, he's still paying for it. | "It was on the floor." It passes. He looks at the floor. | "I had hold of it," says Norman. "I'd had hold of it all morning."
+caught note:w_tags
+x w_x_rota | A calendar, in three colors | dot winnie | motive | when: note:w_rota
+@outcomes
+clean | UMBRELLA MAN HELD: THREE WIDOWS IN COURT | Mr Norman Keel was charged yesterday with the murder of Mr Arthur Penny, also Pound, also Crown. The three Mrs Pennys sat together, and shared a rug. They've taken a house on the seafront, and will be letting rooms. | In Tallow Court he counted the sandwiches. | after: add k_standing 1; set k_widows_house
+collapse | NO CHARGE IN TALLOW COURT | Mr Norman Keel has been released with an apology. He's said that there are no hard feelings. The wedding will go ahead on Saturday week. The bride's two friends aren't expected. | In Tallow Court he let it rain. | after: add k_standing -1; set k_keel_free
+wrong | WIDOW CHARGED | One of the three widows of Mr Arthur Crown has been charged with his murder. The other two have each confessed to it, twice. Mr N. Keel has been carrying the baskets to the prison. | In Tallow Court he took one, and left two. | after: set k_wrong_jailed; set k_keel_free
+open | HEART FAILURE, TALLOW COURT | Mr Arthur Crown, who traveled in buttons, died last Thursday in his armchair. He leaves a widow. He leaves a widow. He leaves a widow. | In Tallow Court he had an egg sandwich. | after: set k_keel_free

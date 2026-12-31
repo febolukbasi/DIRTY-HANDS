@@ -1,0 +1,35 @@
+{
+ "name": "Tom Sparrow",
+ "voice": "tenor_quick",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.7,
+  "skin": "#d2a088",
+  "age": 0.42,
+  "width": 0.9,
+  "jaw": 0.92,
+  "cheek": 1.1,
+  "nose": 1.18,
+  "hair": "short",
+  "hair_c": "#6a4a34",
+  "brow_thick": 0.45,
+  "iris": "#4a5e70",
+  "curl": 0.6,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#26304a",
+   "legs": "#262c3c",
+   "shirt": "#ccc8bc",
+   "tie": "#1c1e28",
+   "buttons": 5
+  }
+ },
+ "noticed": [
+  "Is it my nose? It's the weather. It's nineteen years of weather.",
+  "I'm all right. I've just got to finish the round.",
+  "You've a face like a redirected parcel."
+ ]
+}

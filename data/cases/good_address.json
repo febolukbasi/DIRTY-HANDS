@@ -1,0 +1,618 @@
+{
+ "notes": {
+  "p_nomap": "\"There's no Halcyon Place,\" says Miss Rule. \"There's a yard behind the glue works. It was bricked off in the year of the flood. I bricked it.\"",
+  "p_sister": "The letters are from his sister, Maud, in the Argentine. \"I was so glad to recieve yours.\" There are nine hundred and eleven.",
+  "p_card": "A card from Sparrow's satchel, in his own hand. \"Sorry you were out. Unable to recieve signature.\"",
+  "p_stamps": "The Argentine stamps have been postmarked with a cork, cut to look like a postmark. The date on it's always today's.",
+  "p_paint": "The street sign's painted in Post Office red. So's the door. So's Sparrow's left cuff.",
+  "p_maud": "A mourning card, in the bottom of Lisle's trunk. \"Maud Lisle. Drowned off Rosario.\" It's nineteen years old.",
+  "p_bunny": "Bunny says that it was his heart, and he'd been expecting it. \"But not *today*, dear boy. Sunday night, I'd say. It's Wednesday.\"",
+  "p_back": "The blood's settled all down his back, and he's sitting up. He'd lain flat for a day or more before anybody gave him a chair.",
+  "p_boots": "His boots are on the wrong feet. The soles are clean. It's been raining since Monday, and the yard's a puddle.",
+  "p_pills": "His heart pills are by his bed. So's a glass of water, and a pair of slippers, side by side.",
+  "p_nobody": "There isn't a mark on him. Nobody's been through his pockets. He's still got one and fourpence, and a peppermint.",
+  "p_track": "A handcart's been in here. One wheel's got a wobble in it: it leaves a track like a snake.",
+  "p_wheel": "Grice keeps a handcart under his stairs. It's wet, and the left wheel wobbles.",
+  "p_let": "\"ROOM TO LET. Quiet. Apply M. Grice.\" It's dated Monday. Lisle's things are still in it.",
+  "p_pension": "Lisle's pension book. It's been signed for on Tuesday. He'd been dead for two days, and his writing had got much better.",
+  "p_knot": "Whoever put his boots on tied them with a carter's knot. Grice's own boots are done up the same way. So's every parcel in the hall.",
+  "p_sat": "I told Grice we'd found him lying down. \"He was sat *up*,\" said Grice. Then he said that he'd assumed so.",
+  "p_knew": "A letter, unposted, in the lid of the trunk. \"Dear Maud. Or dear Mr Sparrow, if you'd rather. I engraved the plate for that ward. I've known since the first one. Please don't stop.\""
+ },
+ "conclusions": [
+  {
+   "id": "kindness",
+   "question": "street",
+   "statement": "The postman made it up. The street, the door, and the sister. He was lonely, and somebody noticed.",
+   "from": [
+    "p_sister",
+    "p_card",
+    "p_stamps",
+    "p_paint",
+    "p_maud"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "swindle",
+   "question": "street",
+   "statement": "Somebody was luring him there. It's a swindle, and they were working up to it.",
+   "from": [
+    "p_sister",
+    "p_maud",
+    "p_nomap"
+   ]
+  },
+  {
+   "id": "bed",
+   "question": "death",
+   "statement": "Nobody killed him. He died in his own bed, on Sunday night, and he was brought here afterwards.",
+   "from": [
+    "p_bunny",
+    "p_back",
+    "p_boots",
+    "p_pills",
+    "p_nobody"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "killed",
+   "question": "death",
+   "statement": "He was killed in the yard, by whoever it was that had got him to come.",
+   "from": [
+    "p_nomap",
+    "p_stamps"
+   ]
+  },
+  {
+   "id": "grice",
+   "question": "who",
+   "statement": "Grice moved him. He'd a room to let, and a pension to draw, and a cart.",
+   "from": [
+    "p_track",
+    "p_wheel",
+    "p_let",
+    "p_pension",
+    "p_knot",
+    "p_sat"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "sparrow",
+   "question": "who",
+   "statement": "Sparrow moved him. He'd want him to be found at home.",
+   "from": [
+    "p_paint",
+    "p_card",
+    "p_track"
+   ]
+  }
+ ],
+ "hints": {
+  "street": [
+   "inez: Somebody went to a great deal of trouble. Is there anything in it for them? I've looked. I can't find a penny.",
+   "inez: Can you spell \"receive\"? Not everybody can."
+  ],
+  "death": [
+   "inez: Look at his feet. Then look at yours.",
+   "inez: If you'd died sitting up, where would the blood go?"
+  ],
+  "who": [
+   "inez: He didn't walk. Look at the ground.",
+   "inez: Somebody's in a hurry to let that room."
+  ],
+  "none": [
+   "inez: Read one of the letters. Go on. Then have a look at who's crying."
+  ]
+ },
+ "report": {
+  "kindness": "inez: For three years? Every day? ... Don't look at me. I've got something in my eye.",
+  "swindle": "inez: Then it's the longest one I've ever heard of, and he's never asked for a thing.",
+  "bed": "inez: So it isn't a murder. It's just *rude*.",
+  "killed": "inez: By what? Bunny's looked. He's looked in places I didn't know you could look.",
+  "grice": "inez: He's charged a dead man rent. I'd like to find a law for that. I'll *find* one.",
+  "sparrow": "inez: Have you seen his face? He took his hat off to the door."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "LANDLORD GETS TWO YEARS",
+   "press": "Mr M. Grice of Bone Lane was charged yesterday with drawing the pension of Mr Aubrey Lisle, deceased, and with moving him. Mr Lisle was buried from 1, Halcyon Place. It rained. The whole of Dock Ward's second delivery was late.",
+   "line": "In Halcyon Place he wiped his feet.",
+   "after": [
+    "add k_standing 1",
+    "set k_halcyon"
+   ]
+  },
+  "collapse": {
+   "title": "LANDLORD CLEARED",
+   "press": "Mr M. Grice has been cleared of any impropriety in the matter of Mr Aubrey Lisle. He's asked us to mention that he has a quiet room to let, with character.",
+   "line": "In Halcyon Place he couldn't prove the obvious.",
+   "after": [
+    "add k_standing -1"
+   ]
+  },
+  "wrong": {
+   "title": "POSTMAN HELD IN \"PHANTOM STREET\" DEATH",
+   "press": "A postal worker has been charged over the death of Mr Aubrey Lisle, whom he'd lured to a false address with forged letters. There were nine hundred and eleven. The prosecutor read some of them out, and then he sat down for a moment.",
+   "line": "In Halcyon Place he punished the wrong handwriting.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_sparrow_jailed"
+   ]
+  },
+  "open": {
+   "title": "MR AUBREY LISLE",
+   "press": "Mr Lisle, who engraved the city, has died at his home, 1, Halcyon Place. Readers have written to say that they can't find it.",
+   "line": "In Halcyon Place he left it on the map.",
+   "after": [
+    "set k_halcyon"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "A Good Address",
+ "subtitle": "1, Halcyon Place",
+ "clock": "08:20",
+ "card": "Mr Aubrey Lisle was found dead at number one, Halcyon Place. He got a letter there every day but Sunday. The ambulance couldn't find it. Nor could the City Surveyor, and she's the one who draws the map.",
+ "start_scene": "halcyon",
+ "recon": {
+  "scene": "halcyon",
+  "truth": {
+   "who": "grice",
+   "door": "cart",
+   "weapon": "heart",
+   "after": "rent"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who brought him here?",
+    "options": [
+     [
+      "sparrow",
+      "Tom Sparrow"
+     ],
+     [
+      "rule",
+      "Miss Rule"
+     ],
+     [
+      "grice",
+      "Mortimer Grice"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did he get here?",
+    "options": [
+     [
+      "walked",
+      "He walked, as he always did"
+     ],
+     [
+      "cart",
+      "On a handcart"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What killed him?",
+    "options": [
+     [
+      "poison",
+      "Somebody did. It was in the peppermint"
+     ],
+     [
+      "heart",
+      "His heart. In his own bed"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "Why?",
+    "options": [
+     [
+      "rent",
+      "For the room, and the pension"
+     ],
+     [
+      "trap",
+      "It's what the letters were always for"
+     ],
+     [
+      "love",
+      "So that he'd be found at home"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "sparrow"
+    },
+    "beat": 1,
+    "show": "boots",
+    "text": "Sparrow brings him. He puts his boots on for him, on the wrong feet, with a carter's knot. He's done that man's street sign with *serifs*. He'd have got the boots right."
+   },
+   {
+    "when": {
+     "who": "rule"
+    },
+    "beat": 1,
+    "show": "track",
+    "text": "Miss Rule wheels him in. With a wheel that's three-eighths out of true. She'd have stopped, and mended it."
+   },
+   {
+    "when": {
+     "door": "walked"
+    },
+    "beat": 0,
+    "show": "track",
+    "text": "He walks in, through a puddle, in the rain. And there he sits, with dry soles, and there's a wheel mark where his feet ought to be."
+   },
+   {
+    "when": {
+     "weapon": "poison"
+    },
+    "beat": 1,
+    "show": "boots",
+    "text": "He eats it, and he dies in the chair. Then the blood ought to be in his feet. It's all down his back. He was lying flat."
+   },
+   {
+    "when": {
+     "after": "trap"
+    },
+    "beat": 2,
+    "show": "door",
+    "text": "Nine hundred and eleven letters, and the trap shuts. On what? He'd got one and fourpence, and it's still in his pocket."
+   },
+   {
+    "when": {
+     "after": "love"
+    },
+    "beat": 2,
+    "show": "door",
+    "text": "It's to bring him home. That's a lovely thought. So lovely that somebody's put a card in his window, and signed for his pension."
+   }
+  ],
+  "paths": {
+   "walked": [
+    [
+     -1.8,
+     0,
+     3.2
+    ],
+    [
+     0.2,
+     0,
+     1.4
+    ],
+    [
+     -0.2,
+     0,
+     -2.4
+    ]
+   ],
+   "cart": [
+    [
+     -1.8,
+     0,
+     3.2
+    ],
+    [
+     0.2,
+     0,
+     1.4
+    ],
+    [
+     -0.2,
+     0,
+     -2.4
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "sparrow": "clasp",
+   "rule": "stand",
+   "grice": "cross"
+  },
+  "sounds": {
+   "rent": "page",
+   "trap": "creak",
+   "love": "put_down"
+  },
+  "beats": [
+   {
+    "cam": [
+     1.9,
+     1.8,
+     -1.2
+    ],
+    "look": [
+     -0.6,
+     0.7,
+     2.2
+    ]
+   },
+   {
+    "cam": [
+     1.0,
+     1.5,
+     -1.4
+    ],
+    "look": [
+     -0.7,
+     0.8,
+     -3.4
+    ]
+   },
+   {
+    "cam": [
+     0.9,
+     1.7,
+     -0.6
+    ],
+    "look": [
+     -0.1,
+     1.3,
+     -5.2
+    ]
+   }
+  ],
+  "marks": {
+   "boots": [
+    [
+     0.4,
+     0.7,
+     -2.3
+    ],
+    [
+     -0.6,
+     0.15,
+     -3.1
+    ]
+   ],
+   "track": [
+    [
+     1.2,
+     1.3,
+     1.7
+    ],
+    [
+     0.5,
+     0,
+     0.4
+    ]
+   ],
+   "door": [
+    [
+     0.5,
+     1.5,
+     -3.0
+    ],
+    [
+     0,
+     1.2,
+     -5.4
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. It's dark, and it's raining, and one wheel squeaks. He sits him in the chair, and does his boots up, and gets them wrong. He combs his hair. I hadn't expected that. Then he goes home, and he writes out a card.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "halcyon",
+  "accusable": [
+   [
+    "grice",
+    "Mortimer Grice"
+   ],
+   [
+    "sparrow",
+    "Tom Sparrow"
+   ],
+   [
+    "rule",
+    "Enid Rule"
+   ],
+   [
+    "nobody",
+    "\"He came for his post, and he sat down.\""
+   ]
+  ],
+  "charge": {
+   "grice": {
+    "elements": [
+     "moved",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "moved",
+     "hand"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "p_x_back",
+    "name": "He'd lain flat for a day, and he's sitting up",
+    "against": [
+     "grice",
+     "sparrow"
+    ],
+    "proves": [
+     "moved"
+    ],
+    "when": "note:p_back"
+   },
+   {
+    "id": "p_x_boots",
+    "name": "Clean soles, and the wrong feet",
+    "against": [
+     "grice",
+     "sparrow"
+    ],
+    "proves": [
+     "moved"
+    ],
+    "when": "note:p_boots"
+   },
+   {
+    "id": "p_x_pills",
+    "name": "A pair of slippers, side by side",
+    "against": [
+     "grice"
+    ],
+    "proves": [
+     "moved"
+    ],
+    "when": "note:p_pills"
+   },
+   {
+    "id": "p_x_wheel",
+    "name": "A wheel that wobbles, twice",
+    "against": [
+     "grice"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": [
+     "note:p_track",
+     "note:p_wheel"
+    ]
+   },
+   {
+    "id": "p_x_knot",
+    "name": "A carter's knot",
+    "against": [
+     "grice"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:p_knot"
+   },
+   {
+    "id": "p_x_sat",
+    "name": "\"He was sat *up*.\"",
+    "against": [
+     "grice"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:p_sat"
+   },
+   {
+    "id": "p_x_paint",
+    "name": "Post Office red",
+    "against": [
+     "sparrow"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:p_paint"
+   },
+   {
+    "id": "p_x_let",
+    "name": "\"Room to let.\" Monday",
+    "against": [
+     "grice"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:p_let"
+   },
+   {
+    "id": "p_x_pension",
+    "name": "A dead man's signature",
+    "against": [
+     "grice"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:p_pension"
+   },
+   {
+    "id": "p_x_letters",
+    "name": "Nine hundred and eleven letters",
+    "against": [
+     "sparrow"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:p_sister"
+   },
+   {
+    "id": "p_x_knew",
+    "name": "\"Please don't stop.\"",
+    "against": [
+     "grice"
+    ],
+    "proves": [
+     "moved"
+    ],
+    "when": "note:p_knew",
+    "tainted_when": [
+     "act:picked_trunk",
+     "act:pickpocket"
+    ],
+    "challenge": {
+     "q": "That trunk was locked. It's got my label on it.",
+     "truth": "\"I opened it.\" Rook has to hand it back. The postman watches it go.",
+     "lie": "\"You gave me the key.\" It passes. Nobody asks him, and he doesn't say.",
+     "caught": "\"I never,\" says Grice, \"and I've got the only one. It says TRUNK on it.\"",
+     "caught_when": "note:p_let"
+    }
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "grice",
+  "words": {
+   "ask": "I knock on number one. We all wait. It's extraordinary, but we do: we all stand there in the rain, and look at it, as if somebody might come. \"Well,\" says Rook, in the end. \"They're out.\"",
+   "wait": "Not yet.",
+   "put": "What do you put through the door?",
+   "done": "That's everything.",
+   "cross": "They pass %s from hand to hand, under Miss Rule's umbrella.\\n\\n\"%s\"",
+   "lie": "Lie, kindly"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_grice 8",
+  "add nerve_sparrow 6"
+ ]
+}

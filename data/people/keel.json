@@ -1,0 +1,35 @@
+{
+ "name": "Norman Keel",
+ "voice": "tenor_soft",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.74,
+  "skin": "#d2a68e",
+  "age": 0.24,
+  "width": 0.92,
+  "jaw": 0.98,
+  "nose": 1.02,
+  "cheek": 1.0,
+  "hair": "short",
+  "hair_c": "#5a4632",
+  "brow_thick": 0.45,
+  "iris": "#5e6a5a",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#46483e",
+   "legs": "#34322e",
+   "shirt": "#ccc6b4",
+   "tie": "#5a2e34",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "I'm not really here. I just drove.",
+  "It's only wax. It doesn't come off.",
+  "Can I take that for you?"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Wilbur Scald",
+ "voice": "tenor_plum",
+ "poses": [
+  "sit",
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.76,
+  "skin": "#d6a890",
+  "age": 0.54,
+  "width": 1.06,
+  "jaw": 1.0,
+  "nose": 1.22,
+  "cheek": 1.08,
+  "fat": 0.4,
+  "hair": "slick",
+  "hair_c": "#8a8278",
+  "brow_thick": 0.5,
+  "iris": "#4a5a62",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#3a2e3a",
+   "length": 0.36,
+   "legs": "#2a2630",
+   "shirt": "#dcd4c2",
+   "tie": "#6a2a32"
+  }
+ },
+ "noticed": [
+  "Go on. Describe me. I'll mark it.",
+  "There's a little pastry on my lapel. Leave it. It's a credential.",
+  "I'm told I have a cruel mouth. I'm told that by people I've been kind to."
+ ]
+}

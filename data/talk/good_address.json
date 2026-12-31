@@ -1,0 +1,471 @@
+{
+ "sparrow": {
+  "nerve": 6,
+  "open": [
+   "sparrow: Tom Sparrow. I'm the... I do the post. I found him. I'd brought him his letter.",
+   "silas: Is that it?",
+   {
+    "t": "sparrow: I don't know who to give it *to*.",
+    "tell": "swallow"
+   }
+  ],
+  "again": [
+   "sparrow: I've still got the rest of Dock Ward to do. They'll be wondering."
+  ],
+  "topics": [
+   {
+    "id": "found",
+    "ask": "How did you find him?",
+    "lines": [
+     {
+      "t": "sparrow: Eight o'clock. He's always stood at the door. He comes at five to, he does his tie. And he was sat down. I thought, good, he's having a rest.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "street",
+    "ask": "There isn't any Halcyon Place, Mr Sparrow.",
+    "lines": [
+     {
+      "t": "sparrow: There is. It's on the letters.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "sparrow: It's only a yard. I put a door on it. It doesn't *open*.",
+        "tell": "hand_still",
+        "do": [
+         "set sparrow_owned"
+        ]
+       },
+       "sparrow: He used to ask me, every morning, at Grice's. \"Anything for me, Mr Sparrow?\" And there never was. Four years. You try it. You try saying no to that every day, with a bag full."
+      ]
+     }
+    }
+   },
+   {
+    "id": "letters",
+    "ask": "Who wrote the letters?",
+    "lines": [
+     {
+      "t": "sparrow: His sister. Maud. In the Argentine.",
+      "tell": "swallow",
+      "lie": 0.3
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "ask": "Why not send them to Grice's?",
+    "when": {
+     "any": [
+      "sparrow_owned",
+      "note:p_card"
+     ]
+    },
+    "lines": [
+     {
+      "t": "sparrow: Grice opens them. And I thought... he was forever drawing maps. I thought that he'd like to have somewhere that was just *his*.",
+      "tell": "worry"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "sparrow: That's nice of you. You've got a parcel at the depot, by the way. You've had it since March."
+   ],
+   "provoke": [
+    "sparrow: Dogs do that. I just stand still."
+   ],
+   "flatter": [
+    "sparrow: It's only walking."
+   ],
+   "silence": [
+    {
+     "t": "sparrow: ... I'd put in about the *horses*. In today's. He'd have liked that.",
+     "tell": "worry"
+    }
+   ],
+   "lie": [
+    "sparrow: You'd be amazed how many people tell me that it's in the post."
+   ]
+  },
+  "show": {
+   "p_sister": {
+    "lines": [
+     {
+      "t": "sparrow: ... Is it \"i\" before \"e\"? Three years. He never *said*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "p_knew": {
+    "lines": [
+     {
+      "t": "sparrow: (He reads it. He reads it again. He folds it up, and puts it in his bag, in the place for the first delivery.)",
+      "tell": "breath_hold",
+      "do": [
+       "set gave_letter"
+      ]
+     }
+    ]
+   },
+   "p_boots": {
+    "lines": [
+     "sparrow: He'd never go out like that. He polished them. He'd polish the *bottoms*."
+    ]
+   },
+   "*": {
+    "lines": [
+     "sparrow: It wants another penny on it."
+    ]
+   }
+  },
+  "lawyer": "I'd better ring the union. It's the bicycle I'm worried about."
+ },
+ "rule": {
+  "nerve": 99,
+  "open": [
+   "rule: Enid Rule, City Surveyor. This doesn't exist.",
+   "silas: The yard?",
+   "rule: The *address*. There's a numeral on that door. I never issued a numeral."
+  ],
+  "again": [
+   "rule: I've measured it. It's eleven feet by nineteen, and it's a disgrace."
+  ],
+  "topics": [
+   {
+    "id": "place",
+    "ask": "What is this place?",
+    "lines": [
+     {
+      "t": "rule: It's the back of the glue works. I had it bricked up in the flood. I've walked every street in Vesper with a wheel, Mr Crane. I'd *know*.",
+      "jot": "p_nomap"
+     }
+    ]
+   },
+   {
+    "id": "lisle",
+    "ask": "Did you know Mr Lisle?",
+    "lines": [
+     {
+      "t": "rule: He engraved the city plate. The whole of it, by hand, on copper, back to front. I've got it on my wall. He never got a street wrong in his life.",
+      "tell": "breath_hold"
+     },
+     "silas: Then he'd know there wasn't a Halcyon Place.",
+     {
+      "t": "rule: He'd have known before he'd finished reading the envelope.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "track",
+    "ask": "You've been looking at the ground.",
+    "lines": [
+     {
+      "t": "rule: It's what I do. Somebody's had a cart in here. The offside wheel's out of true by three-eighths of an inch.",
+      "jot": "p_track"
+     }
+    ]
+   },
+   {
+    "id": "do",
+    "ask": "What'll you do about it?",
+    "lines": [
+     {
+      "t": "rule: I ought to take the sign down. It's very well *lettered*.",
+      "tell": "eyes_away"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "rule: There's a new edition in the spring. One does sometimes get a small... an error. In the engraving.",
+        "tell": "smile_late",
+        "do": [
+         "set k_halcyon_mapped"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "rule: I'm five foot one, and I'm here on business."
+   ],
+   "provoke": [
+    "rule: You're standing on a boundary."
+   ],
+   "flatter": [
+    "rule: To the nearest inch, thank you."
+   ],
+   "silence": [
+    "rule: Eleven feet. By nineteen."
+   ],
+   "lie": [
+    "rule: That's not to scale."
+   ]
+  },
+  "show": {
+   "p_paint": {
+    "lines": [
+     "rule: That's Post Office red. That's *number four*. They won't let anyone else have it. I've asked."
+    ]
+   },
+   "*": {
+    "lines": [
+     "rule: I'd need a grid reference."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "grice": {
+  "nerve": 8,
+  "open": [
+   "grice: Grice. It's my house. If it's about the damp, that's *his* side."
+  ],
+  "again": [
+   "grice: Mind the paint. It isn't wet, it's just coming off."
+  ],
+  "topics": [
+   {
+    "id": "lisle",
+    "ask": "Tell me about Mr Lisle.",
+    "lines": [
+     {
+      "t": "grice: Quiet. Paid to the quarter. Went out every morning in a tie, God knows where to. Then he went out on Sunday, and he never came back.",
+      "tell": "hand_still",
+      "lie": 0.6
+     },
+     "silas: In his slippers?",
+     {
+      "t": "grice: ... He was eccentric.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "let",
+    "ask": "You've put the room up to let.",
+    "lines": [
+     {
+      "t": "grice: He'd gone, hadn't he? I'm not a museum.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     },
+     "silas: All his things are in it.",
+     "grice: Part-furnished."
+    ]
+   },
+   {
+    "id": "cart",
+    "ask": "Is that your cart?",
+    "lines": [
+     {
+      "t": "grice: It's for the coal.",
+      "tell": "hand_still",
+      "lie": 0.4
+     },
+     "silas: There isn't any coal on it.",
+     "grice: That's as it's been *delivered*."
+    ]
+   },
+   {
+    "id": "pension",
+    "ask": "Somebody drew his pension on Tuesday.",
+    "when": "note:p_pension",
+    "lines": [
+     {
+      "t": "grice: He asked me to. He'd a bad hand.",
+      "tell": "swallow",
+      "lie": 0.8
+     },
+     "silas: On Tuesday?",
+     "grice: He'd asked me *before*."
+    ],
+    "press": {
+     "provoke": {
+      "ask": "He was dead, and you sent him a bill.",
+      "lines": [
+       {
+        "t": "grice: You know what it does to a house, a death? They send a man! They seal it up! I'd two people coming to look at half past nine! And he's just lying there, *smiling*!",
+        "tell": "lean_forward",
+        "do": [
+         "set grice_cross"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "found",
+    "ask": "You found him, didn't you? On Monday.",
+    "when": [
+     "believe:bed",
+     "note:p_let"
+    ],
+    "lines": [
+     {
+      "t": "grice: ... He was cold. There was nothing to be done for him. He was always on about that street. Going to see if there was post. I thought, well. He'd be found there. By somebody whose *job* it was.",
+      "tell": "breath_hold",
+      "do": [
+       "set grice_owned"
+      ]
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "grice: It's four guineas in advance, whatever you call me."
+   ],
+   "provoke": [
+    "grice: You can put it in writing. Use the box. There's a slot in it, and there's a bin under the slot."
+   ],
+   "flatter": [
+    "grice: It's got character. That's what I put. \"Character.\""
+   ],
+   "silence": [
+    "grice: If you're listening for the pipes, you'll be here all night."
+   ],
+   "lie": [
+    "grice: I've had that one off a tenor."
+   ]
+  },
+  "show": {
+   "p_knot": {
+    "lines": [
+     {
+      "t": "grice: Everybody ties it like that. If they've been on the carts.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "p_boots": {
+    "lines": [
+     {
+      "t": "grice: He was in a hurry.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "grice: That's not covered in the rent."
+    ]
+   }
+  },
+  "lawyer": "I've a cousin who's a solicitor. He's in number six. He's behind.",
+  "wrong": {
+   "p_let": {
+    "lines": [
+     "silas: So there he was, flat on his back in the yard, poor man.",
+     {
+      "t": "grice: He was sat *up*.",
+      "tell": "hand_still"
+     },
+     "silas: Was he?",
+     {
+      "t": "grice: ... I'd have assumed. A man his age.",
+      "jot": "p_sat",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   }
+  }
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: It took me forty minutes. I asked a policeman. I *am* a policeman.",
+   "silas: What have we got?",
+   "inez: One old man, one door that doesn't open, and a postman in tears."
+  ],
+  "again": [
+   "inez: I've had to write \"behind the glue\" on the form."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "Who was he?",
+    "lines": [
+     "inez: Aubrey Lisle, seventy-four. He engraved maps. He'd a room at Grice's, on Bone Lane, five minutes off. It's through the gap, there. He's no family. He'd a sister, by the look of all this. He'd a great *deal* of sister."
+    ]
+   },
+   {
+    "id": "bunny",
+    "ask": "What does Bunny say?",
+    "lines": [
+     {
+      "t": "inez: Heart. He's sulking, he'd brought the big saw. But he doesn't like the day. He says to look at the back of the neck, and then think about it.",
+      "jot": "p_bunny"
+     }
+    ]
+   },
+   {
+    "id": "crime",
+    "ask": "Is it even a crime?",
+    "lines": [
+     "inez: Preventing a burial. Drawing a dead man's money. It's two years, if it's done properly. If it isn't done properly, it's a letter from the Council."
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I'd like them all here, at the door.",
+    "lines": [
+     "inez: Knock, then. Somebody ought to."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: No fixed address. That's you all over."
+   ],
+   "provoke": [
+    "inez: Return to sender."
+   ],
+   "flatter": [
+    "inez: It'll have gone to the wrong house."
+   ],
+   "silence": [
+    "inez: I had a pen friend, once. She was my aunt."
+   ],
+   "lie": [
+    "inez: Insufficient postage."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Put it with the letters. Put it *neatly*. He's got them in order."
+    ]
+   }
+  }
+ }
+}

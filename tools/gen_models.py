@@ -1488,5 +1488,36 @@ def turntables_x(m):
 def sleeves_x(m):
     for i in range(4): m.at(-.06+i*.035,.05-i*.035,0,rx=-12,rz=-4+i*3).box('parcel' if i%2 else 'paper_dark',0,0,0,.42,.006,.42,.002).cyl('soot',0,-.0035,.21,.06,.002,ax='y',seg=24).box('wool_navy',.14,-.004,.34,.02+.008*i,.002,.04,0)
 
+@model
+def bell_x(m): m.lathe('brass',[(.0,.075),(.02,.074),(.03,.05),(.045,.012),(.05,0),(.046,0),(.026,.05),(0,.068)],seg=26).lathe('wood_dark',[(0,.13),(.012,.128),(.014,.1),(.008,.075),(0,.074)],seg=16)
+@model
+def knitting_x(m):
+    m.soft('wool_navy',0,0,0,.2,.13,.05).soft('wool_navy',.12,.07,0,.14,.07,.04); [m.tube('steel',[(.02+i*.03,-.12,.045+i*.012),(.1-i*.05,.16,.055)],.0042,8).ball('steel',.02+i*.03,-.12,.045+i*.012,.008) for i in range(2)]; m.ball('wool_navy',-.15,.04,.045,.048); [m.tube('wool_brown',[(-.15+.05*math.cos(a)*math.cos(t),.04+.05*math.sin(a)*math.cos(t),.045+.05*math.sin(t)) for t in [k*math.pi/6 for k in range(13)]],.002,5) for a in(0,.7,1.4,2.1,2.8)]
+@model
+def calendar_x(m):
+    m.box('wood_dark',0,0,0,.62,.018,.8,.004).box('paper',0,-.011,.03,.57,.004,.74,0)
+    r=random.Random(5)
+    for mo in range(12):
+        ox=-.19+(mo%3)*.19; oz=.6-(mo//3)*.18; m.box('ink',ox,-.0135,oz+.125,.1,.002,.008,0)
+        for d in range(28):
+            k=(d//2+mo)%7; c=['enamel_red','paint_green','wool_navy'][(d%7)//2%3] if d%14!=13 else None
+            if c: m.box(c,ox-.066+(d%7)*.022,-.0135,oz+.09-(d//7)*.026,.017,.002,.019,0)
+@model
+def sign_street(m):
+    m.box('enamel_red',0,0,0,1.0,.03,.24,.006).box('ivory',0,-.016,.012,.965,.003,.216,0).box('enamel_red',0,-.0178,.022,.945,.002,.196,0); r=random.Random(2)
+    for i in range(14):
+        if i==7: continue
+        x=-.4+i*.0615; m.box('ivory',x-.013,-.0192,.07,.008,.002,.1,0); m.box('ivory',x+.013,-.0192,.07,.008,.002,.1,0) if i%3 else None; m.box('ivory',x,-.0192,.07+.05*(i%2)+.02*(i%3),.03,.002,.008,0); m.box('ivory',x-.013,-.0194,.068,.018,.002,.005,0)
+@model
+def post_door(m):
+    m.box('stone_wet',0,-.18,0,1.3,.5,.12,.01).box('wood_pale',-.52,0,.12,.09,.07,2.1,.006).box('wood_pale',.52,0,.12,.09,.07,2.1,.006).box('wood_pale',0,0,2.2,1.2,.1,.13,.008).box('enamel_red',0,.01,.12,.95,.05,2.08,.006)
+    for x in(-.22,.22): [m.box('enamel_red',x,-.02,z,.32,.02,h,.008) for z,h in((.28,.62),(1.32,.7))]
+    m.box('brass',0,-.02,1.1,.3,.012,.08,.004).box('ink',0,-.028,1.125,.22,.003,.02,0).box('brass',0,-.03,1.72,.022,.008,.15,.002).box('brass',-.018,-.03,1.84,.03,.008,.02,.002,ry=-30).ball('brass',.38,-.05,1.05,.032).lathe('iron',[(0,.0),(.03,.0),(.035,.03),(0,.03)],0,-.03,1.5,'y',18)
+@model
+def cart_track(m):
+    for x in(-.42,.42):
+        m.tube('soot',[(x+(.05*math.sin(i*.5) if x<0 else 0),-1.1+i*.11,0) for i in range(21)],.03,5)
+        for i in range(10): m.box('soot',x+.07+(.05*math.sin(i)),-1.0+i*.22,.0,.05,.16,.1,.01,rz=8*math.sin(i*2))
+
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)

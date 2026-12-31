@@ -251,11 +251,11 @@ Pieces of the main case are hidden in: 1 (loft chair, transcript), 5 (Ansel read
 
 ## 8b. TWELVE MORE SMALLER CASES (ideas only, nothing built)
 Premises without answers are in docs/PLAN.md. Answers:
-13. **The Understain**: the restorer painted the murder *before* it happened as she was commissioned to; the client needed the picture dated to give himself an alibi by its drying time. Oil paint skins at a known rate.
-14. **Dead Air**: the broadcast was a recording; the weather in it is yesterday's. Producer did it during his own "live" programme. Ansel hook: the station's transcript has pauses marked.
-15. **The Twelve O'Clock Widow**: three wives of one bigamist met years ago and like each other. None killed him; the fourth husband-to-be of the youngest did. The wives lie to protect *her*.
-16. **A Good Address**: the street doesn't exist on any map since the postman invented it to collect one lonely man's letters; he wrote them all. The dead man found out, forgave him, and died naturally. The crime is the landlord moving the body for the rent.
-17. **Second Helping**: the poisoner is the food critic; only the dish he *praised* was safe. He kills the chef who knew he had lost his sense of taste.
+13. **The Understain** (built): Julius Amory ordered a painting of a dead man on Fell's stair weeks ahead, copied it when he killed Fell, and had it 'found', to hang the painter. Hard paint, a mended spindle and a dated rent book prove which came first. Guest trace: a client wanted a second chair painted in.
+14. **Dead Air** (built): the broadcast was last night's rehearsal on four sides of a disc; the weather in it is yesterday's. Clement Dace, the producer, whom Quane was leaving behind. Guest trace: the Agency's typist marked the changes of disc, which nobody else heard.
+15. **The Twelve O'Clock Widow** (built): three wives of one bigamist met years ago, like each other, and run his calendar. Norman Keel, engaged to the youngest, did it with a sharpened umbrella rib. The wives lie to protect her. Guest trace: a gentleman, no relation, sat with the body for forty minutes.
+16. **A Good Address** (built): the postman invented the street and the sister's letters, for a lonely man. The old man knew, and never said. He died naturally; Grice the landlord moved the body, for the room and the pension.
+17. **Second Helping** (built): Wilbur Scald lost his sense of taste two years ago and has faked it since. Odette Vane proved it with a soaped turbot and meant to say so. He poisoned every sauce, left the dry-roasted quail alone, and then praised only that one by sight and smell. He plated it himself, with the garnish fanned the wrong way. Guest trace: a fourteenth place, laid and used.
 18. **The Quiet Carriage of Bees**: hives are moved at dusk; the bees went to the old position, over the grave. The brother moved them to hide turned earth.
 19. **Lot 19**: the bidder paying too much is the thief buying back a wardrobe, as the owner is inside it. The auctioneer knew by the weight.
 20. **The Man Who Won Twice**: the lighthouse chess-by-post champion has been dead two years; his daughter plays his games. The opponent killed him, and recognised the improvement.

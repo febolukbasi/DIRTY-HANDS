@@ -1,0 +1,377 @@
+{
+ "env": {
+  "sky": "#7c8a94",
+  "ambient": "#6a7074",
+  "ambient_energy": 0.7,
+  "fog": 0.03,
+  "fog_color": "#b4bcc0",
+  "exposure": 1.05
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    5.0,
+    11.0
+   ],
+   "h": 4.4,
+   "wall": "brick",
+   "floor": "stone_wet",
+   "open": [
+    {
+     "side": "w",
+     "x": 3.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door_service",
+     "id": "to_grice",
+     "x_": {
+      "name": "A gap, and a gate",
+      "use": {
+       "label": "Go round to Grice's, on Bone Lane",
+       "do": [
+        "goto grice_house",
+        "time 4"
+       ],
+       "sound": "open"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "omni",
+   "at": [
+    1.6,
+    2.9,
+    -2.6
+   ],
+   "color": "#ffd49a",
+   "energy": 3.2,
+   "range": 6.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -1.4,
+    2.8,
+    3.4
+   ],
+   "color": "#ffb46b",
+   "energy": 2.0,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "post_door",
+   "at": [
+    0.0,
+    0.0,
+    -5.42
+   ],
+   "id": "numberone",
+   "x": {
+    "name": "Number one",
+    "fixed": true,
+    "look": "It's a very handsome door. It's screwed to a brick wall.",
+    "details": [
+     {
+      "at": [
+       -0.3,
+       1.0,
+       0.1
+      ],
+      "r": 0.3,
+      "note": "p_paint"
+     }
+    ],
+    "use": {
+     "label": "Knock, and ask everybody to wait",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "sign_street",
+   "at": [
+    1.35,
+    2.1,
+    -5.42
+   ],
+   "id": "sign",
+   "x": {
+    "name": "The street sign",
+    "fixed": true,
+    "look": "HALCYON PLACE. The spacing's lovely. He's done the serifs."
+   }
+  },
+  {
+   "m": "street_lamp",
+   "at": [
+    2.0,
+    0.0,
+    -3.2
+   ]
+  },
+  {
+   "m": "d_planter",
+   "at": [
+    -1.2,
+    0.0,
+    -5.0
+   ],
+   "s": 0.8
+  },
+  {
+   "m": "puddle",
+   "at": [
+    0.8,
+    0.005,
+    1.2
+   ]
+  },
+  {
+   "m": "puddle",
+   "at": [
+    -1.0,
+    0.005,
+    3.0
+   ],
+   "s": 1.3
+  },
+  {
+   "m": "cart_track",
+   "at": [
+    0.5,
+    0.004,
+    0.9
+   ],
+   "id": "track",
+   "s": 0.55,
+   "aim": true,
+   "x": {
+    "name": "Marks in the mud",
+    "fixed": true,
+    "look": "Boots, mostly the police's. Under those, two lines, going in. They're lighter coming out.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "r": 0.7,
+      "note": "p_track"
+     }
+    ]
+   }
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    -0.7,
+    0.0,
+    -3.5
+   ],
+   "rot": 20.0
+  },
+  {
+   "m": "envelope",
+   "at": [
+    0.2,
+    0.02,
+    -3.7
+   ],
+   "rot": 30.0,
+   "id": "letters",
+   "x": {
+    "name": "A bundle of letters",
+    "look": "They were in his lap, tied with a ribbon. This morning's isn't with them.",
+    "open": {
+     "label": "Read one",
+     "note": "p_sister"
+    },
+    "details": [
+     {
+      "at": [
+       0.03,
+       0.01,
+       -0.02
+      ],
+      "r": 0.05,
+      "note": "p_stamps"
+     }
+    ]
+   }
+  },
+  {
+   "m": "satchel",
+   "at": [
+    1.7,
+    0.0,
+    -0.6
+   ],
+   "rot": -30.0,
+   "id": "bag",
+   "x": {
+    "name": "Sparrow's bag",
+    "look": "Dock Ward, second delivery. He's put his cap over it, to keep it dry.",
+    "open": {
+     "label": "Look at his cards",
+     "note": "p_card"
+    }
+   }
+  },
+  {
+   "m": "d_drain",
+   "at": [
+    0.2,
+    0.0,
+    2.2
+   ]
+  },
+  {
+   "m": "d_drainpipe",
+   "at": [
+    2.42,
+    0.0,
+    1.2
+   ],
+   "rot": -90.0
+  },
+  {
+   "m": "crate",
+   "at": [
+    -1.9,
+    0.0,
+    1.0
+   ],
+   "rot": 12.0
+  },
+  {
+   "m": "d_sacks",
+   "at": [
+    -1.9,
+    0.0,
+    -1.2
+   ],
+   "rot": 80.0
+  }
+ ],
+ "people": [
+  {
+   "who": "aubrey",
+   "pose": "sit",
+   "at": [
+    -0.7,
+    0,
+    -3.42
+   ],
+   "look_at_player": false,
+   "yaw": 10.0,
+   "head_turn": [
+    0.1,
+    0.25,
+    -0.1
+   ],
+   "details": {
+    "head": {
+     "note": "p_back"
+    },
+    "feet": {
+     "note": "p_boots"
+    },
+    "chest": {
+     "note": "p_nobody"
+    }
+   }
+  },
+  {
+   "who": "sparrow",
+   "pose": "clasp",
+   "at": [
+    0.9,
+    0,
+    -2.3
+   ],
+   "look_at_player": true,
+   "yaw": -25.0,
+   "details": {
+    "hand_r": {
+     "say": "There's one more letter. He's got his thumb over the stamp."
+    },
+    "hand_l": {
+     "say": "There's red paint on the cuff. It's old, it's been through the wash."
+    }
+   }
+  },
+  {
+   "who": "rule",
+   "pose": "stand",
+   "at": [
+    -1.1,
+    0,
+    0.4
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_r": {
+     "say": "A steel tape. She keeps letting it out, and letting it back in."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    1.3,
+    0,
+    1.6
+   ],
+   "look_at_player": true,
+   "yaw": -20.0,
+   "details": {
+    "head": {
+     "say": "She's reading the sign. She's read it before."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: There's a sign, and a door, and a scrubbed step, with a geranium on it. Then there's a wall. It's the smallest street I've ever been in, and it's the only one that anybody's *dusted*."
+ ],
+ "name": "Halcyon Place",
+ "ambience": [
+  "rain_street"
+ ],
+ "music": "obituary",
+ "floor_sound": "stone",
+ "spawn": {
+  "at": [
+   1.2,
+   0,
+   4.6
+  ],
+  "yaw": 20.0
+ },
+ "spawns": {
+  "grice_house": {
+   "at": [
+    -1.4,
+    0,
+    3.0
+   ],
+   "yaw": -30.0
+  }
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "scald": {
+  "nerve": 9,
+  "open": [
+   "scald: Wilbur Scald. Yes, that Scald. You've the look of a man who eats standing up.",
+   "silas: I eat over the sink.",
+   "scald: It's honest. Write that down, I may use it."
+  ],
+  "again": [
+   "scald: Is there coffee? No. Of course there isn't. The chef's dead."
+  ],
+  "topics": [
+   {
+    "id": "dinner",
+    "ask": "Tell me about the dinner.",
+    "lines": [
+     {
+      "t": "scald: Eight courses. A consomme that made me want to write poetry, a turbot, a sorbet like a slap from the sea. And then they all started being ill, which rather broke the line.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "ill",
+    "ask": "You weren't ill.",
+    "lines": [
+     {
+      "t": "scald: I have a constitution like a coaching inn.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "quail",
+    "ask": "The quail. Describe it for me.",
+    "lines": [
+     {
+      "t": "scald: It came under a gold cloche. Thyme, and smoke, and the whole room went quiet.",
+      "tell": "breath_hold"
+     },
+     "silas: And the taste?",
+     {
+      "t": "scald: ... It was *quail*.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "odette",
+    "ask": "How well did you know Miss Vane?",
+    "lines": [
+     {
+      "t": "scald: I made her. Four years ago she was frying whitebait on the harbor. I wrote three hundred words and she got a lease.",
+      "tell": "eyes_away"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "scald: She was going to make a speech.",
+        "tell": "swallow"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "soap",
+    "ask": "She served you soap, and you called it the sea.",
+    "when": "note:s_soap",
+    "lines": [
+     {
+      "t": "scald: ... Did she tell you that herself? She can't have.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "Two years. Two years of describing the wallpaper.",
+      "lines": [
+       {
+        "t": "scald: Do you know what I have left? The look of it. The smell, a little. The *noise* a room makes when a plate goes down right. I'm better at it than I ever was with a tongue! I've been *kinder*!",
+        "tell": "lean_forward",
+        "do": [
+         "set scald_cross"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "scald: You're wasted. Come and do the theatre, nobody can tell if you're lying."
+   ],
+   "provoke": [
+    "scald: I've been barred from better rooms than this."
+   ],
+   "flatter": [
+    "scald: Four hundred words, Thursdays. It's a living."
+   ],
+   "silence": [
+    {
+     "t": "scald: ... This is the part where you wait, and I fill it. I invented it.",
+     "tell": "smile_late"
+    }
+   ],
+   "lie": [
+    "scald: Under-seasoned."
+   ]
+  },
+  "show": {
+   "s_plate": {
+    "lines": [
+     {
+      "t": "scald: Kitchens are chaos. Anyone could have plated that.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "s_nothing": {
+    "lines": [
+     {
+      "t": "scald: For my throat.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "scald: I'd not put that on a menu."
+    ]
+   }
+  },
+  "lawyer": "I shall telephone my editor. He keeps a lawyer, among other pets.",
+  "wrong": {
+   "s_review": {
+    "lines": [
+     "silas: The quail with the thyme jus. You gave it the best lines in the column.",
+     {
+      "t": "scald: It was *dry*-roasted. There was no jus.",
+      "tell": "hand_still"
+     },
+     "silas: You told me you never eat what you haven't seen made.",
+     {
+      "t": "scald: ... One sees the menu.",
+      "jot": "s_said",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   }
+  }
+ },
+ "pike": {
+  "nerve": 7,
+  "open": [
+   "pike: Dennis Pike. Sous. I'm nineteen. I've not stopped shaking since the fish went out."
+  ],
+  "again": [
+   "pike: Chef says you never leave the pass. I keep going back to it."
+  ],
+  "topics": [
+   {
+    "id": "service",
+    "ask": "What happened in service?",
+    "lines": [
+     {
+      "t": "pike: She went down at the pass. I thought she'd slipped on the fat. Then there's eleven coming back and the room's shouting and somebody *finished the quail*.",
+      "tell": "shoulders_up",
+      "jot": "s_heat"
+     }
+    ]
+   },
+   {
+    "id": "who",
+    "ask": "Who finished it?",
+    "lines": [
+     {
+      "t": "pike: I never saw. I was in the yard being sick. When I came back there were plates gone and the lamps were still on. Chef never left lamps on.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "sauces",
+    "ask": "Who had the sauces?",
+    "lines": [
+     {
+      "t": "pike: Chef. Always. Nobody touches a sauce in her kitchen. She'd a tub of flowers by the door and she'd slap you for picking them for a girl.",
+      "jot": "s_oleander"
+     }
+    ]
+   },
+   {
+    "id": "chef",
+    "ask": "What was she like?",
+    "lines": [
+     {
+      "t": "pike: Frightening. Lovely. She'd taste everything with the same spoon and wipe it on her apron and you'd want to die for her.",
+      "tell": "swallow"
+     },
+     "pike: She was going to say something at the dinner. She wrote it on an order pad. I thought it was a toast."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "pike: Don't. I'll cry in the stock again."
+   ],
+   "provoke": [
+    "pike: I'm already shouting at myself, sir, you're in a queue."
+   ],
+   "flatter": [
+    "pike: I can do a brunoise. That's all I can do."
+   ],
+   "silence": [
+    "pike: ... Should I be doing something? I feel like I should be doing something."
+   ],
+   "lie": [
+    "pike: That's not how it works. Not in a kitchen."
+   ]
+  },
+  "show": {
+   "s_glove": {
+    "lines": [
+     {
+      "t": "pike: That's a left. Where's the right? ... And it's pushed in at the ends. We pull them off by the fingers.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "s_plate": {
+    "lines": [
+     {
+      "t": "pike: Left to right, always, she'd a thing about it. That one's backwards. That's not hers.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "pike: I only do the vegetables."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "thistle": {
+  "nerve": 99,
+  "open": [
+   "thistle: Bettina Thistle, Guild secretary. I sent back the sauce and I've never been so smug in my life."
+  ],
+  "again": [
+   "thistle: Eleven of them, in the one cloakroom. The Guild will be years recovering."
+  ],
+  "topics": [
+   {
+    "id": "dinner",
+    "ask": "What did you see?",
+    "lines": [
+     {
+      "t": "thistle: Course after course, and Mr Scald writing before he ate. He'd his notebook under the cloth. He'd written up the turbot before it arrived.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "sauce",
+    "ask": "Why did you send it back?",
+    "lines": [
+     {
+      "t": "thistle: I don't take sauces. I haven't since '31. The other abstainer is Mr Lunn, who's abstained from everything since his wife left.",
+      "jot": "s_eleven"
+     }
+    ]
+   },
+   {
+    "id": "places",
+    "ask": "Who sat where?",
+    "lines": [
+     {
+      "t": "thistle: Thirteen of us. Mr Scald at three, where the light's best, he insists on it.",
+      "jot": "s_three"
+     },
+     {
+      "t": "thistle: And there's a fourteenth place at the end, facing the kitchen. I didn't lay it. I lay all of them.",
+      "jot": "g_place",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "speech",
+    "ask": "Was there going to be a speech?",
+    "lines": [
+     "thistle: Chef Vane asked for five minutes after the pudding. She said it would be short and it would be about taste."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "thistle: I have a husband, two dogs, and a minute-book. Try the dogs."
+   ],
+   "provoke": [
+    "thistle: I've chaired the Guild through a cheese scandal. You're nothing."
+   ],
+   "flatter": [
+    "thistle: I write it all down. That's the whole trick."
+   ],
+   "silence": [
+    "thistle: (She writes that down too.)"
+   ],
+   "lie": [
+    "thistle: I'll minute that as \"a remark\"."
+   ]
+  },
+  "show": {
+   "s_review": {
+    "lines": [
+     {
+      "t": "thistle: Set in type, and the dinner was tonight. He'd filed it before the quail.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "thistle: I'll need a copy for the minutes."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Eleven in hospital, one in the mortuary, and a man at table three asking if there's pudding."
+  ],
+  "again": [
+   "inez: The Guild wants to know if the dinner counts."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What have we got?",
+    "lines": [
+     {
+      "t": "inez: Odette Vane, thirty-four, chef and owner. Face down at her own pass, between half ten and eleven.",
+      "jot": "s_watch"
+     },
+     {
+      "t": "inez: Bunny's been through the lot. Oleander, in every sauce. Not in the bird.",
+      "jot": "s_safe"
+     }
+    ]
+   },
+   {
+    "id": "guests",
+    "ask": "And the guests?",
+    "lines": [
+     "inez: Thirteen sat down. Eleven ill, two fine, nobody dead but her. Whoever did it wanted a room full of symptoms and one body."
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I'd like everybody in the private room.",
+    "lines": [
+     "inez: There's a menu card on the table. Hold it up. They'll all look at it, they can't help it."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Compliments to the chef."
+   ],
+   "provoke": [
+    "inez: Not in front of the Guild."
+   ],
+   "flatter": [
+    "inez: Four hundred words, Thursdays."
+   ],
+   "silence": [
+    "inez: Chef's special."
+   ],
+   "lie": [
+    "inez: Send it back."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Put it on the pass."
+    ]
+   }
+  }
+ }
+}

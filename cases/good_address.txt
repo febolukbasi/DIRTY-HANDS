@@ -1,0 +1,373 @@
+# SPOILERS. Tom Sparrow, postman, felt sorry for Aubrey Lisle, a retired map engraver who never got a letter. He invented a street, Halcyon Place, in a bricked-up yard, gave Lisle a "winning" postal address there, and wrote him letters from a sister who'd died years ago. Lisle knew: he'd engraved every street in the city, and he knew his sister's hand. He never said. He died in bed on Sunday of his heart. His landlord Grice found him on Monday, and wheeled him to the yard on a handcart, so as to let the room again and go on drawing his pension.
+@case
+title: A Good Address
+subtitle: 1, Halcyon Place
+clock: 08:20
+start: halcyon
+card: Mr Aubrey Lisle was found dead at number one, Halcyon Place. He got a letter there every day but Sunday. The ambulance couldn't find it. Nor could the City Surveyor, and she's the one who draws the map.
+@notes
+p_nomap: "There's no Halcyon Place," says Miss Rule. "There's a yard behind the glue works. It was bricked off in the year of the flood. I bricked it."
+p_sister: The letters are from his sister, Maud, in the Argentine. "I was so glad to recieve yours." There are nine hundred and eleven.
+p_card: A card from Sparrow's satchel, in his own hand. "Sorry you were out. Unable to recieve signature."
+p_stamps: The Argentine stamps have been postmarked with a cork, cut to look like a postmark. The date on it's always today's.
+p_paint: The street sign's painted in Post Office red. So's the door. So's Sparrow's left cuff.
+p_maud: A mourning card, in the bottom of Lisle's trunk. "Maud Lisle. Drowned off Rosario." It's nineteen years old.
+p_bunny: Bunny says that it was his heart, and he'd been expecting it. "But not *today*, dear boy. Sunday night, I'd say. It's Wednesday."
+p_back: The blood's settled all down his back, and he's sitting up. He'd lain flat for a day or more before anybody gave him a chair.
+p_boots: His boots are on the wrong feet. The soles are clean. It's been raining since Monday, and the yard's a puddle.
+p_pills: His heart pills are by his bed. So's a glass of water, and a pair of slippers, side by side.
+p_nobody: There isn't a mark on him. Nobody's been through his pockets. He's still got one and fourpence, and a peppermint.
+p_track: A handcart's been in here. One wheel's got a wobble in it: it leaves a track like a snake.
+p_wheel: Grice keeps a handcart under his stairs. It's wet, and the left wheel wobbles.
+p_let: "ROOM TO LET. Quiet. Apply M. Grice." It's dated Monday. Lisle's things are still in it.
+p_pension: Lisle's pension book. It's been signed for on Tuesday. He'd been dead for two days, and his writing had got much better.
+p_knot: Whoever put his boots on tied them with a carter's knot. Grice's own boots are done up the same way. So's every parcel in the hall.
+p_sat: I told Grice we'd found him lying down. "He was sat *up*," said Grice. Then he said that he'd assumed so.
+p_knew: A letter, unposted, in the lid of the trunk. "Dear Maud. Or dear Mr Sparrow, if you'd rather. I engraved the plate for that ward. I've known since the first one. Please don't stop."
+@concl
+kindness | street | *! | p_sister p_card p_stamps p_paint p_maud | The postman made it up. The street, the door, and the sister. He was lonely, and somebody noticed.
+swindle | street | | p_sister p_maud p_nomap | Somebody was luring him there. It's a swindle, and they were working up to it.
+bed | death | *! | p_bunny p_back p_boots p_pills p_nobody | Nobody killed him. He died in his own bed, on Sunday night, and he was brought here afterwards.
+killed | death | | p_nomap p_stamps | He was killed in the yard, by whoever it was that had got him to come.
+grice | who | *! | p_track p_wheel p_let p_pension p_knot p_sat | Grice moved him. He'd a room to let, and a pension to draw, and a cart.
+sparrow | who | | p_paint p_card p_track | Sparrow moved him. He'd want him to be found at home.
+@hints
+street: Somebody went to a great deal of trouble. Is there anything in it for them? I've looked. I can't find a penny.;;Can you spell "receive"? Not everybody can.
+death: Look at his feet. Then look at yours.;;If you'd died sitting up, where would the blood go?
+who: He didn't walk. Look at the ground.;;Somebody's in a hurry to let that room.
+none: Read one of the letters. Go on. Then have a look at who's crying.
+@report
+kindness: For three years? Every day? ... Don't look at me. I've got something in my eye.
+swindle: Then it's the longest one I've ever heard of, and he's never asked for a thing.
+bed: So it isn't a murder. It's just *rude*.
+killed: By what? Bunny's looked. He's looked in places I didn't know you could look.
+grice: He's charged a dead man rent. I'd like to find a law for that. I'll *find* one.
+sparrow: Have you seen his face? He took his hat off to the door.
+@talk sparrow nerve=6 lawyer="I'd better ring the union. It's the bicycle I'm worried about."
+> open
+sparrow: Tom Sparrow. I'm the... I do the post. I found him. I'd brought him his letter.
+silas: Is that it?
+sparrow: I don't know who to give it *to*. {tell swallow}
+> again
+sparrow: I've still got the rest of Dock Ward to do. They'll be wondering.
+> ask found | How did you find him?
+sparrow: Eight o'clock. He's always stood at the door. He comes at five to, he does his tie. And he was sat down. I thought, good, he's having a rest. {tell worry}
+> ask street | There isn't any Halcyon Place, Mr Sparrow.
+sparrow: There is. It's on the letters. {tell eyes_away} {lie .4}
+>> silence
+sparrow: It's only a yard. I put a door on it. It doesn't *open*. {tell hand_still} {do set sparrow_owned}
+sparrow: He used to ask me, every morning, at Grice's. "Anything for me, Mr Sparrow?" And there never was. Four years. You try it. You try saying no to that every day, with a bag full.
+> ask letters | Who wrote the letters?
+sparrow: His sister. Maud. In the Argentine. {tell swallow} {lie .3}
+> ask why | Why not send them to Grice's? | when: sparrow_owned / note:p_card
+sparrow: Grice opens them. And I thought... he was forever drawing maps. I thought that he'd like to have somewhere that was just *his*. {tell worry}
+> fallback charm
+sparrow: That's nice of you. You've got a parcel at the depot, by the way. You've had it since March.
+> fallback provoke
+sparrow: Dogs do that. I just stand still.
+> fallback flatter
+sparrow: It's only walking.
+> fallback silence
+sparrow: ... I'd put in about the *horses*. In today's. He'd have liked that. {tell worry}
+> fallback lie
+sparrow: You'd be amazed how many people tell me that it's in the post.
+> show p_sister
+sparrow: ... Is it "i" before "e"? {tell breath_hold} Three years. He never *said*.
+> show p_knew
+sparrow: (He reads it. He reads it again. He folds it up, and puts it in his bag, in the place for the first delivery.) {tell breath_hold} {do set gave_letter}
+> show p_boots
+sparrow: He'd never go out like that. He polished them. He'd polish the *bottoms*.
+> show *
+sparrow: It wants another penny on it.
+@talk rule nerve=99 nolawyer
+> open
+rule: Enid Rule, City Surveyor. This doesn't exist.
+silas: The yard?
+rule: The *address*. There's a numeral on that door. I never issued a numeral.
+> again
+rule: I've measured it. It's eleven feet by nineteen, and it's a disgrace.
+> ask place | What is this place?
+rule: It's the back of the glue works. I had it bricked up in the flood. I've walked every street in Vesper with a wheel, Mr Crane. I'd *know*. {jot p_nomap}
+> ask lisle | Did you know Mr Lisle?
+rule: He engraved the city plate. The whole of it, by hand, on copper, back to front. I've got it on my wall. {tell breath_hold} He never got a street wrong in his life.
+silas: Then he'd know there wasn't a Halcyon Place.
+rule: He'd have known before he'd finished reading the envelope. {tell worry}
+> ask track | You've been looking at the ground.
+rule: It's what I do. Somebody's had a cart in here. The offside wheel's out of true by three-eighths of an inch. {jot p_track}
+> ask do | What'll you do about it?
+rule: I ought to take the sign down. {tell eyes_away} It's very well *lettered*.
+>> silence
+rule: There's a new edition in the spring. One does sometimes get a small... an error. In the engraving. {tell smile_late} {do set k_halcyon_mapped}
+> fallback charm
+rule: I'm five foot one, and I'm here on business.
+> fallback provoke
+rule: You're standing on a boundary.
+> fallback flatter
+rule: To the nearest inch, thank you.
+> fallback silence
+rule: Eleven feet. By nineteen.
+> fallback lie
+rule: That's not to scale.
+> show p_paint
+rule: That's Post Office red. That's *number four*. They won't let anyone else have it. I've asked.
+> show *
+rule: I'd need a grid reference.
+@talk grice nerve=8 lawyer="I've a cousin who's a solicitor. He's in number six. He's behind."
+> open
+grice: Grice. It's my house. If it's about the damp, that's *his* side.
+> again
+grice: Mind the paint. It isn't wet, it's just coming off.
+> ask lisle | Tell me about Mr Lisle.
+grice: Quiet. Paid to the quarter. Went out every morning in a tie, God knows where to. Then he went out on Sunday, and he never came back. {tell hand_still} {lie .6}
+silas: In his slippers?
+grice: ... He was eccentric. {tell swallow}
+> ask let | You've put the room up to let.
+grice: He'd gone, hadn't he? I'm not a museum. {tell eyes_away} {lie .5}
+silas: All his things are in it.
+grice: Part-furnished.
+> ask cart | Is that your cart?
+grice: It's for the coal. {tell hand_still} {lie .4}
+silas: There isn't any coal on it.
+grice: That's as it's been *delivered*.
+> ask pension | Somebody drew his pension on Tuesday. | when: note:p_pension
+grice: He asked me to. He'd a bad hand. {tell swallow} {lie .8}
+silas: On Tuesday?
+grice: He'd asked me *before*.
+>> provoke | ask: He was dead, and you sent him a bill.
+grice: You know what it does to a house, a death? They send a man! They seal it up! I'd two people coming to look at half past nine! And he's just lying there, *smiling*! {tell lean_forward} {do set grice_cross}
+> ask found | You found him, didn't you? On Monday. | when: believe:bed; note:p_let
+grice: ... He was cold. There was nothing to be done for him. {tell breath_hold} He was always on about that street. Going to see if there was post. I thought, well. He'd be found there. By somebody whose *job* it was. {do set grice_owned}
+> fallback charm
+grice: It's four guineas in advance, whatever you call me.
+> fallback provoke
+grice: You can put it in writing. Use the box. There's a slot in it, and there's a bin under the slot.
+> fallback flatter
+grice: It's got character. That's what I put. "Character."
+> fallback silence
+grice: If you're listening for the pipes, you'll be here all night.
+> fallback lie
+grice: I've had that one off a tenor.
+> show p_knot
+grice: Everybody ties it like that. If they've been on the carts. {tell swallow}
+> show p_boots
+grice: He was in a hurry. {tell hand_still} {lie .8}
+> show *
+grice: That's not covered in the rent.
+> wrong p_let
+silas: So there he was, flat on his back in the yard, poor man.
+grice: He was sat *up*. {tell hand_still}
+silas: Was he?
+grice: ... I'd have assumed. A man his age. {jot p_sat} {tell swallow} {lie .7}
+@talk inez
+> open
+inez: It took me forty minutes. I asked a policeman. I *am* a policeman.
+silas: What have we got?
+inez: One old man, one door that doesn't open, and a postman in tears.
+> again
+inez: I've had to write "behind the glue" on the form.
+> ask case | Who was he?
+inez: Aubrey Lisle, seventy-four. He engraved maps. He'd a room at Grice's, on Bone Lane, five minutes off. It's through the gap, there. He's no family. He'd a sister, by the look of all this. He'd a great *deal* of sister.
+> ask bunny | What does Bunny say?
+inez: Heart. He's sulking, he'd brought the big saw. But he doesn't like the day. {jot p_bunny} He says to look at the back of the neck, and then think about it.
+> ask crime | Is it even a crime?
+inez: Preventing a burial. Drawing a dead man's money. It's two years, if it's done properly. If it isn't done properly, it's a letter from the Council.
+> ask hint | What would you do? | hint
+> ask report | This is what I think. | report
+> ask end | I'd like them all here, at the door.
+inez: Knock, then. Somebody ought to.
+> fallback charm
+inez: No fixed address. That's you all over.
+> fallback provoke
+inez: Return to sender.
+> fallback flatter
+inez: It'll have gone to the wrong house.
+> fallback silence
+inez: I had a pen friend, once. She was my aunt.
+> fallback lie
+inez: Insufficient postage.
+> show *
+inez: Put it with the letters. Put it *neatly*. He's got them in order.
+@person sparrow Tom Sparrow | tenor_quick | clasp
+{"sex":"m","h":1.7,"skin":"#d2a088","age":0.42,"width":0.9,"jaw":0.92,"cheek":1.1,"nose":1.18,"hair":"short","hair_c":"#6a4a34","brow_thick":0.45,"iris":"#4a5e70","curl":0.6,"outfit":{"kind":"jacket","color":"#26304a","legs":"#262c3c","shirt":"#ccc8bc","tie":"#1c1e28","buttons":5}}
+Is it my nose? It's the weather. It's nineteen years of weather.;;I'm all right. I've just got to finish the round.;;You've a face like a redirected parcel.
+@person rule Enid Rule | alto_dry | stand
+{"sex":"f","h":1.55,"skin":"#d4b09c","age":0.6,"width":0.92,"cheek":0.95,"nose":1.06,"jaw":1.08,"hair":"bun","hair_c":"#7c766e","brow_thick":0.55,"iris":"#4e5a50","curl":0.3,"glasses":true,"outfit":{"kind":"coat","color":"#5a5442","length":0.32,"legs":"#38342c","shoes":"#2c2620","shirt":"#d2ccb8"}}
+You're four inches out of plumb.;;I don't have expressions. I have contours.;;Kindly mind the tape.
+@person grice Mortimer Grice | bass_gravel | cross
+{"sex":"m","h":1.78,"skin":"#c89c86","age":0.56,"width":1.12,"jaw":1.14,"fat":0.4,"nose":1.2,"cheek":1.06,"hair":"sides","hair_c":"#4c443c","brow_thick":0.8,"iris":"#5a5040","curl":0.4,"stubble":true,"outfit":{"kind":"vest","color":"#8c8674","legs":"#34302c","vest_c":"#4e4434","shirt":"#8c8674","tie":"#2c2826","buttons":4}}
+Seen enough? It's extra, looking.;;I've a bad back. From the stairs.;;What?
+@person aubrey Aubrey Lisle |  | sit
+{"sex":"m","h":1.68,"skin":"#c6b6aa","age":0.88,"width":0.88,"cheek":1.02,"jaw":0.92,"nose":1.14,"hair":"sides","hair_c":"#d4cec4","brow_thick":0.5,"iris":"#66727a","dead":true,"curl":0.6,"outfit":{"kind":"coat","color":"#4a4438","length":0.34,"legs":"#3a362e","shirt":"#d8d0be","tie":"#3c5a6a"}}
+...;;...;;...
+@scene halcyon
+name Halcyon Place
+ambience rain_street
+music obituary
+floor_sound stone
+spawn 1.2,4.6,20
+from grice_house -1.4,3.0,-30
+enter silas: There's a sign, and a door, and a scrubbed step, with a geranium on it. Then there's a wall. It's the smallest street I've ever been in, and it's the only one that anybody's *dusted*.
+env sky=#7c8a94 ambient=#6a7074 ambient_energy=0.7 fog=0.03 fog_color=#b4bcc0 exposure=1.05
+room 0,0 5.0x11.0 h=4.4 wall=brick floor=stone_wet
+open w 3.2 fill=door_service id=to_grice
+ name A gap, and a gate
+ use Go round to Grice's, on Bone Lane | do: goto grice_house; time 4 | sound: open
+lamp 1.6,2.9,-2.6 e=3.2 r=6 c=#ffd49a
+lamp -1.4,2.8,3.4 e=2.0 r=5
+post_door 0,0,-5.42 id=numberone
+ name Number one
+ fixed
+ look It's a very handsome door. It's screwed to a brick wall.
+ d -0.3,1.0,0.1,0.3 note p_paint
+ use Knock | when: !knocked | do: set knocked | sound: knock_pipe | say: I knock. It's a good solid knock, for a wall. The postman looks up.
+ hearing Knock, and ask everybody to wait
+sign_street 1.35,2.1,-5.42 id=sign
+ name The street sign
+ fixed
+ look HALCYON PLACE. The spacing's lovely. He's done the serifs.
+street_lamp 2.0,0,-3.2
+d_planter -1.2,0,-5.0 s=0.8
+puddle 0.8,0.005,1.2
+puddle -1.0,0.005,3.0 s=1.3
+cart_track 0.5,0.004,0.9 id=track s=0.55 aim=true
+ name Marks in the mud
+ fixed
+ look Boots, mostly the police's. Under those, two lines, going in. They're lighter coming out.
+ d 0,0,0,0.7 note p_track
+chair_wood -0.7,0,-3.5 rot=20
+envelope 0.2,0.02,-3.7 rot=30 id=letters
+ name A bundle of letters
+ look They were in his lap, tied with a ribbon. This morning's isn't with them.
+ open Read one | note p_sister
+ d 0.03,0.01,-0.02,0.05 note p_stamps
+satchel 1.7,0,-0.6 rot=-30 id=bag
+ name Sparrow's bag
+ look Dock Ward, second delivery. He's put his cap over it, to keep it dry.
+ open Look at his cards | note p_card
+d_drain 0.2,0.0,2.2
+d_drainpipe 2.42,0,1.2 rot=-90
+crate -1.9,0,1.0 rot=12
+d_sacks -1.9,0,-1.2 rot=80
+person aubrey sit -0.7,-3.42 yaw=10 look_at_player=false head_turn=0.1,0.25,-0.1
+ head note p_back
+ feet note p_boots
+ chest note p_nobody
+person sparrow clasp 0.9,-2.3 yaw=-25
+ hand_r There's one more letter. He's got his thumb over the stamp.
+ hand_l There's red paint on the cuff. It's old, it's been through the wash.
+person rule stand -1.1,0.4 yaw=20
+ hand_r A steel tape. She keeps letting it out, and letting it back in.
+person inez pockets 1.3,1.6 yaw=-20
+ head She's reading the sign. She's read it before.
+@scene grice_house
+name Grice's, Bone Lane, first floor
+ambience rain_window
+music night
+floor_sound wood
+spawn 2.4,1.7,60
+enter silas: One room, kept like a ship's. There's a shipping order for the wallpaper, and the wallpaper lost.
+env sky=#66747e ambient=#5a5446 ambient_energy=0.5 fog=0.018 fog_color=#c0ac84 exposure=1.05
+room 0,0 6.6x5.2 h=2.8 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_dark
+open e 1.4 fill=door id=to_yard
+ name The door
+ use Go back to Halcyon Place | do: goto halcyon; time 4 | sound: open
+open n 0.6 fill=window_tall
+lamp 0,2.3,0.2 e=3.2 r=6.5
+lamp -2.4,1.4,-1.6 e=2.0 r=3.2 c=#ffcf8e
+lamp_ceiling 0,2.8,0.2
+bed_iron -2.6,0,-0.9
+side_table -1.75,0,-1.9
+night_light -1.85,0.61,-2.0
+tumbler -1.6,0.61,-1.8 id=pills
+ name By his bed
+ look A glass of water, with a saucer on it, to keep the dust out.
+ d 0,0.05,0,0.14 note p_pills
+slipper_x -1.75,0.0,-1.2 rot=90
+slipper_x -1.75,0.0,-1.05 rot=90
+desk 1.4,0,-2.15
+lamp_table 1.9,0.76,-2.2
+brief_roll 1.0,0.76,-2.2 rot=20 id=plates
+ name A roll of proofs
+ look Maps of Vesper, sheet by sheet. Dock Ward's on the top. He's put a pencil cross in it, very small, behind the glue works.
+trunk_box 0.1,0,-2.2 id=trunk
+ name His trunk
+ look It's locked. There's a label on it already: "Grice. To be sold."
+ lock 3 | set trunk_open; act picked_trunk; method breakin 1
+ use Ask Grice for the key. He takes his time | when: !trunk_open | do: set trunk_open; time 40
+ open Look under the shirts | note p_maud | when: trunk_open
+ d 0.0,0.42,0.05,0.2 note p_knew | when: trunk_open
+paper_sheet 2.5,0.76,-1.98 rot=-20 s=0.8 id=notice
+ name A card for the window
+ look It's got a drawing of a sun on it. It's the only one in the house.
+ d 0,0,0,0.25 note p_let
+side_table 2.5,0,-1.98 s=1.24
+ledger 1.35,0.76,-2.05 rot=8 id=pension
+ name A pension book
+ look "LISLE, A. Payable Tuesdays."
+ open Look at the last page | note p_pension
+d_cart -0.6,0,1.75 rot=4 id=cart
+ name A handcart
+ fixed
+ look He's brought it up out of the rain. That's thoughtful. He's put a sheet over the handles.
+ d -0.3,0.35,0.4,0.4 note p_wheel
+d_boxes 2.7,0,0.1 rot=-90 id=parcels
+ name Some parcels
+ look His books, his boots, his other shirt. It's all done up, and priced.
+ d 0,0.3,0,0.4 note p_knot
+coat_stand -2.9,0,2.2
+rug_big 0.2,0.004,-0.3 s=0.8
+person grice cross 0.9,0.5 yaw=40
+ hand_r He's holding a duster. It's never been used. It's got the price on.
+ feet Old carter's boots. They're done up with a flat double loop, tucked under.
+ pocket One and fourpence, a tape, and a key with "TRUNK" on it. | do: set trunk_open; act pickpocket | caught: grice: That's extra.
+@recon
+{"scene":"halcyon","truth":{"who":"grice","door":"cart","weapon":"heart","after":"rent"},"slots":[
+{"id":"who","ask":"Who brought him here?","options":[["sparrow","Tom Sparrow"],["rule","Miss Rule"],["grice","Mortimer Grice"]]},
+{"id":"door","ask":"How did he get here?","options":[["walked","He walked, as he always did"],["cart","On a handcart"]]},
+{"id":"weapon","ask":"What killed him?","options":[["poison","Somebody did. It was in the peppermint"],["heart","His heart. In his own bed"]]},
+{"id":"after","ask":"Why?","options":[["rent","For the room, and the pension"],["trap","It's what the letters were always for"],["love","So that he'd be found at home"]]}],
+"misfits":[
+{"when":{"who":"sparrow"},"beat":1,"show":"boots","text":"Sparrow brings him. He puts his boots on for him, on the wrong feet, with a carter's knot. He's done that man's street sign with *serifs*. He'd have got the boots right."},
+{"when":{"who":"rule"},"beat":1,"show":"track","text":"Miss Rule wheels him in. With a wheel that's three-eighths out of true. She'd have stopped, and mended it."},
+{"when":{"door":"walked"},"beat":0,"show":"track","text":"He walks in, through a puddle, in the rain. And there he sits, with dry soles, and there's a wheel mark where his feet ought to be."},
+{"when":{"weapon":"poison"},"beat":1,"show":"boots","text":"He eats it, and he dies in the chair. Then the blood ought to be in his feet. It's all down his back. He was lying flat."},
+{"when":{"after":"trap"},"beat":2,"show":"door","text":"Nine hundred and eleven letters, and the trap shuts. On what? He'd got one and fourpence, and it's still in his pocket."},
+{"when":{"after":"love"},"beat":2,"show":"door","text":"It's to bring him home. That's a lovely thought. So lovely that somebody's put a card in his window, and signed for his pension."}],
+"paths":{"walked":[[-1.8,0,3.2],[0.2,0,1.4],[-0.2,0,-2.4]],"cart":[[-1.8,0,3.2],[0.2,0,1.4],[-0.2,0,-2.4]]},
+"figures":{},"poses":{"sparrow":"clasp","rule":"stand","grice":"cross"},"sounds":{"rent":"page","trap":"creak","love":"put_down"},
+"beats":[{"cam":[1.9,1.8,-1.2],"look":[-0.6,0.7,2.2]},{"cam":[1.0,1.5,-1.4],"look":[-0.7,0.8,-3.4]},{"cam":[0.9,1.7,-0.6],"look":[-0.1,1.3,-5.2]}],
+"marks":{"boots":[[0.4,0.7,-2.3],[-0.6,0.15,-3.1]],"track":[[1.2,1.3,1.7],[0.5,0,0.4]],"door":[[0.5,1.5,-3.0],[0,1.2,-5.4]]},
+"fits":{"text":"Nothing argues. It's dark, and it's raining, and one wheel squeaks. He sits him in the chair, and does his boots up, and gets them wrong. He combs his hair. I hadn't expected that. Then he goes home, and he writes out a card.","do":["set recon_fits"]}}
+@hearing halcyon
+guilty grice
+words ask | I knock on number one. We all wait. It's extraordinary, but we do: we all stand there in the rain, and look at it, as if somebody might come. "Well," says Rook, in the end. "They're out."
+words wait | Not yet.
+words put | What do you put through the door?
+words done | That's everything.
+words cross | They pass %s from hand to hand, under Miss Rule's umbrella.\n\n"%s"
+words lie | Lie, kindly
+accuse grice | Mortimer Grice
+accuse sparrow | Tom Sparrow
+accuse rule | Enid Rule
+accuse nobody | "He came for his post, and he sat down."
+charge grice | moved hand motive | clean | collapse
+charge * | moved hand | wrong | open
+nocharge open
+x p_x_back | He'd lain flat for a day, and he's sitting up | grice sparrow | moved | when: note:p_back
+x p_x_boots | Clean soles, and the wrong feet | grice sparrow | moved | when: note:p_boots
+x p_x_pills | A pair of slippers, side by side | grice | moved | when: note:p_pills
+x p_x_wheel | A wheel that wobbles, twice | grice | hand | when: note:p_track; note:p_wheel
+x p_x_knot | A carter's knot | grice | hand | when: note:p_knot
+x p_x_sat | "He was sat *up*." | grice | hand | when: note:p_sat
+x p_x_paint | Post Office red | sparrow | hand | when: note:p_paint
+x p_x_let | "Room to let." Monday | grice | motive | when: note:p_let
+x p_x_pension | A dead man's signature | grice | motive | when: note:p_pension
+x p_x_letters | Nine hundred and eleven letters | sparrow | motive | when: note:p_sister
+x p_x_knew | "Please don't stop." | grice | moved | when: note:p_knew | tainted: act:picked_trunk; act:pickpocket
+q That trunk was locked. It's got my label on it. | "I opened it." Rook has to hand it back. The postman watches it go. | "You gave me the key." It passes. Nobody asks him, and he doesn't say. | "I never," says Grice, "and I've got the only one. It says TRUNK on it."
+caught note:p_let
+@outcomes
+clean | LANDLORD GETS TWO YEARS | Mr M. Grice of Bone Lane was charged yesterday with drawing the pension of Mr Aubrey Lisle, deceased, and with moving him. Mr Lisle was buried from 1, Halcyon Place. It rained. The whole of Dock Ward's second delivery was late. | In Halcyon Place he wiped his feet. | after: add k_standing 1; set k_halcyon
+collapse | LANDLORD CLEARED | Mr M. Grice has been cleared of any impropriety in the matter of Mr Aubrey Lisle. He's asked us to mention that he has a quiet room to let, with character. | In Halcyon Place he couldn't prove the obvious. | after: add k_standing -1
+wrong | POSTMAN HELD IN "PHANTOM STREET" DEATH | A postal worker has been charged over the death of Mr Aubrey Lisle, whom he'd lured to a false address with forged letters. There were nine hundred and eleven. The prosecutor read some of them out, and then he sat down for a moment. | In Halcyon Place he punished the wrong handwriting. | after: set k_wrong_jailed; set k_sparrow_jailed
+open | MR AUBREY LISLE | Mr Lisle, who engraved the city, has died at his home, 1, Halcyon Place. Readers have written to say that they can't find it. | In Halcyon Place he left it on the map. | after: set k_halcyon

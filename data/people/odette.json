@@ -1,0 +1,35 @@
+{
+ "name": "Odette Vane",
+ "voice": "",
+ "poses": [
+  "slump"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.68,
+  "skin": "#c2b0a2",
+  "age": 0.3,
+  "width": 0.96,
+  "cheek": 1.06,
+  "jaw": 1.02,
+  "nose": 1.0,
+  "hair": "bun",
+  "hair_c": "#3a2e26",
+  "brow_thick": 0.5,
+  "iris": "#5a6468",
+  "dead": true,
+  "curl": 0.5,
+  "outfit": {
+   "kind": "labcoat",
+   "color": "#ccc6b6",
+   "legs": "#2e2e30",
+   "shirt": "#ccc6b6",
+   "apron": "#b8b0a0"
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

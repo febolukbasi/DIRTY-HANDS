@@ -1,0 +1,37 @@
+{
+ "name": "Arthur Penny, Pound and Crown",
+ "voice": "",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.7,
+  "skin": "#c2b0a2",
+  "age": 0.68,
+  "width": 1.0,
+  "fat": 0.35,
+  "jaw": 0.96,
+  "nose": 1.12,
+  "hair": "sides",
+  "hair_c": "#b4aca0",
+  "brow_thick": 0.5,
+  "iris": "#5a6468",
+  "dead": true,
+  "curl": 0.6,
+  "outfit": {
+   "kind": "vest",
+   "color": "#cfc6b4",
+   "legs": "#3c3834",
+   "vest_c": "#4a5040",
+   "shirt": "#cfc6b4",
+   "tie": "#7a3a34",
+   "buttons": 6
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

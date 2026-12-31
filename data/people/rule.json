@@ -1,0 +1,36 @@
+{
+ "name": "Enid Rule",
+ "voice": "alto_dry",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.55,
+  "skin": "#d4b09c",
+  "age": 0.6,
+  "width": 0.92,
+  "cheek": 0.95,
+  "nose": 1.06,
+  "jaw": 1.08,
+  "hair": "bun",
+  "hair_c": "#7c766e",
+  "brow_thick": 0.55,
+  "iris": "#4e5a50",
+  "curl": 0.3,
+  "glasses": true,
+  "outfit": {
+   "kind": "coat",
+   "color": "#5a5442",
+   "length": 0.32,
+   "legs": "#38342c",
+   "shoes": "#2c2620",
+   "shirt": "#d2ccb8"
+  }
+ },
+ "noticed": [
+  "You're four inches out of plumb.",
+  "I don't have expressions. I have contours.",
+  "Kindly mind the tape."
+ ]
+}

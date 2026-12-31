@@ -1,0 +1,35 @@
+{
+ "name": "Elsie Crown",
+ "voice": "alto_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.62,
+  "skin": "#e0bca8",
+  "age": 0.12,
+  "width": 0.88,
+  "cheek": 1.0,
+  "nose": 0.95,
+  "jaw": 0.9,
+  "hair": "bob",
+  "hair_c": "#c09a5a",
+  "brow_thick": 0.3,
+  "iris": "#5a7a86",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "dress",
+   "color": "#26262e",
+   "length": 0.26,
+   "legs": "#2c2a2c",
+   "shoes": "#1c1a1c",
+   "collar_c": "#d8d0c0"
+  }
+ },
+ "noticed": [
+  "I borrowed it. The black. It's Dot's.",
+  "Do I look guilty? I feel as if I look it.",
+  "Oh. Sorry. Were you talking to me?"
+ ]
+}

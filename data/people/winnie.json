@@ -1,0 +1,35 @@
+{
+ "name": "Winnie Pound",
+ "voice": "alto_warm",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.54,
+  "skin": "#dcae96",
+  "age": 0.52,
+  "width": 1.14,
+  "cheek": 1.2,
+  "nose": 0.92,
+  "fat": 0.5,
+  "hair": "curls",
+  "hair_c": "#9a5a38",
+  "brow_thick": 0.35,
+  "iris": "#5a4a30",
+  "curl": 0.7,
+  "outfit": {
+   "kind": "dress",
+   "color": "#2e2a34",
+   "length": 0.28,
+   "legs": "#2c2a2c",
+   "shoes": "#1c1a1c",
+   "collar_c": "#cfc4b0"
+  }
+ },
+ "noticed": [
+  "Have I got egg on me?",
+  "You've a button loose. I could do that.",
+  "I'm all right. I'm just leaking."
+ ]
+}

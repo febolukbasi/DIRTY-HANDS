@@ -212,7 +212,7 @@ lamp 2.4,2.2,2.2 e=2.0 r=4.5
 lamp -0.9,1.4,-1.2 e=2.2 r=3.4 c=#ffcf8e
 lamp 3.2,1.9,0.0 e=1.5 r=3.5 c=#ff5a48
 lamp_ceiling 0,3.0,0.4
-sign_onair 3.95,2.35,0.0 rot=-90 id=onair
+sign_onair 3.78,2.05,0.0 rot=-90 id=onair
  name The red light
  fixed
  look ON AIR. It's off. It went off at ten, and everybody breathed out.
