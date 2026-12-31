@@ -20,6 +20,14 @@ func _ready() -> void:
 		clues(id)
 		play(id)
 	saves()
+	Sound.ambience(["sea"])
+	for f: int in 400:
+		Sound._process(1.0 / 60.0)
+	var before: int = Sound.sent
+	for f: int in 400:
+		Sound._process(1.0 / 60.0)
+	ok(before > 5 and Sound.sent == before, "a steady sound isn't sent its volume again (%d then %d)" % [before, Sound.sent])
+	Sound.ambience([])
 	ok(Perf.next_scale(0.67, 0.67, 22.0, 16.6) < 0.67, "slow frames lower the 3D size")
 	ok(Perf.next_scale(0.5, 0.67, 8.0, 16.6) > 0.5, "fast frames raise it")
 	ok(Perf.next_scale(0.5, 0.67, 40.0, 16.6) >= 0.5, "never below half")

@@ -15,6 +15,9 @@ var narrow_goal: float = 0.0
 var babble: int = 0
 var next_creak: float = 20.0
 var step_i: int = 0
+var mix_t: float = 0.0
+## How often a volume has been sent, for the tests.
+var sent: int = 0
 
 
 func _ready() -> void:
@@ -160,16 +163,30 @@ func _process(dt: float) -> void:
 	ducked = lerpf(ducked, duck_goal, 1.0 - exp(-real * 2.0))
 	narrow = lerpf(narrow, narrow_goal, 1.0 - exp(-real * 8.0))
 	low.cutoff_hz = lerpf(20000.0, 520.0, sqrt(narrow))
+	next_creak -= real
+	if next_creak < 0.0 and not amb.is_empty():
+		next_creak = randf_range(24.0, 70.0)
+		play("creak", -22.0, randf_range(0.7, 1.2))
+	mix_t += real
+	if mix_t < 1.0 / 30.0:
+		return
+	real = mix_t
+	mix_t = 0.0
 	# Melody goes first, brushes next, the bass last.
 	var cut: Dictionary = {"top": 0.05, "brush": 0.4, "bass": 0.75}
 	for k: String in stems:
 		var v: float = 1.0 - clampf((tense - float(cut[k])) * 4.0, 0.0, 1.0)
 		var goal: float = lerpf(-46.0, -11.0 - 5.0 * ducked, v)
-		(stems[k] as AudioStreamPlayer).volume_db = move_toward((stems[k] as AudioStreamPlayer).volume_db, goal, real * 26.0)
+		_toward(stems[k], goal, real * 26.0)
 	for k: String in amb:
 		var goal: float = {"clock": -17.0, "neon": -30.0, "cold_hum": -24.0, "boiler": -21.0}.get(k, -12.0)
-		(amb[k] as AudioStreamPlayer).volume_db = move_toward((amb[k] as AudioStreamPlayer).volume_db, goal, real * 30.0)
-	next_creak -= real
-	if next_creak < 0.0 and not amb.is_empty():
-		next_creak = randf_range(24.0, 70.0)
-		play("creak", -22.0, randf_range(0.7, 1.2))
+		_toward(amb[k], goal, real * 30.0)
+
+
+## Only sends a volume that has really changed. Godot swaps out a small record for each one, and very rarely its sound thread
+## reads that record as it goes (a crash seen once, 31 Dec, in about 400 runs). So: thirty times a second at most, and never for nothing.
+func _toward(p: AudioStreamPlayer, goal: float, step: float) -> void:
+	var v: float = move_toward(p.volume_db, goal, step)
+	if absf(v - p.volume_db) > 0.02:
+		p.volume_db = v
+		sent += 1
