@@ -383,7 +383,7 @@
    "maybe": true,
    "details": {
     "head": {
-     "say": "Dr Verrall, with his bag. He's calling on somebody. The curtain moves, and the door's opened before he's knocked."
+     "say": "Dr Verrall. He's calling on somebody. He's checked his watch twice, the way they do before they tell you."
     }
    },
    "when": "k_verrall_free"
@@ -402,7 +402,7 @@
    "maybe": true,
    "details": {
     "head": {
-     "say": "Mrs Tull. She's got a small suitcase and a big hat. She isn't waiting for anybody."
+     "say": "Mrs Tull. She's out by herself, after dark, with nowhere she has to be. She keeps smiling at gates."
     }
    },
    "when": "k_coral_friend"

@@ -588,13 +588,13 @@ person pip pockets -2.6,3.6 yaw=180
  hand_l Fingerless gloves. The ink's gone into the prints; she could be booked by leaning on the desk.
 person scald stand 27,5.1 yaw=180 still=true maybe=true
  when k_scald_free
- head Mr Scald. He's reading a menu in somebody's window. He lifts his hat to me, a good deal higher than he needs to.
-person thorne clasp -31,-4.9 yaw=0 still=true maybe=true
+ head Mr Scald. He looks me up and down, as if I'd been brought to the table.
+person thorne clasp -29.4,-4.9 yaw=0 still=true maybe=true
  when k_thorne_free
  head Mr Thorne. He's waiting for a tram, like anybody would. He's got the whole stop to himself.
 person fray clasp -12,5.1 yaw=180 still=true maybe=true
  when k_fray_friend
- head Miss Fray. She's talking to a tram driver. He's leaning out of the cab, with the bell going behind him, and he's waiting.
+ head Miss Fray. She says good evening. It takes as long as it takes, and I've got all night.
 @scene station
 name Constitution Street
 ambience rain_window
@@ -767,7 +767,7 @@ person dace stand 12,2.4 yaw=180 still=true maybe=true
  head Mr Dace. He's by himself, and his lips are moving. He's counting something in.
 person kit clasp 21,-3.4 yaw=90 still=true maybe=true
  when k_kit_friend
- head Kit Fennel, with a cake box. He's holding it level, with both hands. He's been asked to somebody's tea.
+ head Kit Fennel. He's been asked to somebody's tea. He's an hour early, and he's wiped his shoes.
 @scene larks_hill
 name Larks Hill
 ambience rain_street
@@ -831,7 +831,7 @@ person corn pockets -9,3.9 yaw=180 still=true maybe=true
  head Mr Yarrow. He's looking at the hedges, as if he were adding them up. Something goes past his ear, and he jumps.
 person verrall stand 9,-3.8 yaw=0 still=true maybe=true
  when k_verrall_free
- head Dr Verrall, with his bag. He's calling on somebody. The curtain moves, and the door's opened before he's knocked.
+ head Dr Verrall. He's calling on somebody. He's checked his watch twice, the way they do before they tell you.
 person coral clasp 21,-3.8 yaw=0 still=true maybe=true
  when k_coral_friend
- head Mrs Tull. She's got a small suitcase and a big hat. She isn't waiting for anybody.
+ head Mrs Tull. She's out by herself, after dark, with nowhere she has to be. She keeps smiling at gates.

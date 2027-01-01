@@ -24,6 +24,7 @@ func _ready() -> void:
 	witnesses()
 	asks()
 	news()
+	confession()
 	lives()
 	Sound.ambience(["sea"])
 	for f: int in 400:
@@ -119,6 +120,47 @@ func play(id: String) -> void:
 		ok(seen.has(o), "%s: outcome %s never reached" % [id, o])
 	for n: String in c["notes"]:
 		ok(notes.has(n), "%s: note %s never written by any run" % [id, n])
+	for who: String in c.get("talk", {}):
+		for t: Dictionary in c["talk"][who].get("topics", []):
+			_offer(t, "%s asks %s %s" % [id, who, t["id"]])
+			for k: int in (t.get("choices", []) as Array).size():
+				_offer(t["choices"][k], "%s asks %s %s/%d" % [id, who, t["id"], k])
+	for e: Dictionary in c.get("hearing", {}).get("exhibits", []):
+		_offer(e, "%s exhibit %s" % [id, e["id"]])
+	for sc: String in scenes_of(c):
+		for p: Dictionary in DB.scenes[sc]["props"]:
+			if (p.get("x", {}) as Dictionary).has("use"):
+				_offer(p["x"]["use"], "%s uses %s in %s" % [id, p.get("id", ""), sc])
+
+
+## The bot goes straight to the verdict when it gets to court, and hasn't the patience for the trap. drive.gd and confession() do these.
+const BY_HAND: PackedStringArray = ["asks poole job", "asks poole cushion", "uses docket in court", "asks bunny sprung", "exhibit x_confession", "uses strap_on in morgue"]
+
+
+## Three things she can't explain, and a dead man with a pulse.
+func confession() -> void:
+	var c: Dictionary = DB.cases["house_arrest"]
+	var st: StateData = StateData.new()
+	st.begin_case("house_arrest", c)
+	for n: String in ["h_wrist", "h_nell_voice", "h_crumbs"]:
+		st.write_note(n)
+	for d: Dictionary in c["conclusions"]:
+		if d["id"] == "iris_here":
+			st.believe(d["question"], "iris_here")
+	st.flags["body_moved"] = true
+	Talk.new("inez", c, st).ask("trap")
+	var t: Talk = Talk.new("iris", c, st)
+	for n: String in st.notes.keys():
+		t.show(n)
+	t.ask("alive")
+	ok(Talk.new("bunny", c, st).topics().any(func(q: Dictionary) -> bool: return q["id"] == "sprung"), "Bunny tells how the trap went")
+	t.ask("charge")
+	ok(st.flags.has("iris_confessed") and Hearing.new(c, st).available().any(func(e: Dictionary) -> bool: return e["id"] == "x_confession"), "a confession can be earned")
+
+
+## Anything that waits for something from another case can't be seen from inside this one.
+func _offer(d: Dictionary, what: String) -> void:
+	ok(Bot.offered.has(what) or Array(BY_HAND).any(func(x: String) -> bool: return what == "house_arrest " + x) or "k_" in JSON.stringify(d.get("when")), "nobody's ever offered: " + what)
 
 
 func saves() -> void:

@@ -8,6 +8,8 @@ var id: String
 var style: int = 0
 var scene: String = ""
 var fresh: bool = true
+## Everything any player was ever offered: questions, answers, things to use, exhibits.
+static var offered: Dictionary = {}
 ## Things this player would never do, as fragments of effects.
 var shun: Array[String] = []
 
@@ -135,6 +137,8 @@ func step(i: int) -> void:
 func handle(p: Dictionary, _i: int) -> void:
 	var x: Dictionary = p["x"]
 	st.flags["held_" + str(p.get("id", ""))] = true
+	if x.has("use") and chk(x["use"].get("show_when")) and chk(x["use"].get("when")):
+		offered["%s uses %s in %s" % [id, p.get("id", ""), scene]] = true
 	for t: Dictionary in x.get("details", []):
 		if randf() < 0.5:
 			note(t)
@@ -175,6 +179,11 @@ func talk(who: String) -> void:
 		if t.lawyered() or st.outcome != "":
 			break
 		var ts: Array[Dictionary] = t.topics().filter(func(q: Dictionary) -> bool: return q.has("choices") or not never(q.get("lines", [])))
+		for o: Dictionary in ts:
+			offered["%s asks %s %s" % [id, who, o["id"]]] = true
+			for k: int in (o.get("choices", []) as Array).size():
+				if chk(o["choices"][k].get("when")):
+					offered["%s asks %s %s/%d" % [id, who, o["id"], k]] = true
 		if ts.is_empty():
 			break
 		var q: Dictionary = ts.pick_random()
@@ -233,6 +242,7 @@ func hear() -> void:
 		if c["hearing"].has("guilty"):
 			h.accused = c["hearing"]["guilty"]
 	for e: Dictionary in h.available():
+		offered["%s exhibit %s" % [id, e["id"]]] = true
 		h.submitted.append(e["id"])
 	for x: String in h.challenged():
 		h.answer(x, ["truth", "lie", "deflect"].pick_random())

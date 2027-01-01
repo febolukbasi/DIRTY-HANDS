@@ -1381,7 +1381,7 @@
    "maybe": true,
    "details": {
     "head": {
-     "say": "Mr Scald. He's reading a menu in somebody's window. He lifts his hat to me, a good deal higher than he needs to."
+     "say": "Mr Scald. He looks me up and down, as if I'd been brought to the table."
     }
    },
    "when": "k_scald_free"
@@ -1390,7 +1390,7 @@
    "who": "thorne",
    "pose": "clasp",
    "at": [
-    -31.0,
+    -29.4,
     0,
     -4.9
    ],
@@ -1419,7 +1419,7 @@
    "maybe": true,
    "details": {
     "head": {
-     "say": "Miss Fray. She's talking to a tram driver. He's leaning out of the cab, with the bell going behind him, and he's waiting."
+     "say": "Miss Fray. She says good evening. It takes as long as it takes, and I've got all night."
     }
    },
    "when": "k_fray_friend"
