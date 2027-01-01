@@ -169,7 +169,8 @@
       "act read_file",
       "set k_seen_inez_file",
       "time 1"
-     ]
+     ],
+     "say": "It's a list of dates, in pencil. They're the nights I told her I was at home. Beside each one there's a time, and where I really was. The last line has a date and nothing after it. She's left room."
     }
    }
   },

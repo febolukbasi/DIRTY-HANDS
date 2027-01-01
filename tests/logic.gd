@@ -20,6 +20,7 @@ func _ready() -> void:
 		clues(id)
 		play(id)
 	saves()
+	opens()
 	replay()
 	witnesses()
 	asks()
@@ -170,6 +171,15 @@ func confession() -> void:
 ## Anything that waits for something from another case can't be seen from inside this one.
 func _offer(d: Dictionary, what: String) -> void:
 	ok(Bot.offered.has(what) or Array(BY_HAND).any(func(x: String) -> bool: return what == "house_arrest " + x) or "k_" in JSON.stringify(d.get("when")), "nobody's ever offered: " + what)
+
+
+## Whatever you open shows you something.
+func opens() -> void:
+	for sc: String in DB.scenes:
+		for p: Dictionary in DB.scenes[sc]["props"]:
+			var o: Dictionary = (p.get("x", {}) as Dictionary).get("open", {})
+			if not o.is_empty():
+				ok(o.has("say") or o.has("note") or JSON.stringify(o.get("do", [])).contains("goto "), "%s: %s has something in it" % [sc, p.get("id", p["m"])])
 
 
 func saves() -> void:
