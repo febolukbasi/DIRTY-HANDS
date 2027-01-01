@@ -140,3 +140,14 @@ All tests pass. Every case is in the tray, in SPOILERS.md and has an ending for 
 ## Depth
 Every smaller case got a second round of questions on 1 Jan (about ten each): what suspects say about each other, and more small slips. They now hold 7-10 minutes of talk each, up from 4-6. With the searching, theory and hearing that is probably 15-30 minutes, which is a guess: nobody has timed one. If a real playthrough runs short of 20, the next things to add are a second conversation after the key clue, and one more thing to do by hand.
 
+
+## Missing from the brief (found 1 Jan, in build order)
+- [ ] Steal a body, drive it in the passenger seat, talk past a checkpoint (the road: `scripts/play/road.gd`)
+- [ ] Search a stomach for a swallowed key
+- [ ] Impersonate a priest
+- [ ] Blackmail somebody
+- [ ] Plant evidence in more places (`method plant` exists)
+- [ ] More talk in ch5
+- [ ] Daily routines for people in the hub places
+- [ ] Baked lighting, if High lags on the player's PC
+Extras, only after those: helped or ruined people return as witnesses; the rival's column; harder replay; photo mode.
