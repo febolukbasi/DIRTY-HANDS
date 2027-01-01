@@ -384,7 +384,7 @@
    "aim": true,
    "when": [
     "k_ch2",
-    "!k_ch8"
+    "!k_the_end"
    ],
    "x": {
     "name": "A chair, at the end of the pier",

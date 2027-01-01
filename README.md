@@ -23,6 +23,8 @@ A first-person detective game. Vesper, a coastal city where it rains. You are Si
 | Pause, at any time, cutscenes too | Esc | Start |
 | Quick save, quick load | F5, F9 | |
 
+The game also saves itself when you arrive somewhere and every two minutes while you walk about. That save is kept apart from your own.
+
 Nothing tells you what matters. Look closely, write it down, then tick notes against each other in the notebook. Crouching behind someone and touching them is a different sort of conversation.
 
 ## What exists
