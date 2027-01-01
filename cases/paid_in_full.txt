@@ -261,9 +261,15 @@ stove 2.1,0,-3.2 rot=-40 id=stove
 desk 2.0,0,1.6 rot=-30
 d_cabinet -2.3,0,0.4 rot=90 id=drawer
  name Quirk's drawer
- look Rent books, a pistol with no cartridges, and a death certificate folded small, for a woman buried in 1931.
- open Open it | note p_cert
+ look It's locked. There are fresh scratches round the keyhole, and they're not very good ones.
+ lock 5 | set drawer_open; act forced_drawer; method breakin 1
+ use Send for Bunny to find the key, properly, at the morgue. It takes him most of the morning | when: !drawer_open; saw_chain | do: set drawer_open; time 90 | say: It comes back in an envelope, washed. "He'd swallowed it, dear boy! With a *mint*!"
+ open Look under the rent books: Rent books, a pistol with no cartridges, and a death certificate folded small. | note p_cert | when: drawer_open
 safe_x -2.2,0,-1.6 rot=80
+satchel 1.0,0,-0.7 rot=30 id=bunnybag
+ name Bunny's other bag
+ look Long gloves, a rubber apron, something like a grapefruit knife, and half a pork pie in the same wrapping.
+ use Go and get the key out of Mr Quirk myself: You go in under the ribs, and you don't think about it, and it's warmer than you'd expect of a moneylender. Chops. Peas. A great many peas. He didn't chew. Then something with teeth on it. "Is that hygienic?" says Dr Verrall, and nobody answers him. | when: !drawer_open; saw_chain | do: set drawer_open; act searched_stomach; method cruelty 1; time 8
 bolt_shelf 2.74,1.5,-0.6 rot=-90
 chair_wood 0,0,-0.4 rot=0
 d_inkwell 1.0,1.12,-1.5 rot=20
@@ -275,7 +281,7 @@ bin 1.8,0,3.4 rot=-20 id=alleybin
  look Ash, a cabbage, and a dress glove for a left hand, in kid, with violet ink on the forefinger.
  open Go through it | note p_glove
 person quirk slump 0,-1.0 yaw=0 look_at_player=false head_turn=0,0.1,0
- head note p_body
+ head An inch of watch chain is hanging out of the corner of his mouth. There's nothing on the end of it, this end. | do: set saw_chain
  hand_r His own hand is open on the counter, palm up, as though he were still waiting to be paid.
 person verrall stand 1.6,0.6 yaw=-150
  hand_l There's violet ink on the forefinger of his left hand, and he's wearing one glove. Only one.
@@ -353,7 +359,9 @@ charge verrall | spared hand motive | clean | collapse
 charge * | spared hand | wrong | open
 nocharge open
 x p_x_one | One page not marked | verrall tench | spared | when: note:p_one
-x p_x_cert | A certificate for a woman seen in Margate | verrall | spared | when: note:p_cert
+x p_x_cert | A certificate for a woman seen in Margate | verrall | spared | when: note:p_cert | tainted: act:forced_drawer / act:searched_stomach
+q And how was that drawer opened? It was locked when the constable came. | "Not with permission." Pryor lets that lie there for a while, and then he asks to see my sleeves. The certificate goes back in its envelope. | "With the key." Which is true, and nobody asks where I found the key, and Bunny looks at the ceiling | "With the key," I say. "The key was *in the deceased*," says Pryor. "I have it from the surgeon"
+caught act:searched_stomach
 x p_x_verrall | Two hundred and twelve pounds, going up | verrall | spared | when: note:p_verrall
 x p_x_glove | A left glove, with violet ink on the forefinger | verrall | hand | when: note:p_glove | tainted: act:pickpocket
 q You took the key out of my coat. | "I went through his pockets." The key goes back across the counter and Pryor writes something down twice. | "He had it out, turning it over." It stands. | "He never had it out," says Pryor. "My client has had his hands in front of him since he came in."

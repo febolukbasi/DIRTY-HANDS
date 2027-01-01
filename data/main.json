@@ -444,6 +444,10 @@
    "t": "He was briefly ordained, at a funeral, without the knowledge of the Church."
   },
   {
+   "when": "act:searched_stomach",
+   "t": "He knew what one moneylender had for supper, and could not afterwards look at a pea."
+  },
+  {
    "when": "act:blackmailed",
    "t": "He once made a tram conductress cry over one and ninepence."
   },

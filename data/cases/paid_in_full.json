@@ -500,7 +500,20 @@
     "proves": [
      "spared"
     ],
-    "when": "note:p_cert"
+    "when": "note:p_cert",
+    "tainted_when": {
+     "any": [
+      "act:forced_drawer",
+      "act:searched_stomach"
+     ]
+    },
+    "challenge": {
+     "q": "And how was that drawer opened? It was locked when the constable came.",
+     "truth": "\"Not with permission.\" Pryor lets that lie there for a while, and then he asks to see my sleeves. The certificate goes back in its envelope.",
+     "lie": "\"With the key.\" Which is true, and nobody asks where I found the key, and Bunny looks at the ceiling",
+     "caught": "\"With the key,\" I say. \"The key was *in the deceased*,\" says Pryor. \"I have it from the surgeon\"",
+     "caught_when": "act:searched_stomach"
+    }
    },
    {
     "id": "p_x_verrall",

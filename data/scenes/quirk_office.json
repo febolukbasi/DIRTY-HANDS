@@ -229,10 +229,32 @@
    "id": "drawer",
    "x": {
     "name": "Quirk's drawer",
-    "look": "Rent books, a pistol with no cartridges, and a death certificate folded small, for a woman buried in 1931.",
+    "look": "It's locked. There are fresh scratches round the keyhole, and they're not very good ones.",
+    "lock": {
+     "pins": 5,
+     "do": [
+      "set drawer_open",
+      "act forced_drawer",
+      "method breakin 1"
+     ]
+    },
+    "use": {
+     "label": "Send for Bunny to find the key, properly, at the morgue. It takes him most of the morning",
+     "do": [
+      "set drawer_open",
+      "time 90"
+     ],
+     "say": "silas: It comes back in an envelope, washed. \"He'd swallowed it, dear boy! With a *mint*!\"",
+     "show_when": [
+      "!drawer_open",
+      "saw_chain"
+     ]
+    },
     "open": {
-     "label": "Open it",
-     "note": "p_cert"
+     "label": "Look under the rent books",
+     "say": "Rent books, a pistol with no cartridges, and a death certificate folded small.",
+     "note": "p_cert",
+     "when": "drawer_open"
     }
    }
   },
@@ -244,6 +266,34 @@
     -1.6
    ],
    "rot": 80.0
+  },
+  {
+   "m": "satchel",
+   "at": [
+    1.0,
+    0.0,
+    -0.7
+   ],
+   "rot": 30.0,
+   "id": "bunnybag",
+   "x": {
+    "name": "Bunny's other bag",
+    "look": "Long gloves, a rubber apron, something like a grapefruit knife, and half a pork pie in the same wrapping.",
+    "use": {
+     "label": "Go and get the key out of Mr Quirk myself",
+     "say": "silas: You go in under the ribs, and you don't think about it, and it's warmer than you'd expect of a moneylender. Chops. Peas. A great many peas. He didn't chew. Then something with teeth on it. \"Is that hygienic?\" says Dr Verrall, and nobody answers him.",
+     "do": [
+      "set drawer_open",
+      "act searched_stomach",
+      "method cruelty 1",
+      "time 8"
+     ],
+     "show_when": [
+      "!drawer_open",
+      "saw_chain"
+     ]
+    }
+   }
   },
   {
    "m": "bolt_shelf",
@@ -335,7 +385,10 @@
    ],
    "details": {
     "head": {
-     "note": "p_body"
+     "say": "An inch of watch chain is hanging out of the corner of his mouth. There's nothing on the end of it, this end.",
+     "do": [
+      "set saw_chain"
+     ]
     },
     "hand_r": {
      "say": "His own hand is open on the counter, palm up, as though he were still waiting to be paid."
