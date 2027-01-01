@@ -13,6 +13,7 @@ var showers: Array[GPUParticles3D] = []
 var flickers: Array[Light3D] = []
 var casters: Array[Light3D] = []
 var shade_t: float = 0.0
+var eased: int = 0
 var water: MeshInstance3D
 var data: Dictionary
 var dressing: Dressing
@@ -131,6 +132,8 @@ func quality(p: int) -> void:
 ## What goes, one more at each step, when a card can't keep up even at the lowest 3D size. The cheapest to lose go first.
 func ease(p: int, step: int) -> void:
 	quality(p)
+	eased = step
+	shade_t = 0.0
 	if step >= 1:
 		env.ssil_enabled = false
 	if step >= 2:
@@ -311,6 +314,8 @@ func follow(eye: Vector3) -> void:
 func shade(dt: float, eye: Vector3) -> void:
 	shade_t -= dt
 	var most: int = [3, 4, 6, 99][clampi(int(Settings.g("preset")), 0, 3)]
+	if eased > 0:
+		most = maxi(2, mini(most, 6) - eased)
 	if shade_t > 0.0:
 		return
 	shade_t = 0.5

@@ -57,6 +57,7 @@ Every new case needs what the first twelve have: three clues per conclusion, a s
 Done 31 Dec: people models halved (292 to about 150 MB; no visible change), textures compressed with mipmaps (about 510 to 170 MB on the card), places load in the background, shadow budget per preset, still faces and people behind you cost less. Godot already draws repeated props together, so O4 isn't needed.
 **Measured 31 Dec, without a graphics card.** `tests/cpu.tscn`: scripts and physics take under 0.6 ms a frame in all 64 places (16.6 is the budget). `tests/budget.tscn`: from the door, the street is about 235 draw calls and 214k triangles plus as much again in shadows; station, agency and apartment are lighter. So geometry and scripts aren't the risk; the lighting effects are (SDFGI, reflections, fog, soft shadows).
 What the game does about that: it lowers the 3D size first, and if half size isn't enough it gives up effects one at a time (`Builder.ease`, `Perf.next_ease`). The frame counter shows how many are off.
+**All 90 places counted 1 Jan (High):** at most 212k triangles, and under 950 draw calls with shadows everywhere but the laundry (1,890, seven lamps over one room and a car). Graphics memory about 250 MB and flat from place to place. When a card can't keep up, the farthest lamps now stop casting shadows too.
 Frame rate has still never been measured on a real graphics card. "Measure this room" in the laundry, the street and the train platform will tell us.
 Still open: O7 baked light, O8 city in blocks. The rest is done or turned out not to be needed.
 
