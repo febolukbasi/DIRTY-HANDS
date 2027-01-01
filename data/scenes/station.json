@@ -501,7 +501,11 @@
     "chest": {
      "say": "A stain on the tie, in the shape of lunch at his desk."
     }
-   }
+   },
+   "when": [
+    "time>=8:00",
+    "time<21:00"
+   ]
   },
   {
    "who": "odile",
@@ -517,7 +521,11 @@
     "hand_r": {
      "say": "Silver nitrate. Black to the second knuckle, and she's proud of it."
     }
-   }
+   },
+   "when": [
+    "time>=9:00",
+    "time<18:00"
+   ]
   },
   {
    "who": "mara",
@@ -536,7 +544,11 @@
     "hand_l": {
      "say": "Ink, still. Everyone else has gone over to ribbon."
     }
-   }
+   },
+   "when": [
+    "time>=10:00",
+    "time<19:00"
+   ]
   }
  ],
  "on_enter": [

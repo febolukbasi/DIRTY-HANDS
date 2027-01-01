@@ -1328,6 +1328,27 @@
    ]
   },
   {
+   "who": "mara",
+   "pose": "cross",
+   "at": [
+    11.0,
+    0,
+    -4.9
+   ],
+   "look_at_player": true,
+   "yaw": 0.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "She's outside the Exchange with a notebook, pretending to wait for a tram."
+    }
+   },
+   "when": [
+    "time>=19:00",
+    "time<23:30"
+   ]
+  },
+  {
    "who": "pip",
    "pose": "pockets",
    "at": [

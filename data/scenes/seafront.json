@@ -425,6 +425,27 @@
  ],
  "people": [
   {
+   "who": "odile",
+   "pose": "cross",
+   "at": [
+    6.0,
+    0,
+    -3.3
+   ],
+   "look_at_player": true,
+   "yaw": 180.0,
+   "still": true,
+   "details": {
+    "head": {
+     "say": "She's photographing the sea. She says that it's the only one who doesn't ask to see it after."
+    }
+   },
+   "when": [
+    "time>=18:00",
+    "time<23:00"
+   ]
+  },
+  {
    "who": "wilf",
    "pose": "clasp",
    "at": [

@@ -42,6 +42,7 @@ Nothing tells you what matters. Look closely, write it down, then tick notes aga
 - [x] Real wood, cloth, plaster, brick and cobble textures (CC0 photos in the game's own colours)
 - [x] Silas's own hands: holding, reaching, writing, knocking, lock picks, crowbar, saw, steering wheel
 - [x] People walk about, turn to you, and use their hands when they talk
+- [x] Crossing the line: picked locks and pockets, planted evidence, blackmail, a borrowed cassock, a stolen body and a checkpoint, and worse. There is nearly always a cleaner way
 - [x] Staged theories in every small case
 - [x] Set dressing: small things, furniture and wear in every room and street
 - [x] The city: Constitution Street, the seafront and Larks Hill, with traffic, walkers, day and night, and changing weather

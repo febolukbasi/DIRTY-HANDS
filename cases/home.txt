@@ -490,6 +490,9 @@ person gil clasp -38,4.7 yaw=90 still=true
  when time>=7:00; time<23:30; !k_gil_jailed
  head He's looking at the pavement. He's never once found anything, and he's never once stopped.
  hand_l Pennies. He's turning them over.
+person mara cross 11,-4.9 yaw=0 still=true
+ when time>=19:00; time<23:30
+ head She's outside the Exchange with a notebook, pretending to wait for a tram.
 person pip pockets -2.6,3.6 yaw=180
  head Weather, mostly. She's got a laugh line for every edition.
  hand_l Fingerless gloves. The ink's gone into the prints; she could be booked by leaning on the desk.
@@ -559,12 +562,15 @@ person inez pockets -0.35,-0.9 yaw=20
  head She's cut her own fringe again. It's level. It's always level.
  chest Two notebooks, one coat. I'd only ever give a person like that one lie at a time.
 person holloway stand 2.75,-2.3 yaw=-10
+ when time>=8:00; time<21:00
  head He shaves twice a day. The second time is for the mayor.
  hand_l A signet ring turned inward. He doesn't want whoever gave it to him to see where he is.
  chest A stain on the tie, in the shape of lunch at his desk.
 person odile cross 2.4,1.3 yaw=-110
+ when time>=9:00; time<18:00
  hand_r Silver nitrate. Black to the second knuckle, and she's proud of it.
 person mara cross -1.9,2.2 yaw=70
+ when time>=10:00; time<19:00
  head She's put her glasses in her hair and is about to look for them.
  hand_l Ink, still. Everyone else has gone over to ribbon.
 @scene seafront
@@ -642,6 +648,9 @@ signpost 29.6,0.07,3.8 rot=180 id=sign_back
  look CITY CENTRE. It's got an arrow, and someone's drawn a face on it.
  use Drive back to Constitution Street | do: time 12; goto street | sound: car_door
 car 28.2,0,0.6 rot=180
+person odile cross 6,-3.3 yaw=180 still=true
+ when time>=18:00; time<23:00
+ head She's photographing the sea. She says that it's the only one who doesn't ask to see it after.
 person wilf clasp -16,-3.4 yaw=90 still=true
  when time>=6:00; time<20:30
  head He's walking up and down. He's been told to by a doctor, and he's furious.
