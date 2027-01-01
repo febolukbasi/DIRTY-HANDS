@@ -1,0 +1,604 @@
+{
+ "notes": {
+  "o_body": "Culme's at the foot of the cellar steps, on his back, with the wound on the top of his head. A man who falls downstairs doesn't land on the top of his head and then roll over to be comfortable.",
+  "o_mallet": "The bung mallet's on its hook, and it's clean. Everything else in the cellar has a year of dust on it.",
+  "o_five": "Five regulars, and five statements. Left at five to ten, at ten, at two minutes past, at five past, at ten past. Every one of them says the bar was empty and he said good night to nobody.",
+  "o_doors": "The bar's not one room. There's the snug, the yard, the gents, and the cellar passage. You could have four people in this pub and swear it was empty.",
+  "o_fast": "There's a pencil mark inside the clock case, ten minutes ahead of the hour, worn shiny. Culme put it on every night at nine, to get them out by ten.",
+  "o_right": "The bar clock agrees with the wireless to the minute. Nobody's touched it since last night, they say. Then who put it right?",
+  "o_bolts": "The front door was bolted top and bottom from the inside. Culme shot the bolts at a quarter past by the bar clock, the same as ever. The constable had to break a window.",
+  "o_hatch": "The barrel hatch to the lane is shut, and the bolt's drawn. It can only be bolted from in here.",
+  "o_knees": "Coal dust and wet straw on the hatch ladder, and a clean stripe down the middle of the rungs where somebody went up it in good trousers.",
+  "o_watch": "Eustace Ruddle carries a railway watch and sets it by the noon gun. It's right to the second. He's the only man in the Perpetual who never looks up at the clock.",
+  "o_tenpast": "Ruddle says he left at ten past ten. The others go by the bar clock. If his watch is true, the bar clock said twenty past, and the bolts had been shot for five minutes.",
+  "o_tin": "The Christmas club tin's behind the bar. It should have fifty-eight pounds in it. It's got a button, and a note in Culme's hand: \"Owe tin 58.\"",
+  "o_treasurer": "The club card on the wall: \"Treasurer, E. Ruddle. Every penny accounted for.\" Fourteen years running, and underlined by somebody different each year.",
+  "o_minute": "\"I can't abide a wrong clock,\" said Ruddle. \"I'd get up in the night.\" He said it to the clock.",
+  "g_sixth": "Six glasses were used after nine. Five are dirty. The sixth's been washed, dried and stood upside down on the corner table, and the chair's been drawn out to face the bar. None of the five remembers anybody sitting there."
+ },
+ "conclusions": [
+  {
+   "id": "allfive",
+   "question": "time",
+   "statement": "They're all telling the truth. Each of them found it empty, and each of them read the time off a clock that was wrong.",
+   "from": [
+    "o_five",
+    "o_doors",
+    "o_fast",
+    "o_bolts"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "liar",
+   "question": "time",
+   "statement": "Four of them are lying, and they've agreed on it.",
+   "from": [
+    "o_five",
+    "o_tin"
+   ]
+  },
+  {
+   "id": "inside",
+   "question": "way",
+   "statement": "Somebody was still in here when the bolts were shot, and he went out by the barrel hatch, and couldn't bolt it behind him.",
+   "from": [
+    "o_tenpast",
+    "o_bolts",
+    "o_hatch",
+    "o_knees",
+    "o_watch"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "fell",
+   "question": "way",
+   "statement": "Nobody. The doors were bolted, he'd been drinking, and he fell down his own stairs.",
+   "from": [
+    "o_body",
+    "o_bolts"
+   ]
+  },
+  {
+   "id": "ruddle",
+   "question": "who",
+   "statement": "Eustace Ruddle. He'd kept that street's money for fourteen years, and Culme had drunk it. And he put the clock right on his way out.",
+   "from": [
+    "o_tenpast",
+    "o_right",
+    "o_tin",
+    "o_treasurer",
+    "o_minute",
+    "o_watch"
+   ],
+   "true": true,
+   "essential": true
+  },
+  {
+   "id": "peg",
+   "question": "who",
+   "statement": "Peg Culme. It's her stairs, her husband, and her Christmas.",
+   "from": [
+    "o_body",
+    "o_tin"
+   ]
+  }
+ ],
+ "hints": {
+  "time": [
+   "inez: Don't ask which of them's lying. Ask what they were all looking at.",
+   "inez: Open the clock."
+  ],
+  "way": [
+   "inez: The front was bolted from the inside. So count the other ways out, and see which of them isn't.",
+   "inez: There's one bolt in this building that's drawn."
+  ],
+  "who": [
+   "inez: Four of them say what the clock said. One of them says what the time was.",
+   "inez: Somebody mended something last night. Who couldn't have left it alone?"
+  ],
+  "none": [
+   "inez: Get all five times and write them down. Then find out where each of them got it."
+  ]
+ },
+ "report": {
+  "allfive": "inez: Five honest men and one dishonest clock.",
+  "liar": "inez: They can't agree on whose round it is.",
+  "inside": "inez: Then he stood in the dark and heard the bolts go home.",
+  "fell": "inez: On the top of his head, and then he turned over.",
+  "ruddle": "inez: He'd killed a man, and he stopped to correct the clock.",
+  "peg": "inez: She was asleep over the shop at her mother's, with her mother."
+ },
+ "outcomes": {
+  "clean": {
+   "title": "RAILWAYMAN CHARGED OVER DEATH OF LANDLORD",
+   "press": "Mr Eustace Ruddle, 71, retired guard, has been charged over the death of Mr Bartholomew Culme of the Perpetual. He asked the constable to note the time. The street has since filled the Christmas club tin itself. It came to sixty-one pounds, and nobody will say who put in the extra three.",
+   "line": "At the Perpetual he believed all five of them.",
+   "after": [
+    "add k_standing 1",
+    "set k_ruddle_charged"
+   ]
+  },
+  "collapse": {
+   "title": "NO CASE OVER CELLAR DEATH",
+   "press": "Proceedings against Mr Eustace Ruddle have been discontinued. He has resigned as treasurer, and the club has declined to accept it. The bar clock at the Perpetual is now correct at all hours, and the regulars say they've never been so late home.",
+   "line": "At the Perpetual he had the time, and not the proof.",
+   "after": [
+    "add k_standing -1",
+    "set k_ruddle_free"
+   ]
+  },
+  "wrong": {
+   "title": "ARREST AT THE PERPETUAL",
+   "press": "A woman has been charged over the death of Mr Bartholomew Culme at his public house in Cooper's Lane. Mr E. Ruddle, treasurer of the Christmas club, has written to the police twice, giving a time, and has had no reply.",
+   "line": "At the Perpetual he took the wrong one at closing.",
+   "after": [
+    "set k_wrong_jailed",
+    "set k_ruddle_free"
+   ]
+  },
+  "open": {
+   "title": "LANDLORD FELL, SAYS CORONER",
+   "press": "Mr Bartholomew Culme of the Perpetual died after a fall in his cellar. Five regulars attended the inquest and each asked to be recorded as the last to see him.",
+   "line": "At the Perpetual he let it go at a fall.",
+   "after": [
+    "set k_ruddle_free"
+   ]
+  }
+ },
+ "travel": [],
+ "events": [],
+ "contradictions": [],
+ "talk_cost": 2,
+ "rate": {
+  "slow": 40,
+  "fast": 40
+ },
+ "title": "Last Orders",
+ "subtitle": "The Perpetual, Cooper's Lane",
+ "clock": "11:20",
+ "card": "Barty Culme was found this morning at the foot of his own cellar steps. Five people were in his pub last night. All five say they were the last to leave, and all five are cross about it.",
+ "start_scene": "perpetual_bar",
+ "recon": {
+  "scene": "perpetual_cellar",
+  "truth": {
+   "who": "ruddle",
+   "weapon": "mallet",
+   "door": "hatch",
+   "after": "clock"
+  },
+  "slots": [
+   {
+    "id": "who",
+    "ask": "Who was down here with him?",
+    "options": [
+     [
+      "ruddle",
+      "Eustace Ruddle"
+     ],
+     [
+      "peg",
+      "Peg Culme"
+     ],
+     [
+      "ivy",
+      "Ivy Mott"
+     ]
+    ]
+   },
+   {
+    "id": "weapon",
+    "ask": "What did it?",
+    "options": [
+     [
+      "stairs",
+      "The stairs did it"
+     ],
+     [
+      "mallet",
+      "The bung mallet"
+     ]
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "How did they get out?",
+    "options": [
+     [
+      "hatch",
+      "Up the ladder and out of the hatch"
+     ],
+     [
+      "front",
+      "Out by the front door"
+     ]
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "What did they do first?",
+    "options": [
+     [
+      "clock",
+      "They put the bar clock right"
+     ],
+     [
+      "tin",
+      "They took the money from the tin"
+     ],
+     [
+      "nothing",
+      "Nothing. They ran"
+     ]
+    ]
+   }
+  ],
+  "misfits": [
+   {
+    "when": {
+     "who": "peg"
+    },
+    "beat": 0,
+    "show": "steps",
+    "text": "Peg comes down the steps. She was a mile away, asleep in the same bed as her mother, who's got a chest and didn't sleep at all."
+   },
+   {
+    "when": {
+     "who": "ivy"
+    },
+    "beat": 0,
+    "show": "steps",
+    "text": "Ivy comes down. But she heard the bolts go, bang, bang, with her hand on her own kettle, and Culme shot those bolts himself."
+   },
+   {
+    "when": {
+     "weapon": "stairs"
+    },
+    "beat": 1,
+    "show": "body",
+    "text": "He falls. He lands on the top of his head, and then he turns over on his back, and somebody washes the mallet."
+   },
+   {
+    "when": {
+     "door": "front"
+    },
+    "beat": 2,
+    "show": "hatch",
+    "text": "Out by the front. It was bolted top and bottom from the inside, and the man who bolted it was lying down here."
+   },
+   {
+    "when": {
+     "after": "tin"
+    },
+    "beat": 2,
+    "show": "body",
+    "text": "They take the money. There was a button in that tin, and a note that said he'd had it. There's been no money in it for weeks."
+   },
+   {
+    "when": {
+     "after": "nothing"
+    },
+    "beat": 2,
+    "show": "steps",
+    "text": "They run. Then the bar clock's still ten minutes fast this morning, and it isn't."
+   }
+  ],
+  "paths": {
+   "hatch": [
+    [
+     2.4,
+     0,
+     1.6
+    ],
+    [
+     1.8,
+     0,
+     0.4
+    ],
+    [
+     1.2,
+     0,
+     0.2
+    ]
+   ],
+   "front": [
+    [
+     2.4,
+     0,
+     1.6
+    ],
+    [
+     1.8,
+     0,
+     0.4
+    ],
+    [
+     1.2,
+     0,
+     0.2
+    ]
+   ]
+  },
+  "figures": {},
+  "poses": {
+   "ruddle": "stand",
+   "peg": "stand",
+   "ivy": "stand"
+  },
+  "sounds": {
+   "clock": "lock_open",
+   "tin": "put_down",
+   "nothing": "creak"
+  },
+  "beats": [
+   {
+    "cam": [
+     -1.6,
+     1.7,
+     1.6
+    ],
+    "look": [
+     1.8,
+     1.0,
+     0.2
+    ]
+   },
+   {
+    "cam": [
+     -0.8,
+     1.5,
+     1.0
+    ],
+    "look": [
+     0.9,
+     0.7,
+     -0.5
+    ]
+   },
+   {
+    "cam": [
+     1.0,
+     1.6,
+     1.2
+    ],
+    "look": [
+     -2.4,
+     1.3,
+     -2.3
+    ]
+   }
+  ],
+  "marks": {
+   "steps": [
+    [
+     1.4,
+     1.5,
+     0.6
+    ],
+    [
+     2.4,
+     1.0,
+     1.6
+    ]
+   ],
+   "body": [
+    [
+     0.0,
+     1.3,
+     0.4
+    ],
+    [
+     0.8,
+     0.4,
+     -0.6
+    ]
+   ],
+   "hatch": [
+    [
+     -1.6,
+     1.5,
+     -1.4
+    ],
+    [
+     -2.7,
+     1.6,
+     -2.5
+    ]
+   ]
+  },
+  "fits": {
+   "text": "Nothing argues. Culme shoots the bolts and comes down laughing, and tells him who the street's going to blame. One blow. Then he washes the mallet, because it's somebody else's, and he goes up, and stands in the dark bar with a man dead under the floor. And the clock's ten minutes fast. He can't leave it. He opens the case, and puts it right, and goes back down past him to the ladder.",
+   "do": [
+    "set recon_fits"
+   ]
+  }
+ },
+ "hearing": {
+  "scene": "perpetual_bar",
+  "accusable": [
+   [
+    "ruddle",
+    "Eustace Ruddle"
+   ],
+   [
+    "peg",
+    "Peg Culme"
+   ],
+   [
+    "ivy",
+    "Ivy Mott"
+   ],
+   [
+    "nobody",
+    "\"He fell down his own stairs.\""
+   ]
+  ],
+  "charge": {
+   "ruddle": {
+    "elements": [
+     "way",
+     "hand",
+     "motive"
+    ],
+    "held": "clean",
+    "dismissed": "collapse"
+   },
+   "*": {
+    "elements": [
+     "way",
+     "hand"
+    ],
+    "held": "wrong",
+    "dismissed": "open"
+   }
+  },
+  "exhibits": [
+   {
+    "id": "o_x_body",
+    "name": "The top of his head, and lying on his back",
+    "against": [
+     "ruddle",
+     "peg",
+     "ivy"
+    ],
+    "proves": [
+     "way"
+    ],
+    "when": "note:o_body"
+   },
+   {
+    "id": "o_x_hatch",
+    "name": "One bolt in the building, drawn",
+    "against": [
+     "ruddle"
+    ],
+    "proves": [
+     "way"
+    ],
+    "when": "note:o_hatch"
+   },
+   {
+    "id": "o_x_mallet",
+    "name": "A clean mallet in a dirty cellar",
+    "against": [
+     "ruddle",
+     "peg",
+     "ivy"
+    ],
+    "proves": [
+     "way"
+    ],
+    "when": "note:o_mallet"
+   },
+   {
+    "id": "o_x_tenpast",
+    "name": "\"Ten past,\" by a watch that's never wrong",
+    "against": [
+     "ruddle"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:o_tenpast"
+   },
+   {
+    "id": "o_x_knees",
+    "name": "A clean stripe up a dirty ladder",
+    "against": [
+     "ruddle"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:o_knees"
+   },
+   {
+    "id": "o_x_right",
+    "name": "A clock that somebody put right",
+    "against": [
+     "ruddle"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": [
+     "note:o_right",
+     "note:o_fast"
+    ]
+   },
+   {
+    "id": "o_x_minute",
+    "name": "\"I can't abide a wrong clock.\"",
+    "against": [
+     "ruddle"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:o_minute"
+   },
+   {
+    "id": "o_x_tin",
+    "name": "A button, and \"Owe tin 58\"",
+    "against": [
+     "ruddle",
+     "peg"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:o_tin"
+   },
+   {
+    "id": "o_x_treasurer",
+    "name": "Fourteen years, every penny accounted for",
+    "against": [
+     "ruddle"
+    ],
+    "proves": [
+     "motive"
+    ],
+    "when": "note:o_treasurer"
+   },
+   {
+    "id": "o_x_turned",
+    "name": "\"I heard him go to it at night. I turned over.\"",
+    "against": [
+     "peg"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:o_tin"
+   },
+   {
+    "id": "o_x_shoes",
+    "name": "Shoes on the wrong feet",
+    "against": [
+     "ivy"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "note:o_doors"
+   }
+  ],
+  "no_charge": "open",
+  "guilty": "ruddle",
+  "words": {
+   "ask": "I ring the bell. All five of them reach for a glass that isn't there. Then they sit down, each at his own table, and the clock's the loudest thing in the room.",
+   "wait": "Not yet.",
+   "put": "What do you put to them?",
+   "done": "Time.",
+   "cross": "%s goes from table to table.\\n\\n\"%s\"",
+   "lie": "Lie, under a clock that's right"
+  },
+  "in_place": true
+ },
+ "begin": [
+  "add nerve_ruddle 9"
+ ]
+}

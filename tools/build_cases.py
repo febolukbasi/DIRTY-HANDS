@@ -225,7 +225,15 @@ def compile(path):
         if f'"note": "{n}"' not in allj and f'"jot": "{n}"' not in allj and f'"note {n}"' not in allj: print(f'  {cid}: nothing gives note {n}')
     for m in set(re.findall(r'"(?:note|jot)": "([^"]+)"',allj))-set(c['notes']): print(f'  {cid}: unknown note {m}')
     print(f"{cid}: {len(c['notes'])} notes, {len(c['conclusions'])} conclusions, {len(tk)} talkers, {len(sc)} scenes, {len(pp)} people")
+def unique():
+    # People and scenes are shared by the whole game: a second one with the same id silently replaces the first.
+    seen={}; bad=0
+    for p in sorted(glob.glob(R+'/cases/*.txt')):
+        for k,i in re.findall(r'(?m)^@(person|scene) (\S+)',open(p).read()):
+            if (k,i) in seen: print(f'{k} {i} is in both {seen[k,i]} and {os.path.basename(p)}'); bad=1
+            seen[k,i]=os.path.basename(p)
+    if bad: sys.exit('Every person and scene needs an id of its own.')
 if __name__=='__main__':
-    ids=sys.argv[1:]
+    ids=sys.argv[1:]; unique()
     for p in sorted(glob.glob(R+'/cases/*.txt')):
         if not ids or os.path.basename(p)[:-4] in ids: compile(p)

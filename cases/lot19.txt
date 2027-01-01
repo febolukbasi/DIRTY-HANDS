@@ -1,5 +1,5 @@
 # SPOILERS. Vera Loyne is locked inside lot 19, a mirrored wardrobe, alive but drugged, when the sale starts. Her husband Desmond put her there. Roy Abel, the porter, carried it in and knew by the weight that it wasn't empty; he's been bidding it up himself, with money he hasn't got, to stop it leaving the room, and won't say why because he's got a record. The auctioneer Marguerite Vole knocked it down to the room's dead man, "Mr Sparrow", a name Desmond uses.
-# Guest trace: g_bid. A commission bid left in writing for lot 19 by a gentleman who gave no limit, "to be bid until the lot is opened".
+# Guest trace: g_bid. A commission bid left in writing for lot 19 by a gentleman who gave no limit, whose form somebody else has finished: "Until the lot is opened."
 @case
 title: Lot 19
 subtitle: Vole and Pell, auctioneers, the saleroom
@@ -16,7 +16,7 @@ l_vendor: The vendor's line in the book: "D. Loyne, 14 Amber Row. Lot 19 only. N
 l_vera: Mrs Vera Loyne hasn't been seen since Monday. Her sister rang the station on Tuesday and was told to wait a week.
 l_abel: Abel has bid every lot since the twelfth, badly, and been outbid on all of them. On lot 19 he hasn't stopped. He's at ninety-one pounds, and he earns thirty shillings a week.
 l_record: Abel's got a record: two years for warehouse breaking. He's been out eleven months. He signs the porters' book with an X, though his writing's on the weight line.
-l_sparrow: The commission book: "Mr Sparrow, lot 19, bid to any figure, to be bid until the lot is opened." No address. The hand slopes backwards.
+l_sparrow: The commission form: "Mr Sparrow, lot 19, to any figure. To be stored, not delivered." No address. The hand slopes backwards.
 l_hand: Desmond Loyne's letter to the auctioneers slopes backwards too, and he crosses his sevens.
 l_air: Three holes bored in the back panel, near the floor, from the inside out. The sawdust is on the outside.
 l_scratch: Inside the keyhole plate, scratches going round and round. Somebody's been working at it from the other side.
@@ -30,14 +30,14 @@ empty | lot | | l_cloth l_key | It's empty and somebody's running the price up f
 abel | porter | *! | l_abel l_record l_weight l_tap | Abel's bidding to keep it in the room. He knew on Tuesday, and he daren't say so, because of who he is.
 abelkill | porter | | l_record l_abel | Abel put her in there, and he's bidding to buy her back before anybody looks.
 desmond | who | *! | l_vendor l_sparrow l_hand l_key l_desmond | Desmond Loyne. He put her in, consigned her, and left a bid to keep her going round the rooms until she stopped.
-dace | who | | l_cloth l_sparrow | Marguerite Vole. The sale's hers, and so's the commission book.
+vole | who | | l_cloth l_sparrow | Marguerite Vole. The sale's hers, and so's the commission book.
 @hints
 lot: Two men carried a seventy-pound wardrobe and one of them wrote a three.;;Knock on it.
 porter: He's bid ninety-one pounds and he's got holes in his shoes. Ask him what happens if he wins.;;Ask him what he did before here, and watch his hands, not his face.
 who: Somebody wrote the commission bid. Somebody else wrote the consignment. Hold the two up together.;;Who in this room isn't looking at the wardrobe?
-none: There are eleven minutes. Don't spend them on the book.
+none: The hammer comes down at twenty to five. Don't spend it all on the book.
 @report
-inside: Then we've got eleven minutes and a hammer.
+inside: Then we've got till the hammer.
 empty: And three holes bored from the inside.
 abel: He's been buying time at four pounds a bid.
 abelkill: With money he hasn't got, in front of ninety people.
@@ -82,8 +82,8 @@ abel: I only carried it.
 @talk vole nerve=9 nolawyer
 > open
 vole: Marguerite Vole. I'm in the middle of a sale, Mr Crane, and I'm told you'd like to stop it.
-silas: I'd like eleven minutes.
-vole: You have nine.
+silas: I'd like longer.
+vole: Nineteen's a standing lot. I take bids on it between the others, and I knock it down at twenty to five.
 > again
 vole: Lot twenty-two is a harmonium. I shall take it slowly.
 > ask lot | Tell me about lot nineteen.
@@ -131,7 +131,7 @@ desmond: Lost years ago. {tell eyes_away} {lie .8}
 desmond: I've no idea. A dealer, I expect. They've all got names like that. {tell hand_still} {lie .8}
 >> provoke | ask: You've bid your own lot up to ninety-one pounds.
 desmond: Why on earth would a man bid for his own wardrobe? {tell smile_late} {lie .6}
-silas: Because then it never leaves the room, and nobody ever opens it, and in three days it's just a smell in a saleroom and nobody's to blame.
+silas: Because then it goes into store, in the name of a man who doesn't exist, and nobody ever opens it, and nobody's to blame.
 desmond: (He looks at the clock.) {tell swallow} {do set desmond_rattled}
 > ask clock | You keep looking at the clock.
 desmond: I've a train. {tell hand_still} {lie .6}
@@ -149,14 +149,14 @@ desmond: Quite.
 desmond: Woodworm. {tell swallow} {lie .9}
 > show *
 desmond: I don't know what that is.
-> wrong l_vendor
-silas: Lot nineteen. Entered by you on Monday.
-desmond: Tuesday. {tell hand_still}
-silas: And how would you know, if it was carted off and forgotten?
-desmond: ... One remembers a Tuesday. {jot l_hand} {tell swallow} {lie .7}
+> wrong l_weight
+silas: An empty one's eleven stone, they tell me.
+desmond: Seventy pounds. {tell hand_still} It was my mother's. One knows.
+silas: Would you put that down for me? I've a dreadful head for figures.
+desmond: (He writes it on the edge of my catalogue. 70 lb. It slopes backwards, and he's crossed the seven.) {jot l_hand} {tell swallow} {lie .7}
 @talk inez
 > open
-inez: Nine minutes. Say it fast.
+inez: Twenty to five, she says. Say it fast.
 silas: There's somebody in lot nineteen.
 inez: Then say it faster.
 > again
@@ -220,7 +220,7 @@ wardrobe_x -2.6,0,-2.6 rot=14 id=lot19
  d -0.3,0.9,0.32,0.22 note l_smell
  d 0.1,0.95,0.3,0.18 note l_scratch
  use Knock on the side, twice | when: !knocked19 | do: set knocked19; note l_tap; time 1 | sound: knock_pipe | say: I put my knuckles on the panel, twice, the way you'd knock on a door you didn't want opened. The room goes on bidding. And then, from inside, once, very slowly.
- use Take the doors off it, now | when: believe:inside; !opened19 | do: set opened19; set k_vera_alive; act opened_lot; time 2 | sound: metal_big | say: Rook has the pin out of the top hinge before I've finished saying it, and the room stands up as one animal. The door comes away. She is folded in there like a letter, and she is grey, and she is breathing, and when the light gets in she says, very politely, "Is it over?"
+ use Take the doors off it, now | when: believe:inside; !opened19 | do: set opened19; set k_vera_alive; act opened_lot; time 2 | sound: metal_big | say: Rook has the pin out of the top hinge before I've finished saying it, and the room stands up as one animal. The door comes away. She is folded in there like a letter, and she is grey, and she is breathing, and when the light gets in she says, very politely, "Is it over?" Then her eyes go. Bunny says she'll live, and she'll sleep, and nobody's to ask her a single thing before tomorrow.
  smell Beeswax, mirror glass, and under it the thing they keep in the brown bottle at the morgue. | note l_smell
 scrape_lines -1.4,0.004,-0.4 rot=22 id=floormarks aim=true
  name Marks on the floor
@@ -307,7 +307,7 @@ d_notices -4.9,1.8,-1.8 rot=90
 {"when":{"who":"vole"},"beat":1,"show":"rostrum","text":"Miss Vole does it, and enters the lot in another man's name, at her own sale, with her licence on the wall behind her."},
 {"when":{"door":"here"},"beat":0,"show":"marks","text":"It happens in the yard. Two men carry it in off the cart, and the boy says his end went down like a coal sack on the way *in*."},
 {"when":{"weapon":"force"},"beat":1,"show":"lot","text":"He forces a grown woman into a wardrobe and shuts the door on her, and there isn't a mark on the frame or the mirrors, and there's a smell in the hinge that belongs in a hospital."},
-{"when":{"after":"sell"},"beat":2,"show":"commission","text":"He wants it sold. So he leaves a bid with no limit, to be bid until the lot is opened."},
+{"when":{"after":"sell"},"beat":2,"show":"commission","text":"He wants it sold. So he leaves a bid with no limit, against his own lot, and asks for it to be stored."},
 {"when":{"after":"abel"},"beat":2,"show":"commission","text":"It's Abel's bidding that's doing it. Then who's the backward-sloping hand on the commission form, and why does it cross its sevens like the consignment letter?"}],
 "paths":{"tue":[[3.4,0,2.6],[0.6,0,0.4],[-2.0,0,-1.8]],"here":[[3.4,0,2.6],[0.6,0,0.4],[-2.0,0,-1.8]]},
 "figures":{},"poses":{"abel":"stand","vole":"stand","desmond":"stand"},"sounds":{"bid":"page","sell":"put_down","abel":"creak"},
@@ -344,11 +344,11 @@ caught note:l_vendor
 x l_x_record | Two years for warehouse breaking | abel | hand | when: note:l_record | tainted: act:pickpocket
 q That was in my pocket, mister. | "I went through it." Abel nods, as if he'd expected it since he was ten. | "He showed me." It passes. Abel looks at the floor and says nothing at all. | "I never showed nobody," says Abel. "I don't show that to nobody."
 caught note:l_abel
-x l_x_sparrow | "To be bid until the lot is opened" | desmond | motive | when: note:l_sparrow
+x l_x_sparrow | "To any figure. To be stored." | desmond | motive | when: note:l_sparrow
 x l_x_vera | A sister who rang on Tuesday | desmond | motive | when: note:l_vera
 @outcomes
-clean | WOMAN FOUND ALIVE IN AUCTION LOT | Mrs Vera Loyne was found inside a wardrobe at Vole and Pell's saleroom on Thursday, eleven minutes before it was to be knocked down. Her husband has been charged. Mr R. Abel, a porter, who had bid the lot to ninety-one pounds on thirty shillings a week, has been asked by the firm to stay on. | At the saleroom he knocked twice, and waited. | after: add k_standing 2; set k_vera_alive; set k_abel_kept
+clean | WOMAN FOUND ALIVE IN AUCTION LOT | Mrs Vera Loyne was found inside a wardrobe at Vole and Pell's saleroom on Thursday, minutes before it was to be knocked down. Her husband has been charged. Mr R. Abel, a porter, who had bid the lot to ninety-one pounds on thirty shillings a week, has been asked by the firm to stay on. | At the saleroom he knocked twice, and waited. | after: add k_standing 2; set k_vera_alive; set k_abel_kept
 collapse | SALE INTERRUPTED | Proceedings against Mr Desmond Loyne have been discontinued. Mrs Loyne is recovering. Lot 19 was withdrawn and has been burned, at the request of the auctioneers. | At the saleroom he got her out, and let him walk. | after: add k_standing -1; set k_vera_alive; set k_desmond_free
-wrong | PORTER CHARGED OVER SALEROOM WOMAN | Mr Roy Abel, a porter with a previous conviction, has been charged in the matter of Mrs Vera Loyne, who was found alive in a wardrobe he had carried in. Her husband has asked for the lot to be returned to him. | At the saleroom he arrested the man who was holding up his hand. | after: set k_wrong_jailed; set k_abel_jailed; set k_vera_alive; set k_desmond_free
+wrong | PORTER CHARGED OVER SALEROOM WOMAN | Mr Roy Abel, a porter with a previous conviction, has been charged in the matter of Mrs Vera Loyne, who was found alive in a wardrobe he had carried in. She is not yet well enough to speak. Her husband has asked for the lot to be returned to him. | At the saleroom he arrested the man who was holding up his hand. | after: set k_wrong_jailed; set k_abel_jailed; set k_vera_alive; set k_desmond_free
 too_late | LOT 19 | A wardrobe sold at Vole and Pell's on Thursday for ninety-five pounds, to a commission bidder who has not collected it. It stands in the yard. The porters have put a sheet over it. | At the saleroom he let the hammer come down. | after: set k_vera_dead; set k_desmond_free; add k_standing -2
 open | SALEROOM SEARCHED | Police attended a sale at Vole and Pell's on Thursday. A lot was opened. No arrest has been made. Mrs V. Loyne is in hospital and is expected to recover. | At the saleroom he opened it in time, and not much else. | after: set k_vera_alive; set k_desmond_free

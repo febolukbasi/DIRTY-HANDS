@@ -10,19 +10,19 @@ card: Thaddeus Quay won the county correspondence championship last month. The h
 m_lichen: There's lichen growing on his boots. Bunny says you'd want two winters for that, and he says it as though he'd won something.
 m_pension: The pension book's been signed every quarter, in his hand, for eight quarters. The last four signatures are better than the first four. Nobody's writing gets better at seventy-one.
 m_tides: The tide tables on the wall are in his hand up to October two years ago, and in a smaller, neater hand ever since. The neat one is never wrong.
-m_letters: Forty-one letters to him in the box, from the Board, unopened. Every one of them is about the same boiler.
+m_letters: Twenty-three letters to him in the box, from the Board, unopened. Every one of them is about the same boiler.
 m_cards: Two years of game cards, both sides. His moves are written in pencil and gone over in ink, the way a person does when they're copying something out tidily.
-m_better: Fipps the club secretary: "He was a good club player for forty years. Then, two winters ago, he started playing like somebody else. He stopped losing to Kessel."
+m_better: Rudkin the club secretary: "He was a good club player for forty years. Then, two winters ago, he started playing like somebody else. He stopped losing to Kessel."
 m_bryony: Bryony Quay keeps the light, runs the boat, and signs the Board's forms "pp T. Quay". She's done it alone since she was nineteen.
 m_sixty: Her chessboard, in the kitchen, with a game set out and no opponent. The squares are worn where a left hand rests.
 m_her: She plays you the way the cards play: everything shut, nothing offered, and a knight that goes the long way round. It isn't her father's game. It's hers, and it has been for two years.
 m_tenancy: The Board's tenancy: the cottage and the light go with the keeper. "On the death or retirement of the keeper, the dwelling to be given up within fourteen days."
-m_visit: The visitors' book, two years ago, October. "L. Kessel. Came out on the mail boat. Game adjudicated. Left on the four."
-m_boat: The boatman's log for that day: Kessel out on the mail, and no Kessel back on the four. He went back on Thursday, on the fish boat, and paid double not to be written down.
+m_visit: The visitors' book, two years ago, October. "L. Kessel. Came out on the mail boat. Game adjudicated. Left on the four." He's signed himself out, and nobody saw him go.
+m_boat: The boatman's log for that week: Kessel out on the mail, no Kessel back on the four. The fish boat took him off the landing on Thursday, and he paid double not to be written down. That's two nights on the rock that he told nobody about.
 m_knight: In the cistern silt, a black knight, lead-weighted, from a club set. Kessel's set is one knight short and he's had a wooden one in its place for two years.
 m_adjud: The championship file: Kessel protested the adjudication of the 1934 final and lost. The letter he wrote about it runs to nine pages, and the last page is only "I was not beaten".
 m_kessel: Kessel has gone on playing a dead man for two years, and lost every game but two.
-m_said: I told Kessel the old man had died in the autumn. "Yes, the Tuesday," he said. Nobody has said which day, and the Board's men only got him out at seven this morning.
+m_said: I told Kessel the doctor puts it on a Sunday, in the autumn. "The Tuesday," he said. Nobody has said which day, because nobody knows.
 g_mirror: One set of cards in the box is from nobody at all. Every white move is the black move her last correspondent played. The last card has no move on it, only: "I shall sit this one out."
 @concl
 twoyears | when | *! | m_lichen m_pension m_tides m_letters | He's been dead two years. The light's been kept, the forms have been signed, and the games have gone on.
@@ -32,14 +32,14 @@ ghost | playing | | m_cards m_better | Somebody's been posting old games of his 
 kessel | who | *! | m_visit m_boat m_knight m_adjud m_said | Lorcan Kessel came out on the mail boat, stayed, and went back on a fish boat two days later.
 bryony | who | | m_tenancy m_bryony | Bryony. The cottage goes with the keeper, and the keeper has to be alive.
 @hints
-when: There's a boiler the Board has written about forty-one times. Nobody's opened one of the letters.;;Look at the handwriting on the wall, and then at the handwriting on the money.
+when: There's a boiler the Board has written about twenty-three times. Nobody's opened one of the letters.;;Look at the handwriting on the wall, and then at the handwriting on the money.
 playing: Sit down and play her. You'll know inside six moves.;;Whose hand rests on that board? Look at the wear on the squares.
 who: Somebody's been losing to a dead man for two years and never once said "he must be ill".;;Count the pieces in the club set, and then count what came out of the cistern.
 none: Read the cards. Both sides of them. Then go and look at the board in the kitchen.
 @report
 twoyears: Two years of a light that never went out.
 recent: With two winters of lichen on his boots.
-daughter: She's nineteen, and she beat the county champion by post, as her father.
+daughter: She's twenty-one, and she beat the county champion by post, as her father.
 ghost: You can't play a notebook. The other man keeps answering.
 kessel: And he kept playing, because he had to know who was answering.
 bryony: She'd have had fourteen days and a boat.
@@ -53,7 +53,8 @@ bryony: He kept this light for thirty-one years, and he played chess with men he
 > ask when | When did he die?
 bryony: ... You've got the doctor. {tell eyes_away} {lie .4}
 silas: I'd rather have you.
-bryony: The October before last. He went down to the cistern to see to the float, and he didn't come up, and I sat on the step until it got dark. {tell breath_hold} {do set bryony_owned}
+bryony: The October before last. He said he'd see to the float on his way back from the boat. I found him in the morning. He'd a wound on his head, and I thought: the float arm. It swings. {tell breath_hold} {do set bryony_owned}
+bryony: I couldn't lift him out. I shut the lid, and I went up and wound the lamp.
 > ask why | Why didn't you tell anybody? | when: bryony_owned
 bryony: Fourteen days. That's what the Board gives you. The dwelling to be given up within fourteen days. {jot m_tenancy}
 bryony: I was nineteen. I'd kept this light with him since I was eleven. I knew the boiler, I knew the tides, I knew every man on the mail boat. And they'd have put me on the four o'clock with a bag. {tell lean_forward}
@@ -62,7 +63,7 @@ bryony: The cards kept coming. I thought I'd finish the ones he had going, out o
 bryony: And then I won one. {jot m_cards}
 > ask kessel | What about Mr Kessel?
 bryony: He came out that October. They had the adjudication out, up here, for two hours. I made them a pot of tea and I took the dog out. {jot m_visit} {tell worry}
-bryony: When I came back there was one cup on the table.
+bryony: When I came back they'd both gone out, and Mr Kessel had signed himself off in the book. There's a hut by the fog signal where nobody goes. I never thought to look in it. Why would I?
 > fallback charm
 bryony: That's nice. Say it again when the fog's in and we'll see.
 > fallback provoke
@@ -94,7 +95,7 @@ kessel: I'd beaten him for nineteen years and then I couldn't beat him at all. A
 > ask why | And you never asked him how?
 kessel: You don't. You just play on. {tell eyes_away} {lie .5}
 >> provoke | ask: You knew he was dead. You've known for two years.
-kessel: Then who in God's name was *answering*? {tell lean_forward} Every fortnight, a card, in his hand, with a better move on it than he ever had in him! What would you have done? Written to the police? "Dear sir, the man I killed is beating me."
+kessel: Then who in God's name was *answering*? {tell lean_forward} Every fortnight, a card, in his hand, with a better move on it than he ever had in him! What would you have done? Written to the police? "Dear sir, I am being beaten by a dead man"?
 kessel: ... (He puts the cup down very carefully.) {do set kessel_said}
 > ask record | How have you done against him lately?
 kessel: Two years of cards, and I've won two. Two. {tell swallow} I keep them in the front of the box. {jot m_kessel}
@@ -120,18 +121,18 @@ kessel: The fish boat stinks. Anybody would pay not to be in that book. {tell sw
 kessel: They're all alike. There's a hundred of those. {tell hand_still} {lie .8}
 > show *
 kessel: I'd want to see that adjudicated.
-> wrong m_visit
-silas: You came out on the Monday, then, for the adjudication.
+> wrong m_lichen
+silas: It was a Sunday he died, the doctor thinks. Two autumns ago.
 kessel: The Tuesday. {tell hand_still}
-silas: Which Tuesday, Mr Kessel? Nobody's said a day. They only got him out at seven.
-kessel: ... The mail goes out Tuesdays. {jot m_said} {tell breath_hold} {lie .7}
+silas: Is it? The doctor can't tell me the month.
+kessel: ... I was there on a Tuesday. I only meant that. {jot m_said} {tell breath_hold} {lie .7}
 @talk renn nerve=99 nolawyer
 > open
 renn: Renn, harbour board. I'd like it minuted that I've been asking about that cistern since 1931.
 > again
-renn: Forty-one letters. I've counted them twice since breakfast.
+renn: Twenty-three letters. I've counted them twice since breakfast.
 > ask boiler | Tell me about the letters.
-renn: The Board wrote to Quay forty-one times about the boiler, and got not one reply. {jot m_letters}
+renn: The Board wrote to Quay twenty-three times about the boiler, and got not one reply. {jot m_letters}
 renn: We put it down to him being a keeper. They're all like that. They go odd with the sea.
 > ask tenancy | And the cottage?
 renn: Goes with the keeper. Fourteen days on a death. {jot m_tenancy} It's a hard rule. It's there because we've had widows out here for nine years and the light gone dark.
@@ -200,7 +201,7 @@ music tide
 floor_sound wood
 spawn 0,2.9,180
 from cistern 2.4,-2.6,-50
-enter silas: Round walls, one window, a hundred and eleven steps, and a girl who has been alone in it since she was nineteen.
+enter silas: Thick walls, two windows, a hundred and eleven steps, and a girl who has been alone in it since she was nineteen.
 env sky=#8a98a4 ambient=#6a7278 ambient_energy=0.8 fog=0.02 fog_color=#b8c0c4 exposure=1.1
 room 0,0 7.0x7.0 h=3.2 wall=plaster_cream floor=floor_wood ceil=iron dado=iron
 open s 0 fill=door id=to_cistern
@@ -226,7 +227,7 @@ ledger 2.0,0.76,-2.3 rot=-24 id=pensionbook
  open Look at all eight | note m_pension
 tray_files 2.6,0.78,-2.0 rot=-30 id=postbox
  name The letter box
- look Forty-one, from the Board, all with the same stamp in the corner. Not one of them opened.
+ look Twenty-three, from the Board, all with the same stamp in the corner. Not one of them opened.
  d 0,0.06,0,0.25 note m_letters
 card_cabinet -2.8,0,1.8 rot=50 id=cards
  name A deep drawer of postcards
@@ -329,7 +330,7 @@ charge * | twoyears hand | wrong | open
 nocharge open
 x m_x_lichen | Two winters of lichen | kessel bryony | twoyears | when: note:m_lichen
 x m_x_tides | Two hands on one tide table | kessel bryony | twoyears | when: note:m_tides
-x m_x_letters | Forty-one letters about a boiler | kessel | twoyears | when: note:m_letters
+x m_x_letters | Twenty-three letters about a boiler | kessel | twoyears | when: note:m_letters
 x m_x_visit | "Came out on the mail boat. Left on the four." | kessel | hand | when: note:m_visit
 x m_x_boat | Paid double not to be in the log | kessel | hand | when: note:m_boat
 x m_x_knight | A lead knight, in the silt | kessel | hand | when: note:m_knight | tainted: act:pickpocket

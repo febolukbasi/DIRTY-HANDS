@@ -9,7 +9,7 @@
   "l_vera": "Mrs Vera Loyne hasn't been seen since Monday. Her sister rang the station on Tuesday and was told to wait a week.",
   "l_abel": "Abel has bid every lot since the twelfth, badly, and been outbid on all of them. On lot 19 he hasn't stopped. He's at ninety-one pounds, and he earns thirty shillings a week.",
   "l_record": "Abel's got a record: two years for warehouse breaking. He's been out eleven months. He signs the porters' book with an X, though his writing's on the weight line.",
-  "l_sparrow": "The commission book: \"Mr Sparrow, lot 19, bid to any figure, to be bid until the lot is opened.\" No address. The hand slopes backwards.",
+  "l_sparrow": "The commission form: \"Mr Sparrow, lot 19, to any figure. To be stored, not delivered.\" No address. The hand slopes backwards.",
   "l_hand": "Desmond Loyne's letter to the auctioneers slopes backwards too, and he crosses his sevens.",
   "l_air": "Three holes bored in the back panel, near the floor, from the inside out. The sawdust is on the outside.",
   "l_scratch": "Inside the keyhole plate, scratches going round and round. Somebody's been working at it from the other side.",
@@ -79,7 +79,7 @@
    "essential": true
   },
   {
-   "id": "dace",
+   "id": "vole",
    "question": "who",
    "statement": "Marguerite Vole. The sale's hers, and so's the commission book.",
    "from": [
@@ -102,11 +102,11 @@
    "inez: Who in this room isn't looking at the wardrobe?"
   ],
   "none": [
-   "inez: There are eleven minutes. Don't spend them on the book."
+   "inez: The hammer comes down at twenty to five. Don't spend it all on the book."
   ]
  },
  "report": {
-  "inside": "inez: Then we've got eleven minutes and a hammer.",
+  "inside": "inez: Then we've got till the hammer.",
   "empty": "inez: And three holes bored from the inside.",
   "abel": "inez: He's been buying time at four pounds a bid.",
   "abelkill": "inez: With money he hasn't got, in front of ninety people.",
@@ -116,7 +116,7 @@
  "outcomes": {
   "clean": {
    "title": "WOMAN FOUND ALIVE IN AUCTION LOT",
-   "press": "Mrs Vera Loyne was found inside a wardrobe at Vole and Pell's saleroom on Thursday, eleven minutes before it was to be knocked down. Her husband has been charged. Mr R. Abel, a porter, who had bid the lot to ninety-one pounds on thirty shillings a week, has been asked by the firm to stay on.",
+   "press": "Mrs Vera Loyne was found inside a wardrobe at Vole and Pell's saleroom on Thursday, minutes before it was to be knocked down. Her husband has been charged. Mr R. Abel, a porter, who had bid the lot to ninety-one pounds on thirty shillings a week, has been asked by the firm to stay on.",
    "line": "At the saleroom he knocked twice, and waited.",
    "after": [
     "add k_standing 2",
@@ -136,7 +136,7 @@
   },
   "wrong": {
    "title": "PORTER CHARGED OVER SALEROOM WOMAN",
-   "press": "Mr Roy Abel, a porter with a previous conviction, has been charged in the matter of Mrs Vera Loyne, who was found alive in a wardrobe he had carried in. Her husband has asked for the lot to be returned to him.",
+   "press": "Mr Roy Abel, a porter with a previous conviction, has been charged in the matter of Mrs Vera Loyne, who was found alive in a wardrobe he had carried in. She is not yet well enough to speak. Her husband has asked for the lot to be returned to him.",
    "line": "At the saleroom he arrested the man who was holding up his hand.",
    "after": [
     "set k_wrong_jailed",
@@ -291,7 +291,7 @@
     },
     "beat": 2,
     "show": "commission",
-    "text": "He wants it sold. So he leaves a bid with no limit, to be bid until the lot is opened."
+    "text": "He wants it sold. So he leaves a bid with no limit, against his own lot, and asks for it to be stored."
    },
    {
     "when": {
@@ -630,7 +630,7 @@
    },
    {
     "id": "l_x_sparrow",
-    "name": "\"To be bid until the lot is opened\"",
+    "name": "\"To any figure. To be stored.\"",
     "against": [
      "desmond"
     ],

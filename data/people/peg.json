@@ -1,0 +1,35 @@
+{
+ "name": "Peg Culme",
+ "voice": "alto_firm",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.68,
+  "skin": "#dcb09c",
+  "age": 0.46,
+  "width": 1.04,
+  "cheek": 1.02,
+  "nose": 1.06,
+  "jaw": 1.06,
+  "hair": "bun",
+  "hair_c": "#4a3426",
+  "brow_thick": 0.5,
+  "iris": "#55666a",
+  "curl": 0.5,
+  "outfit": {
+   "kind": "vest",
+   "color": "#c8bca6",
+   "legs": "#38322e",
+   "vest_c": "#5a3430",
+   "shirt": "#c8bca6",
+   "buttons": 4
+  }
+ },
+ "noticed": [
+  "I haven't sat down yet. If I sit down, that's it.",
+  "That's soda. It takes the skin off.",
+  "Don't be nice to me."
+ ]
+}

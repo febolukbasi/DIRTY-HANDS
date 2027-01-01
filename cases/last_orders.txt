@@ -1,0 +1,397 @@
+# SPOILERS. Barty Culme, landlord of the Perpetual, always put the bar clock ten minutes fast at nine to get the room empty by ten. Everyone goes by it, so five regulars each say honestly that they left last: each found the bar empty, because the others were in the yard, the gents, the snug and the cellar passage. All five times come off the bar clock except one. Eustace Ruddle, retired railway guard, owns a true watch, and says "ten past". By the bar clock that's twenty past, when the bolts were already shot. So he was inside after closing.
+# Motive: Ruddle paid eleven pounds into the Christmas club every year for the whole street as its treasurer. Culme held the tin, and had drunk it, and told him so, and laughed, and said he'd tell the street that Ruddle had. He hit him with the bung mallet in the cellar, let himself out by the barrel hatch, and couldn't bolt it from the outside.
+# Then the one lie he can't help: he put the bar clock right before he left. He's a railwayman. He couldn't leave it wrong.
+# Guest trace: g_sixth. Six glasses were used after nine. Five regulars. The sixth is at the table in the corner facing the bar, washed, dried, and turned upside down, with the chair pulled out.
+@case
+title: Last Orders
+subtitle: The Perpetual, Cooper's Lane
+clock: 11:20
+start: perpetual_bar
+card: Barty Culme was found this morning at the foot of his own cellar steps. Five people were in his pub last night. All five say they were the last to leave, and all five are cross about it.
+@notes
+o_body: Culme's at the foot of the cellar steps, on his back, with the wound on the top of his head. A man who falls downstairs doesn't land on the top of his head and then roll over to be comfortable.
+o_mallet: The bung mallet's on its hook, and it's clean. Everything else in the cellar has a year of dust on it.
+o_five: Five regulars, and five statements. Left at five to ten, at ten, at two minutes past, at five past, at ten past. Every one of them says the bar was empty and he said good night to nobody.
+o_doors: The bar's not one room. There's the snug, the yard, the gents, and the cellar passage. You could have four people in this pub and swear it was empty.
+o_fast: There's a pencil mark inside the clock case, ten minutes ahead of the hour, worn shiny. Culme put it on every night at nine, to get them out by ten.
+o_right: The bar clock agrees with the wireless to the minute. Nobody's touched it since last night, they say. Then who put it right?
+o_bolts: The front door was bolted top and bottom from the inside. Culme shot the bolts at a quarter past by the bar clock, the same as ever. The constable had to break a window.
+o_hatch: The barrel hatch to the lane is shut, and the bolt's drawn. It can only be bolted from in here.
+o_knees: Coal dust and wet straw on the hatch ladder, and a clean stripe down the middle of the rungs where somebody went up it in good trousers.
+o_watch: Eustace Ruddle carries a railway watch and sets it by the noon gun. It's right to the second. He's the only man in the Perpetual who never looks up at the clock.
+o_tenpast: Ruddle says he left at ten past ten. The others go by the bar clock. If his watch is true, the bar clock said twenty past, and the bolts had been shot for five minutes.
+o_tin: The Christmas club tin's behind the bar. It should have fifty-eight pounds in it. It's got a button, and a note in Culme's hand: "Owe tin 58."
+o_treasurer: The club card on the wall: "Treasurer, E. Ruddle. Every penny accounted for." Fourteen years running, and underlined by somebody different each year.
+o_minute: "I can't abide a wrong clock," said Ruddle. "I'd get up in the night." He said it to the clock.
+g_sixth: Six glasses were used after nine. Five are dirty. The sixth's been washed, dried and stood upside down on the corner table, and the chair's been drawn out to face the bar. None of the five remembers anybody sitting there.
+@concl
+allfive | time | *! | o_five o_doors o_fast o_bolts | They're all telling the truth. Each of them found it empty, and each of them read the time off a clock that was wrong.
+liar | time | | o_five o_tin | Four of them are lying, and they've agreed on it.
+inside | way | *! | o_tenpast o_bolts o_hatch o_knees o_watch | Somebody was still in here when the bolts were shot, and he went out by the barrel hatch, and couldn't bolt it behind him.
+fell | way | | o_body o_bolts | Nobody. The doors were bolted, he'd been drinking, and he fell down his own stairs.
+ruddle | who | *! | o_tenpast o_right o_tin o_treasurer o_minute o_watch | Eustace Ruddle. He'd kept that street's money for fourteen years, and Culme had drunk it. And he put the clock right on his way out.
+peg | who | | o_body o_tin | Peg Culme. It's her stairs, her husband, and her Christmas.
+@hints
+time: Don't ask which of them's lying. Ask what they were all looking at.;;Open the clock.
+way: The front was bolted from the inside. So count the other ways out, and see which of them isn't.;;There's one bolt in this building that's drawn.
+who: Four of them say what the clock said. One of them says what the time was.;;Somebody mended something last night. Who couldn't have left it alone?
+none: Get all five times and write them down. Then find out where each of them got it.
+@report
+allfive: Five honest men and one dishonest clock.
+liar: They can't agree on whose round it is.
+inside: Then he stood in the dark and heard the bolts go home.
+fell: On the top of his head, and then he turned over.
+ruddle: He'd killed a man, and he stopped to correct the clock.
+peg: She was asleep over the shop at her mother's, with her mother.
+@talk ruddle nerve=9 lawyer="I'd want it done properly, if it's to be done. There's a form."
+> open
+ruddle: Ruddle, Eustace. Guard, Great Coastal, forty years, retired. You'll be wanting times.
+silas: I'll be wanting yours.
+ruddle: Ten past ten. {jot o_five} {tell hand_still}
+> again
+ruddle: It's eleven twenty-six. If anybody's writing it down.
+> ask time | Ten past. You're sure?
+ruddle: I'm always sure. {tell smile_late} It's a Great Coastal watch. I set it by the noon gun. {jot o_watch}
+>> silence
+ruddle: ... What do the others say?
+silas: Five to. Ten. Two minutes past. Five past.
+ruddle: By that thing. {tell eyes_away}
+> ask door | Who let you out?
+ruddle: Nobody. I let myself out. {tell swallow} {lie .5}
+silas: By the front?
+ruddle: That's where the door is. {tell hand_still} {lie .7}
+> ask bolts | He shot the bolts at a quarter past, by the bar clock. | when: note:o_fast
+ruddle: Then I was out by then.
+silas: Your ten past is his twenty past.
+ruddle: ... {tell breath_hold} I may have been a minute or two out. {lie .9} {jot o_tenpast}
+silas: Have you ever said that before?
+ruddle: No. {tell swallow}
+> ask club | You're treasurer of the Christmas club.
+ruddle: Fourteen years. {tell lean_forward} Ninety families. Threepence a week, sixpence if they've got it. There's children in this lane who only know what an orange is because of that tin. {jot o_treasurer}
+> ask tin | There's a button in the tin. | when: note:o_tin
+ruddle: (He doesn't say anything. He winds the watch, though it doesn't need it.) {tell breath_hold}
+>> provoke | ask: He'd have said it was you.
+ruddle: He *did* say it. {tell lean_forward} He was laughing. He said, "Who holds the book, Eustace? Who signed for it?" He said they'd believe it by Friday.
+ruddle: ... (He puts the watch away, and his hand stays on it.) {do set ruddle_said}
+> ask clock | You don't like that clock.
+ruddle: I can't abide a wrong clock. I'd get up in the night. {tell hand_still} {jot o_minute}
+silas: It's right this morning.
+ruddle: Is it? {tell eyes_away} {lie .8} Well. Good.
+> fallback charm
+ruddle: You'd have been a menace on a platform.
+> fallback provoke
+ruddle: I've put bishops off trains.
+> fallback flatter
+ruddle: It's only being where you said you'd be.
+> fallback silence
+ruddle: (You can hear the watch. He can, too. He seems to find it a comfort.)
+> fallback lie
+ruddle: That's not correct.
+> show o_hatch
+ruddle: That's the brewery's. It's nothing to do with the customers. {tell swallow} {lie .7}
+> show o_right
+ruddle: ... Somebody'll have seen to it, then. {tell hand_still} {lie .6}
+> show *
+ruddle: I'd want to know what time that was.
+> wrong o_right
+silas: And the bar clock's ten minutes fast this morning, the same as every night.
+ruddle: No, it isn't. {tell lean_forward}
+silas: Have you looked at it today? You've had your back to it since I came in.
+ruddle: ... I heard it strike. {tell swallow} {lie .7} {jot o_minute}
+@talk ivy nerve=99 nolawyer
+> open
+ivy: Ivy Mott. I was last out. I don't care what the other four have told you.
+silas: They've each told me they were.
+ivy: Well, they're liars, and I've known them all since school.
+> again
+ivy: I've got a stall to open. The whelks won't wait.
+> ask time | What time was that?
+ivy: Five past. By the clock. I looked at it, because I thought, he'll be shouting in a minute. {jot o_five}
+> ask empty | And the bar was empty?
+ivy: As a church. I'd been in the snug with my shoes off. {jot o_doors} I came out, said "Good night, all", and there was no all.
+silas: Who might have been in the yard?
+ivy: Anybody. It's where the gents is. There's men who've lived in that yard.
+> ask clock | You go by the bar clock.
+ivy: Everybody goes by it. What else is there to go by? {tell smile_late} Well. Eustace. He's got his watch, and he'll tell you.
+> ask barty | What was he like?
+ivy: Barty? Lovely. {tell eyes_away} He was lovely, and he'd have the coat off your back, and you'd help him on with it.
+> ask bolts | What did he do at closing?
+ivy: Same as always. Quarter past by that clock, bang, bang, top and bottom. {jot o_bolts} You can hear it from my kitchen. I heard it last night with my hand on the kettle.
+> fallback charm
+ivy: Cheeky. Buy some whelks.
+> fallback provoke
+ivy: I've gutted bigger.
+> fallback flatter
+ivy: Get off.
+> fallback silence
+ivy: ... What? Have I got something on me?
+> fallback lie
+ivy: And I'm the Queen of Sheba.
+> show g_sixth
+ivy: There's nobody sits there. It's a draught. {tell worry} No. Nobody was there. I'd have seen. I think I'd have seen.
+> show *
+ivy: Don't put it near the whelks.
+@talk dabney nerve=99 nolawyer
+> open
+dabney: Professor Dabney. I play the piano here, in return for not being asked what I'm a professor of.
+> again
+dabney: I'd like it recorded that I was the last to leave. One has so few distinctions.
+> ask time | When did you leave?
+dabney: Ten o'clock. On the stroke. The clock struck, I shut the lid, I bowed to an empty room. {jot o_five}
+> ask others | You're sure it was empty?
+dabney: I am used to empty rooms, Mr Crane. I know one when I bow to it.
+> ask rest | And the other two?
+dabney: The brothers Sprake. They left together, at five to and at two minutes past. {tell smile_late} They haven't spoken since 1919. One went out and waited behind the wall in the yard until the other had gone, and then he came back in for his hat. {jot o_doors}
+> ask eustace | What about Mr Ruddle?
+dabney: He'd gone down for the tin, I believe. Or to see Barty about the tin. {tell eyes_away} There was a certain amount of voice, below. I played louder. One does.
+> ask clock | Did you ever see anybody touch the clock?
+dabney: Barty, at nine, every night of the world. He thought we didn't know. {jot o_fast} We'd have missed it if he'd stopped. It was like being tucked in.
+> fallback charm
+dabney: Requests are sixpence.
+> fallback provoke
+dabney: I have been reviewed.
+> fallback flatter
+dabney: Ah. You haven't heard me play.
+> fallback silence
+dabney: (He plays a chord on the table. It resolves.)
+> fallback lie
+dabney: In what key?
+> show o_tin
+dabney: Oh, Barty. {tell breath_hold} Oh, you *awful* man.
+> show *
+dabney: How very percussive.
+@talk peg nerve=99 nolawyer
+> open
+peg: Peg Culme. I own half of this and I've cleaned all of it.
+> again
+peg: Mind that step. He always said mind that step.
+> ask night | Where were you last night?
+peg: My mother's. She's got a chest. I go Wednesdays. {tell swallow} I had tea with her and I slept in with her, and I came home this morning to a policeman's boot coming through my window.
+> ask bolts | Everything was bolted?
+peg: Front door, top and bottom. {jot o_bolts} That's him. He'd forget my birthday, but he never forgot a bolt.
+silas: And the hatch?
+peg: He'd not leave the hatch. {tell breath_hold} Never. They had the brandy away in '29.
+> ask tin | Where's the club money?
+peg: Behind the bar, in the tin. Eustace does the book and we keep the tin. {tell eyes_away}
+silas: Have you looked in it?
+peg: ... No. {tell worry} I heard him go to it at night, sometimes. I turned over.
+> ask stairs | Could he have fallen?
+peg: He's been up and down those steps for twenty-two years, mostly drunk. He could do it with a barrel. {tell lean_forward} He never fell. I'd have married somebody else if he was a man who fell.
+> ask clock | Who set the clock?
+peg: Ten minutes on at nine, ten minutes back in the morning when he came down. {jot o_right} {tell breath_hold} Only he didn't come down, did he?
+> fallback charm
+peg: I'm a widow since breakfast. Try me Monday.
+> fallback provoke
+peg: I've thrown out sailors.
+> fallback flatter
+peg: It's soda and elbow.
+> fallback silence
+peg: (She's wiping a table that's dry.)
+> fallback lie
+peg: Don't. I've been married to it.
+> show g_sixth
+peg: I don't stand them that way up. {tell worry} You get a ring. I'd never.
+> show *
+peg: That'll want washing.
+@talk inez
+> open
+inez: Five witnesses, and they've each got an alibi that proves the other four are lying.
+silas: It's a good pub.
+> again
+inez: The brothers Sprake have now given me two statements about a hat.
+> ask case | What have we got?
+inez: Bartholomew Culme, forty-nine. Foot of his cellar steps. Bunny says one blow, about ten or soon after, and the stairs didn't do it. {jot o_body}
+> ask times | Read me the times.
+inez: Sprake the elder, five to ten. Dabney, ten. Sprake the younger, two minutes past. Mott, five past. Ruddle, ten past. {jot o_five} Every one of them last, and every one of them alone.
+> ask clock | Is that clock right?
+inez: I checked it against the wireless when I came in. To the minute. {jot o_right} Why?
+> ask hint | What would you do? | hint
+> ask report | This is what I think. | report
+> ask end | I want them all in here, with the doors shut.
+inez: There's a bell on the bar. They've been obeying it for twenty years.
+> fallback charm
+inez: It's twenty past eleven in the morning.
+> fallback provoke
+inez: Time, gentlemen.
+> fallback flatter
+inez: Mine's a half.
+> fallback silence
+inez: (She looks at the clock, then at her watch, then at the clock.)
+> fallback lie
+inez: And you left last, I suppose.
+> show *
+inez: Not on the bar, it's wet.
+@person ruddle Eustace Ruddle | tenor_precise | stand sit
+{"sex":"m","h":1.77,"skin":"#d6ac96","age":0.74,"width":0.96,"jaw":1.04,"cheek":0.98,"nose":1.12,"hair":"sides","hair_c":"#d2ccc2","brow_thick":0.6,"iris":"#4a6070","curl":0.35,"outfit":{"kind":"vest","color":"#d4ccba","legs":"#23262e","vest_c":"#23262e","shirt":"#d4ccba","tie":"#23262e","buttons":6}}
+You're standing in my light, and it's eleven thirty-one.;;I've very steady hands. You needed them, on a footplate.;;Mind the gap there, by the step.
+@person ivy Ivy Mott | alto_bright | stand
+{"sex":"f","h":1.59,"skin":"#d89a80","age":0.56,"width":1.1,"cheek":1.18,"nose":1.02,"lips":1.05,"fat":0.35,"ruddy":0.9,"hair":"topbun","hair_c":"#8a4a2a","brow_thick":0.4,"iris":"#5a7a5a","curl":0.7,"outfit":{"kind":"jacket","color":"#4e5a44","legs":"#3a3c38","shirt":"#d0c4ae","buttons":3}}
+It's whelks. You stop smelling it.;;I was last. Write that down.;;What are you looking at? I'll charge you.
+@person dabney Professor Dabney | tenor_wry | sit
+{"sex":"m","h":1.82,"skin":"#7c5640","age":0.62,"width":0.92,"jaw":0.98,"cheek":1.06,"nose":1.06,"hair":"short","hair_c":"#a8a29a","brow_thick":0.5,"iris":"#3a2a20","curl":0.95,"outfit":{"kind":"jacket","color":"#4a3440","legs":"#2e2a2e","shirt":"#dcd4c2","tie":"#a07a3a","buttons":2}}
+The hands are insured. For very little.;;I do bow to empty rooms. It's practice.;;You've a good ear. Two, in fact.
+@person peg Peg Culme | alto_firm | stand
+{"sex":"f","h":1.68,"skin":"#dcb09c","age":0.46,"width":1.04,"cheek":1.02,"nose":1.06,"jaw":1.06,"hair":"bun","hair_c":"#4a3426","brow_thick":0.5,"iris":"#55666a","curl":0.5,"outfit":{"kind":"vest","color":"#c8bca6","legs":"#38322e","vest_c":"#5a3430","shirt":"#c8bca6","buttons":4}}
+I haven't sat down yet. If I sit down, that's it.;;That's soda. It takes the skin off.;;Don't be nice to me.
+@person culme Barty Culme |  | slump
+{"sex":"m","h":1.75,"skin":"#c0aca0","age":0.5,"width":1.16,"jaw":1.08,"cheek":1.1,"nose":1.12,"fat":0.45,"hair":"slick","hair_c":"#3e3026","brow_thick":0.55,"iris":"#55504a","dead":true,"curl":0.55,"outfit":{"kind":"vest","color":"#c4b8a0","legs":"#38322c","vest_c":"#6a4a2a","shirt":"#c4b8a0","buttons":5}}
+...;;...;;...
+@scene perpetual_bar
+name The Perpetual, the bar
+ambience rain_window clock
+music parlor
+floor_sound wood
+spawn 0,3.3,180
+from perpetual_cellar -3.4,-2.2,90
+enter silas: Old beer, new rain, and five people who've each got the best seat in the house and won't look at each other.
+env sky=#6a7682 ambient=#7a6a50 ambient_energy=0.85 fog=0.016 fog_color=#c8ac80 exposure=1.1
+room 0,0 10x8 h=3.1 wall=wallpaper_red floor=floor_wood ceil=plaster_cream dado=wood_dark
+open w -2.2 fill=door id=to_cellar
+ name The cellar door
+ use Go down to the cellar | do: goto perpetual_cellar; time 1 | sound: open
+open s 0 fill=door id=frontdoor
+ name The front door
+ look Two bolts, top and bottom, as thick as my thumb. The glass beside it's all over the mat. That was us.
+ d 0,1.2,0.05,0.4 note o_bolts
+open n 2.6 fill=window_tall
+open e 1.4 fill=window_tall
+lamp 0,2.5,0.6 e=3.0 r=9 c=#ffcf8e
+lamp 2.0,2.2,-2.4 e=2.0 r=5 c=#ffc27a
+lamp -3.0,2.2,1.8 e=1.8 r=5 c=#ffcf8e
+lamp_ceiling 0,3.1,0.6
+counter 1.6,0,-2.2 rot=0
+bell_counter 0.9,1.06,-2.1 id=barbell
+ name The bell
+ look For time. The handle's been worn to the shape of one man's hand.
+ hearing Ring time, and make them all sit down
+club_tin 2.3,1.06,-2.2 rot=12 id=tin
+ name The Christmas club tin
+ look Red, with a robin on it. There's a slot in the lid that's been worn wide by ninety families and one table knife.
+ open Lift the lid | note o_tin
+pub_clock 0,1.95,-3.96 id=barclock
+ name The bar clock
+ look A big plain dial with a pencil's worth of grease round the case door. It says the same as Rook's watch.
+ open Open the case | note o_fast
+ d 0,0.2,0.05,0.18 note o_right
+club_card -4.96,1.6,0.6 rot=90 id=clubcard
+ name A card in a frame
+ look THE PERPETUAL CHRISTMAS CLUB, with holly round it.
+ d 0,0,0.02,0.3 note o_treasurer
+piano -3.9,0,2.6 rot=90
+tea_table -1.4,0,0.8 rot=8
+chair_wood -2.2,0,0.9 rot=90
+chair_wood -0.6,0,0.6 rot=-100
+tea_table 2.6,0,1.4 rot=-12
+chair_wood 3.4,0,1.2 rot=-80
+tea_table 4.0,0,-3.0 rot=5 id=cornertable
+ name The corner table
+ look There's one glass on it, clean, and standing on its head. The chair's been drawn out, and it's facing the bar.
+ d 0,0.72,0,0.35 note g_sixth
+chair_wood 3.2,0,-3.2 rot=75
+pub_glass 4.0,0.74,-3.0 up=true
+glasses_dirty 1.0,1.06,-2.45 id=glasses
+ name Last night's glasses
+ look Five, with the dregs in. Two of them have been put as far apart as a bar allows.
+settle_x -1.0,0,-3.5 id=snug
+ name The snug
+ look High-backed, and turned to the wall. You could sit in there with your shoes off and nobody'd know till you sneezed. Beyond it there's the yard door, and the gents, and the passage.
+ d 0,0.9,0.2,0.5 note o_doors
+person ruddle stand -1.6,-1.6 yaw=20
+ hand_r note o_watch
+ feet Good trousers, and he's sponged the knees. There's a line of straw caught in one turn-up.
+ head He's the only one of them who's never once looked up at the clock.
+ pocket A club book, balanced to the penny, and a railway key. | do: act pickpocket | caught: ruddle: That's the club's. Every penny's in there. You put that back.
+person ivy stand 3.4,0.2 yaw=-60
+ feet She's got her shoes on the wrong feet. She took them off somewhere in the dark.
+person dabney sit -2.9,2.6 yaw=90
+ hand_l He's got a stretch of ten notes, and a frayed cuff that he keeps tucked in with the little finger.
+person peg stand 2.4,-1.2 yaw=170
+ hand_r Red to the wrist from soda. She's still got the cloth.
+person inez pockets 0.4,1.0 yaw=-10
+ head She's got five statements in her hand, and she's shuffling them.
+@scene perpetual_cellar
+name The Perpetual, the cellar
+ambience cold_hum
+music morgue
+floor_sound stone
+spawn 2.6,2.4,-140
+enter silas: Cold, hops, and wet straw. He's at the bottom of the steps, lying as neatly as a man in a shop window.
+env sky=#5a6a72 ambient=#626058 ambient_energy=0.75 fog=0.02 fog_color=#a09a8a exposure=1.08
+room 0,0 7.4x6.4 h=2.7 wall=brick floor=stone_wet ceil=wood_dark
+open e 2.0 fill=door id=to_bar
+ name The way up
+ use Go back up to the bar | do: goto perpetual_bar; time 1 | sound: open
+lamp 0,2.2,0.4 e=3.0 r=8 c=#ffdca8
+lamp -2.4,1.8,-1.8 e=1.8 r=5 c=#dce6ee
+stairs_stone 2.6,0,-1.6 rot=0
+hatch_ladder -2.7,0,-2.5 id=hatch
+ name The barrel hatch
+ look A ladder up to two flaps, and Cooper's Lane on the other side of them. There's daylight in the crack.
+ d 0,2.3,0.1,0.35 note o_hatch
+ d 0,1.1,0.1,0.3 note o_knees
+bung_mallet -3.62,1.3,0.4 rot=90 id=mallet
+ name The bung mallet
+ look Hanging on its nail, where it lives.
+ d 0,-0.1,0.05,0.25 note o_mallet
+ smell Soda and hot water. In a cellar.
+d_barrel_x -2.8,0,1.2 rot=10
+d_barrel_x -2.7,0,2.0 rot=50
+d_barrel_x -2.0,0,2.5 rot=-20
+d_barrel_x 0.6,0,-2.6 rot=30
+d_barrel_x -0.2,0,-2.6
+crate 3.0,0,0.6 rot=8
+d_sacks -0.8,0,2.6 rot=20
+d_drain 0.4,0,1.4
+d_cobweb 3.6,2.4,-2.9 rot=45
+person culme slump 0.8,-0.6 yaw=60 look_at_player=false head_turn=0,0.06,0
+ head note o_body
+ hand_r There's ink on his thumb, the same ink as the note in the tin, or I'm no judge of a debt.
+@recon
+{"scene":"perpetual_cellar","truth":{"who":"ruddle","weapon":"mallet","door":"hatch","after":"clock"},"slots":[
+{"id":"who","ask":"Who was down here with him?","options":[["ruddle","Eustace Ruddle"],["peg","Peg Culme"],["ivy","Ivy Mott"]]},
+{"id":"weapon","ask":"What did it?","options":[["stairs","The stairs did it"],["mallet","The bung mallet"]]},
+{"id":"door","ask":"How did they get out?","options":[["hatch","Up the ladder and out of the hatch"],["front","Out by the front door"]]},
+{"id":"after","ask":"What did they do first?","options":[["clock","They put the bar clock right"],["tin","They took the money from the tin"],["nothing","Nothing. They ran"]]}],
+"misfits":[
+{"when":{"who":"peg"},"beat":0,"show":"steps","text":"Peg comes down the steps. She was a mile away, asleep in the same bed as her mother, who's got a chest and didn't sleep at all."},
+{"when":{"who":"ivy"},"beat":0,"show":"steps","text":"Ivy comes down. But she heard the bolts go, bang, bang, with her hand on her own kettle, and Culme shot those bolts himself."},
+{"when":{"weapon":"stairs"},"beat":1,"show":"body","text":"He falls. He lands on the top of his head, and then he turns over on his back, and somebody washes the mallet."},
+{"when":{"door":"front"},"beat":2,"show":"hatch","text":"Out by the front. It was bolted top and bottom from the inside, and the man who bolted it was lying down here."},
+{"when":{"after":"tin"},"beat":2,"show":"body","text":"They take the money. There was a button in that tin, and a note that said he'd had it. There's been no money in it for weeks."},
+{"when":{"after":"nothing"},"beat":2,"show":"steps","text":"They run. Then the bar clock's still ten minutes fast this morning, and it isn't."}],
+"paths":{"hatch":[[2.4,0,1.6],[1.8,0,0.4],[1.2,0,0.2]],"front":[[2.4,0,1.6],[1.8,0,0.4],[1.2,0,0.2]]},
+"figures":{},"poses":{"ruddle":"stand","peg":"stand","ivy":"stand"},"sounds":{"clock":"lock_open","tin":"put_down","nothing":"creak"},
+"beats":[{"cam":[-1.6,1.7,1.6],"look":[1.8,1.0,0.2]},{"cam":[-0.8,1.5,1.0],"look":[0.9,0.7,-0.5]},{"cam":[1.0,1.6,1.2],"look":[-2.4,1.3,-2.3]}],
+"marks":{"steps":[[1.4,1.5,0.6],[2.4,1.0,1.6]],"body":[[0.0,1.3,0.4],[0.8,0.4,-0.6]],"hatch":[[-1.6,1.5,-1.4],[-2.7,1.6,-2.5]]},
+"fits":{"text":"Nothing argues. Culme shoots the bolts and comes down laughing, and tells him who the street's going to blame. One blow. Then he washes the mallet, because it's somebody else's, and he goes up, and stands in the dark bar with a man dead under the floor. And the clock's ten minutes fast. He can't leave it. He opens the case, and puts it right, and goes back down past him to the ladder.","do":["set recon_fits"]}}
+@hearing perpetual_bar
+guilty ruddle
+words ask | I ring the bell. All five of them reach for a glass that isn't there. Then they sit down, each at his own table, and the clock's the loudest thing in the room.
+words wait | Not yet.
+words put | What do you put to them?
+words done | Time.
+words cross | %s goes from table to table.\n\n"%s"
+words lie | Lie, under a clock that's right
+accuse ruddle | Eustace Ruddle
+accuse peg | Peg Culme
+accuse ivy | Ivy Mott
+accuse nobody | "He fell down his own stairs."
+charge ruddle | way hand motive | clean | collapse
+charge * | way hand | wrong | open
+nocharge open
+x o_x_body | The top of his head, and lying on his back | ruddle peg ivy | way | when: note:o_body
+x o_x_hatch | One bolt in the building, drawn | ruddle | way | when: note:o_hatch
+x o_x_mallet | A clean mallet in a dirty cellar | ruddle peg ivy | way | when: note:o_mallet
+x o_x_tenpast | "Ten past," by a watch that's never wrong | ruddle | hand | when: note:o_tenpast
+x o_x_knees | A clean stripe up a dirty ladder | ruddle | hand | when: note:o_knees
+x o_x_right | A clock that somebody put right | ruddle | hand | when: note:o_right; note:o_fast
+x o_x_minute | "I can't abide a wrong clock." | ruddle | hand | when: note:o_minute
+x o_x_tin | A button, and "Owe tin 58" | ruddle peg | motive | when: note:o_tin
+x o_x_treasurer | Fourteen years, every penny accounted for | ruddle | motive | when: note:o_treasurer
+x o_x_turned | "I heard him go to it at night. I turned over." | peg | hand | when: note:o_tin
+x o_x_shoes | Shoes on the wrong feet | ivy | hand | when: note:o_doors
+@outcomes
+clean | RAILWAYMAN CHARGED OVER DEATH OF LANDLORD | Mr Eustace Ruddle, 71, retired guard, has been charged over the death of Mr Bartholomew Culme of the Perpetual. He asked the constable to note the time. The street has since filled the Christmas club tin itself. It came to sixty-one pounds, and nobody will say who put in the extra three. | At the Perpetual he believed all five of them. | after: add k_standing 1; set k_ruddle_charged
+collapse | NO CASE OVER CELLAR DEATH | Proceedings against Mr Eustace Ruddle have been discontinued. He has resigned as treasurer, and the club has declined to accept it. The bar clock at the Perpetual is now correct at all hours, and the regulars say they've never been so late home. | At the Perpetual he had the time, and not the proof. | after: add k_standing -1; set k_ruddle_free
+wrong | ARREST AT THE PERPETUAL | A woman has been charged over the death of Mr Bartholomew Culme at his public house in Cooper's Lane. Mr E. Ruddle, treasurer of the Christmas club, has written to the police twice, giving a time, and has had no reply. | At the Perpetual he took the wrong one at closing. | after: set k_wrong_jailed; set k_ruddle_free
+open | LANDLORD FELL, SAYS CORONER | Mr Bartholomew Culme of the Perpetual died after a fall in his cellar. Five regulars attended the inquest and each asked to be recorded as the last to see him. | At the Perpetual he let it go at a fall. | after: set k_ruddle_free

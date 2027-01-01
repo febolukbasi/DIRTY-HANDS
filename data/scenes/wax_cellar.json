@@ -138,13 +138,13 @@
     "use": {
      "label": "Take it off",
      "do": [
-      "set found_pike",
-      "set k_found_pike",
+      "set found_marl",
+      "set k_found_marl",
       "time 2"
      ],
      "sound": "cloth",
-     "say": "silas: Hollis Pike, nine days dead, in a brown suit, in the cold, behind the blanks. Somebody has been coming down to look at him, and somebody has been very careful with the sheet.",
-     "show_when": "!found_pike"
+     "say": "silas: Hollis Marl, nine days dead, in a brown suit, in the cold, behind the blanks. Somebody has been coming down to look at him, and somebody has been very careful with the sheet.",
+     "show_when": "!found_marl"
     }
    }
   },
@@ -239,7 +239,7 @@
      "note": "u_suit"
     }
    },
-   "when": "found_pike"
+   "when": "found_marl"
   }
  ],
  "on_enter": [

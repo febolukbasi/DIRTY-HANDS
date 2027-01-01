@@ -202,7 +202,7 @@
    "id": "stove",
    "x": {
     "name": "The stove",
-    "look": "Gone out, and raked over. There's a brass eyelet in the ash, and the corner of a page that didn't burn.",
+    "look": "Gone out, and raked over. There's the corner of a printed form in the ash that didn't burn.",
     "open": {
      "label": "Rake it out",
      "note": "p_bag"
@@ -354,7 +354,7 @@
    "yaw": -150.0,
    "details": {
     "hand_l": {
-     "say": "There's violet ink on the forefinger of his left hand, and he is wearing one glove and holding the other."
+     "say": "There's violet ink on the forefinger of his left hand, and he's wearing one glove. Only one."
     }
    },
    "pocket": {

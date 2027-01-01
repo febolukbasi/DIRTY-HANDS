@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://oxp548mwtosu"
-path="res://.godot/imported/range.glb-106660079639eee67dcc7417df2fb644.scn"
+uid="uid://c5p5ktnbsxpko"
+path="res://.godot/imported/ashby_sit.glb-de447d7ed2462897c71d63567b3e2445.scn"
 
 [deps]
 
-source_file="res://assets/models/range.glb"
-dest_files=["res://.godot/imported/range.glb-106660079639eee67dcc7417df2fb644.scn"]
+source_file="res://assets/models/people/ashby_sit.glb"
+dest_files=["res://.godot/imported/ashby_sit.glb-de447d7ed2462897c71d63567b3e2445.scn"]
 
 [params]
 

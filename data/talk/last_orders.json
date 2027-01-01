@@ -1,0 +1,576 @@
+{
+ "ruddle": {
+  "nerve": 9,
+  "open": [
+   "ruddle: Ruddle, Eustace. Guard, Great Coastal, forty years, retired. You'll be wanting times.",
+   "silas: I'll be wanting yours.",
+   {
+    "t": "ruddle: Ten past ten.",
+    "jot": "o_five",
+    "tell": "hand_still"
+   }
+  ],
+  "again": [
+   "ruddle: It's eleven twenty-six. If anybody's writing it down."
+  ],
+  "topics": [
+   {
+    "id": "time",
+    "ask": "Ten past. You're sure?",
+    "lines": [
+     {
+      "t": "ruddle: I'm always sure. It's a Great Coastal watch. I set it by the noon gun.",
+      "tell": "smile_late",
+      "jot": "o_watch"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       "ruddle: ... What do the others say?",
+       "silas: Five to. Ten. Two minutes past. Five past.",
+       {
+        "t": "ruddle: By that thing.",
+        "tell": "eyes_away"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "door",
+    "ask": "Who let you out?",
+    "lines": [
+     {
+      "t": "ruddle: Nobody. I let myself out.",
+      "tell": "swallow",
+      "lie": 0.5
+     },
+     "silas: By the front?",
+     {
+      "t": "ruddle: That's where the door is.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "bolts",
+    "ask": "He shot the bolts at a quarter past, by the bar clock.",
+    "when": "note:o_fast",
+    "lines": [
+     "ruddle: Then I was out by then.",
+     "silas: Your ten past is his twenty past.",
+     {
+      "t": "ruddle: ... I may have been a minute or two out.",
+      "tell": "breath_hold",
+      "lie": 0.9,
+      "jot": "o_tenpast"
+     },
+     "silas: Have you ever said that before?",
+     {
+      "t": "ruddle: No.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "club",
+    "ask": "You're treasurer of the Christmas club.",
+    "lines": [
+     {
+      "t": "ruddle: Fourteen years. Ninety families. Threepence a week, sixpence if they've got it. There's children in this lane who only know what an orange is because of that tin.",
+      "tell": "lean_forward",
+      "jot": "o_treasurer"
+     }
+    ]
+   },
+   {
+    "id": "tin",
+    "ask": "There's a button in the tin.",
+    "when": "note:o_tin",
+    "lines": [
+     {
+      "t": "ruddle: (He doesn't say anything. He winds the watch, though it doesn't need it.)",
+      "tell": "breath_hold"
+     }
+    ],
+    "press": {
+     "provoke": {
+      "ask": "He'd have said it was you.",
+      "lines": [
+       {
+        "t": "ruddle: He *did* say it. He was laughing. He said, \"Who holds the book, Eustace? Who signed for it?\" He said they'd believe it by Friday.",
+        "tell": "lean_forward"
+       },
+       {
+        "t": "ruddle: ... (He puts the watch away, and his hand stays on it.)",
+        "do": [
+         "set ruddle_said"
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "clock",
+    "ask": "You don't like that clock.",
+    "lines": [
+     {
+      "t": "ruddle: I can't abide a wrong clock. I'd get up in the night.",
+      "tell": "hand_still",
+      "jot": "o_minute"
+     },
+     "silas: It's right this morning.",
+     {
+      "t": "ruddle: Is it? Well. Good.",
+      "tell": "eyes_away",
+      "lie": 0.8
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "ruddle: You'd have been a menace on a platform."
+   ],
+   "provoke": [
+    "ruddle: I've put bishops off trains."
+   ],
+   "flatter": [
+    "ruddle: It's only being where you said you'd be."
+   ],
+   "silence": [
+    "ruddle: (You can hear the watch. He can, too. He seems to find it a comfort.)"
+   ],
+   "lie": [
+    "ruddle: That's not correct."
+   ]
+  },
+  "show": {
+   "o_hatch": {
+    "lines": [
+     {
+      "t": "ruddle: That's the brewery's. It's nothing to do with the customers.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "o_right": {
+    "lines": [
+     {
+      "t": "ruddle: ... Somebody'll have seen to it, then.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "ruddle: I'd want to know what time that was."
+    ]
+   }
+  },
+  "lawyer": "I'd want it done properly, if it's to be done. There's a form.",
+  "wrong": {
+   "o_right": {
+    "lines": [
+     "silas: And the bar clock's ten minutes fast this morning, the same as every night.",
+     {
+      "t": "ruddle: No, it isn't.",
+      "tell": "lean_forward"
+     },
+     "silas: Have you looked at it today? You've had your back to it since I came in.",
+     {
+      "t": "ruddle: ... I heard it strike.",
+      "tell": "swallow",
+      "lie": 0.7,
+      "jot": "o_minute"
+     }
+    ]
+   }
+  }
+ },
+ "ivy": {
+  "nerve": 99,
+  "open": [
+   "ivy: Ivy Mott. I was last out. I don't care what the other four have told you.",
+   "silas: They've each told me they were.",
+   "ivy: Well, they're liars, and I've known them all since school."
+  ],
+  "again": [
+   "ivy: I've got a stall to open. The whelks won't wait."
+  ],
+  "topics": [
+   {
+    "id": "time",
+    "ask": "What time was that?",
+    "lines": [
+     {
+      "t": "ivy: Five past. By the clock. I looked at it, because I thought, he'll be shouting in a minute.",
+      "jot": "o_five"
+     }
+    ]
+   },
+   {
+    "id": "empty",
+    "ask": "And the bar was empty?",
+    "lines": [
+     {
+      "t": "ivy: As a church. I'd been in the snug with my shoes off. I came out, said \"Good night, all\", and there was no all.",
+      "jot": "o_doors"
+     },
+     "silas: Who might have been in the yard?",
+     "ivy: Anybody. It's where the gents is. There's men who've lived in that yard."
+    ]
+   },
+   {
+    "id": "clock",
+    "ask": "You go by the bar clock.",
+    "lines": [
+     {
+      "t": "ivy: Everybody goes by it. What else is there to go by? Well. Eustace. He's got his watch, and he'll tell you.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "barty",
+    "ask": "What was he like?",
+    "lines": [
+     {
+      "t": "ivy: Barty? Lovely. He was lovely, and he'd have the coat off your back, and you'd help him on with it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "bolts",
+    "ask": "What did he do at closing?",
+    "lines": [
+     {
+      "t": "ivy: Same as always. Quarter past by that clock, bang, bang, top and bottom. You can hear it from my kitchen. I heard it last night with my hand on the kettle.",
+      "jot": "o_bolts"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "ivy: Cheeky. Buy some whelks."
+   ],
+   "provoke": [
+    "ivy: I've gutted bigger."
+   ],
+   "flatter": [
+    "ivy: Get off."
+   ],
+   "silence": [
+    "ivy: ... What? Have I got something on me?"
+   ],
+   "lie": [
+    "ivy: And I'm the Queen of Sheba."
+   ]
+  },
+  "show": {
+   "g_sixth": {
+    "lines": [
+     {
+      "t": "ivy: There's nobody sits there. It's a draught. No. Nobody was there. I'd have seen. I think I'd have seen.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "ivy: Don't put it near the whelks."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "dabney": {
+  "nerve": 99,
+  "open": [
+   "dabney: Professor Dabney. I play the piano here, in return for not being asked what I'm a professor of."
+  ],
+  "again": [
+   "dabney: I'd like it recorded that I was the last to leave. One has so few distinctions."
+  ],
+  "topics": [
+   {
+    "id": "time",
+    "ask": "When did you leave?",
+    "lines": [
+     {
+      "t": "dabney: Ten o'clock. On the stroke. The clock struck, I shut the lid, I bowed to an empty room.",
+      "jot": "o_five"
+     }
+    ]
+   },
+   {
+    "id": "others",
+    "ask": "You're sure it was empty?",
+    "lines": [
+     "dabney: I am used to empty rooms, Mr Crane. I know one when I bow to it."
+    ]
+   },
+   {
+    "id": "rest",
+    "ask": "And the other two?",
+    "lines": [
+     {
+      "t": "dabney: The brothers Sprake. They left together, at five to and at two minutes past. They haven't spoken since 1919. One went out and waited behind the wall in the yard until the other had gone, and then he came back in for his hat.",
+      "tell": "smile_late",
+      "jot": "o_doors"
+     }
+    ]
+   },
+   {
+    "id": "eustace",
+    "ask": "What about Mr Ruddle?",
+    "lines": [
+     {
+      "t": "dabney: He'd gone down for the tin, I believe. Or to see Barty about the tin. There was a certain amount of voice, below. I played louder. One does.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "clock",
+    "ask": "Did you ever see anybody touch the clock?",
+    "lines": [
+     {
+      "t": "dabney: Barty, at nine, every night of the world. He thought we didn't know. We'd have missed it if he'd stopped. It was like being tucked in.",
+      "jot": "o_fast"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "dabney: Requests are sixpence."
+   ],
+   "provoke": [
+    "dabney: I have been reviewed."
+   ],
+   "flatter": [
+    "dabney: Ah. You haven't heard me play."
+   ],
+   "silence": [
+    "dabney: (He plays a chord on the table. It resolves.)"
+   ],
+   "lie": [
+    "dabney: In what key?"
+   ]
+  },
+  "show": {
+   "o_tin": {
+    "lines": [
+     {
+      "t": "dabney: Oh, Barty. Oh, you *awful* man.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "dabney: How very percussive."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "peg": {
+  "nerve": 99,
+  "open": [
+   "peg: Peg Culme. I own half of this and I've cleaned all of it."
+  ],
+  "again": [
+   "peg: Mind that step. He always said mind that step."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "Where were you last night?",
+    "lines": [
+     {
+      "t": "peg: My mother's. She's got a chest. I go Wednesdays. I had tea with her and I slept in with her, and I came home this morning to a policeman's boot coming through my window.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "bolts",
+    "ask": "Everything was bolted?",
+    "lines": [
+     {
+      "t": "peg: Front door, top and bottom. That's him. He'd forget my birthday, but he never forgot a bolt.",
+      "jot": "o_bolts"
+     },
+     "silas: And the hatch?",
+     {
+      "t": "peg: He'd not leave the hatch. Never. They had the brandy away in '29.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "tin",
+    "ask": "Where's the club money?",
+    "lines": [
+     {
+      "t": "peg: Behind the bar, in the tin. Eustace does the book and we keep the tin.",
+      "tell": "eyes_away"
+     },
+     "silas: Have you looked in it?",
+     {
+      "t": "peg: ... No. I heard him go to it at night, sometimes. I turned over.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "stairs",
+    "ask": "Could he have fallen?",
+    "lines": [
+     {
+      "t": "peg: He's been up and down those steps for twenty-two years, mostly drunk. He could do it with a barrel. He never fell. I'd have married somebody else if he was a man who fell.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "clock",
+    "ask": "Who set the clock?",
+    "lines": [
+     {
+      "t": "peg: Ten minutes on at nine, ten minutes back in the morning when he came down. Only he didn't come down, did he?",
+      "jot": "o_right",
+      "tell": "breath_hold"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "peg: I'm a widow since breakfast. Try me Monday."
+   ],
+   "provoke": [
+    "peg: I've thrown out sailors."
+   ],
+   "flatter": [
+    "peg: It's soda and elbow."
+   ],
+   "silence": [
+    "peg: (She's wiping a table that's dry.)"
+   ],
+   "lie": [
+    "peg: Don't. I've been married to it."
+   ]
+  },
+  "show": {
+   "g_sixth": {
+    "lines": [
+     {
+      "t": "peg: I don't stand them that way up. You get a ring. I'd never.",
+      "tell": "worry"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "peg: That'll want washing."
+    ]
+   }
+  },
+  "no_lawyer": true
+ },
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: Five witnesses, and they've each got an alibi that proves the other four are lying.",
+   "silas: It's a good pub."
+  ],
+  "again": [
+   "inez: The brothers Sprake have now given me two statements about a hat."
+  ],
+  "topics": [
+   {
+    "id": "case",
+    "ask": "What have we got?",
+    "lines": [
+     {
+      "t": "inez: Bartholomew Culme, forty-nine. Foot of his cellar steps. Bunny says one blow, about ten or soon after, and the stairs didn't do it.",
+      "jot": "o_body"
+     }
+    ]
+   },
+   {
+    "id": "times",
+    "ask": "Read me the times.",
+    "lines": [
+     {
+      "t": "inez: Sprake the elder, five to ten. Dabney, ten. Sprake the younger, two minutes past. Mott, five past. Ruddle, ten past. Every one of them last, and every one of them alone.",
+      "jot": "o_five"
+     }
+    ]
+   },
+   {
+    "id": "clock",
+    "ask": "Is that clock right?",
+    "lines": [
+     {
+      "t": "inez: I checked it against the wireless when I came in. To the minute. Why?",
+      "jot": "o_right"
+     }
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "end",
+    "ask": "I want them all in here, with the doors shut.",
+    "lines": [
+     "inez: There's a bell on the bar. They've been obeying it for twenty years."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: It's twenty past eleven in the morning."
+   ],
+   "provoke": [
+    "inez: Time, gentlemen."
+   ],
+   "flatter": [
+    "inez: Mine's a half."
+   ],
+   "silence": [
+    "inez: (She looks at the clock, then at her watch, then at the clock.)"
+   ],
+   "lie": [
+    "inez: And you left last, I suppose."
+   ]
+  },
+  "show": {
+   "*": {
+    "lines": [
+     "inez: Not on the bar, it's wet."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Barty Culme",
+ "voice": "",
+ "poses": [
+  "slump"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.75,
+  "skin": "#c0aca0",
+  "age": 0.5,
+  "width": 1.16,
+  "jaw": 1.08,
+  "cheek": 1.1,
+  "nose": 1.12,
+  "fat": 0.45,
+  "hair": "slick",
+  "hair_c": "#3e3026",
+  "brow_thick": 0.55,
+  "iris": "#55504a",
+  "dead": true,
+  "curl": 0.55,
+  "outfit": {
+   "kind": "vest",
+   "color": "#c4b8a0",
+   "legs": "#38322c",
+   "vest_c": "#6a4a2a",
+   "shirt": "#c4b8a0",
+   "buttons": 5
+  }
+ },
+ "noticed": [
+  "...",
+  "...",
+  "..."
+ ]
+}

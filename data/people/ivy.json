@@ -1,0 +1,36 @@
+{
+ "name": "Ivy Mott",
+ "voice": "alto_bright",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "f",
+  "h": 1.59,
+  "skin": "#d89a80",
+  "age": 0.56,
+  "width": 1.1,
+  "cheek": 1.18,
+  "nose": 1.02,
+  "lips": 1.05,
+  "fat": 0.35,
+  "ruddy": 0.9,
+  "hair": "topbun",
+  "hair_c": "#8a4a2a",
+  "brow_thick": 0.4,
+  "iris": "#5a7a5a",
+  "curl": 0.7,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#4e5a44",
+   "legs": "#3a3c38",
+   "shirt": "#d0c4ae",
+   "buttons": 3
+  }
+ },
+ "noticed": [
+  "It's whelks. You stop smelling it.",
+  "I was last. Write that down.",
+  "What are you looking at? I'll charge you."
+ ]
+}

@@ -204,7 +204,7 @@
       "time 2"
      ],
      "sound": "metal_big",
-     "say": "silas: Rook has the pin out of the top hinge before I've finished saying it, and the room stands up as one animal. The door comes away. She is folded in there like a letter, and she is grey, and she is breathing, and when the light gets in she says, very politely, \"Is it over?\"",
+     "say": "silas: Rook has the pin out of the top hinge before I've finished saying it, and the room stands up as one animal. The door comes away. She is folded in there like a letter, and she is grey, and she is breathing, and when the light gets in she says, very politely, \"Is it over?\" Then her eyes go. Bunny says she'll live, and she'll sleep, and nobody's to ask her a single thing before tomorrow.",
      "show_when": [
       "believe:inside",
       "!opened19"

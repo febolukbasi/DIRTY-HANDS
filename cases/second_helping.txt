@@ -86,36 +86,36 @@ silas: The quail with the thyme jus. You gave it the best lines in the column.
 scald: It was *dry*-roasted. There was no jus. {tell hand_still}
 silas: You told me you never eat what you haven't seen made.
 scald: ... One sees the menu. {jot s_said} {tell breath_hold} {lie .7}
-@talk pike nerve=7 nolawyer
+@talk stott nerve=7 nolawyer
 > open
-pike: Dennis Pike. Sous. I'm nineteen. I've not stopped shaking since the fish went out.
+stott: Dennis Stott. Sous. I'm nineteen. I've not stopped shaking since the fish went out.
 > again
-pike: Chef says you never leave the pass. I keep going back to it.
+stott: Chef says you never leave the pass. I keep going back to it.
 > ask service | What happened in service?
-pike: She went down at the pass. I thought she'd slipped on the fat. Then there's eleven coming back and the room's shouting and somebody *finished the quail*. {tell shoulders_up} {jot s_heat}
+stott: She went down at the pass. I thought she'd slipped on the fat. Then there's eleven coming back and the room's shouting and somebody *finished the quail*. {tell shoulders_up} {jot s_heat}
 > ask who | Who finished it?
-pike: I never saw. I was in the yard being sick. When I came back there were plates gone and the lamps were still on. Chef never left lamps on. {tell worry}
+stott: I never saw. I was in the yard being sick. When I came back there were plates gone and the lamps were still on. Chef never left lamps on. {tell worry}
 > ask sauces | Who had the sauces?
-pike: Chef. Always. Nobody touches a sauce in her kitchen. She'd a tub of flowers by the door and she'd slap you for picking them for a girl. {jot s_oleander}
+stott: Chef. Always. Nobody touches a sauce in her kitchen. She'd a tub of flowers by the door and she'd slap you for picking them for a girl. {jot s_oleander}
 > ask chef | What was she like?
-pike: Frightening. Lovely. She'd taste everything with the same spoon and wipe it on her apron and you'd want to die for her. {tell swallow}
-pike: She was going to say something at the dinner. She wrote it on an order pad. I thought it was a toast.
+stott: Frightening. Lovely. She'd taste everything with the same spoon and wipe it on her apron and you'd want to die for her. {tell swallow}
+stott: She was going to say something at the dinner. She wrote it on an order pad. I thought it was a toast.
 > fallback charm
-pike: Don't. I'll cry in the stock again.
+stott: Don't. I'll cry in the stock again.
 > fallback provoke
-pike: I'm already shouting at myself, sir, you're in a queue.
+stott: I'm already shouting at myself, sir, you're in a queue.
 > fallback flatter
-pike: I can do a brunoise. That's all I can do.
+stott: I can do a brunoise. That's all I can do.
 > fallback silence
-pike: ... Should I be doing something? I feel like I should be doing something.
+stott: ... Should I be doing something? I feel like I should be doing something.
 > fallback lie
-pike: That's not how it works. Not in a kitchen.
+stott: That's not how it works. Not in a kitchen.
 > show s_glove
-pike: That's a left. Where's the right? ... And it's pushed in at the ends. We pull them off by the fingers. {tell lean_forward}
+stott: That's a left. Where's the right? ... And it's pushed in at the ends. We pull them off by the fingers. {tell lean_forward}
 > show s_plate
-pike: Left to right, always, she'd a thing about it. That one's backwards. That's not hers. {tell breath_hold}
+stott: Left to right, always, she'd a thing about it. That one's backwards. That's not hers. {tell breath_hold}
 > show *
-pike: I only do the vegetables.
+stott: I only do the vegetables.
 @talk thistle nerve=99 nolawyer
 > open
 thistle: Bettina Thistle, Guild secretary. I sent back the sauce and I've never been so smug in my life.
@@ -173,7 +173,7 @@ inez: Put it on the pass.
 @person scald Wilbur Scald | tenor_plum | sit stand
 {"sex":"m","h":1.76,"skin":"#d6a890","age":0.54,"width":1.06,"jaw":1.0,"nose":1.22,"cheek":1.08,"fat":0.4,"hair":"slick","hair_c":"#8a8278","brow_thick":0.5,"iris":"#4a5a62","curl":0.4,"outfit":{"kind":"coat","color":"#3a2e3a","length":0.36,"legs":"#2a2630","shirt":"#dcd4c2","tie":"#6a2a32"}}
 Go on. Describe me. I'll mark it.;;There's a little pastry on my lapel. Leave it. It's a credential.;;I'm told I have a cruel mouth. I'm told that by people I've been kind to.
-@person pike Dennis Pike | tenor_young | stand
+@person stott Dennis Stott | tenor_young | stand
 {"sex":"m","h":1.8,"skin":"#c08a6e","age":0.1,"width":0.88,"jaw":0.96,"cheek":1.12,"nose":1.0,"hair":"short","hair_c":"#2c2420","brow_thick":0.5,"iris":"#4a3a2e","curl":0.8,"outfit":{"kind":"labcoat","color":"#d8d2c2","legs":"#3a3a3c","shirt":"#d8d2c2","apron":"#c8c0ae"}}
 Sorry. Sorry. Was that my hands?;;There's burns all up there. You stop noticing.;;She'd have had this cleaned by now.
 @person thistle Bettina Thistle | alto_brisk | cross
@@ -242,7 +242,7 @@ overcoat -4.0,0,2.35 id=hiscoat
 person odette slump -0.2,-0.5 yaw=20 look_at_player=false head_turn=0.1,0.2,0
  head Her eyes are open and her chin's up, as if she'd heard somebody come in the back way.
  hand_r A tasting spoon, still in her fist. She never put it down in her life.
-person pike stand 2.2,1.2 yaw=-40
+person stott stand 2.2,1.2 yaw=-40
  hand_r Burns, cuts, and one glove. The right one.
 person inez pockets 1.0,-1.9 yaw=-20
  head She's keeping between me and the pass, which is tactful of her.
@@ -307,19 +307,19 @@ person inez pockets 2.6,-1.6 yaw=-120
  head She's counting the chairs again.
 @recon
 {"scene":"vane_kitchen","truth":{"who":"scald","door":"back","weapon":"sauce","after":"plated"},"slots":[
-{"id":"who","ask":"Who did it?","options":[["pike","Dennis Pike"],["thistle","Mrs Thistle"],["scald","Wilbur Scald"]]},
+{"id":"who","ask":"Who did it?","options":[["stott","Dennis Stott"],["thistle","Mrs Thistle"],["scald","Wilbur Scald"]]},
 {"id":"door","ask":"How did he get in here?","options":[["back","The back door, by the tub"],["room","Straight through from the private room"]]},
 {"id":"weapon","ask":"What killed her?","options":[["sauce","The same thing as the guests, out of her own sauces"],["knife","One of her own knives"]]},
-{"id":"after","ask":"And afterwards?","options":[["plated","He finished her service himself"],["ran","He went back and sat down"],["pike","Pike carried on, and said nothing"]]}],
+{"id":"after","ask":"And afterwards?","options":[["plated","He finished her service himself"],["ran","He went back and sat down"],["stott","Stott carried on, and said nothing"]]}],
 "misfits":[
-{"when":{"who":"pike"},"beat":1,"show":"plates","text":"Pike does it. He's worked that pass for a year. He'd plate it her way in his sleep, and he does: look at the other twelve."},
+{"when":{"who":"stott"},"beat":1,"show":"plates","text":"Stott does it. He's worked that pass for a year. He'd plate it her way in his sleep, and he does: look at the other twelve."},
 {"when":{"who":"thistle"},"beat":1,"show":"proof","text":"Mrs Thistle does it. Then she sends back the sauce in front of thirteen witnesses, and minutes it."},
 {"when":{"door":"room"},"beat":0,"show":"bin","text":"He comes through the dining room door, past thirteen people, in a dinner jacket, and goes back with cuttings in his hand."},
 {"when":{"weapon":"knife"},"beat":1,"show":"plates","text":"A knife, in a kitchen full of them. There isn't a mark on her, and Bunny went looking."},
 {"when":{"after":"ran"},"beat":2,"show":"pass","text":"He goes straight back and sits down. Then who sent out the quail at a quarter to eleven, and left the lamps on?"},
-{"when":{"after":"pike"},"beat":2,"show":"plates","text":"Pike finishes the service over her body, and plates one bird backwards out of nineteen years of habit he hasn't got yet."}],
+{"when":{"after":"stott"},"beat":2,"show":"plates","text":"Stott finishes the service over her body, and plates one bird backwards out of nineteen years of habit he hasn't got yet."}],
 "paths":{"back":[[3.4,0,2.2],[1.6,0,1.0],[0.2,0,-0.4]],"room":[[-3.2,0,0.8],[-1.4,0,0.2],[0.2,0,-0.4]]},
-"figures":{},"poses":{"pike":"stand","thistle":"cross","scald":"stand"},"sounds":{"plated":"put_down","ran":"open","pike":"creak"},
+"figures":{},"poses":{"stott":"stand","thistle":"cross","scald":"stand"},"sounds":{"plated":"put_down","ran":"open","stott":"creak"},
 "beats":[{"cam":[2.6,1.8,1.6],"look":[0.2,1.0,-0.6]},{"cam":[1.2,1.6,0.4],"look":[-0.4,0.8,-1.4]},{"cam":[-1.4,1.7,0.6],"look":[0.8,1.0,-1.3]}],
 "marks":{"plates":[[0.6,1.4,-0.6],[0.7,1.05,-1.3]],"proof":[[-1.0,1.5,0.2],[-2.0,1.2,0.4]],"bin":[[2.4,1.3,-1.4],[3.2,0.5,-2.2]],"pass":[[0.2,1.5,-0.2],[0,0.95,-1.2]]},
 "fits":{"text":"Nothing argues. He comes in at the back, where the flowers are. He waits while she tastes it. Then he puts on one of her gloves, the wrong way, and he finishes her service, and he plates the one bird he isn't allowed to touch, and he gets the garnish backwards.","do":["set recon_fits"]}}
@@ -332,7 +332,7 @@ words done | And that's the bill.
 words cross | Mr Scald reads %s at arm's length, the way he reads everything.\n\n"%s"
 words lie | Lie, richly
 accuse scald | Wilbur Scald
-accuse pike | Dennis Pike
+accuse stott | Dennis Stott
 accuse thistle | Bettina Thistle
 accuse nobody | "It was in the water."
 charge scald | cant hand motive | clean | collapse
@@ -344,14 +344,14 @@ x s_x_fever | A fever, two years ago | scald | cant | when: note:s_fever
 x s_x_said | "It was dry." | scald | cant hand | when: note:s_said
 x s_x_safe | Oleander in everything but the bird | scald | hand | when: note:s_safe
 x s_x_plate | One garnish, fanned the wrong way | scald | hand | when: note:s_plate; note:s_three
-x s_x_glove | A left-hand glove, pushed in at the fingers | scald pike | hand | when: note:s_glove
+x s_x_glove | A left-hand glove, pushed in at the fingers | scald stott | hand | when: note:s_glove
 x s_x_guild | "One of us here has none." | scald | motive | when: note:s_guild
-x s_x_kitchen | Nineteen, and the kitchen left to him | pike | motive | when: note:s_heat
+x s_x_kitchen | Nineteen, and the kitchen left to him | stott | motive | when: note:s_heat
 x s_x_tins | Six empty tins behind a radiator | scald | cant | when: note:s_nothing | tainted: act:pickpocket
-q Did you go into my coat, Mr Crane? | "I did." He asks for them back, one by one, by name. The tins go on the table and stay there. | "They were on the floor." It passes. Nobody in the room eats anything. | "It was on the kitchen pegs," says Pike, "where chef could see it. Nothing falls out of a coat on a peg."
+q Did you go into my coat, Mr Crane? | "I did." He asks for them back, one by one, by name. The tins go on the table and stay there. | "They were on the floor." It passes. Nobody in the room eats anything. | "It was on the kitchen pegs," says Stott, "where chef could see it. Nothing falls out of a coat on a peg."
 caught note:s_heat
 @outcomes
-clean | CRITIC CHARGED: "HE COULD NOT TASTE A THING" | Mr Wilbur Scald was charged yesterday with the murder of Chef Odette Vane and the poisoning of eleven members of the Victuallers' Guild. His column will not appear. Vane's will reopen under Mr D. Pike, who is nineteen, and who has asked for the tub by the back door to be taken away. | At Vane's he read the review before the meal. | after: add k_standing 1; set k_pike_kitchen
+clean | CRITIC CHARGED: "HE COULD NOT TASTE A THING" | Mr Wilbur Scald was charged yesterday with the murder of Chef Odette Vane and the poisoning of eleven members of the Victuallers' Guild. His column will not appear. Vane's will reopen under Mr D. Stott, who is nineteen, and who has asked for the tub by the back door to be taken away. | At Vane's he read the review before the meal. | after: add k_standing 1; set k_pike_kitchen
 collapse | NO CASE IN GUILD POISONING | The proceedings against Mr Wilbur Scald have been discontinued. His account of the dinner appears on page nine. He describes the quail at length. | At Vane's he could not prove a tongue. | after: add k_standing -1; set k_scald_free
 wrong | KITCHEN HAND HELD IN GUILD DEATHS | A nineteen-year-old sous-chef has been charged over the Guild dinner. Mr W. Scald, who was present, has written that the boy "lacked the palate for the work". | At Vane's he believed the review. | after: set k_wrong_jailed; set k_scald_free
 open | CHEF DIES AT HER OWN PASS | Chef Odette Vane died during the Victuallers' dinner on Thursday. Eleven guests were taken ill. The Guild has moved its spring dinner to the Grand. Mr W. Scald will review it. | At Vane's he left the lamps on. | after: set k_scald_free

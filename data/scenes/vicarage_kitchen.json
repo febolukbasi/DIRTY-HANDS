@@ -80,7 +80,7 @@
  ],
  "props": [
   {
-   "m": "range",
+   "m": "range_x",
    "at": [
     -2.2,
     0.0,
@@ -237,7 +237,7 @@
    }
   },
   {
-   "who": "loam",
+   "who": "ashby",
    "pose": "sit",
    "at": [
     1.2,

@@ -34,7 +34,7 @@
     ]
    },
    {
-    "id": "loam",
+    "id": "ashby",
     "ask": "What did Quirk have over the Reverend?",
     "when": "note:p_eleven",
     "lines": [
@@ -79,6 +79,13 @@
     ]
    },
    {
+    "id": "times",
+    "ask": "How many journeys was it?",
+    "lines": [
+     "tench: Four. I counted. You would, at that weight."
+    ]
+   },
+   {
     "id": "night",
     "ask": "What did you see that night?",
     "lines": [
@@ -88,7 +95,7 @@
       "tell": "swallow"
      },
      "silas: He was already dead.",
-     "tench: He was. I'm not sorry and I'll not pretend to be, and I'd have brought the money just the same."
+     "tench: He was. And there was a warm stove and nobody near it, and I thought: somebody's still here. And I wrote faster. I'm not sorry and I'll not pretend to be, and I'd have brought the money just the same."
     ]
    }
   ],
@@ -138,12 +145,12 @@
   "nerve": 7,
   "open": [
    {
-    "t": "verrall: Ambrose Verrall. I signed the certificate this morning, for your people. Blunt instrument, across the counter, no defence at all.",
+    "t": "verrall: Ambrose Verrall. I'm told somebody paid the whole book. In and out four times in the rain, poor soul, with him lying there.",
     "tell": "smile_late"
    },
-   "silas: Across the counter?",
+   "silas: Four times?",
    {
-    "t": "verrall: ... That's where they found him, isn't it?",
+    "t": "verrall: ... I had it from the baker's boy.",
     "tell": "swallow",
     "jot": "p_said",
     "lie": 0.6
@@ -162,7 +169,7 @@
       "tell": "hand_still",
       "lie": 0.5
      },
-     "silas: Not in one payment, going up, for eleven years.",
+     "silas: Not in one payment, going up, for five years.",
      {
       "t": "verrall: ... A doctor's life is more expensive than people think.",
       "tell": "eyes_away",
@@ -217,7 +224,7 @@
     ],
     "press": {
      "provoke": {
-      "ask": "You went through the book page by page, didn't you, and the coins came in while you were still at it.",
+      "ask": "You were still at that stove, weren't you, when the coins came in.",
       "lines": [
        {
         "t": "verrall: Forty bags! Forty bags of pennies coming in through the *door* while I'm on my knees at a stove! Do you know what that sounds like, in a dead man's shop?",
@@ -293,13 +300,13 @@
    }
   }
  },
- "loam": {
+ "ashby": {
   "nerve": 9,
   "open": [
-   "loam: Loam. Vicar of St Chad's. I have been expecting somebody since Saturday morning and I have not slept."
+   "ashby: Ashby. Vicar of St Chad's. I have been expecting somebody since Saturday morning and I have not slept."
   ],
   "again": [
-   "loam: Is she all right? Mrs Tench. Is she all right?"
+   "ashby: Is she all right? Mrs Tench. Is she all right?"
   ],
   "topics": [
    {
@@ -307,7 +314,7 @@
     "ask": "Your cashbook, Reverend.",
     "lines": [
      {
-      "t": "loam: Eleven years of small sums, going out. I have been paying Absalom Quirk two pounds a week since 1925 and I have told myself a great many things about why.",
+      "t": "ashby: Eleven years of small sums, going out. I have been paying Absalom Quirk two pounds a week since 1925 and I have told myself a great many things about why.",
       "jot": "p_eleven",
       "tell": "swallow"
      }
@@ -318,7 +325,7 @@
     "ask": "What did he have?",
     "lines": [
      {
-      "t": "loam: (A long time.) A letter. Not mine. I have never in my life done the thing he said I did, and I paid him anyway, because the saying of it would have been enough. That is the whole of my courage, and you have it now.",
+      "t": "ashby: (A long time.) A letter. Not mine. I have never in my life done the thing he said I did, and I paid him anyway, because the saying of it would have been enough. That is the whole of my courage, and you have it now.",
       "tell": "breath_hold"
      }
     ]
@@ -328,10 +335,10 @@
     "ask": "And Mrs Tench?",
     "lines": [
      {
-      "t": "loam: She found out in the second year and she has never once mentioned it to me. She has kept my house and my shame in the same cupboard for nine years.",
+      "t": "ashby: She found out in the second year and she has never once mentioned it to me. She has kept my house and my shame in the same cupboard for nine years.",
       "tell": "swallow"
      },
-     "loam: And on Saturday morning she came in with her boots soaked and she said: it's done, and it's all of it, and I said done, Mrs Tench? and she said all of it."
+     "ashby: And on Saturday morning she came in with her boots soaked and she said: it's done, and it's all of it, and I said done, Mrs Tench? and she said all of it."
     ]
    },
    {
@@ -339,7 +346,7 @@
     "ask": "Friday night?",
     "lines": [
      {
-      "t": "loam: Vestry meeting until ten, and I walked home with Carrick and Pennefather, who disagree with me about everything including that.",
+      "t": "ashby: Vestry meeting until ten, and I walked home with Carrick and Pennefather, who disagree with me about everything including that.",
       "jot": "p_night"
      }
     ]
@@ -347,35 +354,35 @@
   ],
   "fallback": {
    "charm": [
-    "loam: You are very kind and I am very tired."
+    "ashby: You are very kind and I am very tired."
    ],
    "provoke": [
-    "loam: I have been doing that to myself for eleven years."
+    "ashby: I have been doing that to myself for eleven years."
    ],
    "flatter": [
-    "loam: Please don't."
+    "ashby: Please don't."
    ],
    "silence": [
-    "loam: (He holds the edge of the table as though the room were moving.)"
+    "ashby: (He holds the edge of the table as though the room were moving.)"
    ],
    "lie": [
-    "loam: I should know. I have been lying since 1925."
+    "ashby: I should know. I have been lying since 1925."
    ]
   },
   "show": {
    "p_box": {
     "lines": [
      {
-      "t": "loam: The poor box. Oh, Mrs Tench.",
+      "t": "ashby: The poor box. Oh, Mrs Tench.",
       "tell": "breath_hold"
      },
      "silas: It went back in, twice.",
-     "loam: She would. She would put it back twice and still think she'd stolen it."
+     "ashby: She would. She would put it back twice and still think she'd stolen it."
     ]
    },
    "*": {
     "lines": [
-     "loam: I'd rather not touch it."
+     "ashby: I'd rather not touch it."
     ]
    }
   },
@@ -419,7 +426,7 @@
     "ask": "What's in the book against the doctor?",
     "lines": [
      {
-      "t": "inez: Two hundred and twelve pounds, over eleven years, and it doesn't read like a doctor's debts. It reads like one payment that kept going up.",
+      "t": "inez: Two hundred and twelve pounds, over five years, and it doesn't read like a doctor's debts. It reads like one payment that kept going up.",
       "jot": "p_verrall"
      }
     ]

@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://csbc8qqeu3qqg"
-path="res://.godot/imported/fipps_stand.glb-c377d12aced597b876c3010ec88bf145.scn"
+uid="uid://bki0o5e3c6y04"
+path="res://.godot/imported/club_tin.glb-3b104c313bad317a91cd5447e2bce9e2.scn"
 
 [deps]
 
-source_file="res://assets/models/people/fipps_stand.glb"
-dest_files=["res://.godot/imported/fipps_stand.glb-c377d12aced597b876c3010ec88bf145.scn"]
+source_file="res://assets/models/club_tin.glb"
+dest_files=["res://.godot/imported/club_tin.glb-3b104c313bad317a91cd5447e2bce9e2.scn"]
 
 [params]
 

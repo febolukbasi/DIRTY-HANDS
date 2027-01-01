@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bt242h7wdtqno"
-path="res://.godot/imported/loam_sit.glb-b0c76619b8dea1ca25d68c536c3aff8e.scn"
+uid="uid://dbk6u4llklr7d"
+path="res://.godot/imported/bung_mallet.glb-7a9f11e32a9e7c5d7a2ddc5cb3a2bd51.scn"
 
 [deps]
 
-source_file="res://assets/models/people/loam_sit.glb"
-dest_files=["res://.godot/imported/loam_sit.glb-b0c76619b8dea1ca25d68c536c3aff8e.scn"]
+source_file="res://assets/models/bung_mallet.glb"
+dest_files=["res://.godot/imported/bung_mallet.glb-7a9f11e32a9e7c5d7a2ddc5cb3a2bd51.scn"]
 
 [params]
 

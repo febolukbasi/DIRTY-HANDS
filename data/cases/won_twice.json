@@ -3,19 +3,19 @@
   "m_lichen": "There's lichen growing on his boots. Bunny says you'd want two winters for that, and he says it as though he'd won something.",
   "m_pension": "The pension book's been signed every quarter, in his hand, for eight quarters. The last four signatures are better than the first four. Nobody's writing gets better at seventy-one.",
   "m_tides": "The tide tables on the wall are in his hand up to October two years ago, and in a smaller, neater hand ever since. The neat one is never wrong.",
-  "m_letters": "Forty-one letters to him in the box, from the Board, unopened. Every one of them is about the same boiler.",
+  "m_letters": "Twenty-three letters to him in the box, from the Board, unopened. Every one of them is about the same boiler.",
   "m_cards": "Two years of game cards, both sides. His moves are written in pencil and gone over in ink, the way a person does when they're copying something out tidily.",
-  "m_better": "Fipps the club secretary: \"He was a good club player for forty years. Then, two winters ago, he started playing like somebody else. He stopped losing to Kessel.\"",
+  "m_better": "Rudkin the club secretary: \"He was a good club player for forty years. Then, two winters ago, he started playing like somebody else. He stopped losing to Kessel.\"",
   "m_bryony": "Bryony Quay keeps the light, runs the boat, and signs the Board's forms \"pp T. Quay\". She's done it alone since she was nineteen.",
   "m_sixty": "Her chessboard, in the kitchen, with a game set out and no opponent. The squares are worn where a left hand rests.",
   "m_her": "She plays you the way the cards play: everything shut, nothing offered, and a knight that goes the long way round. It isn't her father's game. It's hers, and it has been for two years.",
   "m_tenancy": "The Board's tenancy: the cottage and the light go with the keeper. \"On the death or retirement of the keeper, the dwelling to be given up within fourteen days.\"",
-  "m_visit": "The visitors' book, two years ago, October. \"L. Kessel. Came out on the mail boat. Game adjudicated. Left on the four.\"",
-  "m_boat": "The boatman's log for that day: Kessel out on the mail, and no Kessel back on the four. He went back on Thursday, on the fish boat, and paid double not to be written down.",
+  "m_visit": "The visitors' book, two years ago, October. \"L. Kessel. Came out on the mail boat. Game adjudicated. Left on the four.\" He's signed himself out, and nobody saw him go.",
+  "m_boat": "The boatman's log for that week: Kessel out on the mail, no Kessel back on the four. The fish boat took him off the landing on Thursday, and he paid double not to be written down. That's two nights on the rock that he told nobody about.",
   "m_knight": "In the cistern silt, a black knight, lead-weighted, from a club set. Kessel's set is one knight short and he's had a wooden one in its place for two years.",
   "m_adjud": "The championship file: Kessel protested the adjudication of the 1934 final and lost. The letter he wrote about it runs to nine pages, and the last page is only \"I was not beaten\".",
   "m_kessel": "Kessel has gone on playing a dead man for two years, and lost every game but two.",
-  "m_said": "I told Kessel the old man had died in the autumn. \"Yes, the Tuesday,\" he said. Nobody has said which day, and the Board's men only got him out at seven this morning.",
+  "m_said": "I told Kessel the doctor puts it on a Sunday, in the autumn. \"The Tuesday,\" he said. Nobody has said which day, because nobody knows.",
   "g_mirror": "One set of cards in the box is from nobody at all. Every white move is the black move her last correspondent played. The last card has no move on it, only: \"I shall sit this one out.\""
  },
  "conclusions": [
@@ -90,7 +90,7 @@
  ],
  "hints": {
   "when": [
-   "inez: There's a boiler the Board has written about forty-one times. Nobody's opened one of the letters.",
+   "inez: There's a boiler the Board has written about twenty-three times. Nobody's opened one of the letters.",
    "inez: Look at the handwriting on the wall, and then at the handwriting on the money."
   ],
   "playing": [
@@ -108,7 +108,7 @@
  "report": {
   "twoyears": "inez: Two years of a light that never went out.",
   "recent": "inez: With two winters of lichen on his boots.",
-  "daughter": "inez: She's nineteen, and she beat the county champion by post, as her father.",
+  "daughter": "inez: She's twenty-one, and she beat the county champion by post, as her father.",
   "ghost": "inez: You can't play a notebook. The other man keeps answering.",
   "kessel": "inez: And he kept playing, because he had to know who was answering.",
   "bryony": "inez: She'd have had fourteen days and a boat."
@@ -292,7 +292,7 @@
    },
    {
     "id": "m_x_letters",
-    "name": "Forty-one letters about a boiler",
+    "name": "Twenty-three letters about a boiler",
     "against": [
      "kessel"
     ],

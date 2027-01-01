@@ -147,14 +147,14 @@
    },
    {
     "id": "claim",
-    "ask": "The claim was written before noon, with the case numbers on it.",
+    "ask": "Your claim's written already, with the case numbers on it.",
     "lines": [
      {
       "t": "crisp: You list what's there.",
       "tell": "eyes_away",
       "lie": 0.6
      },
-     "silas: You listed forty-one cases of Admiralty wire before anybody had been in the hold.",
+     "silas: You listed thirty-six cases of Admiralty wire before anybody had been in the hold.",
      {
       "t": "crisp: ... The manifest's public.",
       "tell": "swallow"
@@ -368,7 +368,7 @@
     "ask": "What was she carrying?",
     "lines": [
      {
-      "t": "inez: Tin, and forty-one cases of copper wire for the Admiralty. The harbourmaster says it's the best thing to go down on this coast in ten years.",
+      "t": "inez: Tin, and thirty-six cases of copper wire for the Admiralty. The harbourmaster says it's the best thing to go down on this coast in ten years.",
       "jot": "f_cargo"
      }
     ]

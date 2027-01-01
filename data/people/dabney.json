@@ -1,0 +1,35 @@
+{
+ "name": "Professor Dabney",
+ "voice": "tenor_wry",
+ "poses": [
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.82,
+  "skin": "#7c5640",
+  "age": 0.62,
+  "width": 0.92,
+  "jaw": 0.98,
+  "cheek": 1.06,
+  "nose": 1.06,
+  "hair": "short",
+  "hair_c": "#a8a29a",
+  "brow_thick": 0.5,
+  "iris": "#3a2a20",
+  "curl": 0.95,
+  "outfit": {
+   "kind": "jacket",
+   "color": "#4a3440",
+   "legs": "#2e2a2e",
+   "shirt": "#dcd4c2",
+   "tie": "#a07a3a",
+   "buttons": 2
+  }
+ },
+ "noticed": [
+  "The hands are insured. For very little.",
+  "I do bow to empty rooms. It's practice.",
+  "You've a good ear. Two, in fact."
+ ]
+}

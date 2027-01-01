@@ -1,24 +1,24 @@
-# SPOILERS. Rowan Teague, the museum's commercial photographer, killed the pawnbroker Hollis Pike nine days ago over a loan he could not pay, posed and photographed the body, hid it in the wax cellar, and posted the photograph anonymously to the sculptor Goss as a "commission from the proprietor", because he could not bear to have made something nobody would see. The figure wears its watch on the right wrist, as Pike wore it; every newspaper print of Pike is reversed and shows it on the left. The suit on the figure and on the body was made to another man's measurements (the Tailor's work, bought secondhand).
+# SPOILERS. Rowan Teague, the museum's commercial photographer, killed the pawnbroker Hollis Marl nine days ago over a loan he could not pay, posed and photographed the body, hid it in the wax cellar, and posted the photograph anonymously to the sculptor Goss as a "commission from the proprietor", because he could not bear to have made something nobody would see. The figure wears its watch on the right wrist, as Marl wore it; every newspaper print of Marl is reversed and shows it on the left. The suit on the figure and on the body was made to another man's measurements (the Tailor's work, bought secondhand).
 # Guest trace: g_fifteen. The empty chair in the tableau has been turned fifteen degrees since the unveiling. The attendant swears he set it square, and he dusts it every morning.
 @case
 title: Understudies' Night
 subtitle: Bevin's Waxworks, Lantern Street
 clock: 10:10
 start: wax_hall
-card: Bevin's unveiled a new tableau last night: a man in a chair, murdered, under a card reading A RECENT AND TERRIBLE CRIME. Nobody has reported the crime. Nobody has reported the man.
+card: Bevin's unveiled a new tableau on Thursday: a man in a chair, murdered, under a card reading A RECENT AND TERRIBLE CRIME. Nobody has reported the crime. Nobody has reported the man.
 @notes
 u_figure: The new figure: a man of fifty in a brown suit, in a chair, with his head back. The modelling is extraordinary. The face is nobody the Yard has on a list.
 u_watch: The figure's watch is on the right wrist. Men wear them on the left. Whoever modelled this had seen the man, or seen a photograph that wasn't printed in a paper.
-u_press: Every newspaper print of Hollis Pike, pawnbroker, missing nine days, shows the watch on his left wrist. The block's reversed: you can read the shop's name backwards over his shoulder.
+u_press: Every newspaper print of Hollis Marl, pawnbroker, shows the watch on his left wrist. The block's reversed: you can read the shop's name backwards over his shoulder.
 u_goss: Goss the sculptor worked from a photograph that came by post with a typed note, two guineas, and no name. He thought it was from Mrs Bevin. Mrs Bevin thought it was from the Yard.
 u_photo: The photograph. A man in a chair with his head back, in a cellar with whitewashed brick. It is not a painting and it is not a pose: his hands have gone the colour hands go.
 u_border: The print has a notched edge and a fogged corner, the way prints come out of the museum's own darkroom. The paper's the museum's: Lantern Street buys a glossy nobody else round here uses.
 u_type: The typed note has a chipped lower-case e, and so has every label in the museum, and so has the typewriter in the office that four people use.
 u_cellar: The wax cellar: whitewashed brick, cold as a church, and a chair against the wall with the varnish worn off the arms.
-u_body: Behind the wax blanks, under a dust sheet, Hollis Pike. Nine days, and very cold, and still in the brown suit.
+u_body: Behind the wax blanks, under a dust sheet, Hollis Marl. Nine days, and very cold, and still in the brown suit.
 u_suit: The suit was made for a man two inches shorter in the arm, and the sleeves have been let down by somebody who knew how. Inside the collar there's a chalk mark and the smell of orris root.
 u_hypo: Teague's cuticles are stained orange, and his cuffs smell of fixer. He's been in the darkroom a great deal this week, and he's printed nothing anybody has seen.
-u_debt: Pike's book: R. Teague, forty pounds, against a camera and a lens, and the word CALLED underlined twice on the first of the month.
+u_debt: Marl's book: R. Teague, forty pounds, against a camera and a lens, and the word CALLED underlined twice on the first of the month.
 u_oil: The wax cellar's padlock has been oiled this month. Nothing else in the building has been oiled since the war.
 u_nine: Teague said "nine days" when I told him there was a man downstairs. Nobody had said how long, and the papers have only said "missing".
 u_sheet: The dust sheet over the body is museum linen, and it's been folded back and replaced, more than once, by somebody who kept coming to look.
@@ -28,12 +28,12 @@ seen | sculptor | *! | u_watch u_press u_photo u_goss | Goss worked from a photo
 clever | sculptor | | u_figure u_goss | Goss did it from the newspapers, and got lucky.
 museum | where | *! | u_border u_type u_cellar u_body | The photograph was made in this building, and so was the murder.
 outside | where | | u_photo u_goss | Somebody outside sent it in to make fools of them.
-teague | who | *! | u_hypo u_debt u_oil u_nine | Rowan Teague. He owed Pike forty pounds against his own camera, and he has been in the darkroom all week printing nothing.
+teague | who | *! | u_hypo u_debt u_oil u_nine | Rowan Teague. He owed Marl forty pounds against his own camera, and he has been in the darkroom all week printing nothing.
 bevin | who | | u_type u_border | Mrs Bevin. It's her museum, her paper, her typewriter, and her takings are up.
 @hints
 sculptor: Ask Goss what he worked from, and then ask to see it.;;Look at the figure's hands, and then at its wrists.
 where: Whitewashed brick, and cold. There's whitewashed brick in this building.;;Who in Lantern Street buys that glossy paper?
-who: Somebody has been going down to look at him. More than once.;;There's a book in Pike's shop with everybody's name in it, including one in this building.
+who: Somebody has been going down to look at him. More than once.;;There's a book in Marl's shop with everybody's name in it, including one in this building.
 none: The watch is on the wrong wrist. Start there, and don't let anybody hurry you.
 @report
 seen: From a photograph taken nine days ago, by lamplight, in a cellar.
@@ -41,7 +41,7 @@ clever: Nobody gets that lucky in wax.
 museum: The brick in the photograph is the brick downstairs.
 outside: Then they came in to post it, and went down to the cellar first.
 teague: And he kept the receipt, which is the thing they always do.
-bevin: Her takings are up, but she's been in Margate since Friday.
+bevin: Her takings are up, but she was in Margate for the fortnight he died in.
 @talk teague nerve=7 lawyer="I'd want somebody. I would. I'd want somebody now."
 > open
 teague: Rowan Teague. I do the museum's photographs. Postcards, mostly. The figures don't blink, which is the whole of the trade.
@@ -55,7 +55,7 @@ teague: ... A lot of people buy that paper. {tell swallow} {lie .7}
 teague: Printing. {tell hand_still}
 silas: Printing what? Nothing's come out.
 teague: Some of it doesn't come out. {tell breath_hold} {lie .6}
-> ask pike | Did you know Hollis Pike?
+> ask pike | Did you know Hollis Marl?
 teague: I knew the shop. Everybody knows the shop. {tell swallow} {lie .7}
 > ask debt | Forty pounds, against a camera. | when: note:u_debt
 teague: ... It's a good camera. {tell lean_forward} It's a Zeiss, and it's the only thing I've got that's worth anything, and he was going to take it on the first.
@@ -63,10 +63,12 @@ teague: Do you know what I'd be without it? I'd be a man who used to do photogra
 >> provoke | ask: You went down and looked at him. More than once.
 teague: He was the best thing I ever did! {tell lean_forward} Nobody was ever going to see it! {do set teague_said}
 teague: ... (He stops, exactly one word too late, and sits down on the edge of the plinth.)
-> ask nine | How did you know it was nine days?
-teague: It's been in the papers. {tell hand_still} {lie .8}
-silas: The papers say "missing". They don't say nine.
-teague: ... Everybody's saying nine. {jot u_nine} {tell swallow}
+> ask nine | There's a dead man in your cellar. | when: found_marl
+teague: Nine days down there, with people walking about on top of him. {tell breath_hold} It's horrible.
+silas: Nine?
+teague: ... It was in the papers. {tell hand_still} {lie .8}
+silas: The papers say "missing". His own sister can't say since when.
+teague: Everybody's saying nine. {jot u_nine} {tell swallow}
 > fallback charm
 teague: You're very easy to talk to. I've noticed that about you.
 > fallback provoke
@@ -89,7 +91,7 @@ teague: (Nothing. For a long time.)
 teague: I'd have to see it in better light.
 @talk goss nerve=99 nolawyer
 > open
-goss: Goss. I model. Forty-one years, and the first time anybody's asked me a question about it.
+goss: Goss. I model. Forty-four years, and the first time anybody's asked me a question about it.
 > again
 goss: They'll want it taken down, I suppose. It's the best head I've done.
 > ask commission | Where did this one come from?
@@ -117,11 +119,11 @@ goss: That's the museum's paper. We use it for the postcards. {tell breath_hold}
 goss: I'd have to put my glasses on, and then I'd have to put the other ones on.
 @talk bevin nerve=9 lawyer="I shall telephone my brother-in-law, who is a solicitor and a disappointment."
 > open
-bevin: Esther Bevin. I own it, I run it, and I have been in Margate since Friday, which I can prove with a landlady and a dog.
+bevin: Esther Bevin. I own it, I run it, and I have been in Margate a fortnight, till yesterday, which I can prove with a landlady and a dog.
 > again
 bevin: Takings are up forty per cent. I'd like that minuted as a fact and not as a motive.
 > ask tableau | Who ordered the new tableau?
-bevin: Nobody ordered it. I came back on the Tuesday and there it was, with a card on it in our own lettering, and Goss saying I'd commissioned it. {tell worry}
+bevin: Nobody ordered it. I came back yesterday and there it was, with a card on it in our own lettering, and Goss saying I'd commissioned it. {tell worry}
 bevin: I've been in this trade thirty years. You don't put a man in the window if you don't know who he is.
 > ask typewriter | The note was typed on your machine.
 bevin: Everybody uses it. Me, Teague, Beddoe, and the girl on Saturdays. It's in the office and the office is never locked. {jot u_type}
@@ -181,7 +183,9 @@ inez: A waxwork of a murder, and no murder. I've had the Yard on the telephone t
 inez: There's forty people queueing on Lantern Street to look at a man none of us can name.
 > ask case | What have we got?
 inez: A new tableau, unveiled Thursday, modelled by Goss, commissioned by nobody. {jot u_figure}
-inez: And a pawnbroker called Hollis Pike who has been missing nine days, and who, in the one photograph the papers have, looks a good deal like that. {jot u_press}
+inez: And a pawnbroker called Hollis Marl, who's been reported missing. His sister can't say since when, because he sulks. And who, in the one photograph the papers have, looks a good deal like that. {jot u_press}
+> ask book | What about Marl's own shop?
+inez: Locked, tidy, and the ledger open on the desk. There's a name in it from this building. R. Teague, forty pounds, against a camera. {jot u_debt}
 > ask suit | What about the clothes?
 inez: Brown suit, decent cloth, sleeves let down by an expert. {jot u_suit} Bunny says the chalk inside the collar smells of orris root, and he said it twice, and looked at me.
 > ask hint | What would you do? | hint
@@ -206,14 +210,14 @@ inez: Label it, and keep it out of the gas light.
 It's only postcards.;;The light in here is hopeless.;;Nobody looks at the ones I'm proud of.
 @person goss Mr Goss | bass_warm | stand clasp
 {"sex":"m","h":1.66,"skin":"#d8b096","age":0.82,"width":1.04,"jaw":1.0,"cheek":1.08,"nose":1.16,"fat":0.24,"hair":"sides","hair_c":"#ddd6ca","brow_thick":0.6,"iris":"#5a6468","curl":0.4,"outfit":{"kind":"coat","color":"#4a443a","length":0.3,"legs":"#38342c","shirt":"#d8d0ba","tie":"#3a4a3a"}}
-Mind the thumbs, they're wet.;;Forty-one years.;;I put what's in front of me.
+Mind the thumbs, they're wet.;;Forty-four years.;;I put what's in front of me.
 @person bevin Mrs Esther Bevin | alto_firm | stand pockets
 {"sex":"f","h":1.68,"skin":"#d6a88c","age":0.56,"width":1.04,"cheek":1.06,"nose":1.02,"jaw":1.04,"hair":"bun","hair_c":"#4a3e34","brow_thick":0.5,"iris":"#4a4238","curl":0.5,"outfit":{"kind":"dress","color":"#3a2c36","legs":"#2e2830","shirt":"#cfc6b4","buttons":6}}
 Mind the ropes.;;Thirty years in wax.;;Takings are takings.
 @person beddoe Mr Beddoe | tenor_low | clasp
 {"sex":"m","h":1.7,"skin":"#c8a088","age":0.66,"width":0.98,"jaw":1.02,"cheek":1.0,"nose":1.06,"hair":"sides","hair_c":"#b8b2a8","brow_thick":0.5,"iris":"#5a6260","curl":0.4,"outfit":{"kind":"coat","color":"#2e3238","length":0.32,"legs":"#2c2e32","shirt":"#ccc4b0","tie":"#2a3a42","buttons":5}}
 I dust it all, every morning.;;Mind the rope.;;He's somebody's, that's all I say.
-@person hollis Hollis Pike |  | slump sit
+@person hollis Hollis Marl |  | slump sit
 {"sex":"m","h":1.72,"skin":"#bdb0a4","age":0.68,"width":1.06,"jaw":1.06,"cheek":1.0,"nose":1.12,"fat":0.2,"hair":"sides","hair_c":"#9a9288","brow_thick":0.55,"iris":"#55504a","dead":true,"curl":0.5,"outfit":{"kind":"coat","color":"#4a3a28","length":0.34,"legs":"#443626","shirt":"#cfc6ac","tie":"#5a4030"}}
 ...;;...;;...
 @travel
@@ -258,7 +262,7 @@ bench_row 0,0,3.4 rot=180
 d_gas_bracket 4.9,2.2,0.4 rot=-90
 d_gas_bracket -4.9,2.2,0.4 rot=90
 person goss clasp -2.0,-2.6 yaw=-30
- hand_r Wax under the nails, and a thumb that is flattened and shiny from forty-one years of the same movement.
+ hand_r Wax under the nails, and a thumb that is flattened and shiny from forty-four years of the same movement.
 person bevin pockets 2.2,1.0 yaw=-150
  head She keeps her back to the tableau and watches the queue instead.
 person beddoe clasp -3.4,2.6 yaw=-60
@@ -292,7 +296,7 @@ dust_sheet 1.4,0,-2.0 rot=-10 id=sheet
  name A dust sheet, over something
  look Museum linen, folded back at the corner and put straight again. More than once. You can see where the folds have crossed.
  d 0,0.3,0,0.4 note u_sheet
- use Take it off | when: !found_pike | do: set found_pike; set k_found_pike; time 2 | sound: cloth | say: Hollis Pike, nine days dead, in a brown suit, in the cold, behind the blanks. Somebody has been coming down to look at him, and somebody has been very careful with the sheet.
+ use Take it off | when: !found_marl | do: set found_marl; set k_found_marl; time 2 | sound: cloth | say: Hollis Marl, nine days dead, in a brown suit, in the cold, behind the blanks. Somebody has been coming down to look at him, and somebody has been very careful with the sheet.
 padlock_x 0.4,1.2,-3.9 id=padlock
  name The padlock
  look Oiled this month. There's a run of it on the whitewash under the hasp, and nothing else in this building has been oiled since the war.
@@ -303,7 +307,7 @@ crate 2.8,0,-3.0 rot=-20
 d_pipes 3.2,0,2.8 rot=-90
 d_mould_shelf -3.3,1.6,1.8 rot=90
 person hollis slump 1.4,-2.0 yaw=14 look_at_player=false head_turn=0,0.08,0
- when found_pike
+ when found_marl
  head note u_body
  hand_l His watch is on his right wrist. It has stopped, which is the only ordinary thing about any of this.
  chest note u_suit
@@ -355,7 +359,7 @@ d_shelf_bottles -2.24,1.7,-1.0 rot=90
 {"id":"after","ask":"And the figure upstairs?","options":[["posted","The photograph was posted to Goss"],["ordered","Goss was told to do it, face to face"],["none","Goss worked it up from the papers"]]}],
 "misfits":[
 {"when":{"who":"goss"},"beat":1,"show":"sheet","text":"Goss. He is seventy, and he carried a man of thirteen stone down a stone stair, and then posted himself a photograph of it."},
-{"when":{"who":"bevin"},"beat":1,"show":"sheet","text":"Mrs Bevin. She was in Margate from Friday, with a landlady, a dog, and a receipted bill."},
+{"when":{"who":"bevin"},"beat":1,"show":"sheet","text":"Mrs Bevin. She was in Margate the whole fortnight, with a landlady, a dog, and a receipted bill."},
 {"when":{"why":"nothing"},"beat":1,"show":"chair","text":"Nothing is done to him. Then where does the photograph come from, with him in a chair and his hands arranged?"},
 {"when":{"door":"out"},"beat":2,"show":"sheet","text":"He's carried out. Then he is also still here, nine days later, under a sheet that has been folded back and put straight more than once."},
 {"when":{"after":"ordered"},"beat":2,"show":"sheet","text":"Goss is told face to face. Goss says a photograph came by post with two guineas in a twist of paper, and he has kept the twist of paper, because he is seventy."},
@@ -385,7 +389,7 @@ x u_x_press | Every printed photograph reversed | teague goss | seen | when: not
 x u_x_photo | A photograph of a dead man | teague goss bevin | seen | when: note:u_photo
 x u_x_border | The museum's paper, and the museum's fogged corner | teague bevin | where | when: note:u_border
 x u_x_brick | Whitewashed brick, and the chair against the wall | teague bevin | where | when: note:u_cellar
-x u_x_body | Hollis Pike, behind the blanks | teague bevin goss | where | when: note:u_body
+x u_x_body | Hollis Marl, behind the blanks | teague bevin goss | where | when: note:u_body
 x u_x_debt | Forty pounds, against a camera, CALLED | teague | hand | when: note:u_debt | tainted: act:pickpocket
 q You took that out of my coat. | "I went through his pockets." The ticket goes back across the table, and the room gets very quiet. | "He showed it to me." It stands. Nobody in the room moves. | "He never showed you anything," says the solicitor, "and there's forty people who'd have seen him do it."
 caught note:u_oil
@@ -395,7 +399,7 @@ x u_x_sheet | A sheet folded back, and put straight, and folded back | teague | 
 x u_x_oil | A padlock oiled this month | teague bevin | hand | when: note:u_oil
 x u_x_type | A chipped e, on a machine four people use | teague bevin | where | when: note:u_type
 @outcomes
-clean | WAXWORKS PHOTOGRAPHER CHARGED | Mr Rowan Teague has been charged with the murder of Mr Hollis Pike, pawnbroker, whose body was recovered from the cellar of Bevin's Waxworks. The tableau has been withdrawn. Mr Goss has asked for the head to be destroyed and has been told that it is evidence. | At Bevin's he found the man before the museum did. | after: add k_standing 2; set k_found_pike
+clean | WAXWORKS PHOTOGRAPHER CHARGED | Mr Rowan Teague has been charged with the murder of Mr Hollis Marl, pawnbroker, whose body was recovered from the cellar of Bevin's Waxworks. The tableau has been withdrawn. Mr Goss has asked for the head to be destroyed and has been told that it is evidence. | At Bevin's he found the man before the museum did. | after: add k_standing 2; set k_found_marl
 collapse | NO CHARGE OVER WAXWORKS BODY | The case concerning the body found at Bevin's Waxworks has been discontinued. The tableau is to be re-lettered A MYSTERY OF OUR OWN TIME and the admission raised to fourpence. | At Bevin's he could not show who held the camera. | after: add k_standing -1; set k_teague_free
-wrong | SCULPTOR CHARGED OVER WAXWORKS BODY | Mr Goss, modeller, has been charged in the matter of Mr Hollis Pike. Mr R. Teague, the museum's photographer, has given evidence as to Mr Goss's methods and has been commissioned to photograph the tableau for the newspapers. | At Bevin's he charged the man who only made the face. | after: set k_wrong_jailed; set k_goss_jailed; set k_teague_free
-open | BODY FOUND AT WAXWORKS | The body of Mr Hollis Pike was found in the cellar of Bevin's Waxworks on Lantern Street. No charge has been made. Attendance is reported to be very good. | At Bevin's he left it on show. | after: set k_teague_free
+wrong | SCULPTOR CHARGED OVER WAXWORKS BODY | Mr Goss, modeller, has been charged in the matter of Mr Hollis Marl. Mr R. Teague, the museum's photographer, has given evidence as to Mr Goss's methods and has been commissioned to photograph the tableau for the newspapers. | At Bevin's he charged the man who only made the face. | after: set k_wrong_jailed; set k_goss_jailed; set k_teague_free
+open | BODY FOUND AT WAXWORKS | The body of Mr Hollis Marl was found in the cellar of Bevin's Waxworks on Lantern Street. No charge has been made. Attendance is reported to be very good. | At Bevin's he left it on show. | after: set k_teague_free

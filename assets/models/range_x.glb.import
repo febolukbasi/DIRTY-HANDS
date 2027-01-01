@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b5gkpqqsi6gka"
-path="res://.godot/imported/loam_clasp.glb-c19d4d089c6d14afcd0f7091bcb2ac0b.scn"
+uid="uid://bc8sxi6aui8tm"
+path="res://.godot/imported/range_x.glb-05933ddde7aea4592b4df637f13a547d.scn"
 
 [deps]
 
-source_file="res://assets/models/people/loam_clasp.glb"
-dest_files=["res://.godot/imported/loam_clasp.glb-c19d4d089c6d14afcd0f7091bcb2ac0b.scn"]
+source_file="res://assets/models/range_x.glb"
+dest_files=["res://.godot/imported/range_x.glb-05933ddde7aea4592b4df637f13a547d.scn"]
 
 [params]
 

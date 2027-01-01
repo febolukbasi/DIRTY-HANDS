@@ -29,12 +29,13 @@
      },
      "silas: I'd rather have you.",
      {
-      "t": "bryony: The October before last. He went down to the cistern to see to the float, and he didn't come up, and I sat on the step until it got dark.",
+      "t": "bryony: The October before last. He said he'd see to the float on his way back from the boat. I found him in the morning. He'd a wound on his head, and I thought: the float arm. It swings.",
       "tell": "breath_hold",
       "do": [
        "set bryony_owned"
       ]
-     }
+     },
+     "bryony: I couldn't lift him out. I shut the lid, and I went up and wound the lamp."
     ]
    },
    {
@@ -75,7 +76,7 @@
       "jot": "m_visit",
       "tell": "worry"
      },
-     "bryony: When I came back there was one cup on the table."
+     "bryony: When I came back they'd both gone out, and Mr Kessel had signed himself off in the book. There's a hut by the fog signal where nobody goes. I never thought to look in it. Why would I?"
     ]
    }
   ],
@@ -169,7 +170,7 @@
       "ask": "You knew he was dead. You've known for two years.",
       "lines": [
        {
-        "t": "kessel: Then who in God's name was *answering*? Every fortnight, a card, in his hand, with a better move on it than he ever had in him! What would you have done? Written to the police? \"Dear sir, the man I killed is beating me.\"",
+        "t": "kessel: Then who in God's name was *answering*? Every fortnight, a card, in his hand, with a better move on it than he ever had in him! What would you have done? Written to the police? \"Dear sir, I am being beaten by a dead man\"?",
         "tell": "lean_forward"
        },
        {
@@ -271,16 +272,16 @@
   },
   "lawyer": "I shall want Pryor. He's in the book, under solicitors, between the prawns and the pianos.",
   "wrong": {
-   "m_visit": {
+   "m_lichen": {
     "lines": [
-     "silas: You came out on the Monday, then, for the adjudication.",
+     "silas: It was a Sunday he died, the doctor thinks. Two autumns ago.",
      {
       "t": "kessel: The Tuesday.",
       "tell": "hand_still"
      },
-     "silas: Which Tuesday, Mr Kessel? Nobody's said a day. They only got him out at seven.",
+     "silas: Is it? The doctor can't tell me the month.",
      {
-      "t": "kessel: ... The mail goes out Tuesdays.",
+      "t": "kessel: ... I was there on a Tuesday. I only meant that.",
       "jot": "m_said",
       "tell": "breath_hold",
       "lie": 0.7
@@ -295,7 +296,7 @@
    "renn: Renn, harbour board. I'd like it minuted that I've been asking about that cistern since 1931."
   ],
   "again": [
-   "renn: Forty-one letters. I've counted them twice since breakfast."
+   "renn: Twenty-three letters. I've counted them twice since breakfast."
   ],
   "topics": [
    {
@@ -303,7 +304,7 @@
     "ask": "Tell me about the letters.",
     "lines": [
      {
-      "t": "renn: The Board wrote to Quay forty-one times about the boiler, and got not one reply.",
+      "t": "renn: The Board wrote to Quay twenty-three times about the boiler, and got not one reply.",
       "jot": "m_letters"
      },
      "renn: We put it down to him being a keeper. They're all like that. They go odd with the sea."

@@ -28,6 +28,7 @@
 "fog_signal":{"q":{"bell":"Which bell did she hear?","who":"Who rang it?","salvage":"Who was ready for her?"},"end":"The bell rope in St Jude's."},
 "understudies":{"q":{"sculptor":"What did the sculptor work from?","where":"Where was the photograph made?","who":"Who sent it?"},"end":"In front of the tableau, in the hall."},
 "paid_in_full":{"q":{"payer":"Who paid the book off?","spared":"Whose debt was left standing?","who":"Who killed him?"},"end":"In the shop, with the coins behind you."},
+"last_orders":{"q":{"time":"How can all five have left last?","way":"How did anybody get out?","who":"Who was still in there?"},"end":"The bell on the bar."},
 "ch2":{"q":{"in":"How did he get in?","did":"What happened in that hour?","why":"Why her?","who":"Is it him, this time?"},"end":"The coroner's register. Sign it, and open the inquest."},
 "ch3":{"q":{"gone":"Where did page 212 go?","said":"What did it say?","who":"Who wanted it gone?","dell":"What did Della find?"},"end":"The stamp and the bell, in Records. Call the inquiry."},
 "ch4":{"q":{"did":"Who sat here with him?","boy":"What about the boy?","knows":"How does he know what I'll do?"},"end":"The remand book, in the cells."},

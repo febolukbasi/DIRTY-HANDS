@@ -231,7 +231,7 @@
    "id": "postbox",
    "x": {
     "name": "The letter box",
-    "look": "Forty-one, from the Board, all with the same stamp in the corner. Not one of them opened.",
+    "look": "Twenty-three, from the Board, all with the same stamp in the corner. Not one of them opened.",
     "details": [
      {
       "at": [
@@ -471,7 +471,7 @@
   }
  ],
  "on_enter": [
-  "silas: Round walls, one window, a hundred and eleven steps, and a girl who has been alone in it since she was nineteen."
+  "silas: Thick walls, two windows, a hundred and eleven steps, and a girl who has been alone in it since she was nineteen."
  ],
  "name": "Mawes Rock, the keeper's room",
  "ambience": [

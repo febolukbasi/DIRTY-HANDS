@@ -158,13 +158,13 @@
    }
   }
  },
- "pike": {
+ "stott": {
   "nerve": 7,
   "open": [
-   "pike: Dennis Pike. Sous. I'm nineteen. I've not stopped shaking since the fish went out."
+   "stott: Dennis Stott. Sous. I'm nineteen. I've not stopped shaking since the fish went out."
   ],
   "again": [
-   "pike: Chef says you never leave the pass. I keep going back to it."
+   "stott: Chef says you never leave the pass. I keep going back to it."
   ],
   "topics": [
    {
@@ -172,7 +172,7 @@
     "ask": "What happened in service?",
     "lines": [
      {
-      "t": "pike: She went down at the pass. I thought she'd slipped on the fat. Then there's eleven coming back and the room's shouting and somebody *finished the quail*.",
+      "t": "stott: She went down at the pass. I thought she'd slipped on the fat. Then there's eleven coming back and the room's shouting and somebody *finished the quail*.",
       "tell": "shoulders_up",
       "jot": "s_heat"
      }
@@ -183,7 +183,7 @@
     "ask": "Who finished it?",
     "lines": [
      {
-      "t": "pike: I never saw. I was in the yard being sick. When I came back there were plates gone and the lamps were still on. Chef never left lamps on.",
+      "t": "stott: I never saw. I was in the yard being sick. When I came back there were plates gone and the lamps were still on. Chef never left lamps on.",
       "tell": "worry"
      }
     ]
@@ -193,7 +193,7 @@
     "ask": "Who had the sauces?",
     "lines": [
      {
-      "t": "pike: Chef. Always. Nobody touches a sauce in her kitchen. She'd a tub of flowers by the door and she'd slap you for picking them for a girl.",
+      "t": "stott: Chef. Always. Nobody touches a sauce in her kitchen. She'd a tub of flowers by the door and she'd slap you for picking them for a girl.",
       "jot": "s_oleander"
      }
     ]
@@ -203,35 +203,35 @@
     "ask": "What was she like?",
     "lines": [
      {
-      "t": "pike: Frightening. Lovely. She'd taste everything with the same spoon and wipe it on her apron and you'd want to die for her.",
+      "t": "stott: Frightening. Lovely. She'd taste everything with the same spoon and wipe it on her apron and you'd want to die for her.",
       "tell": "swallow"
      },
-     "pike: She was going to say something at the dinner. She wrote it on an order pad. I thought it was a toast."
+     "stott: She was going to say something at the dinner. She wrote it on an order pad. I thought it was a toast."
     ]
    }
   ],
   "fallback": {
    "charm": [
-    "pike: Don't. I'll cry in the stock again."
+    "stott: Don't. I'll cry in the stock again."
    ],
    "provoke": [
-    "pike: I'm already shouting at myself, sir, you're in a queue."
+    "stott: I'm already shouting at myself, sir, you're in a queue."
    ],
    "flatter": [
-    "pike: I can do a brunoise. That's all I can do."
+    "stott: I can do a brunoise. That's all I can do."
    ],
    "silence": [
-    "pike: ... Should I be doing something? I feel like I should be doing something."
+    "stott: ... Should I be doing something? I feel like I should be doing something."
    ],
    "lie": [
-    "pike: That's not how it works. Not in a kitchen."
+    "stott: That's not how it works. Not in a kitchen."
    ]
   },
   "show": {
    "s_glove": {
     "lines": [
      {
-      "t": "pike: That's a left. Where's the right? ... And it's pushed in at the ends. We pull them off by the fingers.",
+      "t": "stott: That's a left. Where's the right? ... And it's pushed in at the ends. We pull them off by the fingers.",
       "tell": "lean_forward"
      }
     ]
@@ -239,14 +239,14 @@
    "s_plate": {
     "lines": [
      {
-      "t": "pike: Left to right, always, she'd a thing about it. That one's backwards. That's not hers.",
+      "t": "stott: Left to right, always, she'd a thing about it. That one's backwards. That's not hers.",
       "tell": "breath_hold"
      }
     ]
    },
    "*": {
     "lines": [
-     "pike: I only do the vegetables."
+     "stott: I only do the vegetables."
     ]
    }
   },

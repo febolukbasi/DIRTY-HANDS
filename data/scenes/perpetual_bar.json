@@ -1,0 +1,527 @@
+{
+ "env": {
+  "sky": "#6a7682",
+  "ambient": "#7a6a50",
+  "ambient_energy": 0.85,
+  "fog": 0.016,
+  "fog_color": "#c8ac80",
+  "exposure": 1.1
+ },
+ "rooms": [
+  {
+   "at": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    10.0,
+    8.0
+   ],
+   "h": 3.1,
+   "wall": "wallpaper_red",
+   "floor": "floor_wood",
+   "ceil": "plaster_cream",
+   "dado": "wood_dark",
+   "open": [
+    {
+     "side": "w",
+     "x": -2.2,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "to_cellar",
+     "x_": {
+      "name": "The cellar door",
+      "use": {
+       "label": "Go down to the cellar",
+       "do": [
+        "goto perpetual_cellar",
+        "time 1"
+       ],
+       "sound": "open"
+      }
+     }
+    },
+    {
+     "side": "s",
+     "x": 0.0,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "frontdoor",
+     "x_": {
+      "name": "The front door",
+      "look": "Two bolts, top and bottom, as thick as my thumb. The glass beside it's all over the mat. That was us.",
+      "details": [
+       {
+        "at": [
+         0.0,
+         1.2,
+         0.05
+        ],
+        "r": 0.4,
+        "note": "o_bolts"
+       }
+      ]
+     }
+    },
+    {
+     "side": "n",
+     "x": 2.6,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    },
+    {
+     "side": "e",
+     "x": 1.4,
+     "w": 1.3,
+     "h": 1.92,
+     "y": 0.72,
+     "fill": "window_tall"
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "type": "window",
+   "at": [
+    2.6,
+    1.9103999999999999,
+    -6.5
+   ],
+   "to": [
+    1.56,
+    0.2,
+    0.6
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "window",
+   "at": [
+    7.5,
+    1.9103999999999999,
+    1.4
+   ],
+   "to": [
+    -0.6,
+    0.2,
+    0.84
+   ],
+   "color": "#9fc0d6",
+   "energy": 9,
+   "angle": 27,
+   "range": 13,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    0.0,
+    2.5,
+    0.6
+   ],
+   "color": "#ffcf8e",
+   "energy": 3.0,
+   "range": 9.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    2.0,
+    2.2,
+    -2.4
+   ],
+   "color": "#ffc27a",
+   "energy": 2.0,
+   "range": 5.0,
+   "shadow": true
+  },
+  {
+   "type": "omni",
+   "at": [
+    -3.0,
+    2.2,
+    1.8
+   ],
+   "color": "#ffcf8e",
+   "energy": 1.8,
+   "range": 5.0,
+   "shadow": true
+  }
+ ],
+ "props": [
+  {
+   "m": "lamp_ceiling",
+   "at": [
+    0.0,
+    3.1,
+    0.6
+   ]
+  },
+  {
+   "m": "counter",
+   "at": [
+    1.6,
+    0.0,
+    -2.2
+   ],
+   "rot": 0.0
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    0.9,
+    1.06,
+    -2.1
+   ],
+   "id": "barbell",
+   "x": {
+    "name": "The bell",
+    "look": "For time. The handle's been worn to the shape of one man's hand.",
+    "use": {
+     "label": "Ring time, and make them all sit down",
+     "hearing": true
+    }
+   }
+  },
+  {
+   "m": "club_tin",
+   "at": [
+    2.3,
+    1.06,
+    -2.2
+   ],
+   "rot": 12.0,
+   "id": "tin",
+   "x": {
+    "name": "The Christmas club tin",
+    "look": "Red, with a robin on it. There's a slot in the lid that's been worn wide by ninety families and one table knife.",
+    "open": {
+     "label": "Lift the lid",
+     "note": "o_tin"
+    }
+   }
+  },
+  {
+   "m": "pub_clock",
+   "at": [
+    0.0,
+    1.95,
+    -3.96
+   ],
+   "id": "barclock",
+   "x": {
+    "name": "The bar clock",
+    "look": "A big plain dial with a pencil's worth of grease round the case door. It says the same as Rook's watch.",
+    "open": {
+     "label": "Open the case",
+     "note": "o_fast"
+    },
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.2,
+       0.05
+      ],
+      "r": 0.18,
+      "note": "o_right"
+     }
+    ]
+   }
+  },
+  {
+   "m": "club_card",
+   "at": [
+    -4.96,
+    1.6,
+    0.6
+   ],
+   "rot": 90.0,
+   "id": "clubcard",
+   "x": {
+    "name": "A card in a frame",
+    "look": "THE PERPETUAL CHRISTMAS CLUB, with holly round it.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.0,
+       0.02
+      ],
+      "r": 0.3,
+      "note": "o_treasurer"
+     }
+    ]
+   }
+  },
+  {
+   "m": "piano",
+   "at": [
+    -3.9,
+    0.0,
+    2.6
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    -1.4,
+    0.0,
+    0.8
+   ],
+   "rot": 8.0
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    -2.2,
+    0.0,
+    0.9
+   ],
+   "rot": 90.0
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    -0.6,
+    0.0,
+    0.6
+   ],
+   "rot": -100.0
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    2.6,
+    0.0,
+    1.4
+   ],
+   "rot": -12.0
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    3.4,
+    0.0,
+    1.2
+   ],
+   "rot": -80.0
+  },
+  {
+   "m": "tea_table",
+   "at": [
+    4.0,
+    0.0,
+    -3.0
+   ],
+   "rot": 5.0,
+   "id": "cornertable",
+   "x": {
+    "name": "The corner table",
+    "look": "There's one glass on it, clean, and standing on its head. The chair's been drawn out, and it's facing the bar.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.72,
+       0.0
+      ],
+      "r": 0.35,
+      "note": "g_sixth"
+     }
+    ]
+   }
+  },
+  {
+   "m": "chair_wood",
+   "at": [
+    3.2,
+    0.0,
+    -3.2
+   ],
+   "rot": 75.0
+  },
+  {
+   "m": "pub_glass",
+   "at": [
+    4.0,
+    0.74,
+    -3.0
+   ],
+   "up": true
+  },
+  {
+   "m": "glasses_dirty",
+   "at": [
+    1.0,
+    1.06,
+    -2.45
+   ],
+   "id": "glasses",
+   "x": {
+    "name": "Last night's glasses",
+    "look": "Five, with the dregs in. Two of them have been put as far apart as a bar allows."
+   }
+  },
+  {
+   "m": "settle_x",
+   "at": [
+    -1.0,
+    0.0,
+    -3.5
+   ],
+   "id": "snug",
+   "x": {
+    "name": "The snug",
+    "look": "High-backed, and turned to the wall. You could sit in there with your shoes off and nobody'd know till you sneezed. Beyond it there's the yard door, and the gents, and the passage.",
+    "details": [
+     {
+      "at": [
+       0.0,
+       0.9,
+       0.2
+      ],
+      "r": 0.5,
+      "note": "o_doors"
+     }
+    ]
+   }
+  }
+ ],
+ "people": [
+  {
+   "who": "ruddle",
+   "pose": "stand",
+   "at": [
+    -1.6,
+    0,
+    -1.6
+   ],
+   "look_at_player": true,
+   "yaw": 20.0,
+   "details": {
+    "hand_r": {
+     "note": "o_watch"
+    },
+    "feet": {
+     "say": "Good trousers, and he's sponged the knees. There's a line of straw caught in one turn-up."
+    },
+    "head": {
+     "say": "He's the only one of them who's never once looked up at the clock."
+    }
+   },
+   "pocket": {
+    "say": "A club book, balanced to the penny, and a railway key.",
+    "do": [
+     "act pickpocket"
+    ],
+    "caught": "ruddle: That's the club's. Every penny's in there. You put that back."
+   }
+  },
+  {
+   "who": "ivy",
+   "pose": "stand",
+   "at": [
+    3.4,
+    0,
+    0.2
+   ],
+   "look_at_player": true,
+   "yaw": -60.0,
+   "details": {
+    "feet": {
+     "say": "She's got her shoes on the wrong feet. She took them off somewhere in the dark."
+    }
+   }
+  },
+  {
+   "who": "dabney",
+   "pose": "sit",
+   "at": [
+    -2.9,
+    0,
+    2.6
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "details": {
+    "hand_l": {
+     "say": "He's got a stretch of ten notes, and a frayed cuff that he keeps tucked in with the little finger."
+    }
+   }
+  },
+  {
+   "who": "peg",
+   "pose": "stand",
+   "at": [
+    2.4,
+    0,
+    -1.2
+   ],
+   "look_at_player": true,
+   "yaw": 170.0,
+   "details": {
+    "hand_r": {
+     "say": "Red to the wrist from soda. She's still got the cloth."
+    }
+   }
+  },
+  {
+   "who": "inez",
+   "pose": "pockets",
+   "at": [
+    0.4,
+    0,
+    1.0
+   ],
+   "look_at_player": true,
+   "yaw": -10.0,
+   "details": {
+    "head": {
+     "say": "She's got five statements in her hand, and she's shuffling them."
+    }
+   }
+  }
+ ],
+ "on_enter": [
+  "silas: Old beer, new rain, and five people who've each got the best seat in the house and won't look at each other."
+ ],
+ "name": "The Perpetual, the bar",
+ "ambience": [
+  "rain_window",
+  "clock"
+ ],
+ "music": "parlor",
+ "floor_sound": "wood",
+ "spawn": {
+  "at": [
+   0.0,
+   0,
+   3.3
+  ],
+  "yaw": 180.0
+ },
+ "spawns": {
+  "perpetual_cellar": {
+   "at": [
+    -3.4,
+    0,
+    -2.2
+   ],
+   "yaw": 90.0
+  }
+ }
+}

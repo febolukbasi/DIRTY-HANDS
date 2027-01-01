@@ -1,0 +1,36 @@
+{
+ "name": "Reverend Ashby",
+ "voice": "bass_tired",
+ "poses": [
+  "sit",
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.76,
+  "skin": "#d0a68c",
+  "age": 0.7,
+  "width": 0.94,
+  "jaw": 0.96,
+  "cheek": 1.06,
+  "nose": 1.1,
+  "hair": "sides",
+  "hair_c": "#cac4ba",
+  "brow_thick": 0.45,
+  "iris": "#5a6a6a",
+  "curl": 0.4,
+  "outfit": {
+   "kind": "coat",
+   "color": "#232325",
+   "length": 0.4,
+   "legs": "#232325",
+   "shirt": "#e2ded2",
+   "tie": "#232325"
+  }
+ },
+ "noticed": [
+  "I have not slept.",
+  "Is she all right?",
+  "I have been lying since 1925."
+ ]
+}

@@ -280,6 +280,11 @@
    "id": "paid_in_full",
    "label": "Saltmarket Row. The moneylender",
    "blurb": "Quirk is dead and nobody in the parish owes a penny. Rook would like to know who is that pleased about it."
+  },
+  {
+   "id": "last_orders",
+   "label": "Cooper's Lane. The Perpetual",
+   "blurb": "The landlord's dead, and five people were the last to leave. Rook would like them to pick one."
   }
  ],
  "radio": [
@@ -731,7 +736,7 @@
   {
    "case": "bees",
    "t": "Your correspondent says the bees \"stood guard\". They did nothing of the sort. They were going home. It is we who were slow.",
-   "by": "J. Fipps, Candle Hill"
+   "by": "J. Rudge, Candle Hill"
   },
   {
    "case": "lot19",
@@ -757,6 +762,11 @@
    "case": "paid_in_full",
    "t": "Whoever it was that settled my husband's book on Saturday: we are not people who can say thank you in a newspaper, so this is it.",
    "by": "A reader, Saltmarket Row"
+  },
+  {
+   "case": "last_orders",
+   "t": "I was the last to leave. I don't mind what the others have told you, and I should like it printed.",
+   "by": "Five letters, all received Friday"
   }
  ]
 }

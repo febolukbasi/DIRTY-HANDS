@@ -1,0 +1,37 @@
+{
+ "name": "Eustace Ruddle",
+ "voice": "tenor_precise",
+ "poses": [
+  "stand",
+  "sit"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.77,
+  "skin": "#d6ac96",
+  "age": 0.74,
+  "width": 0.96,
+  "jaw": 1.04,
+  "cheek": 0.98,
+  "nose": 1.12,
+  "hair": "sides",
+  "hair_c": "#d2ccc2",
+  "brow_thick": 0.6,
+  "iris": "#4a6070",
+  "curl": 0.35,
+  "outfit": {
+   "kind": "vest",
+   "color": "#d4ccba",
+   "legs": "#23262e",
+   "vest_c": "#23262e",
+   "shirt": "#d4ccba",
+   "tie": "#23262e",
+   "buttons": 6
+  }
+ },
+ "noticed": [
+  "You're standing in my light, and it's eleven thirty-one.",
+  "I've very steady hands. You needed them, on a footplate.",
+  "Mind the gap there, by the step."
+ ]
+}

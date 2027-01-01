@@ -122,8 +122,8 @@
   "nerve": 9,
   "open": [
    "vole: Marguerite Vole. I'm in the middle of a sale, Mr Crane, and I'm told you'd like to stop it.",
-   "silas: I'd like eleven minutes.",
-   "vole: You have nine."
+   "silas: I'd like longer.",
+   "vole: Nineteen's a standing lot. I take bids on it between the others, and I knock it down at twenty to five."
   ],
   "again": [
    "vole: Lot twenty-two is a harmonium. I shall take it slowly."
@@ -285,7 +285,7 @@
         "tell": "smile_late",
         "lie": 0.6
        },
-       "silas: Because then it never leaves the room, and nobody ever opens it, and in three days it's just a smell in a saleroom and nobody's to blame.",
+       "silas: Because then it goes into store, in the name of a man who doesn't exist, and nobody ever opens it, and nobody's to blame.",
        {
         "t": "desmond: (He looks at the clock.)",
         "tell": "swallow",
@@ -344,16 +344,16 @@
   },
   "lawyer": "I shall say nothing further without my solicitor, who is at this sale, buying a clock.",
   "wrong": {
-   "l_vendor": {
+   "l_weight": {
     "lines": [
-     "silas: Lot nineteen. Entered by you on Monday.",
+     "silas: An empty one's eleven stone, they tell me.",
      {
-      "t": "desmond: Tuesday.",
+      "t": "desmond: Seventy pounds. It was my mother's. One knows.",
       "tell": "hand_still"
      },
-     "silas: And how would you know, if it was carted off and forgotten?",
+     "silas: Would you put that down for me? I've a dreadful head for figures.",
      {
-      "t": "desmond: ... One remembers a Tuesday.",
+      "t": "desmond: (He writes it on the edge of my catalogue. 70 lb. It slopes backwards, and he's crossed the seven.)",
       "jot": "l_hand",
       "tell": "swallow",
       "lie": 0.7
@@ -365,7 +365,7 @@
  "inez": {
   "nerve": 99,
   "open": [
-   "inez: Nine minutes. Say it fast.",
+   "inez: Twenty to five, she says. Say it fast.",
    "silas: There's somebody in lot nineteen.",
    "inez: Then say it faster."
   ],

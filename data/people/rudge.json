@@ -1,0 +1,36 @@
+{
+ "name": "Josiah Rudge",
+ "voice": "bass_tired",
+ "poses": [
+  "stand"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.72,
+  "skin": "#b88a66",
+  "age": 0.76,
+  "width": 1.0,
+  "jaw": 1.06,
+  "cheek": 1.14,
+  "nose": 1.16,
+  "hair": "sides",
+  "hair_c": "#c8c2b6",
+  "brow_thick": 0.7,
+  "iris": "#5a6a52",
+  "curl": 0.4,
+  "stubble": true,
+  "outfit": {
+   "kind": "coat",
+   "color": "#7a7462",
+   "length": 0.34,
+   "legs": "#4a463c",
+   "shirt": "#b8b2a0",
+   "tie": "#5a4a38"
+  }
+ },
+ "noticed": [
+  "Stand still a minute.",
+  "They're on your collar. Don't.",
+  "I've a face like a windfall. It's the weather."
+ ]
+}

@@ -2,16 +2,16 @@
  "notes": {
   "u_figure": "The new figure: a man of fifty in a brown suit, in a chair, with his head back. The modelling is extraordinary. The face is nobody the Yard has on a list.",
   "u_watch": "The figure's watch is on the right wrist. Men wear them on the left. Whoever modelled this had seen the man, or seen a photograph that wasn't printed in a paper.",
-  "u_press": "Every newspaper print of Hollis Pike, pawnbroker, missing nine days, shows the watch on his left wrist. The block's reversed: you can read the shop's name backwards over his shoulder.",
+  "u_press": "Every newspaper print of Hollis Marl, pawnbroker, shows the watch on his left wrist. The block's reversed: you can read the shop's name backwards over his shoulder.",
   "u_goss": "Goss the sculptor worked from a photograph that came by post with a typed note, two guineas, and no name. He thought it was from Mrs Bevin. Mrs Bevin thought it was from the Yard.",
   "u_photo": "The photograph. A man in a chair with his head back, in a cellar with whitewashed brick. It is not a painting and it is not a pose: his hands have gone the colour hands go.",
   "u_border": "The print has a notched edge and a fogged corner, the way prints come out of the museum's own darkroom. The paper's the museum's: Lantern Street buys a glossy nobody else round here uses.",
   "u_type": "The typed note has a chipped lower-case e, and so has every label in the museum, and so has the typewriter in the office that four people use.",
   "u_cellar": "The wax cellar: whitewashed brick, cold as a church, and a chair against the wall with the varnish worn off the arms.",
-  "u_body": "Behind the wax blanks, under a dust sheet, Hollis Pike. Nine days, and very cold, and still in the brown suit.",
+  "u_body": "Behind the wax blanks, under a dust sheet, Hollis Marl. Nine days, and very cold, and still in the brown suit.",
   "u_suit": "The suit was made for a man two inches shorter in the arm, and the sleeves have been let down by somebody who knew how. Inside the collar there's a chalk mark and the smell of orris root.",
   "u_hypo": "Teague's cuticles are stained orange, and his cuffs smell of fixer. He's been in the darkroom a great deal this week, and he's printed nothing anybody has seen.",
-  "u_debt": "Pike's book: R. Teague, forty pounds, against a camera and a lens, and the word CALLED underlined twice on the first of the month.",
+  "u_debt": "Marl's book: R. Teague, forty pounds, against a camera and a lens, and the word CALLED underlined twice on the first of the month.",
   "u_oil": "The wax cellar's padlock has been oiled this month. Nothing else in the building has been oiled since the war.",
   "u_nine": "Teague said \"nine days\" when I told him there was a man downstairs. Nobody had said how long, and the papers have only said \"missing\".",
   "u_sheet": "The dust sheet over the body is museum linen, and it's been folded back and replaced, more than once, by somebody who kept coming to look.",
@@ -65,7 +65,7 @@
   {
    "id": "teague",
    "question": "who",
-   "statement": "Rowan Teague. He owed Pike forty pounds against his own camera, and he has been in the darkroom all week printing nothing.",
+   "statement": "Rowan Teague. He owed Marl forty pounds against his own camera, and he has been in the darkroom all week printing nothing.",
    "from": [
     "u_hypo",
     "u_debt",
@@ -96,7 +96,7 @@
   ],
   "who": [
    "inez: Somebody has been going down to look at him. More than once.",
-   "inez: There's a book in Pike's shop with everybody's name in it, including one in this building."
+   "inez: There's a book in Marl's shop with everybody's name in it, including one in this building."
   ],
   "none": [
    "inez: The watch is on the wrong wrist. Start there, and don't let anybody hurry you."
@@ -108,16 +108,16 @@
   "museum": "inez: The brick in the photograph is the brick downstairs.",
   "outside": "inez: Then they came in to post it, and went down to the cellar first.",
   "teague": "inez: And he kept the receipt, which is the thing they always do.",
-  "bevin": "inez: Her takings are up, but she's been in Margate since Friday."
+  "bevin": "inez: Her takings are up, but she was in Margate for the fortnight he died in."
  },
  "outcomes": {
   "clean": {
    "title": "WAXWORKS PHOTOGRAPHER CHARGED",
-   "press": "Mr Rowan Teague has been charged with the murder of Mr Hollis Pike, pawnbroker, whose body was recovered from the cellar of Bevin's Waxworks. The tableau has been withdrawn. Mr Goss has asked for the head to be destroyed and has been told that it is evidence.",
+   "press": "Mr Rowan Teague has been charged with the murder of Mr Hollis Marl, pawnbroker, whose body was recovered from the cellar of Bevin's Waxworks. The tableau has been withdrawn. Mr Goss has asked for the head to be destroyed and has been told that it is evidence.",
    "line": "At Bevin's he found the man before the museum did.",
    "after": [
     "add k_standing 2",
-    "set k_found_pike"
+    "set k_found_marl"
    ]
   },
   "collapse": {
@@ -131,7 +131,7 @@
   },
   "wrong": {
    "title": "SCULPTOR CHARGED OVER WAXWORKS BODY",
-   "press": "Mr Goss, modeller, has been charged in the matter of Mr Hollis Pike. Mr R. Teague, the museum's photographer, has given evidence as to Mr Goss's methods and has been commissioned to photograph the tableau for the newspapers.",
+   "press": "Mr Goss, modeller, has been charged in the matter of Mr Hollis Marl. Mr R. Teague, the museum's photographer, has given evidence as to Mr Goss's methods and has been commissioned to photograph the tableau for the newspapers.",
    "line": "At Bevin's he charged the man who only made the face.",
    "after": [
     "set k_wrong_jailed",
@@ -141,7 +141,7 @@
   },
   "open": {
    "title": "BODY FOUND AT WAXWORKS",
-   "press": "The body of Mr Hollis Pike was found in the cellar of Bevin's Waxworks on Lantern Street. No charge has been made. Attendance is reported to be very good.",
+   "press": "The body of Mr Hollis Marl was found in the cellar of Bevin's Waxworks on Lantern Street. No charge has been made. Attendance is reported to be very good.",
    "line": "At Bevin's he left it on show.",
    "after": [
     "set k_teague_free"
@@ -199,7 +199,7 @@
  "title": "Understudies' Night",
  "subtitle": "Bevin's Waxworks, Lantern Street",
  "clock": "10:10",
- "card": "Bevin's unveiled a new tableau last night: a man in a chair, murdered, under a card reading A RECENT AND TERRIBLE CRIME. Nobody has reported the crime. Nobody has reported the man.",
+ "card": "Bevin's unveiled a new tableau on Thursday: a man in a chair, murdered, under a card reading A RECENT AND TERRIBLE CRIME. Nobody has reported the crime. Nobody has reported the man.",
  "start_scene": "wax_hall",
  "recon": {
   "scene": "wax_cellar",
@@ -290,7 +290,7 @@
     },
     "beat": 1,
     "show": "sheet",
-    "text": "Mrs Bevin. She was in Margate from Friday, with a landlady, a dog, and a receipted bill."
+    "text": "Mrs Bevin. She was in Margate the whole fortnight, with a landlady, a dog, and a receipted bill."
    },
    {
     "when": {
@@ -546,7 +546,7 @@
    },
    {
     "id": "u_x_body",
-    "name": "Hollis Pike, behind the blanks",
+    "name": "Hollis Marl, behind the blanks",
     "against": [
      "teague",
      "bevin",

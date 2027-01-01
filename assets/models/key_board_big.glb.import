@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://ceni517cw6i5w"
-path="res://.godot/imported/loam_stand.glb-e11f9afcd4d9ca4c92d46991acd51e5d.scn"
+uid="uid://iutggliruuqf"
+path="res://.godot/imported/key_board_big.glb-40028651e5220d52f46127d99c1a1b48.scn"
 
 [deps]
 
-source_file="res://assets/models/people/loam_stand.glb"
-dest_files=["res://.godot/imported/loam_stand.glb-e11f9afcd4d9ca4c92d46991acd51e5d.scn"]
+source_file="res://assets/models/key_board_big.glb"
+dest_files=["res://.godot/imported/key_board_big.glb-40028651e5220d52f46127d99c1a1b48.scn"]
 
 [params]
 

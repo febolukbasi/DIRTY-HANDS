@@ -1,13 +1,13 @@
 {
- "fipps": {
+ "rudge": {
   "nerve": 99,
   "open": [
-   "fipps: Fipps. I do the bees for three parishes. You'll want to stand still.",
+   "rudge: Rudge. I do the bees for three parishes. You'll want to stand still.",
    "silas: Why?",
-   "fipps: You're flapping. They don't mind what you *are*. They mind what you're *doing*."
+   "rudge: You're flapping. They don't mind what you *are*. They mind what you're *doing*."
   ],
   "again": [
-   "fipps: They're quieter now. It's the cold. Or it's you."
+   "rudge: They're quieter now. It's the cold. Or it's you."
   ],
   "topics": [
    {
@@ -15,7 +15,7 @@
     "ask": "Why are they doing that?",
     "lines": [
      {
-      "t": "fipps: Because that's where their door is. You can carry a hive to the moon, they'll come back to the spot. They'll hang there till they drop, and then the next lot'll hang there.",
+      "t": "rudge: Because that's where their door is. You can carry a hive to the moon, they'll come back to the spot. They'll hang there till they drop, and then the next lot'll hang there.",
       "jot": "b_home"
      }
     ]
@@ -25,11 +25,11 @@
     "ask": "When were they moved?",
     "lines": [
      {
-      "t": "fipps: Not by me. And not at a decent hour, neither. You move bees at dusk, when they're all in and they've had a smoke.",
+      "t": "rudge: Not by me. And not at a decent hour, neither. You move bees at dusk, when they're all in and they've had a smoke.",
       "tell": "lean_forward",
       "jot": "b_dusk"
      },
-     "fipps: Whoever did this did it with them *out*, or near enough. He'll know about it. He'll have a face on him like a pudding."
+     "rudge: Whoever did this did it with them *out*, or near enough. He'll know about it. He'll have a face on him like a pudding."
     ]
    },
    {
@@ -37,7 +37,7 @@
     "ask": "And these stands?",
     "lines": [
      {
-      "t": "fipps: Them's new. I'd have charged him for the mortar. Them old flags by the trees, that's where they've stood forty year.",
+      "t": "rudge: Them's new. I'd have charged him for the mortar. Them old flags by the trees, that's where they've stood forty year.",
       "jot": "b_moved"
      }
     ]
@@ -47,10 +47,10 @@
     "ask": "Tell me about Mr Hale.",
     "lines": [
      {
-      "t": "fipps: He talked to them. He told them when his mother died, that's the way of it, you *tell* the bees.",
+      "t": "rudge: He talked to them. He told them when his mother died, that's the way of it, you *tell* the bees.",
       "tell": "swallow"
      },
-     "fipps: Nobody's told them about him. I've not had the heart, and anyway they know."
+     "rudge: Nobody's told them about him. I've not had the heart, and anyway they know."
     ]
    },
    {
@@ -58,7 +58,7 @@
     "ask": "Can we get to the ground under them?",
     "lines": [
      {
-      "t": "fipps: Give me till dusk and a smoker and I'll move them for you. And I'll want it in writing that it was asked for.",
+      "t": "rudge: Give me till dusk and a smoker and I'll move them for you. And I'll want it in writing that it was asked for.",
       "do": [
        "set bees_moveable"
       ]
@@ -68,33 +68,33 @@
   ],
   "fallback": {
    "charm": [
-    "fipps: Save it for them. They like a low voice."
+    "rudge: Save it for them. They like a low voice."
    ],
    "provoke": [
-    "fipps: I've been stung four thousand times. You'll have to do better."
+    "rudge: I've been stung four thousand times. You'll have to do better."
    ],
    "flatter": [
-    "fipps: It's not a gift. It's just not being in a hurry."
+    "rudge: It's not a gift. It's just not being in a hurry."
    ],
    "silence": [
-    "fipps: ... That's it. That's exactly it. You'd do."
+    "rudge: ... That's it. That's exactly it. You'd do."
    ],
    "lie": [
-    "fipps: You've gone all flappy again."
+    "rudge: You've gone all flappy again."
    ]
   },
   "show": {
    "b_veil": {
     "lines": [
      {
-      "t": "fipps: Forty holes. He's had his hands in among them, in the dark, and they've had him.",
+      "t": "rudge: Forty holes. He's had his hands in among them, in the dark, and they've had him.",
       "tell": "breath_hold"
      }
     ]
    },
    "*": {
     "lines": [
-     "fipps: I'd not know. I only do the bees."
+     "rudge: I'd not know. I only do the bees."
     ]
    }
   },
@@ -342,7 +342,7 @@
    "inez: They've been shouting since Monday. Nobody's listened."
   ],
   "again": [
-   "inez: Fipps says that if I stand still he'll vouch for me."
+   "inez: Rudge says that if I stand still he'll vouch for me."
   ],
   "topics": [
    {
@@ -357,7 +357,7 @@
     "ask": "Can we dig?",
     "lines": [
      {
-      "t": "inez: Not while they're up. Fipps says at dusk, with smoke, and he'll want a note signed.",
+      "t": "inez: Not while they're up. Rudge says at dusk, with smoke, and he'll want a note signed.",
       "jot": "b_cloud"
      }
     ]
@@ -389,7 +389,7 @@
     "id": "end",
     "ask": "I'd like everyone at the old stand.",
     "lines": [
-     "inez: Fipps has got a smoker. Light it, and they'll come down, and then we'll all have to look at it."
+     "inez: Rudge has got a smoker. Light it, and they'll come down, and then we'll all have to look at it."
     ]
    }
   ],

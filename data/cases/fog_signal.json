@@ -2,20 +2,20 @@
  "notes": {
   "f_pilot": "Hesper Dowd has piloted this coast for twenty-two years. Four hundred and nine ships. No claims, no drink, no quarrel with the owners.",
   "f_course": "Her chart is marked. She held the bell fine on the port bow, as you do for Brannock, and came round at the second sounding. On that course, with Brannock, she'd have been in the channel. With Jude's, she's on the Teeth.",
-  "f_jude": "St Jude's is two miles east of Brannock and it has a bell nobody has rung since the war. The rope's been cleaned. There's green on the sexton's hands where there's no green on the rope.",
+  "f_jude": "St Jude's is two miles east of Brannock, and nobody's rung its bell since the war. The sexton's seventy-four with bad hands. There's a spare key on a nail in the porch, and the whole parish knows it.",
   "f_sack": "Up Brannock's tower, a wet sack, folded on the frame. The clapper's got sacking fibre caught in the leather.",
   "f_brannock": "Brannock's verger wound and set the bell at four, as he has for nineteen years. He heard it strike five, \"very far off, as if it was somebody else's\". He thought it was the fog.",
   "f_rope": "Jude's bell rope has been used in the last two days: the old dust is broken in a band, at the height of a tall man's hands.",
   "f_tea": "In Jude's, a cup of tea on the window ledge, stone cold, and a pew turned round to face the tower door.",
-  "f_tug": "Crisp's tug Dauntless had steam up at a quarter to five and was under way at five, thirty-five minutes before the Clay struck. Her log says \"proceeding on information\".",
-  "f_claim": "Crisp & Sons' salvage claim was written out before noon, with the cargo listed. The list is right down to the case numbers.",
-  "f_cargo": "The manifest: tin, and forty-one cases of copper wire consigned to the Admiralty. It's the best salvage on this coast in ten years.",
+  "f_tug": "Crisp's tug Dauntless had steam up at a quarter to five and was under way at five. The Clay struck at twenty past. The log says \"proceeding on information\", and then: \"5.30, took Mr C. off at Jude's steps\".",
+  "f_claim": "Crisp & Sons' salvage claim is already written out, at twenty to seven in the morning, with the cargo listed down to the case numbers. Nobody's been in the hold.",
+  "f_cargo": "The manifest: tin, and thirty-six cases of copper wire consigned to the Admiralty. It's the best salvage on this coast in ten years.",
   "f_crisp": "Lemuel Crisp is six foot four, and his hands have been scrubbed. There's verdigris in the quick of his nails, the green you get off an old bell.",
   "f_bank": "Crisp & Sons had three months to find the bank's money. The letter's dated the 2nd.",
-  "f_boots": "Boots in the Dauntless's locker, wet through, with Jude's churchyard clay on them: grey, with brick dust. Nowhere else near here has brick dust in the clay.",
+  "f_boots": "By Jude's tower stair, the print of a big sea boot in grey clay with brick dust in it, off that churchyard path and nowhere else. Crisp has changed his boots since five o'clock.",
   "f_nine": "Nine men. The youngest is sixteen, and he's got the ship's cat inside his coat, and they went together.",
   "f_said": "I said that the bell she'd heard was two miles east. \"St Jude's,\" said Crisp. Nobody had named it. There are four churches on that shore.",
-  "g_pew": "The turned pew in St Jude's faces the tower door, and the dust on the seat is pressed flat, and there's a cold cup beside it. Whoever sat there sat through the whole of it, and heard the ship strike, and did not get up."
+  "g_pew": "Behind a pillar in St Jude's, one plain chair out of the vestry, facing the pew where the ringer sat. No clay under it. So two people heard that ship strike, and only one of them knew there were two."
  },
  "conclusions": [
   {
@@ -66,7 +66,7 @@
   {
    "id": "crisp",
    "question": "salvage",
-   "statement": "Crisp. He had steam up before she struck, and the claim written before noon, and the bank letter in his coat.",
+   "statement": "Crisp. He had steam up before she struck, and the claim written before breakfast, and the bank letter in his coat.",
    "from": [
     "f_tug",
     "f_claim",
@@ -108,7 +108,7 @@
   "wrongbell": "inez: Two miles east, and nine men.",
   "error": "inez: She'd have had to forget twenty-two years in a quarter of an hour.",
   "rung": "inez: He sat down afterwards with a cup of tea.",
-  "sexton": "inez: He's seventy, and his hands shake, and the rope's been pulled by somebody tall.",
+  "sexton": "inez: He's seventy-four, and his hands shake, and the rope's been pulled by somebody tall.",
   "crisp": "inez: Steam up at a quarter to five for a ship that struck at twenty past.",
   "owners": "inez: Then they've insured the cargo twice, and nobody's done that."
  },
@@ -286,7 +286,7 @@
     },
     "beat": 1,
     "show": "rope",
-    "text": "Thorn rings it. He's five foot two and seventy-nine, and the dust on that rope is broken at the height of a man's hands who'd have to stoop under the lintel."
+    "text": "Thorn rings it. He's five foot four and nearly eighty, and the dust on that rope is broken at the height of a man's hands who'd have to stoop under the lintel."
    },
    {
     "when": {
@@ -326,7 +326,7 @@
     },
     "beat": 2,
     "show": "pew",
-    "text": "He goes home. The tug had steam up at a quarter to five and was under way at five, and he was aboard her."
+    "text": "He goes home. The Dauntless's own log has him taken off at Jude's steps at half past five."
    }
   ],
   "paths": {
@@ -601,7 +601,7 @@
    },
    {
     "id": "f_x_claim",
-    "name": "The claim, written before noon, with the case numbers",
+    "name": "The claim, written before breakfast, with the case numbers",
     "against": [
      "crisp"
     ],

@@ -44,7 +44,7 @@
    },
    {
     "id": "pike",
-    "ask": "Did you know Hollis Pike?",
+    "ask": "Did you know Hollis Marl?",
     "lines": [
      {
       "t": "teague: I knew the shop. Everybody knows the shop.",
@@ -87,16 +87,22 @@
    },
    {
     "id": "nine",
-    "ask": "How did you know it was nine days?",
+    "ask": "There's a dead man in your cellar.",
+    "when": "found_marl",
     "lines": [
      {
-      "t": "teague: It's been in the papers.",
+      "t": "teague: Nine days down there, with people walking about on top of him. It's horrible.",
+      "tell": "breath_hold"
+     },
+     "silas: Nine?",
+     {
+      "t": "teague: ... It was in the papers.",
       "tell": "hand_still",
       "lie": 0.8
      },
-     "silas: The papers say \"missing\". They don't say nine.",
+     "silas: The papers say \"missing\". His own sister can't say since when.",
      {
-      "t": "teague: ... Everybody's saying nine.",
+      "t": "teague: Everybody's saying nine.",
       "jot": "u_nine",
       "tell": "swallow"
      }
@@ -160,7 +166,7 @@
  "goss": {
   "nerve": 99,
   "open": [
-   "goss: Goss. I model. Forty-one years, and the first time anybody's asked me a question about it."
+   "goss: Goss. I model. Forty-four years, and the first time anybody's asked me a question about it."
   ],
   "again": [
    "goss: They'll want it taken down, I suppose. It's the best head I've done."
@@ -248,7 +254,7 @@
  "bevin": {
   "nerve": 9,
   "open": [
-   "bevin: Esther Bevin. I own it, I run it, and I have been in Margate since Friday, which I can prove with a landlady and a dog."
+   "bevin: Esther Bevin. I own it, I run it, and I have been in Margate a fortnight, till yesterday, which I can prove with a landlady and a dog."
   ],
   "again": [
    "bevin: Takings are up forty per cent. I'd like that minuted as a fact and not as a motive."
@@ -259,7 +265,7 @@
     "ask": "Who ordered the new tableau?",
     "lines": [
      {
-      "t": "bevin: Nobody ordered it. I came back on the Tuesday and there it was, with a card on it in our own lettering, and Goss saying I'd commissioned it.",
+      "t": "bevin: Nobody ordered it. I came back yesterday and there it was, with a card on it in our own lettering, and Goss saying I'd commissioned it.",
       "tell": "worry"
      },
      "bevin: I've been in this trade thirty years. You don't put a man in the window if you don't know who he is."
@@ -441,8 +447,18 @@
       "jot": "u_figure"
      },
      {
-      "t": "inez: And a pawnbroker called Hollis Pike who has been missing nine days, and who, in the one photograph the papers have, looks a good deal like that.",
+      "t": "inez: And a pawnbroker called Hollis Marl, who's been reported missing. His sister can't say since when, because he sulks. And who, in the one photograph the papers have, looks a good deal like that.",
       "jot": "u_press"
+     }
+    ]
+   },
+   {
+    "id": "book",
+    "ask": "What about Marl's own shop?",
+    "lines": [
+     {
+      "t": "inez: Locked, tidy, and the ledger open on the desk. There's a name in it from this building. R. Teague, forty pounds, against a camera.",
+      "jot": "u_debt"
      }
     ]
    },

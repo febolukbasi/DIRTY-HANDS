@@ -80,7 +80,7 @@
   {
    "id": "beeman",
    "question": "who",
-   "statement": "Fipps the bee man moved them. He's the only one who'd dare.",
+   "statement": "Rudge the bee man moved them. He's the only one who'd dare.",
    "from": [
     "b_dusk",
     "b_moved"
@@ -89,7 +89,7 @@
  ],
  "hints": {
   "bees": [
-   "inez: Ask Mr Fipps why a bee stands in the air over nothing.",
+   "inez: Ask Mr Rudge why a bee stands in the air over nothing.",
    "inez: Look at what's under them, and then at what the hives are standing on now."
   ],
   "where": [
@@ -115,7 +115,7 @@
  "outcomes": {
   "clean": {
    "title": "BROTHER CHARGED: BEES KEPT WATCH FOR FOUR DAYS",
-   "press": "Mr Cornelius Hale was charged yesterday with the murder of his brother Ambrose at Candle Hill. The twelve acres pass to the county. Mr J. Fipps has agreed to keep the bees, and has asked that the old stand be left where it is.",
+   "press": "Mr Cornelius Hale was charged yesterday with the murder of his brother Ambrose at Candle Hill. The twelve acres pass to the county. Mr J. Rudge has agreed to keep the bees, and has asked that the old stand be left where it is.",
    "line": "On Candle Hill he stood still long enough.",
    "after": [
     "add k_standing 1",
@@ -176,8 +176,8 @@
     "ask": "Who did it?",
     "options": [
      [
-      "fipps",
-      "Josiah Fipps"
+      "rudge",
+      "Josiah Rudge"
      ],
      [
       "lyle",
@@ -239,11 +239,11 @@
   "misfits": [
    {
     "when": {
-     "who": "fipps"
+     "who": "rudge"
     },
     "beat": 1,
     "show": "hives",
-    "text": "Fipps moves them. At the wrong time of day. With his hands bare. The man's been keeping bees for forty years and his face is the only one on this hill that isn't swollen."
+    "text": "Rudge moves them. At the wrong time of day. With his hands bare. The man's been keeping bees for forty years and his face is the only one on this hill that isn't swollen."
    },
    {
     "when": {
@@ -324,7 +324,7 @@
   },
   "figures": {},
   "poses": {
-   "fipps": "stand",
+   "rudge": "stand",
    "lyle": "clasp",
    "corn": "pockets"
   },
@@ -424,8 +424,8 @@
     "Cornelius Hale"
    ],
    [
-    "fipps",
-    "Josiah Fipps"
+    "rudge",
+    "Josiah Rudge"
    ],
    [
     "lyle",
@@ -461,7 +461,7 @@
     "name": "Bees stand where the door was",
     "against": [
      "corn",
-     "fipps"
+     "rudge"
     ],
     "proves": [
      "over"
@@ -569,7 +569,7 @@
     "id": "b_x_only",
     "name": "The one man on the hill who could move five hives",
     "against": [
-     "fipps"
+     "rudge"
     ],
     "proves": [
      "motive"
@@ -593,7 +593,7 @@
     "challenge": {
      "q": "That was in my coat pocket, in a field.",
      "truth": "\"I took it.\" Lyle looks at his shoes. The notice goes back, and the bench has heard it, which is something and not enough.",
-     "lie": "\"He dropped it.\" It passes. Fipps says nothing, and keeps on with the smoke.",
+     "lie": "\"He dropped it.\" It passes. Rudge says nothing, and keeps on with the smoke.",
      "caught": "\"He never dropped it,\" says Lyle. \"He showed it to me in August and he put it back in that pocket.\"",
      "caught_when": "note:b_dusk"
     }
@@ -602,11 +602,11 @@
   "no_charge": "open",
   "guilty": "corn",
   "words": {
-   "ask": "Fipps lights the smoker, and they come down out of the air in a long grey rope, and settle, and the hill goes quiet. Everybody looks at the grass. There's nothing there to see, which is the point.",
+   "ask": "Rudge lights the smoker, and they come down out of the air in a long grey rope, and settle, and the hill goes quiet. Everybody looks at the grass. There's nothing there to see, which is the point.",
    "wait": "Not yet.",
    "put": "What do you put to them?",
    "done": "That's all of it.",
-   "cross": "Fipps passes %s along, holding it by the corner, with a bee on his thumb.\\n\\n\"%s\"",
+   "cross": "Rudge passes %s along, holding it by the corner, with a bee on his thumb.\\n\\n\"%s\"",
    "lie": "Lie, in the open air"
   },
   "in_place": true

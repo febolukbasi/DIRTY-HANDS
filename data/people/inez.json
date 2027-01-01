@@ -2,7 +2,8 @@
  "name": "Inez Rook",
  "voice": "alto_dry",
  "poses": [
-  "pockets"
+  "pockets",
+  "sit_low"
  ],
  "look": {
   "sex": "f",

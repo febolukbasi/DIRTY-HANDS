@@ -1,5 +1,6 @@
 """Builds every prop. Usage: python3 tools/gen_models.py [name ...]. Replace any assets/models/<name>.glb with your own:
 keep the node names listed here (parts) and use the material names from assets/materials.json, or bring your own materials."""
+import re
 import sys, math, random
 sys.path.insert(0,__file__.rsplit('/',1)[0])
 from modelkit import *
@@ -657,7 +658,7 @@ def rocking_horse(m):
     for s in(-1,1): m.box('enamel_white',s*.035,-.4,.83,.02,.025,.06,.006)
     m.tube('hat_brown',[(0,-.38,.86),(0,-.26,.74),(0,-.2,.62)],.03,8).tube('hat_soot',[(0,.3,.56),(0,.4,.5),(0,.42,.32)],.035,8)
 @model
-def key_board(m):
+def key_board_big(m):
     m.box('wood_dark',0,.012,-.05,1.15,.024,.62,.005)
     for j in range(3):
         for i in range(10):
@@ -1551,7 +1552,7 @@ def spade_x(m):
     m.tube('wood_mid',[(0,0,.1),(0,0,1.0)],.019,8).slab('steel',[(-.11,0),(.11,0),(.115,.2),(.08,.26),(-.08,.26),(-.115,.2)],.004,0,0,.0,.002,'xz')
     m.tube('steel',[(0,0,.08),(0,0,.3)],.014,8).slab('wood_mid',[(-.055,1.0),(.055,1.0),(.055,1.1),(-.055,1.1)],.016,0,0,0,.004,'xz').tube('wood_mid',[(-.05,0,1.04),(.05,0,1.04)],.012,6)
 @model
-def d_candle(m): m.cyl('wax',0,0,0,.019,.11,seg=14).tube('ink',[(0,0,.11),(0,0,.125)],.0025,4).lathe('brass',[(0,0),(.07,0),(.075,.012),(.03,.016),(.028,.03),(0,.03)],0,0,-.005,seg=18)
+def candle_x(m): m.cyl('wax',0,0,0,.019,.11,seg=14).tube('ink',[(0,0,.11),(0,0,.125)],.0025,4).lathe('brass',[(0,0),(.07,0),(.075,.012),(.03,.016),(.028,.03),(0,.03)],0,0,-.005,seg=18)
 
 @model
 def wardrobe_x(m):
@@ -1760,7 +1761,7 @@ def stove(m):
     m.cyl('jet',0,0,.66,.07,.9,seg=12).box('iron',0,-.25,.3,.2,.02,.18,.006)
     m.cyl('ember',0,-.252,.3,.05,.012,ax='y',seg=10).box('brass',0,-.27,.2,.06,.012,.012,.002)
 @model
-def range(m):
+def range_x(m):
     m.box('jet',0,0,.44,1.1,.62,.88,.01).box('iron',0,0,.9,1.16,.66,.04,.006)
     for x in(-.3,.0,.3): m.cyl('iron',x,.1,.925,.11,.012,seg=16)
     m.box('iron',-.3,-.32,.5,.42,.03,.34,.006).cyl('brass',-.3,-.35,.5,.02,.03,ax='y',seg=10)
@@ -1768,5 +1769,93 @@ def range(m):
     m.cyl('jet',.46,0,1.3,.07,.8,seg=12)
     m.box('steel',0,0,1.04,.9,.5,.012,.003); [m.tube('steel',[(x,y,.94),(x,y,1.04)],.012,5) for x in(-.4,.4) for y in(-.2,.2)]
 
+@model
+def club_tin(m):
+    m.box('enamel_red',0,0,0,.24,.17,.17,.014).box('enamel_red',0,0,.172,.25,.18,.02,.006).box('jet',0,0,.193,.07,.012,.002,0).box('paper',0,-.087,.04,.15,.003,.09,0)
+    m.ball('leather_brown',-.02,-.09,.085,.026,.006,.024,seg=12).ball('enamel_red',-.014,-.094,.078,.015,.005,.014,seg=10).tube('ink',[(-.02,-.092,.062),(-.022,-.092,.048)],.0015,4)
+@model
+def pub_clock(m):
+    m.lathe('wood_dark',[(0,.03),(.22,.03),(.22,0),(.27,.005),(.29,.045),(.27,.075),(0,.075)],0,-.075,0,'y',36).cyl('dial',0,-.052,0,.215,.004,ax='y',seg=36)
+    for i in range(12): a=i*math.tau/12; m.box('ink',math.sin(a)*.18,-.0565,math.cos(a)*.18-.016,.008,.002,.032,0,ry=0)
+    m.tube('ink',[(0,-.06,0),(-.04,-.06,.12)],.005,4).tube('ink',[(0,-.062,0),(.15,-.062,-.085)],.0035,4).cyl('brass',0,-.066,0,.012,.008,ax='y',seg=12)
+    m.box('wood_dark',0,.0,-.44,.2,.09,.2,.01).box('glass_lens',0,-.046,-.4,.12,.004,.12,0).cyl('brass',0,-.03,-.36,.035,.012,ax='y',seg=18)
+@model
+def club_card(m):
+    m.box('wood_dark',0,0,0,.42,.022,.54,.006).box('paper',0,-.013,.03,.36,.003,.48,0).box('ink',0,-.016,.44,.26,.002,.018,0).box('ink',0,-.016,.4,.2,.002,.012,0)
+    for i in range(14): m.box('ink',-.05,-.016,.36-i*.022,.17,.002,.005,0).box('enamel_red',.11,-.016,.357-i*.022,.05,.002,.002,0)
+@model
+def pub_glass(m): m.lathe('glass_clear',[(0,.0),(.042,0),(.034,.13),(.031,.13),(.038,.012),(0,.012)],seg=20)
+@model
+def glasses_dirty(m):
+    for x,y,h in((-.42,.02,.05),(-.1,-.03,.02),(-.02,.04,.035),(.08,-.01,.015),(.44,.03,.06)): m.lathe('glass_clear',[(0,0),(.034,0),(.043,.13),(.04,.13),(.031,.01),(0,.01)],x,y,0,seg=18).cyl('tea',x,y,.011,.032,h,seg=16)
+@model
+def settle_x(m):
+    m.box('wood_dark',0,0,.4,1.5,.46,.05,.01).box('wood_dark',0,-.22,.0,1.5,.04,1.5,.01).box('velvet_ox',0,.02,.45,1.4,.38,.06,.02)
+    for s in(-1,1): m.box('wood_dark',s*.74,0,0,.04,.48,1.3,.02).ball('wood_dark',s*.74,-.2,1.52,.035,.035,.045,seg=12)
+    for i in range(5): m.box('wood_mid',-.58+i*.29,-.243,.5,.24,.008,.86,.006)
+@model
+def hatch_ladder(m):
+    for s in(-1,1): m.box('wood_mid',s*.24,0,0,.06,.07,2.5,.008)
+    for i in range(8): m.box('wood_pale',0,0,.24+i*.3,.46,.05,.035,.006).box('soot',-.15,-.001,.276+i*.3,.13,.05,.003,0).box('soot',.15,-.001,.276+i*.3,.13,.05,.003,0)
+    m.box('wood_dark',0,.05,2.5,1.1,.9,.05,.008).box('jet',0,.05,2.497,.012,.9,.004,0).tube('iron',[(-.16,-.2,2.48),(.02,-.2,2.48)],.012,8)
+    for s in(-1,1): m.box('iron',s*.3,.05,2.488,.3,.05,.012,.003)
+@model
+def bung_mallet(m): m.cyl('wood_pale',0,-.03,-.34,.017,.34,seg=12).cyl('wood_pale',-.09,-.03,-.06,.06,.18,ax='x',seg=20).tube('iron',[(0,.01,.05),(0,-.03,.05),(0,-.035,.07)],.005,6); [m.tube('iron',ring(.061,20,-.06,x,-.03,'x'),.004,5,True) for x in(-.075,.075)]
+
+@model
+def front_row7(m): house(m,7.2,2,'plaster_cream','stone_wet',31,None,-1.8)
+@model
+def front_shop7(m): house(m,7.2,3,'plaster_green','stone_wet',44,(-1.1,3.8),2.4)
+@model
+def front_brick7(m): house(m,7.2,3,'brick','stone_wet',57,None,1.9)
+@model
+def front_terrace12(m):
+    house(m,12.2,2,'brick','plaster_cream',63,None,-3.6); m.box('plaster_cream',3.4,-.07,0,1.36,.16,2.5,.02).box('soot',3.4,-.13,0,1.04,.08,2.14,0)
+@model
+def front_shops12(m):
+    house(m,12.2,3,'plaster_cream','stone_wet',71,(-3.2,4.2),0); m.box('wood_dark',3.4,-.08,0,4.4,.18,.6,.02).box('window_dark',3.4,-.05,.6,4.1,.03,1.9,0).box('wood_dark',3.4,-.1,2.5,4.5,.24,.55,.03)
+def warehouse(m,w,seed):
+    r=random.Random(seed); m.box('brick',0,.8,0,w,1.6,8.4,0).box('stone_wet',0,-.05,4.1,w,.14,.2,.02).box('soot',0,.7,8.4,w,1.8,.3,.02).box('iron',0,-.5,7.3,.14,1.3,.16,.01).tube('rope',[(0,-1.05,7.3),(0,-1.05,3.2)],.018,6)
+    n=max(2,int(w/2.8)); st=w/n
+    for i in range(n):
+        x=-w/2+st*(i+.5)
+        if i==n//2: m.box('wood_dark',x,-.05,0,2.2,.1,3.0,.01).box('iron',x,-.11,.7,2.2,.02,.1,0).box('iron',x,-.11,2.2,2.2,.02,.1,0)
+        else: m.box('window_dark',x,-.01,1.5,1.3,.03,1.2,0); [m.box('iron',x-.5+k*.25,-.04,1.5,.03,.03,1.2,0) for k in range(5)]
+        for z in(4.8,): m.box('window_lit' if r.random()<.12 else 'window_dark',x,-.01,z,1.2,.03,1.5,0).box('stone_wet',x,-.05,z-.14,1.5,.14,.12,.01)
+@model
+def front_store7(m): warehouse(m,7.2,5)
+@model
+def front_store12(m): warehouse(m,12.2,9)
+def railing(m,w):
+    m.box('stone_wet',0,.1,0,w,.4,.5,.02).box('iron',0,.1,1.8,w,.04,.05,0).box('iron',0,.1,.7,w,.04,.05,0)
+    for i in range(int(w/.2)): m.box('iron',-w/2+.1+i*.2,.1,.5,.024,.024,1.45,0)
+def greenery(m,w,seed):
+    r=random.Random(seed); railing(m,w); m.box('leaf',0,1.6,0,w,1.6,1.5,.3)
+    for i in range(int(w/3.4)):
+        x=-w/2+1.7+i*3.4+r.uniform(-.4,.4); y=3+r.random(); m.cyl('wood_dark',x,y,0,.16,4,r2=.1,seg=8)
+        for k in range(5): m.ball('leaf',x+r.uniform(-1,1),y+r.uniform(-.8,.8),4+r.random()*2.4,1.2,1.1,1.0,seg=10)
+    m.box('brick',0,5.4,0,w,.3,6.2,0)
+@model
+def front_park7(m): greenery(m,7.2,2)
+@model
+def front_park12(m): greenery(m,12.2,4)
+def harbour(m,w,seed):
+    r=random.Random(seed); railing(m,w); m.box('water_dark' if False else 'jet',0,8,-.3,w,15,.1,0)
+    for i in range(int(w/3.5)):
+        x=-w/2+1.8+i*3.5; m.cyl('wood_dark',x,4+r.random()*3,-.3,.09,5+r.random()*3,seg=8).box('wood_dark',x,5,.0,1.2,3.6,.8,.3)
+    m.box('soot',0,15.5,0,w,.4,5.5,0)
+    for i in range(int(w/1.6)):
+        if r.random()<.5: m.box('window_lit',-w/2+.8+i*1.6,15.28,1.5+r.randrange(3)*1.2,.3,.03,.4,0)
+@model
+def front_quay7(m): harbour(m,7.2,3)
+@model
+def front_quay12(m): harbour(m,12.2,6)
+@model
+def front_chapel12(m):
+    m.box('stone_wet',0,.8,0,12.2,1.6,5.2,.02).box('stone_wet',0,.7,0,5,2.0,8.5,.03).box('soot',0,.7,8.5,5.3,2.2,.25,.03).box('stone_wet',0,.7,8.7,2.2,1.6,3.6,.03).box('soot',0,-.32,0,1.9,.1,3.0,.02).cyl('window_lit',0,-.34,5.7,1.0,.06,ax='y',seg=24)
+    for x in(-4.6,-3.1,3.1,4.6): m.box('window_lit' if x<0 else 'window_dark',x,-.01,1.7,.7,.04,2.4,0).box('stone_wet',x,-.06,1.5,1.0,.16,.16,.01)
+
+_n=re.findall(r'(?m)^def ([a-z_0-9]+)\(m\)',open(__file__).read())
+assert len(_n)==len(set(_n)),'two models share a name: %s'%sorted({x for x in _n if _n.count(x)>1})
 if __name__=='__main__':
     for n in(sys.argv[1:] or D): m=M(n); D[n](m); m.save(); print('MODEL',n,flush=True)
