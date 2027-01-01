@@ -248,7 +248,7 @@ It's soil. It's always soil.;;I'm measuring you. Sorry. It's a habit.;;Mm?
 name The Vesper Shorthand Agency
 ambience clock rain_window
 floor_sound wood
-spawn 2.9,1.9,50
+spawn 2.75,2.05,90
 enter silas: Three of the machines are going. The fourth's got its cover on. I look at the cover for a while.
 env sky=#7a8a94 ambient=#685c4a ambient_energy=0.56 fog=0.014 fog_color=#ccb088 exposure=1.05
 room 0,0 7.6x5.4 h=2.9 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark

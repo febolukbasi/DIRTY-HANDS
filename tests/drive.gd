@@ -427,6 +427,9 @@ func reach() -> void:
 			var look: Vector3 = Basis(Vector3.UP, deg_to_rad(sp["yaw"])) * Vector3.FORWARD
 			var wall: Dictionary = get_viewport().world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(eye, eye + look * 1.4, 1))
 			ok(floor_map.has(_cell(eye)) and wall.is_empty(), "%s: you come in%s on your feet, facing the room" % [sc, " from " + from if from != "" else ""])
+			for who: Dictionary in DB.scenes[sc].get("people", []):
+				var off: Vector3 = (Builder.v3(who["at"]) - Builder.v3(sp["at"])) * Vector3(1, 0, 1)
+				ok(off.length() > 1.5 or off.normalized().dot(look) < 0.6, "%s: nobody's nose to nose with you as you come in (%s)" % [sc, who["who"]])
 		var bad: Array = []
 		var n: int = 0
 		for id: String in g.builder.props:

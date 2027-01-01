@@ -377,7 +377,7 @@ name Hallam House, upstairs
 ambience rain_window clock
 music parlor
 spawn -4.6,1.0,-75
-from hallam_room 3.6,0.6,60
+from hallam_room 3.6,0.3,60
 env sky=#54666f ambient=#565e60 ambient_energy=0.5 fog=0.018 fog_color=#c0b8a8 exposure=1.05
 room 0,0 11x4.6 h=3.0 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_dark
 open w 1.2 fill=door id=way_down

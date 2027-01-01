@@ -436,11 +436,11 @@
  "floor_sound": "stone",
  "spawn": {
   "at": [
-   2.9,
+   2.75,
    0,
    1.9
   ],
-  "yaw": 55.0
+  "yaw": 95.0
  },
  "spawns": {
   "vane_room": {

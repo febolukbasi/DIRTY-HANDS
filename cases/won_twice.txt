@@ -285,7 +285,7 @@ name Mawes Rock, the keeper's room
 ambience sea rain_window
 music tide
 floor_sound wood
-spawn 1.0,2.7,15
+spawn 1.15,3.0,-10
 from cistern 2.0,-1.0,125
 enter silas: Thick walls, two windows, a hundred and eleven steps, and a girl who has been alone in it since she was nineteen.
 env sky=#8a98a4 ambient=#6a7278 ambient_energy=0.8 fog=0.02 fog_color=#b8c0c4 exposure=1.1

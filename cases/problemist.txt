@@ -496,7 +496,7 @@ name The Vesper Chess Club
 ambience rain_window
 music parlor
 floor_sound wood
-spawn 3.6,2.3,60
+spawn 3.75,2.45,60
 enter silas: Nobody looks up. There've been three murders, and I'm still an interruption.
 env sky=#18222c ambient=#54503e ambient_energy=0.46 fog=0.024 fog_color=#c2b48a exposure=1.05
 room 0,0 9.6x6.6 h=3.2 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark

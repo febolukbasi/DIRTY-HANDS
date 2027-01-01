@@ -13,6 +13,8 @@ var eyes: Array[MeshInstance3D] = []
 var lids_up: Array[MeshInstance3D] = []
 var lids_low: Array[MeshInstance3D] = []
 var mats: Array[ShaderMaterial] = []
+## What the room throws back at a face. Builder sets it before anyone's made.
+static var fill: Vector3 = Vector3.ZERO
 var target: Vector3 = Vector3.ZERO
 var attention: float = 0.0
 var talking: float = 0.0
@@ -88,6 +90,7 @@ func setup(d: Dictionary) -> void:
 static func paint(kind: String) -> ShaderMaterial:
 	var sm: ShaderMaterial = ShaderMaterial.new()
 	sm.shader = load("res://assets/shaders/person.gdshader")
+	sm.set_shader_parameter("fill", fill)
 	sm.set_shader_parameter("kind", {"person_skin": 0.0, "person_cloth": 0.5, "person_hair": 1.0}.get(kind, 0.5))
 	for k: Array in [["skin", "skin"], ["cloth", "wool_grey"], ["hair", "hair"]]:
 		sm.set_shader_parameter(k[0] + "_a", Mats.tex(k[1], "albedo"))
@@ -133,6 +136,7 @@ func _eyes() -> void:
 		e.mesh = sp
 		var em: ShaderMaterial = ShaderMaterial.new()
 		em.shader = load("res://assets/shaders/eye.gdshader")
+		em.set_shader_parameter("fill", fill)
 		em.set_shader_parameter("iris", Color(look.get("iris", "#4a5a50") as String))
 		em.set_shader_parameter("dead", 1.0 if dead else 0.0)
 		e.material_override = em

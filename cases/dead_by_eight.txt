@@ -382,7 +382,7 @@ person inez pockets 2.6,-0.9 yaw=-70
 name 14 Larch Close, the shed
 ambience rain_roof
 music parlor
-spawn 0.9,1.3,30
+spawn 0.9,1.3,50
 env sky=#121a20 ambient=#39434a ambient_energy=0.36 fog=0.03 fog_color=#9aa8a8 exposure=1.05
 room 0,0 4.2x3.6 h=2.4 wall=wood_wall floor=concrete ceil=wood_dark
 open s 0.9 fill=door id=to_kitchen

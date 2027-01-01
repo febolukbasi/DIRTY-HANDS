@@ -482,11 +482,11 @@
  "floor_sound": "wood",
  "spawn": {
   "at": [
-   1.0,
+   1.15,
    0,
-   2.7
+   3.0
   ],
-  "yaw": 15.0
+  "yaw": -10.0
  },
  "spawns": {
   "cistern": {

@@ -600,7 +600,7 @@ name Constitution Street
 ambience rain_window
 music court
 floor_sound stone
-spawn -3.2,2.4,-50
+spawn -3.2,2.4,-20
 enter silas: It smells of wet wool and carbon paper. It's the closest thing I have to a club.
 env sky=#1a262e ambient=#3c4a50 ambient_energy=0.45 fog=0.02 fog_color=#a7b6bc exposure=1.05
 room 0,0 9x6.4 h=3.4 wall=plaster_green floor=tile_floor ceil=plaster_cream dado=wood_dark

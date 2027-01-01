@@ -351,7 +351,7 @@ name The Penhale chapel, St Osyth's
 ambience rain_roof
 music parlor
 floor_sound stone
-spawn 0.0,4.4,0
+spawn 0.0,4.4,-15
 from vestry -3.6,-1.6,-60
 enter silas: The flowers say REST IN PEACE. He's on his ninth sandwich.
 env sky=#5a6a76 ambient=#5c5a56 ambient_energy=0.5 fog=0.026 fog_color=#c4bea8 exposure=1.05

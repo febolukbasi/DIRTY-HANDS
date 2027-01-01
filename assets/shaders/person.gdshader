@@ -11,6 +11,7 @@ uniform float wet : hint_range(0, 1) = 0.0;
 uniform float pallor : hint_range(0, 1) = 0.0;
 uniform float flush : hint_range(0, 1) = 0.0;
 uniform float kind = 0.0;
+uniform vec3 fill = vec3(0.0);
 uniform bool use_flat = false;
 uniform vec3 flat_col = vec3(0.5);
 varying vec3 op; varying vec3 on;
@@ -47,4 +48,6 @@ void fragment() {
 	col *= 1.0 - 0.4 * wet * step(0.25, kind);
 	ALBEDO = col; ROUGHNESS = mix(rough, 0.2, wet * 0.8); SPECULAR = 0.42;
 	NORMAL_MAP = nm;
+	// The room's own light, come back off whoever's looking: enough to read a face that has the lamp behind it.
+	EMISSION = ALBEDO * fill * clamp(dot(NORMAL, VIEW), 0.0, 1.0) * smoothstep(5.0, 1.5, length(VERTEX));
 }

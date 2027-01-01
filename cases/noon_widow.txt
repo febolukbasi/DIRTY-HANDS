@@ -361,8 +361,8 @@ name Mrs Tapp's, the front parlor
 ambience rain_window clock
 music parlor
 floor_sound wood
-spawn 2.1,1.5,55
-from crown_room -3.0,1.2,-60
+spawn 2.1,1.5,30
+from crown_room -3.3,1.5,-60
 enter silas: Three women in black, one tablecloth, and a smell of egg. I've been to worse funerals. I've been to worse *weddings*.
 env sky=#66747e ambient=#645a4c ambient_energy=0.55 fog=0.016 fog_color=#d0b890 exposure=1.05
 room 0,0 7.6x5.4 h=2.9 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_mid

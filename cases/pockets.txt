@@ -406,7 +406,7 @@ name The waiting room, Mercer Street
 ambience rain_window
 music parlor
 floor_sound stone
-spawn -2.6,1.2,-70
+spawn -2.6,1.35,-115
 enter silas: A bench, a clock, and a good echo. I'd confess to something here myself.
 env sky=#5a6a74 ambient=#5e6058 ambient_energy=0.5 fog=0.022 fog_color=#c6c0a8 exposure=1.05
 room 0,0 8x5 h=3.4 wall=tile_white floor=tile_floor ceil=plaster_cream dado=wood_dark

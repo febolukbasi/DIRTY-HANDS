@@ -85,6 +85,8 @@ func _environment(e: Dictionary) -> void:
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color = Color(e.get("ambient", "#33424c") as String)
 	env.ambient_light_energy = e.get("ambient_energy", 0.3)
+	var c: Color = env.ambient_light_color.srgb_to_linear() * env.ambient_light_energy * 2.5
+	Person.fill = Vector3(c.r * 1.15, c.g, c.b * 0.85)
 	env.reflected_light_source = Environment.REFLECTION_SOURCE_BG
 	env.tonemap_mode = Environment.TONE_MAPPER_AGX
 	env.tonemap_exposure = e.get("exposure", 1.0)

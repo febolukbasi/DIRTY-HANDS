@@ -277,7 +277,7 @@ name Sorrel's, the kitchen
 ambience boiler cold_hum
 music urgent
 floor_sound stone
-spawn 2.9,1.9,55
+spawn 2.75,1.9,95
 from vane_room -3.2,1.4,-60
 enter silas: Every lamp on, every pan still warm, and nobody shouting. A kitchen with nobody shouting in it is the loneliest room there is.
 env sky=#2a3440 ambient=#6a6458 ambient_energy=0.6 fog=0.02 fog_color=#c8bca0 exposure=1.05
@@ -341,7 +341,7 @@ name Sorrel's, the private room
 ambience clock
 music parlor
 floor_sound wood
-spawn -3.0,1.9,-55
+spawn -3.15,1.75,-10
 enter silas: Thirteen chairs pushed back in a hurry, and one pulled out neatly, at the end.
 env sky=#2a3440 ambient=#605648 ambient_energy=0.5 fog=0.018 fog_color=#d0a870 exposure=1.05
 room 0,0 8.4x5.6 h=3.4 wall=velvet_ox floor=floor_wood ceil=plaster_cream dado=wood_dark

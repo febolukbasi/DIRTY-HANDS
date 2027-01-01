@@ -329,7 +329,7 @@ name The Grand Hotel, the lobby
 ambience rain_window
 music parlor
 floor_sound stone
-spawn 3.4,3.2,40
+spawn 3.25,3.5,55
 enter silas: It's twenty to seven. It's also twenty past three, and I'm told that upstairs it's anybody's guess.
 env sky=#33424c ambient=#4a525a ambient_energy=0.42 fog=0.02 fog_color=#b8b4a8 exposure=1.05
 room 0,0 10x8 h=4.4 wall=wallpaper_red floor=marble ceil=plaster_cream dado=wood_dark

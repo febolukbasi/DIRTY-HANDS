@@ -360,7 +360,7 @@ name The jury room
 ambience rain_window
 music parlor
 floor_sound wood
-spawn 3.0,1.9,55
+spawn 3.0,1.9,75
 enter silas: Twelve chairs, eleven coats already on, and one old man looking at a knife.
 env sky=#5a6872 ambient=#625a4c ambient_energy=0.55 fog=0.018 fog_color=#c8b89c exposure=1.05
 room 0,0 8.6x5.6 h=3.3 wall=plaster_green floor=floor_wood ceil=plaster_cream dado=wood_dark

@@ -69,4 +69,4 @@ func _ready() -> void:
 		get_viewport().get_texture().get_image().save_png("%s_%d.png" % [a["out"], n])
 		print("shot ", n, " ", Time.get_ticks_msec() - t0, "ms")
 		n += 1
-	get_tree().quit()
+	OS.kill(OS.get_process_id())  # shortcut: software Vulkan hangs on the way out, drop it when quit() works here
