@@ -212,6 +212,25 @@ func opening() -> void:
 	g.talk_ui.finish()
 	await frames(5)
 	await chat("vera")
+	# Whatever was missed the first time can be heard again and written down, after a save as well.
+	State.data.from_dict(JSON.parse_string(JSON.stringify(State.data.to_dict())))
+	g.talk_ui.start("vera")
+	await _hush()
+	var missed: Array = []
+	var clock: int = State.data.clock
+	for q: String in State.data.talks["vera"]:
+		for l: Dictionary in State.data.talks["vera"][q]:
+			if l.get("jot", "") != "" and not State.data.notes.has(l["jot"]):
+				missed.append(l["jot"])
+				await click(g.talk_ui.list, "Go back over")
+				await click(g.talk_ui.list, q)
+				for i: int in 300:
+					if not g.talk_ui.playing:
+						break
+					await press("jot" if g.talk_ui.line.get("jot", "") == l["jot"] and not State.data.notes.has(l["jot"]) else "touch")
+	ok(not missed.is_empty() and missed.all(func(n: String) -> bool: return State.data.notes.has(n)) and State.data.clock == clock, "what was missed can be gone back over: %s" % [missed])
+	g.talk_ui.finish()
+	await frames(5)
 	await press("notebook")
 	ok(g.notebook.root.visible, "the notebook opens")
 	await press("cancel")

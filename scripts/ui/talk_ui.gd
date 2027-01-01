@@ -57,7 +57,7 @@ func start(who: String) -> void:
 	game.player.fov_goal = 36.0
 	game.hud.bar_goal = 1.0
 	Sound.duck(true)
-	_play(talk.open())
+	_play(talk.open(), "How we began")
 
 
 func _process(dt: float) -> void:
@@ -90,7 +90,18 @@ func _process(dt: float) -> void:
 		_next()
 
 
-func _play(lines: Array[Dictionary]) -> void:
+var about: String = ""
+
+
+## "what" is the question this answers. Without one it's the same question, pushed harder.
+func _play(lines: Array[Dictionary], what: String = "") -> void:
+	if what != "":
+		about = what
+	State.data.remember(npc, about, lines)
+	_speak(lines)
+
+
+func _speak(lines: Array[Dictionary]) -> void:
 	queue = lines.duplicate()
 	sheet.visible = false
 	playing = true
@@ -145,7 +156,7 @@ func _menu() -> void:
 				for i: int in (tp["choices"] as Array).size():
 					if not State.check(tp["choices"][i].get("when")):
 						continue
-					list.add_child(Look.choice(tp["choices"][i]["label"], 29, func() -> void: _play(talk.ask(tp["id"], i)), "hand", Look.INK, w))
+					list.add_child(Look.choice(tp["choices"][i]["label"], 29, func() -> void: _play(talk.ask(tp["id"], i), tp["choices"][i]["label"]), "hand", Look.INK, w))
 				list.add_child(_rule())
 				continue
 			var label: String = tp["ask"]
@@ -155,6 +166,8 @@ func _menu() -> void:
 		if not State.data.notes.is_empty():
 			list.add_child(Look.choice("Show them something from the notebook...", 26, func() -> void: game.notebook.open(true), "hand", Look.FADED, w))
 			list.add_child(Look.choice("Read them a note, and get it wrong...", 26, func() -> void: game.notebook.open(true, true), "hand", Look.FADED, w))
+	if not State.data.talks.get(npc, {}).is_empty():
+		list.add_child(Look.choice("Go back over what was said...", 26, _over_again, "hand", Look.FADED, w))
 	list.add_child(Look.choice("That's all, for now.", 26, finish, "hand", Look.FADED, w))
 	sheet.visible = true
 	sheet.reset_size()
@@ -179,11 +192,25 @@ func _ask(tp: Dictionary) -> void:
 	if tp.get("report", false) or tp.get("hint", false):
 		lines.clear()
 	lines.append_array(talk.ask(tp["id"]))
-	_play(lines)
+	_play(lines, tp["ask"])
+
+
+## Nobody has to catch everything the first time. It changes nothing: they only say it again in his head.
+func _over_again() -> void:
+	Look.clear(list)
+	list.add_child(Look.label("What was it they said?", 26, "type", Look.FADED))
+	for q: String in State.data.talks.get(npc, {}):
+		var l: Array[Dictionary] = []
+		l.assign(State.data.talks[npc][q])
+		list.add_child(Look.choice(q, 29, _speak.bind(l), "hand", Look.INK, 520.0))
+	list.add_child(Look.choice("Never mind.", 26, _menu, "hand", Look.FADED, 520.0))
+	sheet.reset_size()
+	_place.call_deferred()
+	Look.grab_first.call_deferred(list)
 
 
 func present(note: String, wrongly: bool = false) -> void:
-	_play(talk.wrong(note) if wrongly else talk.show(note))
+	_play(talk.wrong(note) if wrongly else talk.show(note), "What I showed them")
 
 
 func finish(back: bool = true) -> void:

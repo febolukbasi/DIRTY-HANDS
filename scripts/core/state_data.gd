@@ -41,6 +41,8 @@ var archive: Dictionary = {}
 var old_words: Dictionary = {}
 ## One line for anybody he's summed up: who -> {t, case, was, back}. "back" means he took it back.
 var lines: Dictionary = {}
+## What's been said to his face in this case: npc -> {question: [lines]}. He has a good memory for it.
+var talks: Dictionary = {}
 
 
 func num(k: String) -> float:
@@ -144,6 +146,14 @@ func finish(o: String) -> void:
 	finished.emit(o)
 
 
+func remember(npc: String, about: String, spoken: Array) -> void:
+	var all: Dictionary = talks.get_or_add(npc, {})
+	var l: Array = all.get_or_add(about, [])
+	for x: Dictionary in spoken:
+		if not l.any(func(y: Dictionary) -> bool: return y["t"] == x["t"]):
+			l.append(x.duplicate())
+
+
 func keep_notes() -> void:
 	for id: String in notes:
 		var k: String = id
@@ -172,6 +182,7 @@ func begin_case(id: String, data: Dictionary) -> void:
 	changed_mind.clear()
 	items.clear()
 	claims.clear()
+	talks.clear()
 	props.clear()
 	# Flags prefixed with "k_" are kept for the rest of the story.
 	for f: String in flags.keys():
@@ -186,7 +197,7 @@ func begin_case(id: String, data: Dictionary) -> void:
 
 const FIELDS: PackedStringArray = ["case_id", "scene_id", "clock", "flags", "vars", "notes", "jottings", "beliefs",
 	"changed_mind", "items", "knowledge", "claims", "acts", "method", "outcomes", "outcome", "pending_scene",
-	"pending_case", "player", "props", "wall", "archive", "old_words", "lines"]
+	"pending_case", "player", "props", "wall", "archive", "old_words", "lines", "talks"]
 
 
 func to_dict() -> Dictionary:

@@ -118,7 +118,7 @@ func manual(ret: Callable) -> void:
 	v.add_child(Look.label("How this works", 50, "type", Look.PAPER))
 	for l: Array in [
 		["forward", "Walk. Drive, in a car."], ["touch", "Pick up, use, open, talk. Skip to the end of a line, then on to the next."],
-		["jot", "Write down whatever you're pointing at, or what's just been said."], ["turn", "Hold, to turn over what you're holding."],
+		["jot", "Write down whatever you're pointing at, or what's just been said. If you missed it, ask to go back over it."], ["turn", "Hold, to turn over what you're holding."],
 		["focus", "Hold, to slow the room down and study somebody."], ["notebook", "The notebook. Tick two or more notes to see what they might mean together."],
 		["crouch", "Crouch. Behind somebody, crouch and touch to try a pocket."], ["cancel", "Put it back. Step away. Close the book."],
 		["pause", "Stop everything, at any moment."], ["quicksave", "Quick save."], ["quickload", "Quick load."]]:
