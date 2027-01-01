@@ -487,6 +487,12 @@
     "when": "note:n_open",
     "tainted_when": [
      "act:opened_coffin",
+     {
+      "any": [
+       "!imogen_yes",
+       "act:played_priest"
+      ]
+     },
      "!imogen_yes"
     ],
     "challenge": {

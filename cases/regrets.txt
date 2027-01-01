@@ -354,7 +354,11 @@ satchel -2.2,0.02,-0.4 rot=60 id=case
  lock 3 | set case_open; act picked_case; method breakin 1
  open Read the accounts | note n_trust | when: case_open
 coat_stand 2.2,0,-1.7
-overcoat 2.1,0,-1.6 rot=-30
+overcoat 2.1,0,-1.6 rot=-30 id=cassock
+ name The vicar's spare cassock
+ fixed
+ look Black, thirty-three buttons, and a peppermint in the pocket. The vicar's in the porch, smoking.
+ use Put it on, and ask the bearers to open the box for a blessing: "Of course, Father," says the biggest, and he's got the screws out before I've thought of a blessing. I say the only Latin I know. It's off a cough-sweet tin. Then the lid comes up, and nobody says amen. | when: !note:n_open; note:n_lime / !note:n_open; note:n_trestle / !note:n_open; note:n_bearers | do: note n_open; act played_priest; method bluff 1; time 2
 trunk_box -2.1,0,1.4 rot=100
 book_stack 1.75,0,1.55 rot=20
 book_stack 1.5,0,1.6 rot=-15
@@ -398,7 +402,7 @@ accuse nobody | "He was a good man."
 charge crake | body hand motive | clean | collapse
 charge * | body motive | wrong | open
 nocharge open
-x n_x_body | Alaric Penhale, in a yellow oilskin | crake imogen gwen fipps | body | when: note:n_open | tainted: act:opened_coffin; !imogen_yes
+x n_x_body | Alaric Penhale, in a yellow oilskin | crake imogen gwen fipps | body | when: note:n_open | tainted: act:opened_coffin; !imogen_yes / act:played_priest; !imogen_yes
 q Desecration! On whose authority did you open that coffin? | "Mine." There's a silence. Imogen Penhale looks at the box, and then at me. "You could have asked," she says. Rook has to let it go, and it goes. | "The screws were loose." It passes. It's a stone floor, and it echoes. | "They weren't," says Gwendolen. "I tightened them myself, he hated a draught."
 caught note:n_bearers
 x n_x_weight | Bowed oak, six sore shoulders, and quicklime | crake | body | when: note:n_trestle; note:n_lime; note:n_bearers

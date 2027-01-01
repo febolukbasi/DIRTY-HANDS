@@ -195,7 +195,39 @@
     0.0,
     -1.6
    ],
-   "rot": -30.0
+   "rot": -30.0,
+   "id": "cassock",
+   "x": {
+    "name": "The vicar's spare cassock",
+    "fixed": true,
+    "look": "Black, thirty-three buttons, and a peppermint in the pocket. The vicar's in the porch, smoking.",
+    "use": {
+     "label": "Put it on, and ask the bearers to open the box for a blessing",
+     "say": "silas: \"Of course, Father,\" says the biggest, and he's got the screws out before I've thought of a blessing. I say the only Latin I know. It's off a cough-sweet tin. Then the lid comes up, and nobody says amen.",
+     "do": [
+      "note n_open",
+      "act played_priest",
+      "method bluff 1",
+      "time 2"
+     ],
+     "show_when": [
+      "!note:n_open",
+      {
+       "any": [
+        "note:n_lime",
+        "!note:n_open"
+       ]
+      },
+      {
+       "any": [
+        "note:n_trestle",
+        "!note:n_open"
+       ]
+      },
+      "note:n_bearers"
+     ]
+    }
+   }
   },
   {
    "m": "trunk_box",

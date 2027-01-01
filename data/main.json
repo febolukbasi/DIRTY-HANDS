@@ -440,6 +440,14 @@
    "t": "He once left a mourning room with more of the deceased than he had been shown."
   },
   {
+   "when": "act:played_priest",
+   "t": "He was briefly ordained, at a funeral, without the knowledge of the Church."
+  },
+  {
+   "when": "act:blackmailed",
+   "t": "He once made a tram conductress cry over one and ninepence."
+  },
+  {
    "when": "act:planted_button",
    "t": "He gave a dead man something to hold."
   },

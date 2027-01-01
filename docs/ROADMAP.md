@@ -144,8 +144,8 @@ Every smaller case got a second round of questions on 1 Jan (about ten each): wh
 ## Missing from the brief (found 1 Jan, in build order)
 - [ ] Steal a body, drive it in the passenger seat, talk past a checkpoint (the road: `scripts/play/road.gd`)
 - [ ] Search a stomach for a swallowed key
-- [ ] Impersonate a priest
-- [ ] Blackmail somebody
+- [x] Impersonate a priest (regrets)
+- [x] Blackmail somebody (pockets)
 - [ ] Plant evidence in more places (`method plant` exists)
 - [ ] More talk in ch5
 - [ ] Daily routines for people in the hub places
