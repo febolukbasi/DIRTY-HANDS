@@ -130,7 +130,7 @@ def m_iron(r): save('iron',*metal(r,('#17191b','#26292b','#34383a','#404446'),(.
 def m_iron_rust(r): save('iron_rust',*metal(r,('#1c1c1c','#2c2d2d','#3d3e3d'),(.45,.8),1,.3),1.8)
 def m_steel(r): save('steel',*metal(r,('#6c7173','#858b8d','#9ba0a1','#adb1b1'),(.18,.42)),.7)
 def m_brass(r): save('brass',*metal(r,('#5b4118','#8a6828','#b08a3c','#c9a454'),(.2,.5)),.8)
-def m_enamel_white(r): save('enamel_white',*metal(r,('#a3a79b','#b9bcae','#c8cabb'),(.12,.3),.5,.025),.6)
+def m_enamel_white(r): save('enamel_white',*metal(r,('#a3a79b','#b9bcae','#c8cabb'),(.12,.3),.5),.6)
 def m_paint_car(r): save('paint_car',*metal(r,('#0c1f22','#112b2f','#17373b'),(.1,.28),.6),.3)
 def m_paint_green(r): save('paint_green',*metal(r,('#1f3329','#2a4436','#355443'),(.25,.5),.8,.2),.8)
 def cloth(r,cols,th=128,rough=(.8,.98),fold=.4,twill=False):

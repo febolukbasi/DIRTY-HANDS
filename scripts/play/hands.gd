@@ -207,6 +207,30 @@ func _use() -> void:
 		drop()
 		game.pages.hearing()
 		return
+	if u.get("reach", false) and int(Settings.g("gore")) == 1:
+		_reach(u)
+		return
+	_used(u)
+
+
+func _reach(u: Dictionary) -> void:
+	panel.visible = false
+	game.set_mode(Game.Mode.WORK)
+	var w: ReachWork = ReachWork.new()
+	w.setup(game)
+	work = w
+	layer.add_child(w)
+	w.done.connect(func(ok: bool) -> void:
+		w.queue_free()
+		work = null
+		game.set_mode(Game.Mode.WALK)
+		if ok:
+			_used(u)
+		else:
+			drop(), CONNECT_ONE_SHOT)
+
+
+func _used(u: Dictionary) -> void:
 	if u.has("say"):
 		game.say_raw(u["say"])
 	if u.has("note") and State.data.write_note(u["note"]):

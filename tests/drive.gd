@@ -1014,6 +1014,8 @@ func uses() -> void:
 			await frames(2)
 			await click(g.hands.list, u["label"])
 			n += 1
+			if u.get("reach", false):
+				await _feel_about(g.hands.work as ReachWork, at)
 			for e: String in u["do"]:
 				var w: PackedStringArray = e.split(" ")
 				match w[0]:
@@ -1031,6 +1033,16 @@ func uses() -> void:
 				p.info = was
 			await frames(2)
 	ok(n > 20, "pressed %d buttons" % n)
+
+
+## By touch: the wrong thing first, which mustn't do, then the key.
+func _feel_about(w: ReachWork, at: String) -> void:
+	ok(w != null and g.mode == Game.Mode.WORK, at + " puts a hand in")
+	for i: int in [0, w.lumps.size() - 1]:
+		ok(g.hands.work == w and not State.data.acts.has("searched_stomach"), at + " isn't done yet")
+		w.move(w.lumps[i]["p"] - w.at)
+		await press("touch")
+	await frames(3)
 
 
 ## Somewhere to crouch, out of his sight and within arm's length. Then the hand goes in.

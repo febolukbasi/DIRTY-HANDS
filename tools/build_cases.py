@@ -22,10 +22,10 @@ def opts(ps):
     o={}
     for p in ps:
         if not p: continue
-        m=re.match(r'^(when|do|ask|repeat|hint|report|confirm|claim|say|tainted|caught|after|next|sound|else|needs|hits|label|seen|clear|epitaph)(?::\s*(.*))?$',p,re.S)
+        m=re.match(r'^(when|do|ask|repeat|hint|report|confirm|claim|say|tainted|caught|after|next|sound|else|needs|hits|label|seen|clear|epitaph|reach)(?::\s*(.*))?$',p,re.S)
         if not m: die(f'bad option "{p}"')
         k,v=m[1],m[2] or ''
-        o[k]=cond(v) if k in('when','tainted','caught') else effs(v) if k in('do','after') else True if k in('repeat','hint','report') else int(v) if k=='hits' else v
+        o[k]=cond(v) if k in('when','tainted','caught') else effs(v) if k in('do','after') else True if k in('repeat','hint','report','reach') else int(v) if k=='hits' else v
     return o
 def speech(t):
     o={}

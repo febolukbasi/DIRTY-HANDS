@@ -297,13 +297,14 @@
     "look": "Long gloves, a rubber apron, something like a grapefruit knife, and half a pork pie in the same wrapping.",
     "use": {
      "label": "Go and get the key out of Mr Quirk myself",
-     "say": "silas: [[You go in under the ribs, and you don't think about it, and it's warmer than you'd expect of a moneylender. Chops. Peas. A great many peas. He didn't chew. Then something with teeth on it.~~I look at the calendar on the wall, and let my hands get on with it. It's a picture of a donkey. It takes me four minutes, and I shan't be having peas again.]] \"Is that hygienic?\" says Dr Verrall, and nobody answers him.",
+     "say": "silas: [[There. It's warmer in there than you'd expect of a moneylender.~~I look at the calendar on the wall, and let my hands get on with it. It's a picture of a donkey. It takes me four minutes, and I shan't be having peas again.]] \"Is that hygienic?\" says Dr Verrall, and nobody answers him.",
      "do": [
       "set drawer_open",
       "act searched_stomach",
       "method cruelty 1",
       "time 8"
      ],
+     "reach": true,
      "show_when": [
       "!drawer_open",
       "saw_chain"
