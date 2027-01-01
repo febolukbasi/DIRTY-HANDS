@@ -248,7 +248,7 @@
   },
   {
    "id": "second_helping",
-   "label": "Vane's. The Guild dinner",
+   "label": "Sorrel's. The Guild dinner",
    "blurb": "Eleven in hospital, one in the mortuary, and the review's already at the printer's."
   },
   {
@@ -338,7 +338,7 @@
   },
   {
    "when": "k_beat_pike",
-   "t": "...and the chess: S. Crane beat N. Pike, at the Vesper Club. The result has been entered in the book. It counts."
+   "t": "...and the chess: S. Crane beat N. Peel, at the Vesper Club. The result has been entered in the book. It counts."
   },
   {
    "when": "k_pike_free",
@@ -730,13 +730,13 @@
   },
   {
    "case": "second_helping",
-   "t": "I have eaten at Vane's eleven times on Mr Scald's recommendation. I should like to know, now, what I was eating.",
+   "t": "I have eaten at Sorrel's eleven times on Mr Scald's recommendation. I should like to know, now, what I was eating.",
    "by": "\"SUBSCRIBER\", The Crescent"
   },
   {
    "case": "bees",
    "t": "Your correspondent says the bees \"stood guard\". They did nothing of the sort. They were going home. It is we who were slow.",
-   "by": "J. Rudge, Candle Hill"
+   "by": "J. Tapsell, Candle Hill"
   },
   {
    "case": "lot19",

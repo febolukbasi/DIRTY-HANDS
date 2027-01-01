@@ -115,8 +115,8 @@
  "outcomes": {
   "clean": {
    "title": "CRITIC CHARGED: \"HE COULD NOT TASTE A THING\"",
-   "press": "Mr Wilbur Scald was charged yesterday with the murder of Chef Odette Vane and the poisoning of eleven members of the Victuallers' Guild. His column will not appear. Vane's will reopen under Mr D. Stott, who is nineteen, and who has asked for the tub by the back door to be taken away.",
-   "line": "At Vane's he read the review before the meal.",
+   "press": "Mr Wilbur Scald was charged yesterday with the murder of Chef Odette Sorrel and the poisoning of eleven members of the Victuallers' Guild. His column will not appear. Sorrel's will reopen under Mr D. Stott, who is nineteen, and who has asked for the tub by the back door to be taken away.",
+   "line": "At Sorrel's he read the review before the meal.",
    "after": [
     "add k_standing 1",
     "set k_pike_kitchen"
@@ -125,7 +125,7 @@
   "collapse": {
    "title": "NO CASE IN GUILD POISONING",
    "press": "The proceedings against Mr Wilbur Scald have been discontinued. His account of the dinner appears on page nine. He describes the quail at length.",
-   "line": "At Vane's he could not prove a tongue.",
+   "line": "At Sorrel's he could not prove a tongue.",
    "after": [
     "add k_standing -1",
     "set k_scald_free"
@@ -134,7 +134,7 @@
   "wrong": {
    "title": "KITCHEN HAND HELD IN GUILD DEATHS",
    "press": "A nineteen-year-old sous-chef has been charged over the Guild dinner. Mr W. Scald, who was present, has written that the boy \"lacked the palate for the work\".",
-   "line": "At Vane's he believed the review.",
+   "line": "At Sorrel's he believed the review.",
    "after": [
     "set k_wrong_jailed",
     "set k_scald_free"
@@ -142,8 +142,8 @@
   },
   "open": {
    "title": "CHEF DIES AT HER OWN PASS",
-   "press": "Chef Odette Vane died during the Victuallers' dinner on Thursday. Eleven guests were taken ill. The Guild has moved its spring dinner to the Grand. Mr W. Scald will review it.",
-   "line": "At Vane's he left the lamps on.",
+   "press": "Chef Odette Sorrel died during the Victuallers' dinner on Thursday. Eleven guests were taken ill. The Guild has moved its spring dinner to the Grand. Mr W. Scald will review it.",
+   "line": "At Sorrel's he left the lamps on.",
    "after": [
     "set k_scald_free"
    ]
@@ -158,7 +158,7 @@
   "fast": 40
  },
  "title": "Second Helping",
- "subtitle": "Vane's, the kitchen and the private room",
+ "subtitle": "Sorrel's, the kitchen and the private room",
  "clock": "23:40",
  "card": "Thirteen sat down to the Guild dinner. Eleven were ill by the fish, the chef is dead in her own kitchen, and the review is already set in type for the morning. It's a rave.",
  "start_scene": "vane_kitchen",

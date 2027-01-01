@@ -101,7 +101,7 @@
      }
     ],
     "use": {
-     "label": "Have Rudge light the smoker, and bring everybody up",
+     "label": "Have Tapsell light the smoker, and bring everybody up",
      "hearing": true
     }
    }
@@ -147,7 +147,7 @@
       "act dug_orchard"
      ],
      "sound": "wet",
-     "say": "silas: Rudge brings the smoke at dusk, and they go down like a sigh, and they sit on his hat and his hands and his ears. Then we take the turf up, and eleven inches of loose soil, and there he is, with his veil still on.",
+     "say": "silas: Tapsell brings the smoke at dusk, and they go down like a sigh, and they sit on his hat and his hands and his ears. Then we take the turf up, and eleven inches of loose soil, and there he is, with his veil still on.",
      "show_when": [
       "bees_moveable",
       "!dug"
@@ -455,7 +455,7 @@
  "on_enter": [
   "silas: Four days they've been doing it. A column of bees standing in the air over a patch of grass, like a man waiting for a door to open."
  ],
- "name": "Hale's orchard, Candle Hill",
+ "name": "Yarrow's orchard, Candle Hill",
  "ambience": [
   "sea"
  ],

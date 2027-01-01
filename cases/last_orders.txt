@@ -100,7 +100,7 @@ silas: Have you looked at it today? You've had your back to it since I came in.
 ruddle: ... I heard it strike. {tell swallow} {lie .7} {jot o_minute}
 @talk ivy nerve=99 nolawyer
 > open
-ivy: Ivy Mott. I was last out. I don't care what the other four have told you.
+ivy: Ivy Tarrant. I was last out. I don't care what the other four have told you.
 silas: They've each told me they were.
 ivy: Well, they're liars, and I've known them all since school.
 > again
@@ -202,7 +202,7 @@ inez: The brothers Sprake have now given me two statements about a hat.
 > ask case | What have we got?
 inez: Bartholomew Culme, forty-nine. Foot of his cellar steps. Bunny says one blow, about ten or soon after, and the stairs didn't do it. {jot o_body}
 > ask times | Read me the times.
-inez: Sprake the elder, five to ten. Dabney, ten. Sprake the younger, two minutes past. Mott, five past. Ruddle, ten past. {jot o_five} Every one of them last, and every one of them alone.
+inez: Sprake the elder, five to ten. Dabney, ten. Sprake the younger, two minutes past. Tarrant, five past. Ruddle, ten past. {jot o_five} Every one of them last, and every one of them alone.
 > ask clock | Is that clock right?
 inez: I checked it against the wireless when I came in. To the minute. {jot o_right} Why?
 > ask hint | What would you do? | hint
@@ -224,7 +224,7 @@ inez: Not on the bar, it's wet.
 @person ruddle Eustace Ruddle | tenor_precise | stand sit
 {"sex":"m","h":1.77,"skin":"#d6ac96","age":0.74,"width":0.96,"jaw":1.04,"cheek":0.98,"nose":1.12,"hair":"sides","hair_c":"#d2ccc2","brow_thick":0.6,"iris":"#4a6070","curl":0.35,"outfit":{"kind":"vest","color":"#d4ccba","legs":"#23262e","vest_c":"#23262e","shirt":"#d4ccba","tie":"#23262e","buttons":6}}
 You're standing in my light, and it's eleven thirty-one.;;I've very steady hands. You needed them, on a footplate.;;Mind the gap there, by the step.
-@person ivy Ivy Mott | alto_bright | stand
+@person ivy Ivy Tarrant | alto_bright | stand
 {"sex":"f","h":1.59,"skin":"#d89a80","age":0.56,"width":1.1,"cheek":1.18,"nose":1.02,"lips":1.05,"fat":0.35,"ruddy":0.9,"hair":"topbun","hair_c":"#8a4a2a","brow_thick":0.4,"iris":"#5a7a5a","curl":0.7,"outfit":{"kind":"jacket","color":"#4e5a44","legs":"#3a3c38","shirt":"#d0c4ae","buttons":3}}
 It's whelks. You stop smelling it.;;I was last. Write that down.;;What are you looking at? I'll charge you.
 @person dabney Professor Dabney | tenor_wry | sit
@@ -348,7 +348,7 @@ person culme slump 0.8,-0.6 yaw=60 look_at_player=false head_turn=0,0.06,0
  hand_r There's ink on his thumb, the same ink as the note in the tin, or I'm no judge of a debt.
 @recon
 {"scene":"perpetual_cellar","truth":{"who":"ruddle","weapon":"mallet","door":"hatch","after":"clock"},"slots":[
-{"id":"who","ask":"Who was down here with him?","options":[["ruddle","Eustace Ruddle"],["peg","Peg Culme"],["ivy","Ivy Mott"]]},
+{"id":"who","ask":"Who was down here with him?","options":[["ruddle","Eustace Ruddle"],["peg","Peg Culme"],["ivy","Ivy Tarrant"]]},
 {"id":"weapon","ask":"What did it?","options":[["stairs","The stairs did it"],["mallet","The bung mallet"]]},
 {"id":"door","ask":"How did they get out?","options":[["hatch","Up the ladder and out of the hatch"],["front","Out by the front door"]]},
 {"id":"after","ask":"What did they do first?","options":[["clock","They put the bar clock right"],["tin","They took the money from the tin"],["nothing","Nothing. They ran"]]}],
@@ -374,7 +374,7 @@ words cross | %s goes from table to table.\n\n"%s"
 words lie | Lie, under a clock that's right
 accuse ruddle | Eustace Ruddle
 accuse peg | Peg Culme
-accuse ivy | Ivy Mott
+accuse ivy | Ivy Tarrant
 accuse nobody | "He fell down his own stairs."
 charge ruddle | way hand motive | clean | collapse
 charge * | way hand | wrong | open

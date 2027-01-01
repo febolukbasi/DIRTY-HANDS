@@ -144,7 +144,7 @@
     "ask": "Who's bidding against the room?",
     "lines": [
      {
-      "t": "vole: A commission, left in writing. \"Mr Sparrow\". No address, which I don't care for, and no limit, which I care for even less.",
+      "t": "vole: A commission, left in writing. \"Mr Starling\". No address, which I don't care for, and no limit, which I care for even less.",
       "jot": "l_sparrow"
      }
     ]
@@ -268,7 +268,7 @@
    },
    {
     "id": "sparrow",
-    "ask": "Who's Mr Sparrow?",
+    "ask": "Who's Mr Starling?",
     "lines": [
      {
       "t": "desmond: I've no idea. A dealer, I expect. They've all got names like that.",

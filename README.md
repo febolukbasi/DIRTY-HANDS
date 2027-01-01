@@ -35,7 +35,7 @@ Nothing tells you what matters. Look closely, write it down, then tick notes aga
 - [x] Silas's apartment, evidence wall, police station, file tray, wireless, a growing obituary
 - [x] Pause at any moment, cutscenes included; quiet starting volume
 - [x] A first piece of the city: one block in the rain, to walk or drive
-- [x] The smaller cases: all 12, counting the first full case
+- [x] The smaller cases: all 24, counting the first full case
 - [x] The lesser killers: five of them, counting one who plays chess (you can play him, at the strength of a fair club beginner)
 - [x] The main story, all eight chapters, including the offer
 - [x] Eleven endings, and a last obituary made from what you did
@@ -45,10 +45,10 @@ Nothing tells you what matters. Look closely, write it down, then tick notes aga
 - [x] Staged theories in every small case
 - [x] Set dressing: small things, furniture and wear in every room and street
 - [x] The city: Constitution Street, the seafront and Larks Hill, with traffic, walkers, day and night, and changing weather
-- [ ] Driving all the way to a case: you still pick cases from the tray, and the trip is a line of text
+- [x] Driving all the way to a case: streets laid out afresh for each one, with Rook giving directions. She'll drive if you'd rather
 - [x] One-line obituaries for people you meet, a letters page, and a story so far when you load
 - [x] Playability pass: step-by-step reminders, "How this works" in the pause menu, open questions and where to finish in the notebook, pages that scroll at large text sizes
-- [ ] Extra cases 13-24 and the extra ideas in `docs/ROADMAP.md`
+- [x] Extra cases 13-24 and the extra ideas in `docs/ROADMAP.md`
 
 ## Test on your own PC
 None of this can be checked where the game is built, because there is no graphics card, screen, speaker or pad there.

@@ -2,7 +2,7 @@
  "hettie": {
   "nerve": 99,
   "open": [
-   "hettie: Hettie Marsh, dead letters. If it can't be delivered, it comes to me. I give it a year, and then I open it."
+   "hettie: Hettie Garland, dead letters. If it can't be delivered, it comes to me. I give it a year, and then I open it."
   ],
   "again": [
    "hettie: Mind the string."
@@ -156,7 +156,7 @@
    },
    {
     "id": "enoch",
-    "ask": "Who's Enoch Sallow?",
+    "ask": "Who's Enoch Sedley?",
     "lines": [
      {
       "t": "ledbetter: A pensioner. Very regular. Comes in Fridays.",
@@ -200,7 +200,7 @@
    },
    {
     "id": "trap",
-    "ask": "Mr Sallow's downstairs. He's come about his Friday.",
+    "ask": "Mr Sedley's downstairs. He's come about his Friday.",
     "when": "believe:stamp",
     "do": [
      "method bluff 1",
@@ -297,7 +297,7 @@
   "topics": [
    {
     "id": "enoch",
-    "ask": "Did Enoch Sallow lodge with you?",
+    "ask": "Did Enoch Sedley lodge with you?",
     "lines": [
      {
       "t": "pym: Second floor back. No trouble at all.",
@@ -414,7 +414,7 @@
    },
    {
     "id": "certificate",
-    "ask": "You examined Enoch Sallow every year.",
+    "ask": "You examined Enoch Sedley every year.",
     "lines": [
      {
       "t": "nunn: I did. I certified him in unchanged health.",

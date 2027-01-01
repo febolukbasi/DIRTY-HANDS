@@ -1,25 +1,25 @@
 {
  "notes": {
-  "pr_board": "Dr Vane's board. White's been mated. Black's rook's pawn has gone up one square, to h6, and both of the queens are off.",
+  "pr_board": "Dr Ormerod's board. White's been mated. Black's rook's pawn has gone up one square, to h6, and both of the queens are off.",
   "pr_three": "Shaw's board, and Crale's. Black wins them both. The same rook's pawn is up the same one square, and there isn't a queen on either.",
-  "pr_king": "Vane's fingers are on his own king. He tipped it over himself. He knew that he'd lost, and he was polite about it.",
+  "pr_king": "Ormerod's fingers are on his own king. He tipped it over himself. He knew that he'd lost, and he was polite about it.",
   "pr_missed": "Mr Strand says there was a quicker win in the middle of the Crale game, and Black didn't see it. \"It's a club player's game. It's *worse* than mine.\"",
-  "pr_clock": "The chess clock on Vane's table. White used eleven minutes. Black used an hour and fifty.",
+  "pr_clock": "The chess clock on Ormerod's table. White used eleven minutes. Black used an hour and fifty.",
   "pr_fast": "Miss Marr's never used more than six minutes on a game. There's a sign up asking her to slow down.",
-  "pr_tea": "Vane's tea: lemon, two sugars, and the spoon in the left. His housekeeper says that he only ever has coffee at home.",
+  "pr_tea": "Ormerod's tea: lemon, two sugars, and the spoon in the left. His housekeeper says that he only ever has coffee at home.",
   "pr_leaf": "Under the lemon the tea smells green, like the wrong end of a garden.",
-  "pr_ring": "There's a wet ring on the leather of Vane's desk. It's from a round tin tray. His own are silver, and they're square.",
+  "pr_ring": "There's a wet ring on the leather of Ormerod's desk. It's from a round tin tray. His own are silver, and they're square.",
   "pr_tray": "Round tin trays, by the club urn. It's a rack for six, and there are five.",
   "pr_urn": "A list, pinned up by the urn, of how everybody takes it. \"Dr V: lemon, 2, spoon L.\" It's in a very careful hand.",
-  "pr_struck": "The club's match book. Three friendlies in twenty years, \"v. N. Pike\", won by Pike, and all three struck out. \"Does not count.\" Initialled: Shaw. Crale. Vane.",
-  "pr_sheets": "The Christmas knockout, on the noticeboard. N. Pike, out in round one. Third move: rook's pawn, one square. Ninth: queens off.",
-  "pr_played": "I've played Pike. He put his rook's pawn up one square, \"so that nothing can get in\", and he looks for a way to swap the queens. He's not bad. He's not good. He takes ages.",
+  "pr_struck": "The club's match book. Three friendlies in twenty years, \"v. N. Peel\", won by Peel, and all three struck out. \"Does not count.\" Initialled: Shaw. Crale. Ormerod.",
+  "pr_sheets": "The Christmas knockout, on the noticeboard. N. Peel, out in round one. Third move: rook's pawn, one square. Ninth: queens off.",
+  "pr_played": "I've played Peel. He put his rook's pawn up one square, \"so that nothing can get in\", and he looks for a way to swap the queens. He's not bad. He's not good. He takes ages.",
   "pr_letter": "What Mr Strand got in the post: a position, and a line of capitals. \"THE RESULT IS CORRECT. KINDLY PRINT.\" There's a tea ring on it.",
-  "pr_barred": "Committee minutes. \"Miss Marr's application for the first team was declined, for the third time. Shaw, Crale, Vane.\"",
-  "pr_book": "Pike's own scorebook. He has everyone he plays sign for the result. The last three signatures are Shaw, Crale and Vane. The dates are the nights they died.",
-  "pr_snap": "I told Pike that it didn't count. His hand went flat on the board, and every single piece jumped.",
+  "pr_barred": "Committee minutes. \"Miss Marr's application for the first team was declined, for the third time. Shaw, Crale, Ormerod.\"",
+  "pr_book": "Peel's own scorebook. He has everyone he plays sign for the result. The last three signatures are Shaw, Crale and Ormerod. The dates are the nights they died.",
+  "pr_snap": "I told Peel that it didn't count. His hand went flat on the board, and every single piece jumped.",
   "g_misprint": "A letter to the chess column, unsigned. \"Sir: the late Mr Alder's last game is recorded wrongly. He did not resign. He was interrupted. I was present. It is a small thing, but it is the only record that he has.\"",
-  "pr_corrected": "I told Pike that Dr Vane had stopped in a drawn position. \"It was mate,\" he said. \"He put his king down.\" Then he offered me a biscuit."
+  "pr_corrected": "I told Peel that Dr Ormerod had stopped in a drawn position. \"It was mate,\" he said. \"He put his king down.\" Then he offered me a biscuit."
  },
  "conclusions": [
   {
@@ -94,7 +94,7 @@
   {
    "id": "pike",
    "question": "who",
-   "statement": "Norris Pike. Nobody ever thinks of the man who does the tea, and he's always thought of them.",
+   "statement": "Norris Peel. Nobody ever thinks of the man who does the tea, and he's always thought of them.",
    "from": [
     "pr_tea",
     "pr_urn",
@@ -164,7 +164,7 @@
  "outcomes": {
   "clean": {
    "title": "THE PROBLEMIST DID THE TEA",
-   "press": "Mr Norris Pike, steward of the Vesper Chess Club, was charged yesterday with three murders. He asked that his results against Col. Shaw, Miss Crale and Dr Vane be entered in the club's record. The committee, of which one member is left, has not replied.",
+   "press": "Mr Norris Peel, steward of the Vesper Chess Club, was charged yesterday with three murders. He asked that his results against Col. Shaw, Miss Crale and Dr Ormerod be entered in the club's record. The committee, of which one member is left, has not replied.",
    "line": "He found an ordinary man, by assuming that he was one.",
    "after": [
     "add k_standing 2",
@@ -173,7 +173,7 @@
   },
   "collapse": {
    "title": "CHESS CLUB STEWARD RELEASED",
-   "press": "Mr Norris Pike is back at the urn. \"He never said a word about it,\" said Mr A. Kettering. \"He'd even remembered how I take it.\"",
+   "press": "Mr Norris Peel is back at the urn. \"He never said a word about it,\" said Mr A. Kettering. \"He'd even remembered how I take it.\"",
    "line": "He had the right man, and moved too soon.",
    "after": [
     "add k_standing -1",
@@ -201,7 +201,7 @@
  "travel": [
   {
    "id": "vane",
-   "label": "Constable's Row, Dr Vane's",
+   "label": "Constable's Row, Dr Ormerod's",
    "when": "!at_vane",
    "do": [
     "time 8",
@@ -328,7 +328,7 @@
      ],
      [
       "pike",
-      "Mr Pike"
+      "Mr Peel"
      ]
     ]
    },
@@ -588,7 +588,7 @@
   "accusable": [
    [
     "pike",
-    "Norris Pike"
+    "Norris Peel"
    ],
    [
     "ilse",
@@ -726,7 +726,7 @@
     ],
     "challenge": {
      "q": "That was *locked*, sir. Did you ask me?",
-     "truth": "\"I didn't.\" He nods. \"You'd only to ask,\" he says. Kettering says that a gentleman doesn't go in another man's cupboard, and for once somebody minds what's done to Norris Pike.",
+     "truth": "\"I didn't.\" He nods. \"You'd only to ask,\" he says. Kettering says that a gentleman doesn't go in another man's cupboard, and for once somebody minds what's done to Norris Peel.",
      "lie": "\"You left it open.\" He's locked it every night for twenty-two years. He doesn't say so. He just looks at the key.",
      "caught": "\"He never leaves it open,\" says Ilse. \"He never leaves *anything*.\" She sounds sorry to say it.",
      "caught_when": "ilse_book"
@@ -758,7 +758,7 @@
      "q": "Is that out of my waistcoat?",
      "truth": "\"Yes.\" He holds out his hand for it. \"I'd have shown you,\" he says. \"I keep them all.\"",
      "lie": "\"It was on the floor.\" He looks at the floor. He swept it at six. Everyone watches him not say so.",
-     "caught": "\"I'd swept,\" says Pike quietly, and Rook looks, and he had."
+     "caught": "\"I'd swept,\" says Peel quietly, and Rook looks, and he had."
     }
    },
    {
@@ -792,11 +792,11 @@
   "no_charge": "open",
   "guilty": "pike",
   "words": {
-   "ask": "One small bell, and all of the clocks stop. Kettering, Strand and Ilse come and stand round the board by the urn. Pike brings everybody a cup, and everybody takes one. Then Rook says, \"I shouldn't,\" and nobody does.",
+   "ask": "One small bell, and all of the clocks stop. Kettering, Strand and Ilse come and stand round the board by the urn. Peel brings everybody a cup, and everybody takes one. Then Rook says, \"I shouldn't,\" and nobody does.",
    "wait": "Not yet.",
    "put": "What do you put on the board?",
    "done": "That's time.",
-   "cross": "Norris Pike puts down his tray, and squares it to the edge of the table. He looks at %s.\\n\\n\"%s\"",
+   "cross": "Norris Peel puts down his tray, and squares it to the edge of the table. He looks at %s.\\n\\n\"%s\"",
    "lie": "Try a bluff"
   },
   "in_place": true

@@ -39,8 +39,8 @@ Build in this order, once items 1-12 are closed. Test, commit and push after eve
 | C7 | Cases 15 and 16: The Twelve O'Clock Widow, A Good Address | 24 min | done |
 | C8 | Cases 17 and 18: Second Helping, The Quiet Carriage of Bees | 24 min | done |
 | C9 | Cases 19 and 20: Lot 19, The Man Who Won Twice | 24 min | done |
-| C10 | Cases 21 and 22: Fog Signal, Understudies' Night | 24 min | to do |
-| C11 | Cases 23 and 24: Paid in Full, Last Orders | 24 min | to do |
+| C10 | Cases 21 and 22: Fog Signal, Understudies' Night | 24 min | done |
+| C11 | Cases 23 and 24: Paid in Full, Last Orders | 24 min | done |
 | C12 | Full recheck: every test, every new room in pictures, new Windows build | 60 min | to do |
 
 Every new case needs what the first twelve have: three clues per conclusion, a staged theory only the truth fits, set dressing, and a different puzzle.
@@ -126,7 +126,7 @@ already ships the mature version. Recorded so nobody evaluates it twice.
 | pmndrs/postprocessing | Godot's WorldEnvironment does bloom, DoF, grading, grain; already in the quality presets. |
 | LYGIA shaders | **Licence is not permissive.** Do not use: this project is CC0/original only. |
 | WebGL fluid, Spark (gaussian splats), Procedural Terrains, EZ-Tree | Web/GPU-web only, or need an asset pipeline we don't have. Our trees and terrain are generated in `tools/gen_models.py`. |
-| WaveFunctionCollapse | **Worth doing.** The algorithm (not the code) suits generating varied city blocks and filler interiors instead of placing every building by hand. Planned with the city stage; MIT, and a from-scratch solver is about 120 lines of typed GDScript. |
+| WaveFunctionCollapse | **Worth doing.** The algorithm (not the code) suits generating varied city blocks and filler interiors instead of placing every building by hand. Done: `scripts/world/district.gd` uses the idea for the streets on the way to a case; MIT, and a from-scratch solver is about 120 lines of typed GDScript. |
 | ZzFX | Same idea as our own synthesis: sounds are generated in `tools/gen_audio.py`, voices in `scripts/world/voice_synth.gd`. |
 | Camera Controls, anime.js, nipplejs, Trystero, vite-plugin-singlefile | Web UI, mobile joystick, P2P, web bundling. None apply to a single-player desktop build. |
 

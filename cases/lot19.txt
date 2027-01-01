@@ -1,4 +1,4 @@
-# SPOILERS. Vera Loyne is locked inside lot 19, a mirrored wardrobe, alive but drugged, when the sale starts. Her husband Desmond put her there. Roy Abel, the porter, carried it in and knew by the weight that it wasn't empty; he's been bidding it up himself, with money he hasn't got, to stop it leaving the room, and won't say why because he's got a record. The auctioneer Marguerite Vole knocked it down to the room's dead man, "Mr Sparrow", a name Desmond uses.
+# SPOILERS. Vera Loyne is locked inside lot 19, a mirrored wardrobe, alive but drugged, when the sale starts. Her husband Desmond put her there. Roy Abel, the porter, carried it in and knew by the weight that it wasn't empty; he's been bidding it up himself, with money he hasn't got, to stop it leaving the room, and won't say why because he's got a record. The auctioneer Marguerite Vole knocked it down to the room's dead man, "Mr Starling", a name Desmond uses.
 # Guest trace: g_bid. A commission bid left in writing for lot 19 by a gentleman who gave no limit, whose form somebody else has finished: "Until the lot is opened."
 @case
 title: Lot 19
@@ -16,7 +16,7 @@ l_vendor: The vendor's line in the book: "D. Loyne, 14 Amber Row. Lot 19 only. N
 l_vera: Mrs Vera Loyne hasn't been seen since Monday. Her sister rang the station on Tuesday and was told to wait a week.
 l_abel: Abel has bid every lot since the twelfth, badly, and been outbid on all of them. On lot 19 he hasn't stopped. He's at ninety-one pounds, and he earns thirty shillings a week.
 l_record: Abel's got a record: two years for warehouse breaking. He's been out eleven months. He signs the porters' book with an X, though his writing's on the weight line.
-l_sparrow: The commission form: "Mr Sparrow, lot 19, to any figure. To be stored, not delivered." No address. The hand slopes backwards.
+l_sparrow: The commission form: "Mr Starling, lot 19, to any figure. To be stored, not delivered." No address. The hand slopes backwards.
 l_hand: Desmond Loyne's letter to the auctioneers slopes backwards too, and he crosses his sevens.
 l_air: Three holes bored in the back panel, near the floor, from the inside out. The sawdust is on the outside.
 l_scratch: Inside the keyhole plate, scratches going round and round. Somebody's been working at it from the other side.
@@ -89,7 +89,7 @@ vole: Lot twenty-two is a harmonium. I shall take it slowly.
 > ask lot | Tell me about lot nineteen.
 vole: Entered Tuesday, by a Mr Loyne, of Amber Row. Lot nineteen only, no reserve, which is unusual in a wardrobe. {jot l_vendor}
 > ask commission | Who's bidding against the room?
-vole: A commission, left in writing. "Mr Sparrow". No address, which I don't care for, and no limit, which I care for even less. {jot l_sparrow}
+vole: A commission, left in writing. "Mr Starling". No address, which I don't care for, and no limit, which I care for even less. {jot l_sparrow}
 > ask open | Open it.
 vole: I cannot open a lot that's under the hammer on the word of a man in a wet coat. Bring me the vendor's consent, or bring me your sergeant. {tell hand_still}
 >> provoke | ask: Then knock it down to me.
@@ -127,7 +127,7 @@ silas: Her sister rang the station on Tuesday.
 desmond: ... Then she's gone somewhere else. She does that. {tell swallow}
 > ask key | Where's the key to it?
 desmond: Lost years ago. {tell eyes_away} {lie .8}
-> ask sparrow | Who's Mr Sparrow?
+> ask sparrow | Who's Mr Starling?
 desmond: I've no idea. A dealer, I expect. They've all got names like that. {tell hand_still} {lie .8}
 >> provoke | ask: You've bid your own lot up to ninety-one pounds.
 desmond: Why on earth would a man bid for his own wardrobe? {tell smile_late} {lie .6}

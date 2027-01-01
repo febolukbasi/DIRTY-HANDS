@@ -196,7 +196,7 @@
  "ivy": {
   "nerve": 99,
   "open": [
-   "ivy: Ivy Mott. I was last out. I don't care what the other four have told you.",
+   "ivy: Ivy Tarrant. I was last out. I don't care what the other four have told you.",
    "silas: They've each told me they were.",
    "ivy: Well, they're liars, and I've known them all since school."
   ],
@@ -513,7 +513,7 @@
     "ask": "Read me the times.",
     "lines": [
      {
-      "t": "inez: Sprake the elder, five to ten. Dabney, ten. Sprake the younger, two minutes past. Mott, five past. Ruddle, ten past. Every one of them last, and every one of them alone.",
+      "t": "inez: Sprake the elder, five to ten. Dabney, ten. Sprake the younger, two minutes past. Tarrant, five past. Ruddle, ten past. Every one of them last, and every one of them alone.",
       "jot": "o_five"
      }
     ]

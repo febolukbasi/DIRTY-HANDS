@@ -32,7 +32,7 @@ func _ready() -> void:
 		State.apply(e.replace("+", " "))
 	g.pages.close()
 	g.enter(a["scene"])
-	while g.busy or g.mode != Game.Mode.WALK:
+	while g.busy or g.mode not in [Game.Mode.WALK, Game.Mode.DRIVE]:
 		await get_tree().process_frame
 	g.hud.fade.color.a = 0.0
 	g.hud.hint.text = ""
@@ -166,6 +166,19 @@ func _ready() -> void:
 			g.hands.held = null
 			d.start(g, c2)
 			await snap(a["out"], 5)
+		"road":
+			# From the driver's seat at a few crossings, and once from outside.
+			g.hud.fade.visible = false
+			var rd: Road = g.world.find_children("*", "Road", true, false)[0] as Road
+			var way: Array[Vector2i] = rd.plan.route(rd.plan.from, rd.plan.goal)
+			for i: int in [0, 1, way.size() - 2]:
+				var ahead: Vector2i = way[i + 1] - way[i]
+				var f: Vector3 = Vector3(ahead.x, 0, ahead.y)
+				rd.drive.car.global_transform = Transform3D(Basis(Vector3.UP, atan2(f.x, f.z)), rd.plan.centre(way[i]) + Vector3(f.z, 0, -f.x) * 1.8 - f * 3.0)
+				if i == 1:
+					rd.drive.look = Vector2(1.25, 0.0)
+				await snap(a["out"] + "_%d.png" % i, 40 if i == 1 else 4)
+				rd.drive.look = Vector2.ZERO
 		"recon":
 			var sg: Stage = Stage.new()
 			sg.game = g

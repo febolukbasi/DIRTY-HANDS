@@ -442,6 +442,58 @@ func _can_aim(p: Prop) -> bool:
 	return false
 
 
+## Out of the station by car: Rook gives directions, the streets join up, and the last one leads to the case.
+func road() -> void:
+	var kinds: Dictionary = {}
+	for id: String in DB.cases:
+		var p: District = District.plan(id)
+		ok(p.route(p.from, p.goal).size() >= 3, "%s: a way there" % id)
+		for t: Vector2i in p.ways:
+			kinds[p.quarter[t]] = true
+			ok((p.ways[t] as Array).size() >= 2 and p.route(p.from, t).size() > 0, "%s: no crossing is cut off" % id)
+	ok(kinds.size() == District.QUARTERS.size(), "every quarter turns up somewhere")
+	State.new_game()
+	g.pages.close()
+	g.start_case("last_orders", true)
+	await until(func() -> bool: return g.mode == Game.Mode.DRIVE and not g.busy, "the drive")
+	var rd: Road = g.world.find_children("*", "Road", true, false)[0] as Road
+	ok(rd.drive.free_at(rd.drive.car.global_transform), "the car starts with room round it")
+	# Every street on every plan is wide enough, both ways.
+	for c: Dictionary in (g.world.find_children("*", "City", true, false)[0] as City).cars:
+		(c["node"] as AnimatableBody3D).collision_layer = 0
+	await frames(3)
+	for t: Vector2i in rd.plan.ways:
+		for s: Vector2i in rd.plan.ways[t]:
+			for k: float in [0.0, 5.0, 10.0]:
+				var f: Vector3 = Vector3(s.x, 0, s.y)
+				var side: Vector3 = Vector3(f.z, 0, -f.x) * 1.8
+				ok(rd.drive.free_at(Transform3D(Basis(Vector3.UP, atan2(f.x, f.z)), rd.plan.centre(t) + f * k + side)), "room to drive %s %s %.0f" % [t, s, k])
+	var from: Vector3 = rd.drive.car.global_position
+	Input.action_press("forward")
+	await frames(200)
+	for q: String in ["l", "r"]:
+		var gap: float = (g.hands.arms.arms[q]["node"] as Node3D).global_position.distance_to(g.hands.arms.wheel.global_position)
+		ok(gap < 0.4, "his hands keep up with the wheel at %.0f m/s (%.2f m)" % [rd.drive.speed, gap])
+	Input.action_release("forward")
+	ok(rd.drive.car.global_position.distance_to(from) > 6.0, "it drives")
+	await freeze("the drive there")
+	ok(rd.here in rd.plan.ways, "Rook knows where they are")
+	rd.drive.car.global_position = rd.plan.centre(rd.plan.goal)
+	await frames(20)
+	await press("touch")
+	await until(func() -> bool: return g.mode == Game.Mode.WALK and State.data.scene_id == "perpetual_bar", "the case")
+	ok(g.player.collision_layer != 0 and g.player.is_physics_processing(), "and Silas is on his feet")
+	# The other way: stop, ask twice, and she does it.
+	g.start_case("last_orders", true)
+	await until(func() -> bool: return g.mode == Game.Mode.DRIVE and not g.busy, "the second drive")
+	await frames(30)
+	await press("touch")
+	await frames(20)
+	ok(g.mode == Game.Mode.DRIVE, "she asks first")
+	await press("touch")
+	await until(func() -> bool: return g.mode == Game.Mode.WALK and State.data.scene_id == "perpetual_bar", "Rook to drive")
+
+
 ## Silas's rooms and the station: travel, the wall, the wireless, the tray.
 func hub() -> void:
 	State.new_game()
@@ -530,9 +582,12 @@ func hub() -> void:
 	ok(g.mode == Game.Mode.WALK and g.player.position.distance_to(mc.global_position) < 2.5, "and gets out beside it")
 	var city: City = g.world.find_children("*", "City", true, false)[0] as City
 	ok(city.cars.size() >= 1, "other people drive too")
+	# Nobody gets anywhere while a detective and a Halcyon are standing in the lane.
+	mc.global_position = Vector3(0, 0, -22)
+	g.player.global_position = Vector3(3, 0.1, -22)
 	var c0: Dictionary = city.cars[0]
 	var was: Vector3 = (c0["node"] as Node3D).position
-	await frames(60)
+	await frames(150)
 	ok((c0["node"] as Node3D).position.distance_to(was) > 3.0, "and get somewhere")
 	g.player.place(city.loop.sample_baked(fposmod(float(c0["at"]) + 14.0, city.loop.get_baked_length())) + Vector3.UP * 0.1, 0.0)
 	await frames(260)

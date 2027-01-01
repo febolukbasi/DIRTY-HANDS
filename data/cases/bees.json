@@ -80,7 +80,7 @@
   {
    "id": "beeman",
    "question": "who",
-   "statement": "Rudge the bee man moved them. He's the only one who'd dare.",
+   "statement": "Tapsell the bee man moved them. He's the only one who'd dare.",
    "from": [
     "b_dusk",
     "b_moved"
@@ -89,7 +89,7 @@
  ],
  "hints": {
   "bees": [
-   "inez: Ask Mr Rudge why a bee stands in the air over nothing.",
+   "inez: Ask Mr Tapsell why a bee stands in the air over nothing.",
    "inez: Look at what's under them, and then at what the hives are standing on now."
   ],
   "where": [
@@ -115,7 +115,7 @@
  "outcomes": {
   "clean": {
    "title": "BROTHER CHARGED: BEES KEPT WATCH FOR FOUR DAYS",
-   "press": "Mr Cornelius Hale was charged yesterday with the murder of his brother Ambrose at Candle Hill. The twelve acres pass to the county. Mr J. Rudge has agreed to keep the bees, and has asked that the old stand be left where it is.",
+   "press": "Mr Cornelius Yarrow was charged yesterday with the murder of his brother Ambrose at Candle Hill. The twelve acres pass to the county. Mr J. Tapsell has agreed to keep the bees, and has asked that the old stand be left where it is.",
    "line": "On Candle Hill he stood still long enough.",
    "after": [
     "add k_standing 1",
@@ -124,7 +124,7 @@
   },
   "collapse": {
    "title": "NO CHARGE AT CANDLE HILL",
-   "press": "The case against Mr Cornelius Hale has been dropped. He has applied again for outline consent for fourteen houses. The bees are said to have moved on.",
+   "press": "The case against Mr Cornelius Yarrow has been dropped. He has applied again for outline consent for fourteen houses. The bees are said to have moved on.",
    "line": "On Candle Hill he dug too soon.",
    "after": [
     "add k_standing -1",
@@ -133,7 +133,7 @@
   },
   "wrong": {
    "title": "ARREST IN ORCHARD DEATH",
-   "press": "A man has been charged over the death of Mr Ambrose Hale. Mr C. Hale, the brother, said that he had always had his suspicions, and that the land would now be put to proper use.",
+   "press": "A man has been charged over the death of Mr Ambrose Yarrow. Mr C. Yarrow, the brother, said that he had always had his suspicions, and that the land would now be put to proper use.",
    "line": "On Candle Hill he blamed the beekeeper.",
    "after": [
     "set k_wrong_jailed",
@@ -142,7 +142,7 @@
   },
   "open": {
    "title": "MISSING MAN FOUND AT CANDLE HILL",
-   "press": "The body of Mr Ambrose Hale was recovered from his own orchard on Thursday. No charge has been brought. His bees have been removed to another parish, where they are reported to be unsettled.",
+   "press": "The body of Mr Ambrose Yarrow was recovered from his own orchard on Thursday. No charge has been brought. His bees have been removed to another parish, where they are reported to be unsettled.",
    "line": "On Candle Hill he left them standing.",
    "after": [
     "set k_corn_free"
@@ -158,9 +158,9 @@
   "fast": 40
  },
  "title": "The Quiet Carriage of Bees",
- "subtitle": "Hale's orchard, Candle Hill",
+ "subtitle": "Yarrow's orchard, Candle Hill",
  "clock": "16:50",
- "card": "Mr Ambrose Hale has been missing since Sunday, and his bees won't go home. They hang in the air over nothing at all, forty yards from their hives, and they've done it for four days.",
+ "card": "Mr Ambrose Yarrow has been missing since Sunday, and his bees won't go home. They hang in the air over nothing at all, forty yards from their hives, and they've done it for four days.",
  "start_scene": "orchard",
  "recon": {
   "scene": "orchard",
@@ -177,7 +177,7 @@
     "options": [
      [
       "rudge",
-      "Josiah Rudge"
+      "Josiah Tapsell"
      ],
      [
       "lyle",
@@ -185,7 +185,7 @@
      ],
      [
       "corn",
-      "Cornelius Hale"
+      "Cornelius Yarrow"
      ]
     ]
    },
@@ -243,7 +243,7 @@
     },
     "beat": 1,
     "show": "hives",
-    "text": "Rudge moves them. At the wrong time of day. With his hands bare. The man's been keeping bees for forty years and his face is the only one on this hill that isn't swollen."
+    "text": "Tapsell moves them. At the wrong time of day. With his hands bare. The man's been keeping bees for forty years and his face is the only one on this hill that isn't swollen."
    },
    {
     "when": {
@@ -421,11 +421,11 @@
   "accusable": [
    [
     "corn",
-    "Cornelius Hale"
+    "Cornelius Yarrow"
    ],
    [
     "rudge",
-    "Josiah Rudge"
+    "Josiah Tapsell"
    ],
    [
     "lyle",
@@ -593,7 +593,7 @@
     "challenge": {
      "q": "That was in my coat pocket, in a field.",
      "truth": "\"I took it.\" Lyle looks at his shoes. The notice goes back, and the bench has heard it, which is something and not enough.",
-     "lie": "\"He dropped it.\" It passes. Rudge says nothing, and keeps on with the smoke.",
+     "lie": "\"He dropped it.\" It passes. Tapsell says nothing, and keeps on with the smoke.",
      "caught": "\"He never dropped it,\" says Lyle. \"He showed it to me in August and he put it back in that pocket.\"",
      "caught_when": "note:b_dusk"
     }
@@ -602,11 +602,11 @@
   "no_charge": "open",
   "guilty": "corn",
   "words": {
-   "ask": "Rudge lights the smoker, and they come down out of the air in a long grey rope, and settle, and the hill goes quiet. Everybody looks at the grass. There's nothing there to see, which is the point.",
+   "ask": "Tapsell lights the smoker, and they come down out of the air in a long grey rope, and settle, and the hill goes quiet. Everybody looks at the grass. There's nothing there to see, which is the point.",
    "wait": "Not yet.",
    "put": "What do you put to them?",
    "done": "That's all of it.",
-   "cross": "Rudge passes %s along, holding it by the corner, with a bee on his thumb.\\n\\n\"%s\"",
+   "cross": "Tapsell passes %s along, holding it by the corner, with a bee on his thumb.\\n\\n\"%s\"",
    "lie": "Lie, in the open air"
   },
   "in_place": true

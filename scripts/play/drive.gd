@@ -16,6 +16,8 @@ var bumped: float = 0.0
 var column: Node3D
 var rim: Node3D
 var ready_to_leave: bool = false
+## Set when this is the drive to a case: Rook is in the other seat and has views on when to stop.
+var road: Road
 
 
 func start(g: Game, p: Prop) -> void:
@@ -41,7 +43,7 @@ func start(g: Game, p: Prop) -> void:
 		lights.append(l)
 	_glass(false)
 	_wheel()
-	g.hud.hint.text = "[W / S] go, stop, reverse    [A / D] steer    [E] get out"
+	g.hud.hint.text = "[W / S] go, stop, reverse    [A / D] steer    [E] %s" % ("get out" if road == null else "let Rook drive")
 
 
 ## Something to hold.
@@ -146,12 +148,24 @@ func _process(dt: float) -> void:
 	var sway: float = 1.0 if Settings.g("sway") else 0.0
 	rim.rotation.z = -wheel * 0.75
 	var hum: float = sin(game.time * 31.0) * 0.0012 * minf(1.0, absf(speed)) * sway
+	# He goes where the car goes: the rain, the traffic and the lamps all look for him.
+	game.player.global_position = car.global_position
 	var cam: Camera3D = game.player.cam
 	cam.global_transform = car.global_transform * Transform3D(Basis(Vector3.UP, PI + look.x) * Basis(Vector3.RIGHT, look.y - 0.06), Vector3(-0.36, 1.3 + hum, -0.42))
 	if Input.is_action_just_pressed("touch") or Input.is_action_just_pressed("cancel"):
-		if ready_to_leave:
+		if ready_to_leave and road != null:
+			road.leave()
+		elif ready_to_leave:
 			stop()
 	ready_to_leave = true
+
+
+## Out of the car and out of the street at once: the next place is already on its way.
+func quit() -> void:
+	game.hands.arms.wheel = null
+	game.player.collision_layer = was_layer
+	game.player.cam.transform = Transform3D(Basis.IDENTITY, Vector3(0, Player.EYE, 0))
+	game.set_mode(Game.Mode.CUT)
 
 
 func stop() -> void:

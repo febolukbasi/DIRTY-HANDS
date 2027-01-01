@@ -2,7 +2,7 @@
  "pike": {
   "nerve": 99,
   "open": [
-   "pike: Norris Pike. I only do the tea. You'll want one. It's milk, isn't it, and none? I asked."
+   "pike: Norris Peel. I only do the tea. You'll want one. It's milk, isn't it, and none? I asked."
   ],
   "again": [
    "pike: It's still hot."
@@ -25,7 +25,7 @@
     "ask": "You knew all three of them.",
     "lines": [
      {
-      "t": "pike: Colonel Shaw, milk first. Miss Crale, black, and she'd let it go cold. Dr Vane, lemon and two.",
+      "t": "pike: Colonel Shaw, milk first. Miss Crale, black, and she'd let it go cold. Dr Ormerod, lemon and two.",
       "tell": "hand_still"
      },
      "pike: They were very good players. Everybody says."
@@ -49,7 +49,7 @@
    },
    {
     "id": "game",
-    "ask": "Do you play, Mr Pike?",
+    "ask": "Do you play, Mr Peel?",
     "lines": [
      {
       "t": "pike: Me? No. I put them away.",
@@ -99,7 +99,7 @@
    },
    {
     "id": "struck",
-    "ask": "You beat Dr Vane once.",
+    "ask": "You beat Dr Ormerod once.",
     "when": "note:pr_struck",
     "lines": [
      {
@@ -228,7 +228,7 @@
   "wrong": {
    "pr_king": {
     "lines": [
-     "silas: Dr Vane never finished his last game. They were heading for a draw.",
+     "silas: Dr Ormerod never finished his last game. They were heading for a draw.",
      {
       "t": "pike: It was mate.",
       "tell": "hand_still"
@@ -305,7 +305,7 @@
    },
    {
     "id": "pike",
-    "ask": "Have you ever played Mr Pike?",
+    "ask": "Have you ever played Mr Peel?",
     "lines": [
      {
       "t": "ilse: Norris? Once. Most people won't. He's slow. He's *so* slow. But he thanked me, and he asked me to sign his book.",
@@ -428,7 +428,7 @@
    },
    {
     "id": "where",
-    "ask": "Where were you when Dr Vane died?",
+    "ask": "Where were you when Dr Ormerod died?",
     "lines": [
      {
       "t": "strand: At my desk, composing. It's a mate in five. It's got a knight in it that'll make you *weep*.",
@@ -519,14 +519,14 @@
     "ask": "They were the committee?",
     "lines": [
      {
-      "t": "ketter: Shaw, Crale, Vane, and the chair. Somebody has to keep up standards.",
+      "t": "ketter: Shaw, Crale, Ormerod, and the chair. Somebody has to keep up standards.",
       "tell": "lean_back"
      }
     ]
    },
    {
     "id": "pike",
-    "ask": "What about Mr Pike?",
+    "ask": "What about Mr Peel?",
     "lines": [
      {
       "t": "ketter: Who?",

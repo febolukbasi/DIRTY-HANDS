@@ -49,7 +49,7 @@
    },
    {
     "id": "odette",
-    "ask": "How well did you know Miss Vane?",
+    "ask": "How well did you know Miss Sorrel?",
     "lines": [
      {
       "t": "scald: I made her. Four years ago she was frying whitebait on the harbor. I wrote three hundred words and she got a lease.",
@@ -300,7 +300,7 @@
     "id": "speech",
     "ask": "Was there going to be a speech?",
     "lines": [
-     "thistle: Chef Vane asked for five minutes after the pudding. She said it would be short and it would be about taste."
+     "thistle: Chef Sorrel asked for five minutes after the pudding. She said it would be short and it would be about taste."
     ]
    }
   ],
@@ -352,7 +352,7 @@
     "ask": "What have we got?",
     "lines": [
      {
-      "t": "inez: Odette Vane, thirty-four, chef and owner. Face down at her own pass, between half ten and eleven.",
+      "t": "inez: Odette Sorrel, thirty-four, chef and owner. Face down at her own pass, between half ten and eleven.",
       "jot": "s_watch"
      },
      {

@@ -1,11 +1,11 @@
-# SPOILERS. Hives are moved at dusk, when the bees are in. Ambrose Hale's brother Cornelius killed him in the orchard, buried him under the old hive stand, and shifted the hives forty yards to hide the turned earth. But bees fly home to the position, not the box: they went back to the old stand and hung there in the air over the grave. Cornelius wanted the land, which Ambrose was leaving to the county as a bee pasture.
+# SPOILERS. Hives are moved at dusk, when the bees are in. Ambrose Yarrow's brother Cornelius killed him in the orchard, buried him under the old hive stand, and shifted the hives forty yards to hide the turned earth. But bees fly home to the position, not the box: they went back to the old stand and hung there in the air over the grave. Cornelius wanted the land, which Ambrose was leaving to the county as a bee pasture.
 # Guest trace: g_smoker. A second smoker, cold, left on the far side of the hedge. Somebody stood there a long while and watched the bees come home. The grass is pressed down in one place, in the shape of a chair.
 @case
 title: The Quiet Carriage of Bees
-subtitle: Hale's orchard, Candle Hill
+subtitle: Yarrow's orchard, Candle Hill
 clock: 16:50
 start: orchard
-card: Mr Ambrose Hale has been missing since Sunday, and his bees won't go home. They hang in the air over nothing at all, forty yards from their hives, and they've done it for four days.
+card: Mr Ambrose Yarrow has been missing since Sunday, and his bees won't go home. They hang in the air over nothing at all, forty yards from their hives, and they've done it for four days.
 @notes
 b_cloud: The bees are hanging in a column over a bare patch of grass, forty yards from the hives. They've been at it since Monday. Nobody can get near.
 b_stand: Under the column there's a frame of four old flagstones, sunk level with the grass. It's a hive stand. There's nothing on it.
@@ -29,9 +29,9 @@ swarm | bees | | b_cloud b_sting | They've swarmed. It's the season, or the weat
 under | where | *! | b_turf b_depth b_stand b_cloud | He's under the old hive stand. They've been standing over him all week.
 away | where | | b_will b_notice | He's gone off, as his brother says, and he'll be back when the money's settled.
 corn | who | *! | b_veil b_hands b_boots b_spade b_notice b_said | Cornelius. He moved them in the dark, without knowing you don't, and they let him know.
-beeman | who | | b_dusk b_moved | Rudge the bee man moved them. He's the only one who'd dare.
+beeman | who | | b_dusk b_moved | Tapsell the bee man moved them. He's the only one who'd dare.
 @hints
-bees: Ask Mr Rudge why a bee stands in the air over nothing.;;Look at what's under them, and then at what the hives are standing on now.
+bees: Ask Mr Tapsell why a bee stands in the air over nothing.;;Look at what's under them, and then at what the hives are standing on now.
 where: That patch of grass is a different color. It's been rolled, and it's still wrong.;;If you wanted to hide turned earth in an orchard, what could you put over it that nobody would walk through?
 who: Whoever moved those hives did it at the wrong time of day. Look at who's been crying and who's been swelling.;;There's a spade in that shed that's cleaner than the man who washed it.
 none: Stand still and watch them. Then look down at what they're standing over.
@@ -44,7 +44,7 @@ corn: They told us. They've been telling us since Monday.
 beeman: He talks to them. He'd not bury a man under one.
 @talk rudge nerve=99 nolawyer
 > open
-rudge: Rudge. I do the bees for three parishes. You'll want to stand still.
+rudge: Tapsell. I do the bees for three parishes. You'll want to stand still.
 silas: Why?
 rudge: You're flapping. They don't mind what you *are*. They mind what you're *doing*.
 > again
@@ -56,7 +56,7 @@ rudge: Not by me. {tell lean_forward} And not at a decent hour, neither. You mov
 rudge: Whoever did this did it with them *out*, or near enough. He'll know about it. He'll have a face on him like a pudding.
 > ask stands | And these stands?
 rudge: Them's new. I'd have charged him for the mortar. Them old flags by the trees, that's where they've stood forty year. {jot b_moved}
-> ask ambrose | Tell me about Mr Hale.
+> ask ambrose | Tell me about Mr Yarrow.
 rudge: He talked to them. He told them when his mother died, that's the way of it, you *tell* the bees. {tell swallow}
 rudge: Nobody's told them about him. I've not had the heart, and anyway they know.
 > ask near | Can we get to the ground under them?
@@ -77,7 +77,7 @@ rudge: Forty holes. He's had his hands in among them, in the dark, and they've h
 rudge: I'd not know. I only do the bees.
 @talk corn nerve=8 lawyer="I'll have Mr Lyle. He's the family's. He did the will."
 > open
-corn: Cornelius Hale. I'm the brother. I've been expecting somebody with a face like that.
+corn: Cornelius Yarrow. I'm the brother. I've been expecting somebody with a face like that.
 > again
 corn: Are they still at it? They've been at it four days.
 > ask ambrose | When did you last see him?
@@ -151,17 +151,17 @@ inez: A missing man, a hedge, and forty thousand witnesses.
 silas: Will they talk?
 inez: They've been shouting since Monday. Nobody's listened.
 > again
-inez: Rudge says that if I stand still he'll vouch for me.
+inez: Tapsell says that if I stand still he'll vouch for me.
 > ask case | What have we got?
-inez: Ambrose Hale, sixty-one, kept bees and twelve acres. Last seen Sunday teatime. Brother reported nothing. The woman at the post office reported the bees.
+inez: Ambrose Yarrow, sixty-one, kept bees and twelve acres. Last seen Sunday teatime. Brother reported nothing. The woman at the post office reported the bees.
 > ask dig | Can we dig?
-inez: Not while they're up. Rudge says at dusk, with smoke, and he'll want a note signed. {jot b_cloud}
+inez: Not while they're up. Tapsell says at dusk, with smoke, and he'll want a note signed. {jot b_cloud}
 > ask bunny | What does Bunny say? | when: note:b_depth
 inez: Back of the head, with something with an edge. Sunday night. And forty-one stings, most of them after. {jot b_sting}
 > ask hint | What would you do? | hint
 > ask report | This is what I think. | report
 > ask end | I'd like everyone at the old stand.
-inez: Rudge has got a smoker. Light it, and they'll come down, and then we'll all have to look at it.
+inez: Tapsell has got a smoker. Light it, and they'll come down, and then we'll all have to look at it.
 > fallback charm
 inez: Don't flap.
 > fallback provoke
@@ -174,17 +174,17 @@ inez: Listen to that.
 inez: They'd know.
 > show *
 inez: Put it in the bag. Slowly. *Slowly*.
-@person rudge Josiah Rudge | bass_tired | stand
+@person rudge Josiah Tapsell | bass_tired | stand
 {"sex":"m","h":1.72,"skin":"#b88a66","age":0.76,"width":1.0,"jaw":1.06,"cheek":1.14,"nose":1.16,"hair":"sides","hair_c":"#c8c2b6","brow_thick":0.7,"iris":"#5a6a52","curl":0.4,"stubble":true,"outfit":{"kind":"coat","color":"#7a7462","length":0.34,"legs":"#4a463c","shirt":"#b8b2a0","tie":"#5a4a38"}}
 Stand still a minute.;;They're on your collar. Don't.;;I've a face like a windfall. It's the weather.
-@person corn Cornelius Hale | bass_plum | pockets
+@person corn Cornelius Yarrow | bass_plum | pockets
 {"sex":"m","h":1.75,"skin":"#d0a088","age":0.62,"width":1.08,"jaw":1.1,"cheek":1.0,"nose":1.14,"fat":0.3,"hair":"sides","hair_c":"#6a6058","brow_thick":0.6,"iris":"#5a5a4a","curl":0.4,"outfit":{"kind":"coat","color":"#3c3830","length":0.36,"legs":"#32302a","shirt":"#c8c0ac","tie":"#4a3a30"}}
 It's swelling. It's nothing.;;We weren't alike. Everybody says it.;;I've the house. That's what people say to me now.
 @person lyle Mr Lyle | tenor_dry | clasp
 {"sex":"m","h":1.68,"skin":"#d8b49e","age":0.5,"width":0.9,"jaw":0.94,"nose":1.04,"cheek":1.02,"hair":"short","hair_c":"#4a443c","brow_thick":0.4,"iris":"#4a5a62","curl":0.35,"glasses":true,"outfit":{"kind":"coat","color":"#2e3038","length":0.34,"legs":"#2a2c32","shirt":"#d6d0c0","tie":"#3a4a52"}}
 I'm not dressed for a field.;;I've the will here. I've had it here all week.;;Do they go for grey?
 @scene orchard
-name Hale's orchard, Candle Hill
+name Yarrow's orchard, Candle Hill
 ambience sea
 music obituary
 floor_sound stone
@@ -203,13 +203,13 @@ bee_column 2.0,0,1.0 id=cloud
  fixed
  look They're not flying anywhere. They're standing. Every one of them is facing the same way, at nothing, four feet off the ground.
  d 0,1.2,0,0.9 note b_cloud
- hearing Have Rudge light the smoker, and bring everybody up
+ hearing Have Tapsell light the smoker, and bring everybody up
 hive_stand 2.0,0.01,1.0 id=oldstand aim=true
  name Four old flagstones
  look Sunk level with the grass, with forty years of moss in the joints. There's nothing on them, and the grass round them is a different green.
  d 0,0,0,0.5 note b_stand
  d 0.3,0,0.4,0.5 note b_turf
- use Lift the turf | when: bees_moveable; !dug | do: set dug; note b_depth; time 45; act dug_orchard | sound: wet | say: Rudge brings the smoke at dusk, and they go down like a sigh, and they sit on his hat and his hands and his ears. Then we take the turf up, and eleven inches of loose soil, and there he is, with his veil still on.
+ use Lift the turf | when: bees_moveable; !dug | do: set dug; note b_depth; time 45; act dug_orchard | sound: wet | say: Tapsell brings the smoke at dusk, and they go down like a sigh, and they sit on his hat and his hands and his ears. Then we take the turf up, and eleven inches of loose soil, and there he is, with his veil still on.
 hive_box -6.4,0,-1.0 rot=14 id=hives
  name The hives
  look Five of them, in a row by the hedge, on stands you could still smell the mortar on. There's nobody at the doors.
@@ -249,7 +249,7 @@ person lyle clasp 3.4,4.4 yaw=-40
 person inez pockets -2.4,5.2 yaw=-10
  head She's standing perfectly still. She's better at this than I am.
 @scene hale_shed
-name Hale's, the bee shed
+name Yarrow's, the bee shed
 ambience rain_roof
 music night
 floor_sound wood
@@ -290,12 +290,12 @@ ledger 0.0,0.87,-1.75 rot=-8 id=beebook
 candle_x 1.4,0.87,-1.9
 @recon
 {"scene":"orchard","truth":{"who":"corn","door":"night","weapon":"spade","after":"hives"},"slots":[
-{"id":"who","ask":"Who did it?","options":[["rudge","Josiah Rudge"],["lyle","Mr Lyle"],["corn","Cornelius Hale"]]},
+{"id":"who","ask":"Who did it?","options":[["rudge","Josiah Tapsell"],["lyle","Mr Lyle"],["corn","Cornelius Yarrow"]]},
 {"id":"door","ask":"When?","options":[["dusk","At dusk, properly"],["night","In the dark, hours after"]]},
 {"id":"weapon","ask":"With what?","options":[["sting","The bees did it"],["spade","The edge of a spade"]]},
 {"id":"after","ask":"And afterwards?","options":[["hives","He moved the hives over the digging"],["left","He left it, and hoped"],["bees","He let the bees out, to keep people off"]]}],
 "misfits":[
-{"when":{"who":"rudge"},"beat":1,"show":"hives","text":"Rudge moves them. At the wrong time of day. With his hands bare. The man's been keeping bees for forty years and his face is the only one on this hill that isn't swollen."},
+{"when":{"who":"rudge"},"beat":1,"show":"hives","text":"Tapsell moves them. At the wrong time of day. With his hands bare. The man's been keeping bees for forty years and his face is the only one on this hill that isn't swollen."},
 {"when":{"who":"lyle"},"beat":1,"show":"stand","text":"Mr Lyle digs an eleven-inch grave and lays five hives on new mortar, in the dark, in those shoes."},
 {"when":{"door":"dusk"},"beat":0,"show":"hives","text":"He does it at dusk, when they're all in and quiet. Then why are there forty holes in his gloves, and why has he a face like a pudding?"},
 {"when":{"weapon":"sting"},"beat":1,"show":"stand","text":"The bees kill him. Then they bury him, eleven inches down, and put the turf back the right way up."},
@@ -308,14 +308,14 @@ candle_x 1.4,0.87,-1.9
 "fits":{"text":"Nothing argues. He waits till it's properly dark, which is his whole mistake. He digs, and he puts the turf back like a man making a bed. Then he carries them over one at a time, in the dark, with his hands in among them, and they go with him all the way.","do":["set recon_fits"]}}
 @hearing orchard
 guilty corn
-words ask | Rudge lights the smoker, and they come down out of the air in a long grey rope, and settle, and the hill goes quiet. Everybody looks at the grass. There's nothing there to see, which is the point.
+words ask | Tapsell lights the smoker, and they come down out of the air in a long grey rope, and settle, and the hill goes quiet. Everybody looks at the grass. There's nothing there to see, which is the point.
 words wait | Not yet.
 words put | What do you put to them?
 words done | That's all of it.
-words cross | Rudge passes %s along, holding it by the corner, with a bee on his thumb.\n\n"%s"
+words cross | Tapsell passes %s along, holding it by the corner, with a bee on his thumb.\n\n"%s"
 words lie | Lie, in the open air
-accuse corn | Cornelius Hale
-accuse rudge | Josiah Rudge
+accuse corn | Cornelius Yarrow
+accuse rudge | Josiah Tapsell
 accuse lyle | Mr Lyle
 accuse nobody | "He'll come back."
 charge corn | over hand motive | clean | collapse
@@ -332,10 +332,10 @@ x b_x_said | "Monday. I mean, I'd not know." | corn | hand | when: note:b_said
 x b_x_will | The land to the county, for bees | corn | motive | when: note:b_will
 x b_x_only | The one man on the hill who could move five hives | rudge | motive | when: note:b_dusk; note:b_moved
 x b_x_notice | Fourteen houses, subject to title | corn | motive | when: note:b_notice | tainted: act:pickpocket
-q That was in my coat pocket, in a field. | "I took it." Lyle looks at his shoes. The notice goes back, and the bench has heard it, which is something and not enough. | "He dropped it." It passes. Rudge says nothing, and keeps on with the smoke. | "He never dropped it," says Lyle. "He showed it to me in August and he put it back in that pocket."
+q That was in my coat pocket, in a field. | "I took it." Lyle looks at his shoes. The notice goes back, and the bench has heard it, which is something and not enough. | "He dropped it." It passes. Tapsell says nothing, and keeps on with the smoke. | "He never dropped it," says Lyle. "He showed it to me in August and he put it back in that pocket."
 caught note:b_dusk
 @outcomes
-clean | BROTHER CHARGED: BEES KEPT WATCH FOR FOUR DAYS | Mr Cornelius Hale was charged yesterday with the murder of his brother Ambrose at Candle Hill. The twelve acres pass to the county. Mr J. Rudge has agreed to keep the bees, and has asked that the old stand be left where it is. | On Candle Hill he stood still long enough. | after: add k_standing 1; set k_bees_county
-collapse | NO CHARGE AT CANDLE HILL | The case against Mr Cornelius Hale has been dropped. He has applied again for outline consent for fourteen houses. The bees are said to have moved on. | On Candle Hill he dug too soon. | after: add k_standing -1; set k_corn_free
-wrong | ARREST IN ORCHARD DEATH | A man has been charged over the death of Mr Ambrose Hale. Mr C. Hale, the brother, said that he had always had his suspicions, and that the land would now be put to proper use. | On Candle Hill he blamed the beekeeper. | after: set k_wrong_jailed; set k_corn_free
-open | MISSING MAN FOUND AT CANDLE HILL | The body of Mr Ambrose Hale was recovered from his own orchard on Thursday. No charge has been brought. His bees have been removed to another parish, where they are reported to be unsettled. | On Candle Hill he left them standing. | after: set k_corn_free
+clean | BROTHER CHARGED: BEES KEPT WATCH FOR FOUR DAYS | Mr Cornelius Yarrow was charged yesterday with the murder of his brother Ambrose at Candle Hill. The twelve acres pass to the county. Mr J. Tapsell has agreed to keep the bees, and has asked that the old stand be left where it is. | On Candle Hill he stood still long enough. | after: add k_standing 1; set k_bees_county
+collapse | NO CHARGE AT CANDLE HILL | The case against Mr Cornelius Yarrow has been dropped. He has applied again for outline consent for fourteen houses. The bees are said to have moved on. | On Candle Hill he dug too soon. | after: add k_standing -1; set k_corn_free
+wrong | ARREST IN ORCHARD DEATH | A man has been charged over the death of Mr Ambrose Yarrow. Mr C. Yarrow, the brother, said that he had always had his suspicions, and that the land would now be put to proper use. | On Candle Hill he blamed the beekeeper. | after: set k_wrong_jailed; set k_corn_free
+open | MISSING MAN FOUND AT CANDLE HILL | The body of Mr Ambrose Yarrow was recovered from his own orchard on Thursday. No charge has been brought. His bees have been removed to another parish, where they are reported to be unsettled. | On Candle Hill he left them standing. | after: set k_corn_free

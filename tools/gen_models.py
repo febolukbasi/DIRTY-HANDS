@@ -1835,6 +1835,7 @@ def greenery(m,w,seed):
         x=-w/2+1.7+i*3.4+r.uniform(-.4,.4); y=3+r.random(); m.cyl('wood_dark',x,y,0,.16,4,r2=.1,seg=8)
         for k in range(5): m.ball('leaf',x+r.uniform(-1,1),y+r.uniform(-.8,.8),4+r.random()*2.4,1.2,1.1,1.0,seg=10)
     m.box('brick',0,5.4,0,w,.3,6.2,0)
+    for e in(-1,1): m.box('brick',e*(w/2-.06),2.9,0,.12,5,6.2,0)
 @model
 def front_park7(m): greenery(m,7.2,2)
 @model

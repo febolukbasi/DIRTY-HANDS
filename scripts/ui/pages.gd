@@ -430,15 +430,31 @@ func files() -> void:
 			continue
 		n += 1
 		v.add_child(Look.choice(f["label"], 36, func() -> void:
-			_resume()
-			State.apply(["case " + str(f["id"])])
-			game.after_change(), "hand", Look.INK, 800))
+			_way_there(f), "hand", Look.INK, 800))
 		v.add_child(Look.label("      " + str(f["blurb"]), 25, "hand", Look.FADED, 780))
 		if n >= 6:
 			break
 	if n == 0:
 		v.add_child(Look.label("Empty. It won't last.", 34, "hand", Look.FADED))
 	v.add_child(Look.choice("Not tonight.", 30, _resume, "hand", Look.FADED))
+	Look.grab_first.call_deferred(v)
+
+
+## The first trip out of the station is worth driving. So is the tenth, but not when it's two in the morning.
+func _way_there(f: Dictionary) -> void:
+	_page(0.5)
+	back = _resume
+	var v: VBoxContainer = _column(Vector2.ZERO, 820, true)
+	v.add_child(Look.label(str(f["label"]), 26, "type", Look.FADED))
+	var go: Callable = func(drive: bool) -> void:
+		_resume()
+		if drive:
+			State.data.flags["by_car"] = true
+		State.apply(["case " + str(f["id"])])
+		game.after_change()
+	v.add_child(Look.choice("I'll drive. Rook can read the streets.", 36, go.bind(true), "hand", Look.INK, 800))
+	v.add_child(Look.choice("Rook drives. I'll be there when I look up.", 36, go.bind(false), "hand", Look.INK, 800))
+	v.add_child(Look.choice("Not that one.", 30, files, "hand", Look.FADED))
 	Look.grab_first.call_deferred(v)
 
 

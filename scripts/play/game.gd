@@ -99,11 +99,14 @@ func new_game() -> void:
 	start_case("opening")
 
 
-func start_case(id: String) -> void:
+func start_case(id: String, by_car: bool = false) -> void:
 	fired.clear()
 	st().begin_case(id, DB.cases[id])
 	if case().get("hub", false):
 		st().clock = City.waking(st())
+	if by_car:
+		st().pending_scene = Road.SCENE
+		Road.lay(st())
 	_connect()
 	mode = Mode.CUT
 	Loader.ask(st().pending_scene)
@@ -128,6 +131,8 @@ func resume() -> void:
 
 func enter(scene: String, keep_place: bool = false) -> void:
 	busy = true
+	if scene == Road.SCENE:
+		Road.lay(st())
 	Loader.ask(scene)
 	await hud.fade_to(1.0, 0.5)
 	while not Loader.collect():
@@ -142,7 +147,7 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	var came_from: String = st().scene_id
 	st().scene_id = scene
 	var d: Dictionary = DB.scenes[scene]
-	if case().get("hub", false):
+	if case().get("hub", false) or scene == Road.SCENE:
 		d = City.at_hour(d, st())
 	builder = Builder.new()
 	world = builder.build(d, st())
@@ -166,7 +171,7 @@ func enter(scene: String, keep_place: bool = false) -> void:
 			mv.set_meta("moved", it)
 	if builder.props.has("wall"):
 		WallPage.dress(builder.props["wall"], st())
-	if builder.props.has("my_car") and st().flags.has("k_car_moved"):
+	if builder.props.has("my_car") and scene != Road.SCENE and st().flags.has("k_car_moved"):
 		var mc: Prop = builder.props["my_car"]
 		mc.position = Vector3(st().num("k_car_x"), mc.position.y, st().num("k_car_z"))
 		mc.rotation.y = st().num("k_car_yaw")
@@ -192,6 +197,10 @@ func enter(scene: String, keep_place: bool = false) -> void:
 	busy = false
 	set_mode(Mode.WALK)
 	hud.hint.text = ""
+	if scene == Road.SCENE:
+		var road: Road = Road.new()
+		world.add_child(road)
+		road.start(self)
 	await hud.fade_to(0.0, 1.2)
 	if d.has("on_enter") and not st().flags.has("entered_" + scene):
 		run_lines(d["on_enter"])
@@ -263,7 +272,7 @@ func _events() -> void:
 	if st().pending_case != "" and not ending and mode in [Mode.WALK, Mode.HOLD, Mode.WORK]:
 		var n: String = st().pending_case
 		st().pending_case = ""
-		start_case(n)
+		start_case(n, st().flags.has("by_car"))
 		return
 	if st().outcome != "" and not ending and mode in [Mode.WALK, Mode.HOLD, Mode.WORK]:
 		conclude()

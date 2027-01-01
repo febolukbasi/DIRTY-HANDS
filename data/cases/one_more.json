@@ -137,7 +137,7 @@
   },
   "dismissed": {
    "title": "HOUSEKEEPER DISMISSED OVER BREAD",
-   "press": "Miss Dora Finch, 61, has left the service of Mrs Augusta Hallam after thirty-four years. Mr Edwin Hallam has taken over the running of the house. He has asked for a plan of it.",
+   "press": "Miss Dora Clegg, 61, has left the service of Mrs Augusta Hallam after thirty-four years. Mr Edwin Hallam has taken over the running of the house. He has asked for a plan of it.",
    "line": "At Hallam House he blamed the woman with the mop.",
    "after": [
     "set k_dora_sacked"
@@ -180,7 +180,7 @@
     "options": [
      [
       "dora",
-      "Dora Finch"
+      "Dora Clegg"
      ],
      [
       "clara",
@@ -501,7 +501,7 @@
    ],
    [
     "dora",
-    "\"Dora Finch.\""
+    "\"Dora Clegg.\""
    ],
    [
     "nobody",

@@ -5,14 +5,14 @@
   "y_ink": "Violet ink in the ridges of the thumb. Layers and layers of it, and none on the fingers.",
   "y_labels": "Six parcel labels in one neat hand. \"To one who has shaken it.\"",
   "y_wick": "There's a hole down the middle of one of the wax ones, for a wick. Whoever cast these usually makes candles.",
-  "y_thumb": "Hettie Marsh, on the counter: \"His poor thumb.\" I hadn't said anything about a thumb.",
+  "y_thumb": "Hettie Garland, on the counter: \"His poor thumb.\" I hadn't said anything about a thumb.",
   "y_photo": "Behind Hettie's counter: a boy and a girl at a fair. The boy's got a bandage on his thumb. \"Enoch and Het.\"",
-  "y_ledger": "Pension book, E. Sallow, ropeworks watchman. He couldn't write, so he gave his thumb. Three hundred and sixty Fridays, all at exactly the same angle.",
+  "y_ledger": "Pension book, E. Sedley, ropeworks watchman. He couldn't write, so he gave his thumb. Three hundred and sixty Fridays, all at exactly the same angle.",
   "y_split": "A slip in the clerk's drawer. \"E.S., weekly: L. 10/-, N. 5/-, P. 3/-, and the others 2/- each.\"",
   "y_ring": "In the clerk's cupboard, a clean ring in the dust, the size of a big jar. It smells of the morgue.",
-  "y_rota": "The cleaning rota. Friday evenings, pension office: H. Marsh.",
+  "y_rota": "The cleaning rota. Friday evenings, pension office: H. Garland.",
   "y_pym": "Mrs Pym: \"He went in his chair, on a Thursday. It seemed a shame, with Friday so close.\"",
-  "y_nunn": "Dr Nunn's certificates. Enoch Sallow, examined yearly, \"in unchanged health.\" That's one way to put it.",
+  "y_nunn": "Dr Nunn's certificates. Enoch Sedley, examined yearly, \"in unchanged health.\" That's one way to put it.",
   "g_fund": "Harrow Ferry Relief Fund, old payments. Fourteen families signed for theirs. One envelope's still here: \"Wren, widow of. Returned unopened.\"",
   "y_jar": "I told Ledbetter that we thought it had been kept in a hatbox. \"You'd never keep it in a hatbox,\" he said. \"It'd turn.\""
  },
@@ -20,7 +20,7 @@
   {
    "id": "stamp",
    "question": "why",
-   "statement": "Enoch Sallow's been dead for seven years, and they've been drawing his pension with his thumb.",
+   "statement": "Enoch Sedley's been dead for seven years, and they've been drawing his pension with his thumb.",
    "from": [
     "y_ink",
     "y_ledger",
@@ -67,7 +67,7 @@
   {
    "id": "sister",
    "question": "sent",
-   "statement": "Hettie Marsh is Enoch's sister. She found him while she was dusting.",
+   "statement": "Hettie Garland is Enoch's sister. She found him while she was dusting.",
    "from": [
     "y_wick",
     "y_rota",
@@ -116,7 +116,7 @@
  "outcomes": {
   "clean": {
    "title": "SIX CHARGED: PENSIONER \"UNCHANGED\" FOR SEVEN YEARS",
-   "press": "Mr Crispin Ledbetter, pension clerk, and five others appeared yesterday on charges concerning Mr Enoch Sallow. The police have not been able to discover who posted the parcels. Mr Sallow will be buried on Friday, complete. The six have paid for the stone.",
+   "press": "Mr Crispin Ledbetter, pension clerk, and five others appeared yesterday on charges concerning Mr Enoch Sedley. The police have not been able to discover who posted the parcels. Mr Sedley will be buried on Friday, complete. The six have paid for the stone.",
    "line": "In the dead letter office he found the right address.",
    "after": [
     "add k_standing 1",
@@ -467,7 +467,7 @@
    ],
    [
     "hettie",
-    "Hettie Marsh, who posted it"
+    "Hettie Garland, who posted it"
    ],
    [
     "nunn",

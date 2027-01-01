@@ -1,4 +1,4 @@
-# SPOILERS. Enoch Sallow's been dead seven years. Six people drew his pension with his thumb. Ledbetter kept the hand. Enoch's sister Hester, under the name Hettie Marsh, found it while cleaning and posted it back to all of them.
+# SPOILERS. Enoch Sedley's been dead seven years. Six people drew his pension with his thumb. Ledbetter kept the hand. Enoch's sister Hester, under the name Hettie Garland, found it while cleaning and posted it back to all of them.
 @case
 title: By Hand
 subtitle: General Post Office, dead letters
@@ -11,22 +11,22 @@ y_real: The sixth one isn't wax. It's been kept in something. It's years old.
 y_ink: Violet ink in the ridges of the thumb. Layers and layers of it, and none on the fingers.
 y_labels: Six parcel labels in one neat hand. "To one who has shaken it."
 y_wick: There's a hole down the middle of one of the wax ones, for a wick. Whoever cast these usually makes candles.
-y_thumb: Hettie Marsh, on the counter: "His poor thumb." I hadn't said anything about a thumb.
+y_thumb: Hettie Garland, on the counter: "His poor thumb." I hadn't said anything about a thumb.
 y_photo: Behind Hettie's counter: a boy and a girl at a fair. The boy's got a bandage on his thumb. "Enoch and Het."
-y_ledger: Pension book, E. Sallow, ropeworks watchman. He couldn't write, so he gave his thumb. Three hundred and sixty Fridays, all at exactly the same angle.
+y_ledger: Pension book, E. Sedley, ropeworks watchman. He couldn't write, so he gave his thumb. Three hundred and sixty Fridays, all at exactly the same angle.
 y_split: A slip in the clerk's drawer. "E.S., weekly: L. 10/-, N. 5/-, P. 3/-, and the others 2/- each."
 y_ring: In the clerk's cupboard, a clean ring in the dust, the size of a big jar. It smells of the morgue.
-y_rota: The cleaning rota. Friday evenings, pension office: H. Marsh.
+y_rota: The cleaning rota. Friday evenings, pension office: H. Garland.
 y_pym: Mrs Pym: "He went in his chair, on a Thursday. It seemed a shame, with Friday so close."
-y_nunn: Dr Nunn's certificates. Enoch Sallow, examined yearly, "in unchanged health." That's one way to put it.
+y_nunn: Dr Nunn's certificates. Enoch Sedley, examined yearly, "in unchanged health." That's one way to put it.
 g_fund: Harrow Ferry Relief Fund, old payments. Fourteen families signed for theirs. One envelope's still here: "Wren, widow of. Returned unopened."
 y_jar: I told Ledbetter that we thought it had been kept in a hatbox. "You'd never keep it in a hatbox," he said. "It'd turn."
 @concl
-stamp | why | *! | y_ink y_ledger y_split y_pym y_nunn | Enoch Sallow's been dead for seven years, and they've been drawing his pension with his thumb.
+stamp | why | *! | y_ink y_ledger y_split y_pym y_nunn | Enoch Sedley's been dead for seven years, and they've been drawing his pension with his thumb.
 threat | why | | y_labels y_real y_wax | Someone's choosing victims. The hand's a warning, and these six are next.
 clerk | kept | *! | y_ring y_ink y_split y_ledger y_jar | It lived in Ledbetter's cupboard, in a jar. He was the one who used it.
 doctor | kept | | y_nunn y_real | The doctor kept it. It's a doctor's sort of souvenir.
-sister | sent | *! | y_wick y_rota y_photo y_thumb y_labels | Hettie Marsh is Enoch's sister. She found him while she was dusting.
+sister | sent | *! | y_wick y_rota y_photo y_thumb y_labels | Hettie Garland is Enoch's sister. She found him while she was dusting.
 inside | sent | | y_labels y_split y_wax | One of the six sent them, to frighten the others into a bigger share.
 @hints
 why: Why that finger? There's four others with nothing on them.;;Somebody's been alive for longer than he should've.
@@ -42,7 +42,7 @@ sister: ... She was dusting. God. She'd have known it anywhere.
 inside: They can't look at each other. That's not blackmail, that's shame.
 @talk hettie nerve=99 nolawyer
 > open
-hettie: Hettie Marsh, dead letters. If it can't be delivered, it comes to me. I give it a year, and then I open it.
+hettie: Hettie Garland, dead letters. If it can't be delivered, it comes to me. I give it a year, and then I open it.
 > again
 hettie: Mind the string.
 > ask parcels | You took these in?
@@ -86,7 +86,7 @@ ledbetter: We close at six. Everything I've ever said to anyone has been "we clo
 ledbetter: Never seen them before in my life. {tell eyes_away} {lie .4}
 silas: Mrs Pym called you Crispin.
 ledbetter: I've got a very approachable face.
-> ask enoch | Who's Enoch Sallow?
+> ask enoch | Who's Enoch Sedley?
 ledbetter: A pensioner. Very regular. Comes in Fridays. {tell hand_still} {lie .6}
 >> silence
 ledbetter: Quiet sort of man. {tell swallow}
@@ -94,7 +94,7 @@ ledbetter: Quiet sort of man. {tell swallow}
 ledbetter: He looks... he's got a... scar on his thumb. {tell breath_hold} {do set led_thumb}
 > ask cupboard | What do you keep in that cupboard?
 ledbetter: Stationery. {tell eyes_away} {lie .7}
-> ask trap | Mr Sallow's downstairs. He's come about his Friday. | when: believe:stamp | do: method bluff 1; say ledbetter told_enoch
+> ask trap | Mr Sedley's downstairs. He's come about his Friday. | when: believe:stamp | do: method bluff 1; say ledbetter told_enoch
 ledbetter: He can't be. {tell breath_hold}
 silas: He's asking for you by name.
 ledbetter: He can't be, he's in the... I had him in the... I *dusted* round him. I said good evening to him. Every Friday, I said good evening. {tell lean_forward} {do set led_told}
@@ -124,7 +124,7 @@ ledbetter: I'd have to look that up. There'll be a form. {jot y_jar} {tell swall
 pym: Olive Pym. I let rooms. Clean ones. I opened it at breakfast, in front of the lodgers.
 > again
 pym: Two have given notice. One wants to know if he can have it.
-> ask enoch | Did Enoch Sallow lodge with you?
+> ask enoch | Did Enoch Sedley lodge with you?
 pym: Second floor back. No trouble at all. {tell eyes_away}
 >> charm
 pym: He went in his chair. It was a Thursday. It seemed a shame, with Friday so close. {jot y_pym} {tell swallow}
@@ -160,7 +160,7 @@ nunn: I've a surgery at seven. Somebody's leg.
 nunn: Male, sixty or so. Taken off after death, and rather well. An undertaker, I'd say. Kept in formalin. {do set nunn_expert}
 silas: Taken off after death. You could tell that from across the table?
 nunn: ... Years of practice. {tell swallow}
-> ask certificate | You examined Enoch Sallow every year.
+> ask certificate | You examined Enoch Sedley every year.
 nunn: I did. I certified him in unchanged health. {jot y_nunn} {tell smile_late}
 >> provoke | ask: Did you take his pulse?
 nunn: One doesn't always *find* a pulse. {tell eyes_away} {lie .5}
@@ -201,7 +201,7 @@ inez: Yes, all right. I felt it move as well. It's the damp.
 inez: Return to sender.
 > show *
 inez: Put it down and wash. In that order.
-@person hettie Hettie Marsh | alto_tired | clasp
+@person hettie Hettie Garland | alto_tired | clasp
 {"sex":"f","h":1.58,"skin":"#d6ad97","age":0.72,"width":0.96,"cheek":1.05,"nose":1.05,"hair":"topbun","hair_c":"#b8b0a4","brow_thick":0.3,"iris":"#5a7a86","curl":0.6,"knuckle":0.6,"outfit":{"kind":"dress","color":"#3f4a5e","length":0.34,"legs":"#2a2a30","apron":"#8a7f6a","collar_c":"#cfc9bb"}}
 You've a smut on your chin, dear.;;I'm nobody. Look at them.;;Is it urgent, or first class?
 @person ledbetter Crispin Ledbetter | tenor_neat | clasp
@@ -370,7 +370,7 @@ words done | That's all. Somebody take his hand.
 words cross | Mr Ledbetter straightens his tie. He looks at %s.\n\n"%s"
 words lie | Lie, to all six of them
 accuse ledbetter | Crispin Ledbetter, who kept it
-accuse hettie | Hettie Marsh, who posted it
+accuse hettie | Hettie Garland, who posted it
 accuse nunn | Dr Nunn
 accuse pym | Mrs Pym
 accuse nobody | "Return to sender."
@@ -389,7 +389,7 @@ x y_x_book | Three hundred and sixty thumbs at one angle | ledbetter | money kee
 x y_x_split | Ten shillings, five shillings, three | ledbetter nunn pym | money | when: note:y_split
 x y_x_labels | Six labels, one handwriting, and a candle mould | hettie | dead money | when: note:y_labels; note:y_wick
 @outcomes
-clean | SIX CHARGED: PENSIONER "UNCHANGED" FOR SEVEN YEARS | Mr Crispin Ledbetter, pension clerk, and five others appeared yesterday on charges concerning Mr Enoch Sallow. The police have not been able to discover who posted the parcels. Mr Sallow will be buried on Friday, complete. The six have paid for the stone. | In the dead letter office he found the right address. | after: add k_standing 1; set k_hettie_friend
+clean | SIX CHARGED: PENSIONER "UNCHANGED" FOR SEVEN YEARS | Mr Crispin Ledbetter, pension clerk, and five others appeared yesterday on charges concerning Mr Enoch Sedley. The police have not been able to discover who posted the parcels. Mr Sedley will be buried on Friday, complete. The six have paid for the stone. | In the dead letter office he found the right address. | after: add k_standing 1; set k_hettie_friend
 collapse | PENSION CASE DROPPED | Proceedings against a pension clerk have been withdrawn. He is back at his window. It closes at six. | In the dead letter office he had it all in his hands, and dropped it. | after: add k_standing -1; set k_ledbetter_free
 wrong | ARREST IN SEVERED HAND AFFAIR | A person has been charged in the matter of the hands. Six members of the public are said to be recovering. "One feels so unsafe," said Mr C. Ledbetter, of Pensions. | In the dead letter office he answered the letter, and shot the postman. | after: set k_wrong_jailed; set k_ledbetter_free
 open | HAND UNCLAIMED | The severed hand sent to six citizens last week has been placed on a shelf at the General Post Office, where it will be kept for a year. | In the dead letter office he left it for someone else to open. | after: set k_ledbetter_free

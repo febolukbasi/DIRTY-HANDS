@@ -97,7 +97,11 @@ func start(g: Game, d: Dictionary) -> void:
 # --- traffic
 
 func _traffic() -> void:
-	var pts: Array = info["loop"]
+	# Vesper keeps left.
+	var pts: Array = (info["loop"] as Array).duplicate()
+	var mid: float = (float(pts[0][1]) + float(pts[2][1])) * 0.5
+	if (float(pts[1][0]) > float(pts[0][0])) == (float(pts[0][1]) > mid):
+		pts.reverse()
 	loop = Curve3D.new()
 	var n: int = pts.size()
 	for i: int in n + 1:

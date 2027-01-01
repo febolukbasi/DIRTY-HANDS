@@ -172,7 +172,7 @@
     "fixed": true,
     "look": "It's the one by the urn. The varnish has worn off on the black side.",
     "use": {
-     "label": "Sit down and play Mr Pike",
+     "label": "Sit down and play Mr Peel",
      "do": [
       "emit chess"
      ],

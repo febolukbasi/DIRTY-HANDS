@@ -1,8 +1,8 @@
-# SPOILERS. Wilbur Scald, the critic, lost his sense of taste two years ago after a fever, and has faked it since. Chef Odette Vane found out (she served him a dish seasoned with soap to test him; he called it exquisite) and meant to say so at the Guild dinner. He poisoned the tasting menu with oleander reduced into the sauces, then wrote a rave review of the ONE course he had to leave alone, as he'd have had to taste it to fake it. Every other course he praised in impossible terms; the safe one he described by sight and smell only.
+# SPOILERS. Wilbur Scald, the critic, lost his sense of taste two years ago after a fever, and has faked it since. Chef Odette Sorrel found out (she served him a dish seasoned with soap to test him; he called it exquisite) and meant to say so at the Guild dinner. He poisoned the tasting menu with oleander reduced into the sauces, then wrote a rave review of the ONE course he had to leave alone, as he'd have had to taste it to fake it. Every other course he praised in impossible terms; the safe one he described by sight and smell only.
 # Guest trace: g_place. A fourteenth place was laid for a dinner of thirteen. The chair's pulled out and the napkin's used.
 @case
 title: Second Helping
-subtitle: Vane's, the kitchen and the private room
+subtitle: Sorrel's, the kitchen and the private room
 clock: 23:40
 start: vane_kitchen
 card: Thirteen sat down to the Guild dinner. Eleven were ill by the fish, the chef is dead in her own kitchen, and the review is already set in type for the morning. It's a rave.
@@ -57,7 +57,7 @@ scald: I have a constitution like a coaching inn. {tell hand_still} {lie .6}
 scald: It came under a gold cloche. Thyme, and smoke, and the whole room went quiet. {tell breath_hold}
 silas: And the taste?
 scald: ... It was *quail*. {tell swallow} {lie .7}
-> ask odette | How well did you know Miss Vane?
+> ask odette | How well did you know Miss Sorrel?
 scald: I made her. Four years ago she was frying whitebait on the harbor. I wrote three hundred words and she got a lease. {tell eyes_away}
 >> silence
 scald: She was going to make a speech. {tell swallow}
@@ -129,7 +129,7 @@ thistle: I don't take sauces. I haven't since '31. The other abstainer is Mr Lun
 thistle: Thirteen of us. Mr Scald at three, where the light's best, he insists on it. {jot s_three}
 thistle: And there's a fourteenth place at the end, facing the kitchen. I didn't lay it. I lay all of them. {jot g_place} {tell worry}
 > ask speech | Was there going to be a speech?
-thistle: Chef Vane asked for five minutes after the pudding. She said it would be short and it would be about taste.
+thistle: Chef Sorrel asked for five minutes after the pudding. She said it would be short and it would be about taste.
 > fallback charm
 thistle: I have a husband, two dogs, and a minute-book. Try the dogs.
 > fallback provoke
@@ -150,7 +150,7 @@ inez: Eleven in hospital, one in the mortuary, and a man at table three asking i
 > again
 inez: The Guild wants to know if the dinner counts.
 > ask case | What have we got?
-inez: Odette Vane, thirty-four, chef and owner. Face down at her own pass, between half ten and eleven. {jot s_watch}
+inez: Odette Sorrel, thirty-four, chef and owner. Face down at her own pass, between half ten and eleven. {jot s_watch}
 inez: Bunny's been through the lot. Oleander, in every sauce. Not in the bird. {jot s_safe}
 > ask guests | And the guests?
 inez: Thirteen sat down. Eleven ill, two fine, nobody dead but her. Whoever did it wanted a room full of symptoms and one body.
@@ -179,11 +179,11 @@ Sorry. Sorry. Was that my hands?;;There's burns all up there. You stop noticing.
 @person thistle Bettina Thistle | alto_brisk | cross
 {"sex":"f","h":1.6,"skin":"#caa088","age":0.58,"width":1.04,"cheek":1.1,"nose":1.04,"jaw":1.06,"hair":"bun","hair_c":"#6a625c","brow_thick":0.5,"iris":"#4a5a4a","curl":0.5,"glasses":true,"outfit":{"kind":"dress","color":"#3a3a4c","length":0.3,"legs":"#2c2a2c","shoes":"#1c1a1c","collar_c":"#d6cec0"}}
 I'm minuting this.;;Twenty-two years, and nobody has ever seconded me first time.;;Don't stand there. That's where the trolley comes.
-@person odette Odette Vane |  | slump
+@person odette Odette Sorrel |  | slump
 {"sex":"f","h":1.68,"skin":"#c2b0a2","age":0.3,"width":0.96,"cheek":1.06,"jaw":1.02,"nose":1.0,"hair":"bun","hair_c":"#3a2e26","brow_thick":0.5,"iris":"#5a6468","dead":true,"curl":0.5,"outfit":{"kind":"labcoat","color":"#ccc6b6","legs":"#2e2e30","shirt":"#ccc6b6","apron":"#b8b0a0"}}
 ...;;...;;...
 @scene vane_kitchen
-name Vane's, the kitchen
+name Sorrel's, the kitchen
 ambience boiler cold_hum
 music urgent
 floor_sound tile
@@ -247,7 +247,7 @@ person stott stand 2.2,1.2 yaw=-40
 person inez pockets 1.0,-1.9 yaw=-20
  head She's keeping between me and the pass, which is tactful of her.
 @scene vane_room
-name Vane's, the private room
+name Sorrel's, the private room
 ambience clock
 music parlor
 floor_sound wood
@@ -351,7 +351,7 @@ x s_x_tins | Six empty tins behind a radiator | scald | cant | when: note:s_noth
 q Did you go into my coat, Mr Crane? | "I did." He asks for them back, one by one, by name. The tins go on the table and stay there. | "They were on the floor." It passes. Nobody in the room eats anything. | "It was on the kitchen pegs," says Stott, "where chef could see it. Nothing falls out of a coat on a peg."
 caught note:s_heat
 @outcomes
-clean | CRITIC CHARGED: "HE COULD NOT TASTE A THING" | Mr Wilbur Scald was charged yesterday with the murder of Chef Odette Vane and the poisoning of eleven members of the Victuallers' Guild. His column will not appear. Vane's will reopen under Mr D. Stott, who is nineteen, and who has asked for the tub by the back door to be taken away. | At Vane's he read the review before the meal. | after: add k_standing 1; set k_pike_kitchen
-collapse | NO CASE IN GUILD POISONING | The proceedings against Mr Wilbur Scald have been discontinued. His account of the dinner appears on page nine. He describes the quail at length. | At Vane's he could not prove a tongue. | after: add k_standing -1; set k_scald_free
-wrong | KITCHEN HAND HELD IN GUILD DEATHS | A nineteen-year-old sous-chef has been charged over the Guild dinner. Mr W. Scald, who was present, has written that the boy "lacked the palate for the work". | At Vane's he believed the review. | after: set k_wrong_jailed; set k_scald_free
-open | CHEF DIES AT HER OWN PASS | Chef Odette Vane died during the Victuallers' dinner on Thursday. Eleven guests were taken ill. The Guild has moved its spring dinner to the Grand. Mr W. Scald will review it. | At Vane's he left the lamps on. | after: set k_scald_free
+clean | CRITIC CHARGED: "HE COULD NOT TASTE A THING" | Mr Wilbur Scald was charged yesterday with the murder of Chef Odette Sorrel and the poisoning of eleven members of the Victuallers' Guild. His column will not appear. Sorrel's will reopen under Mr D. Stott, who is nineteen, and who has asked for the tub by the back door to be taken away. | At Sorrel's he read the review before the meal. | after: add k_standing 1; set k_pike_kitchen
+collapse | NO CASE IN GUILD POISONING | The proceedings against Mr Wilbur Scald have been discontinued. His account of the dinner appears on page nine. He describes the quail at length. | At Sorrel's he could not prove a tongue. | after: add k_standing -1; set k_scald_free
+wrong | KITCHEN HAND HELD IN GUILD DEATHS | A nineteen-year-old sous-chef has been charged over the Guild dinner. Mr W. Scald, who was present, has written that the boy "lacked the palate for the work". | At Sorrel's he believed the review. | after: set k_wrong_jailed; set k_scald_free
+open | CHEF DIES AT HER OWN PASS | Chef Odette Sorrel died during the Victuallers' dinner on Thursday. Eleven guests were taken ill. The Guild has moved its spring dinner to the Grand. Mr W. Scald will review it. | At Sorrel's he left the lamps on. | after: set k_scald_free

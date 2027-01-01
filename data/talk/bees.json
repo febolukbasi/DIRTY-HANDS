@@ -2,7 +2,7 @@
  "rudge": {
   "nerve": 99,
   "open": [
-   "rudge: Rudge. I do the bees for three parishes. You'll want to stand still.",
+   "rudge: Tapsell. I do the bees for three parishes. You'll want to stand still.",
    "silas: Why?",
    "rudge: You're flapping. They don't mind what you *are*. They mind what you're *doing*."
   ],
@@ -44,7 +44,7 @@
    },
    {
     "id": "ambrose",
-    "ask": "Tell me about Mr Hale.",
+    "ask": "Tell me about Mr Yarrow.",
     "lines": [
      {
       "t": "rudge: He talked to them. He told them when his mother died, that's the way of it, you *tell* the bees.",
@@ -103,7 +103,7 @@
  "corn": {
   "nerve": 8,
   "open": [
-   "corn: Cornelius Hale. I'm the brother. I've been expecting somebody with a face like that."
+   "corn: Cornelius Yarrow. I'm the brother. I've been expecting somebody with a face like that."
   ],
   "again": [
    "corn: Are they still at it? They've been at it four days."
@@ -342,14 +342,14 @@
    "inez: They've been shouting since Monday. Nobody's listened."
   ],
   "again": [
-   "inez: Rudge says that if I stand still he'll vouch for me."
+   "inez: Tapsell says that if I stand still he'll vouch for me."
   ],
   "topics": [
    {
     "id": "case",
     "ask": "What have we got?",
     "lines": [
-     "inez: Ambrose Hale, sixty-one, kept bees and twelve acres. Last seen Sunday teatime. Brother reported nothing. The woman at the post office reported the bees."
+     "inez: Ambrose Yarrow, sixty-one, kept bees and twelve acres. Last seen Sunday teatime. Brother reported nothing. The woman at the post office reported the bees."
     ]
    },
    {
@@ -357,7 +357,7 @@
     "ask": "Can we dig?",
     "lines": [
      {
-      "t": "inez: Not while they're up. Rudge says at dusk, with smoke, and he'll want a note signed.",
+      "t": "inez: Not while they're up. Tapsell says at dusk, with smoke, and he'll want a note signed.",
       "jot": "b_cloud"
      }
     ]
@@ -389,7 +389,7 @@
     "id": "end",
     "ask": "I'd like everyone at the old stand.",
     "lines": [
-     "inez: Rudge has got a smoker. Light it, and they'll come down, and then we'll all have to look at it."
+     "inez: Tapsell has got a smoker. Light it, and they'll come down, and then we'll all have to look at it."
     ]
    }
   ],
