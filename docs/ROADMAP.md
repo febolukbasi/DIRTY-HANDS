@@ -134,8 +134,9 @@ The point behind the list is right and is already the rule here: prefer the engi
 systems and properly licensed assets over writing everything from scratch, and check the licence
 before anything ships.
 
-## Sense check done 1 Jan, 01:15 Amsterdam
+## Sense check done 1 Jan, 01:35 Amsterdam (after the last content change)
 All tests pass. Every case is in the tray, in SPOILERS.md and has an ending for every verdict. Shared surnames between unrelated people removed; the build refuses two people, two places or two models with one id. Traffic keeps left.
 
-## Next: depth
-The smaller cases hold about 4-6 minutes of talk each, against 13 in House Arrest, so they probably play in 10-20 minutes, short of the 20-45 in the brief. Deepen them before adding new ones: what each suspect says about the others, a second conversation after the key clue, one more thing to do by hand.
+## Depth
+Every smaller case got a second round of questions on 1 Jan (about ten each): what suspects say about each other, and more small slips. They now hold 7-10 minutes of talk each, up from 4-6. With the searching, theory and hearing that is probably 15-30 minutes, which is a guess: nobody has timed one. If a real playthrough runs short of 20, the next things to add are a second conversation after the key clue, and one more thing to do by hand.
+
