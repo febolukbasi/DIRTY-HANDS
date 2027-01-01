@@ -1,151 +1,2433 @@
 {
-"inez": {
- "nerve": 99,
- "open": ["inez: You're wearing the funeral coat.", "silas: It's a murder.", "inez: It's a laundry. Gideon Farrow, forty-seven, bookmaker, house arrest since the spring. Due in court at nine to tell everyone who his friends were.", "inez: Found at twenty to twelve, sitting in the big press, warm as a loaf. Pell's in the lane. He's already solved it.", "silas: He's quick.", "inez: He's looked at one drainpipe. Don't touch anything you can't explain, and if you can't help yourself, don't do it in front of me."],
- "again": ["inez: Go on.", "inez: You've got the face. What is it?"],
- "topics": [
-  {"id": "who", "ask": "Who's in the building?", "lines": ["inez: Nell, the wife. Gus, who was paid to stop this. Teddy, who drives. And Miss Bellamy from Probation, who's come to collect the ankle monitor and would like to go home.", "inez: Everyone's sorry. Nobody's crying. Make of that what you like, you will anyway."]},
-  {"id": "pell", "ask": "What's Pell's theory?", "lines": ["inez: Hired man, up the drainpipe, in through the loft, down on his head. He's drawn an arrow.", "silas: He's usually nearly right.", "inez: That's what'll be on his headstone."]},
-  {"id": "hint", "ask": "What would you look at, if you were me?", "hint": true, "lines": []},
-  {"id": "tripod", "when": "note:h_dots", "ask": "Three dots in the loft, in front of a chair.", "lines": ["inez: Ours, probably. Tripod. Photographer goes everywhere.", {"t": "silas: Probably.", "tell": ""}], "do": ["set k_told_inez_dots"]},
-  {"id": "hold", "when": ["body_moved", "believe:strap_opened"], "ask": "I need that monitor held. Officially. On paper.", "lines": ["inez: That's a magistrate at midnight and my name on the form. And her office will hear about it.", "silas: I'd owe you.", "inez: You owe me since April. ... Fine. Half an hour. Bunny can open it with a witness, like a grown-up."], "do": ["set hold", "time 30", "set k_owes_inez", "know iris hold_on_strap", "add nerve_iris 2"]},
-  {"id": "trap", "when": ["body_moved", "believe:iris_here", "!trap_ready"], "ask": "What if he weren't dead?", "lines": ["inez: He's extremely dead, Silas.", "silas: You and I know that. Bunny knows that. Suppose somebody were told that he coughed.", {"t": "inez: ...", "tell": "eyes_away"}, "inez: You want to tell a room full of grieving people that he sat up.", "silas: Only one of them would go straight to his ankle.", "inez: I'm going to stand outside and smoke. I don't smoke. That should tell you how I feel about it."], "do": ["set trap_ready", "add trust_inez -0.5"]},
-  {"id": "theory", "when": {"any": ["believe:known", "believe:mob"]}, "ask": "Here's what I think.", "report": true, "lines": []},
-  {"id": "car", "when": "note:h_door_rattle", "ask": "I'd like to take that car apart.", "lines": ["inez: It belongs to the widow. Ask the widow. If she says yes, I'll hold your coat.", "inez: If she says no, I was never in the lane."]}
- ],
- "fallback": {"charm": ["inez: Save it for people who haven't read your file."], "flatter": ["inez: No."], "provoke": ["inez: Do you want a lift home or not?"], "silence": ["inez: I can do this all night. I've got a mother."], "lie": [{"t": "inez: That's not what you'd say if it were true.", "do": ["add trust_inez -1"]}]},
- "show": {
-  "h_wrist": {"lines": ["inez: So she put it on in a hurry. I do my buttons up wrong at two in the morning. That's one thing. Get me three."]},
-  "h_dog": {"lines": ["inez: Then it's someone the dog likes. That lets you off."]},
-  "h_pipe": {"lines": ["inez: A cobweb. I'm going to let you tell him. I want to be there."], "do": ["set pell_debunked"]},
-  "h_log": {"lines": ["inez: \"Strap.\" I thought these things couldn't come off.", "silas: They can't. That's what makes it interesting."]},
-  "h_ledger": {"lines": ["inez: Where was this?", "silas: In a car door.", {"if": "consent_car", "t": "inez: And Mrs Farrow said yes? Look at you. House-trained."}, {"if": "!consent_car", "t": "inez: And who said you could be in a car door? ... No. Don't tell me. I'll be asked.", "do": ["add trust_inez -1"]}]},
-  "*": {"lines": ["inez: All right. What does it mean?", "silas: I was hoping it'd come to me while I said it."]}
+ "inez": {
+  "nerve": 99,
+  "open": [
+   "inez: You're wearing the funeral coat.",
+   "silas: It's a murder.",
+   "inez: It's a laundry. Gideon Farrow, forty-seven, bookmaker, house arrest since the spring. Due in court at nine to tell everyone who his friends were.",
+   "inez: Found at twenty to twelve, sitting in the big press, warm as a loaf. Pell's in the lane. He's already solved it.",
+   "silas: He's quick.",
+   "inez: He's looked at one drainpipe. Don't touch anything you can't explain, and if you can't help yourself, don't do it in front of me."
+  ],
+  "again": [
+   "inez: Go on.",
+   "inez: You've got the face. What is it?"
+  ],
+  "topics": [
+   {
+    "id": "who",
+    "ask": "Who's in the building?",
+    "lines": [
+     "inez: Nell, the wife. Gus, who was paid to stop this. Teddy, who drives. And Miss Bellamy from Probation, who's come to collect the ankle monitor and would like to go home.",
+     "inez: Everyone's sorry. Nobody's crying. Make of that what you like, you will anyway."
+    ]
+   },
+   {
+    "id": "pell",
+    "ask": "What's Pell's theory?",
+    "lines": [
+     "inez: Hired man, up the drainpipe, in through the loft, down on his head. He's drawn an arrow.",
+     "silas: He's usually nearly right.",
+     "inez: That's what'll be on his headstone."
+    ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you look at, if you were me?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "tripod",
+    "when": "note:h_dots",
+    "ask": "Three dots in the loft, in front of a chair.",
+    "lines": [
+     "inez: Ours, probably. Tripod. Photographer goes everywhere.",
+     {
+      "t": "silas: Probably.",
+      "tell": ""
+     }
+    ],
+    "do": [
+     "set k_told_inez_dots"
+    ]
+   },
+   {
+    "id": "hold",
+    "when": [
+     "body_moved",
+     "believe:strap_opened"
+    ],
+    "ask": "I need that monitor held. Officially. On paper.",
+    "lines": [
+     "inez: That's a magistrate at midnight and my name on the form. And her office will hear about it.",
+     "silas: I'd owe you.",
+     "inez: You owe me since April. ... Fine. Half an hour. Bunny can open it with a witness, like a grown-up."
+    ],
+    "do": [
+     "set hold",
+     "time 30",
+     "set k_owes_inez",
+     "know iris hold_on_strap",
+     "add nerve_iris 2"
+    ]
+   },
+   {
+    "id": "trap",
+    "when": [
+     "body_moved",
+     "believe:iris_here",
+     "!trap_ready"
+    ],
+    "ask": "What if he weren't dead?",
+    "lines": [
+     "inez: He's extremely dead, Silas.",
+     "silas: You and I know that. Bunny knows that. Suppose somebody were told that he coughed.",
+     {
+      "t": "inez: ...",
+      "tell": "eyes_away"
+     },
+     "inez: You want to tell a room full of grieving people that he sat up.",
+     "silas: Only one of them would go straight to his ankle.",
+     "inez: I'm going to stand outside and smoke. I don't smoke. That should tell you how I feel about it."
+    ],
+    "do": [
+     "set trap_ready",
+     "add trust_inez -0.5"
+    ]
+   },
+   {
+    "id": "theory",
+    "when": {
+     "any": [
+      "believe:known",
+      "believe:mob"
+     ]
+    },
+    "ask": "Here's what I think.",
+    "report": true,
+    "lines": []
+   },
+   {
+    "id": "car",
+    "when": "note:h_door_rattle",
+    "ask": "I'd like to take that car apart.",
+    "lines": [
+     "inez: It belongs to the widow. Ask the widow. If she says yes, I'll hold your coat.",
+     "inez: If she says no, I was never in the lane."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "inez: Save it for people who haven't read your file."
+   ],
+   "flatter": [
+    "inez: No."
+   ],
+   "provoke": [
+    "inez: Do you want a lift home or not?"
+   ],
+   "silence": [
+    "inez: I can do this all night. I've got a mother."
+   ],
+   "lie": [
+    {
+     "t": "inez: That's not what you'd say if it were true.",
+     "do": [
+      "add trust_inez -1"
+     ]
+    }
+   ]
+  },
+  "show": {
+   "h_wrist": {
+    "lines": [
+     "inez: So she put it on in a hurry. I do my buttons up wrong at two in the morning. That's one thing. Get me three."
+    ]
+   },
+   "h_dog": {
+    "lines": [
+     "inez: Then it's someone the dog likes. That lets you off."
+    ]
+   },
+   "h_pipe": {
+    "lines": [
+     "inez: A cobweb. I'm going to let you tell him. I want to be there."
+    ],
+    "do": [
+     "set pell_debunked"
+    ]
+   },
+   "h_log": {
+    "lines": [
+     "inez: \"Strap.\" I thought these things couldn't come off.",
+     "silas: They can't. That's what makes it interesting."
+    ]
+   },
+   "h_ledger": {
+    "lines": [
+     "inez: Where was this?",
+     "silas: In a car door.",
+     {
+      "if": "consent_car",
+      "t": "inez: And Mrs Farrow said yes? Look at you. House-trained."
+     },
+     {
+      "if": "!consent_car",
+      "t": "inez: And who said you could be in a car door? ... No. Don't tell me. I'll be asked.",
+      "do": [
+       "add trust_inez -1"
+      ]
+     }
+    ]
+   },
+   "h_crumbs": {
+    "lines": [
+     {
+      "t": "inez: Liver. On a wet night, and it's dry. So it came after the rain did, or it came with a roof on.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_bolt": {
+    "lines": [
+     "inez: Drawn from the inside. Somebody opened the door for somebody, and then they didn't shout about it."
+    ]
+   },
+   "h_glasses": {
+    "lines": [
+     "inez: One's been washed. In a house where there's a dead man in the press. That's very good manners."
+    ]
+   },
+   "h_steam": {
+    "lines": [
+     "inez: I've burned a blouse on less than that. Why would you want it *hot*?"
+    ]
+   },
+   "h_watch_stop": {
+    "lines": [
+     {
+      "t": "inez: Sixteen minutes past nine. I don't like a stopped watch. It's what they do in books. It's fogged on the inside, though. You can't fake fog.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_supper": {
+    "lines": [
+     "inez: Bunny offered me a look at the chops. I've had my tea."
+    ]
+   },
+   "h_nell_voice": {
+    "lines": [
+     {
+      "t": "inez: A woman. And Nell's told us she heard nothing but the machines. She's told us it very *nicely*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_clasp": {
+    "lines": [
+     "inez: I'd put it on that way round if it was *me* putting it on. On somebody else. Lying down."
+    ]
+   },
+   "h_noforce": {
+    "lines": [
+     "inez: So it's someone with a key. I do love a short list."
+    ]
+   },
+   "h_serial": {
+    "lines": [
+     "inez: Two numbers. One leg. I've done the sum twice."
+    ]
+   },
+   "h_wound": {
+    "lines": [
+     {
+      "t": "inez: From the front. So he was looking at them.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_iron": {
+    "lines": [
+     "inez: I picked it up. I picked it up wrong. Try it, go on. Pick it up the way it was left."
+    ]
+   },
+   "h_void": {
+    "lines": [
+     "inez: That gap's the nearest thing we've got to a photograph."
+    ]
+   },
+   "h_plaster": {
+    "lines": [
+     "inez: I've had paper cuts for twenty years. I've never had one *there*."
+    ]
+   },
+   "h_treats": {
+    "lines": [
+     {
+      "t": "inez: How do you know what's in her pocket? ... I'm going to go and look at a shirt.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_hem": {
+    "lines": [
+     "inez: Dry at the top and wet at the bottom. She's come from one door to another, and she didn't come by the front."
+    ]
+   },
+   "h_slip": {
+    "lines": [
+     {
+      "t": "inez: She said that? In those words? I wasn't told that till I got here, and it was me they rang.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_cut": {
+    "lines": [
+     {
+      "t": "inez: She said that? In those words? I wasn't told that till I got here, and it was me they rang.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_blood": {
+    "lines": [
+     {
+      "t": "inez: Inside the band. That's the one you'd never think to wipe.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_draft": {
+    "lines": [
+     {
+      "t": "inez: \"The officer who was paid to look away.\" It doesn't say *police* officer. I read it three times, to see if it said that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_clipboard": {
+    "lines": [
+     "inez: A lady with a clipboard. That's half of City Hall."
+    ]
+   },
+   "h_pawn": {
+    "lines": [
+     "inez: So he was over the river, hocking the teapot. It's a terrible alibi. It's got a *time* on it."
+    ]
+   },
+   "h_grate": {
+    "lines": [
+     {
+      "t": "inez: She wasn't going to be here. She'd packed. I've written that letter. I didn't burn mine.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_rehearsed": {
+    "lines": [
+     "inez: Word for word. I don't say \"good morning\" the same way twice."
+    ]
+   },
+   "h_boiler_nell": {
+    "lines": [
+     "inez: That's a small hand, and it's a wet one. She turned it *off*. If you'd cooked him, would you turn it off?"
+    ]
+   },
+   "h_gin": {
+    "lines": [
+     "inez: He's sucking peppermints at me like a guilty horse."
+    ]
+   },
+   "h_knuckles": {
+    "lines": [
+     "inez: Nothing newer than the Coronation."
+    ]
+   },
+   "h_door_rattle": {
+    "lines": [
+     {
+      "t": "inez: It's odd, one steel screw. I'm not telling you to do anything about it. I'm not even *looking* at it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_chair": {
+    "lines": [
+     {
+      "t": "inez: There's nobody up there. There's only a chair. Put your light on it again. Is it pointing at the *press*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_square": {
+    "lines": [
+     {
+      "t": "inez: There's nobody up there. There's only a chair. Put your light on it again. Is it pointing at the *press*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_dots": {
+    "lines": [
+     {
+      "t": "inez: I've got no idea. A little stool? Take a picture of it. Take two.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_transcript": {
+    "lines": [
+     "inez: Eleven times. He sat there, and he wouldn't say, and some poor soul typed it up as if he'd *said* it."
+    ]
+   },
+   "h_lefthand": {
+    "lines": [
+     {
+      "t": "inez: I saw. That was my good pen.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "inez: All right. What does it mean?",
+     "silas: I was hoping it'd come to me while I said it."
+    ]
+   }
+  }
+ },
+ "pell": {
+  "nerve": 9,
+  "open": [
+   "pell: Crane. You'll want to stand back. Strong fingers, thirteen stone, a smoker. He came up here like a cat.",
+   "silas: Thirteen stone. Some cat.",
+   "pell: I've already told the papers it's a professional."
+  ],
+  "again": [
+   "pell: Still here? I'd have thought you'd be indoors, sniffing people."
+  ],
+  "topics": [
+   {
+    "id": "pipe",
+    "ask": "Talk me up the drainpipe.",
+    "lines": [
+     "pell: Bracket, bracket, loft window. In, down, one blow, out. Ninety seconds. A right-handed man, facing away.",
+     "silas: Facing away from what?",
+     {
+      "t": "pell: From-- the conventional direction.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "chair",
+    "when": "note:h_chair",
+    "ask": "Have you been up in the loft?",
+    "lines": [
+     "pell: Naturally. Dust, sheets, a chair. Where he sat and waited, I should think. Cool customer.",
+     {
+      "t": "pell: He'd have had a view of the whole thing.",
+      "tell": ""
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "pell: Charm. How's that going?"
+   ],
+   "flatter": [
+    "pell: Well. One reads the scene. It's a sort of gift."
+   ],
+   "provoke": [
+    "pell: I've been on the wireless, you know."
+   ],
+   "silence": [
+    "pell: ... It's quite a good drainpipe."
+   ],
+   "lie": [
+    "pell: Really? I'd heard the opposite. From you."
+   ]
+  },
+  "show": {
+   "h_pipe": {
+    "lines": [
+     "pell: A cobweb.",
+     {
+      "t": "pell: Spiders are extremely quick.",
+      "tell": "swallow"
+     }
+    ],
+    "do": [
+     "set pell_debunked"
+    ]
+   },
+   "h_bolt": {
+    "lines": [
+     {
+      "t": "pell: He came in by the pipe and left by the door. It's in my second paragraph.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "h_dog": {
+    "lines": [
+     "pell: A professional carries a sausage."
+    ]
+   },
+   "h_steam": {
+    "lines": [
+     {
+      "t": "pell: I'd allowed for the steam.  In broad terms.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "h_watch_stop": {
+    "lines": [
+     {
+      "t": "pell: I'd allowed for the steam.  In broad terms.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "h_wound": {
+    "lines": [
+     {
+      "t": "pell: A cosh. It's very like a cosh. It's an iron *used* as a cosh.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_iron": {
+    "lines": [
+     {
+      "t": "pell: A cosh. It's very like a cosh. It's an iron *used* as a cosh.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_log": {
+    "lines": [
+     {
+      "t": "pell: I don't concern myself with the gadget. I concern myself with the *man*. Thirteen stone.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "h_serial": {
+    "lines": [
+     {
+      "t": "pell: I don't concern myself with the gadget. I concern myself with the *man*. Thirteen stone.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "h_clasp": {
+    "lines": [
+     {
+      "t": "pell: I don't concern myself with the gadget. I concern myself with the *man*. Thirteen stone.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "h_void": {
+    "lines": [
+     {
+      "t": "pell: I've put \"right-handed\". It's only the early edition.",
+      "tell": "blink"
+     }
+    ]
+   },
+   "h_lefthand": {
+    "lines": [
+     {
+      "t": "pell: I've put \"right-handed\". It's only the early edition.",
+      "tell": "blink"
+     }
+    ]
+   },
+   "h_ledger": {
+    "lines": [
+     {
+      "t": "pell: There you are! He knew too much. I said so at ten past twelve.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_draft": {
+    "lines": [
+     {
+      "t": "pell: There you are! He knew too much. I said so at ten past twelve.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_gin": {
+    "lines": [
+     {
+      "t": "pell: I did consider the boxer. I'm told that he considered me.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "h_knuckles": {
+    "lines": [
+     {
+      "t": "pell: I did consider the boxer. I'm told that he considered me.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "h_chair": {
+    "lines": [
+     {
+      "t": "pell: A chair? Up *there*? Nobody told me there was a chair. How long have you been keeping that back?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_square": {
+    "lines": [
+     {
+      "t": "pell: A chair? Up *there*? Nobody told me there was a chair. How long have you been keeping that back?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_dots": {
+    "lines": [
+     {
+      "t": "pell: A chair? Up *there*? Nobody told me there was a chair. How long have you been keeping that back?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "pell: I noted that. I noted it earlier, in fact."
+    ]
+   }
+  }
+ },
+ "nell": {
+  "nerve": 6,
+  "open": [
+   {
+    "t": "nell: I was at the counter till ten and I heard nothing but the machines.",
+    "jot": "h_rehearsed",
+    "tell": "hand_still"
+   },
+   "silas: I hadn't asked yet.",
+   "nell: No. Well. Somebody will."
+  ],
+  "again": [
+   "nell: If you're staying, mind the sheets. Those are the Bishop's."
+  ],
+  "topics": [
+   {
+    "id": "evening",
+    "ask": "Tell me about this evening.",
+    "lines": [
+     "nell: Shut at seven. Chops at half eight. He had his in the pressing room with his radio, he couldn't stand the stairs with that thing on his leg.",
+     {
+      "t": "nell: After that I was at the counter till ten and I heard nothing but the machines.",
+      "jot": "h_rehearsed",
+      "tell": "eyes_away",
+      "lie": 0.7
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "nell: The machines were off, weren't they.",
+        "tell": "swallow"
+       },
+       "nell: I always say it like that. \"Nothing but the machines.\" I've been saying it since I was nine."
+      ],
+      "do": [
+       "add nerve_nell -1",
+       "set nell_slipped"
+      ]
+     },
+     "provoke": {
+      "ask": "You shut at seven. Which machines?",
+      "lines": [
+       {
+        "t": "nell: ...",
+        "tell": "breath_hold"
+       },
+       "nell: You'll have to excuse me. I've got the Bishop."
+      ],
+      "do": [
+       "add nerve_nell -2",
+       "set nell_slipped"
+      ]
+     }
+    }
+   },
+   {
+    "id": "gideon",
+    "ask": "What was he like to live with?",
+    "lines": [
+     "nell: Do you know what it is to have a man at home all day? He organised my string.",
+     "nell: He wasn't a brute. He was just always about to be rich."
+    ],
+    "press": {
+     "charm": {
+      "ask": "I knew a man who alphabetised his wife's spices.",
+      "lines": [
+       {
+        "t": "nell: What happened to him?",
+        "tell": "smile_late"
+       },
+       "silas: Cinnamon."
+      ],
+      "do": [
+       "add warm_nell 2"
+      ]
+     },
+     "flatter": {
+      "ask": "This place runs because of you. It shows.",
+      "lines": [
+       "nell: It's my mother-in-law's name on the sign and my hands in the water. But thank you. Nobody's said."
+      ],
+      "do": [
+       "add warm_nell 1"
+      ]
+     }
+    }
+   },
+   {
+    "id": "found",
+    "when": {
+     "any": [
+      "note:h_boiler_nell",
+      "nell_slipped"
+     ]
+    },
+    "ask": "You found him well before twenty to twelve, Mrs Farrow.",
+    "lines": [
+     {
+      "t": "nell: Five past ten. I went to say goodnight. No. I went to say goodbye.",
+      "tell": "breath_hold",
+      "jot": "h_boiler_nell"
+     },
+     "nell: The heat in there. I turned the wheel off. I don't know why. He was always on at me about the bill.",
+     "silas: And then?",
+     "nell: Then I burnt something, and sat down. Then it was twenty to twelve."
+    ],
+    "do": [
+     "set nell_opened",
+     "add warm_nell 1"
+    ]
+   },
+   {
+    "id": "voice",
+    "when": {
+     "any": [
+      "nell_opened",
+      "warm_nell>=3"
+     ]
+    },
+    "ask": "What did you hear, really?",
+    "lines": [
+     {
+      "t": "nell: A woman. In there, with him. Quarter past nine, near enough, the wireless had just done the shipping.",
+      "jot": "h_nell_voice"
+     },
+     "silas: Did you know the voice?",
+     {
+      "t": "nell: I didn't go and look, Mr Crane. I was in the middle of leaving him. I thought, well, that's fair.",
+      "tell": "swallow"
+     }
+    ],
+    "do": [
+     "know nell heard_woman",
+     "set nell_heard"
+    ]
+   },
+   {
+    "id": "statement",
+    "when": "nell_heard",
+    "ask": "Would you say that in front of a judge?",
+    "lines": [
+     "nell: That I heard my husband with a woman, and tidied up?",
+     {
+      "if": "warm_nell>=2",
+      "t": "nell: ... Yes. All right. You've been decent about it. Write it down before I'm sensible.",
+      "do": [
+       "set nell_statement"
+      ]
+     },
+     {
+      "if": "!warm_nell>=2",
+      "t": "nell: No. You find it out some other way. I'm not being laughed at by strangers in hats."
+     }
+    ],
+    "repeat": true
+   },
+   {
+    "id": "car",
+    "when": {
+     "any": [
+      "note:h_door_rattle",
+      "note:h_clipboard"
+     ]
+    },
+    "ask": "The Halcyon. I'd like your permission to take a door off it.",
+    "lines": [
+     {
+      "if": "warm_nell>=1",
+      "t": "nell: Take all of them. It's never once started on a Monday.",
+      "do": [
+       "set consent_car"
+      ]
+     },
+     {
+      "if": "!warm_nell>=1",
+      "t": "nell: It's the only thing here that's paid for. No.",
+      "do": [
+       "set refused_car"
+      ]
+     }
+    ],
+    "repeat": true
+   }
+  ],
+  "fallback": {
+   "charm": [
+    {
+     "t": "nell: You've been to a lot of these.",
+     "do": [
+      "add warm_nell 0.5"
+     ]
+    }
+   ],
+   "flatter": [
+    "nell: I've got starch in my hair. Behave."
+   ],
+   "provoke": [
+    {
+     "t": "nell: Is that how you got the job?",
+     "do": [
+      "add nerve_nell -1",
+      "add warm_nell -1"
+     ]
+    }
+   ],
+   "silence": [
+    "nell: ... People do that at the counter. They stand there until I remember what they've lost."
+   ],
+   "lie": [
+    {
+     "t": "silas: We've got a witness, Mrs Farrow.",
+     "do": [
+      "say nell have_witness"
+     ]
+    },
+    {
+     "t": "nell: To what?",
+     "tell": "eyes_wide"
+    }
+   ]
+  },
+  "show": {
+   "h_grate": {
+    "lines": [
+     {
+      "t": "nell: That was private. That's why it was on fire.",
+      "tell": "hand_still"
+     },
+     "nell: I was going to my sister's. Tonight. I'd got as far as the handle on the bag."
+    ],
+    "do": [
+     "set nell_opened",
+     "add nerve_nell -1"
+    ]
+   },
+   "h_rehearsed": {
+    "lines": [
+     "nell: Did I? The same way?",
+     {
+      "t": "nell: I practised it on the ironing.",
+      "tell": "smile_late"
+     }
+    ],
+    "do": [
+     "set nell_slipped"
+    ]
+   },
+   "h_ledger": {
+    "lines": [
+     "nell: Forty a fortnight. I've been turning collars."
+    ],
+    "do": [
+     "add warm_nell 1"
+    ]
+   },
+   "h_treats": {
+    "lines": [
+     "nell: Miss Bellamy? She's always good to that dog. Better than to him."
+    ]
+   },
+   "h_dog": {
+    "lines": [
+     {
+      "t": "nell: She'd bark at the kettle. She only ever shuts up for liver.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_crumbs": {
+    "lines": [
+     {
+      "t": "nell: She'd bark at the kettle. She only ever shuts up for liver.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_glasses": {
+    "lines": [
+     {
+      "t": "nell: I didn't wash that. I do the glasses on a Saturday.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "h_steam": {
+    "lines": [
+     {
+      "t": "nell: It was *roaring*. I could hear it from the stairs. I only wanted it to stop.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_boiler_nell": {
+    "lines": [
+     {
+      "t": "nell: It was *roaring*. I could hear it from the stairs. I only wanted it to stop.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_watch_stop": {
+    "lines": [
+     {
+      "t": "nell: I gave him that. It was never right. He said that it was about right.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_supper": {
+    "lines": [
+     {
+      "t": "nell: He'd hardly touched them. I was cross about it. I'd stood over those chops.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_nell_voice": {
+    "lines": [
+     {
+      "t": "nell: I shouldn't have said that. I don't know whose it was. I only know it was *comfortable*. She sounded like she'd been before.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "h_log": {
+    "lines": [
+     {
+      "t": "nell: He called it his bracelet. He used to rest his tea on it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_serial": {
+    "lines": [
+     {
+      "t": "nell: He called it his bracelet. He used to rest his tea on it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_wound": {
+    "lines": [
+     {
+      "t": "nell: Not the sleeve iron. I do the cuffs with that.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_iron": {
+    "lines": [
+     {
+      "t": "nell: Not the sleeve iron. I do the cuffs with that.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_draft": {
+    "lines": [
+     {
+      "t": "nell: He read it out to me. In bed. He did the voices.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "h_pawn": {
+    "lines": [
+     {
+      "t": "nell: That's my *mother's*. That's my mother's teapot. He told me it was being mended.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_chair": {
+    "lines": [
+     {
+      "t": "nell: There's no chair in the loft. I hang the sheets up there. There isn't room for a *chair*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_square": {
+    "lines": [
+     {
+      "t": "nell: There's no chair in the loft. I hang the sheets up there. There isn't room for a *chair*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_slip": {
+    "lines": [
+     {
+      "t": "nell: She's always been very civil. She'd call me Mrs Farrow. Nobody else does.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_cut": {
+    "lines": [
+     {
+      "t": "nell: She's always been very civil. She'd call me Mrs Farrow. Nobody else does.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "nell: I wouldn't know about that. I do the shirts."
+    ]
+   }
+  }
+ },
+ "teddy": {
+  "nerve": 5,
+  "open": [
+   "teddy: I was in the car. All evening. In the car, in the lane, with the-- yes.",
+   "silas: Comfortable?",
+   {
+    "t": "teddy: Not really.",
+    "tell": "blink_fast"
+   }
+  ],
+  "again": [
+   "teddy: Can I go soon? Only I've got the hotel sheets at five."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "All evening, you said.",
+    "lines": [
+     {
+      "t": "teddy: Seven till-- till all this. I had the paper.",
+      "tell": "eyes_away",
+      "lie": 0.2
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "teddy: It was yesterday's paper.",
+        "tell": "swallow"
+       }
+      ],
+      "do": [
+       "add nerve_teddy -1"
+      ]
+     },
+     "provoke": {
+      "ask": "It rained at eight. There's a dry patch under that car the size of a different car.",
+      "lines": [
+       {
+        "t": "teddy: I went out. Once. For him! Quarter to nine till nearly ten.",
+        "tell": "shoulders_up"
+       },
+       {
+        "t": "teddy: He had me take his mum's silver over the river. I've got the ticket. Don't tell Nell.",
+        "jot": "h_pawn"
+       }
+      ],
+      "do": [
+       "set teddy_opened",
+       "add nerve_teddy -1"
+      ]
+     },
+     "charm": {
+      "ask": "You're a terrible liar, Teddy. I mean it as a compliment.",
+      "lines": [
+       {
+        "t": "teddy: My mum says that.",
+        "tell": "smile_late"
+       },
+       {
+        "t": "teddy: I popped some silver for him. Over the river, twenty past nine, it's on the ticket. Don't tell Nell.",
+        "jot": "h_pawn"
+       }
+      ],
+      "do": [
+       "set teddy_opened",
+       "add warm_teddy 2"
+      ]
+     }
+    }
+   },
+   {
+    "id": "debt",
+    "ask": "What did you owe him?",
+    "lines": [
+     "teddy: Hundred and twelve. It was forty, and then it got older.",
+     "teddy: He never leaned on me for it. He just mentioned it a lot. Around food."
+    ]
+   },
+   {
+    "id": "envelope",
+    "when": {
+     "any": [
+      "teddy_opened",
+      "warm_teddy>=1"
+     ]
+    },
+    "ask": "What else did you run for him?",
+    "lines": [
+     {
+      "t": "teddy: Envelopes. Every other Friday. There's a lady with a clipboard gets the envelope, I just drive.",
+      "jot": "h_clipboard"
+     },
+     "silas: What lady?",
+     {
+      "t": "teddy: I don't look in envelopes and I don't look at ladies. I'm engaged.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "What's wrong with the car door?",
+    "lines": [
+     {
+      "t": "teddy: Passenger side? He fixed that himself. Gideon. He'd never fixed anything in his life. It's rattled ever since.",
+      "jot": "h_door_rattle"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    {
+     "t": "teddy: You're nicer than the other one.",
+     "do": [
+      "add warm_teddy 1"
+     ]
+    }
+   ],
+   "flatter": [
+    {
+     "t": "teddy: It's just driving, sir.",
+     "do": [
+      "add warm_teddy 0.5"
+     ]
+    }
+   ],
+   "provoke": [
+    {
+     "t": "teddy: I don't-- I'd like to ring my mum.",
+     "tell": "shoulders_up",
+     "do": [
+      "add nerve_teddy -2"
+     ]
+    }
+   ],
+   "silence": [
+    {
+     "t": "teddy: Is there something on my face?",
+     "tell": "blink_fast"
+    }
+   ],
+   "lie": [
+    {
+     "t": "silas: Nell's told us everything.",
+     "do": [
+      "say teddy have_witness"
+     ]
+    },
+    {
+     "t": "teddy: About the teapot?",
+     "tell": "breath_hold",
+     "do": [
+      "set teddy_opened"
+     ]
+    }
+   ]
+  },
+  "show": {
+   "h_door_rattle": {
+    "lines": [
+     "teddy: Gideon did that. With a butter knife, I think."
+    ]
+   },
+   "h_ledger": {
+    "lines": [
+     "teddy: I'm in that, aren't I? Page of my own. That's the nicest his writing's ever been."
+    ]
+   },
+   "h_treats": {
+    "lines": [
+     "teddy: Duchess goes mad for her. Miss Bellamy. She sits before she's told."
+    ]
+   },
+   "h_dog": {
+    "lines": [
+     {
+      "t": "teddy: That's not like Duchess. She went for me, and I *walk* her.",
+      "tell": "blink"
+     }
+    ]
+   },
+   "h_crumbs": {
+    "lines": [
+     {
+      "t": "teddy: That's not like Duchess. She went for me, and I *walk* her.",
+      "tell": "blink"
+     }
+    ]
+   },
+   "h_bolt": {
+    "lines": [
+     {
+      "t": "teddy: I've not got a key. I've got to knock. I do a special knock. Nobody's ever noticed that it's special.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_pipe": {
+    "lines": [
+     "teddy: I wouldn't go up that for a *bet*. And I would do most things for a bet."
+    ]
+   },
+   "h_watch_stop": {
+    "lines": [
+     {
+      "t": "teddy: Quarter past nine? I wasn't... I was in the...  I was in the car.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   "h_log": {
+    "lines": [
+     {
+      "t": "teddy: Quarter past nine? I wasn't... I was in the...  I was in the car.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   "h_clipboard": {
+    "lines": [
+     {
+      "t": "teddy: I did say that. I only hand it out of the window. She never says thank you. She says, \"Received.\"",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_pawn": {
+    "lines": [
+     {
+      "t": "teddy: Oh. ... I was going to get it back. I'd got a horse.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "h_gin": {
+    "lines": [
+     {
+      "t": "teddy: Gus has a bad chest. That's what it's for. It's for his chest.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "h_hem": {
+    "lines": [
+     {
+      "t": "teddy: I've never seen her come round the back. She always parks where people can see.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_draft": {
+    "lines": [
+     {
+      "t": "teddy: He said that it'd all come out. I asked if I'd be in it. He said, \"You're not long enough to be in it, Ted.\"",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_wound": {
+    "lines": [
+     {
+      "t": "teddy: I don't want to see it, sir. He taught me to drive.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_iron": {
+    "lines": [
+     {
+      "t": "teddy: I don't want to see it, sir. He taught me to drive.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_chair": {
+    "lines": [
+     {
+      "t": "teddy: Up *there*? You can see the lane from there. You could see the car. Was there somebody *in* it?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_square": {
+    "lines": [
+     {
+      "t": "teddy: Up *there*? You can see the lane from there. You could see the car. Was there somebody *in* it?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "teddy: I don't know, sir. I just drive."
+    ]
+   }
+  }
+ },
+ "gus": {
+  "nerve": 7,
+  "open": [
+   "gus: Mind the dog.",
+   "silas: Is she dangerous?",
+   "gus: She's asleep on your foot.",
+   {
+    "t": "gus: Not a peep out of her all night. That's what I can't work out. She barks at the moon.",
+    "jot": "h_dog"
+   }
+  ],
+  "again": [
+   "gus: I had one job. You can say it. Everyone else is thinking it."
+  ],
+  "topics": [
+   {
+    "id": "night",
+    "ask": "Where were you at nine o'clock?",
+    "lines": [
+     {
+      "t": "gus: Here. On the step. Eyes open.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "gus: I'd had a drink.",
+        "tell": "swallow"
+       },
+       {
+        "t": "gus: I'd had the bottle. I was in that chair from nine o'clock with my mouth open. Forty years I've kept my hands up.",
+        "jot": "h_gin"
+       }
+      ],
+      "do": [
+       "set gus_opened",
+       "add nerve_gus -2"
+      ]
+     },
+     "provoke": {
+      "ask": "That's a lot of peppermint for one man.",
+      "lines": [
+       {
+        "t": "gus: ... You'd smell it in a rainstorm, would you.",
+        "jot": "h_gin",
+        "tell": "shoulders_up"
+       },
+       "gus: From nine. I was gone from nine. Put it down."
+      ],
+      "do": [
+       "set gus_opened",
+       "add nerve_gus -1"
+      ]
+     }
+    }
+   },
+   {
+    "id": "dog",
+    "ask": "Who does she not bark at?",
+    "lines": [
+     "gus: Me. Nell. Teddy, since he sat on her. That's it, for family.",
+     {
+      "t": "gus: And whoever feeds her. She's got no principles.",
+      "tell": ""
+     }
+    ],
+    "press": {
+     "charm": {
+      "ask": "Neither have I. Who feeds her?",
+      "lines": [
+       "gus: Somebody does. She's put on half a stone since the spring and it's not from me."
+      ]
+     }
+    }
+   },
+   {
+    "id": "ring",
+    "ask": "You fought, didn't you? I wrote up a man you knocked down.",
+    "lines": [
+     "gus: Which?",
+     "silas: Kid Lovelace. He lived to eighty. He mentioned you to everybody.",
+     {
+      "t": "gus: ... Did he. That's a nice thing to come and tell a person.",
+      "tell": "swallow"
+     }
+    ],
+    "do": [
+     "add warm_gus 2"
+    ]
+   },
+   {
+    "id": "door",
+    "ask": "Who bolts the back door?",
+    "lines": [
+     {
+      "t": "gus: Gideon. From inside. He was particular. If that bolt was off, he took it off. For somebody he was expecting.",
+      "jot": "h_bolt"
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    {
+     "t": "gus: You'd have made a good second.",
+     "do": [
+      "add warm_gus 1"
+     ]
+    }
+   ],
+   "flatter": [
+    "gus: I was seventh in the world. It was a small year."
+   ],
+   "provoke": [
+    {
+     "t": "gus: Son, I've been insulted by professionals.",
+     "do": [
+      "add nerve_gus -0.5"
+     ]
+    }
+   ],
+   "silence": [
+    "gus: ... She snores. Hear that? That's what I heard. That's all I bloody heard."
+   ],
+   "lie": [
+    {
+     "t": "silas: The dog's given a statement.",
+     "do": [
+      "say gus have_witness"
+     ]
+    },
+    "gus: She'd never. ... What did she say?"
+   ]
+  },
+  "show": {
+   "h_crumbs": {
+    "lines": [
+     "gus: That's liver. That's not mine. I can't afford liver."
+    ]
+   },
+   "h_treats": {
+    "lines": [
+     {
+      "t": "gus: Her? She was here Friday, she's not due till--",
+      "tell": "breath_hold"
+     },
+     "gus: These are fresh."
+    ],
+    "do": [
+     "set gus_places_iris"
+    ]
+   },
+   "h_pipe": {
+    "lines": [
+     "gus: Up that? I've sneezed harder than that pipe."
+    ]
+   },
+   "h_dog": {
+    "lines": [
+     {
+      "t": "gus: That's what I'm saying. Somebody came in, and she *let* them.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_bolt": {
+    "lines": [
+     {
+      "t": "gus: I did that bolt at eight. I'm nearly sure that I did it at eight.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_glasses": {
+    "lines": [
+     "gus: He didn't drink with just anyone. He never drank with me."
+    ]
+   },
+   "h_steam": {
+    "lines": [
+     {
+      "t": "gus: I thought the pipes were loud. I turned the wireless up.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_wound": {
+    "lines": [
+     {
+      "t": "gus: That's a good one. I mean, it's not *good*. It's from the front, and low, and there's no run-up. That's not anger. That's somebody who'd got a bus to catch.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_iron": {
+    "lines": [
+     {
+      "t": "gus: That? That's for *cuffs*. I've been hit with a flat one. You don't forget the size.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_void": {
+    "lines": [
+     {
+      "t": "gus: See that gap? He'd got no room to swing. Hang on. That's the wrong side. I'd never come from that side.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_lefthand": {
+    "lines": [
+     {
+      "t": "gus: I fought a southpaw in Hull. You never see it. You're watching the polite one.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_plaster": {
+    "lines": [
+     {
+      "t": "gus: I fought a southpaw in Hull. You never see it. You're watching the polite one.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_gin": {
+    "lines": [
+     {
+      "t": "gus: It was only the one. It was only the one *bottle*.",
+      "tell": "breath_hold",
+      "lie": 0.6
+     }
+    ]
+   },
+   "h_knuckles": {
+    "lines": [
+     "gus: They ache when it's wet. I've not hit a man since the old King. I've mostly just *stood* there."
+    ]
+   },
+   "h_rehearsed": {
+    "lines": [
+     "gus: She said that to me an' all. I thought she was telling me what *I'd* heard."
+    ]
+   },
+   "h_pawn": {
+    "lines": [
+     {
+      "t": "gus: So he wasn't in the car. I took him out a sandwich. I thought, he's very *low* in that seat.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_chair": {
+    "lines": [
+     {
+      "t": "gus: I never went up. I've been here all night. Was he up there when I was *singing*?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "h_square": {
+    "lines": [
+     {
+      "t": "gus: I never went up. I've been here all night. Was he up there when I was *singing*?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "gus: I hit people, Mr Crane. I never did the reading."
+    ]
+   }
+  }
+ },
+ "iris": {
+  "nerve": 8,
+  "open": [
+   "iris: Iris Bellamy, Probation. I fit them, I service them, and when someone dies in one I come out at midnight and sign for it.",
+   "silas: It's a glamorous life.",
+   {
+    "t": "iris: Of all the places. In the press. You'd think he'd at least get a chair.",
+    "jot": "h_slip",
+    "tell": ""
+   },
+   "iris: Are you police, or are you just interested?"
+  ],
+  "again": [
+   "iris: I've a form that says one o'clock. I don't write the forms."
+  ],
+  "topics": [
+   {
+    "id": "monitor",
+    "ask": "Tell me how these things work.",
+    "lines": [
+     "iris: Radio box, steel band, one lock. Go too far from the base unit and it sulks. Cut it and it screams. He'd have needed to saw his own foot off.",
+     "silas: Has anyone tried?",
+     {
+      "t": "iris: One gentleman got as far as buying the saw.",
+      "tell": "smile_late"
+     }
+    ],
+    "press": {
+     "flatter": {
+      "ask": "And only you have the key. That must be a comfort to everyone.",
+      "lines": [
+       {
+        "t": "iris: Me, and a drawer in the office.",
+        "tell": "hand_still"
+       }
+      ],
+      "do": [
+       "set iris_key_known"
+      ]
+     }
+    }
+   },
+   {
+    "id": "log",
+    "when": "note:h_log",
+    "ask": "The print-out says STRAP. Four minutes, at 21:14.",
+    "lines": [
+     "iris: Contact fault. Steam gets in the band. It's a laundry.",
+     {
+      "t": "iris: If I had a pound for every hiccup I'd be able to afford a watch that worked.",
+      "lie": 0.9,
+      "tell": "hand_still"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       "iris: ...",
+       "iris: You're very good at that. I do it too. We could be here till Thursday."
+      ]
+     },
+     "provoke": {
+      "ask": "The boiler was off at quarter past nine. There wasn't any steam.",
+      "lines": [
+       {
+        "t": "iris: Then it's a cold fault.",
+        "tell": "blink_fast",
+        "lie": 0.4
+       }
+      ],
+      "do": [
+       "add nerve_iris -2"
+      ]
+     }
+    }
+   },
+   {
+    "id": "evening",
+    "ask": "You must have been dragged out of somewhere nice.",
+    "lines": [
+     {
+      "t": "iris: My kitchen. Soup. They rang at ten to twelve and I came straight here, front door, very good, wiped my feet.",
+      "lie": 0.9,
+      "tell": ""
+     }
+    ],
+    "press": {
+     "charm": {
+      "ask": "What sort of soup?",
+      "lines": [
+       {
+        "t": "iris: ... Leek.",
+        "tell": "smile_late"
+       },
+       "iris: Nobody's ever asked me that. You're either very lonely or very good."
+      ],
+      "do": [
+       "add warm_iris 1"
+      ]
+     },
+     "provoke": {
+      "ask": "Front door. With mud from the back lane up to your hem.",
+      "when": "note:h_hem",
+      "lines": [
+       {
+        "t": "iris: It's Vesper. It's wet everywhere.",
+        "tell": "eyes_away"
+       }
+      ],
+      "do": [
+       "add nerve_iris -2"
+      ]
+     }
+    }
+   },
+   {
+    "id": "time",
+    "ask": "Have you got the time?",
+    "lines": [
+     {
+      "t": "iris: Twelve-- hang on.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "iris: She looks at her right wrist. It's the other one.",
+      "jot": "h_wrist",
+      "narr": true
+     },
+     "iris: Quarter past, or thereabouts."
+    ]
+   },
+   {
+    "id": "sign",
+    "ask": "Would you sign my notebook? For the file.",
+    "lines": [
+     {
+      "t": "iris: For the file. Of course.",
+      "jot": "h_lefthand"
+     },
+     {
+      "t": "iris: She writes with her left. The slope's beautiful.",
+      "jot": "h_lefthand",
+      "narr": true
+     },
+     {
+      "t": "iris: Your pen's dreadful.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "alive",
+    "when": [
+     "trap_ready",
+     "!trap_sprung"
+    ],
+    "ask": "Bit of good news. The doctor's found a pulse.",
+    "claim": "alive",
+    "lines": [
+     {
+      "t": "iris: Sorry?",
+      "tell": "breath_hold",
+      "do": [
+       "say iris alive",
+       "set told_alive"
+      ]
+     },
+     "silas: Faint. They took him for dead because of the heat. He's at the morgue still, they're waiting for an ambulance that can find it. He keeps moving his foot.",
+     {
+      "if": {
+       "any": [
+        "knows:iris:silas_lied",
+        "said:iris:dead"
+       ]
+      },
+      "t": "iris: No, he isn't. You told Gus he was dead as mutton. People talk, Mr Crane. It's a very small laundry."
+     },
+     {
+      "if": {
+       "not": {
+        "any": [
+         "knows:iris:silas_lied",
+         "said:iris:dead"
+        ]
+       }
+      },
+      "t": "iris: Well. Thank God. I'd better-- they'll want the monitor off him, for the ambulance. I'll go on ahead.",
+      "tell": "swallow",
+      "do": [
+       "set trap_sprung",
+       "add nerve_iris -3",
+       "clear iris_at_laundry"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "charge",
+    "when": [
+     "believe:iris_here",
+     {
+      "count": 3,
+      "of": [
+       "shown_iris_a",
+       "shown_iris_b",
+       "shown_iris_c",
+       "shown_iris_d",
+       "shown_iris_e"
+      ]
+     }
+    ],
+    "ask": "Miss Bellamy. You came in by the back at quarter past nine, and he'd told you what he was going to say.",
+    "lines": [
+     {
+      "if": "!nerve_iris<3",
+      "t": "iris: That's a very good story. I'd like a solicitor to hear it. I'd like him to hear it from you, slowly.",
+      "do": [
+       "set iris_lawyer"
+      ]
+     },
+     {
+      "if": "nerve_iris<3",
+      "t": "iris: ...",
+      "tell": "breath_hold"
+     },
+     {
+      "if": "nerve_iris<3",
+      "t": "iris: He was pleased about it. He'd ironed a shirt. He said, \"You'll be in it too, Iris, but I've been fair.\"",
+      "tell": "swallow"
+     },
+     {
+      "if": "nerve_iris<3",
+      "t": "iris: Eighteen months I let him go to the dogs on a Saturday. He used to bring me back a programme.",
+      "do": [
+       "set iris_confessed"
+      ]
+     },
+     {
+      "if": "nerve_iris<3",
+      "t": "inez: Miss Bellamy. I'm going to say some words now, and I'd like you to listen to them."
+     }
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    {
+     "t": "iris: Does that usually work before midnight?",
+     "do": [
+      "add warm_iris 0.5"
+     ]
+    }
+   ],
+   "flatter": [
+    "iris: I'm a civil servant. We're immune."
+   ],
+   "provoke": [
+    {
+     "t": "iris: I get called worse by people in slippers.",
+     "do": [
+      "add nerve_iris -0.5"
+     ]
+    }
+   ],
+   "silence": [
+    "iris: ..."
+   ],
+   "lie": [
+    {
+     "t": "silas: You were seen, Miss Bellamy. We have a witness.",
+     "do": [
+      "say iris have_witness",
+      "add nerve_iris -2",
+      "method bluff"
+     ]
+    },
+    {
+     "t": "iris: Do you? Do they have a name, or are you still choosing one?",
+     "tell": "hand_still"
+    }
+   ]
+  },
+  "wrong": {
+   "h_log": {
+    "when": "!trap_sprung",
+    "lines": [
+     "silas: Whoever took it off him had to cut the strap.",
+     {
+      "t": "iris: Unlocked. There isn't a mark on it.",
+      "tell": "hand_still"
+     },
+     "silas: You've had a good look, then.",
+     {
+      "t": "iris: ... I'd assume there isn't a mark on it. They don't cut. It's a point of pride with us.",
+      "jot": "h_cut",
+      "tell": "swallow"
+     }
+    ],
+    "do": [
+     "add nerve_iris -1"
+    ]
+   }
+  },
+  "show": {
+   "h_wrist": {
+    "lines": [
+     {
+      "t": "iris: I dress in the dark, Mr Crane.",
+      "tell": "hand_still"
+     }
+    ],
+    "do": [
+     "add nerve_iris -1",
+     "set shown_iris_a"
+    ]
+   },
+   "h_plaster": {
+    "lines": [
+     {
+      "t": "iris: Paper cut. It's a paper sort of job.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ],
+    "do": [
+     "add nerve_iris -1",
+     "set shown_iris_a"
+    ]
+   },
+   "h_treats": {
+    "lines": [
+     {
+      "t": "iris: You've been in my pocket.",
+      "tell": "eyes_wide"
+     },
+     "iris: I like dogs. It isn't a crime. That is."
+    ],
+    "do": [
+     "add nerve_iris -1.5",
+     "set shown_iris_b",
+     "set caught_pickpocket"
+    ]
+   },
+   "h_crumbs": {
+    "lines": [
+     {
+      "t": "iris: I'm here every other Friday. She'll have dropped some.",
+      "tell": ""
+     },
+     "silas: It's rained since Friday.",
+     {
+      "t": "iris: ... Has it?",
+      "tell": "blink_fast"
+     }
+    ],
+    "do": [
+     "add nerve_iris -1.5",
+     "set shown_iris_b"
+    ]
+   },
+   "h_serial": {
+    "lines": [
+     {
+      "t": "iris: Clerical. The 0388s were scrapped in the spring.",
+      "tell": "hand_still"
+     },
+     "silas: By whom?",
+     {
+      "t": "iris: By me.",
+      "tell": "swallow"
+     }
+    ],
+    "do": [
+     "add nerve_iris -1.5",
+     "set shown_iris_c"
+    ]
+   },
+   "h_clasp": {
+    "lines": [
+     {
+      "t": "iris: They swivel.",
+      "tell": "blink_fast"
+     },
+     "silas: They don't."
+    ],
+    "do": [
+     "add nerve_iris -1.5",
+     "set shown_iris_c"
+    ]
+   },
+   "h_blood": {
+    "lines": [
+     {
+      "t": "iris: ...",
+      "tell": "breath_hold"
+     },
+     "iris: That'll be his."
+    ],
+    "do": [
+     "add nerve_iris -2.5",
+     "set shown_iris_c"
+    ]
+   },
+   "h_ledger": {
+    "lines": [
+     {
+      "t": "iris: There must be a great many people with those initials.",
+      "tell": "swallow"
+     },
+     "silas: I've tried. There's a dentist."
+    ],
+    "do": [
+     "add nerve_iris -2.5",
+     "set shown_iris_d"
+    ]
+   },
+   "h_draft": {
+    "lines": [
+     {
+      "t": "iris: \"The officer who was paid to look away.\" He always did like a phrase.",
+      "tell": "lip_press"
+     }
+    ],
+    "do": [
+     "add nerve_iris -1.5",
+     "set shown_iris_d"
+    ]
+   },
+   "h_nell_voice": {
+    "lines": [
+     {
+      "t": "iris: Then you want to be looking for a woman. That should narrow it down to half of Vesper.",
+      "tell": "hand_still"
+     }
+    ],
+    "do": [
+     "add nerve_iris -1",
+     "set shown_iris_e"
+    ]
+   },
+   "h_slip": {
+    "lines": [
+     {
+      "t": "iris: Somebody must have said.",
+      "tell": "blink_fast"
+     },
+     "silas: I asked. Nobody did."
+    ],
+    "do": [
+     "add nerve_iris -1.5",
+     "set shown_iris_e"
+    ]
+   },
+   "h_hem": {
+    "lines": [
+     {
+      "t": "iris: Puddles. I'm told they're all over.",
+      "tell": "eyes_away"
+     }
+    ],
+    "do": [
+     "add nerve_iris -1",
+     "set shown_iris_e"
+    ]
+   },
+   "*": {
+    "lines": [
+     "iris: And what's that when it's at home?"
+    ]
+   }
+  }
+ },
+ "bunny": {
+  "nerve": 99,
+  "open": [
+   "bunny: Mr Crane! Come in, mind the hose. I've done you a plate. The pink ones are biscuits.",
+   "silas: And the others?",
+   "bunny: Also biscuits, but older."
+  ],
+  "again": [
+   "bunny: Back again! It's lovely to have regulars who walk."
+  ],
+  "topics": [
+   {
+    "id": "time",
+    "ask": "When did he die?",
+    "lines": [
+     {
+      "t": "bunny: Now that's the fun bit. He's warm as toast, isn't he? But his supper's hardly been introduced to his stomach. Chops at half past eight. He was dead by half past nine, whatever his elbows say.",
+      "jot": "h_supper"
+     }
+    ]
+   },
+   {
+    "id": "wound",
+    "ask": "Talk me through the head.",
+    "lines": [
+     {
+      "t": "bunny: One go. Small, heavy, one corner. Right temple, and from in front. He was looking at them.",
+      "jot": "h_wound"
+     },
+     "bunny: If I wanted to do that to you, dear, I'd have to come at you ever so awkwardly. Look. No, hold still."
+    ]
+   },
+   {
+    "id": "ankle",
+    "ask": "That thing on his leg.",
+    "lines": [
+     "bunny: The county wants it back at one. I haven't a key. Miss Bellamy has the key.",
+     {
+      "t": "bunny: Funny thing, there's an old groove in the skin and it's on the wrong side for the lock.",
+      "jot": "h_clasp"
+     }
+    ]
+   },
+   {
+    "id": "open_hold",
+    "when": [
+     "hold",
+     "!strap_open"
+    ],
+    "ask": "The hold's come through. May we?",
+    "lines": [
+     "bunny: Ooh, with a locksmith and everything. Sergeant Tibbs will witness. He'll want to sit down first.",
+     "bunny: There. Off she comes. You have a look at the inside, I'll put the kettle on."
+    ],
+    "do": [
+     "set strap_open",
+     "set strap_clean",
+     "clear strap_gone"
+    ]
+   },
+   {
+    "id": "distract",
+    "when": [
+     "!strap_open",
+     "!strap_gone"
+    ],
+    "ask": "Is that the kettle?",
+    "lines": [
+     "bunny: Is it? I didn't hear-- oh, you are good. It does need watching. It's got a temper.",
+     {
+      "t": "bunny: I'll be five minutes. The big saw sticks, use the one with the red handle. -- For the plaster. In case you were thinking of doing any plastering.",
+      "tell": "smile_late"
+     }
+    ],
+    "do": [
+     "set bunny_away",
+     "add bunny_knows 1"
+    ]
+   },
+   {
+    "id": "trap",
+    "when": [
+     "trap_ready",
+     "!bunny_in"
+    ],
+    "ask": "If anybody asks, he's got a pulse.",
+    "lines": [
+     "bunny: He's got a tag on his toe, dear.",
+     "silas: For half an hour. For me.",
+     {
+      "t": "bunny: Shall I put a mirror by his mouth? I could breathe on it. I've always wanted to.",
+      "tell": "smile_late"
+     }
+    ],
+    "do": [
+     "set bunny_in"
+    ]
+   },
+   {
+    "id": "sprung",
+    "when": [
+     "trap_sprung",
+     "!strap_open",
+     "!strap_gone"
+    ],
+    "ask": "Has Miss Bellamy been in?",
+    "lines": [
+     "bunny: She went straight past his face. Straight past it! Knelt right down and had that lock open in the dark, with her left hand, quick as shelling a pea.",
+     "bunny: And then he fell off the trolley a bit and she screamed the place down. She's left the strap. She's left a shoe.",
+     "inez: I saw it. Through the glass. ... I saw all of it, Silas."
+    ],
+    "do": [
+     "set strap_open",
+     "set strap_clean",
+     "add nerve_iris -3",
+     "set shown_iris_c",
+     "set iris_seen_opening"
+    ]
+   },
+   {
+    "id": "lunch",
+    "ask": "Do you always eat in here?",
+    "lines": [
+     "bunny: It's the only room where nobody asks what I do."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "bunny: Oh, you."
+   ],
+   "flatter": [
+    "bunny: It's just hand-washing and patience."
+   ],
+   "provoke": [
+    "bunny: You're tired, dear. Have a pink one."
+   ],
+   "silence": [
+    "bunny: That's all right. Most of them don't."
+   ],
+   "lie": [
+    "bunny: Is that so? I'll write that down and we'll see if it comes true."
+   ]
+  },
+  "show": {
+   "h_iron": {
+    "lines": [
+     "bunny: That's your fellow. Same corner. Isn't it dinky?"
+    ],
+    "do": [
+     "note h_wound"
+    ]
+   },
+   "h_steam": {
+    "lines": [
+     "bunny: That would do it. Like a pudding. You couldn't trust a thermometer in there till Tuesday."
+    ],
+    "do": [
+     "note h_supper"
+    ]
+   },
+   "h_supper": {
+    "lines": [
+     "bunny: Three bites, and a bit of potato. He'd been interrupted. You always want to finish it *for* them."
+    ]
+   },
+   "h_watch_stop": {
+    "lines": [
+     {
+      "t": "bunny: It's gone all misty! Like a little bathroom. That went in with him while it was still cold.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "h_wound": {
+    "lines": [
+     {
+      "t": "bunny: One go. Straight in. He'd got his eyebrows up. He looked as though somebody had told him the *price*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_void": {
+    "lines": [
+     "bunny: I measured it. I stood in it. I had to breathe in."
+    ]
+   },
+   "h_clasp": {
+    "lines": [
+     "bunny: He's got a dent from the spring, and it's on the other side. Ankles never lie, bless them. They've not got the brains."
+    ]
+   },
+   "h_blood": {
+    "lines": [
+     "bunny: That's not one of mine. His are all accounted for."
+    ]
+   },
+   "h_plaster": {
+    "lines": [
+     {
+      "t": "bunny: Ooh, let me see. You'd do that on a catch. I did mine on a sardine tin.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_noforce": {
+    "lines": [
+     {
+      "t": "bunny: It's such a neat job. I'd to go at mine with a *saw*. I mean yours. I mean, whoever did it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "h_serial": {
+    "lines": [
+     {
+      "t": "bunny: It's such a neat job. I'd to go at mine with a *saw*. I mean yours. I mean, whoever did it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "bunny: Ooh. I don't know, I only do insides."
+    ]
+   }
+  }
+ },
+ "poole": {
+  "nerve": 99,
+  "open": [
+   "poole: Good morning. I have you down as Silas Crane. Would you spell that for the record?",
+   "silas: C, R, A, N, E. Like the bird.",
+   {
+    "t": "poole: Forgive me. This side. ... Like the bird. Thank you.",
+    "tell": ""
+   },
+   "poole: Poole. With an E, before you ask. Nobody does."
+  ],
+  "again": [
+   "poole: They will be a few minutes yet. They always are."
+  ],
+  "topics": [
+   {
+    "id": "job",
+    "ask": "Do you ever want to correct them?",
+    "lines": [
+     "poole: Every day. One does not. One takes it down.",
+     {
+      "t": "poole: I used to read your notices. You left things in. I thought that was very good of you.",
+      "tell": "smile_late"
+     }
+    ],
+    "do": [
+     "set k_met_poole"
+    ]
+   },
+   {
+    "id": "cushion",
+    "ask": "You bring your own cushion.",
+    "lines": [
+     "poole: Thirty-one years on county chairs, Mr Crane. You would bring two."
+    ]
+   }
+  ],
+  "fallback": {
+   "charm": [
+    "poole: That is kind."
+   ],
+   "flatter": [
+    "poole: It is only typing."
+   ],
+   "provoke": [
+    "poole: I shall leave that one out."
+   ],
+   "silence": [
+    "poole: (No audible response.) -- I beg your pardon. Habit."
+   ],
+   "lie": [
+    "poole: If you say so. I only need you to say it clearly."
+   ]
+  },
+  "show": {
+   "h_transcript": {
+    "lines": [
+     {
+      "t": "poole: It is correct. He did not answer. One is obliged to say so each time.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "h_draft": {
+    "lines": [
+     {
+      "t": "poole: He had asked for a date. I had him down for ten o'clock. It will have to be struck from the list.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "h_rehearsed": {
+    "lines": [
+     {
+      "t": "poole: People do. I take it down twice. It is surprising how seldom anybody reads the two together.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "h_cut": {
+    "lines": [
+     "poole: She said \"unlocked\". Yes. That would be the word to keep."
+    ]
+   },
+   "h_slip": {
+    "lines": [
+     "poole: She said \"unlocked\". Yes. That would be the word to keep."
+    ]
+   },
+   "h_chair": {
+    "lines": [
+     {
+      "t": "poole: I do not think that it has been put in evidence. You would need to say what it is that you think it means.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "h_square": {
+    "lines": [
+     {
+      "t": "poole: I do not think that it has been put in evidence. You would need to say what it is that you think it means.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "h_dots": {
+    "lines": [
+     {
+      "t": "poole: I do not think that it has been put in evidence. You would need to say what it is that you think it means.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "*": {
+    "lines": [
+     "poole: I am afraid I only do words."
+    ]
+   }
+  }
  }
-},
-"pell": {
- "nerve": 9,
- "open": ["pell: Crane. You'll want to stand back. Strong fingers, thirteen stone, a smoker. He came up here like a cat.", "silas: Thirteen stone. Some cat.", "pell: I've already told the papers it's a professional."],
- "again": ["pell: Still here? I'd have thought you'd be indoors, sniffing people."],
- "topics": [
-  {"id": "pipe", "ask": "Talk me up the drainpipe.", "lines": ["pell: Bracket, bracket, loft window. In, down, one blow, out. Ninety seconds. A right-handed man, facing away.", "silas: Facing away from what?", {"t": "pell: From-- the conventional direction.", "tell": "eyes_away"}]},
-  {"id": "chair", "when": "note:h_chair", "ask": "Have you been up in the loft?", "lines": ["pell: Naturally. Dust, sheets, a chair. Where he sat and waited, I should think. Cool customer.", {"t": "pell: He'd have had a view of the whole thing.", "tell": ""}]}
- ],
- "fallback": {"charm": ["pell: Charm. How's that going?"], "flatter": ["pell: Well. One reads the scene. It's a sort of gift."], "provoke": ["pell: I've been on the wireless, you know."], "silence": ["pell: ... It's quite a good drainpipe."], "lie": ["pell: Really? I'd heard the opposite. From you."]},
- "show": {"h_pipe": {"lines": ["pell: A cobweb.", {"t": "pell: Spiders are extremely quick.", "tell": "swallow"}], "do": ["set pell_debunked"]}, "*": {"lines": ["pell: I noted that. I noted it earlier, in fact."]}}
-},
-"nell": {
- "nerve": 6,
- "open": [{"t": "nell: I was at the counter till ten and I heard nothing but the machines.", "jot": "h_rehearsed", "tell": "hand_still"}, "silas: I hadn't asked yet.", "nell: No. Well. Somebody will."],
- "again": ["nell: If you're staying, mind the sheets. Those are the Bishop's."],
- "topics": [
-  {"id": "evening", "ask": "Tell me about this evening.", "lines": ["nell: Shut at seven. Chops at half eight. He had his in the pressing room with his radio, he couldn't stand the stairs with that thing on his leg.", {"t": "nell: After that I was at the counter till ten and I heard nothing but the machines.", "jot": "h_rehearsed", "tell": "eyes_away", "lie": 0.7}],
-   "press": {"silence": {"lines": [{"t": "nell: The machines were off, weren't they.", "tell": "swallow"}, "nell: I always say it like that. \"Nothing but the machines.\" I've been saying it since I was nine."], "do": ["add nerve_nell -1", "set nell_slipped"]},
-    "provoke": {"ask": "You shut at seven. Which machines?", "lines": [{"t": "nell: ...", "tell": "breath_hold"}, "nell: You'll have to excuse me. I've got the Bishop."], "do": ["add nerve_nell -2", "set nell_slipped"]}}},
-  {"id": "gideon", "ask": "What was he like to live with?", "lines": ["nell: Do you know what it is to have a man at home all day? He organised my string.", "nell: He wasn't a brute. He was just always about to be rich."],
-   "press": {"charm": {"ask": "I knew a man who alphabetised his wife's spices.", "lines": [{"t": "nell: What happened to him?", "tell": "smile_late"}, "silas: Cinnamon."], "do": ["add warm_nell 2"]}, "flatter": {"ask": "This place runs because of you. It shows.", "lines": ["nell: It's my mother-in-law's name on the sign and my hands in the water. But thank you. Nobody's said."], "do": ["add warm_nell 1"]}}},
-  {"id": "found", "when": {"any": ["note:h_boiler_nell", "nell_slipped"]}, "ask": "You found him well before twenty to twelve, Mrs Farrow.", "lines": [{"t": "nell: Five past ten. I went to say goodnight. No. I went to say goodbye.", "tell": "breath_hold", "jot": "h_boiler_nell"}, "nell: The heat in there. I turned the wheel off. I don't know why. He was always on at me about the bill.", "silas: And then?", "nell: Then I burnt something, and sat down. Then it was twenty to twelve."], "do": ["set nell_opened", "add warm_nell 1"]},
-  {"id": "voice", "when": {"any": ["nell_opened", "warm_nell>=3"]}, "ask": "What did you hear, really?", "lines": [{"t": "nell: A woman. In there, with him. Quarter past nine, near enough, the wireless had just done the shipping.", "jot": "h_nell_voice"}, "silas: Did you know the voice?", {"t": "nell: I didn't go and look, Mr Crane. I was in the middle of leaving him. I thought, well, that's fair.", "tell": "swallow"}], "do": ["know nell heard_woman", "set nell_heard"]},
-  {"id": "statement", "when": "nell_heard", "ask": "Would you say that in front of a judge?", "lines": ["nell: That I heard my husband with a woman, and tidied up?", {"if": "warm_nell>=2", "t": "nell: ... Yes. All right. You've been decent about it. Write it down before I'm sensible.", "do": ["set nell_statement"]}, {"if": "!warm_nell>=2", "t": "nell: No. You find it out some other way. I'm not being laughed at by strangers in hats."}], "repeat": true},
-  {"id": "car", "when": {"any": ["note:h_door_rattle", "note:h_clipboard"]}, "ask": "The Halcyon. I'd like your permission to take a door off it.", "lines": [{"if": "warm_nell>=1", "t": "nell: Take all of them. It's never once started on a Monday.", "do": ["set consent_car"]}, {"if": "!warm_nell>=1", "t": "nell: It's the only thing here that's paid for. No.", "do": ["set refused_car"]}], "repeat": true}
- ],
- "fallback": {"charm": [{"t": "nell: You've been to a lot of these.", "do": ["add warm_nell 0.5"]}], "flatter": ["nell: I've got starch in my hair. Behave."], "provoke": [{"t": "nell: Is that how you got the job?", "do": ["add nerve_nell -1", "add warm_nell -1"]}], "silence": ["nell: ... People do that at the counter. They stand there until I remember what they've lost."], "lie": [{"t": "silas: We've got a witness, Mrs Farrow.", "do": ["say nell have_witness"]}, {"t": "nell: To what?", "tell": "eyes_wide"}]},
- "show": {
-  "h_grate": {"lines": [{"t": "nell: That was private. That's why it was on fire.", "tell": "hand_still"}, "nell: I was going to my sister's. Tonight. I'd got as far as the handle on the bag."], "do": ["set nell_opened", "add nerve_nell -1"]},
-  "h_rehearsed": {"lines": ["nell: Did I? The same way?", {"t": "nell: I practised it on the ironing.", "tell": "smile_late"}], "do": ["set nell_slipped"]},
-  "h_ledger": {"lines": ["nell: Forty a fortnight. I've been turning collars."], "do": ["add warm_nell 1"]},
-  "h_treats": {"lines": ["nell: Miss Bellamy? She's always good to that dog. Better than to him."]},
-  "*": {"lines": ["nell: I wouldn't know about that. I do the shirts."]}
- }
-},
-"teddy": {
- "nerve": 5,
- "open": ["teddy: I was in the car. All evening. In the car, in the lane, with the-- yes.", "silas: Comfortable?", {"t": "teddy: Not really.", "tell": "blink_fast"}],
- "again": ["teddy: Can I go soon? Only I've got the hotel sheets at five."],
- "topics": [
-  {"id": "night", "ask": "All evening, you said.", "lines": [{"t": "teddy: Seven till-- till all this. I had the paper.", "tell": "eyes_away", "lie": 0.2}],
-   "press": {"silence": {"lines": [{"t": "teddy: It was yesterday's paper.", "tell": "swallow"}], "do": ["add nerve_teddy -1"]}, "provoke": {"ask": "It rained at eight. There's a dry patch under that car the size of a different car.", "lines": [{"t": "teddy: I went out. Once. For him! Quarter to nine till nearly ten.", "tell": "shoulders_up"}, {"t": "teddy: He had me take his mum's silver over the river. I've got the ticket. Don't tell Nell.", "jot": "h_pawn"}], "do": ["set teddy_opened", "add nerve_teddy -1"]}, "charm": {"ask": "You're a terrible liar, Teddy. I mean it as a compliment.", "lines": [{"t": "teddy: My mum says that.", "tell": "smile_late"}, {"t": "teddy: I popped some silver for him. Over the river, twenty past nine, it's on the ticket. Don't tell Nell.", "jot": "h_pawn"}], "do": ["set teddy_opened", "add warm_teddy 2"]}}},
-  {"id": "debt", "ask": "What did you owe him?", "lines": ["teddy: Hundred and twelve. It was forty, and then it got older.", "teddy: He never leaned on me for it. He just mentioned it a lot. Around food."]},
-  {"id": "envelope", "when": {"any": ["teddy_opened", "warm_teddy>=1"]}, "ask": "What else did you run for him?", "lines": [{"t": "teddy: Envelopes. Every other Friday. There's a lady with a clipboard gets the envelope, I just drive.", "jot": "h_clipboard"}, "silas: What lady?", {"t": "teddy: I don't look in envelopes and I don't look at ladies. I'm engaged.", "tell": "eyes_away"}]},
-  {"id": "door", "ask": "What's wrong with the car door?", "lines": [{"t": "teddy: Passenger side? He fixed that himself. Gideon. He'd never fixed anything in his life. It's rattled ever since.", "jot": "h_door_rattle"}]}
- ],
- "fallback": {"charm": [{"t": "teddy: You're nicer than the other one.", "do": ["add warm_teddy 1"]}], "flatter": [{"t": "teddy: It's just driving, sir.", "do": ["add warm_teddy 0.5"]}], "provoke": [{"t": "teddy: I don't-- I'd like to ring my mum.", "tell": "shoulders_up", "do": ["add nerve_teddy -2"]}], "silence": [{"t": "teddy: Is there something on my face?", "tell": "blink_fast"}], "lie": [{"t": "silas: Nell's told us everything.", "do": ["say teddy have_witness"]}, {"t": "teddy: About the teapot?", "tell": "breath_hold", "do": ["set teddy_opened"]}]},
- "show": {"h_door_rattle": {"lines": ["teddy: Gideon did that. With a butter knife, I think."]}, "h_ledger": {"lines": ["teddy: I'm in that, aren't I? Page of my own. That's the nicest his writing's ever been."]}, "h_treats": {"lines": ["teddy: Duchess goes mad for her. Miss Bellamy. She sits before she's told."]}, "*": {"lines": ["teddy: I don't know, sir. I just drive."]}}
-},
-"gus": {
- "nerve": 7,
- "open": ["gus: Mind the dog.", "silas: Is she dangerous?", "gus: She's asleep on your foot.", {"t": "gus: Not a peep out of her all night. That's what I can't work out. She barks at the moon.", "jot": "h_dog"}],
- "again": ["gus: I had one job. You can say it. Everyone else is thinking it."],
- "topics": [
-  {"id": "night", "ask": "Where were you at nine o'clock?", "lines": [{"t": "gus: Here. On the step. Eyes open.", "tell": "eyes_away", "lie": 0.4}],
-   "press": {"silence": {"lines": [{"t": "gus: I'd had a drink.", "tell": "swallow"}, {"t": "gus: I'd had the bottle. I was in that chair from nine o'clock with my mouth open. Forty years I've kept my hands up.", "jot": "h_gin"}], "do": ["set gus_opened", "add nerve_gus -2"]}, "provoke": {"ask": "That's a lot of peppermint for one man.", "lines": [{"t": "gus: ... You'd smell it in a rainstorm, would you.", "jot": "h_gin", "tell": "shoulders_up"}, "gus: From nine. I was gone from nine. Put it down."], "do": ["set gus_opened", "add nerve_gus -1"]}}},
-  {"id": "dog", "ask": "Who does she not bark at?", "lines": ["gus: Me. Nell. Teddy, since he sat on her. That's it, for family.", {"t": "gus: And whoever feeds her. She's got no principles.", "tell": ""}],
-   "press": {"charm": {"ask": "Neither have I. Who feeds her?", "lines": ["gus: Somebody does. She's put on half a stone since the spring and it's not from me."]}}},
-  {"id": "ring", "ask": "You fought, didn't you? I wrote up a man you knocked down.", "lines": ["gus: Which?", "silas: Kid Lovelace. He lived to eighty. He mentioned you to everybody.", {"t": "gus: ... Did he. That's a nice thing to come and tell a person.", "tell": "swallow"}], "do": ["add warm_gus 2"]},
-  {"id": "door", "ask": "Who bolts the back door?", "lines": [{"t": "gus: Gideon. From inside. He was particular. If that bolt was off, he took it off. For somebody he was expecting.", "jot": "h_bolt"}]}
- ],
- "fallback": {"charm": [{"t": "gus: You'd have made a good second.", "do": ["add warm_gus 1"]}], "flatter": ["gus: I was seventh in the world. It was a small year."], "provoke": [{"t": "gus: Son, I've been insulted by professionals.", "do": ["add nerve_gus -0.5"]}], "silence": ["gus: ... She snores. Hear that? That's what I heard. That's all I bloody heard."], "lie": [{"t": "silas: The dog's given a statement.", "do": ["say gus have_witness"]}, "gus: She'd never. ... What did she say?"]},
- "show": {"h_crumbs": {"lines": ["gus: That's liver. That's not mine. I can't afford liver."]}, "h_treats": {"lines": [{"t": "gus: Her? She was here Friday, she's not due till--", "tell": "breath_hold"}, "gus: These are fresh."], "do": ["set gus_places_iris"]}, "h_pipe": {"lines": ["gus: Up that? I've sneezed harder than that pipe."]}, "*": {"lines": ["gus: I hit people, Mr Crane. I never did the reading."]}}
-},
-"iris": {
- "nerve": 8,
- "open": ["iris: Iris Bellamy, Probation. I fit them, I service them, and when someone dies in one I come out at midnight and sign for it.", "silas: It's a glamorous life.", {"t": "iris: Of all the places. In the press. You'd think he'd at least get a chair.", "jot": "h_slip", "tell": ""}, "iris: Are you police, or are you just interested?"],
- "again": ["iris: I've a form that says one o'clock. I don't write the forms."],
- "topics": [
-  {"id": "monitor", "ask": "Tell me how these things work.", "lines": ["iris: Radio box, steel band, one lock. Go too far from the base unit and it sulks. Cut it and it screams. He'd have needed to saw his own foot off.", "silas: Has anyone tried?", {"t": "iris: One gentleman got as far as buying the saw.", "tell": "smile_late"}],
-   "press": {"flatter": {"ask": "And only you have the key. That must be a comfort to everyone.", "lines": [{"t": "iris: Me, and a drawer in the office.", "tell": "hand_still"}], "do": ["set iris_key_known"]}}},
-  {"id": "log", "when": "note:h_log", "ask": "The print-out says STRAP. Four minutes, at 21:14.", "lines": ["iris: Contact fault. Steam gets in the band. It's a laundry.", {"t": "iris: If I had a pound for every hiccup I'd be able to afford a watch that worked.", "lie": 0.9, "tell": "hand_still"}],
-   "press": {"silence": {"lines": ["iris: ...", "iris: You're very good at that. I do it too. We could be here till Thursday."]}, "provoke": {"ask": "The boiler was off at quarter past nine. There wasn't any steam.", "lines": [{"t": "iris: Then it's a cold fault.", "tell": "blink_fast", "lie": 0.4}], "do": ["add nerve_iris -2"]}}},
-  {"id": "evening", "ask": "You must have been dragged out of somewhere nice.", "lines": [{"t": "iris: My kitchen. Soup. They rang at ten to twelve and I came straight here, front door, very good, wiped my feet.", "lie": 0.9, "tell": ""}],
-   "press": {"charm": {"ask": "What sort of soup?", "lines": [{"t": "iris: ... Leek.", "tell": "smile_late"}, "iris: Nobody's ever asked me that. You're either very lonely or very good."], "do": ["add warm_iris 1"]}, "provoke": {"ask": "Front door. With mud from the back lane up to your hem.", "when": "note:h_hem", "lines": [{"t": "iris: It's Vesper. It's wet everywhere.", "tell": "eyes_away"}], "do": ["add nerve_iris -2"]}}},
-  {"id": "time", "ask": "Have you got the time?", "lines": [{"t": "iris: Twelve-- hang on.", "tell": "hand_still"}, {"t": "iris: She looks at her right wrist. It's the other one.", "jot": "h_wrist", "narr": true}, "iris: Quarter past, or thereabouts."]},
-  {"id": "sign", "ask": "Would you sign my notebook? For the file.", "lines": [{"t": "iris: For the file. Of course.", "jot": "h_lefthand"}, {"t": "iris: She writes with her left. The slope's beautiful.", "jot": "h_lefthand", "narr": true}, {"t": "iris: Your pen's dreadful.", "tell": "smile_late"}]},
-  {"id": "alive", "when": ["trap_ready", "!trap_sprung"], "ask": "Bit of good news. The doctor's found a pulse.", "claim": "alive", "lines": [{"t": "iris: Sorry?", "tell": "breath_hold", "do": ["say iris alive", "set told_alive"]}, "silas: Faint. They took him for dead because of the heat. He's at the morgue still, they're waiting for an ambulance that can find it. He keeps moving his foot.", {"if": {"any": ["knows:iris:silas_lied", "said:iris:dead"]}, "t": "iris: No, he isn't. You told Gus he was dead as mutton. People talk, Mr Crane. It's a very small laundry."}, {"if": {"not": {"any": ["knows:iris:silas_lied", "said:iris:dead"]}}, "t": "iris: Well. Thank God. I'd better-- they'll want the monitor off him, for the ambulance. I'll go on ahead.", "tell": "swallow", "do": ["set trap_sprung", "add nerve_iris -3", "clear iris_at_laundry"]}]},
-  {"id": "charge", "when": ["believe:iris_here", {"count": 3, "of": ["shown_iris_a", "shown_iris_b", "shown_iris_c", "shown_iris_d", "shown_iris_e"]}], "ask": "Miss Bellamy. You came in by the back at quarter past nine, and he'd told you what he was going to say.", "lines": [{"if": "!nerve_iris<3", "t": "iris: That's a very good story. I'd like a solicitor to hear it. I'd like him to hear it from you, slowly.", "do": ["set iris_lawyer"]}, {"if": "nerve_iris<3", "t": "iris: ...", "tell": "breath_hold"}, {"if": "nerve_iris<3", "t": "iris: He was pleased about it. He'd ironed a shirt. He said, \"You'll be in it too, Iris, but I've been fair.\"", "tell": "swallow"}, {"if": "nerve_iris<3", "t": "iris: Eighteen months I let him go to the dogs on a Saturday. He used to bring me back a programme.", "do": ["set iris_confessed"]}, {"if": "nerve_iris<3", "t": "inez: Miss Bellamy. I'm going to say some words now, and I'd like you to listen to them."}]}
- ],
- "fallback": {"charm": [{"t": "iris: Does that usually work before midnight?", "do": ["add warm_iris 0.5"]}], "flatter": ["iris: I'm a civil servant. We're immune."], "provoke": [{"t": "iris: I get called worse by people in slippers.", "do": ["add nerve_iris -0.5"]}], "silence": ["iris: ..."], "lie": [{"t": "silas: You were seen, Miss Bellamy. We have a witness.", "do": ["say iris have_witness", "add nerve_iris -2", "method bluff"]}, {"t": "iris: Do you? Do they have a name, or are you still choosing one?", "tell": "hand_still"}]},
- "wrong": {"h_log": {"when": "!trap_sprung", "lines": ["silas: Whoever took it off him had to cut the strap.", {"t": "iris: Unlocked. There isn't a mark on it.", "tell": "hand_still"}, "silas: You've had a good look, then.", {"t": "iris: ... I'd assume there isn't a mark on it. They don't cut. It's a point of pride with us.", "jot": "h_cut", "tell": "swallow"}], "do": ["add nerve_iris -1"]}}, "show": {
-  "h_wrist": {"lines": [{"t": "iris: I dress in the dark, Mr Crane.", "tell": "hand_still"}], "do": ["add nerve_iris -1", "set shown_iris_a"]},
-  "h_plaster": {"lines": [{"t": "iris: Paper cut. It's a paper sort of job.", "tell": "eyes_away", "lie": 0.5}], "do": ["add nerve_iris -1", "set shown_iris_a"]},
-  "h_treats": {"lines": [{"t": "iris: You've been in my pocket.", "tell": "eyes_wide"}, "iris: I like dogs. It isn't a crime. That is."], "do": ["add nerve_iris -1.5", "set shown_iris_b", "set caught_pickpocket"]},
-  "h_crumbs": {"lines": [{"t": "iris: I'm here every other Friday. She'll have dropped some.", "tell": ""}, "silas: It's rained since Friday.", {"t": "iris: ... Has it?", "tell": "blink_fast"}], "do": ["add nerve_iris -1.5", "set shown_iris_b"]},
-  "h_serial": {"lines": [{"t": "iris: Clerical. The 0388s were scrapped in the spring.", "tell": "hand_still"}, "silas: By whom?", {"t": "iris: By me.", "tell": "swallow"}], "do": ["add nerve_iris -1.5", "set shown_iris_c"]},
-  "h_clasp": {"lines": [{"t": "iris: They swivel.", "tell": "blink_fast"}, "silas: They don't."], "do": ["add nerve_iris -1.5", "set shown_iris_c"]},
-  "h_blood": {"lines": [{"t": "iris: ...", "tell": "breath_hold"}, "iris: That'll be his."], "do": ["add nerve_iris -2.5", "set shown_iris_c"]},
-  "h_ledger": {"lines": [{"t": "iris: There must be a great many people with those initials.", "tell": "swallow"}, "silas: I've tried. There's a dentist."], "do": ["add nerve_iris -2.5", "set shown_iris_d"]},
-  "h_draft": {"lines": [{"t": "iris: \"The officer who was paid to look away.\" He always did like a phrase.", "tell": "lip_press"}], "do": ["add nerve_iris -1.5", "set shown_iris_d"]},
-  "h_nell_voice": {"lines": [{"t": "iris: Then you want to be looking for a woman. That should narrow it down to half of Vesper.", "tell": "hand_still"}], "do": ["add nerve_iris -1", "set shown_iris_e"]},
-  "h_slip": {"lines": [{"t": "iris: Somebody must have said.", "tell": "blink_fast"}, "silas: I asked. Nobody did."], "do": ["add nerve_iris -1.5", "set shown_iris_e"]},
-  "h_hem": {"lines": [{"t": "iris: Puddles. I'm told they're all over.", "tell": "eyes_away"}], "do": ["add nerve_iris -1", "set shown_iris_e"]},
-  "*": {"lines": ["iris: And what's that when it's at home?"]}
- }
-},
-"bunny": {
- "nerve": 99,
- "open": ["bunny: Mr Crane! Come in, mind the hose. I've done you a plate. The pink ones are biscuits.", "silas: And the others?", "bunny: Also biscuits, but older."],
- "again": ["bunny: Back again! It's lovely to have regulars who walk."],
- "topics": [
-  {"id": "time", "ask": "When did he die?", "lines": [{"t": "bunny: Now that's the fun bit. He's warm as toast, isn't he? But his supper's hardly been introduced to his stomach. Chops at half past eight. He was dead by half past nine, whatever his elbows say.", "jot": "h_supper"}]},
-  {"id": "wound", "ask": "Talk me through the head.", "lines": [{"t": "bunny: One go. Small, heavy, one corner. Right temple, and from in front. He was looking at them.", "jot": "h_wound"}, "bunny: If I wanted to do that to you, dear, I'd have to come at you ever so awkwardly. Look. No, hold still."]},
-  {"id": "ankle", "ask": "That thing on his leg.", "lines": ["bunny: The county wants it back at one. I haven't a key. Miss Bellamy has the key.", {"t": "bunny: Funny thing, there's an old groove in the skin and it's on the wrong side for the lock.", "jot": "h_clasp"}]},
-  {"id": "open_hold", "when": ["hold", "!strap_open"], "ask": "The hold's come through. May we?", "lines": ["bunny: Ooh, with a locksmith and everything. Sergeant Tibbs will witness. He'll want to sit down first.", "bunny: There. Off she comes. You have a look at the inside, I'll put the kettle on."], "do": ["set strap_open", "set strap_clean", "clear strap_gone"]},
-  {"id": "distract", "when": ["!strap_open", "!strap_gone"], "ask": "Is that the kettle?", "lines": ["bunny: Is it? I didn't hear-- oh, you are good. It does need watching. It's got a temper.", {"t": "bunny: I'll be five minutes. The big saw sticks, use the one with the red handle. -- For the plaster. In case you were thinking of doing any plastering.", "tell": "smile_late"}], "do": ["set bunny_away", "add bunny_knows 1"]},
-  {"id": "trap", "when": ["trap_ready", "!bunny_in"], "ask": "If anybody asks, he's got a pulse.", "lines": ["bunny: He's got a tag on his toe, dear.", "silas: For half an hour. For me.", {"t": "bunny: Shall I put a mirror by his mouth? I could breathe on it. I've always wanted to.", "tell": "smile_late"}], "do": ["set bunny_in"]},
-  {"id": "sprung", "when": ["trap_sprung", "!strap_open", "!strap_gone"], "ask": "Has Miss Bellamy been in?", "lines": ["bunny: She went straight past his face. Straight past it! Knelt right down and had that lock open in the dark, with her left hand, quick as shelling a pea.", "bunny: And then he fell off the trolley a bit and she screamed the place down. She's left the strap. She's left a shoe.", "inez: I saw it. Through the glass. ... I saw all of it, Silas."], "do": ["set strap_open", "set strap_clean", "add nerve_iris -3", "set shown_iris_c", "set iris_seen_opening"]},
-  {"id": "lunch", "ask": "Do you always eat in here?", "lines": ["bunny: It's the only room where nobody asks what I do."]}
- ],
- "fallback": {"charm": ["bunny: Oh, you."], "flatter": ["bunny: It's just hand-washing and patience."], "provoke": ["bunny: You're tired, dear. Have a pink one."], "silence": ["bunny: That's all right. Most of them don't."], "lie": ["bunny: Is that so? I'll write that down and we'll see if it comes true."]},
- "show": {"h_iron": {"lines": ["bunny: That's your fellow. Same corner. Isn't it dinky?"], "do": ["note h_wound"]}, "h_steam": {"lines": ["bunny: That would do it. Like a pudding. You couldn't trust a thermometer in there till Tuesday."], "do": ["note h_supper"]}, "*": {"lines": ["bunny: Ooh. I don't know, I only do insides."]}}
-},
-"poole": {
- "nerve": 99,
- "open": ["poole: Good morning. I have you down as Silas Crane. Would you spell that for the record?", "silas: C, R, A, N, E. Like the bird.", {"t": "poole: Forgive me. This side. ... Like the bird. Thank you.", "tell": ""}, "poole: Poole. With an E, before you ask. Nobody does."],
- "again": ["poole: They will be a few minutes yet. They always are."],
- "topics": [
-  {"id": "job", "ask": "Do you ever want to correct them?", "lines": ["poole: Every day. One does not. One takes it down.", {"t": "poole: I used to read your notices. You left things in. I thought that was very good of you.", "tell": "smile_late"}], "do": ["set k_met_poole"]},
-  {"id": "cushion", "ask": "You bring your own cushion.", "lines": ["poole: Thirty-one years on county chairs, Mr Crane. You would bring two."]}
- ],
- "fallback": {"charm": ["poole: That is kind."], "flatter": ["poole: It is only typing."], "provoke": ["poole: I shall leave that one out."], "silence": ["poole: (No audible response.) -- I beg your pardon. Habit."], "lie": ["poole: If you say so. I only need you to say it clearly."]},
- "show": {"*": {"lines": ["poole: I am afraid I only do words."]}}
-}
 }

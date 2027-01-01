@@ -238,7 +238,15 @@ def unique():
             if (k,i) in seen: print(f'{k} {i} is in both {seen[k,i]} and {os.path.basename(p)}'); bad=1
             seen[k,i]=os.path.basename(p)
     if bad: sys.exit('Every person and scene needs an id of its own.')
+def tells():
+    # A tell the body doesn't know is silently nothing.
+    src=open(R+'/scripts/world/person.gd').read(); src=src[src.index('func tell('):src.index('func _pose_face(')]
+    known=set(re.findall(r'"([a-z_]+)"(?=[^\n{]*:)',src))|{''}
+    bad={(t,os.path.basename(p)) for p in glob.glob(R+'/data/talk/*.json') for t in re.findall(r'"tell": "([^"]*)"',open(p).read())}
+    bad={x for x in bad if x[0] not in known}
+    if bad: sys.exit(f'Nobody can do these tells: {sorted(bad)}')
 if __name__=='__main__':
     ids=sys.argv[1:]; unique()
     for p in sorted(glob.glob(R+'/cases/*.txt')):
         if not ids or os.path.basename(p)[:-4] in ids: compile(p)
+    tells()
