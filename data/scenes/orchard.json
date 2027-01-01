@@ -410,6 +410,22 @@
      "say": "The swelling's down, but one eyelid's still half shut, and he keeps touching it."
     }
    },
+   "acts": [
+    {
+     "label": "Put the stung gloves in his coat pocket",
+     "when": [
+      "note:b_veil",
+      "!planted_gloves"
+     ],
+     "do": [
+      "set planted_gloves",
+      "act planted_gloves",
+      "method plant 2"
+     ],
+     "say": "They were on a hook where anybody might have hung them. Now they're where *he* might have.",
+     "region": "chest"
+    }
+   ],
    "pocket": {
     "say": "A surveyor's notice, folded in four.",
     "do": [

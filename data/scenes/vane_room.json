@@ -392,6 +392,22 @@
      "say": "There's a tin of lozenges in his palm. He turns it over and over, and doesn't open it."
     }
    },
+   "acts": [
+    {
+     "label": "Slip the other kitchen glove into his coat",
+     "when": [
+      "note:s_glove",
+      "!planted_glove"
+     ],
+     "do": [
+      "set planted_glove",
+      "act planted_glove",
+      "method plant 2"
+     ],
+     "say": "There's a pile of right-handed ones on the pass. One fewer, now.",
+     "region": "chest"
+    }
+   ],
    "pocket": {
     "say": "Another tin, empty.",
     "do": [

@@ -555,6 +555,25 @@
     "when": "note:s_glove"
    },
    {
+    "id": "s_x_pair",
+    "name": "The other glove, in his own coat",
+    "against": [
+     "scald"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "planted_glove",
+    "tainted_when": "act:planted_glove",
+    "challenge": {
+     "q": "I have never seen that in my life. Who found it?",
+     "truth": "\"I did, after I'd put it there.\" Nobody breathes. Scald asks if he may quote me, and the glove is taken away with tongs.",
+     "lie": "\"It was in your pocket, Mr Scald.\" Which is true, as far as it goes.",
+     "caught": "\"We count them in and out,\" says Stott, very quietly. \"There were twelve rights on the pass when you came in, sir. There's eleven\"",
+     "caught_when": "note:s_eleven"
+    }
+   },
+   {
     "id": "s_x_guild",
     "name": "\"One of us here has none.\"",
     "against": [

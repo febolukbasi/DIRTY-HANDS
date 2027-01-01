@@ -146,8 +146,8 @@ Every smaller case got a second round of questions on 1 Jan (about ten each): wh
 - [x] Search a stomach for a swallowed key (paid_in_full)
 - [x] Impersonate a priest (regrets)
 - [x] Blackmail somebody (pockets)
-- [ ] Plant evidence in more places (`method plant` exists)
-- [ ] More talk in ch5
+- [x] Plant evidence in more places (second_helping, bees)
+- [-] More talk in ch5: left short on purpose. It's a quiet chapter with one person to talk to
 - [ ] Daily routines for people in the hub places
 - [ ] Baked lighting, if High lags on the player's PC
 Extras, only after those: helped or ruined people return as witnesses; the rival's column; harder replay; photo mode.

@@ -315,6 +315,7 @@ d_sideboard -3.6,0,-2.2 rot=30
 person scald sit 1.6,1.52 yaw=175
  head He hasn't taken his coat off. He's been ready to leave since the fish.
  hand_r A notebook, held shut with his thumb in it, about a third of the way through.
+ act chest Slip the other kitchen glove into his coat | when: note:s_glove; !planted_glove | do: set planted_glove; act planted_glove; method plant 2 | say: There's a pile of right-handed ones on the pass. One fewer, now.
  hand_l There's a tin of lozenges in his palm. He turns it over and over, and doesn't open it.
  pocket Another tin, empty. | note s_nothing | do: act pickpocket | caught: scald: Pockets, Mr Crane? In a *restaurant*?
 person thistle cross -2.2,1.4 yaw=150
@@ -361,6 +362,9 @@ x s_x_said | "It was dry." | scald | cant hand | when: note:s_said
 x s_x_safe | Oleander in everything but the bird | scald | hand | when: note:s_safe
 x s_x_plate | One garnish, fanned the wrong way | scald | hand | when: note:s_plate; note:s_three
 x s_x_glove | A left-hand glove, pushed in at the fingers | scald stott | hand | when: note:s_glove
+x s_x_pair | The other glove, in his own coat | scald | hand | when: planted_glove | tainted: act:planted_glove
+q I have never seen that in my life. Who found it? | "I did, after I'd put it there." Nobody breathes. Scald asks if he may quote me, and the glove is taken away with tongs. | "It was in your pocket, Mr Scald." Which is true, as far as it goes. | "We count them in and out," says Stott, very quietly. "There were twelve rights on the pass when you came in, sir. There's eleven"
+caught note:s_eleven
 x s_x_guild | "One of us here has none." | scald | motive | when: note:s_guild
 x s_x_kitchen | Nineteen, and the kitchen left to him | stott | motive | when: note:s_heat
 x s_x_tins | Six empty tins behind a radiator | scald | cant | when: note:s_nothing | tainted: act:pickpocket

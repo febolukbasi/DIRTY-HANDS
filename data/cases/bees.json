@@ -2,7 +2,7 @@
  "notes": {
   "b_cloud": "The bees are hanging in a column over a bare patch of grass, forty yards from the hives. They've been at it since Monday. Nobody can get near.",
   "b_stand": "Under the column there's a frame of four old flagstones, sunk level with the grass. It's a hive stand. There's nothing on it.",
-  "b_moved": "There are four more of those stands, by the hedge, with the hives on them. Those stands are new. The mortar's got this week's rain in it, and no moss.",
+  "b_moved": "There are five more of those stands, by the hedge, with the hives on them. Those stands are new. The mortar's got this week's rain in it, and no moss.",
   "b_dusk": "\"You move bees at dusk,\" says the bee man, \"when they're all in. Anybody who keeps bees knows it. Anybody who doesn't gets stung till he's twice his size.\"",
   "b_home": "\"They fly home to the *place*, not the box. You move a hive a yard, they'll stand in the air where it was, till they drop.\"",
   "b_turf": "The turf over the old stand's been lifted and put back. It's a neat job. The pieces don't quite meet, and the grass is a shade yellow.",
@@ -553,6 +553,25 @@
      "hand"
     ],
     "when": "note:b_said"
+   },
+   {
+    "id": "b_x_gloves",
+    "name": "The stung gloves, in his own coat",
+    "against": [
+     "corn"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "planted_gloves",
+    "tainted_when": "act:planted_gloves",
+    "challenge": {
+     "q": "Those were on a hook in the shed on Tuesday. What are they doing in my coat?",
+     "truth": "\"I put them there.\" Lyle closes his eyes. The gloves go out, and everything they ever touched goes with them.",
+     "lie": "\"That's what I'm asking you.\" He hasn't got an answer, as it isn't his to have.",
+     "caught": "\"I hung them up myself this morning,\" says Tapsell. \"On the hook. I'd not say so if it weren't true\"",
+     "caught_when": "note:b_dusk"
+    }
    },
    {
     "id": "b_x_will",

@@ -48,6 +48,10 @@ func start(g: Game) -> void:
 	rook.setup_done = true
 	if not ride.is_empty():
 		talk.assign(ride["say"])
+		var hat: Node3D = (load("res://assets/models/hat.glb") as PackedScene).instantiate()
+		Mats.dress(hat)
+		car.add_child(hat)
+		hat.position = Vector3(0.38, 1.32, -0.5)
 		return
 	for i: int in (all["talk"] as Array).size():
 		if not State.data.flags.has("k_road_%d" % i) and State.check(all["talk"][i].get("when")):
@@ -158,9 +162,11 @@ func _barrier(at: String) -> void:
 		drive.speed = 0.0
 		var pc: Person = Person.new()
 		pc.setup({"who": "nutley", "pose": "clasp", "at": [0, 0, 0], "look_at_player": true})
-		drive.car.add_child(pc)
-		pc.position = Vector3(-1.5, 0.0, 0.15)
-		pc.rotation.y = deg_to_rad(100.0)
+		game.world.add_child(pc)
+		pc.global_transform = drive.car.global_transform * Transform3D(Basis(Vector3.UP, deg_to_rad(100.0)), Vector3(-1.5, 0.0, 0.15))
+		drive.look = Vector2(-1.2, 0.0)
+		await get_tree().process_frame
+		await get_tree().process_frame  # the signal comes before the camera moves, so twice, so that he's looking out of the window when the car stops
 	State.apply(n.get("do", []))
 	if n.has("pick"):
 		game.set_mode(Game.Mode.PAGE)

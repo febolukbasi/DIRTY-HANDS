@@ -9,7 +9,7 @@ card: Mr Ambrose Yarrow has been missing since Sunday, and his bees won't go hom
 @notes
 b_cloud: The bees are hanging in a column over a bare patch of grass, forty yards from the hives. They've been at it since Monday. Nobody can get near.
 b_stand: Under the column there's a frame of four old flagstones, sunk level with the grass. It's a hive stand. There's nothing on it.
-b_moved: There are four more of those stands, by the hedge, with the hives on them. Those stands are new. The mortar's got this week's rain in it, and no moss.
+b_moved: There are five more of those stands, by the hedge, with the hives on them. Those stands are new. The mortar's got this week's rain in it, and no moss.
 b_dusk: "You move bees at dusk," says the bee man, "when they're all in. Anybody who keeps bees knows it. Anybody who doesn't gets stung till he's twice his size."
 b_home: "They fly home to the *place*, not the box. You move a hive a yard, they'll stand in the air where it was, till they drop."
 b_turf: The turf over the old stand's been lifted and put back. It's a neat job. The pieces don't quite meet, and the grass is a shade yellow.
@@ -90,7 +90,7 @@ corn: Sunday, after his tea. He went out to the hives, as he always did, and he'
 corn: He goes off. He went to Wales once for a fortnight, over a queen. {tell eyes_away} {lie .6}
 > ask hives | Who moved the hives?
 corn: They've not been moved. {tell swallow} {lie .8}
-silas: There are four stands by the hedge with wet mortar in them.
+silas: There are five stands by the hedge with wet mortar in them.
 corn: ... He must have had it done. He never told me anything.
 > ask hands | What's happened to your hands?
 corn: Wasps. There's a nest in the loft, I've been at it all week. {tell hand_still} {lie .7} {jot b_hands}
@@ -258,6 +258,7 @@ person rudge stand 0.4,2.6 yaw=-10
  head He's got three on his hat, and he knows it.
 person corn pockets -1.6,3.6 yaw=20
  hand_r note b_hands
+ act chest Put the stung gloves in his coat pocket | when: note:b_veil; !planted_gloves | do: set planted_gloves; act planted_gloves; method plant 2 | say: They were on a hook where anybody might have hung them. Now they're where *he* might have.
  head The swelling's down, but one eyelid's still half shut, and he keeps touching it.
  pocket A surveyor's notice, folded in four. | note b_notice | do: act pickpocket | caught: corn: In my *coat*? In the middle of a field?
 person lyle clasp 3.4,4.4 yaw=-40
@@ -345,6 +346,9 @@ x b_x_hands | A face like a pudding, and forty holes in a glove | corn | hand | 
 x b_x_boots | Damp boots, four days on, with the welts picked out | corn | hand | when: note:b_boots
 x b_x_spade | A washed blade, and a handle full of clay | corn | hand | when: note:b_spade
 x b_x_said | "Monday. I mean, I'd not know." | corn | hand | when: note:b_said
+x b_x_gloves | The stung gloves, in his own coat | corn | hand | when: planted_gloves | tainted: act:planted_gloves
+q Those were on a hook in the shed on Tuesday. What are they doing in my coat? | "I put them there." Lyle closes his eyes. The gloves go out, and everything they ever touched goes with them. | "That's what I'm asking you." He hasn't got an answer, as it isn't his to have. | "I hung them up myself this morning," says Tapsell. "On the hook. I'd not say so if it weren't true"
+caught note:b_dusk
 x b_x_will | The land to the county, for bees | corn | motive | when: note:b_will
 x b_x_only | The one man on the hill who could move five hives | rudge | motive | when: note:b_dusk; note:b_moved
 x b_x_notice | Fourteen houses, subject to title | corn | motive | when: note:b_notice | tainted: act:pickpocket

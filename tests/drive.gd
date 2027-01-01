@@ -505,6 +505,9 @@ func road() -> void:
 			rd.drive.car.global_position = rd.plan.centre(t)
 			await frames(6)
 	ok(g.mode == Game.Mode.PAGE, "the checkpoint stops the car")
+	var pc: Node3D = g.world.find_children("*", "Person", true, false).filter(func(x: Node) -> bool: return (x as Person).data["who"] == "nutley")[0] as Node3D
+	var cam: Camera3D = g.player.cam
+	ok((-cam.global_basis.z).dot((pc.global_position + Vector3.UP * 1.3 - cam.global_position).normalized()) > 0.7, "and Silas looks at the constable")
 	for at: String in ride_ways(rd.ride["barrier"], "stop"):
 		ok(rd.ride["barrier"].has(at), "checkpoint answer leads somewhere: " + at)
 	rd._barrier("wax")
