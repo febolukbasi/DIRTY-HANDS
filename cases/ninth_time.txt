@@ -76,6 +76,22 @@ leonard: He'd have managed! ... He'd have managed. He had a great deal of... he 
 leonard: He was generous. People didn't know that. {lie .7} {tell breath_hold}
 > ask ring | This is his ring. | when: note:m_ring
 leonard: He gave it to me to hold. Before he... You've been in my waistcoat, Mr Crane. {tell lean_back}
+> ask gift | What was he like to work for?
+leonard: Exacting. {tell lean_forward} He had a vision. One doesn't see vision very often, in variety.
+silas: He paid you four pounds a week.
+leonard: I'm sure it was all that he could manage. {tell eyes_away} {lie .6}
+> ask lottie_l | Lottie's taking it hard.
+leonard: She's a dear girl. Very upright. Points beautifully.
+silas: She says you bring her tea.
+leonard: Do I? {tell blink} Yes. Of course. With... milk. {tell swallow} {lie .8}
+> ask future | What will you do on Monday?
+leonard: Rest. Then perhaps the Tivoli. I feel one owes it to him to go on. {tell smile_late}
+silas: To which of them?
+leonard: I beg your pardon? {tell hand_still}
+> ask hands | Would you show me your hands? | when: note:m_callus
+leonard: How very... There. {tell hand_still} I use a cream.
+silas: For hanging from a bar?
+leonard: It's an excellent cream. {lie .9} {jot m_soft} {tell swallow}
 > fallback charm
 leonard: You're kind. I'm told I don't invite it.
 > fallback provoke
@@ -121,6 +137,18 @@ lottie: He won't look at me. He called me "my dear". Leonard's never called anyb
 lottie: Thank you. I've been wondering, you see. I handed him the padlock.
 > ask suspect | You were closest to the lid. | do: say lottie told_lottie_suspect
 lottie: I'm always closest to the lid. It's in the contract. {tell lean_back}
+> ask act | How long had they been doing the cabinet?
+lottie: Two seasons. Eight weeks here, and it's gone right every time. Leonard used to hum in it. You can't hear from the front. {tell breath_hold}
+silas: Did he hum tonight?
+lottie: ... No. He'd started, and then he was knocking. I thought it was part of it. {tell swallow}
+> ask money_l | Was there money trouble?
+lottie: There's men wait at the stage door, and they're not after autographs. {jot m_debts}
+lottie: He used to send Leonard out in the hat and the scarf. They're the same height. Leonard got a black eye for him in Harrow.
+> ask kirk_l | Would Kirk hurt anybody?
+lottie: Barnaby? He puts a saucer out for the theatre ghost. He'd want it done *tidily*.
+> ask tell_her | What was Leonard like? | when: lottie_ident
+lottie: Funny. Not out loud. {tell breath_hold} He'd bow to me, when I came off. Just a little one. The other one bows to the house.
+lottie: You'll make him take that tailcoat off him, won't you? Leonard hated that coat.
 > fallback charm
 lottie: You've a nice voice. He'd have made you wear a hat.
 > fallback provoke
@@ -157,6 +185,16 @@ kirk: Everybody back here knows. Leonard does the work, and himself does the bow
 > ask tray | Do me a favour. Drop a tray. | when: kirk_tray; believe:is_double | do: method bluff 1
 kirk: What, now?
 kirk: ... Well, I'll be damned. {jot m_bow}
+> ask lid | How would you jam that lid, if you had to?
+kirk: I'd not. {tell lean_forward} ... A wedge'd show. Glue'd smell. You'd want something you could melt in, and it'd set when the water hit.
+silas: You've thought about that quickly.
+kirk: I've thought about it since ten past ten, son. {tell hand_still}
+> ask seen | Did you see anybody in the dock after six?
+kirk: Himself, half past. Said he was "communing with the apparatus". He'd a candle. I shouted at him about the candle. {do set kirk_candle}
+silas: Himself. Or Leonard?
+kirk: He'd his ring on, hadn't he? And he called me Barnaby. Leonard calls me Mr Kirk.
+> ask nineteen | Nineteen years. What did you see?
+kirk: A woman fall in love with a seal. A bass who couldn't die, and we'd no second curtain. {tell smile_late} Two hundred people not notice a thing, every night but Mondays.
 > fallback charm
 kirk: I've worked with tenors. It doesn't touch the sides.
 > fallback provoke
@@ -180,6 +218,12 @@ inez: Pell says it's suicide by showmanship. He's pleased with the phrase.
 inez: Three people who are sorry. One of them's sorry like he's waiting for it to be over.
 > ask when | Can I have them all on the stage?
 inez: When you've got something to say to them, stand at the footlights and say it. Not before. I hate an improviser.
+> ask house | Did anybody in the audience notice anything?
+inez: One lady says he had kinder eyes than last week. She's been told she imagined it.
+silas: Who told her?
+inez: Pell.
+> ask alibis | Who was where?
+inez: Kirk on the prompt side with a book. The girl out front, pointing. The double under the stage by himself, which nobody can speak to except the double. {tell eyes_away}
 > fallback charm
 inez: No.
 > fallback provoke

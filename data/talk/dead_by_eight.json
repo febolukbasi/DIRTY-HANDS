@@ -158,6 +158,68 @@
       ]
      }
     }
+   },
+   {
+    "id": "will",
+    "ask": "Have you made a will?",
+    "lines": [
+     {
+      "t": "tull: Three. The current one's in the bureau, and the other two are for comparison.",
+      "tell": "lean_forward"
+     },
+     "silas: What changed?",
+     {
+      "t": "tull: The adjectives.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "job",
+    "ask": "What did you do for a living?",
+    "lines": [
+     {
+      "t": "tull: Weights and Measures. Thirty-four years. I've closed butchers, Mr Crane, over a quarter of an ounce.",
+      "tell": "smile_late"
+     },
+     "silas: So you'd own a good pair of scales.",
+     {
+      "t": "tull: I... one keeps one's hand in.",
+      "tell": "hand_still",
+      "lie": 0.4
+     }
+    ]
+   },
+   {
+    "id": "library",
+    "ask": "You've got a book overdue.",
+    "lines": [
+     {
+      "t": "tull: I have never had a book overdue in my life. It's due tomorrow.",
+      "tell": "blink"
+     },
+     "silas: You weren't planning to be here tomorrow.",
+     {
+      "t": "tull: One can leave instructions.",
+      "tell": "swallow",
+      "lie": 0.5,
+      "jot": "t_book"
+     }
+    ]
+   },
+   {
+    "id": "noon",
+    "ask": "You typed this before lunch.",
+    "when": "note:t_typed",
+    "lines": [
+     {
+      "t": "tull: I had a premonition.",
+      "lie": 0.9,
+      "tell": "eyes_away"
+     },
+     "silas: With his name in it, and the tea.",
+     "tull: It was a very *detailed* premonition."
+    ]
    }
   ],
   "fallback": {
@@ -293,6 +355,47 @@
       "tell": "breath_hold"
      }
     ]
+   },
+   {
+    "id": "marry",
+    "ask": "How did you two meet?",
+    "lines": [
+     {
+      "t": "coral: He came to check the scales in Dad's shop. He said they were a hair generous. He said it was the only time he'd ever let one off.",
+      "tell": "smile_late"
+     },
+     "coral: I thought, there's somebody in there. I kept thinking it. Nine years."
+    ]
+   },
+   {
+    "id": "insurance",
+    "ask": "He put up your insurance.",
+    "lines": [
+     {
+      "t": "coral: In September. He said you never know. I had to go on the scales for the man. Nine stone two, in my shoes. I was mortified.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "shed",
+    "ask": "What does he do in the shed?",
+    "lines": [
+     {
+      "t": "coral: Rats, he said. He's been at it a fortnight. We haven't got rats. We've got a hedgehog.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "sorry",
+    "ask": "What would you say to him, if there's only till eight?",
+    "lines": [
+     {
+      "t": "coral: I'd say I was going to tell him nicely. I'd got it all written down. I was going to leave it on the kettle.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -392,6 +495,41 @@
       "jot": "t_blue"
      }
     ]
+   },
+   {
+    "id": "plasters",
+    "ask": "He comes in every Thursday.",
+    "lines": [
+     {
+      "t": "hugh: Corn plasters, and a chat. He likes to read the labels. He corrected one of mine, last month. He was right, too.",
+      "tell": "eyes_away"
+     },
+     "silas: Did you ever leave him alone in the shop?",
+     {
+      "t": "hugh: To answer the telephone. Somebody rings, Thursdays. There's never anyone there.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "framed",
+    "ask": "You do see that he's trying to hang you.",
+    "lines": [
+     {
+      "t": "hugh: I see it, yes. I can't even be properly angry. I keep thinking that I did come here to take his wife.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "away",
+    "ask": "Where were you going to go?",
+    "lines": [
+     {
+      "t": "hugh: Brannock. There's a shop going, with a flat over it. I'd measured the window for her plants.",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -452,6 +590,26 @@
     "ask": "If I've got it, where do I say it?",
     "lines": [
      "inez: By the clock on the dresser, in front of all of them. He'll like that. He's been watching it all night."
+    ]
+   },
+   {
+    "id": "doctor",
+    "ask": "What does the doctor want from us?",
+    "lines": [
+     {
+      "t": "inez: A word. One word, and he can send a boy on a bicycle. He says he's never wanted to be wrong about the time so much.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "statement",
+    "ask": "What do you think of his statement?",
+    "lines": [
+     {
+      "t": "inez: It's got a margin. I've never seen a dying man leave a margin.",
+      "jot": "t_typed"
+     }
     ]
    }
   ],

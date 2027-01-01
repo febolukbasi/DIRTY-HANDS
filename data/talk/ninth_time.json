@@ -115,6 +115,68 @@
       "tell": "lean_back"
      }
     ]
+   },
+   {
+    "id": "gift",
+    "ask": "What was he like to work for?",
+    "lines": [
+     {
+      "t": "leonard: Exacting. He had a vision. One doesn't see vision very often, in variety.",
+      "tell": "lean_forward"
+     },
+     "silas: He paid you four pounds a week.",
+     {
+      "t": "leonard: I'm sure it was all that he could manage.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "lottie_l",
+    "ask": "Lottie's taking it hard.",
+    "lines": [
+     "leonard: She's a dear girl. Very upright. Points beautifully.",
+     "silas: She says you bring her tea.",
+     {
+      "t": "leonard: Do I? Yes. Of course. With... milk.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   },
+   {
+    "id": "future",
+    "ask": "What will you do on Monday?",
+    "lines": [
+     {
+      "t": "leonard: Rest. Then perhaps the Tivoli. I feel one owes it to him to go on.",
+      "tell": "smile_late"
+     },
+     "silas: To which of them?",
+     {
+      "t": "leonard: I beg your pardon?",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "hands",
+    "ask": "Would you show me your hands?",
+    "when": "note:m_callus",
+    "lines": [
+     {
+      "t": "leonard: How very... There. I use a cream.",
+      "tell": "hand_still"
+     },
+     "silas: For hanging from a bar?",
+     {
+      "t": "leonard: It's an excellent cream.",
+      "lie": 0.9,
+      "jot": "m_soft",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -298,6 +360,51 @@
       "tell": "lean_back"
      }
     ]
+   },
+   {
+    "id": "act",
+    "ask": "How long had they been doing the cabinet?",
+    "lines": [
+     {
+      "t": "lottie: Two seasons. Eight weeks here, and it's gone right every time. Leonard used to hum in it. You can't hear from the front.",
+      "tell": "breath_hold"
+     },
+     "silas: Did he hum tonight?",
+     {
+      "t": "lottie: ... No. He'd started, and then he was knocking. I thought it was part of it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "money_l",
+    "ask": "Was there money trouble?",
+    "lines": [
+     {
+      "t": "lottie: There's men wait at the stage door, and they're not after autographs.",
+      "jot": "m_debts"
+     },
+     "lottie: He used to send Leonard out in the hat and the scarf. They're the same height. Leonard got a black eye for him in Harrow."
+    ]
+   },
+   {
+    "id": "kirk_l",
+    "ask": "Would Kirk hurt anybody?",
+    "lines": [
+     "lottie: Barnaby? He puts a saucer out for the theatre ghost. He'd want it done *tidily*."
+    ]
+   },
+   {
+    "id": "tell_her",
+    "ask": "What was Leonard like?",
+    "when": "lottie_ident",
+    "lines": [
+     {
+      "t": "lottie: Funny. Not out loud. He'd bow to me, when I came off. Just a little one. The other one bows to the house.",
+      "tell": "breath_hold"
+     },
+     "lottie: You'll make him take that tailcoat off him, won't you? Leonard hated that coat."
+    ]
    }
   ],
   "fallback": {
@@ -425,6 +532,45 @@
       "jot": "m_bow"
      }
     ]
+   },
+   {
+    "id": "lid",
+    "ask": "How would you jam that lid, if you had to?",
+    "lines": [
+     {
+      "t": "kirk: I'd not. ... A wedge'd show. Glue'd smell. You'd want something you could melt in, and it'd set when the water hit.",
+      "tell": "lean_forward"
+     },
+     "silas: You've thought about that quickly.",
+     {
+      "t": "kirk: I've thought about it since ten past ten, son.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "seen",
+    "ask": "Did you see anybody in the dock after six?",
+    "lines": [
+     {
+      "t": "kirk: Himself, half past. Said he was \"communing with the apparatus\". He'd a candle. I shouted at him about the candle.",
+      "do": [
+       "set kirk_candle"
+      ]
+     },
+     "silas: Himself. Or Leonard?",
+     "kirk: He'd his ring on, hadn't he? And he called me Barnaby. Leonard calls me Mr Kirk."
+    ]
+   },
+   {
+    "id": "nineteen",
+    "ask": "Nineteen years. What did you see?",
+    "lines": [
+     {
+      "t": "kirk: A woman fall in love with a seal. A bass who couldn't die, and we'd no second curtain. Two hundred people not notice a thing, every night but Mondays.",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -483,6 +629,25 @@
     "ask": "Can I have them all on the stage?",
     "lines": [
      "inez: When you've got something to say to them, stand at the footlights and say it. Not before. I hate an improviser."
+    ]
+   },
+   {
+    "id": "house",
+    "ask": "Did anybody in the audience notice anything?",
+    "lines": [
+     "inez: One lady says he had kinder eyes than last week. She's been told she imagined it.",
+     "silas: Who told her?",
+     "inez: Pell."
+    ]
+   },
+   {
+    "id": "alibis",
+    "ask": "Who was where?",
+    "lines": [
+     {
+      "t": "inez: Kirk on the prompt side with a book. The girl out front, pointing. The double under the stage by himself, which nobody can speak to except the double.",
+      "tell": "eyes_away"
+     }
     ]
    }
   ],

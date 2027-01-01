@@ -74,6 +74,50 @@
       ]
      }
     ]
+   },
+   {
+    "id": "husband",
+    "ask": "What was your husband like?",
+    "lines": [
+     {
+      "t": "hallam: Loud. Edwin has his jaw. I used to think it was only the jaw.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "floss",
+    "ask": "\"The Mill on the Floss\". It's an odd thing to steal.",
+    "lines": [
+     {
+      "t": "hallam: She's on the third volume. ... One would be. By now. If one had taken it in March.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "chess_h",
+    "ask": "Who do you play draughts with?",
+    "lines": [
+     "hallam: Dora.",
+     "silas: Dora says she can't abide draughts.",
+     {
+      "t": "hallam: She's a very poor loser.",
+      "tell": "eyes_away",
+      "lie": 0.8
+     }
+    ]
+   },
+   {
+    "id": "will_h",
+    "ask": "Who gets the house?",
+    "lines": [
+     {
+      "t": "hallam: My son believes that he does. He's read the will. He hasn't read the *last* one. I had it witnessed by the fishmonger.",
+      "tell": "lean_forward"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -197,6 +241,58 @@
       "tell": "eyes_away"
      },
      "silas: Oh, I will."
+    ]
+   },
+   {
+    "id": "marriage",
+    "ask": "How long were you married?",
+    "lines": [
+     {
+      "t": "edwin: Are. Four years. She was nineteen. I taught her everything. How to keep accounts, how to answer a door.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "gloves",
+    "ask": "She's wearing gloves, in the photograph.",
+    "when": "note:o_bruise",
+    "lines": [
+     {
+      "t": "edwin: It was a church.",
+      "tell": "eyes_away"
+     },
+     "silas: This is the breakfast.",
+     {
+      "t": "edwin: She feels the cold.",
+      "lie": 0.8
+     }
+    ]
+   },
+   {
+    "id": "detective",
+    "ask": "You hired another man first.",
+    "when": "note:o_search",
+    "lines": [
+     {
+      "t": "edwin: Three. One found a Clara Hallam in Brannock. She was sixty. I went, all the same. I like to be thorough.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "if_found",
+    "ask": "What will you do when you find her?",
+    "lines": [
+     {
+      "t": "edwin: Bring her home.",
+      "tell": "smile_late"
+     },
+     "silas: And if she says no?",
+     {
+      "t": "edwin: She doesn't say no. That's rather the point of being married.",
+      "tell": "hand_still"
+     }
     ]
    }
   ],
@@ -322,6 +418,39 @@
      },
      "dora: It's the third shelf. You pull \"Sermons\". Nobody's ever pulled \"Sermons\"."
     ]
+   },
+   {
+    "id": "years_d",
+    "ask": "How long have you been here?",
+    "lines": [
+     "dora: Since I was fourteen. I've seen off two cooks and a burglar. He'd come for the silver. I gave him the plate and told him to go and get a job."
+    ]
+   },
+   {
+    "id": "fish",
+    "ask": "Who's the fish for?",
+    "lines": [
+     {
+      "t": "dora: Friday.",
+      "tell": "eyes_away"
+     },
+     "silas: That's when, not who.",
+     {
+      "t": "dora: Is it? I never had much schooling.",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "night_d",
+    "ask": "What happened the night she went?",
+    "when": "dora_trusts",
+    "lines": [
+     {
+      "t": "dora: She came down the back stairs with one shoe on. Madam was in the kitchen, in her nightdress. She took one look. She said, \"Dora, how are you with wallpaper?\"",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -406,6 +535,38 @@
       "tell": "breath_hold"
      }
     ]
+   },
+   {
+    "id": "day_c",
+    "ask": "What do you do all day?",
+    "lines": [
+     {
+      "t": "clara: The accounts till eleven. Then I've an argument with George Eliot. I know who comes up the drive by the gravel. You walk as if you're sorry for it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "curtain",
+    "ask": "You had the curtain open.",
+    "lines": [
+     {
+      "t": "clara: I wanted to see what a detective looked like.",
+      "tell": "eyes_away"
+     },
+     "silas: And?",
+     "clara: Wetter."
+    ]
+   },
+   {
+    "id": "someday",
+    "ask": "Will you ever come out?",
+    "lines": [
+     {
+      "t": "clara: I come out every night at ten past one. I walk all the way round the lawn in Madam's galoshes. It's only the *days* he's got.",
+      "tell": "lean_forward"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -460,6 +621,23 @@
        "set inez_warned"
       ]
      }
+    ]
+   },
+   {
+    "id": "edwin_i",
+    "ask": "You don't like him.",
+    "lines": [
+     {
+      "t": "inez: He told me I had a calming voice. I've arrested four men who told me that.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "law",
+    "ask": "If a wife leaves, and nobody tells him where she is. Is that a crime?",
+    "lines": [
+     "inez: Not one I've got the form for."
     ]
    }
   ],

@@ -93,6 +93,55 @@
       ]
      }
     ]
+   },
+   {
+    "id": "guests",
+    "ask": "Tell me about your guests.",
+    "lines": [
+     "vail: The quality! A countess in two. A gentleman of commerce in four. Mr Poole, who pays weekly, and by post, from upstairs.",
+     "silas: Any of them worried about their valuables?",
+     {
+      "t": "vail: Why would they be? They're in the safe. They've every one of them signed for it.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "flat",
+    "ask": "Your flat's on the same corridor.",
+    "lines": [
+     "vail: At the far end. One must be near, and not *near*.",
+     "silas: So you'd come up the same stairs as everybody else.",
+     {
+      "t": "vail: I suppose one would. If one were coming up.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   },
+   {
+    "id": "coat",
+    "ask": "You were quick to cover him.",
+    "lines": [
+     {
+      "t": "vail: I used the good cloth. He'd have been appalled.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "pawned",
+    "ask": "Who's \"C. Vail\", at Solomon's on the quay?",
+    "when": "note:g_pawn",
+    "lines": [
+     {
+      "t": "vail: A cousin.",
+      "lie": 0.9,
+      "tell": "breath_hold"
+     },
+     "silas: Also C?",
+     "vail: We're a very consistent family."
+    ]
    }
   ],
   "fallback": {
@@ -216,6 +265,40 @@
       ]
      }
     ]
+   },
+   {
+    "id": "years",
+    "ask": "How long have you been doing this?",
+    "lines": [
+     {
+      "t": "countess: Being a countess? Eleven years. Before that I was a companion to one. She died, and nobody cancelled the hotel.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "jewels",
+    "ask": "Is your jewellery in the safe?",
+    "lines": [
+     {
+      "t": "countess: What there is. It was real when it went in, love. I'd know. I've been selling it one ear at a time.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "countess: I asked for the left garnet on Sunday, and what came back was *glass*. I couldn't say so, could I? I'd have had to say how I knew.",
+      "jot": "g_safe"
+     }
+    ]
+   },
+   {
+    "id": "walk",
+    "ask": "Who else did you pass that night?",
+    "lines": [
+     {
+      "t": "countess: The commercial gentleman, weeping. That was after one. And earlier, himself, with a torch, going down in his socks. I thought, there's a man who's got used to it.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -300,6 +383,36 @@
     "lines": [
      "rudd: He said he'd shown somebody the book, and they'd laughed. He said he'd stopped putting it in books."
     ]
+   },
+   {
+    "id": "tables",
+    "ask": "Where were you playing?",
+    "lines": [
+     {
+      "t": "rudd: Back room of the Cormorant. It's very friendly. They call you by your name while they do it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "emil_book",
+    "ask": "Did he ever show you the book?",
+    "lines": [
+     {
+      "t": "rudd: Once. It's all times. I said, who'd want to read that? He said, \"Somebody will, sir, and he'll be in a hurry.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "sandwich",
+    "ask": "What was in the sandwich?",
+    "lines": [
+     {
+      "t": "rudd: ... Egg. Nobody's asked me that. He'd cut the crusts off. He'd have been cutting the crusts off for himself.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -374,6 +487,23 @@
     "lines": [
      "poole: Thirty-one years of them. They are all very good. The honest ones are the ones with a hole in."
     ]
+   },
+   {
+    "id": "manager",
+    "ask": "What do you make of Mr Vail?",
+    "lines": [
+     {
+      "t": "poole: He types his own letters. A man with a secretary who types his own letters has run out of things he can say aloud.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "eleven",
+    "ask": "Eleven years in one room.",
+    "lines": [
+     "poole: It faces the sea. I am told that it is very fine. I keep the curtain drawn, and then I need not have an opinion."
+    ]
    }
   ],
   "fallback": {
@@ -426,6 +556,20 @@
     "ask": "I want them all down here.",
     "lines": [
      "inez: Ring the bell on the desk. They're hotel people, they'll come."
+    ]
+   },
+   {
+    "id": "safe_i",
+    "ask": "Could we have that safe opened?",
+    "lines": [
+     "inez: He says it's against policy. I said so's a body in the lobby."
+    ]
+   },
+   {
+    "id": "emil_i",
+    "ask": "Did Emil have anybody?",
+    "lines": [
+     "inez: A sister in Harrow, and eighty-one clocks. I rang the sister. She asked who was going to wind them."
     ]
    }
   ],

@@ -69,6 +69,22 @@ wilf: And then in the morning there was a queue.
 wilf: I couldn't leave him with nobody to talk to. I do his face on Sundays.
 >> silence
 wilf: He was my best friend. He *is*. I don't know how you're supposed to say it.
+> ask day | What do you do all day, with it shut?
+wilf: Same as open. I do the brasses and I do the floats. I do the ghosts, one a day, and then it's his turn again.
+silas: Whose turn?
+wilf: The... whichever's next. {tell eyes_away} {lie .6}
+> ask gantz_w | How long have you worked for Mrs Gantz?
+wilf: Since I was fifteen. She took me on when nobody would. She says so every week. {tell lean_back}
+silas: Is she good to you?
+wilf: She lets me sleep in the workshop. {tell hand_still} It's only the one blanket, but you can hear if anybody comes.
+> ask boots | You do a bit of cobbling. | when: note:l_boots
+wilf: My dad did. I can do a sole and a heel. {tell smile_late}
+silas: Who for?
+wilf: ... He walks up and down in the wet. {tell swallow} The ride's damp. They'd go.
+> ask after | What happens to you now, Wilf? | when: wilf_told
+wilf: I thought you'd know. {tell breath_hold}
+silas: What do you want to happen?
+wilf: I'd like somebody to tell his mum, and I'd like it not to be a letter. I've done enough letters.
 > fallback charm
 wilf: That's nice of you. People aren't, off season.
 > fallback provoke
@@ -108,6 +124,20 @@ gantz: It's on the board. They can read it on the way up.
 > ask wilf_said | Wilf's told us about that night. | when: wilf_told
 gantz: Wilf's simple. Wilf talks to the ghosts. {tell swallow} {lie .5}
 silas: One of them, yes.
+> ask wilf_g | Tell me about Wilf Tansy.
+gantz: Cheapest man on the coast. I give him a roof.
+silas: He sleeps under a tarpaulin.
+gantz: It's a *roof* tarpaulin.
+> ask takings | How was the summer?
+gantz: Best since '28. Six hundred a week through that gate, and the ghost train shut two thirds of it. {tell smile_late}
+silas: I thought it shut on the third of May.
+gantz: To *ride*. They could walk through for tuppence. {tell eyes_away} People like to get up close. {do set gantz_walk}
+> ask walked | You sold tickets to walk past him. | when: gantz_walk; believe:is_dickie
+gantz: I sold tickets to walk past a dummy. {tell breath_hold} {lie .8}
+silas: Did you ever go in yourself? After May?
+gantz: ... I don't care for the dark. {tell swallow}
+> ask cup | You had your fortune told that night.
+gantz: I have it told every year. It's a tax expense. {tell eyes_away} {lie .5}
 > fallback charm
 gantz: Try it on the turnstile.
 > fallback provoke
@@ -134,6 +164,14 @@ perdita: I thought he was lonely. I gave him a free reading. It was all swords.
 perdita: Lovely hands. Gold tooth, right here, he was ever so proud. He'd have told me, if he was poorly. {tell swallow} {do set perdita_tooth}
 > ask gantz | What about Mrs Gantz?
 perdita: She had me read the leaves the night they shut the ride. She wanted to know would it be a good summer. Her cup was shaking. {tell eyes_away}
+> ask mother_p | Did Dickie talk about his family?
+perdita: His mum. Harrow. She's half blind, poor love, he reads her the racing. {tell worry} He's not been, has he? She'd have said. Somebody's been writing, and she'd never see that it's a different hand.
+> ask honest | How much of it do you really see?
+perdita: Shoes, rings, and who's been crying. {tell lean_forward} You'd be good at it. You'd hate the scarves.
+silas: What do my shoes say?
+perdita: That you walked here, dear. And that you stood outside a while first.
+> ask secret | Who else knew he wasn't off sick? | when: believe:is_dickie
+perdita: {tell breath_hold} Nobody *knew*. That's the trouble with the sight. Every one of us had a feeling, and every one of us had a mortgage.
 > fallback charm
 perdita: Cross my palm first.
 > fallback provoke
@@ -155,6 +193,12 @@ inez: The boy who found it won't stop talking. His mother's thrilled.
 inez: Eleven ghosts. Ten of them are rubbish.
 > ask end | I'd like to tell it to all of them at once.
 inez: Then put the lights on. There's a lever in there. They can stand on the platform, where the queue goes.
+> ask boy | What did the boy say he saw?
+inez: He pulled the Captain's finger for a bet. He says it was the wrong sort of cold.
+silas: He's bright.
+inez: He's nine. He'd like to know if he can keep the sweets.
+> ask gantz_i | What do we have on Mrs Gantz?
+inez: Two fines for the turnstiles and one for the whelks. Nothing with a body in it. {tell smile_late} She asked me if we'd be paying admission.
 > fallback charm
 inez: You're not winning me a goldfish.
 > fallback provoke

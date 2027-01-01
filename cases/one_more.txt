@@ -59,6 +59,16 @@ hallam: I was very fond of her. I am. One is. {tell swallow} {do set hallam_slip
 > ask know | Mrs Hallam. How many bedrooms have you? | when: believe:room
 hallam: ... Four. {tell breath_hold}
 hallam: Mr Crane, I'm old, and I may have miscounted. I'd take it as a very great kindness if you miscounted as well. {do set hallam_asked}
+> ask husband | What was your husband like?
+hallam: Loud. {tell smile_late} Edwin has his jaw. I used to think it was only the jaw.
+> ask floss | "The Mill on the Floss". It's an odd thing to steal.
+hallam: She's on the third volume. {tell hand_still} ... One would be. By now. If one had taken it in March. {lie .6}
+> ask chess_h | Who do you play draughts with?
+hallam: Dora.
+silas: Dora says she can't abide draughts.
+hallam: She's a very poor loser. {tell eyes_away} {lie .8}
+> ask will_h | Who gets the house?
+hallam: My son believes that he does. {tell lean_forward} He's read the will. He hasn't read the *last* one. I had it witnessed by the fishmonger.
 > fallback charm
 hallam: My husband was charming. I had him stuffed. That's a joke.
 > fallback provoke
@@ -92,6 +102,18 @@ edwin: It stuck. {tell swallow} {lie .7}
 edwin: Harrow. Harrow! Who told you? No, never mind who. {tell lean_forward}
 edwin: There's a boat at six. Send me your bill. {tell eyes_away}
 silas: Oh, I will.
+> ask marriage | How long were you married?
+edwin: Are. Four years. {tell hand_still} She was nineteen. I taught her everything. How to keep accounts, how to answer a door.
+> ask gloves | She's wearing gloves, in the photograph. | when: note:o_bruise
+edwin: It was a church. {tell eyes_away}
+silas: This is the breakfast.
+edwin: She feels the cold. {lie .8}
+> ask detective | You hired another man first. | when: note:o_search
+edwin: Three. {tell lean_forward} One found a Clara Hallam in Brannock. She was sixty. I went, all the same. I like to be thorough.
+> ask if_found | What will you do when you find her?
+edwin: Bring her home. {tell smile_late}
+silas: And if she says no?
+edwin: She doesn't say no. {tell hand_still} That's rather the point of being married.
 > fallback charm
 edwin: We understand each other, I think.
 silas: I'd hate that.
@@ -128,6 +150,14 @@ dora: He broke a door last month. It'd got the lock on his side. You think about
 > ask safe | If there were somebody up there, I wouldn't want him to find them either. | when: believe:hiding
 dora: If there were. {tell swallow} {do set dora_trusts}
 dora: It's the third shelf. You pull "Sermons". Nobody's ever pulled "Sermons".
+> ask years_d | How long have you been here?
+dora: Since I was fourteen. I've seen off two cooks and a burglar. He'd come for the silver. I gave him the plate and told him to go and get a job.
+> ask fish | Who's the fish for?
+dora: Friday. {tell eyes_away}
+silas: That's when, not who.
+dora: Is it? I never had much schooling. {lie .7}
+> ask night_d | What happened the night she went? | when: dora_trusts
+dora: She came down the back stairs with one shoe on. {tell breath_hold} Madam was in the kitchen, in her nightdress. She took one look. She said, "Dora, how are you with wallpaper?"
 > fallback charm
 dora: I've got a mop, sir.
 > fallback provoke
@@ -158,6 +188,14 @@ clara: I'm not shut in, Mr Crane. Everybody else is shut out.
 clara: He's a solicitor. He's got a map with pins in. He's looked in every town but this house. {tell swallow}
 > ask keep | What do you want me to do?
 clara: I'd like you to have found nothing. If that's a thing you can bear. {tell breath_hold}
+> ask day_c | What do you do all day?
+clara: The accounts till eleven. Then I've an argument with George Eliot. I know who comes up the drive by the gravel. {tell smile_late} You walk as if you're sorry for it.
+> ask curtain | You had the curtain open.
+clara: I wanted to see what a detective looked like. {tell eyes_away}
+silas: And?
+clara: Wetter.
+> ask someday | Will you ever come out?
+clara: I come out every night at ten past one. I walk all the way round the lawn in Madam's galoshes. {tell lean_forward} It's only the *days* he's got.
 > fallback charm
 clara: That's kind. I'd forgotten it could be just that.
 > fallback provoke
@@ -179,6 +217,10 @@ inez: He keeps offering me sherry. He keeps watching which way I look.
 inez: I think the old lady's lying, and the housekeeper's lying, and he's the only one who's told me what he wants. I don't like that he's the only one.
 > ask end | Where do I give them the answer?
 inez: Dinner gong, on the landing. Hit that and they'll all come. And Silas. Think who's listening. {do set inez_warned}
+> ask edwin_i | You don't like him.
+inez: He told me I had a calming voice. {tell eyes_away} I've arrested four men who told me that.
+> ask law | If a wife leaves, and nobody tells him where she is. Is that a crime?
+inez: Not one I've got the form for.
 > fallback charm
 inez: Save it for the sherry.
 > fallback provoke

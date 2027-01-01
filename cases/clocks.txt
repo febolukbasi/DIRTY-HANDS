@@ -68,6 +68,20 @@ vail: I do. Only I do. {tell swallow} The guests find it reassuring.
 > ask trap | Emil isn't dead, you know. He's been talking in the ambulance. | when: believe:struck | do: method bluff 1; say vail told_emil_alive
 vail: He can't be. I listened for... {tell breath_hold}
 vail: I should have listened for a pulse, I mean, one should. Before the ambulance. {tell swallow} {do set vail_slip}
+> ask guests | Tell me about your guests.
+vail: The quality! A countess in two. A gentleman of commerce in four. Mr Poole, who pays weekly, and by post, from upstairs.
+silas: Any of them worried about their valuables?
+vail: Why would they be? {tell blink} They're in the safe. They've every one of them signed for it. {tell hand_still}
+> ask flat | Your flat's on the same corridor.
+vail: At the far end. One must be near, and not *near*.
+silas: So you'd come up the same stairs as everybody else.
+vail: I suppose one would. {tell swallow} If one were coming up. {lie .5}
+> ask coat | You were quick to cover him.
+vail: I used the good cloth. {tell eyes_away} He'd have been appalled.
+> ask pawned | Who's "C. Vail", at Solomon's on the quay? | when: note:g_pawn
+vail: A cousin. {lie .9} {tell breath_hold}
+silas: Also C?
+vail: We're a very consistent family.
 > fallback charm
 vail: You're too kind. Will you be wanting a room?
 > fallback provoke
@@ -105,6 +119,13 @@ countess: Don't you "love" me, I'm from... oh, *sugar*. Leeds. I'm from Leeds. I
 countess: He knew I wasn't one. He bowed anyway. He did it properly, too. {tell swallow}
 > ask heard | Did you hear anything in the night?
 countess: The rail squeaks when he polishes it. It squeaked, and it stopped, and then it didn't start again. I thought, that's early. {do set countess_heard}
+> ask years | How long have you been doing this?
+countess: Being a countess? Eleven years. Before that I was a companion to one. {tell smile_late} She died, and nobody cancelled the hotel.
+> ask jewels | Is your jewellery in the safe?
+countess: What there is. It was real when it went in, love. I'd know. I've been selling it one ear at a time. {tell lean_forward}
+countess: I asked for the left garnet on Sunday, and what came back was *glass*. I couldn't say so, could I? I'd have had to say how I knew. {jot g_safe}
+> ask walk | Who else did you pass that night?
+countess: The commercial gentleman, weeping. That was after one. {tell eyes_away} And earlier, himself, with a torch, going down in his socks. I thought, there's a man who's got used to it.
 > fallback charm
 countess: That's a lovely manner. You could do Bath.
 > fallback provoke
@@ -132,6 +153,12 @@ rudd: Quarter past one. He let me in and he never said a word. He lent me his sa
 rudd: He walked me up. Then he reached up and he stopped my clock. Just hooked the thing up. I said, "What's that for?" He said, "So one thing in the building's honest, sir." {jot g_hooked} {do set rudd_saw}
 > ask borrowed | Did he say he was worried?
 rudd: He said he'd shown somebody the book, and they'd laughed. He said he'd stopped putting it in books.
+> ask tables | Where were you playing?
+rudd: Back room of the Cormorant. It's very friendly. They call you by your name while they do it. {tell swallow}
+> ask emil_book | Did he ever show you the book?
+rudd: Once. It's all times. I said, who'd want to read that? He said, "Somebody will, sir, and he'll be in a hurry." {tell breath_hold}
+> ask sandwich | What was in the sandwich?
+rudd: ... Egg. {tell swallow} Nobody's asked me that. He'd cut the crusts off. He'd have been cutting the crusts off for himself.
 > fallback charm
 rudd: You're the second person who's been nice to me. The first one's under that cloth.
 > fallback provoke
@@ -161,6 +188,10 @@ poole: It is correct. I like to know where I am.
 poole: He was the only man in this building who wrote down what happened, rather than what he was told. I shall miss him. {tell eyes_away}
 > ask advice | You must have heard a lot of alibis.
 poole: Thirty-one years of them. They are all very good. The honest ones are the ones with a hole in.
+> ask manager | What do you make of Mr Vail?
+poole: He types his own letters. {tell hand_still} A man with a secretary who types his own letters has run out of things he can say aloud.
+> ask eleven | Eleven years in one room.
+poole: It faces the sea. I am told that it is very fine. I keep the curtain drawn, and then I need not have an opinion.
 > fallback charm
 poole: You do that very well. I have it down several times.
 > fallback provoke
@@ -182,6 +213,10 @@ inez: Pell says a clock fell on him. Pell says "time caught up with him". I said
 inez: Three people who signed a book. Every one of them checked what they'd written before they'd talk to me.
 > ask end | I want them all down here.
 inez: Ring the bell on the desk. They're hotel people, they'll come.
+> ask safe_i | Could we have that safe opened?
+inez: He says it's against policy. I said so's a body in the lobby.
+> ask emil_i | Did Emil have anybody?
+inez: A sister in Harrow, and eighty-one clocks. I rang the sister. She asked who was going to wind them.
 > fallback charm
 inez: It's quarter to seven in the morning.
 > fallback provoke

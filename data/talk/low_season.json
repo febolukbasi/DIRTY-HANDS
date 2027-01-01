@@ -99,6 +99,63 @@
       ]
      }
     }
+   },
+   {
+    "id": "day",
+    "ask": "What do you do all day, with it shut?",
+    "lines": [
+     "wilf: Same as open. I do the brasses and I do the floats. I do the ghosts, one a day, and then it's his turn again.",
+     "silas: Whose turn?",
+     {
+      "t": "wilf: The... whichever's next.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "gantz_w",
+    "ask": "How long have you worked for Mrs Gantz?",
+    "lines": [
+     {
+      "t": "wilf: Since I was fifteen. She took me on when nobody would. She says so every week.",
+      "tell": "lean_back"
+     },
+     "silas: Is she good to you?",
+     {
+      "t": "wilf: She lets me sleep in the workshop. It's only the one blanket, but you can hear if anybody comes.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "boots",
+    "ask": "You do a bit of cobbling.",
+    "when": "note:l_boots",
+    "lines": [
+     {
+      "t": "wilf: My dad did. I can do a sole and a heel.",
+      "tell": "smile_late"
+     },
+     "silas: Who for?",
+     {
+      "t": "wilf: ... He walks up and down in the wet. The ride's damp. They'd go.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "after",
+    "ask": "What happens to you now, Wilf?",
+    "when": "wilf_told",
+    "lines": [
+     {
+      "t": "wilf: I thought you'd know.",
+      "tell": "breath_hold"
+     },
+     "silas: What do you want to happen?",
+     "wilf: I'd like somebody to tell his mum, and I'd like it not to be a letter. I've done enough letters."
+    ]
    }
   ],
   "fallback": {
@@ -257,6 +314,64 @@
      },
      "silas: One of them, yes."
     ]
+   },
+   {
+    "id": "wilf_g",
+    "ask": "Tell me about Wilf Tansy.",
+    "lines": [
+     "gantz: Cheapest man on the coast. I give him a roof.",
+     "silas: He sleeps under a tarpaulin.",
+     "gantz: It's a *roof* tarpaulin."
+    ]
+   },
+   {
+    "id": "takings",
+    "ask": "How was the summer?",
+    "lines": [
+     {
+      "t": "gantz: Best since '28. Six hundred a week through that gate, and the ghost train shut two thirds of it.",
+      "tell": "smile_late"
+     },
+     "silas: I thought it shut on the third of May.",
+     {
+      "t": "gantz: To *ride*. They could walk through for tuppence. People like to get up close.",
+      "tell": "eyes_away",
+      "do": [
+       "set gantz_walk"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "walked",
+    "ask": "You sold tickets to walk past him.",
+    "when": [
+     "gantz_walk",
+     "believe:is_dickie"
+    ],
+    "lines": [
+     {
+      "t": "gantz: I sold tickets to walk past a dummy.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     },
+     "silas: Did you ever go in yourself? After May?",
+     {
+      "t": "gantz: ... I don't care for the dark.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "cup",
+    "ask": "You had your fortune told that night.",
+    "lines": [
+     {
+      "t": "gantz: I have it told every year. It's a tax expense.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
    }
   ],
   "fallback": {
@@ -335,6 +450,39 @@
       "tell": "eyes_away"
      }
     ]
+   },
+   {
+    "id": "mother_p",
+    "ask": "Did Dickie talk about his family?",
+    "lines": [
+     {
+      "t": "perdita: His mum. Harrow. She's half blind, poor love, he reads her the racing. He's not been, has he? She'd have said. Somebody's been writing, and she'd never see that it's a different hand.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "honest",
+    "ask": "How much of it do you really see?",
+    "lines": [
+     {
+      "t": "perdita: Shoes, rings, and who's been crying. You'd be good at it. You'd hate the scarves.",
+      "tell": "lean_forward"
+     },
+     "silas: What do my shoes say?",
+     "perdita: That you walked here, dear. And that you stood outside a while first."
+    ]
+   },
+   {
+    "id": "secret",
+    "ask": "Who else knew he wasn't off sick?",
+    "when": "believe:is_dickie",
+    "lines": [
+     {
+      "t": "perdita: Nobody *knew*. That's the trouble with the sight. Every one of us had a feeling, and every one of us had a mortgage.",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -383,6 +531,25 @@
     "ask": "I'd like to tell it to all of them at once.",
     "lines": [
      "inez: Then put the lights on. There's a lever in there. They can stand on the platform, where the queue goes."
+    ]
+   },
+   {
+    "id": "boy",
+    "ask": "What did the boy say he saw?",
+    "lines": [
+     "inez: He pulled the Captain's finger for a bet. He says it was the wrong sort of cold.",
+     "silas: He's bright.",
+     "inez: He's nine. He'd like to know if he can keep the sweets."
+    ]
+   },
+   {
+    "id": "gantz_i",
+    "ask": "What do we have on Mrs Gantz?",
+    "lines": [
+     {
+      "t": "inez: Two fines for the turnstiles and one for the whelks. Nothing with a body in it. She asked me if we'd be paying admission.",
+      "tell": "smile_late"
+     }
     ]
    }
   ],

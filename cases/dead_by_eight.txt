@@ -80,6 +80,22 @@ tull: ... It was a good sum. {tell lean_forward}
 tull: Thallium. Nine stone two. Nobody's ever checked my working before. {do set tull_told; method charm 1; outcome saved}
 >> provoke | ask: Then sit there and die of it. Hugh Penrose will bring lilies.
 tull: He'll hang! I've got it in type! {tell lean_forward} {do set tull_angry}
+> ask will | Have you made a will?
+tull: Three. The current one's in the bureau, and the other two are for comparison. {tell lean_forward}
+silas: What changed?
+tull: The adjectives. {tell eyes_away}
+> ask job | What did you do for a living?
+tull: Weights and Measures. Thirty-four years. I've closed butchers, Mr Crane, over a quarter of an ounce. {tell smile_late}
+silas: So you'd own a good pair of scales.
+tull: I... one keeps one's hand in. {tell hand_still} {lie .4}
+> ask library | You've got a book overdue.
+tull: I have never had a book overdue in my life. It's due tomorrow. {tell blink}
+silas: You weren't planning to be here tomorrow.
+tull: One can leave instructions. {tell swallow} {lie .5} {jot t_book}
+> ask noon | You typed this before lunch. | when: note:t_typed
+tull: I had a premonition. {lie .9} {tell eyes_away}
+silas: With his name in it, and the tea.
+tull: It was a very *detailed* premonition.
 > fallback charm
 tull: I haven't the time to be liked.
 > fallback provoke
@@ -117,6 +133,15 @@ coral: Ambrose found out in August. He was very decent. He bought me a coat, and
 coral: Ambrose? He's never washed a cup. There's his gloves on the line, though, look. I thought, that's a start. {jot t_gloves}
 > ask leave | Were you going to leave him?
 coral: Tomorrow. I'd told Hugh. I hadn't told Ambrose. {tell breath_hold}
+> ask marry | How did you two meet?
+coral: He came to check the scales in Dad's shop. He said they were a hair generous. He said it was the only time he'd ever let one off. {tell smile_late}
+coral: I thought, there's somebody in there. I kept thinking it. Nine years.
+> ask insurance | He put up your insurance.
+coral: In September. He said you never know. {tell hand_still} I had to go on the scales for the man. Nine stone two, in my shoes. I was mortified.
+> ask shed | What does he do in the shed?
+coral: Rats, he said. He's been at it a fortnight. {tell eyes_away} We haven't got rats. We've got a hedgehog.
+> ask sorry | What would you say to him, if there's only till eight?
+coral: I'd say I was going to tell him nicely. {tell swallow} I'd got it all written down. I was going to leave it on the kettle.
 > fallback charm
 coral: Don't be kind. I'll scorch it.
 > fallback provoke
@@ -149,6 +174,14 @@ hugh: I was one short at the stock-take. I should have reported it. I thought it
 hugh: One fewer than I should! All right? And he's in the shop every Thursday, for his corn plasters! {jot t_hugh_sale}
 > ask cure | If it were thallium, could you stop it?
 hugh: There's a blue pigment. Prussian. It binds it. But you'd need to know tonight, and he says he hasn't the least idea. {jot t_blue}
+> ask plasters | He comes in every Thursday.
+hugh: Corn plasters, and a chat. He likes to read the labels. He corrected one of mine, last month. {tell eyes_away} He was right, too.
+silas: Did you ever leave him alone in the shop?
+hugh: To answer the telephone. {tell breath_hold} Somebody rings, Thursdays. There's never anyone there.
+> ask framed | You do see that he's trying to hang you.
+hugh: I see it, yes. I can't even be properly angry. {tell swallow} I keep thinking that I did come here to take his wife.
+> ask away | Where were you going to go?
+hugh: Brannock. There's a shop going, with a flat over it. I'd measured the window for her plants. {tell smile_late}
 > fallback charm
 hugh: I'm sorry, I'm not at my best. I'm being accused by a corpse.
 > fallback provoke
@@ -172,6 +205,10 @@ inez: Doctor's in the hall. He says it could be any of nine things and he's got 
 inez: He's not frightened. I'd be frightened. {tell eyes_away}
 > ask end | If I've got it, where do I say it?
 inez: By the clock on the dresser, in front of all of them. He'll like that. He's been watching it all night.
+> ask doctor | What does the doctor want from us?
+inez: A word. One word, and he can send a boy on a bicycle. {tell eyes_away} He says he's never wanted to be wrong about the time so much.
+> ask statement | What do you think of his statement?
+inez: It's got a margin. I've never seen a dying man leave a margin. {jot t_typed}
 > fallback charm
 inez: Not in front of the dying.
 > fallback provoke
