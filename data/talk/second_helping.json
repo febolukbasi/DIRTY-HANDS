@@ -92,6 +92,41 @@
       ]
      }
     }
+   },
+   {
+    "id": "write_s",
+    "ask": "You write before you eat?",
+    "lines": [
+     {
+      "t": "scald: One makes *notes*. The palate is a matter of preparation.",
+      "tell": "eyes_away"
+     },
+     "silas: The turbot hadn't arrived.",
+     {
+      "t": "scald: I could hear it coming.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "seat",
+    "ask": "Why do you always sit at place three?",
+    "lines": [
+     {
+      "t": "scald: The light. One can see into the pass from there. One sees what goes into what.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "fever",
+    "ask": "How long have you been back at work?",
+    "lines": [
+     {
+      "t": "scald: Since the fever? Two years. They said my first column back was my best. \"He has learned to *look*,\" somebody wrote.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -208,6 +243,26 @@
      },
      "stott: She was going to say something at the dinner. She wrote it on an order pad. I thought it was a toast."
     ]
+   },
+   {
+    "id": "scald_s",
+    "ask": "Does Mr Scald ever come into the kitchen?",
+    "lines": [
+     {
+      "t": "stott: All the time. He likes to watch it made. Chef used to give him a spoon of something and look at his face. Then last week she stopped looking. She just sort of nodded.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "after_s",
+    "ask": "What happens to this place now?",
+    "lines": [
+     {
+      "t": "stott: She'd written the week's menu up. I thought I might just... do it. Somebody's ordered the eels.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -301,6 +356,26 @@
     "ask": "Was there going to be a speech?",
     "lines": [
      "thistle: Chef Sorrel asked for five minutes after the pudding. She said it would be short and it would be about taste."
+    ]
+   },
+   {
+    "id": "salt",
+    "ask": "Has he ever got one wrong?",
+    "lines": [
+     {
+      "t": "thistle: At the spring dinner somebody had put salt in the sugar basin. We all pulled faces. Mr Scald asked for more.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "fourteen_t",
+    "ask": "The fourteenth place. Did you see anybody in it?",
+    "lines": [
+     {
+      "t": "thistle: I counted heads for the minutes, twice. I got thirteen, and then I got fourteen, and I put it down to the sherry.",
+      "tell": "worry"
+     }
     ]
    }
   ],

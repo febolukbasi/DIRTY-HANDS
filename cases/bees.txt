@@ -61,6 +61,10 @@ rudge: He talked to them. He told them when his mother died, that's the way of i
 rudge: Nobody's told them about him. I've not had the heart, and anyway they know.
 > ask near | Can we get to the ground under them?
 rudge: Give me till dusk and a smoker and I'll move them for you. And I'll want it in writing that it was asked for. {do set bees_moveable}
+> ask years_r | How long have you kept them?
+rudge: Since I was six. You don't keep them. You leave a door open, and they're good enough to use it.
+> ask brother_r | And Cornelius?
+rudge: Never came past the gate. He'd hold his breath going by. {tell eyes_away} Sixty year next door to them, and he still thinks it's the smell of *fear* that does it. It's the hair oil.
 > fallback charm
 rudge: Save it for them. They like a low voice.
 > fallback provoke
@@ -86,7 +90,7 @@ corn: Sunday, after his tea. He went out to the hives, as he always did, and he'
 corn: He goes off. He went to Wales once for a fortnight, over a queen. {tell eyes_away} {lie .6}
 > ask hives | Who moved the hives?
 corn: They've not been moved. {tell swallow} {lie .8}
-silas: There are five stands by the hedge with wet mortar in them.
+silas: There are four stands by the hedge with wet mortar in them.
 corn: ... He must have had it done. He never told me anything.
 > ask hands | What's happened to your hands?
 corn: Wasps. There's a nest in the loft, I've been at it all week. {tell hand_still} {lie .7} {jot b_hands}
@@ -96,6 +100,14 @@ corn: For *bees*. Four hundred years, and it goes to the bees. I get the house, 
 corn: It's dying! There's no apples in it, there's no money in it, there's nothing in it but him in a veil talking to a box! I'd fourteen houses on paper and he laughed at me! He *laughed*! {tell lean_forward} {do set corn_cross}
 > ask notice | Fourteen houses, subject to title. | when: note:b_notice
 corn: A man's allowed to ask. {tell swallow} {lie .7}
+> ask growing | What was it like, growing up here?
+corn: He got the orchard, and I got the *accounts*. {tell eyes_away} Our mother used to call us in for tea. She called him by name.
+> ask sunday_c | What did you do on Sunday night?
+corn: Read. Went up early. {tell hand_still} {lie .6}
+silas: What were you reading?
+corn: ... A seed catalogue. {tell swallow} {lie .8}
+> ask noise_c | Why not ask Tapsell to see to them?
+corn: I don't want them *seen* to. I want them to go and stand somewhere else. {tell breath_hold}
 > fallback charm
 corn: Don't. My brother was the charming one. Look where it's got him.
 > fallback provoke
@@ -131,6 +143,10 @@ silas: And what did you tell him?
 lyle: I told him to go home. {tell worry}
 > ask title | What's "subject to title" mean?
 lyle: It means a man has drawn fourteen houses on land he doesn't own, and expects to.
+> ask ambrose_l | What was he like as a client?
+lyle: He paid in honey. I've forty pounds of it. {tell smile_late} I don't care for honey. I never told him.
+> ask contest | Could Cornelius have broken the will?
+lyle: No. But if there were no body, there'd be no death, and if there's no death there's no will. {tell worry} A man can manage his missing brother's affairs for seven years.
 > fallback charm
 lyle: I charge for that.
 > fallback provoke

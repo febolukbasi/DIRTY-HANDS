@@ -107,6 +107,47 @@
       "tell": "swallow"
      }
     ]
+   },
+   {
+    "id": "real_t",
+    "ask": "You asked Mrs Bevin about doing a real one.",
+    "lines": [
+     {
+      "t": "teague: It was a joke.",
+      "tell": "smile_late",
+      "lie": 0.6
+     },
+     "silas: Was it a good one?",
+     {
+      "t": "teague: She said that nobody'd want to see it. There's a queue.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "credit",
+    "ask": "Nobody signed the photograph.",
+    "lines": [
+     {
+      "t": "teague: No. Well. One wouldn't.",
+      "tell": "breath_hold"
+     },
+     "silas: It's very well lit.",
+     {
+      "t": "teague: It's only the one lamp, low, from the left. It's all in where you... I should think.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "morning_t",
+    "ask": "Where were you when it was unveiled?",
+    "lines": [
+     {
+      "t": "teague: At the back. I like to see where people look first.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -215,6 +256,26 @@
       "tell": "swallow"
      }
     ]
+   },
+   {
+    "id": "dead_g",
+    "ask": "Didn't it worry you?",
+    "lines": [
+     {
+      "t": "goss: I've done eleven hangings and a guillotine. I did think he was very *patient*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "best",
+    "ask": "Why's it your best?",
+    "lines": [
+     {
+      "t": "goss: As a rule they send me a face that knows it's being looked at. This one had stopped minding.",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -311,6 +372,26 @@
      },
      "bevin: He asked me in October whether we'd ever done a real one. A real crime, with a real body. I said we'd be shut in a week."
     ]
+   },
+   {
+    "id": "money_b",
+    "ask": "Will you take it down?",
+    "lines": [
+     {
+      "t": "bevin: At six. When we shut. I'm not proud of that. I've nine people on wages.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "sister_b",
+    "ask": "His sister's outside.",
+    "lines": [
+     {
+      "t": "bevin: I know. She paid. She'd got to the front before anybody knew who she was. I've put her in my office with the brandy. I gave her the sixpence back.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -392,6 +473,21 @@
     "ask": "Is anybody here at night?",
     "lines": [
      "beddoe: Teague, some nights, for the printing. He has a key. It's the only way he gets the quiet."
+    ]
+   },
+   {
+    "id": "people_b",
+    "ask": "What do people do, when they see it?",
+    "lines": [
+     {
+      "t": "beddoe: They go quiet, and then they look for the knife. There's one gentleman didn't. He only looked at the empty chair. He'd a ticket, same as anybody.",
+      "tell": "eyes_away"
+     },
+     "silas: What was he like?",
+     {
+      "t": "beddoe: Polite. He held the door. I couldn't tell you his *face*. I've thought about it.",
+      "tell": "worry"
+     }
     ]
    }
   ],

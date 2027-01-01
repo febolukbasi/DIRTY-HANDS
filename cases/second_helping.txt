@@ -65,6 +65,14 @@ scald: She was going to make a speech. {tell swallow}
 scald: ... Did she tell you that herself? She can't have. {tell breath_hold} {lie .8}
 >> provoke | ask: Two years. Two years of describing the wallpaper.
 scald: Do you know what I have left? The look of it. The smell, a little. The *noise* a room makes when a plate goes down right. I'm better at it than I ever was with a tongue! I've been *kinder*! {tell lean_forward} {do set scald_cross}
+> ask write_s | You write before you eat?
+scald: One makes *notes*. {tell eyes_away} The palate is a matter of preparation.
+silas: The turbot hadn't arrived.
+scald: I could hear it coming. {tell smile_late}
+> ask seat | Why do you always sit at place three?
+scald: The light. {tell hand_still} One can see into the pass from there. One sees what goes into what.
+> ask fever | How long have you been back at work?
+scald: Since the fever? Two years. {tell swallow} They said my first column back was my best. "He has learned to *look*," somebody wrote.
 > fallback charm
 scald: You're wasted. Come and do the theatre, nobody can tell if you're lying.
 > fallback provoke
@@ -100,6 +108,10 @@ stott: Chef. Always. Nobody touches a sauce in her kitchen. She'd a tub of flowe
 > ask chef | What was she like?
 stott: Frightening. Lovely. She'd taste everything with the same spoon and wipe it on her apron and you'd want to die for her. {tell swallow}
 stott: She was going to say something at the dinner. She wrote it on an order pad. I thought it was a toast.
+> ask scald_s | Does Mr Scald ever come into the kitchen?
+stott: All the time. He likes to watch it made. {tell eyes_away} Chef used to give him a spoon of something and look at his face. Then last week she stopped looking. She just sort of nodded.
+> ask after_s | What happens to this place now?
+stott: She'd written the week's menu up. {tell swallow} I thought I might just... do it. Somebody's ordered the eels.
 > fallback charm
 stott: Don't. I'll cry in the stock again.
 > fallback provoke
@@ -130,6 +142,10 @@ thistle: Thirteen of us. Mr Scald at three, where the light's best, he insists o
 thistle: And there's a fourteenth place at the end, facing the kitchen. I didn't lay it. I lay all of them. {jot g_place} {tell worry}
 > ask speech | Was there going to be a speech?
 thistle: Chef Sorrel asked for five minutes after the pudding. She said it would be short and it would be about taste.
+> ask salt | Has he ever got one wrong?
+thistle: At the spring dinner somebody had put salt in the sugar basin. {tell lean_forward} We all pulled faces. Mr Scald asked for more.
+> ask fourteen_t | The fourteenth place. Did you see anybody in it?
+thistle: I counted heads for the minutes, twice. I got thirteen, and then I got fourteen, and I put it down to the sherry. {tell worry}
 > fallback charm
 thistle: I have a husband, two dogs, and a minute-book. Try the dogs.
 > fallback provoke

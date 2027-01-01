@@ -64,6 +64,23 @@
       ]
      }
     ]
+   },
+   {
+    "id": "years_r",
+    "ask": "How long have you kept them?",
+    "lines": [
+     "rudge: Since I was six. You don't keep them. You leave a door open, and they're good enough to use it."
+    ]
+   },
+   {
+    "id": "brother_r",
+    "ask": "And Cornelius?",
+    "lines": [
+     {
+      "t": "rudge: Never came past the gate. He'd hold his breath going by. Sixty year next door to them, and he still thinks it's the smell of *fear* that does it. It's the hair oil.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -140,7 +157,7 @@
       "tell": "swallow",
       "lie": 0.8
      },
-     "silas: There are five stands by the hedge with wet mortar in them.",
+     "silas: There are four stands by the hedge with wet mortar in them.",
      "corn: ... He must have had it done. He never told me anything."
     ]
    },
@@ -189,6 +206,43 @@
       "t": "corn: A man's allowed to ask.",
       "tell": "swallow",
       "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "growing",
+    "ask": "What was it like, growing up here?",
+    "lines": [
+     {
+      "t": "corn: He got the orchard, and I got the *accounts*. Our mother used to call us in for tea. She called him by name.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "sunday_c",
+    "ask": "What did you do on Sunday night?",
+    "lines": [
+     {
+      "t": "corn: Read. Went up early.",
+      "tell": "hand_still",
+      "lie": 0.6
+     },
+     "silas: What were you reading?",
+     {
+      "t": "corn: ... A seed catalogue.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   },
+   {
+    "id": "noise_c",
+    "ask": "Why not ask Tapsell to see to them?",
+    "lines": [
+     {
+      "t": "corn: I don't want them *seen* to. I want them to go and stand somewhere else.",
+      "tell": "breath_hold"
      }
     ]
    }
@@ -297,6 +351,26 @@
     "ask": "What's \"subject to title\" mean?",
     "lines": [
      "lyle: It means a man has drawn fourteen houses on land he doesn't own, and expects to."
+    ]
+   },
+   {
+    "id": "ambrose_l",
+    "ask": "What was he like as a client?",
+    "lines": [
+     {
+      "t": "lyle: He paid in honey. I've forty pounds of it. I don't care for honey. I never told him.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "contest",
+    "ask": "Could Cornelius have broken the will?",
+    "lines": [
+     {
+      "t": "lyle: No. But if there were no body, there'd be no death, and if there's no death there's no will. A man can manage his missing brother's affairs for seven years.",
+      "tell": "worry"
+     }
     ]
    }
   ],

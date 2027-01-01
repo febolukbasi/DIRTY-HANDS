@@ -129,6 +129,42 @@
       "lie": 0.8
      }
     ]
+   },
+   {
+    "id": "late",
+    "ask": "Was a train of yours ever late?",
+    "lines": [
+     {
+      "t": "ruddle: The 7.14. Once, in 1911. There was a cow. I wrote to everybody who'd been on it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "knees_r",
+    "ask": "You've had those trousers brushed.",
+    "lines": [
+     {
+      "t": "ruddle: I brush them every night.",
+      "tell": "hand_still"
+     },
+     "silas: At the knee?",
+     {
+      "t": "ruddle: One kneels. To wind the stove.",
+      "tell": "swallow",
+      "lie": 0.8
+     }
+    ]
+   },
+   {
+    "id": "barty_r",
+    "ask": "You'd known him a long time.",
+    "lines": [
+     {
+      "t": "ruddle: Twenty-two years. He gave me the corner by the fire when I retired. He said, \"You'll want somewhere to be on time for.\"",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -255,6 +291,26 @@
       "jot": "o_bolts"
      }
     ]
+   },
+   {
+    "id": "club_i",
+    "ask": "What were you getting out of the club?",
+    "lines": [
+     {
+      "t": "ivy: A goose. And a doll for next door's girl. I've paid in since the week my Ted went. It's the only thing I've never been behind with.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "eustace_i",
+    "ask": "What's Eustace like?",
+    "lines": [
+     {
+      "t": "ivy: Straight. You could hang a picture off him. He came round when Ted died and stopped the clock, and then he couldn't bear it. He came back at four and started it again.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -345,6 +401,28 @@
      {
       "t": "dabney: Barty, at nine, every night of the world. He thought we didn't know. We'd have missed it if he'd stopped. It was like being tucked in.",
       "jot": "o_fast"
+     }
+    ]
+   },
+   {
+    "id": "played",
+    "ask": "What did you play, when you played louder?",
+    "lines": [
+     {
+      "t": "dabney: \"The Lost Chord\". There was a bump in the second verse. I put it down to my left hand.",
+      "tell": "eyes_away"
+     },
+     "silas: What time was that?",
+     "dabney: I've told you. I don't keep time. I merely suggest it."
+    ]
+   },
+   {
+    "id": "professor",
+    "ask": "What are you a professor of?",
+    "lines": [
+     {
+      "t": "dabney: Phrenology. It went out from under me.",
+      "tell": "smile_late"
      }
     ]
    }
@@ -449,6 +527,26 @@
      {
       "t": "peg: Ten minutes on at nine, ten minutes back in the morning when he came down. Only he didn't come down, did he?",
       "jot": "o_right",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "debts_p",
+    "ask": "Did he owe money?",
+    "lines": [
+     {
+      "t": "peg: He'd a way of paying you back with your own. You'd be so pleased to get it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "next_p",
+    "ask": "Will you keep it open?",
+    "lines": [
+     {
+      "t": "peg: There's a wake to do. They'll want it here. I'll have to work out who's going to call time.",
       "tell": "breath_hold"
      }
     ]

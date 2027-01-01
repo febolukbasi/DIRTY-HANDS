@@ -65,6 +65,10 @@ abel: Say what? To who? {tell lean_forward} I've done two year for warehouse bre
 abel: So I thought: I'll just not let it go. I'll bid. They'll have to open it to deliver it.
 > ask knock | Did you knock on it?
 abel: Tuesday night. Twice. {tell swallow} And it knocked back, the once, and I went outside and I was sick in the rain, and then I came in and started bidding. {jot l_tap}
+> ask who_a | Who do you think's in it?
+abel: I don't know. {tell swallow} I keep thinking, it's somebody who was polite about it. It only knocked the once.
+> ask boy_a | Does the boy know?
+abel: I told him it was lead. {tell eyes_away} He's fifteen. He's been carrying the small lots round the long way.
 > fallback charm
 abel: Don't. I'll cry, and then I'll lose my place in the bidding.
 > fallback provoke
@@ -98,6 +102,10 @@ silas: No. But the police have a van.
 vole: ... I shall take a very long time over lot twenty.
 > ask sheet | Why is there a sheet on it?
 vole: There isn't. There shouldn't be. {tell breath_hold} We sheet nothing. People want to see the scratches, it's half the fun.
+> ask abel_v | What's Abel like?
+vole: He drops nothing and says nothing. I took him on out of the prison gate. {tell eyes_away} He's the only man here who wipes his feet.
+> ask slow | How slowly can you sell a harmonium?
+vole: I can have it *played*. {tell smile_late}
 > fallback charm
 vole: Four hundred a week I'm charming at. You're not in the catalogue.
 > fallback provoke
@@ -135,6 +143,12 @@ silas: Because then it goes into store, in the name of a man who doesn't exist, 
 desmond: (He looks at the clock.) {tell swallow} {do set desmond_rattled}
 > ask clock | You keep looking at the clock.
 desmond: I've a train. {tell hand_still} {lie .6}
+> ask married | How long have you been married?
+desmond: Six years. {tell eyes_away} It's her house. One never quite gets the run of the cupboards.
+> ask cat | What happened to the cat?
+desmond: I beg your pardon?
+silas: The wardrobe frightened it.
+desmond: Oh. It went. {tell swallow} {lie .5} It was hers.
 > fallback charm
 desmond: You're wasted here. The pictures went at eleven.
 > fallback provoke
@@ -172,6 +186,8 @@ inez: The one in the third row is Loyne. He's not bid once, and he's looked at t
 > ask report | This is what I think. | report
 > ask end | Stop the sale.
 inez: Go up to the rostrum, then. They'll all look at you. That's rather the point of a rostrum.
+> ask sister_i | What did the sister say?
+inez: That Vera never goes anywhere without ringing her. Every night, six o'clock, three rings, to save the tuppence. {tell eyes_away} Monday there weren't any.
 > fallback charm
 inez: Bid for it.
 > fallback provoke

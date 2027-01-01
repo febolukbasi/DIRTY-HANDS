@@ -64,6 +64,12 @@ bryony: And then I won one. {jot m_cards}
 > ask kessel | What about Mr Kessel?
 bryony: He came out that October. They had the adjudication out, up here, for two hours. I made them a pot of tea and I took the dog out. {jot m_visit} {tell worry}
 bryony: When I came back they'd both gone out, and Mr Kessel had signed himself off in the book. There's a hut by the fog signal where nobody goes. I never thought to look in it. Why would I?
+> ask lonely | What's it like out here?
+bryony: There's a seal. He's called the Assistant Keeper. {tell smile_late} He's very poor on paperwork.
+> ask hand_b | How do you write like him?
+bryony: He taught me my letters. I'd only to stop trying to do them *better*. {tell eyes_away} It went, by the end. I got proud.
+> ask board_b | Would you want to stay?
+bryony: Nobody's asked me that. {tell breath_hold} ... I've done the tide tables up to next Christmas.
 > fallback charm
 bryony: That's nice. Say it again when the fog's in and we'll see.
 > fallback provoke
@@ -105,6 +111,14 @@ kessel: It was adjudicated a draw. It was won. It was won by me, and three men i
 kessel: For the adjudication. We talked it through, and I left on the four. {tell hand_still} {lie .7}
 > ask set | Your club set is a knight short.
 kessel: Somebody pocketed it, years back. There's always somebody. {tell swallow} {lie .8}
+> ask quay_k | What was he like, across a board?
+kessel: He hummed. {tell eyes_away} He'd hum when he was losing. I'd nineteen years of that humming.
+silas: And that October?
+kessel: He didn't hum at all. He offered me a biscuit. {tell swallow}
+> ask carry_k | Do you still carry the set about?
+kessel: Always. {tell hand_still} I had a knight whittled. It falls over.
+> ask two_k | The two games you won. What happened?
+kessel: I looked at them for a month. {tell lean_forward} I don't think that I did win them. I think that I was *let*.
 > fallback charm
 kessel: You've a nice way with you. That's two moves wasted.
 > fallback provoke
@@ -140,6 +154,10 @@ renn: Goes with the keeper. Fourteen days on a death. {jot m_tenancy} It's a har
 renn: She signs "pp T. Quay". We took it that he'd a bad hand. {tell eyes_away} The forms have been immaculate. The light's not missed a night in two years.
 > ask boat | Who comes out here?
 renn: The mail on Tuesdays, the fish boat on Thursdays, and nobody else without I know about it. The boatman keeps a log, and he's honest, mostly. {jot m_boat}
+> ask inspect | Did nobody ever come and look?
+renn: I came out last spring. She said he was asleep. I saw his boots by the door, and two cups. {tell worry} I said I wouldn't wake him.
+> ask cistern_r | Why were you so set on that cistern?
+renn: It's on the schedule. Annual draining. {tell eyes_away} She'd written back, in his hand: "Not this year." I thought it was *about the weather*.
 > fallback charm
 renn: I'm fifty-eight and I've a wife with a temper.
 > fallback provoke

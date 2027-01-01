@@ -97,6 +97,36 @@
      "silas: He was already dead.",
      "tench: He was. And there was a warm stove and nobody near it, and I thought: somebody's still here. And I wrote faster. I'm not sorry and I'll not pretend to be, and I'd have brought the money just the same."
     ]
+   },
+   {
+    "id": "carried",
+    "ask": "Did nobody ask you what was in the bags?",
+    "lines": [
+     {
+      "t": "tench: A constable held the gate for me. I told him jam.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "people_t",
+    "ask": "Who else was in that book?",
+    "lines": [
+     {
+      "t": "tench: The baker. The girl at the wool shop. A man who borrowed four shillings for a wreath and has paid back nine pounds. I did his page first.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "quirk_t",
+    "ask": "What was Quirk like?",
+    "lines": [
+     {
+      "t": "tench: Civil. He always asked after your family. It was so you'd know that he knew their names.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -239,6 +269,48 @@
       ]
      }
     }
+   },
+   {
+    "id": "left_v",
+    "ask": "You're wearing one glove's worth of chilblains.",
+    "lines": [
+     {
+      "t": "verrall: I've poor circulation.",
+      "tell": "hand_still"
+     },
+     "silas: In the right hand only?",
+     {
+      "t": "verrall: ... It's the bag. One carries it in the cold.",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
+   {
+    "id": "patients_v",
+    "ask": "Did you ever treat Quirk?",
+    "lines": [
+     {
+      "t": "verrall: For his chest. I told him he'd a year. He said he'd put it on my bill.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "friday_v",
+    "ask": "And on Friday night?",
+    "lines": [
+     {
+      "t": "verrall: A confinement, on Hope Street.",
+      "tell": "eyes_away",
+      "lie": 0.7
+     },
+     "silas: I thought that she was in labor now.",
+     {
+      "t": "verrall: ... It's been a long one.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -348,6 +420,26 @@
      {
       "t": "ashby: Vestry meeting until ten, and I walked home with Carrick and Pennefather, who disagree with me about everything including that.",
       "jot": "p_night"
+     }
+    ]
+   },
+   {
+    "id": "sermon",
+    "ask": "What'll you preach on, Sunday?",
+    "lines": [
+     {
+      "t": "ashby: Debts. I chose it a month ago. I don't see how I can get up there and say it with a straight face.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "quirk_a",
+    "ask": "Did you ever want to kill him?",
+    "lines": [
+     {
+      "t": "ashby: Every Friday. Between the gate and the counter. Then he'd say \"Mind the step, Vicar,\" and I would mind it.",
+      "tell": "breath_hold"
      }
     ]
    }

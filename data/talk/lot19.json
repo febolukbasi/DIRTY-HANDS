@@ -82,6 +82,26 @@
       "jot": "l_tap"
      }
     ]
+   },
+   {
+    "id": "who_a",
+    "ask": "Who do you think's in it?",
+    "lines": [
+     {
+      "t": "abel: I don't know. I keep thinking, it's somebody who was polite about it. It only knocked the once.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "boy_a",
+    "ask": "Does the boy know?",
+    "lines": [
+     {
+      "t": "abel: I told him it was lead. He's fifteen. He's been carrying the small lots round the long way.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -179,6 +199,26 @@
      {
       "t": "vole: There isn't. There shouldn't be. We sheet nothing. People want to see the scratches, it's half the fun.",
       "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "abel_v",
+    "ask": "What's Abel like?",
+    "lines": [
+     {
+      "t": "vole: He drops nothing and says nothing. I took him on out of the prison gate. He's the only man here who wipes his feet.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "slow",
+    "ask": "How slowly can you sell a harmonium?",
+    "lines": [
+     {
+      "t": "vole: I can have it *played*.",
+      "tell": "smile_late"
      }
     ]
    }
@@ -307,6 +347,29 @@
       "lie": 0.6
      }
     ]
+   },
+   {
+    "id": "married",
+    "ask": "How long have you been married?",
+    "lines": [
+     {
+      "t": "desmond: Six years. It's her house. One never quite gets the run of the cupboards.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "cat",
+    "ask": "What happened to the cat?",
+    "lines": [
+     "desmond: I beg your pardon?",
+     "silas: The wardrobe frightened it.",
+     {
+      "t": "desmond: Oh. It went. It was hers.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
    }
   ],
   "fallback": {
@@ -424,6 +487,16 @@
     "ask": "Stop the sale.",
     "lines": [
      "inez: Go up to the rostrum, then. They'll all look at you. That's rather the point of a rostrum."
+    ]
+   },
+   {
+    "id": "sister_i",
+    "ask": "What did the sister say?",
+    "lines": [
+     {
+      "t": "inez: That Vera never goes anywhere without ringing her. Every night, six o'clock, three rings, to save the tuppence. Monday there weren't any.",
+      "tell": "eyes_away"
+     }
     ]
    }
   ],

@@ -65,6 +65,10 @@ dowd: ... It was further off than it should have been. I've thought about that a
 dowd: They will. I'd hang it on me. Nine men, and a boy with a cat. {tell swallow}
 > ask crisp | What do you know about Crisp?
 dowd: Salvage. He's been on the rocks longer than I have. {tell eyes_away} He was alongside before the water was in her. I remember thinking: that's quick, even for him.
+> ask boy_d | Did you know the boy?
+dowd: He brought me my tea. He'd put the sugar in already, he thought that I looked like sugar. {tell swallow} I don't take it. I drank it.
+> ask ring_d | What does a bell sound like, in fog?
+dowd: Like it's behind you. So you count. Brannock's got a crack in her, she says it twice. {tell breath_hold} This one only said it once. I *heard* that. I heard it and I thought, she's been mended.
 > fallback charm
 dowd: Don't be kind. I can't hold it if you're kind.
 > fallback provoke
@@ -105,6 +109,14 @@ crisp: I didn't put her on the Teeth! A pilot put her on the Teeth! {tell lean_f
 crisp: My grandfather built this yard out of what the sea gave up. You take what's given. {do set crisp_cross}
 > ask hands | What's that in your nails?
 crisp: Copper. We handle copper all day. {tell hand_still} {lie .8} {jot f_crisp}
+> ask trade_c | What does a wreck like this pay?
+crisp: A third. Half, if it's Admiralty. {tell eyes_away} I've not worked it out.
+silas: You've written it on the claim.
+crisp: Somebody has to. {tell swallow}
+> ask men | Nine men, Mr Crisp.
+crisp: She should've floated! {tell lean_forward} That's a flat shelf, she'd have sat there like a hen! {tell breath_hold}
+silas: If she'd come on a bit slower.
+crisp: ... Any seaman'd tell you the same. {tell hand_still} {lie .6}
 > fallback charm
 crisp: You'd not last a winter.
 > fallback provoke
@@ -135,9 +147,13 @@ verger: It's wound. It's set. It wants looking at by somebody younger than me.
 verger: It went *thud*. Like hitting a coat. {jot f_brannock} And then I heard a bell going, away east, very far off, as if it was somebody else's.
 verger: I thought, well, that's the fog. Fog does queer things with a bell.
 > ask jude | What about St Jude's?
-verger: Nobody's rung Jude's since the war. Old Mr Pell's the sexton there and he's seventy-four and his hands are no good. {jot f_jude}
+verger: Nobody's rung Jude's since the war. Old Mr Garth's the sexton there and he's seventy-four and his hands are no good. {jot f_jude}
 > ask key | Who has the keys?
-verger: Me, for Brannock. Mr Pell, for Jude's. And there's a key on a nail in the porch at Jude's, which everybody in the parish knows about and nobody says.
+verger: Me, for Brannock. Mr Garth, for Jude's. And there's a key on a nail in the porch at Jude's, which everybody in the parish knows about and nobody says.
+> ask young | Who else goes up your tower?
+verger: Nobody. It's a hundred and eight steps. {tell eyes_away} Though I said to the wife, somebody's been up there in wet boots. She said it was me.
+> ask jude_v | What did Jude's sound like?
+verger: Sweet. No crack in her. They used to ring her for weddings. {tell swallow} I never thought I'd hear her and wish I hadn't.
 > fallback charm
 verger: Get away with you.
 > fallback provoke

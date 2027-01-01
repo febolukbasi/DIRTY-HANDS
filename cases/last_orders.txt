@@ -77,6 +77,14 @@ ruddle: ... (He puts the watch away, and his hand stays on it.) {do set ruddle_s
 ruddle: I can't abide a wrong clock. I'd get up in the night. {tell hand_still} {jot o_minute}
 silas: It's right this morning.
 ruddle: Is it? {tell eyes_away} {lie .8} Well. Good.
+> ask late | Was a train of yours ever late?
+ruddle: The 7.14. Once, in 1911. There was a cow. {tell eyes_away} I wrote to everybody who'd been on it.
+> ask knees_r | You've had those trousers brushed.
+ruddle: I brush them every night. {tell hand_still}
+silas: At the knee?
+ruddle: One kneels. {tell swallow} To wind the stove. {lie .8}
+> ask barty_r | You'd known him a long time.
+ruddle: Twenty-two years. He gave me the corner by the fire when I retired. He said, "You'll want somewhere to be on time for." {tell swallow}
 > fallback charm
 ruddle: You'd have been a menace on a platform.
 > fallback provoke
@@ -117,6 +125,10 @@ ivy: Everybody goes by it. What else is there to go by? {tell smile_late} Well. 
 ivy: Barty? Lovely. {tell eyes_away} He was lovely, and he'd have the coat off your back, and you'd help him on with it.
 > ask bolts | What did he do at closing?
 ivy: Same as always. Quarter past by that clock, bang, bang, top and bottom. {jot o_bolts} You can hear it from my kitchen. I heard it last night with my hand on the kettle.
+> ask club_i | What were you getting out of the club?
+ivy: A goose. And a doll for next door's girl. {tell smile_late} I've paid in since the week my Ted went. It's the only thing I've never been behind with.
+> ask eustace_i | What's Eustace like?
+ivy: Straight. You could hang a picture off him. {tell eyes_away} He came round when Ted died and stopped the clock, and then he couldn't bear it. He came back at four and started it again.
 > fallback charm
 ivy: Cheeky. Buy some whelks.
 > fallback provoke
@@ -146,6 +158,12 @@ dabney: The brothers Sprake. They left together, at five to and at two minutes p
 dabney: He'd gone down for the tin, I believe. Or to see Barty about the tin. {tell eyes_away} There was a certain amount of voice, below. I played louder. One does.
 > ask clock | Did you ever see anybody touch the clock?
 dabney: Barty, at nine, every night of the world. He thought we didn't know. {jot o_fast} We'd have missed it if he'd stopped. It was like being tucked in.
+> ask played | What did you play, when you played louder?
+dabney: "The Lost Chord". {tell eyes_away} There was a bump in the second verse. I put it down to my left hand.
+silas: What time was that?
+dabney: I've told you. I don't keep time. I merely suggest it.
+> ask professor | What are you a professor of?
+dabney: Phrenology. {tell smile_late} It went out from under me.
 > fallback charm
 dabney: Requests are sixpence.
 > fallback provoke
@@ -179,6 +197,10 @@ peg: ... No. {tell worry} I heard him go to it at night, sometimes. I turned ove
 peg: He's been up and down those steps for twenty-two years, mostly drunk. He could do it with a barrel. {tell lean_forward} He never fell. I'd have married somebody else if he was a man who fell.
 > ask clock | Who set the clock?
 peg: Ten minutes on at nine, ten minutes back in the morning when he came down. {jot o_right} {tell breath_hold} Only he didn't come down, did he?
+> ask debts_p | Did he owe money?
+peg: He'd a way of paying you back with your own. {tell eyes_away} You'd be so pleased to get it.
+> ask next_p | Will you keep it open?
+peg: There's a wake to do. They'll want it here. {tell breath_hold} I'll have to work out who's going to call time.
 > fallback charm
 peg: I'm a widow since breakfast. Try me Monday.
 > fallback provoke

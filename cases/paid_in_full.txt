@@ -70,6 +70,12 @@ tench: Four. I counted. You would, at that weight.
 tench: The light was on in the back and the door was on the latch, and I put the bags on the counter and I did the book, and I did not look at him more than I had to. {jot p_night} {tell swallow}
 silas: He was already dead.
 tench: He was. And there was a warm stove and nobody near it, and I thought: somebody's still here. And I wrote faster. I'm not sorry and I'll not pretend to be, and I'd have brought the money just the same.
+> ask carried | Did nobody ask you what was in the bags?
+tench: A constable held the gate for me. I told him jam. {tell smile_late}
+> ask people_t | Who else was in that book?
+tench: The baker. The girl at the wool shop. A man who borrowed four shillings for a wreath and has paid back nine pounds. {tell lean_forward} I did his page first.
+> ask quirk_t | What was Quirk like?
+tench: Civil. {tell eyes_away} He always asked after your family. It was so you'd know that he knew their names.
 > fallback charm
 tench: I've a vicar for that.
 > fallback provoke
@@ -110,6 +116,16 @@ verrall: Then it will be the man who owed him most, won't it. {tell swallow} {li
 >> provoke | ask: You were still at that stove, weren't you, when the coins came in.
 verrall: Forty bags! {tell lean_forward} Forty bags of pennies coming in through the *door* while I'm on my knees at a stove! Do you know what that sounds like, in a dead man's shop?
 verrall: ... (He puts his glasses back on.) {do set verrall_said}
+> ask left_v | You're wearing one glove's worth of chilblains.
+verrall: I've poor circulation. {tell hand_still}
+silas: In the right hand only?
+verrall: ... It's the bag. One carries it in the cold. {tell swallow} {lie .6}
+> ask patients_v | Did you ever treat Quirk?
+verrall: For his chest. I told him he'd a year. {tell smile_late} He said he'd put it on my bill.
+> ask friday_v | And on Friday night?
+verrall: A confinement, on Hope Street. {tell eyes_away} {lie .7}
+silas: I thought that she was in labor now.
+verrall: ... It's been a long one. {tell swallow}
 > fallback charm
 verrall: You'd have made a very good doctor. You've the manner.
 > fallback provoke
@@ -145,6 +161,10 @@ ashby: She found out in the second year and she has never once mentioned it to m
 ashby: And on Saturday morning she came in with her boots soaked and she said: it's done, and it's all of it, and I said done, Mrs Tench? and she said all of it.
 > ask night | Friday night?
 ashby: Vestry meeting until ten, and I walked home with Carrick and Pennefather, who disagree with me about everything including that. {jot p_night}
+> ask sermon | What'll you preach on, Sunday?
+ashby: Debts. {tell smile_late} I chose it a month ago. I don't see how I can get up there and say it with a straight face.
+> ask quirk_a | Did you ever want to kill him?
+ashby: Every Friday. {tell breath_hold} Between the gate and the counter. Then he'd say "Mind the step, Vicar," and I would mind it.
 > fallback charm
 ashby: You are very kind and I am very tired.
 > fallback provoke

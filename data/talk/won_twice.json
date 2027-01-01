@@ -78,6 +78,36 @@
      },
      "bryony: When I came back they'd both gone out, and Mr Kessel had signed himself off in the book. There's a hut by the fog signal where nobody goes. I never thought to look in it. Why would I?"
     ]
+   },
+   {
+    "id": "lonely",
+    "ask": "What's it like out here?",
+    "lines": [
+     {
+      "t": "bryony: There's a seal. He's called the Assistant Keeper. He's very poor on paperwork.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "hand_b",
+    "ask": "How do you write like him?",
+    "lines": [
+     {
+      "t": "bryony: He taught me my letters. I'd only to stop trying to do them *better*. It went, by the end. I got proud.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "board_b",
+    "ask": "Would you want to stay?",
+    "lines": [
+     {
+      "t": "bryony: Nobody's asked me that. ... I've done the tide tables up to next Christmas.",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -226,6 +256,41 @@
       "lie": 0.8
      }
     ]
+   },
+   {
+    "id": "quay_k",
+    "ask": "What was he like, across a board?",
+    "lines": [
+     {
+      "t": "kessel: He hummed. He'd hum when he was losing. I'd nineteen years of that humming.",
+      "tell": "eyes_away"
+     },
+     "silas: And that October?",
+     {
+      "t": "kessel: He didn't hum at all. He offered me a biscuit.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "carry_k",
+    "ask": "Do you still carry the set about?",
+    "lines": [
+     {
+      "t": "kessel: Always. I had a knight whittled. It falls over.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "two_k",
+    "ask": "The two games you won. What happened?",
+    "lines": [
+     {
+      "t": "kessel: I looked at them for a month. I don't think that I did win them. I think that I was *let*.",
+      "tell": "lean_forward"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -337,6 +402,26 @@
      {
       "t": "renn: The mail on Tuesdays, the fish boat on Thursdays, and nobody else without I know about it. The boatman keeps a log, and he's honest, mostly.",
       "jot": "m_boat"
+     }
+    ]
+   },
+   {
+    "id": "inspect",
+    "ask": "Did nobody ever come and look?",
+    "lines": [
+     {
+      "t": "renn: I came out last spring. She said he was asleep. I saw his boots by the door, and two cups. I said I wouldn't wake him.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "cistern_r",
+    "ask": "Why were you so set on that cistern?",
+    "lines": [
+     {
+      "t": "renn: It's on the schedule. Annual draining. She'd written back, in his hand: \"Not this year.\" I thought it was *about the weather*.",
+      "tell": "eyes_away"
      }
     ]
    }

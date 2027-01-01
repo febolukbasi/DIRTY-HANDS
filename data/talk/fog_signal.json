@@ -61,6 +61,26 @@
       "tell": "eyes_away"
      }
     ]
+   },
+   {
+    "id": "boy_d",
+    "ask": "Did you know the boy?",
+    "lines": [
+     {
+      "t": "dowd: He brought me my tea. He'd put the sugar in already, he thought that I looked like sugar. I don't take it. I drank it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "ring_d",
+    "ask": "What does a bell sound like, in fog?",
+    "lines": [
+     {
+      "t": "dowd: Like it's behind you. So you count. Brannock's got a crack in her, she says it twice. This one only said it once. I *heard* that. I heard it and I thought, she's been mended.",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -201,6 +221,37 @@
       "jot": "f_crisp"
      }
     ]
+   },
+   {
+    "id": "trade_c",
+    "ask": "What does a wreck like this pay?",
+    "lines": [
+     {
+      "t": "crisp: A third. Half, if it's Admiralty. I've not worked it out.",
+      "tell": "eyes_away"
+     },
+     "silas: You've written it on the claim.",
+     {
+      "t": "crisp: Somebody has to.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "men",
+    "ask": "Nine men, Mr Crisp.",
+    "lines": [
+     {
+      "t": "crisp: She should've floated! That's a flat shelf, she'd have sat there like a hen!",
+      "tell": "breath_hold"
+     },
+     "silas: If she'd come on a bit slower.",
+     {
+      "t": "crisp: ... Any seaman'd tell you the same.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
    }
   ],
   "fallback": {
@@ -290,7 +341,7 @@
     "ask": "What about St Jude's?",
     "lines": [
      {
-      "t": "verger: Nobody's rung Jude's since the war. Old Mr Pell's the sexton there and he's seventy-four and his hands are no good.",
+      "t": "verger: Nobody's rung Jude's since the war. Old Mr Garth's the sexton there and he's seventy-four and his hands are no good.",
       "jot": "f_jude"
      }
     ]
@@ -299,7 +350,27 @@
     "id": "key",
     "ask": "Who has the keys?",
     "lines": [
-     "verger: Me, for Brannock. Mr Pell, for Jude's. And there's a key on a nail in the porch at Jude's, which everybody in the parish knows about and nobody says."
+     "verger: Me, for Brannock. Mr Garth, for Jude's. And there's a key on a nail in the porch at Jude's, which everybody in the parish knows about and nobody says."
+    ]
+   },
+   {
+    "id": "young",
+    "ask": "Who else goes up your tower?",
+    "lines": [
+     {
+      "t": "verger: Nobody. It's a hundred and eight steps. Though I said to the wife, somebody's been up there in wet boots. She said it was me.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "jude_v",
+    "ask": "What did Jude's sound like?",
+    "lines": [
+     {
+      "t": "verger: Sweet. No crack in her. They used to ring her for weddings. I never thought I'd hear her and wish I hadn't.",
+      "tell": "swallow"
+     }
     ]
    }
   ],

@@ -69,6 +69,16 @@ silas: Nine?
 teague: ... It was in the papers. {tell hand_still} {lie .8}
 silas: The papers say "missing". His own sister can't say since when.
 teague: Everybody's saying nine. {jot u_nine} {tell swallow}
+> ask real_t | You asked Mrs Bevin about doing a real one.
+teague: It was a joke. {tell smile_late} {lie .6}
+silas: Was it a good one?
+teague: She said that nobody'd want to see it. {tell eyes_away} There's a queue.
+> ask credit | Nobody signed the photograph.
+teague: No. {tell breath_hold} Well. One wouldn't.
+silas: It's very well lit.
+teague: It's only the one lamp, low, from the left. It's all in where you... {tell hand_still} I should think.
+> ask morning_t | Where were you when it was unveiled?
+teague: At the back. {tell eyes_away} I like to see where people look first.
 > fallback charm
 teague: You're very easy to talk to. I've noticed that about you.
 > fallback provoke
@@ -103,6 +113,10 @@ goss: It's on the bench, under the calipers. {jot u_photo} I'll want it back. I'
 goss: It's on the right in the photograph. {jot u_watch} I put what's there. If his boots were odd I'd have made them odd.
 > ask face | You've never seen this man?
 goss: Only in the photograph, and I've seen more of him than his mother has. {tell swallow} You get to know a face. That one was not asleep.
+> ask dead_g | Didn't it worry you?
+goss: I've done eleven hangings and a guillotine. {tell eyes_away} I did think he was very *patient*.
+> ask best | Why's it your best?
+goss: As a rule they send me a face that knows it's being looked at. {tell breath_hold} This one had stopped minding.
 > fallback charm
 goss: I've been flattered by professionals. Mrs Bevin's a professional.
 > fallback provoke
@@ -134,6 +148,10 @@ bevin: There's a padlock and two keys. Mine, and the one on the nail in the offi
 > ask teague | Tell me about Teague.
 bevin: Clever. Sulky. Does beautiful work and nobody ever sees it, because it's postcards of the Princes in the Tower. {tell eyes_away}
 bevin: He asked me in October whether we'd ever done a real one. A real crime, with a real body. I said we'd be shut in a week.
+> ask money_b | Will you take it down?
+bevin: At six. When we shut. {tell eyes_away} I'm not proud of that. I've nine people on wages.
+> ask sister_b | His sister's outside.
+bevin: I know. She paid. {tell swallow} She'd got to the front before anybody knew who she was. I've put her in my office with the brandy. I gave her the sixpence back.
 > fallback charm
 bevin: I've a man in Margate who does that better.
 > fallback provoke
@@ -162,6 +180,10 @@ beddoe: Nobody. {tell worry} I was the first one in. The doors were locked and t
 beddoe: The sheet downstairs has been folded back and put straight again, more than once. I know how I fold a sheet. {jot u_sheet}
 > ask night | Is anybody here at night?
 beddoe: Teague, some nights, for the printing. He has a key. It's the only way he gets the quiet.
+> ask people_b | What do people do, when they see it?
+beddoe: They go quiet, and then they look for the knife. {tell eyes_away} There's one gentleman didn't. He only looked at the empty chair. He'd a ticket, same as anybody.
+silas: What was he like?
+beddoe: Polite. He held the door. {tell worry} I couldn't tell you his *face*. I've thought about it.
 > fallback charm
 beddoe: You're all right, you are.
 > fallback provoke
