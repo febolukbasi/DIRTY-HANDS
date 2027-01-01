@@ -65,7 +65,7 @@ func _ready() -> void:
 		for n: Node in w.find_children("*", "Light3D", true, false):
 			lit += 1
 			shade += 1 if (n as Light3D).shadow_enabled else 0
-		print("BUDGET %-18s calls %5d  tris %4dk  shadow calls %5d  shadow tris %5dk  lights %2d  casting %2d  ms %d" % [names[i], worst[0], worst[1] / 1000, worst[2], worst[3] / 1000, lit, shade, Time.get_ticks_msec() - t0])
+		print("BUDGET %-18s calls %5d  tris %4dk  shadow calls %5d  shadow tris %5dk  lights %2d  casting %2d  card %4d MB  ms %d" % [names[i], worst[0], worst[1] / 1000, worst[2], worst[3] / 1000, lit, shade, Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED) / 1e6, Time.get_ticks_msec() - t0])
 		w.queue_free()
 		await get_tree().process_frame
-	get_tree().quit()
+	OS.kill(OS.get_process_id())  # shortcut: software Vulkan hangs on the way out, drop it when quit() works here

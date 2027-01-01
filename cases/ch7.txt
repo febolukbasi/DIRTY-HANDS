@@ -63,6 +63,14 @@ quilter: It's sold, or it's pulped. {tell breath_hold} Yours are signed for. "A.
 quilter: Mr Poole? {tell worry} He's... He's very... {tell eyes_away} It's awful. He's been here for thirty-one years. He gives me a plant at Christmas.
 silas: What sort of plant?
 quilter: The pink one. I'm not to let the cat near it. {do set quilter_plant}
+> ask other3 | Do the other three like him?
+quilter: Mr Dace borrows his umbrella. Miss Fenn asked him to the wedding, and he sent a toast rack. {tell eyes_away} And Mr Orde shouted at him once, about a ribbon, and Mr Poole said, "I have that." And do you know, Mr Orde's never shouted since.
+> ask error | Has he ever made a mistake?
+quilter: Once. {tell breath_hold} A judge said "mourning", with a U, and he put it without. He came in on the Sunday to do the whole page again. I said, "Nobody'd have seen it, Mr Poole." He said, "It would have been *there*."
+> ask calls | How do people know to expect him?
+quilter: Oh, he rings up first. {tell smile_late} "This is the court." He's got a lovely manner. I've had letters. They say, what a *considerate* gentleman, he asked if we'd got a chair with a straight back.
+silas: She heard it a second after I did. She put her hand flat on the desk. {narr}
+quilter: ... We don't ring people up. {tell swallow} The court does that. It isn't... we don't *do* that.
 > ask case | Does he keep anything here? | when: note:cl_rota / note:cl_ear
 >> charm
 quilter: He's got a case in the cupboard. {tell swallow} I'll say that I'm lending you the *broom*. {do set case_ok}
@@ -109,6 +117,16 @@ ada: I dug him. {tell eyes_away} We weren't supposed to, on account of how he we
 ada: Quiet man, forty or so. He came to the grave with a notebook. {tell breath_hold} He asked me what the priest had *said*. There hadn't been a priest. He wrote that down.
 silas: Does he still come?
 ada: Every October. He brings his own chair. {do set son_visits}
+> ask sits | What does he do, when he comes?
+ada: He sits. {tell eyes_away} He gets right round on the wet side, where the gutter drips. I said, "You'll catch your death, love, there's a dry side." He said, "I should not be able to hear him from there."
+silas: Hear whom?
+ada: I didn't ask, dear. I've been doing this for thirty years. Somebody always thinks that they can hear something.
+> ask list_a | There's a list by the door.
+ada: It's them that didn't come back. {tell swallow} It goes back to sail. We've fourteen from the *Harrow*, all on the one line, the mason got a price. I wanted Tobias on it. The vicar said that he'd have to think. He's been thinking for nineteen years. He takes it fishing with him.
+> ask dug_a | You dug it at night?
+ada: With a bicycle lamp. {tell smile_late} And there's the son, holding the lamp, in a collar and tie. He'd got soil to the elbow. I said, "What'll you tell your work?" He said, "Nobody will ask."
+silas: And did they?
+ada: He'd have told me. {tell swallow} He'd have written it down.
 > ask captain | Does Captain Holloway come here?
 ada: On the night. He stands in the porch. {jot cl_holl_alibi} He was here a week last Wednesday, as well, crying. Till gone eleven. I made him some cocoa.
 > ask pell | Do you ever listen to the wireless?
@@ -144,6 +162,13 @@ mara: I got a parcel, two years ago. Transcripts. "From a friend of accuracy." I
 mara: You know. Look at you. You *know*.
 > ask parcel | What else was in it?
 mara: One line. "You will want to be careful with the word *mystery*." {tell eyes_away} I thought that it was a crank. I named him, Silas. "The Guest". I gave him a *name*.
+> ask name_m | You gave him his name.
+mara: It was ten to midnight, and I'd got a hole in the front page. {tell eyes_away} I'd have called him The Chairman, but we'd already got one. He was suing us.
+silas: It's a good name.
+mara: It's a *wonderful* name. It put on nine thousand copies. I bought a coat. {tell swallow} I'm wearing it.
+> ask della_m | Did you ever write about Della?
+mara: Four times. {tell breath_hold} I called her "the clerk". You wouldn't talk to me, so I put "the clerk". I found out what she was like about a year afterwards, from a woman who sells buns.
+mara: She used to buy two. She gave one of them to the man on the door. {tell swallow} I never printed that. I couldn't think what it'd be *evidence* of.
 > ask tell | (I could give it to her.) | when: believe:poole
 > choice Give her the name.
 mara: ... Who? {tell breath_hold} No. *Who*? There's a man who gets me a chair, and he... {tell hand_still} Oh, no.
@@ -195,6 +220,12 @@ inez: Do you know what you're asking me to do? {tell breath_hold} All right. If 
 > choice Not yet.
 inez: You're doing it again. {tell eyes_away} You're putting a cup on it. {do add k_lies_to_inez 1; add k_inez_suspects 1}
 > ask report | This is what I think. | report | when: told_someone
+> ask mother7 | What did you tell him, about your mother? | when: k_told_inez_name
+inez: Everything. {tell swallow} I was waiting for a verdict, and he asked. I told him which hospital. I told him that she's frightened of the lift, and that she lives by herself.
+inez: I rang her before I came in here. I said, "Don't open the door to the court." She said, "Which court?" {tell breath_hold} She's gone to my aunt's. She's taken the *budgie*.
+> ask all7 | Are you all right?
+inez: I keep going back over it. {tell eyes_away} Every time that I've given evidence, he's been sitting there. I've been *funny*. I've looked over at him, when I said something good, to see if he'd got it down.
+silas: So have I. {narr}
 > ask end7 | It's enough. | when: told_someone
 inez: The court rises at five. {tell breath_hold} He'll pack up his little machine. He always lets everyone else go first. {do set end_ready; clock 17:00}
 silas: I've got till five, then. {narr}

@@ -41,6 +41,33 @@ silas: I'd wanted to see the hall with nothing in it. There were two chairs in i
 > ask none8 | I haven't got a name, Inez. | when: !k_knows; !k_wrong_guest
 inez: No. {tell swallow} Nor have I. Go home, Silas. We'll do it tomorrow.
 silas: We both knew what tomorrow was. {narr}
+> ask knee | You're frightened.
+inez: I'm *cold*. {tell swallow} All right. I'm a bit frightened. I've got a whistle, and it's got a pea in it, and I keep thinking about the pea.
+silas: I'll be twenty feet away.
+inez: That's what I'm frightened about. {tell eyes_away}
+> ask della9 | You'd have liked Della.
+inez: I know. {tell breath_hold} I've read everything that she ever filed. She put a joke on every one. I got the first one in the bath, about a year late.
+silas: Which one?
+inez: "It's not lost. Somebody's *lost* it." {tell smile_late} I laughed out loud, and then I had to let the water out.
+> ask lisle9 | Do you ever think about the Lisles?
+inez: He's learning the piano again. With the one hand. {tell smile_late} She says it's terrible. She's had the windows open so that the street can hear. {if k_edmund_saved}
+inez: I walk past the gate. {tell swallow} I've got no reason to, it isn't on the way to anywhere. I think that if I'd been ten minutes sooner, and you'd been ten minutes less funny. {if k_edmund_dead}
+inez: It's the first time I ever saw you run. {tell eyes_away} You run like a deckchair.
+> ask moll9 | How's Mrs Moll? | when: k_moll_alive
+inez: She's in my bed. I'm on the chair. {tell smile_late} She's had the mangle going since six. She's doing my *curtains*.
+inez: She asks if you've eaten. I've stopped saying yes.
+> ask moll10 | I keep thinking about Mrs Moll. | when: k_moll_dead / k_killed_moll
+inez: She'd got her hat on. {tell breath_hold} I had to take it off her. There were two pins. I've still got the pins.
+silas: I nearly said it then. I looked at the water. {narr} {if k_killed_moll}
+inez: Don't be nice about it. {tell swallow} Not tonight. Go in and get it finished. {if !k_killed_moll}
+> ask after9 | What'll you do, when it's over?
+inez: Sleep. Then the paperwork. {tell smile_late} Then I thought that I'd take up something dull. Somebody told me about *badminton*.
+silas: And me?
+inez: You could write one for somebody who's alive. {tell eyes_away} You'd have to ask them things, and wait for the answer. It'd be good for you.
+> ask chair9 | He always gets you a chair.
+inez: I know that he does. {tell hand_still} I've been trying to remember if I ever said thank you. I think that I said, "Ta."
+silas: It'll be in the record.
+inez: Don't.
 > ask thanks | Thank you.
 inez: What for?
 silas: I couldn't think how to put it. I've done four thousand obituaries. {narr}
@@ -55,6 +82,18 @@ inez: It's a *sou'wester*.
 inez: Mm.
 > fallback lie
 inez: You needn't do that any more.
+> show hl_two
+inez: You could've turned round. {tell breath_hold} You could have turned round as soon as you saw the second one. Go back in, then. I'm counting.
+> show hl_rolls
+inez: Every one of them? {tell swallow} In *order*? I've got files that don't even have a date on.
+> show hl_blank
+inez: It's threaded. {tell eyes_away} He's sitting in there with his own name on it, waiting for somebody to ask.
+> show hl_gates
+inez: I thought that they'd be bigger. {tell swallow} I've thought about those gates for two years, and I could've climbed over them in a skirt.
+> show hl_hand
+inez: He can't hold it still? {tell breath_hold} Then he can't do it again. That's good. That's *good*, Silas. Why do I feel like this?
+> show hl_page
+inez: What does it say about me? {tell eyes_away} No. Don't. I'd only want to correct it.
 > show *
 inez: I believe you.
 @talk poole nolawyer
@@ -72,6 +111,78 @@ silas: So it was the *order* she'd have spoiled. {narr}
 poole: She was the only one who was innocent. I put that down. It is in the record. {do set heard_della}
 > ask sent | You sent me the envelope. | when: heard_della
 poole: I sent it on the thirteenth. It gave you a day. {tell hand_still} I believed that you were the only man in the city who read things. {do set heard_sent}
+> ask porch_man | There was a man writing, when they cut your father down.
+poole: The constable was very young. {tell eyes_away} He asked me if I was the family. I said that I was from the court. Both were true, and he only had room for one.
+silas: What were you writing?
+poole: The time. {tell breath_hold} Nobody else had thought to look at a clock.
+>> silence
+poole: ... He had left the kettle on. It was still warm. I have never put that in, because I do not know what heading it would go under.
+> ask line8 | "He tied the ropes he was told to tie."
+poole: Nine words. {tell lean_forward} I had typed three hundred and forty pages, and there was a boy at the *Courier* who had got it into nine words. I read it on the tram. I went past my stop.
+silas: I made it up. I liked the sound of it. I was twenty-three. {narr}
+poole: {tell breath_hold} ... I beg your pardon?
+silas: I didn't know, Mr Poole. I guessed.
+poole: Then it was... {tell swallow} No. It was accurate. It does not matter how you came by it. {tell hand_still} I should have to think about whether it matters.
+silas: It's the only time I ever saw him lose his place. {narr}
+> ask how8 | What happens, when they've finished saying it?
+poole: I read it back to them. {tell breath_hold} A good many cry. It is not fear. They have not heard it before.
+poole: And then I ask if there is anything that they would like to add. There never is. So I rule a line.
+silas: That's what you call it.
+>> provoke | ask: You mean that you kill them.
+poole: Yes. {tell hand_still} Thank you. Everybody says "passed away". I have had a doctor say "passed away" under *oath*.
+silas: His fingers had moved, on his knee. He'd taken it down. {narr}
+>> silence
+poole: They are always tired. {tell eyes_away} I have put a cushion behind some of them. I did not think that it was worth recording, and then I thought, that is what they all said, at the inquest. So I recorded it.
+>> flatter | ask: And nobody ever asked who was doing the writing.
+poole: No. {tell smile_late} One gentleman did once ask me who had won the three-thirty.
+> ask mine8 | What have you got down about me?
+poole: It is under C. {tell smile_late} Shall I read it back?
+silas: He didn't need the paper. {narr}
+poole: "A left foot. It was entered as an exhibit before it was entered as missing." {if act:sawed_foot}
+poole: "One deceased, conveyed across the city in the front seat. The constable at the barrier made a note of the hat." {if act:stole_body}
+poole: "One funeral, at which Mr Crane was a clergyman." {tell smile_late} Nobody has complained. {if act:played_priest}
+poole: "One key." I had to ask the doctor where it was found, and then I had to ask her to say it again. {if act:searched_stomach}
+poole: "A young woman, crying. One and ninepence." {if act:blackmailed}
+poole: "A button, in the hand of a man who had not had hold of one." {tell eyes_away} I knew when I typed it. I do not get to cough. {if act:planted_button}
+poole: "Gloves, in a pocket. They had not been there in the morning." {if act:planted_gloves / act:planted_glove}
+poole: And you swore to some things. {tell swallow} I was four feet away. I put them down just as you said them. {if k_lied_on_record>=1}
+poole: There is once that it cost you something to say it, and you said it. {tell breath_hold} I underlined that. One is not supposed to. {if k_honest_on_record>=1}
+poole: And there are four thousand notices. I have read them all. You are hardly ever wrong about a person, Mr Crane. You are only *quick*.
+silas: It was like being measured for a coat by somebody who already knew. {narr}
+> ask people8 | Who else is in it?
+poole: The people that you met. {tell hand_still} It is mostly the people that you met.
+poole: "Edmund Lisle. Mr Crane ran." I do not often get to use that word. {if k_edmund_saved}
+poole: "Edmund Lisle. Mr Crane was in the parlor." {tell eyes_away} It is only where you were. I do not put in what it means. {if k_edmund_dead}
+poole: "Miss Corder. She had kept a chair dusted." {if k_corder_hurt}
+poole: "Thomas Fisk, eighteen. He said *sir* to the door." I had made it very easy for you. {tell swallow} You did not take it. I was not sorry. {if k_tam_free}
+poole: "Gilbert Sallow. There was a photograph, and then there was not." {tell breath_hold} I asked you to. I know that. It is still under your name. {if k_gil_jailed}
+poole: "Gilbert Sallow is at liberty." {tell smile_late} He won again on Saturday. I thought that you would like to have it. {if k_gil_safe}
+poole: There is a person in prison who told you the truth. {tell eyes_away} I have the page. You were looking at something else. {if k_wrong_jailed}
+poole: "Edda Moll." You told her that it was mint. {tell swallow} I should not have. But it was kind, and I have it down as kind. {if k_killed_moll}
+poole: "Edda Moll." She had been expecting me since the Monday. {tell hand_still} She asked if you were coming as well. {if k_moll_dead}
+poole: I do not say that it is a good life or a bad one. {tell lean_forward} I say that it is a full page.
+> ask moll8 | Mrs Moll's alive. | when: k_moll_alive; !k_moll_staged
+poole: I know. {tell breath_hold} Was it taken down?
+silas: All of it. She wanted "little" put in, about the key. {if k_took_statement}
+silas: No. She said it, and I only listened. {if !k_took_statement}
+poole: Did you? ... {tell lean_forward} I had not thought of that. I do not know how I should file it. {if !k_took_statement}
+poole: Then that is eleven. {tell swallow} That is the whole eleven, and there is nothing outstanding.
+silas: She's had to borrow some biscuits. {narr}
+poole: I had thought that I should feel... {tell eyes_away} I had put aside an evening for it.
+> ask chair8 | Sergeant Rook says that you always find her a chair.
+poole: She stands for too long. It is the left knee. {tell smile_late} She has never mentioned it. It is in the way that she says "no, thank you".
+silas: She'd be touched.
+poole: I should not tell her, Mr Crane. She would stop sitting down.
+> ask mother8 | You use your mother's name.
+poole: The agency had a form. {tell eyes_away} It was the month after. The girl said, "Like the deckhand?" and I said, "No. Poole."
+poole: It is the only false statement that I have ever made. {tell swallow} I have filled it in on every form since. One does, once it is down.
+>> silence
+poole: She took in washing for two of the eleven. {tell breath_hold} They sent it round as if nothing had happened. She starched it beautifully.
+> ask last8 | If nobody had ever come, would you have stopped?
+poole: I do not know. {tell hand_still} I should like to say yes.
+poole: I had eleven names. I ruled off the tenth, and I thought, now there is only one. And I found that I had begun to notice other people. {tell swallow} At bus stops. They say such untrue things, at bus stops.
+silas: So it wasn't for your father.
+poole: It was for my father. {tell breath_hold} It went on for longer than he did.
 > ask certify | It's finished, Mr Poole. I've got the rota, and the soil, and your own rolls.
 > choice Read him the proofs, in order, and open the door.
 silas: I read them out. He corrected a date. {narr}
@@ -119,6 +230,14 @@ poole: I shall put it down. I always have.
 poole: I could not think of the last line. {tell breath_hold} I have done fourteen of them, and I have never been able to think of the last line. It is your trade. It is not mine.
 > show hl_gates
 poole: It is a very small lock. {tell swallow} I ask people to look at it, sometimes. They say, "Is that all?"
+> show hl_two
+poole: I can hear you very well from there. {tell smile_late} If you would like it moved, please move it. Nobody ever does. They all sit just where they are put.
+> show hl_rolls
+poole: It is four miles of paper. {tell eyes_away} I measured it, one Christmas. I suppose that somebody will have to read it. I am sorry about that. It is mostly people saying that they do not remember.
+> show hl_blank
+poole: I have tried. {tell hand_still} I put down my name, and then I ask myself to begin, and I wait. I am very good at waiting. I have sat there until it was light.
+> show hl_hand
+poole: It is the right, now. {tell swallow} It began with the little finger. I have been leaving out the commas.
 > show *
 poole: Yes. That is correct.
 @scene hall_porch

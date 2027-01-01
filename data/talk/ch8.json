@@ -101,6 +101,121 @@
     ]
    },
    {
+    "id": "knee",
+    "ask": "You're frightened.",
+    "lines": [
+     {
+      "t": "inez: I'm *cold*. All right. I'm a bit frightened. I've got a whistle, and it's got a pea in it, and I keep thinking about the pea.",
+      "tell": "swallow"
+     },
+     "silas: I'll be twenty feet away.",
+     {
+      "t": "inez: That's what I'm frightened about.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "della9",
+    "ask": "You'd have liked Della.",
+    "lines": [
+     {
+      "t": "inez: I know. I've read everything that she ever filed. She put a joke on every one. I got the first one in the bath, about a year late.",
+      "tell": "breath_hold"
+     },
+     "silas: Which one?",
+     {
+      "t": "inez: \"It's not lost. Somebody's *lost* it.\" I laughed out loud, and then I had to let the water out.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "lisle9",
+    "ask": "Do you ever think about the Lisles?",
+    "lines": [
+     {
+      "t": "inez: He's learning the piano again. With the one hand. She says it's terrible. She's had the windows open so that the street can hear.",
+      "tell": "smile_late",
+      "if": "k_edmund_saved"
+     },
+     {
+      "t": "inez: I walk past the gate. I've got no reason to, it isn't on the way to anywhere. I think that if I'd been ten minutes sooner, and you'd been ten minutes less funny.",
+      "tell": "swallow",
+      "if": "k_edmund_dead"
+     },
+     {
+      "t": "inez: It's the first time I ever saw you run. You run like a deckchair.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "moll9",
+    "ask": "How's Mrs Moll?",
+    "when": "k_moll_alive",
+    "lines": [
+     {
+      "t": "inez: She's in my bed. I'm on the chair. She's had the mangle going since six. She's doing my *curtains*.",
+      "tell": "smile_late"
+     },
+     "inez: She asks if you've eaten. I've stopped saying yes."
+    ]
+   },
+   {
+    "id": "moll10",
+    "ask": "I keep thinking about Mrs Moll.",
+    "when": {
+     "any": [
+      "k_moll_dead",
+      "k_killed_moll"
+     ]
+    },
+    "lines": [
+     {
+      "t": "inez: She'd got her hat on. I had to take it off her. There were two pins. I've still got the pins.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "silas: I nearly said it then. I looked at the water.",
+      "narr": true,
+      "if": "k_killed_moll"
+     },
+     {
+      "t": "inez: Don't be nice about it. Not tonight. Go in and get it finished.",
+      "tell": "swallow",
+      "if": "!k_killed_moll"
+     }
+    ]
+   },
+   {
+    "id": "after9",
+    "ask": "What'll you do, when it's over?",
+    "lines": [
+     {
+      "t": "inez: Sleep. Then the paperwork. Then I thought that I'd take up something dull. Somebody told me about *badminton*.",
+      "tell": "smile_late"
+     },
+     "silas: And me?",
+     {
+      "t": "inez: You could write one for somebody who's alive. You'd have to ask them things, and wait for the answer. It'd be good for you.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "chair9",
+    "ask": "He always gets you a chair.",
+    "lines": [
+     {
+      "t": "inez: I know that he does. I've been trying to remember if I ever said thank you. I think that I said, \"Ta.\"",
+      "tell": "hand_still"
+     },
+     "silas: It'll be in the record.",
+     "inez: Don't."
+    ]
+   },
+   {
     "id": "thanks",
     "ask": "Thank you.",
     "lines": [
@@ -134,6 +249,54 @@
    ]
   },
   "show": {
+   "hl_two": {
+    "lines": [
+     {
+      "t": "inez: You could've turned round. You could have turned round as soon as you saw the second one. Go back in, then. I'm counting.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "hl_rolls": {
+    "lines": [
+     {
+      "t": "inez: Every one of them? In *order*? I've got files that don't even have a date on.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "hl_blank": {
+    "lines": [
+     {
+      "t": "inez: It's threaded. He's sitting in there with his own name on it, waiting for somebody to ask.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "hl_gates": {
+    "lines": [
+     {
+      "t": "inez: I thought that they'd be bigger. I've thought about those gates for two years, and I could've climbed over them in a skirt.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "hl_hand": {
+    "lines": [
+     {
+      "t": "inez: He can't hold it still? Then he can't do it again. That's good. That's *good*, Silas. Why do I feel like this?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "hl_page": {
+    "lines": [
+     {
+      "t": "inez: What does it say about me? No. Don't. I'd only want to correct it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: I believe you."
@@ -200,6 +363,314 @@
       "do": [
        "set heard_sent"
       ]
+     }
+    ]
+   },
+   {
+    "id": "porch_man",
+    "ask": "There was a man writing, when they cut your father down.",
+    "lines": [
+     {
+      "t": "poole: The constable was very young. He asked me if I was the family. I said that I was from the court. Both were true, and he only had room for one.",
+      "tell": "eyes_away"
+     },
+     "silas: What were you writing?",
+     {
+      "t": "poole: The time. Nobody else had thought to look at a clock.",
+      "tell": "breath_hold"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       "poole: ... He had left the kettle on. It was still warm. I have never put that in, because I do not know what heading it would go under."
+      ]
+     }
+    }
+   },
+   {
+    "id": "line8",
+    "ask": "\"He tied the ropes he was told to tie.\"",
+    "lines": [
+     {
+      "t": "poole: Nine words. I had typed three hundred and forty pages, and there was a boy at the *Courier* who had got it into nine words. I read it on the tram. I went past my stop.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "silas: I made it up. I liked the sound of it. I was twenty-three.",
+      "narr": true
+     },
+     {
+      "t": "poole: ... I beg your pardon?",
+      "tell": "breath_hold"
+     },
+     "silas: I didn't know, Mr Poole. I guessed.",
+     {
+      "t": "poole: Then it was... No. It was accurate. It does not matter how you came by it. I should have to think about whether it matters.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "silas: It's the only time I ever saw him lose his place.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "how8",
+    "ask": "What happens, when they've finished saying it?",
+    "lines": [
+     {
+      "t": "poole: I read it back to them. A good many cry. It is not fear. They have not heard it before.",
+      "tell": "breath_hold"
+     },
+     "poole: And then I ask if there is anything that they would like to add. There never is. So I rule a line.",
+     "silas: That's what you call it."
+    ],
+    "press": {
+     "provoke": {
+      "ask": "You mean that you kill them.",
+      "lines": [
+       {
+        "t": "poole: Yes. Thank you. Everybody says \"passed away\". I have had a doctor say \"passed away\" under *oath*.",
+        "tell": "hand_still"
+       },
+       {
+        "t": "silas: His fingers had moved, on his knee. He'd taken it down.",
+        "narr": true
+       }
+      ]
+     },
+     "silence": {
+      "lines": [
+       {
+        "t": "poole: They are always tired. I have put a cushion behind some of them. I did not think that it was worth recording, and then I thought, that is what they all said, at the inquest. So I recorded it.",
+        "tell": "eyes_away"
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "And nobody ever asked who was doing the writing.",
+      "lines": [
+       {
+        "t": "poole: No. One gentleman did once ask me who had won the three-thirty.",
+        "tell": "smile_late"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "mine8",
+    "ask": "What have you got down about me?",
+    "lines": [
+     {
+      "t": "poole: It is under C. Shall I read it back?",
+      "tell": "smile_late"
+     },
+     {
+      "t": "silas: He didn't need the paper.",
+      "narr": true
+     },
+     {
+      "t": "poole: \"A left foot. It was entered as an exhibit before it was entered as missing.\"",
+      "if": "act:sawed_foot"
+     },
+     {
+      "t": "poole: \"One deceased, conveyed across the city in the front seat. The constable at the barrier made a note of the hat.\"",
+      "if": "act:stole_body"
+     },
+     {
+      "t": "poole: \"One funeral, at which Mr Crane was a clergyman.\" Nobody has complained.",
+      "tell": "smile_late",
+      "if": "act:played_priest"
+     },
+     {
+      "t": "poole: \"One key.\" I had to ask the doctor where it was found, and then I had to ask her to say it again.",
+      "if": "act:searched_stomach"
+     },
+     {
+      "t": "poole: \"A young woman, crying. One and ninepence.\"",
+      "if": "act:blackmailed"
+     },
+     {
+      "t": "poole: \"A button, in the hand of a man who had not had hold of one.\" I knew when I typed it. I do not get to cough.",
+      "tell": "eyes_away",
+      "if": "act:planted_button"
+     },
+     {
+      "t": "poole: \"Gloves, in a pocket. They had not been there in the morning.\"",
+      "if": {
+       "any": [
+        "act:planted_gloves",
+        "act:planted_glove"
+       ]
+      }
+     },
+     {
+      "t": "poole: And you swore to some things. I was four feet away. I put them down just as you said them.",
+      "tell": "swallow",
+      "if": "k_lied_on_record>=1"
+     },
+     {
+      "t": "poole: There is once that it cost you something to say it, and you said it. I underlined that. One is not supposed to.",
+      "tell": "breath_hold",
+      "if": "k_honest_on_record>=1"
+     },
+     "poole: And there are four thousand notices. I have read them all. You are hardly ever wrong about a person, Mr Crane. You are only *quick*.",
+     {
+      "t": "silas: It was like being measured for a coat by somebody who already knew.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "people8",
+    "ask": "Who else is in it?",
+    "lines": [
+     {
+      "t": "poole: The people that you met. It is mostly the people that you met.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "poole: \"Edmund Lisle. Mr Crane ran.\" I do not often get to use that word.",
+      "if": "k_edmund_saved"
+     },
+     {
+      "t": "poole: \"Edmund Lisle. Mr Crane was in the parlor.\" It is only where you were. I do not put in what it means.",
+      "tell": "eyes_away",
+      "if": "k_edmund_dead"
+     },
+     {
+      "t": "poole: \"Miss Corder. She had kept a chair dusted.\"",
+      "if": "k_corder_hurt"
+     },
+     {
+      "t": "poole: \"Thomas Fisk, eighteen. He said *sir* to the door.\" I had made it very easy for you. You did not take it. I was not sorry.",
+      "tell": "swallow",
+      "if": "k_tam_free"
+     },
+     {
+      "t": "poole: \"Gilbert Sallow. There was a photograph, and then there was not.\" I asked you to. I know that. It is still under your name.",
+      "tell": "breath_hold",
+      "if": "k_gil_jailed"
+     },
+     {
+      "t": "poole: \"Gilbert Sallow is at liberty.\" He won again on Saturday. I thought that you would like to have it.",
+      "tell": "smile_late",
+      "if": "k_gil_safe"
+     },
+     {
+      "t": "poole: There is a person in prison who told you the truth. I have the page. You were looking at something else.",
+      "tell": "eyes_away",
+      "if": "k_wrong_jailed"
+     },
+     {
+      "t": "poole: \"Edda Moll.\" You told her that it was mint. I should not have. But it was kind, and I have it down as kind.",
+      "tell": "swallow",
+      "if": "k_killed_moll"
+     },
+     {
+      "t": "poole: \"Edda Moll.\" She had been expecting me since the Monday. She asked if you were coming as well.",
+      "tell": "hand_still",
+      "if": "k_moll_dead"
+     },
+     {
+      "t": "poole: I do not say that it is a good life or a bad one. I say that it is a full page.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "moll8",
+    "ask": "Mrs Moll's alive.",
+    "when": [
+     "k_moll_alive",
+     "!k_moll_staged"
+    ],
+    "lines": [
+     {
+      "t": "poole: I know. Was it taken down?",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "silas: All of it. She wanted \"little\" put in, about the key.",
+      "if": "k_took_statement"
+     },
+     {
+      "t": "silas: No. She said it, and I only listened.",
+      "if": "!k_took_statement"
+     },
+     {
+      "t": "poole: Did you? ... I had not thought of that. I do not know how I should file it.",
+      "tell": "lean_forward",
+      "if": "!k_took_statement"
+     },
+     {
+      "t": "poole: Then that is eleven. That is the whole eleven, and there is nothing outstanding.",
+      "tell": "swallow"
+     },
+     {
+      "t": "silas: She's had to borrow some biscuits.",
+      "narr": true
+     },
+     {
+      "t": "poole: I had thought that I should feel... I had put aside an evening for it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "chair8",
+    "ask": "Sergeant Rook says that you always find her a chair.",
+    "lines": [
+     {
+      "t": "poole: She stands for too long. It is the left knee. She has never mentioned it. It is in the way that she says \"no, thank you\".",
+      "tell": "smile_late"
+     },
+     "silas: She'd be touched.",
+     "poole: I should not tell her, Mr Crane. She would stop sitting down."
+    ]
+   },
+   {
+    "id": "mother8",
+    "ask": "You use your mother's name.",
+    "lines": [
+     {
+      "t": "poole: The agency had a form. It was the month after. The girl said, \"Like the deckhand?\" and I said, \"No. Poole.\"",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "poole: It is the only false statement that I have ever made. I have filled it in on every form since. One does, once it is down.",
+      "tell": "swallow"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "poole: She took in washing for two of the eleven. They sent it round as if nothing had happened. She starched it beautifully.",
+        "tell": "breath_hold"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "last8",
+    "ask": "If nobody had ever come, would you have stopped?",
+    "lines": [
+     {
+      "t": "poole: I do not know. I should like to say yes.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "poole: I had eleven names. I ruled off the tenth, and I thought, now there is only one. And I found that I had begun to notice other people. At bus stops. They say such untrue things, at bus stops.",
+      "tell": "swallow"
+     },
+     "silas: So it wasn't for your father.",
+     {
+      "t": "poole: It was for my father. It went on for longer than he did.",
+      "tell": "breath_hold"
      }
     ]
    },
@@ -435,6 +906,38 @@
     "lines": [
      {
       "t": "poole: It is a very small lock. I ask people to look at it, sometimes. They say, \"Is that all?\"",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "hl_two": {
+    "lines": [
+     {
+      "t": "poole: I can hear you very well from there. If you would like it moved, please move it. Nobody ever does. They all sit just where they are put.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "hl_rolls": {
+    "lines": [
+     {
+      "t": "poole: It is four miles of paper. I measured it, one Christmas. I suppose that somebody will have to read it. I am sorry about that. It is mostly people saying that they do not remember.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "hl_blank": {
+    "lines": [
+     {
+      "t": "poole: I have tried. I put down my name, and then I ask myself to begin, and I wait. I am very good at waiting. I have sat there until it was light.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "hl_hand": {
+    "lines": [
+     {
+      "t": "poole: It is the right, now. It began with the little finger. I have been leaving out the commas.",
       "tell": "swallow"
      }
     ]

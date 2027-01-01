@@ -58,6 +58,44 @@
     ]
    },
    {
+    "id": "other3",
+    "ask": "Do the other three like him?",
+    "lines": [
+     {
+      "t": "quilter: Mr Dace borrows his umbrella. Miss Fenn asked him to the wedding, and he sent a toast rack. And Mr Orde shouted at him once, about a ribbon, and Mr Poole said, \"I have that.\" And do you know, Mr Orde's never shouted since.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "error",
+    "ask": "Has he ever made a mistake?",
+    "lines": [
+     {
+      "t": "quilter: Once. A judge said \"mourning\", with a U, and he put it without. He came in on the Sunday to do the whole page again. I said, \"Nobody'd have seen it, Mr Poole.\" He said, \"It would have been *there*.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "calls",
+    "ask": "How do people know to expect him?",
+    "lines": [
+     {
+      "t": "quilter: Oh, he rings up first. \"This is the court.\" He's got a lovely manner. I've had letters. They say, what a *considerate* gentleman, he asked if we'd got a chair with a straight back.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "silas: She heard it a second after I did. She put her hand flat on the desk.",
+      "narr": true
+     },
+     {
+      "t": "quilter: ... We don't ring people up. The court does that. It isn't... we don't *do* that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
     "id": "case",
     "ask": "Does he keep anything here?",
     "when": {
@@ -229,6 +267,43 @@
     ]
    },
    {
+    "id": "sits",
+    "ask": "What does he do, when he comes?",
+    "lines": [
+     {
+      "t": "ada: He sits. He gets right round on the wet side, where the gutter drips. I said, \"You'll catch your death, love, there's a dry side.\" He said, \"I should not be able to hear him from there.\"",
+      "tell": "eyes_away"
+     },
+     "silas: Hear whom?",
+     "ada: I didn't ask, dear. I've been doing this for thirty years. Somebody always thinks that they can hear something."
+    ]
+   },
+   {
+    "id": "list_a",
+    "ask": "There's a list by the door.",
+    "lines": [
+     {
+      "t": "ada: It's them that didn't come back. It goes back to sail. We've fourteen from the *Harrow*, all on the one line, the mason got a price. I wanted Tobias on it. The vicar said that he'd have to think. He's been thinking for nineteen years. He takes it fishing with him.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "dug_a",
+    "ask": "You dug it at night?",
+    "lines": [
+     {
+      "t": "ada: With a bicycle lamp. And there's the son, holding the lamp, in a collar and tie. He'd got soil to the elbow. I said, \"What'll you tell your work?\" He said, \"Nobody will ask.\"",
+      "tell": "smile_late"
+     },
+     "silas: And did they?",
+     {
+      "t": "ada: He'd have told me. He'd have written it down.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
     "id": "captain",
     "ask": "Does Captain Holloway come here?",
     "lines": [
@@ -340,6 +415,35 @@
      {
       "t": "mara: One line. \"You will want to be careful with the word *mystery*.\" I thought that it was a crank. I named him, Silas. \"The Guest\". I gave him a *name*.",
       "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "name_m",
+    "ask": "You gave him his name.",
+    "lines": [
+     {
+      "t": "mara: It was ten to midnight, and I'd got a hole in the front page. I'd have called him The Chairman, but we'd already got one. He was suing us.",
+      "tell": "eyes_away"
+     },
+     "silas: It's a good name.",
+     {
+      "t": "mara: It's a *wonderful* name. It put on nine thousand copies. I bought a coat. I'm wearing it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "della_m",
+    "ask": "Did you ever write about Della?",
+    "lines": [
+     {
+      "t": "mara: Four times. I called her \"the clerk\". You wouldn't talk to me, so I put \"the clerk\". I found out what she was like about a year afterwards, from a woman who sells buns.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "mara: She used to buy two. She gave one of them to the man on the door. I never printed that. I couldn't think what it'd be *evidence* of.",
+      "tell": "swallow"
      }
     ]
    },
@@ -553,6 +657,35 @@
     "report": true,
     "when": "told_someone",
     "lines": []
+   },
+   {
+    "id": "mother7",
+    "ask": "What did you tell him, about your mother?",
+    "when": "k_told_inez_name",
+    "lines": [
+     {
+      "t": "inez: Everything. I was waiting for a verdict, and he asked. I told him which hospital. I told him that she's frightened of the lift, and that she lives by herself.",
+      "tell": "swallow"
+     },
+     {
+      "t": "inez: I rang her before I came in here. I said, \"Don't open the door to the court.\" She said, \"Which court?\" She's gone to my aunt's. She's taken the *budgie*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "all7",
+    "ask": "Are you all right?",
+    "lines": [
+     {
+      "t": "inez: I keep going back over it. Every time that I've given evidence, he's been sitting there. I've been *funny*. I've looked over at him, when I said something good, to see if he'd got it down.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "silas: So have I.",
+      "narr": true
+     }
+    ]
    },
    {
     "id": "end7",

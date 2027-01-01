@@ -59,6 +59,18 @@ gil: There's a photo comes out. I've kept it by, in the change box, so that I do
 > ask warn | Gil. Take that strip to Sergeant Rook. Today. | when: note:di_photo; !strip_gone
 gil: Why? Is it worth something? {tell worry} You've gone a funny colour. {do set gil_warned; set k_gil_safe; add k_slips 1}
 silas: There was a man in a deck chair, on the other side of the glass, with a newspaper. When I looked again there was only the chair. {narr}
+> ask gent | Did you see who left the envelope?
+gil: There was a gent, out of the rain. {tell lean_forward} He asked what I was called, and he said, "Would that be with one L, or two?" Nobody's ever *asked*. They've had me down as Swallow since I was nine.
+silas: What did he look like?
+gil: He'd got... {tell eyes_away} He'd got a hat. Blimey. He was stood right there.
+> ask win_g | What'll you do with it all?
+gil: With what? {tell smile_late} Oh, it's nine pence. I've put it back in. You don't *stop*, when you're winning.
+silas: You never told me how much you'd put in first.
+gil: No. {tell swallow} I've not told anybody that.
+> ask trade | You could give up burgling.
+gil: I did give up! {tell shoulders_up} That's what's so insulting. I gave up in March. I've got a card. I'm a *window cleaner*. I go up the ladder, and I look in, and I come down again.
+>> charm
+gil: I did go in once. {tell eyes_away} She'd left the gas on. I turned it off, and I came out, and I've never told a soul, because who'd believe it?
 > fallback charm
 gil: Have a penny.
 > fallback provoke
@@ -95,6 +107,22 @@ moll: He asked me three times. {tell breath_hold} I told him to put it in writin
 moll: How *warm* it was. {tell eyes_away} We all said our bit. Nobody looked at anybody. There was a quiet man with one of those machines. He was crying. He never stopped typing. {jot di_ear}
 silas: What did he look like?
 moll: He looked like somebody's son, dear.
+> ask ten | You knew the other ten.
+moll: We had a tea, every year. {tell smile_late} Nobody ever said what for. Dr Finn did the sandwiches. We talked about our knees.
+moll: And then there were nine of us, and then there were six. {tell swallow} And you'd look round the table, and you'd think, "We ought to have said it by now." And somebody'd say, "Is there any more hot water?"
+> ask strake_m | What did Mr Strake say to you?
+moll: He was ever so nice. {tell eyes_away} He said, "Were the gates open, Mrs Moll, *to the best of your recollection*?" And he nodded. He nodded a bit before I'd answered.
+silas: And what did you say?
+moll: I nodded back, dear. He said that they'd have to have it out loud.
+> ask nineteen | You could've told somebody, any time in nineteen years.
+moll: I did. {tell breath_hold} I told the cat. It's why I haven't got one.
+>> silence
+moll: I used to get on the tram, as far as Constitution Street. {tell swallow} I'd look at the steps. There's eleven. I'd think, well, that's one each. And I'd stay on till the terminus.
+>> flatter | ask: It'd have been brave.
+moll: No, dear. It'd have been *manners*.
+> ask back_m | Why've I got a kind back?
+moll: You go down the stairs on the outside. {tell smile_late} You leave the rail for somebody else. There wasn't anybody else. I always look at backs. I saw a lot of them, on the boat.
+silas: I've been described by experts. It's the only one that I've ever wanted to keep. {narr}
 > ask know | Do you know what'll happen, if you see him?
 moll: I'm eighty-one. {tell smile_late} I've read the papers. I know what the chair's for. I'd still like to say it to somebody. {do set moll_knows}
 > ask take | Then say it to me. | when: moll_knows
@@ -105,6 +133,11 @@ silas: I'd got it all. I'd got the pencil in my right hand and I'd stopped looki
 > choice Not in that chair. Sit with her on the bed.
 moll: That's friendlier. {tell smile_late} (She says it. It takes an hour, since she keeps stopping to pat my hand.) {narr}
 silas: I'd got it all. I hadn't written any of it down. {narr} {do set took_statement; set sat_bed; set k_kind_statement; add k_slips 1; time 60}
+> ask readback_m | Would you like it read back to you? | when: took_statement
+moll: Ooh. {tell lean_forward} Go on.
+silas: I read it back. She moved her lips, half a word behind. She stopped me once. {narr}
+moll: It was "please". He said *please*, for the key. {tell swallow} You've left it out. You'd better put that in.
+silas: I put it in. It was the worst word on the page. {narr}
 > ask go | You've got to leave. Tonight. | when: took_statement
 moll: Have I? {tell worry} I'd got the good biscuits in.
 > choice There's a policewoman downstairs, buying humbugs.
@@ -157,6 +190,17 @@ inez: I won't write it down. {tell eyes_away} I've got a notebook, and I'm not w
 > choice Make a proper statement. She'll need it for the file.
 inez: Sign there. {tell swallow} That'll be typed up in the morning, in fours.
 silas: I'd signed it before I heard what she'd said. {narr} {do set rook_knows_list; add k_slips 1}
+> ask gastap | You went to one of them.
+inez: A Mr Harold Cobb. I was twenty-four. {tell swallow} I wrote, "One chair, displaced." I was quite pleased with "displaced".
+inez: My sergeant crossed it out. He said that it'd only make work. {tell eyes_away} So it would.
+> ask humbug | Have you eaten?
+inez: I've had a quarter of humbugs, a sherbet, and something called a *gobstopper*. I had to interview a man with it in. {tell smile_late}
+silas: How did it go?
+inez: He confessed. I think that he felt sorry for me.
+> ask right_i | What if he's right about them?
+inez: He *is* right about them. {tell breath_hold} They lied, and a man hanged himself. I'd have liked to read it out to them, too. In a *court*. With the windows open.
+inez: You don't get to like somebody's handwriting so much that you let them sign for people. {tell eyes_away} I didn't mean anything by that.
+silas: She'd meant something by it. {narr} {if k_joined}
 > ask hint | What would you do? | hint | when: rook_knows_list
 > ask report | This is what I think. | report | when: rook_knows_list
 > ask stage | If she dies, he'll come and look at his handiwork. She could *die*. | when: rook_knows_list; k_told_inez

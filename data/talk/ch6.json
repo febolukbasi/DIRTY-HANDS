@@ -62,6 +62,56 @@
       "narr": true
      }
     ]
+   },
+   {
+    "id": "gent",
+    "ask": "Did you see who left the envelope?",
+    "lines": [
+     {
+      "t": "gil: There was a gent, out of the rain. He asked what I was called, and he said, \"Would that be with one L, or two?\" Nobody's ever *asked*. They've had me down as Swallow since I was nine.",
+      "tell": "lean_forward"
+     },
+     "silas: What did he look like?",
+     {
+      "t": "gil: He'd got... He'd got a hat. Blimey. He was stood right there.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "win_g",
+    "ask": "What'll you do with it all?",
+    "lines": [
+     {
+      "t": "gil: With what? Oh, it's nine pence. I've put it back in. You don't *stop*, when you're winning.",
+      "tell": "smile_late"
+     },
+     "silas: You never told me how much you'd put in first.",
+     {
+      "t": "gil: No. I've not told anybody that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "trade",
+    "ask": "You could give up burgling.",
+    "lines": [
+     {
+      "t": "gil: I did give up! That's what's so insulting. I gave up in March. I've got a card. I'm a *window cleaner*. I go up the ladder, and I look in, and I come down again.",
+      "tell": "shoulders_up"
+     }
+    ],
+    "press": {
+     "charm": {
+      "lines": [
+       {
+        "t": "gil: I did go in once. She'd left the gas on. I turned it off, and I came out, and I've never told a soul, because who'd believe it?",
+        "tell": "eyes_away"
+       }
+      ]
+     }
+    }
    }
   ],
   "fallback": {
@@ -182,6 +232,72 @@
     ]
    },
    {
+    "id": "ten",
+    "ask": "You knew the other ten.",
+    "lines": [
+     {
+      "t": "moll: We had a tea, every year. Nobody ever said what for. Dr Finn did the sandwiches. We talked about our knees.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "moll: And then there were nine of us, and then there were six. And you'd look round the table, and you'd think, \"We ought to have said it by now.\" And somebody'd say, \"Is there any more hot water?\"",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "strake_m",
+    "ask": "What did Mr Strake say to you?",
+    "lines": [
+     {
+      "t": "moll: He was ever so nice. He said, \"Were the gates open, Mrs Moll, *to the best of your recollection*?\" And he nodded. He nodded a bit before I'd answered.",
+      "tell": "eyes_away"
+     },
+     "silas: And what did you say?",
+     "moll: I nodded back, dear. He said that they'd have to have it out loud."
+    ]
+   },
+   {
+    "id": "nineteen",
+    "ask": "You could've told somebody, any time in nineteen years.",
+    "lines": [
+     {
+      "t": "moll: I did. I told the cat. It's why I haven't got one.",
+      "tell": "breath_hold"
+     }
+    ],
+    "press": {
+     "silence": {
+      "lines": [
+       {
+        "t": "moll: I used to get on the tram, as far as Constitution Street. I'd look at the steps. There's eleven. I'd think, well, that's one each. And I'd stay on till the terminus.",
+        "tell": "swallow"
+       }
+      ]
+     },
+     "flatter": {
+      "ask": "It'd have been brave.",
+      "lines": [
+       "moll: No, dear. It'd have been *manners*."
+      ]
+     }
+    }
+   },
+   {
+    "id": "back_m",
+    "ask": "Why've I got a kind back?",
+    "lines": [
+     {
+      "t": "moll: You go down the stairs on the outside. You leave the rail for somebody else. There wasn't anybody else. I always look at backs. I saw a lot of them, on the boat.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "silas: I've been described by experts. It's the only one that I've ever wanted to keep.",
+      "narr": true
+     }
+    ]
+   },
+   {
     "id": "know",
     "ask": "Do you know what'll happen, if you see him?",
     "lines": [
@@ -241,6 +357,29 @@
         ]
        }
       ]
+     }
+    ]
+   },
+   {
+    "id": "readback_m",
+    "ask": "Would you like it read back to you?",
+    "when": "took_statement",
+    "lines": [
+     {
+      "t": "moll: Ooh. Go on.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "silas: I read it back. She moved her lips, half a word behind. She stopped me once.",
+      "narr": true
+     },
+     {
+      "t": "moll: It was \"please\". He said *please*, for the key. You've left it out. You'd better put that in.",
+      "tell": "swallow"
+     },
+     {
+      "t": "silas: I put it in. It was the worst word on the page.",
+      "narr": true
      }
     ]
    },
@@ -463,6 +602,51 @@
         ]
        }
       ]
+     }
+    ]
+   },
+   {
+    "id": "gastap",
+    "ask": "You went to one of them.",
+    "lines": [
+     {
+      "t": "inez: A Mr Harold Cobb. I was twenty-four. I wrote, \"One chair, displaced.\" I was quite pleased with \"displaced\".",
+      "tell": "swallow"
+     },
+     {
+      "t": "inez: My sergeant crossed it out. He said that it'd only make work. So it would.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "humbug",
+    "ask": "Have you eaten?",
+    "lines": [
+     {
+      "t": "inez: I've had a quarter of humbugs, a sherbet, and something called a *gobstopper*. I had to interview a man with it in.",
+      "tell": "smile_late"
+     },
+     "silas: How did it go?",
+     "inez: He confessed. I think that he felt sorry for me."
+    ]
+   },
+   {
+    "id": "right_i",
+    "ask": "What if he's right about them?",
+    "lines": [
+     {
+      "t": "inez: He *is* right about them. They lied, and a man hanged himself. I'd have liked to read it out to them, too. In a *court*. With the windows open.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "inez: You don't get to like somebody's handwriting so much that you let them sign for people. I didn't mean anything by that.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "silas: She'd meant something by it.",
+      "narr": true,
+      "if": "k_joined"
      }
     ]
    },

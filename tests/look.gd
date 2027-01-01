@@ -41,6 +41,7 @@ func _ready() -> void:
 			# Stand where a player would: in front, within reach.
 			var pp: Person = g.builder.people[a["who"]]
 			g.player.place(pp.global_position + pp.global_basis.z * 1.6 + pp.global_basis.x * 0.4, 0.0)
+			g.hud.fade.visible = false
 			g.talk_ui.start(a["who"])
 			g.talk_ui.t = 1.0
 			g.player.cam.fov = 36.0
