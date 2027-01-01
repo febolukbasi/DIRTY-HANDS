@@ -31,7 +31,7 @@ inez: I've been carrying it since the spring. I thought that I might drop it in 
 > choice Hold out my hands.
 inez: ... Oh, you *sod*. {tell breath_hold} You might have run. I'd have let you get as far as the tram.
 silas: She didn't use the handcuffs. She held on to my sleeve, like you would with a child on a quay. {narr} {do outcome people}
-> choice Ten minutes. Then I'm yours. | when: k_told_envelope / k_told_inez
+> choice Ten minutes. Then I'm yours. | when: k_told_envelope / k_told_inez / k_came_clean
 inez: You told me the truth, once, when it cost you. {tell swallow} So. Ten minutes. I'll count them. {do set rook_waits}
 > ask in8 | I'm going in by myself. | when: k_knows
 inez: I know. I'm going to stand here. {tell eyes_away} If you want me, make a joke. A bad one. I'll hear it.

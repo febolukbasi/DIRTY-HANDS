@@ -16,9 +16,9 @@ func _ready() -> void:
 		var st: StateData = StateData.new()
 		var o: String = ""
 		var style: int = randi() % 3
-		# Three players with principles: one goes by the book, one tells the truth, one goes over entirely. The rest do as they please.
+		# Four players with principles: one goes by the book, one tells the truth, one goes over entirely, one only looks as if he has. The rest do as they please.
 		var shun: Array[String] = []
-		var kind: int = n % 5
+		var kind: int = n % 6
 		if kind == 0:
 			style = 0
 			shun = ["act forced", "act killed", "act burned", "k_lies_to_inez", "outcome no_further", "outcome alone", "outcome insufficient", "k_told_mara", "named_"]
@@ -27,12 +27,14 @@ func _ready() -> void:
 			shun = ["k_lied_della", "k_told_vera_joke", "k_told_vera_lie", "act killed", "outcome no_further", "outcome insufficient", "outcome certified", "outcome readback", "outcome hostile", "named_"]
 		elif kind == 2:
 			shun = ["outcome refused", "outcome saved", "outcome staged", "outcome framed", "act killed_guest", "outcome no_further", "outcome insufficient", "outcome certified", "outcome correction", "k_told_mara", "named_", "set told_rook", "outcome people"]
+		elif kind == 3:
+			shun = ["k_slips", "act killed", "outcome refused", "outcome sat", "outcome no_further", "outcome insufficient", "outcome certified", "outcome correction", "outcome framed", "named_", "outcome people"]
 		for id: String in ORDER:
 			if id == "home":
 				_home(st)
 				continue
 			# Whoever goes over entirely knows what he wants, and reloads the chapter until he gets it.
-			var want: String = {"ch5": "k_joined", "ch6": "k_killed_moll", "ch8": "act:sat_beside"}.get(id, "") if kind == 2 else ""
+			var want: String = {"ch5": "k_joined", "ch6": "k_killed_moll", "ch8": "act:sat_beside"}.get(id, "") if kind == 2 else ({"ch5": "outcome:ch5:told"}.get(id, "") if kind == 3 else "")
 			var before: Dictionary = JSON.parse_string(JSON.stringify(st.to_dict())) if want != "" else {}
 			for go: int in (12 if want != "" else 1):
 				if go > 0:

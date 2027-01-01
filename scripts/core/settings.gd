@@ -76,3 +76,8 @@ func apply() -> void:
 		var i: int = AudioServer.get_bus_index(bus[0])
 		if i >= 0:
 			AudioServer.set_bus_volume_db(i, linear_to_db(maxf(0.0001, values[bus[1]])))
+
+
+## "[[all of it~~the calendar on the wall]]": the second half is for people who've turned the gore down.
+func gory(line: String) -> String:
+	return RegEx.create_from_string("\\[\\[(.*?)~~(.*?)\\]\\]").sub(line, "$%d" % (1 if int(g("gore")) == 1 else 2), true)

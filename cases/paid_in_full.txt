@@ -269,7 +269,7 @@ safe_x -2.2,0,-1.6 rot=80
 satchel 1.0,0,-0.7 rot=30 id=bunnybag
  name Bunny's other bag
  look Long gloves, a rubber apron, something like a grapefruit knife, and half a pork pie in the same wrapping.
- use Go and get the key out of Mr Quirk myself: You go in under the ribs, and you don't think about it, and it's warmer than you'd expect of a moneylender. Chops. Peas. A great many peas. He didn't chew. Then something with teeth on it. "Is that hygienic?" says Dr Verrall, and nobody answers him. | when: !drawer_open; saw_chain | do: set drawer_open; act searched_stomach; method cruelty 1; time 8
+ use Go and get the key out of Mr Quirk myself: [[You go in under the ribs, and you don't think about it, and it's warmer than you'd expect of a moneylender. Chops. Peas. A great many peas. He didn't chew. Then something with teeth on it.~~I look at the calendar on the wall, and let my hands get on with it. It's a picture of a donkey. It takes me four minutes, and I shan't be having peas again.]] "Is that hygienic?" says Dr Verrall, and nobody answers him. | when: !drawer_open; saw_chain | do: set drawer_open; act searched_stomach; method cruelty 1; time 8
 bolt_shelf 2.74,1.5,-0.6 rot=-90
 chair_wood 0,0,-0.4 rot=0
 d_inkwell 1.0,1.12,-1.5 rot=20

@@ -37,7 +37,8 @@
       "when": {
        "any": [
         "k_told_envelope",
-        "k_told_inez"
+        "k_told_inez",
+        "k_came_clean"
        ]
       },
       "lines": [

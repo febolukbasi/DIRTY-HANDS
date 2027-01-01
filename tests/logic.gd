@@ -25,6 +25,7 @@ func _ready() -> void:
 	asks()
 	news()
 	confession()
+	gore()
 	lives()
 	Sound.ambience(["sea"])
 	for f: int in 400:
@@ -135,6 +136,14 @@ func play(id: String) -> void:
 
 ## The bot goes straight to the verdict when it gets to court, and hasn't the patience for the trap. drive.gd and confession() do these.
 const BY_HAND: PackedStringArray = ["asks poole job", "asks poole cushion", "uses docket in court", "asks bunny sprung", "exhibit x_confession", "uses strap_on in morgue"]
+
+
+func gore() -> void:
+	var was: Variant = Settings.values["gore"]
+	for v: Array in [[1, "silas: red."], [0, "silas: grey."]]:
+		Settings.values["gore"] = v[0]
+		ok(Settings.gory("silas: [[red~~grey]].") == v[1], "gore setting picks its own words")
+	Settings.values["gore"] = was
 
 
 ## Three things she can't explain, and a dead man with a pulse.

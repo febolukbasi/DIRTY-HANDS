@@ -541,6 +541,7 @@ func record(d: Dictionary) -> void:
 
 
 func say_raw(line: String) -> void:
+	line = Settings.gory(line)
 	var i: int = line.find(": ")
 	hud.say(line.substr(0, i), line.substr(i + 2))
 
