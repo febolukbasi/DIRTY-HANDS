@@ -87,6 +87,61 @@
      "silas: Who?",
      "corder: I'm sorry. She was humming. I didn't like to interrupt."
     ]
+   },
+   {
+    "id": "job_c",
+    "ask": "What does an archivist do?",
+    "lines": [
+     {
+      "t": "corder: I keep things that nobody wants, in case they do. I'm sorry. That was nearly a joke. She used to make me do one a day.",
+      "tell": "smile_late"
+     },
+     "silas: How many did you get up to?",
+     {
+      "t": "corder: Two hundred and eleven.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "monday",
+    "ask": "What happened on the Monday?",
+    "when": "corder_della",
+    "lines": [
+     {
+      "t": "corder: I put her cup out. I'd warmed it. And at ten a policeman came and asked which desk was hers, and I said that she was only late.",
+      "tell": "breath_hold"
+     },
+     "corder: I said it very firmly. I've never been firm before. I was so sure."
+    ]
+   },
+   {
+    "id": "binding",
+    "ask": "Who could sew a binding like that?",
+    "when": {
+     "any": [
+      "note:pt_thread",
+      "note:pt_gap"
+     ]
+    },
+    "lines": [
+     {
+      "t": "corder: It's lovely work. It's a solicitor's clerk's stitch: three over, and one back. We use red. We've *always* used red. I see that green every day, and I've never... I've dusted it.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "visitors_c",
+    "ask": "Who comes down here?",
+    "lines": [
+     {
+      "t": "corder: Law students. Mr Pell, for the famous ones. The reporters, when they want paper. The captain's never been. He sends a boy. He always says, \"Not the ferry, tell her, I don't want the *ferry*.\" Nobody'd offered it.",
+      "do": [
+       "set corder_captain"
+      ]
+     }
+    ]
    }
   ],
   "fallback": {
@@ -236,6 +291,60 @@
       ]
      }
     ]
+   },
+   {
+    "id": "office",
+    "ask": "It's a long way down, for a man who bills by the minute.",
+    "lines": [
+     {
+      "t": "strake: Somebody rang my clerk, and said that my name was being read out in a cellar. One likes to be present when one's name's read out. It's usually a dinner.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   {
+    "id": "della_s",
+    "ask": "Did my sister come to see you?",
+    "lines": [
+     {
+      "t": "strake: A young woman rang. A typist. She asked me if I'd \"mislaid a page\". She'd a cheerful sort of voice. I said that I'd look into it.",
+      "tell": "eyes_away"
+     },
+     "silas: And did you?",
+     {
+      "t": "strake: I made a note to. I bill for notes.",
+      "tell": "swallow",
+      "lie": 0.4,
+      "do": [
+       "set strake_della"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wren_s",
+    "ask": "What was Tobias Wren to you?",
+    "lines": [
+     {
+      "t": "strake: A difficulty. The public wanted a man, and there was one, tying a rope. One doesn't *make* these things up, Mr Crane. One simply doesn't interrupt.",
+      "tell": "hand_still"
+     },
+     "silas: He'd a son.",
+     {
+      "t": "strake: I dare say. They generally do.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "sleep_s",
+    "ask": "Do you sleep?",
+    "lines": [
+     {
+      "t": "strake: Like a judge. That's a professional joke. They do it in the afternoons.",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -363,6 +472,61 @@
       ]
      }
     }
+   },
+   {
+    "id": "carried",
+    "ask": "You carried nine of them.",
+    "lines": [
+     {
+      "t": "holloway: They'd run out of men. I was the tallest. They give you the front left corner, if you're tall. You get the weight when it goes downstairs.",
+      "tell": "swallow"
+     },
+     "holloway: I couldn't tell you who won the war. I can tell you who was in every one of those boxes."
+    ]
+   },
+   {
+    "id": "wren_h",
+    "ask": "You cut him down. Did he leave a note?",
+    "lines": [
+     {
+      "t": "holloway: No. There was a page of his own evidence on the table. It'd been typed out fair, and somebody had put a line beside one answer, in pencil.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "holloway: I thought that he'd done it himself. He'd got no pencil. It's only now that I've said it to you that I... He'd got no *pencil*, Crane.",
+      "tell": "eyes_away",
+      "do": [
+       "set holloway_pencil"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "della_h",
+    "ask": "You closed my sister's file.",
+    "lines": [
+     {
+      "t": "holloway: I put it in a drawer. I read the first line. It said that she'd worked in Records. And I thought, I know what's in Records.",
+      "tell": "swallow"
+     },
+     "silas: You could have said.",
+     {
+      "t": "holloway: I could have said it for nineteen years. You get good at it.",
+      "do": [
+       "set holloway_della"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wife_h",
+    "ask": "Does your wife know?",
+    "lines": [
+     {
+      "t": "holloway: She's got a photograph of me from that week, on the piano. I'm in uniform, I'm looking at the sea. She thinks I'm *grieving*.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -489,6 +653,27 @@
       ]
      }
     ]
+   },
+   {
+    "id": "paper_p",
+    "ask": "What do you need so much paper for?",
+    "lines": [
+     {
+      "t": "poole: People will go on talking. It is nine reams in a dull month. In a murder it is more, though there is usually less said.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "neat",
+    "ask": "Somebody took a lot of trouble over this.",
+    "when": "note:pt_index",
+    "lines": [
+     {
+      "t": "poole: Yes. They took out the page. They did not think to take out the *index*. It is nearly always so. People are careful about what they have done, and they forget that somebody wrote down where to find it.",
+      "tell": "hand_still"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -598,6 +783,41 @@
     "lines": [
      {
       "t": "inez: An inquiry, in a basement. He'll have to call it himself. There's a stamp on that table that says RECEIVED. Hit something with it. They'll come.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "page_i",
+    "ask": "If it's only one page, why does it matter?",
+    "lines": [
+     {
+      "t": "inez: Because somebody hanged himself the day before they bothered to take it out. I keep trying to make that come out as an accident. Go on. You try.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "drawer_i",
+    "ask": "You could lose your stripes for this.",
+    "lines": [
+     {
+      "t": "inez: They itch. ... I've been thinking about what I'd do. There's a shop on Cooper Street that wants somebody who can do sums, and isn't frightened of the butcher.",
+      "tell": "smile_late"
+     },
+     "silas: Are you frightened of the butcher?",
+     {
+      "t": "inez: No. I'd be *good*. That's what worries me.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "della_i",
+    "ask": "What would she have been like? At this.",
+    "lines": [
+     {
+      "t": "inez: Della? She'd have had it solved by eleven, and she'd have got Ivy Corder to sing. You didn't tell me that she was funny. You only told me that she was *dead*.",
       "tell": "smile_late"
      }
     ]

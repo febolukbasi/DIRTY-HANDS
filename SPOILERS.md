@@ -80,6 +80,7 @@ photographed it at every scene and filed it as "camera tripod - ours".
  1. Four of the Guest's victims appear in a framed inquest photograph in the harbor office.
  2. Transcript in the archive is missing a page number (p. 211 goes to 213). Della's request slip is for p. 212.
  3. Silas's own old obituary of Tobias Wren in the newspaper morgue; the survivors line reads "his wife, formerly Poole, and one son." Ansel uses his mother's name; the player has seen "Poole" spelled aloud at the first hearing.
+    (Ch3 echo: Holloway recalls a typed page of Wren's evidence on the table with a pencil line by one answer, and no pencil. Ansel had brought his father the true page.)
  4. In the photograph's corner: a man at a stenotype, head turned to put his right ear to the witness.
 
 **E. The Guest's obituaries are machine-shorthand writer's prose.**

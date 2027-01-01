@@ -67,6 +67,17 @@ tam: Like... {tell worry} It's awful. I'm looking at him, in my head, and there'
 > ask told | Did he tell you to do anything? | when: note:wh_tam_told
 tam: He said to go on just as I was. {tell breath_hold} He said if anybody asked me about it, I ought to look them straight in the eye, and count to three before I answered. He said that people trust it.
 silas: They don't. I've told a judge so. I've told *four* judges. {narr} {do set tam_coached}
+> ask job_t | What was it like, working for him?
+tam: I did his pencils. He liked eleven, all in a row, all the same length. If one of them broke, I had to sharpen the other ten *down* to it. {tell worry}
+tam: He called me Tim. I've been there for two years. I've started answering to it.
+> ask found_tam | How did they come to arrest you?
+tam: There was a man in a scarf, and he pointed. {tell swallow} And there was a policeman, and he looked where the man was pointing. That's all it was. I had a *bun* in my hand.
+> ask scared_t | Are you frightened?
+tam: There's a bucket. I keep thinking, that's all right, there's a bucket. {tell breath_hold} And then I think, Tam, why are you pleased about a *bucket*?
+> ask mum_t | Is there anybody that I can tell?
+tam: My nan. She's in Alma Terrace, over the chip shop. Only, don't say cells. Say that I'm *helping*. {tell swallow}
+silas: I'll say you're helping.
+tam: And can you say it so that she believes it? You're good at that. Mr Pell says so. {do set told_nan; time 3}
 > fallback charm
 tam: You're nicer than the other one. The one with the *scarf*.
 > fallback provoke
@@ -94,6 +105,14 @@ silas: *Do not*, or *don't*?
 porter: ... Do *not*. {tell breath_hold} It's funny, that. It's how my old teacher talked. {do set porter_donot}
 > ask sign | What did he sign?
 porter: It just says "The Court". It's a very nice hand.
+> ask book | Could I see the book?
+porter: It's there. Nine o'clock, "The Court". Ten-twenty, "The Court". {tell eyes_away} He's put himself *out* again. Nobody does that. I've had High Court judges who went home and left themselves in there for a fortnight. {do set porter_out}
+> ask carry_p | Was he carrying anything?
+porter: A flat case. He'd put it down to sign, and it didn't *clink*. {tell lean_forward} You get an ear for that. They've nearly always got a bottle in there, at that time of night.
+> ask shout | What was Strake saying, when he got louder?
+porter: "I *said*, the Company." I heard that one three times. {tell worry} And then ever so quiet. And then he said "Thank you." I've been on that door for nine years, and I never heard Mr Strake say "Thank you".
+> ask tam_p | Was Tam in, last night?
+porter: He went at six. He'd got brilliantine on. {tell smile_late} He said, "Wish me luck, Mr Orrin." And I said that it'd want more than luck, with those feet.
 > fallback charm
 porter: Have a mint. He left me one.
 > fallback provoke
@@ -122,6 +141,15 @@ pell: The transcripts! {jot wh_sixpence} {tell lean_back} I've a complete set. Y
 silas: I'm surprised that I never thought about who was reading it. {narr}
 > ask who | Who else buys them? | when: note:wh_sixpence
 pell: Oh, law students. Lonely people. {tell eyes_away} There's a list at the agency. I'm on it eleven times.
+> ask boy_p | You got that boy arrested.
+pell: I *indicated* him. {tell eyes_away} It was all there, Crane. It was laid out like a picnic.
+silas: Didn't you wonder who'd brought the sandwiches?
+pell: ... One was hungry. {tell swallow}
+> ask forty | Which page of me do you like best?
+pell: The laundry. Page sixty-one. The judge asks you how you knew, and you say, "I looked, my lord. Nobody else had." {tell breath_hold} I've tried that. I've *looked* at people. They ask me if I've lost something. {do set pell_sixty}
+> ask who_p | If you were him, what would you do with all those pages?
+pell: The same as I do. Learn it. {tell lean_forward} And then, I suppose, I'd want to see if you could tell the difference.
+silas: It's the cleverest thing that he's ever said to me, and he was looking for his glove while he said it. {narr}
 > fallback charm
 pell: You're being civil. You've got nothing.
 > fallback provoke
@@ -184,6 +212,13 @@ inez: Then we could *tell* him something. {tell smile_late} If you ever wanted t
 silas: She'd said it as a joke. I don't think that either of us laughed. {narr}
 > ask end | Let's have the remand.
 inez: The magistrate's sitting on an upturned bucket. He'll take whatever's quickest. The book's by the cell door.
+> ask pell_i | Pell was here before you were.
+inez: He'd brought a *photographer*. {tell shoulders_up} He pointed at the boy, and then he did it again, for the picture. I've asked him to go and stand in the street. He asked me which side of it.
+> ask strake_i | Did anybody like Strake?
+inez: I rang his wife. She said, "Which one?" I said, which what? She said, "Which *husband*." {tell smile_late} And then she asked me if the desk was all right.
+> ask machine | What would have been on that cylinder? | when: note:wh_dictating
+inez: Both of them. {tell breath_hold} It'd have got both voices. So he knew that it was running, and he let it run, and then he took it home with him. Who *wants* that?
+silas: Somebody who'd like to listen to it again.
 > fallback charm
 inez: I was up all night.
 > fallback provoke

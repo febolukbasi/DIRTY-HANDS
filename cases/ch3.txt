@@ -75,6 +75,17 @@ corder: I'm sorry! {tell shoulders_up} I'm sorry, I don't... I've got to see to 
 corder: She said that she'd ask the one person who'd *know*. {tell breath_hold} She went straight up. She was so pleased.
 silas: Who?
 corder: I'm sorry. She was humming. I didn't like to interrupt.
+> ask job_c | What does an archivist do?
+corder: I keep things that nobody wants, in case they do. {tell smile_late} I'm sorry. That was nearly a joke. She used to make me do one a day.
+silas: How many did you get up to?
+corder: Two hundred and eleven. {tell swallow}
+> ask monday | What happened on the Monday? | when: corder_della
+corder: I put her cup out. {tell breath_hold} I'd warmed it. And at ten a policeman came and asked which desk was hers, and I said that she was only late.
+corder: I said it very firmly. I've never been firm before. I was so sure.
+> ask binding | Who could sew a binding like that? | when: note:pt_thread / note:pt_gap
+corder: It's lovely work. {tell eyes_away} It's a solicitor's clerk's stitch: three over, and one back. We use red. We've *always* used red. I see that green every day, and I've never... {tell worry} I've dusted it.
+> ask visitors_c | Who comes down here?
+corder: Law students. Mr Pell, for the famous ones. The reporters, when they want paper. The captain's never been. He sends a boy. He always says, "Not the ferry, tell her, I don't want the *ferry*." Nobody'd offered it. {do set corder_captain}
 > fallback charm
 corder: You've got her way of leaning on things.
 > fallback provoke
@@ -112,6 +123,18 @@ strake: ... The day before. {tell breath_hold} One tidies *afterwards*.
 strake: Took what down? Oh, the *typist*. {tell eyes_away} Do you know, I haven't the faintest. There's always one there. You don't look.
 > ask danger | Mrs Pask's dead. You'll be on his list.
 strake: I've had letters. "Kindly be available to correct your statement." {tell swallow} I don't *make* statements. {do set k_strake_warned}
+> ask office | It's a long way down, for a man who bills by the minute.
+strake: Somebody rang my clerk, and said that my name was being read out in a cellar. {tell lean_back} One likes to be present when one's name's read out. It's usually a dinner.
+> ask della_s | Did my sister come to see you?
+strake: A young woman rang. A typist. She asked me if I'd "mislaid a page". {tell eyes_away} She'd a cheerful sort of voice. I said that I'd look into it.
+silas: And did you?
+strake: I made a note to. {tell swallow} {lie .4} I bill for notes. {do set strake_della}
+> ask wren_s | What was Tobias Wren to you?
+strake: A difficulty. {tell hand_still} The public wanted a man, and there was one, tying a rope. One doesn't *make* these things up, Mr Crane. One simply doesn't interrupt.
+silas: He'd a son.
+strake: I dare say. {tell eyes_away} They generally do.
+> ask sleep_s | Do you sleep?
+strake: Like a judge. {tell smile_late} That's a professional joke. They do it in the afternoons.
 > fallback charm
 strake: I charge for that.
 > fallback provoke
@@ -146,6 +169,18 @@ holloway: Get the typist to take it down, then. Before I think about it.
 holloway: Fourteen. {tell breath_hold} Nine were mine to carry. Yes. All right. Yes. {do set holloway_swears}
 >> provoke | ask: You're still holding the door.
 holloway: Get out. {tell shoulders_up} Get out of my... It's not even my basement. {do set k_holloway_cross}
+> ask carried | You carried nine of them.
+holloway: They'd run out of men. I was the tallest. {tell swallow} They give you the front left corner, if you're tall. You get the weight when it goes downstairs.
+holloway: I couldn't tell you who won the war. I can tell you who was in every one of those boxes.
+> ask wren_h | You cut him down. Did he leave a note?
+holloway: No. {tell breath_hold} There was a page of his own evidence on the table. It'd been typed out fair, and somebody had put a line beside one answer, in pencil.
+holloway: I thought that he'd done it himself. He'd got no pencil. {tell eyes_away} It's only now that I've said it to you that I... He'd got no *pencil*, Crane. {do set holloway_pencil}
+> ask della_h | You closed my sister's file.
+holloway: I put it in a drawer. {tell swallow} I read the first line. It said that she'd worked in Records. And I thought, I know what's in Records.
+silas: You could have said.
+holloway: I could have said it for nineteen years. You get good at it. {do set holloway_della}
+> ask wife_h | Does your wife know?
+holloway: She's got a photograph of me from that week, on the piano. I'm in uniform, I'm looking at the sea. {tell eyes_away} She thinks I'm *grieving*.
 > fallback charm
 holloway: Not today, Crane.
 > fallback provoke
@@ -182,6 +217,10 @@ silas: I went round to his other side, and I asked it again. {narr}
 poole: Every day, Mr Crane. {do set poole_bothers}
 > ask take | Would you take down a statement? | when: holloway_swears
 poole: The captain's? {tell breath_hold} ... Yes. I should like to. I have waited... One does wait, for that sort of thing. It is so seldom offered. {do set k_holloway_statement}
+> ask paper_p | What do you need so much paper for?
+poole: People will go on talking. {tell smile_late} It is nine reams in a dull month. In a murder it is more, though there is usually less said.
+> ask neat | Somebody took a lot of trouble over this. | when: note:pt_index
+poole: Yes. They took out the page. They did not think to take out the *index*. {tell hand_still} It is nearly always so. People are careful about what they have done, and they forget that somebody wrote down where to find it.
 > fallback charm
 poole: You put things very prettily. She did not.
 > fallback provoke
@@ -210,6 +249,14 @@ inez: That she sat here, and found something, and was *pleased*. {tell eyes_away
 inez: I know. {tell breath_hold} I've worked for him for eleven years. He gave me my stripes. He told me never to sign a thing that I hadn't read. I thought that he was being pompous.
 > ask end | I want it on the record. All of it. Down here.
 inez: An inquiry, in a basement. He'll have to call it himself. {tell smile_late} There's a stamp on that table that says RECEIVED. Hit something with it. They'll come.
+> ask page_i | If it's only one page, why does it matter?
+inez: Because somebody hanged himself the day before they bothered to take it out. {tell breath_hold} I keep trying to make that come out as an accident. Go on. You try.
+> ask drawer_i | You could lose your stripes for this.
+inez: They itch. {tell smile_late} ... I've been thinking about what I'd do. There's a shop on Cooper Street that wants somebody who can do sums, and isn't frightened of the butcher.
+silas: Are you frightened of the butcher?
+inez: No. I'd be *good*. {tell eyes_away} That's what worries me.
+> ask della_i | What would she have been like? At this.
+inez: Della? She'd have had it solved by eleven, and she'd have got Ivy Corder to sing. {tell smile_late} You didn't tell me that she was funny. You only told me that she was *dead*.
 > fallback charm
 inez: Read your book.
 > fallback provoke

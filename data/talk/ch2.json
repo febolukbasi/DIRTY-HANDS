@@ -73,6 +73,68 @@
       ]
      }
     ]
+   },
+   {
+    "id": "found_t",
+    "ask": "You found her.",
+    "lines": [
+     {
+      "t": "thea: I'd come in to say sorry. I had it all worked out, on the tram. And she was sitting so *nicely*, and I said the whole of it. I'd got right to the end before I saw.",
+      "tell": "swallow"
+     },
+     "silas: What did you say?",
+     {
+      "t": "thea: That I didn't want a better cello. I do, though. It's a terrible cello.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "visitors",
+    "ask": "Did she have many visitors?",
+    "lines": [
+     {
+      "t": "thea: No one. They used to come when he was alive. They came for the sherry, and for the *verdicts*. When he died there were two hundred cards. And the next month there weren't any.",
+      "tell": "hand_still"
+     },
+     {
+      "t": "thea: She'd have let anybody in. She'd have let in a man who'd come about the drains, and given him the good glasses.",
+      "do": [
+       "set thea_glasses"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "statement_t",
+    "ask": "What did she have to correct?",
+    "when": {
+     "any": [
+      "note:ec_diary",
+      "note:ec_blotter"
+     ]
+    },
+    "lines": [
+     {
+      "t": "thea: I don't know. But I heard her practising, this morning, in the bath. She said it four times. \"I have always known.\"",
+      "tell": "breath_hold"
+     },
+     "silas: Known what?",
+     {
+      "t": "thea: She'd run the taps, for that part.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "play_t",
+    "ask": "What are you playing? With your hand.",
+    "lines": [
+     {
+      "t": "thea: It's only the second desk part. It hasn't got a tune. You don't notice it, unless it stops. She always said that she could hear me.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -185,6 +247,49 @@
       "tell": "lean_back"
      }
     ]
+   },
+   {
+    "id": "patient",
+    "ask": "What was she like, as a patient?",
+    "lines": [
+     {
+      "t": "penn: Punctual. She'd apologise for her pulse.",
+      "tell": "lean_back"
+     },
+     "silas: Did she ever talk about the inquest?",
+     {
+      "t": "penn: She asked me once if a person could be made ill by something that they *hadn't* said. I gave her bicarbonate.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "hat",
+    "ask": "You had your hat on, when you signed.",
+    "when": "note:ec_penn",
+    "lines": [
+     {
+      "t": "penn: It was raining! It was... going to rain. One's got a list, you know. One's got nineteen on the list, and seventeen of them only want somebody to *sit* with them.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "silas: Somebody did.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "diff",
+    "ask": "If I asked you to look again?",
+    "lines": [
+     {
+      "t": "penn: I'd say that I ought to have. I had my hand on her wrist, and there was green on the glass, and I thought, that's pretty. I thought, they've got a *nice* glass.",
+      "tell": "breath_hold",
+      "do": [
+       "set penn_again"
+      ]
+     }
+    ]
    }
   ],
   "fallback": {
@@ -263,6 +368,47 @@
      {
       "t": "bunny: Me? I had my sandwich in that chair. Before I *knew*. I thought that somebody'd put it out for me.",
       "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "posture",
+    "ask": "How's she still sitting up?",
+    "lines": [
+     {
+      "t": "bunny: Her gardening cardigan. It's been rolled up, and put in behind her, on the side that she'd have gone. It lives on the hook in the hall. He's *propped* her, Silas. Before she needed it.",
+      "tell": "swallow"
+     },
+     "silas: So that she'd be comfortable.",
+     {
+      "t": "bunny: So that she wouldn't slump. You do it for people you don't want to embarrass.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "others_b",
+    "ask": "Have you seen this before?",
+    "lines": [
+     {
+      "t": "bunny: I had Della. You know that I did. I've never said, because you've never asked me, and I thought, that's him asking me not to.",
+      "tell": "breath_hold"
+     },
+     "silas: I'm still not asking.",
+     {
+      "t": "bunny: No. Have a biscuit. It was her own coat, that time. Folded.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "glass_b",
+    "ask": "Could she have tasted it?",
+    "when": "note:ec_drink",
+    "lines": [
+     {
+      "t": "bunny: It's bitter. She'd have noticed. I think that she noticed, and she thought that it'd be rude to say. That's the worst sentence I've ever said out loud.",
+      "tell": "swallow"
      }
     ]
    }
@@ -352,6 +498,26 @@
      {
       "t": "poole: If you would. The other is no use to me at all.",
       "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "long",
+    "ask": "How long have you been at it?",
+    "lines": [
+     {
+      "t": "poole: Forty-one years. They gave us the machines in my second. It was thought that they would not last.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "busy",
+    "ask": "Do many people come to an inquest?",
+    "lines": [
+     {
+      "t": "poole: The family. The newspapers. A gentleman who comes in out of the rain, and always asks who has won. I have often thought that there ought to be more chairs.",
+      "tell": "hand_still"
      }
     ]
    }
@@ -508,6 +674,48 @@
     "ask": "We'd better have the inquest.",
     "lines": [
      "inez: He'll want to hang it on the daughter. She's here, and *he* isn't. There's a book on the coroner's table that you sign."
+    ]
+   },
+   {
+    "id": "daughter",
+    "ask": "Do you think that it was Thea?",
+    "lines": [
+     {
+      "t": "inez: She's got a motive, and she's got a temper, and she was first through the door. If it was anybody else's mother I'd have had her in the car by now.",
+      "tell": "eyes_away"
+     },
+     "silas: And?",
+     {
+      "t": "inez: And she's been standing there for an hour, holding a *tram ticket*. I don't think she knows she's got it.",
+      "do": [
+       "set inez_ticket"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "two_years",
+    "ask": "Why now? Why after two years?",
+    "lines": [
+     {
+      "t": "inez: I've been thinking about that. I thought that he'd stopped. I thought, he's dead, or he's in Canada. And all that time he was only *waiting* for something.",
+      "tell": "breath_hold"
+     },
+     "silas: For what?",
+     {
+      "t": "inez: You got into the papers. I'm not saying it. I'm only telling you what was on the front page.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "odile_i",
+    "ask": "Where's Odile?",
+    "lines": [
+     {
+      "t": "inez: Parking. She's had the same space for nine years, and there's a hearse in it. She's having a word.",
+      "tell": "smile_late"
+     }
     ]
    }
   ],

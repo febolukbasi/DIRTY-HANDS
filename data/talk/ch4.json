@@ -74,6 +74,55 @@
       ]
      }
     ]
+   },
+   {
+    "id": "job_t",
+    "ask": "What was it like, working for him?",
+    "lines": [
+     {
+      "t": "tam: I did his pencils. He liked eleven, all in a row, all the same length. If one of them broke, I had to sharpen the other ten *down* to it.",
+      "tell": "worry"
+     },
+     "tam: He called me Tim. I've been there for two years. I've started answering to it."
+    ]
+   },
+   {
+    "id": "found_tam",
+    "ask": "How did they come to arrest you?",
+    "lines": [
+     {
+      "t": "tam: There was a man in a scarf, and he pointed. And there was a policeman, and he looked where the man was pointing. That's all it was. I had a *bun* in my hand.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "scared_t",
+    "ask": "Are you frightened?",
+    "lines": [
+     {
+      "t": "tam: There's a bucket. I keep thinking, that's all right, there's a bucket. And then I think, Tam, why are you pleased about a *bucket*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "mum_t",
+    "ask": "Is there anybody that I can tell?",
+    "lines": [
+     {
+      "t": "tam: My nan. She's in Alma Terrace, over the chip shop. Only, don't say cells. Say that I'm *helping*.",
+      "tell": "swallow"
+     },
+     "silas: I'll say you're helping.",
+     {
+      "t": "tam: And can you say it so that she believes it? You're good at that. Mr Pell says so.",
+      "do": [
+       "set told_nan",
+       "time 3"
+      ]
+     }
+    ]
    }
   ],
   "fallback": {
@@ -153,6 +202,49 @@
     "ask": "What did he sign?",
     "lines": [
      "porter: It just says \"The Court\". It's a very nice hand."
+    ]
+   },
+   {
+    "id": "book",
+    "ask": "Could I see the book?",
+    "lines": [
+     {
+      "t": "porter: It's there. Nine o'clock, \"The Court\". Ten-twenty, \"The Court\". He's put himself *out* again. Nobody does that. I've had High Court judges who went home and left themselves in there for a fortnight.",
+      "tell": "eyes_away",
+      "do": [
+       "set porter_out"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "carry_p",
+    "ask": "Was he carrying anything?",
+    "lines": [
+     {
+      "t": "porter: A flat case. He'd put it down to sign, and it didn't *clink*. You get an ear for that. They've nearly always got a bottle in there, at that time of night.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "shout",
+    "ask": "What was Strake saying, when he got louder?",
+    "lines": [
+     {
+      "t": "porter: \"I *said*, the Company.\" I heard that one three times. And then ever so quiet. And then he said \"Thank you.\" I've been on that door for nine years, and I never heard Mr Strake say \"Thank you\".",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "tam_p",
+    "ask": "Was Tam in, last night?",
+    "lines": [
+     {
+      "t": "porter: He went at six. He'd got brilliantine on. He said, \"Wish me luck, Mr Orrin.\" And I said that it'd want more than luck, with those feet.",
+      "tell": "smile_late"
+     }
     ]
    }
   ],
@@ -245,6 +337,48 @@
      {
       "t": "pell: Oh, law students. Lonely people. There's a list at the agency. I'm on it eleven times.",
       "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "boy_p",
+    "ask": "You got that boy arrested.",
+    "lines": [
+     {
+      "t": "pell: I *indicated* him. It was all there, Crane. It was laid out like a picnic.",
+      "tell": "eyes_away"
+     },
+     "silas: Didn't you wonder who'd brought the sandwiches?",
+     {
+      "t": "pell: ... One was hungry.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "forty",
+    "ask": "Which page of me do you like best?",
+    "lines": [
+     {
+      "t": "pell: The laundry. Page sixty-one. The judge asks you how you knew, and you say, \"I looked, my lord. Nobody else had.\" I've tried that. I've *looked* at people. They ask me if I've lost something.",
+      "tell": "breath_hold",
+      "do": [
+       "set pell_sixty"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "who_p",
+    "ask": "If you were him, what would you do with all those pages?",
+    "lines": [
+     {
+      "t": "pell: The same as I do. Learn it. And then, I suppose, I'd want to see if you could tell the difference.",
+      "tell": "lean_forward"
+     },
+     {
+      "t": "silas: It's the cleverest thing that he's ever said to me, and he was looking for his glove while he said it.",
+      "narr": true
      }
     ]
    }
@@ -464,6 +598,38 @@
     "ask": "Let's have the remand.",
     "lines": [
      "inez: The magistrate's sitting on an upturned bucket. He'll take whatever's quickest. The book's by the cell door."
+    ]
+   },
+   {
+    "id": "pell_i",
+    "ask": "Pell was here before you were.",
+    "lines": [
+     {
+      "t": "inez: He'd brought a *photographer*. He pointed at the boy, and then he did it again, for the picture. I've asked him to go and stand in the street. He asked me which side of it.",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   {
+    "id": "strake_i",
+    "ask": "Did anybody like Strake?",
+    "lines": [
+     {
+      "t": "inez: I rang his wife. She said, \"Which one?\" I said, which what? She said, \"Which *husband*.\" And then she asked me if the desk was all right.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "machine",
+    "ask": "What would have been on that cylinder?",
+    "when": "note:wh_dictating",
+    "lines": [
+     {
+      "t": "inez: Both of them. It'd have got both voices. So he knew that it was running, and he let it run, and then he took it home with him. Who *wants* that?",
+      "tell": "breath_hold"
+     },
+     "silas: Somebody who'd like to listen to it again."
     ]
    }
   ],

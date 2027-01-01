@@ -72,6 +72,19 @@ thea: She used to say, "He knows what he's looking at." {do set thea_father}
 thea: At eleven. I picked it up. It was only the court. {tell hand_still} It was a nice voice. He said that he was sorry to be a nuisance.
 silas: Could you tell me anything else about it?
 thea: ... He said "I beg your pardon?" twice. It's a good line, too. {do set thea_voice}
+> ask found_t | You found her.
+thea: I'd come in to say sorry. {tell swallow} I had it all worked out, on the tram. And she was sitting so *nicely*, and I said the whole of it. I'd got right to the end before I saw.
+silas: What did you say?
+thea: That I didn't want a better cello. I do, though. {tell eyes_away} It's a terrible cello.
+> ask visitors | Did she have many visitors?
+thea: No one. They used to come when he was alive. They came for the sherry, and for the *verdicts*. {tell hand_still} When he died there were two hundred cards. And the next month there weren't any.
+thea: She'd have let anybody in. She'd have let in a man who'd come about the drains, and given him the good glasses. {do set thea_glasses}
+> ask statement_t | What did she have to correct? | when: note:ec_diary / note:ec_blotter
+thea: I don't know. {tell breath_hold} But I heard her practising, this morning, in the bath. She said it four times. "I have always known."
+silas: Known what?
+thea: She'd run the taps, for that part. {tell worry}
+> ask play_t | What are you playing? With your hand.
+thea: It's only the second desk part. It hasn't got a tune. {tell eyes_away} You don't notice it, unless it stops. She always said that she could hear me.
 > fallback charm
 thea: Please don't be nice. I'm only just managing.
 > fallback provoke
@@ -105,6 +118,15 @@ silas: Did you tell anyone?
 penn: Tell them *what*? That somebody'd had a visitor? {do set penn_chairs}
 > ask oleander | It was oleander. | when: note:ec_drink
 penn: Then it *was* the heart. {tell lean_back} It stops the heart. I was... broadly...
+> ask patient | What was she like, as a patient?
+penn: Punctual. {tell lean_back} She'd apologise for her pulse.
+silas: Did she ever talk about the inquest?
+penn: She asked me once if a person could be made ill by something that they *hadn't* said. I gave her bicarbonate. {tell swallow}
+> ask hat | You had your hat on, when you signed. | when: note:ec_penn
+penn: It was raining! {tell shoulders_up} It was... going to rain. {tell eyes_away} One's got a list, you know. One's got nineteen on the list, and seventeen of them only want somebody to *sit* with them.
+silas: Somebody did. {narr}
+> ask diff | If I asked you to look again?
+penn: I'd say that I ought to have. {tell breath_hold} I had my hand on her wrist, and there was green on the glass, and I thought, that's pretty. I thought, they've got a *nice* glass. {do set penn_again}
 > fallback charm
 penn: You've a touch of colour. Sleep more.
 > fallback provoke
@@ -132,6 +154,16 @@ silas: Doing what?
 bunny: Being good company, I think. She isn't frightened. I looked for it.
 > ask well | Are you all right?
 bunny: Me? I had my sandwich in that chair. {tell worry} Before I *knew*. I thought that somebody'd put it out for me.
+> ask posture | How's she still sitting up?
+bunny: Her gardening cardigan. {tell swallow} It's been rolled up, and put in behind her, on the side that she'd have gone. It lives on the hook in the hall. He's *propped* her, Silas. Before she needed it.
+silas: So that she'd be comfortable.
+bunny: So that she wouldn't slump. {tell worry} You do it for people you don't want to embarrass.
+> ask others_b | Have you seen this before?
+bunny: I had Della. {tell breath_hold} You know that I did. I've never said, because you've never asked me, and I thought, that's him asking me not to.
+silas: I'm still not asking.
+bunny: No. Have a biscuit. {tell eyes_away} It was her own coat, that time. Folded.
+> ask glass_b | Could she have tasted it? | when: note:ec_drink
+bunny: It's bitter. She'd have noticed. I think that she noticed, and she thought that it'd be rude to say. {tell swallow} That's the worst sentence I've ever said out loud.
 > fallback charm
 bunny: You're a dear. You look dreadful.
 > fallback provoke
@@ -162,6 +194,10 @@ poole: No. {tell eyes_away} It need not be read. It can go in as an exhibit, and
 poole: I shall see to it. It is a small thing. {do set k_poole_kind}
 > ask seat | I'll sit on this side, shall I?
 poole: If you would. {tell smile_late} The other is no use to me at all.
+> ask long | How long have you been at it?
+poole: Forty-one years. {tell smile_late} They gave us the machines in my second. It was thought that they would not last.
+> ask busy | Do many people come to an inquest?
+poole: The family. The newspapers. A gentleman who comes in out of the rain, and always asks who has won. {tell hand_still} I have often thought that there ought to be more chairs.
 > fallback charm
 poole: That is well put. I have it.
 > fallback provoke
@@ -200,6 +236,16 @@ inez: On the fourteenth. I know. {tell hand_still} It's in your statement.
 silas: She waited, for about as long as it takes to say something else. I didn't say it. {narr} {do set k_lied_della; add k_lies_to_inez 1}
 > ask end | We'd better have the inquest.
 inez: He'll want to hang it on the daughter. She's here, and *he* isn't. There's a book on the coroner's table that you sign.
+> ask daughter | Do you think that it was Thea?
+inez: She's got a motive, and she's got a temper, and she was first through the door. {tell eyes_away} If it was anybody else's mother I'd have had her in the car by now.
+silas: And?
+inez: And she's been standing there for an hour, holding a *tram ticket*. I don't think she knows she's got it. {do set inez_ticket}
+> ask two_years | Why now? Why after two years?
+inez: I've been thinking about that. {tell breath_hold} I thought that he'd stopped. I thought, he's dead, or he's in Canada. And all that time he was only *waiting* for something.
+silas: For what?
+inez: You got into the papers. {tell eyes_away} I'm not saying it. I'm only telling you what was on the front page.
+> ask odile_i | Where's Odile?
+inez: Parking. She's had the same space for nine years, and there's a hearse in it. {tell smile_late} She's having a word.
 > fallback charm
 inez: Don't. Not in this room.
 > fallback provoke
