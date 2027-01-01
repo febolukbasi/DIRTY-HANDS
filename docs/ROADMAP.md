@@ -41,7 +41,7 @@ Build in this order, once items 1-12 are closed. Test, commit and push after eve
 | C9 | Cases 19 and 20: Lot 19, The Man Who Won Twice | 24 min | done |
 | C10 | Cases 21 and 22: Fog Signal, Understudies' Night | 24 min | done |
 | C11 | Cases 23 and 24: Paid in Full, Last Orders | 24 min | done |
-| C12 | Full recheck: every test, every new room in pictures, new Windows build | 60 min | to do |
+| C12 | Full recheck: every test, every new room in pictures, new Windows build | 60 min | done (pictures on Low only; Windows build loads here but has never run on Windows) |
 
 Every new case needs what the first twelve have: three clues per conclusion, a staged theory only the truth fits, set dressing, and a different puzzle.
 
@@ -133,3 +133,9 @@ already ships the mature version. Recorded so nobody evaluates it twice.
 The point behind the list is right and is already the rule here: prefer the engine's own mature
 systems and properly licensed assets over writing everything from scratch, and check the licence
 before anything ships.
+
+## Sense check done 1 Jan, 01:15 Amsterdam
+All tests pass. Every case is in the tray, in SPOILERS.md and has an ending for every verdict. Shared surnames between unrelated people removed; the build refuses two people, two places or two models with one id. Traffic keeps left.
+
+## Next: depth
+The smaller cases hold about 4-6 minutes of talk each, against 13 in House Arrest, so they probably play in 10-20 minutes, short of the 20-45 in the brief. Deepen them before adding new ones: what each suspect says about the others, a second conversation after the key clue, one more thing to do by hand.
