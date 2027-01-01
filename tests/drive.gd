@@ -219,6 +219,9 @@ func opening() -> void:
 	ok(g.mode == Game.Mode.WALK, "and closes")
 	await press("pause")
 	ok(g.menu.on and get_tree().paused, "pause opens and stops the world")
+	await g.menu.photograph()
+	ok(not g.menu.on and g.hud.visible and not get_tree().paused, "a photograph puts everything back")
+	await press("pause")
 	await click(g.menu.body, "Options")
 	for o: Array in Pages.OPTIONS:
 		if o[0] in ["fullscreen", "vsync"]:

@@ -74,6 +74,7 @@ func _menu() -> void:
 	v.add_child(Look.choice("Back", 42, go, "type", Look.PAPER))
 	v.add_child(Look.choice("Options", 42, options.bind(_menu), "type", Look.PAPER))
 	v.add_child(Look.choice("How this works", 42, manual.bind(_menu), "type", Look.PAPER))
+	v.add_child(Look.choice("Photograph this", 42, photograph, "type", Look.PAPER))
 	if free:
 		v.add_child(Look.choice("Save", 42, func() -> void:
 			if State.save_game("manual"):
@@ -89,6 +90,23 @@ func _menu() -> void:
 		v.add_child(Look.label("Saving and loading come back when this moment is over.", 24, "type", Color(Look.PAPER, 0.6), 1100))
 	v.add_child(Look.choice("Leave the game", 42, func() -> void: get_tree().quit(), "type", Look.PAPER))
 	Look.grab_first.call_deferred(v)
+
+
+## What's on the screen, without the writing. Kept in user://photos.
+func photograph() -> void:
+	var was: Array = [root, game.hud, game.pages.root, game.talk_ui].filter(func(n: Node) -> bool: return n.visible)
+	for n: Node in was:
+		n.visible = false
+	await get_tree().process_frame
+	await get_tree().process_frame
+	DirAccess.make_dir_recursive_absolute("user://photos")
+	var path: String = "user://photos/%s.png" % Time.get_datetime_string_from_system().replace(":", "-")
+	var img: Image = get_viewport().get_texture().get_image()
+	var ok: bool = img != null and img.save_png(path) == OK
+	for n: Node in was:
+		n.visible = true
+	game.hud.hint.text = "Kept in " + ProjectSettings.globalize_path(path) if ok else "It didn't come out."
+	go()
 
 
 func _measure() -> void:

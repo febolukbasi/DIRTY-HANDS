@@ -246,6 +246,11 @@ func newspaper(o: Dictionary) -> void:
 	v.add_child(Look.label(o["press"], 31, "book", Look.INK, 840))
 	v.add_child(Look.label("\nSilas Crane, unfinished:", 22, "type", Look.FADED))
 	v.add_child(Look.label(o["line"], 30, "type", Look.INK, 840))
+	# The rival solves in print whatever Silas left open. He's always nearly right.
+	var pell: String = (DB.main["pell"] as Dictionary).get(State.data.case_id, "")
+	if pell != "" and State.data.outcomes.get(State.data.case_id, State.data.outcome) in ["open", "wrong", "collapse"]:
+		v.add_child(Look.label("\nPELL PERCEIVES, by Lucian Pell", 22, "type", Look.FADED))
+		v.add_child(Look.label(pell, 27, "book", Look.INK, 840))
 	if not Lives.letters(State.data, DB.main.get("letters", [])).is_empty():
 		v.add_child(Look.choice("Letters to the editor", 34, letters, "hand", Look.INK))
 	v.add_child(Look.choice("Turn the page", 34, after_page, "hand", Look.RED))

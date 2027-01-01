@@ -36,6 +36,8 @@ func _ready() -> void:
 	ok(Perf.next_ease(0, 0.5, 0.67, 40.0, 16.6) == 1, "then they go one at a time")
 	ok(Perf.next_ease(1, 0.5, 0.67, 5.0, 16.6) == 1, "and don't flicker back")
 	ok(Perf.next_ease(Perf.MOST_EASED, 0.5, 0.67, 40.0, 16.6) == Perf.MOST_EASED, "down to a floor")
+	for id: String in DB.main["pell"]:
+		ok(DB.cases.has(id), "Pell writes about a real case: " + id)
 	print("LOGIC ", "FAILED %d" % fails if fails > 0 else "PASSED")
 	get_tree().quit(1 if fails > 0 else 0)
 

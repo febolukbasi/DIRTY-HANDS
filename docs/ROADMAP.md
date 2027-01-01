@@ -150,4 +150,4 @@ Every smaller case got a second round of questions on 1 Jan (about ten each): wh
 - [-] More talk in ch5: left short on purpose. It's a quiet chapter with one person to talk to
 - [x] Daily routines: everybody outside already kept hours; the station's people now do too
 - [ ] Baked lighting, if High lags on the player's PC
-Extras, only after those: helped or ruined people return as witnesses; the rival's column; harder replay; photo mode.
+Extras: [x] the rival's column (`pell` in data/main.json), [x] photographs from the pause menu. Not built: helped or ruined people return as witnesses, harder replay.
