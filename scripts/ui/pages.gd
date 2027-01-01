@@ -79,6 +79,7 @@ func _centre(p: Control, off: Vector2) -> void:
 func title() -> void:
 	game.mode = Game.Mode.MENU
 	_page(1.0, true)
+	game.hud.hush()
 	game.hud.fade.color.a = 0.0
 	Sound.music("title")
 	Sound.ambience(["rain_window"])

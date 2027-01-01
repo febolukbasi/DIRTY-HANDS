@@ -474,6 +474,19 @@ func reach() -> void:
 				if p.data["details"][k].has("note") and p.visible and not _can_see(p, k):
 					unseen.append([who, k, p.data["details"][k]["note"]])
 		ok(unseen.is_empty(), "%s: can't be seen on them: %s" % [sc, unseen])
+		# A pocket can be got at from behind, and hands over what's in it.
+		for who: String in g.builder.people:
+			var p: Person = g.builder.people[who]
+			var d: Dictionary = p.data.get("pocket", {})
+			if d.is_empty():
+				continue
+			if not p.visible and p.data.get("when") is String:
+				State.apply(["set " + str(p.data["when"])])
+				g.builder.refresh(State.data)
+				await frames(3)
+			ok(_can_pick(p), "%s: room to get behind %s" % [sc, who])
+			g.pocket(p)
+			ok(not d.has("note") or State.data.notes.has(d["note"]), "%s: what %s carries is written down" % [sc, who])
 		# People, and things that only turn up later: somewhere to stand beside each.
 		var cut: Array = []
 		for p: Dictionary in DB.scenes[sc]["people"] + DB.scenes[sc]["props"].filter(func(x: Dictionary) -> bool: return x.has("x") and not x.has("far")):
@@ -998,6 +1011,22 @@ func uses() -> void:
 	ok(n > 20, "pressed %d buttons" % n)
 
 
+## Somewhere to crouch, out of his sight and within arm's length. Then the hand goes in.
+func _can_pick(p: Person) -> bool:
+	for c: Vector2i in floor_map:
+		var at: Vector3 = Vector3(c.x * STEP, floor_map[c], c.y * STEP)
+		var to: Vector3 = (at - p.global_position) * Vector3(1, 0, 1)
+		if to.length() > 1.6 or to.normalized().dot(p.global_basis.z) > 0.2:
+			continue
+		for h: float in [0.6, 0.9, 1.1, 1.3]:
+			g.player.global_position = at
+			g.player.cam.global_position = at + Vector3.UP * 0.94
+			g.player.cam.look_at(p.global_position + Vector3(0.0005, h, 0.0003))
+			if g.aimed().get("person") == p:
+				return true
+	return false
+
+
 func _can_see(p: Person, k: String) -> bool:
 	for c: Vector2i in floor_map:
 		var at: Vector3 = Vector3(c.x * STEP, floor_map[c], c.y * STEP)
@@ -1104,6 +1133,143 @@ func finish(id: String) -> void:
 		await frames(5)
 	ok(State.data.outcomes.get(id, "") == h["charge"][who]["held"], "%s: proved, by hand: %s" % [id, State.data.outcomes.get(id, "")])
 	ok(walking(), "%s: and life goes on, in %s" % [id, State.data.scene_id])
+
+
+## Chapters that end in something said, or in the clock running out, ended that way.
+func endings() -> void:
+	for id: String in ["ch5", "ch6", "ch7", "ch8"]:
+		for who: String in DB.cases[id]["talk"]:
+			for tp: Dictionary in DB.cases[id]["talk"][who]["topics"]:
+				for i: int in maxi(1, (tp.get("choices", []) as Array).size()):
+					var bit: Dictionary = tp["choices"][i] if tp.has("choices") else tp
+					var ends: RegExMatch = RegEx.create_from_string("outcome (\\w+)").search(JSON.stringify([bit["lines"], bit.get("do", [])]))
+					if ends == null:
+						continue
+					await _where(id, who)
+					for t: Dictionary in [tp, bit]:
+						t["old"] = t.get("when")
+						t.erase("when")
+					g.talk_ui.start(who)
+					await _hush()
+					await click(g.talk_ui.list, bit.get("label", tp.get("ask", "")))
+					await _hush()
+					await _ended(id, ends.get_string(1))
+					for t: Dictionary in [tp, bit]:
+						t["when"] = t["old"]
+						if t["when"] == null:
+							t.erase("when")
+		var timed: Array = (DB.cases[id].get("events", []) as Array).duplicate()
+		if DB.cases[id].has("deadline"):
+			timed.append({"at": DB.cases[id]["deadline"]["time"], "do": DB.cases[id]["deadline"]["do"]})
+		for e: Dictionary in timed:
+			var outs: Array = (e["do"] as Array).filter(func(x: String) -> bool: return x.begins_with("outcome "))
+			if outs.is_empty():
+				continue
+			await _where(id, "")
+			var other: Array = DB.cases[id].get("events", [])
+			DB.cases[id]["events"] = [e]
+			var old: Variant = e.get("when")
+			e.erase("when")
+			State.data.clock = Rules.parse_time(e["at"])
+			g.after_change()
+			await _ended(id, outs[0].substr(8))
+			DB.cases[id]["events"] = other
+			if old != null:
+				e["when"] = old
+
+
+func _where(id: String, who: String) -> void:
+	State.new_game()
+	g.pages.close()
+	g.start_case(id)
+	await until(walking, id)
+	if who == "":
+		return
+	for s: String in DB.scenes:
+		if (DB.scenes[s].get("people", []) as Array).any(func(x: Dictionary) -> bool: return x["who"] == who) and _near(s, id):
+			if State.data.scene_id != s:
+				g.enter(s)
+				await until(func() -> bool: return walking() and State.data.scene_id == s, s)
+			return
+	ok(false, "%s: nowhere to find %s" % [id, who])
+
+
+func _near(s: String, id: String) -> bool:
+	return _belongs(s, id) or DB.scenes.keys().any(func(x: String) -> bool: return _belongs(x, id) and ("goto " + s + '"') in JSON.stringify(DB.scenes[x]))
+
+
+func _hush() -> void:
+	for i: int in 900:
+		await frames(2)
+		if not g.talk_ui.playing:
+			return
+		await press("touch")
+
+
+## The paper comes out, every page turns, and there's somewhere to go afterwards.
+func _ended(id: String, how: String) -> void:
+	await until(func() -> bool: return g.pages.root.visible and not buttons(g.pages.body).is_empty(), "%s: the paper, after %s" % [id, how])
+	ok(State.data.outcomes.get(id, "") == how, "%s ends: %s" % [id, how])
+	for i: int in 400:
+		if walking() or g.mode == Game.Mode.MENU:
+			break
+		if g.pages.root.visible and not buttons(g.pages.body).is_empty():
+			if buttons(g.pages.body)[0].text == "Back to the title":
+				ok(State.data.flags.has("k_the_end"), "%s: the last notice was read to the end" % id)
+				return
+			buttons(g.pages.body)[-1].pressed.emit()
+		await frames(5)
+	ok(walking() and State.data.case_id == "home" and not DB.cases[id]["outcomes"][how].has("epitaph"), "%s: home after %s" % [id, how])
+
+
+## One life, first room to last, each chapter taken from Rook's tray.
+func story() -> void:
+	State.new_game()
+	g.pages.close()
+	g.start_case("opening")
+	await until(walking, "the parlour")
+	State.apply(["outcome late"])
+	g.after_change()
+	await until(func() -> bool: return g.pages.root.visible and not buttons(g.pages.body).is_empty(), "the first paper")
+	for i: int in 200:
+		if State.data.case_id == "house_arrest" and walking():
+			break
+		if g.pages.root.visible and not buttons(g.pages.body).is_empty():
+			buttons(g.pages.body)[-1].pressed.emit()
+		await frames(5)
+	ok(State.data.case_id == "house_arrest", "the opening leads on")
+	for id: String in ["house_arrest", "ch2", "ch3", "ch4", "ch5", "ch6", "ch7", "ch8"]:
+		if id != "house_arrest":
+			g.enter("station")
+			await until(func() -> bool: return walking() and State.data.scene_id == "station", "the station")
+			var tray: Prop = g.builder.props["tray"]
+			g.hands.pick(tray)
+			await frames(3)
+			await click(g.hands.list, tray.info["use"]["label"])
+			var f: Dictionary = (DB.main["tray"] as Array).filter(func(x: Dictionary) -> bool: return x["id"] == id)[0]
+			await click(g.pages.body, f["label"])
+			await click(g.pages.body, "Rook drives")
+			await until(func() -> bool: return State.data.case_id == id and (walking() or g.mode == Game.Mode.DRIVE), "%s, from the tray" % id)
+		State.apply(["outcome " + str(DB.cases[id]["outcomes"].keys()[0])])
+		g.after_change()
+		await _ended(id, State.data.outcomes[id])
+	# Out to the title the moment the picture comes up: nobody may start talking over it.
+	State.new_game()
+	g.start_case("house_arrest")
+	await until(func() -> bool: return g.mode == Game.Mode.WALK and not g.busy, "the laundry, fading in")
+	await press("pause")
+	await click(g.menu.body, "Leave to the title")
+	await frames(200)
+	ok(g.mode == Game.Mode.MENU and g.hud.sub.text == "" and not buttons(g.pages.body).is_empty(), "the title stays quiet")
+	g.pages.credits()
+	await frames(3)
+	# And again from the top: nothing of the last life may be left over.
+	await click(g.pages.body, "Back to the title")
+	g.new_game()
+	await until(func() -> bool: return State.data.case_id == "opening" and walking(), "a second life")
+	State.apply(["outcome late"])
+	g.after_change()
+	await until(func() -> bool: return g.pages.root.visible and not buttons(g.pages.body).is_empty(), "the second life's first paper")
 
 
 func _belongs(s: String, id: String) -> bool:

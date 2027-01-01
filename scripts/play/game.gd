@@ -100,6 +100,7 @@ func new_game() -> void:
 
 
 func start_case(id: String, by_car: bool = false) -> void:
+	ending = false  # the last life may have been left in the middle of its paper
 	fired.clear()
 	st().begin_case(id, DB.cases[id])
 	if case().get("hub", false):
@@ -201,7 +202,10 @@ func enter(scene: String, keep_place: bool = false) -> void:
 		var road: Road = Road.new()
 		world.add_child(road)
 		road.start(self)
+	var here: Node3D = world
 	await hud.fade_to(0.0, 1.2)
+	if world != here or mode == Mode.MENU:
+		return  # he left for the title, or another save, while it was fading in
 	if d.has("on_enter") and not st().flags.has("entered_" + scene):
 		run_lines(d["on_enter"])
 	st().flags["entered_" + scene] = true
