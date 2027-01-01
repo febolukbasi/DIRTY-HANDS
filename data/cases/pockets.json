@@ -547,7 +547,14 @@
     "proves": [
      "motive"
     ],
-    "when": "nan_brakes"
+    "when": "nan_brakes",
+    "tainted_when": "act:blackmailed",
+    "challenge": {
+     "q": "What did you offer her, Mr Crane, to say that?",
+     "truth": "\"To keep quiet about one and nine.\" Nan looks at her shoes. Nobody looks at the boy's. It can't be used, and now they all know why.",
+     "lie": "\"Nothing. She volunteered it.\" Nan Pitkin nods, a bit late, and for the rest of the afternoon she won't stand next to you",
+     "caught_when": "nan_fare"
+    }
    },
    {
     "id": "t_x_car",

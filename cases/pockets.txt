@@ -135,6 +135,11 @@ nan: One and nine. It's the boy's shoes. I've wrote it all down, I'm going to pu
 nan: One and nine, Sundays. Mr Gage knew. He said he'd not seen anything, and he'd not see it till Christmas. {do set nan_fare}
 > ask brakes | Is there anything wrong with the 14? | when: note:t_memo
 nan: She doesn't stop. She sort of *considers* it. I told Mr Thorne. He said new blocks went on in August. {tell lean_forward} {do set nan_brakes}
+> ask squeeze | One and nine, Sundays. I could mention it upstairs. Or you could tell me what he signs for. | when: note:t_fare; !nan_brakes | do: act blackmailed; method cruelty 1
+nan: ... You wouldn't. {tell breath_hold}
+silas: I'd rather not.
+nan: Brake blocks. He signs for brake blocks, and they don't come. She doesn't *stop*, the 14. She considers it. {do set nan_brakes} {tell swallow}
+nan: I'd have told you that for nothing. I'd have told you if you'd *asked*.
 > ask last_day | When did you last see Gage?
 nan: The eighth. He'd got a pencil and he was lying under my tram, in his good coat. He said, "Nan, who signs for these?" {tell breath_hold}
 > ask depot | Who's up at the depot at that hour?
@@ -397,7 +402,9 @@ x t_x_button | A grey horn button, and the coat it's from | thorne | presence | 
 x t_x_twice | The same sentence, three times | thorne | presence | when: note:t_fifth; note:t_again
 x t_x_fray | Miss Fray, who'd like to say something | thorne | presence murder | when: fray_witness
 x t_x_memo | "Ask B.T. where the money is" | thorne | motive | when: note:t_memo
-x t_x_nan | Number 14 doesn't stop. She considers it | thorne | motive | when: nan_brakes
+x t_x_nan | Number 14 doesn't stop. She considers it | thorne | motive | when: nan_brakes | tainted: act:blackmailed
+q What did you offer her, Mr Crane, to say that? | "To keep quiet about one and nine." Nan looks at her shoes. Nobody looks at the boy's. It can't be used, and now they all know why. | "Nothing. She volunteered it." Nan Pitkin nods, a bit late, and for the rest of the afternoon she won't stand next to you
+caught nan_fare
 x t_x_car | A motor-car, paid for in cash | thorne | motive | when: thorne_picked | tainted: act:pickpocket
 q And how did you come by a receipt from *my pocket*? | "Out of your pocket." Even Miss Fray winces. Rook hands it back to him between two fingers. | "It was handed in." Miss Fray writes something on a label, turns it over, and says nothing, which is the only thing she could do. | "I'd have given you a ticket for it," says the label that Miss Fray holds up. She's written it very small.
 caught fray_choice

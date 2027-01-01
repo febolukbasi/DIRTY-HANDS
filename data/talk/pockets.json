@@ -390,6 +390,33 @@
     ]
    },
    {
+    "id": "squeeze",
+    "ask": "One and nine, Sundays. I could mention it upstairs. Or you could tell me what he signs for.",
+    "when": [
+     "note:t_fare",
+     "!nan_brakes"
+    ],
+    "do": [
+     "act blackmailed",
+     "method cruelty 1"
+    ],
+    "lines": [
+     {
+      "t": "nan: ... You wouldn't.",
+      "tell": "breath_hold"
+     },
+     "silas: I'd rather not.",
+     {
+      "t": "nan: Brake blocks. He signs for brake blocks, and they don't come. She doesn't *stop*, the 14. She considers it.",
+      "do": [
+       "set nan_brakes"
+      ],
+      "tell": "swallow"
+     },
+     "nan: I'd have told you that for nothing. I'd have told you if you'd *asked*."
+    ]
+   },
+   {
     "id": "last_day",
     "ask": "When did you last see Gage?",
     "lines": [
