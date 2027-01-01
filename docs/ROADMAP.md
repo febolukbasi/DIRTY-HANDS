@@ -3,6 +3,8 @@ Written 30 Dec 2026. The player said go on 31 Dec. Items 1 to 12 are done; 13 is
 Read this and "Where to pick up" in `PLAN.md`; that is enough to start. Solutions are in `SPOILERS.md`.
 Times are my own working time, and are estimates.
 
+**Next up: `docs/FEEDBACK.md`**, the player's first playtest (1 Jan). It comes before anything below. Wait for their go.
+
 ## Order of work
 Commit and push after every numbered item. Each one leaves the game playable, so it is safe to stop after any.
 
