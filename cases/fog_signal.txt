@@ -26,7 +26,7 @@ f_cargo: The manifest: tin, and thirty-six cases of copper wire consigned to the
 f_crisp: Lemuel Crisp is six foot four, and his hands have been scrubbed. There's verdigris in the quick of his nails, the green you get off an old bell.
 f_bank: Crisp & Sons had three months to find the bank's money. The letter's dated the 2nd.
 f_boots: By Jude's tower stair, the print of a big sea boot in grey clay with brick dust in it, off that churchyard path and nowhere else. Crisp has changed his boots since five o'clock.
-f_nine: Nine men. The youngest is sixteen, and he's got the ship's cat inside his coat, and they went together.
+f_nine: Nine men. The youngest is twenty-two, and he's got the ship's cat buttoned inside his coat. The cat's the only one who's warm.
 f_said: I said that the bell she'd heard was two miles east. "St Jude's," said Crisp. Nobody had named it. There are four churches on that shore.
 g_pew: Behind a pillar in St Jude's, one plain chair out of the vestry, facing the pew where the ringer sat. No clay under it. So two people heard that ship strike, and only one of them knew there were two.
 @concl
@@ -63,10 +63,10 @@ dowd: Because it's the only bell that rings on that shore, and it's rung at five
 >> silence
 dowd: ... It was further off than it should have been. I've thought about that all morning. I thought the fog was taking it. {tell breath_hold}
 > ask blame | They'll hang this on you.
-dowd: They will. I'd hang it on me. Nine men, and a boy with a cat. {tell swallow}
+dowd: They will. I'd hang it on me. Nine men, and one of them with a cat. {tell swallow}
 > ask crisp | What do you know about Crisp?
 dowd: Salvage. He's been on the rocks longer than I have. {tell eyes_away} He was alongside before the water was in her. I remember thinking: that's quick, even for him.
-> ask boy_d | Did you know the boy?
+> ask boy_d | Did you know the one with the cat?
 dowd: He brought me my tea. He'd put the sugar in already, he thought that I looked like sugar. {tell swallow} I don't take it. I drank it.
 > ask ring_d | What does a bell sound like, in fog?
 dowd: Like it's behind you. So you count. Brannock's got a crack in her, she says it twice. {tell breath_hold} This one only said it once. I *heard* that. I heard it and I thought, she's been mended.
@@ -84,6 +84,22 @@ dowd: I've been on this coast twenty-two years.
 dowd: ... A sack. {tell breath_hold} A *sack*.
 > show f_jude
 dowd: Jude's is two mile east. If that was Jude's I heard, and I came round on it, then I came round two mile too soon, and that's the Teeth, and that's exactly where I put her. {do set dowd_sure}
+> show f_course
+dowd: That's my line. {tell lean_forward} Lay it against Brannock, and we're home. You see it? We're *home*.
+> show f_pilot
+dowd: Four hundred and nine. {tell swallow} They'll paint out the four hundred and eight.
+> show f_brannock
+dowd: Albie set it. Albie's never missed. {tell breath_hold} Then what was I steering on?
+> show f_rope
+dowd: Somebody's had hold of that. {tell hand_still} While I was out there, listening for it.
+> show f_tea
+dowd: He had a cup of *tea*?
+> show f_tug
+dowd: Under way at *five*. {tell breath_hold} I hadn't made my turn at five.
+> show f_claim
+dowd: There's nobody been in that hold. I know. I've been trying to get into it since six.
+> show f_nine
+dowd: Will Parry. {tell swallow} He asked if he could bring the cat on the bridge. I said no. I said it'd be in the way.
 > show *
 dowd: I'd want it on the chart before I believed it.
 @talk crisp nerve=8 lawyer="Pryor acts for the firm. He's on his way out in the launch."
@@ -105,7 +121,7 @@ silas: You listed thirty-six cases of Admiralty wire before anybody had been in 
 crisp: ... The manifest's public. {tell swallow}
 > ask bank | The bank gave you three months. | when: note:f_bank
 crisp: Every firm on this coast has had that letter. {tell hand_still} {lie .7}
->> provoke | ask: Nine men, Mr Crisp. One of them was sixteen.
+>> provoke | ask: Nine men, Mr Crisp. One of them had a cat in his coat.
 crisp: I didn't put her on the Teeth! A pilot put her on the Teeth! {tell lean_forward}
 crisp: My grandfather built this yard out of what the sea gave up. You take what's given. {do set crisp_cross}
 > ask hands | What's that in your nails?
@@ -132,6 +148,24 @@ crisp: Salvage is paid on what's saved, not on what's said.
 crisp: Everybody's boots are wet. {tell swallow} {lie .8}
 > show f_rope
 crisp: I've not been in that church since my mother's funeral. {tell hand_still} {lie .7}
+> show f_pilot
+crisp: A good record. {tell eyes_away} It happens to good ones. That's what I'll say, if I'm asked.
+> show f_course
+crisp: She's misread it. {tell hand_still} {lie .7} Fog gets in your ears.
+> show f_sack f_brannock
+crisp: I know nothing about churches. {tell lean_back} {lie .7} I'm chapel.
+> show f_tea
+crisp: Somebody's sexton likes his tea. {tell eyes_away} {lie .6}
+> show f_tug
+crisp: That's the mate's hand. {tell swallow} He writes down what he's told. I mean, what he *sees*.
+> show f_claim
+crisp: I'm an early riser. {tell smile_late} {lie .5}
+> show f_cargo
+crisp: Copper, is it? {tell blink} {lie .7} Well. That's a bit of luck for somebody.
+> show f_bank
+crisp: {tell breath_hold} That was in my *coat*.
+> show f_nine
+crisp: {tell hand_still} I've seen the list. {tell swallow} I don't need to see it again.
 > show *
 crisp: That's not my department.
 > wrong f_jude
@@ -167,6 +201,20 @@ verger: (He listens, out of habit, for a bell that isn't going to ring.)
 verger: I'd not swear to that.
 > show f_sack
 verger: That's my potato sack. That's off the hook by the font. {tell breath_hold}
+> show f_pilot
+verger: She always gives us a toot, going by. Four hundred and nine toots.
+> show f_jude f_rope
+verger: The *rope's* been pulled? {tell lean_forward} Then I did hear her. I'm not going soft. Oh, I wish I was.
+> show f_tea
+verger: There's never been tea in Jude's. There's no tap.
+> show f_boots
+verger: That's a big foot. I take a seven. {tell swallow} My wife'll have to be told that it wasn't me.
+> show f_crisp
+verger: Green? That's off a bell, that is. {tell lean_forward} You can't shift it. I've been married nineteen years with green hands.
+> show f_nine
+verger: I'll ring for them. {tell swallow} All nine. I'll do it by hand, I don't trust the clockwork.
+> show g_pew
+verger: That's the vestry chair. {tell breath_hold} It lives in the vestry. It's got no business being sat in, in the dark, by *anybody*.
 > show *
 verger: I'd have to get my glasses.
 @talk inez
@@ -187,13 +235,39 @@ inez: There's a bell rope hanging in there. Take hold of it and they'll all come
 > fallback charm
 inez: Not today.
 > fallback provoke
-inez: There's a sixteen-year-old on that shingle.
+inez: There's a lad of twenty-two on that shingle.
 > fallback flatter
 inez: Steady.
 > fallback silence
 inez: (She counts the stretchers again. There are nine.)
 > fallback lie
 inez: Not today, Silas.
+> show f_pilot f_course
+inez: She keeps telling me it was her. I've never had to talk somebody *out* of it before.
+> show f_jude
+inez: The key's on a nail. Of course it is. The whole parish knows, and nobody thought to mention it, in case I worried.
+> show f_sack f_brannock
+inez: He gave it a coat. {tell swallow} A hundred and eight steps, in the dark, with a wet sack. You'd have time to change your mind.
+> show f_rope
+inez: I'm five foot four. I can't reach that.
+> show f_tea
+inez: He sat down and waited. I'd been hoping that he ran.
+> show f_tug
+inez: "On information." I'd like to meet Information. I'd like to ask it where it was at five o'clock.
+> show f_claim f_cargo
+inez: He's got the case numbers. Nobody's been below. I've had burglars less prepared than that.
+> show f_crisp
+inez: He's scrubbed them raw. {tell eyes_away} You don't scrub like that for salt.
+> show f_bank
+inez: Three months. It's always a letter. Nobody ever wrecks a ship over something you'd be *ashamed* to say aloud.
+> show f_boots
+inez: I've asked to see his other boots. He said, "What other boots?" He's got a line round his trousers where they stop.
+> show f_nine
+inez: Don't. {tell swallow} I've got the cat. Somebody has to have him. He's in the car.
+> show f_said
+inez: There's four churches. I counted them coming over. You only said two miles.
+> show g_pew
+inez: Somebody else was in there. {tell breath_hold} In the dark. Sat behind him, while he rang it. And *let* him.
 > show *
 inez: Bag it, and keep it dry.
 @person dowd Hesper Dowd | alto_smoke | stand

@@ -150,6 +150,99 @@
      }
     ]
    },
+   "o_five": {
+    "lines": [
+     {
+      "t": "hallam: My late husband was forever adding things. One loses count of a husband's windows.",
+      "tell": "smile_late",
+      "lie": 0.4
+     }
+    ]
+   },
+   "o_four": {
+    "lines": [
+     {
+      "t": "hallam: My late husband was forever adding things. One loses count of a husband's windows.",
+      "tell": "smile_late",
+      "lie": 0.4
+     }
+    ]
+   },
+   "o_curtain": {
+    "lines": [
+     {
+      "t": "hallam: There's a draught. It's a very well-read draught.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ]
+   },
+   "o_paper": {
+    "lines": [
+     {
+      "t": "hallam: I chose that pattern. I hadn't thought of it as *difficult*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "o_warm": {
+    "lines": [
+     "hallam: It's the sermons. They were always rather heated."
+    ]
+   },
+   "o_scrape": {
+    "lines": [
+     "hallam: It's the sermons. They were always rather heated."
+    ]
+   },
+   "o_tray": {
+    "lines": [
+     {
+      "t": "hallam: I eat twice. At my age one forgets, and it would be wasteful not to.",
+      "tell": "smile_late",
+      "lie": 0.4
+     }
+    ]
+   },
+   "o_books": {
+    "lines": [
+     "hallam: I'm a slow reader, and a quick returner."
+    ]
+   },
+   "o_letter": {
+    "lines": [
+     {
+      "t": "hallam: She writes a good plain hand, doesn't she? I taught her to address an envelope.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "o_bruise": {
+    "lines": [
+     {
+      "t": "hallam: I saw that on the day. I said, \"What pretty gloves.\" I've had two years to think of something better.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_edwin": {
+    "lines": [
+     {
+      "t": "hallam: He was the sweetest little boy, Mr Crane. People say that as if it helped.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "o_search": {
+    "lines": [
+     "hallam: I signed where he pointed. And then I thought, well, if they send a *clever* one..."
+    ]
+   },
+   "o_edwin_wants": {
+    "lines": [
+     "hallam: I signed where he pointed. And then I thought, well, if they send a *clever* one..."
+    ]
+   },
    "*": {
     "lines": [
      "hallam: I haven't my glasses."
@@ -323,6 +416,100 @@
      }
     ]
    },
+   "o_five": {
+    "lines": [
+     {
+      "t": "edwin: Four. Five? Say that again. Say it slowly.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_four": {
+    "lines": [
+     {
+      "t": "edwin: Four. Five? Say that again. Say it slowly.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_tray": {
+    "lines": [
+     {
+      "t": "edwin: There. *There*. You see? I'm not imagining it.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_books": {
+    "lines": [
+     "edwin: My mother doesn't read. She holds a book up and listens."
+    ]
+   },
+   "o_paper": {
+    "lines": [
+     {
+      "t": "edwin: Where's that? Which landing? Show me where.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_warm": {
+    "lines": [
+     {
+      "t": "edwin: Where's that? Which landing? Show me where.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_scrape": {
+    "lines": [
+     {
+      "t": "edwin: Where's that? Which landing? Show me where.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_curtain": {
+    "lines": [
+     {
+      "t": "edwin: I've seen that. From the drive. I thought it was the light.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_accounts": {
+    "lines": [
+     {
+      "t": "edwin: That's a seven with a bar through. *She* does that. She started doing that in France.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_letter": {
+    "lines": [
+     {
+      "t": "edwin: I've read that a great many times. I never turned it over.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "o_edwin": {
+    "lines": [
+     {
+      "t": "edwin: It's an old house. Things stick.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "o_search": {
+    "lines": [
+     {
+      "t": "edwin: That's a private matter. A man's allowed to look for his own wife.",
+      "tell": "lean_back"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "edwin: That's a household matter."
@@ -471,6 +658,86 @@
    ]
   },
   "show": {
+   "o_five": {
+    "lines": [
+     "dora: I do the front step and the grates. I don't do *sums*."
+    ]
+   },
+   "o_four": {
+    "lines": [
+     "dora: I do the front step and the grates. I don't do *sums*."
+    ]
+   },
+   "o_paper": {
+    "lines": [
+     {
+      "t": "dora: It wants a good eye, that pattern. It's birds. It took me till four in the morning to get the birds to fly the same way.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_warm": {
+    "lines": [
+     {
+      "t": "dora: I keep the hot bottles behind there. For the sermons.",
+      "lie": 0.4
+     }
+    ]
+   },
+   "o_scrape": {
+    "lines": [
+     {
+      "t": "dora: That's the sweeping. I sweep in circles.",
+      "tell": "hand_still",
+      "lie": 0.5
+     }
+    ]
+   },
+   "o_tray": {
+    "lines": [
+     {
+      "t": "dora: I told you. I eat.",
+      "lie": 0.4
+     }
+    ]
+   },
+   "o_books": {
+    "lines": [
+     {
+      "t": "dora: I've read all of them. Ask me one. Go on. No, don't.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "o_plaster": {
+    "lines": [
+     {
+      "t": "dora: My own bedroom ceiling came down. Two years ago. In the night. Very quietly.",
+      "lie": 0.4
+     }
+    ]
+   },
+   "o_bruise": {
+    "lines": [
+     {
+      "t": "dora: I took them gloves off her, that evening. I've not got a word for it. I've got a trowel.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "o_edwin": {
+    "lines": [
+     "dora: I oiled that lock. It doesn't stick. It's never stuck."
+    ]
+   },
+   "o_cat": {
+    "lines": [
+     {
+      "t": "dora: ... It comes and goes.",
+      "tell": "blink"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "dora: I'll put that back where it goes, shall I?"
@@ -587,6 +854,55 @@
    ]
   },
   "show": {
+   "o_curtain": {
+    "lines": [
+     "clara: I know. I do know. But it was the first dry day for a week, and you'd got such a silly hat on."
+    ]
+   },
+   "o_tray": {
+    "lines": [
+     "clara: Dora has never told a good lie in her life. She's had to do it with pastry."
+    ]
+   },
+   "o_cat": {
+    "lines": [
+     "clara: Dora has never told a good lie in her life. She's had to do it with pastry."
+    ]
+   },
+   "o_accounts": {
+    "lines": [
+     "clara: They were eleven years behind. He'd been paying the coal merchant twice, and the coal merchant was too embarrassed to say."
+    ]
+   },
+   "o_letter": {
+    "lines": [
+     {
+      "t": "clara: I posted it from Harrow, and came home on the next tram. It's the only crime I've ever done. I was sick with pride.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "o_bruise": {
+    "lines": [
+     {
+      "t": "clara: The left one. It tells me when it's going to rain.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_edwin": {
+    "lines": [
+     {
+      "t": "clara: It was a good door. I was behind it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_books": {
+    "lines": [
+     "clara: I've done the whole of the top shelf. I'm frightened of what happens when I get to the railway timetables."
+    ]
+   },
    "*": {
     "lines": [
      "clara: You can keep it. It's one less thing to dust."
@@ -681,6 +997,104 @@
    ]
   },
   "show": {
+   "o_five": {
+    "lines": [
+     "inez: I've counted it from the lawn, and I've counted it from the landing, and I've sat down in the hall and had a word with myself."
+    ]
+   },
+   "o_four": {
+    "lines": [
+     "inez: I've counted it from the lawn, and I've counted it from the landing, and I've sat down in the hall and had a word with myself."
+    ]
+   },
+   "o_curtain": {
+    "lines": [
+     "inez: Somebody's nosy. I like them already."
+    ]
+   },
+   "o_paper": {
+    "lines": [
+     {
+      "t": "inez: That's somebody's good work. I don't want to spoil it. I'd *knock*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_scrape": {
+    "lines": [
+     {
+      "t": "inez: That's somebody's good work. I don't want to spoil it. I'd *knock*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_warm": {
+    "lines": [
+     {
+      "t": "inez: That's somebody's good work. I don't want to spoil it. I'd *knock*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_tray": {
+    "lines": [
+     "inez: No saucer, no hair, no mouse. That's the tidiest cat in Vesper."
+    ]
+   },
+   "o_cat": {
+    "lines": [
+     "inez: No saucer, no hair, no mouse. That's the tidiest cat in Vesper."
+    ]
+   },
+   "o_books": {
+    "lines": [
+     "inez: So she's robbing them of bread, and she's paying for the roof. We've got it down as theft. I'm going to need a smaller word."
+    ]
+   },
+   "o_accounts": {
+    "lines": [
+     "inez: So she's robbing them of bread, and she's paying for the roof. We've got it down as theft. I'm going to need a smaller word."
+    ]
+   },
+   "o_letter": {
+    "lines": [
+     "inez: I had a letter like that off my sister. I knew where she was. You always know. It's whether they want you to."
+    ]
+   },
+   "o_edwin": {
+    "lines": [
+     {
+      "t": "inez: I looked at that lock. I looked at which side the paint's gone.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "o_plaster": {
+    "lines": [
+     "inez: Two years dry. That's the same two years as everything else in this house."
+    ]
+   },
+   "o_bruise": {
+    "lines": [
+     "inez: I've got a drawer of photographs like that. They've all got lovely gloves."
+    ]
+   },
+   "o_search": {
+    "lines": [
+     {
+      "t": "inez: He couldn't find her with a detective, so he sent for the police, and the police sent you. I don't care for being somebody's second detective.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "o_edwin_wants": {
+    "lines": [
+     {
+      "t": "inez: He couldn't find her with a detective, so he sent for the police, and the police sent you. I don't care for being somebody's second detective.",
+      "tell": "lean_back"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: What's that when it's at home?"

@@ -84,6 +84,24 @@ dot: That's what he'd have said. He'd have said it better.
 dot: Oh, *Winnie*. You kept them. {tell swallow} We thought we'd better all say that he was in. One of us would be believed.
 > show w_ring
 dot: He's paying it off. He's a good, steady boy. We picked him. {tell smile_late}
+> show w_liver w_liver2
+dot: It's a very popular dish. {tell hand_still} {lie .6}
+> show w_sandwich
+dot: You get to know what people like. {tell breath_hold} In a *cab*. It's surprising, what comes up.
+> show w_photo
+dot: That was the day it rained. {tell smile_late} Oh, *bother*.
+> show w_rota
+dot: I rule a good line. I was in insurance. {tell eyes_away} Somebody had to do it. He'd put all three of us down for Easter.
+> show w_hole
+dot: I'd mended that shirt. Twice. {tell swallow} You'd think I'd have seen it go in, somehow. You'd think you'd feel it.
+> show w_knit
+dot: Don't you look at Winnie's needles. She couldn't hurt a *pattern*.
+> show w_ferrule w_tags
+dot: That's Norman's work. He does all of ours. He won't take a tip.
+> show w_banns
+dot: Oh, lord. I told her to ask if they could put "Miss". {tell lean_back} I did say.
+> show w_phone
+dot: She went to powder her nose. {tell lean_forward} {lie .7} That's all. And if anyone says different, it was me that went.
 > show *
 dot: I'd ask Winnie. She keeps things.
 @talk winnie nerve=8 lawyer="Dot says that I'm to have a solicitor. Which one's he?"
@@ -124,6 +142,26 @@ winnie: Is that true? It's just that I believe things. It's how all this started
 winnie: That's our August! We go every year. He thinks it's my sister's. {tell smile_late} ... Thought.
 > show w_hole
 winnie: {tell breath_hold} I can't look at that. It's so *small*.
+> show w_liver w_liver2
+winnie: Did Dot say that too? {tell blink} {lie .6} Well, there you are. It must have been a *lot* of liver.
+> show w_sandwich
+winnie: I just had a *feeling* about the cucumber. {lie .6}
+> show w_rota
+winnie: I'm green. {tell smile_late} I got August this year. {tell breath_hold} I mean, that's a pretty green.
+> show w_pictures
+winnie: It was ever so sad. There was a dog. {tell eyes_away} I missed the end, I was watching the door.
+> show w_knit
+winnie: It's the left front. He was forty-four chest. {tell swallow} It won't go round anybody I know.
+> show w_ferrule
+winnie: That's his good one. I bought him that. We all did. We went thirds.
+> show w_tags w_wax
+winnie: That's lovely waxing, that is. He does it so the wet can't find the hole.
+> show w_ring
+winnie: Garnet! Oh, he *listened*. I told him garnet.
+> show w_banns
+winnie: It's only the one word that's wrong. {tell eyes_away} And it isn't wrong *now*.
+> show w_phone
+winnie: {tell breath_hold} Who told you that? She was with us. {lie .7} The whole time. I held her *hat*.
 > show *
 winnie: Would you hold it further off? I've only got my wool glasses.
 @talk elsie nerve=7 lawyer="I think that I'd better not say anything else. I'm sorry. Is that rude?"
@@ -160,6 +198,22 @@ elsie: You looked just like him, then.
 elsie: Number three, Tallow Court? But that's... he never told me that he'd been *here*. {tell breath_hold} He carried my coat up to that door this morning, and he asked me which one it was.
 > show w_ferrule
 elsie: That's his tag. That's Norman's. He does a tag for everyone, he's so *proud* of them. {tell breath_hold}
+> show w_photo
+elsie: I'm the one in the middle. They'd only known me a week. {tell smile_late} They'd bought me a hat.
+> show w_rota
+elsie: I'm the pink. Dot said I could have Sundays, because I'm young.
+> show w_liver w_liver2
+elsie: We practised it in the cab. {tell swallow} I said, can't it be chops?
+> show w_pictures
+elsie: Eleven, twelve and thirteen. I'm always thirteen.
+> show w_hole
+elsie: It's so *little*. {tell swallow} I keep thinking he'd have said, if it hurt.
+> show w_wax w_tags
+elsie: That's what his fingers smell of. Norman's. Like a church.
+> show w_ring
+elsie: {tell breath_hold} It's *garnet*? He said it was going to be a surprise. I've gone and... is that evidence? Can I still have it?
+> show w_banns
+elsie: They read it out last Sunday. I was sat there. I thought, somebody's going to stand up. And nobody did, and I was so *happy*.
 > show *
 elsie: I'm sorry. I don't know what that is. I don't know what anything is.
 @talk keel nerve=9 lawyer="I'll have somebody see to it, thank you. I don't do my own."
@@ -209,6 +263,22 @@ keel: That won't hold. I'd put a double stitch in that.
 keel: Everybody uses that. Cobblers. Sailors. {tell swallow}
 > show w_ring
 keel: That was in my *pocket*. It's a surprise. Don't tell her. {tell worry}
+> show w_photo
+keel: I've seen it. {tell breath_hold} I've seen one like it. {lie .6} They're very common, charabancs.
+> show w_hole
+keel: I shouldn't know about that. {tell hand_still} {lie .7} It's very... it's neat.
+> show w_ferrule
+keel: They go missing. Ribs. {tell swallow} {lie .7} You put them down, and then you've got one left over.
+> show w_tags
+keel: I like to sign my work. Nobody looks. I've always thought, one day somebody'll look.
+> show w_docket
+keel: I meant to go. {tell eyes_away} {lie .8} I never went. I crossed it out because I never went.
+> show w_phone
+keel: I told her. I was washing my hair. {tell hand_still} {lie .7}
+> show w_liver w_liver2
+keel: They told me that as well. All three of them. {tell eyes_away} They've got it ever so neat. I thought, you're doing it for *her*. And she's done nothing.
+> show w_banns
+keel: "Widow." {tell lean_back} I had that in my pocket when I... I've had that in my pocket all week.
 > show *
 keel: That's past mending.
 > wrong w_ferrule
@@ -243,6 +313,32 @@ inez: Put it on the rota.
 inez: Have a sandwich. It's an order.
 > fallback lie
 inez: That's *good*. You should travel in buttons.
+> show w_liver w_liver2
+inez: I've taken the liver down twice. I'm not taking it down a third time. I'm just going to put "ditto".
+> show w_sandwich
+inez: No crusts, no mustard, no cucumber. I've worked with you for two years and I don't know if you take *milk*.
+> show w_photo
+inez: That's not three women who met this morning. That's three women who've shared a bag of chips.
+> show w_rota
+inez: I've seen worse run police stations. I've *been in* worse run police stations.
+> show w_pictures
+inez: So they've got an alibi, it's a good one, and they'd sooner tell me about liver. Who are they frightened *for*?
+> show w_hole w_wax
+inez: Bunny got a ruler out. He says it isn't a knife, and it isn't a needle, and would I please stop guessing.
+> show w_knit
+inez: Number twelves. I measured them against the hole. I felt dreadful. She asked if I'd like the pattern.
+> show w_ferrule w_tags
+inez: I'd never looked at my own umbrella. I've looked at it now. {tell eyes_away} It's got a tag.
+> show w_ring w_banns
+inez: He's on his third payment, and the banns are up. That's either the luckiest man in Vesper, or it's the other thing.
+> show w_docket
+inez: He ticked it, and then he thought about it. I like a man who thinks about it. He leaves such a lot of ink.
+> show w_phone
+inez: That's why they can't look at each other. They each think that the other one hasn't noticed.
+> show w_stick
+inez: You have to lift it. I had to put my shoulder to it. I'd been up there *twice*.
+> show g_sat
+inez: Forty minutes. {tell breath_hold} I rang the desk. It wasn't us. Nobody at the desk liked the sound of it, and I didn't tell them why.
 > show *
 inez: I'd ask all three. Separately. If you can get them to *be* separate.
 @person dot Dorothy Penny | alto_brisk | clasp

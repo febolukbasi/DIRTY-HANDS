@@ -81,6 +81,22 @@ abel: (He keeps one hand up. He does not look away from the rostrum.)
 abel: People do lie to me. It's the face.
 > show l_key
 abel: With the vendor. They always leave the key with us. Always. {tell lean_forward}
+> show l_weight
+abel: I wrote it down, didn't I? I wrote it down and then I took it out again. {tell eyes_away} That's me all over.
+> show l_marks
+abel: That's my end. {tell swallow} I've never dropped a lot. I didn't drop that one. I had to stop.
+> show l_dust l_cloth
+abel: Somebody'd had it on its back. You don't lie a mirror on its back. Nobody who cared about the mirror would.
+> show l_vera
+abel: Was that in the paper? {tell breath_hold} Since *Monday*?
+> show l_record
+abel: There it is. {tell lean_back} I wondered how long that'd take. It's usually quicker.
+> show l_air
+abel: That's an inch bit. By hand. {tell lean_forward} That'd take you all night, with your arms like this.
+> show l_tap
+abel: You heard it? {tell breath_hold} You heard it *as well*? I thought it was me. I thought I'd gone.
+> show l_sparrow
+abel: I don't know him. But he can't be outbid by me. {tell swallow} I've got four pounds.
 > show *
 abel: I only carried it.
 @talk vole nerve=9 nolawyer
@@ -118,6 +134,24 @@ vole: Are we bidding, or are we thinking?
 vole: Withdrawn.
 > show l_hand
 vole: The same slope. And the sevens. {tell breath_hold} That's the same hand, Mr Crane.
+> show l_weight
+vole: He crossed that out. My porters may cross things out. They may not cross them out and then *sweat*.
+> show l_marks
+vole: On my floor. That's oak. That's Queen Anne. The floor's the best thing in the room, and I can't sell it.
+> show l_vendor
+vole: No reserve. People say "no reserve" as one says "no hurry". I've never known it to be true.
+> show l_sparrow
+vole: I ought to have asked. {tell eyes_away} One gets a name, and a figure, and one hears the word "any". I'm only human, and it's ten per cent.
+> show l_abel
+vole: He's ninety-one pounds into my wardrobe and his boots let water. I've been taking his bids very slowly. I hoped somebody would ask me why.
+> show l_air
+vole: Worm. {tell breath_hold} That isn't worm.
+> show l_smell
+vole: I thought that was camphor. {tell swallow} I've been telling people it was camphor.
+> show l_tap
+vole: Mr Crane. {tell breath_hold} I have been on this rostrum twenty-six years, and I've never once put the hammer down without hitting anything. Tell me what to do.
+> show g_bid
+vole: That's not the same hand. And it's not one of ours. {tell eyes_away} Somebody has leaned on my desk, and written on my form, and I said good afternoon to him, I expect.
 > show *
 vole: It's not in the catalogue.
 @talk desmond nerve=10 lawyer="I shall say nothing further without my solicitor, who is at this sale, buying a clock."
@@ -161,6 +195,22 @@ desmond: (He watches the rostrum, and his hand is quite still on his knee, and h
 desmond: Quite.
 > show l_air
 desmond: Woodworm. {tell swallow} {lie .9}
+> show l_vendor
+desmond: Yes, yes. That's me. One clears things out. {tell hand_still}
+> show l_dust l_marks
+desmond: It's a wardrobe. It's been moved. {tell eyes_away} {lie .5}
+> show l_cloth
+desmond: To keep the dust off. {tell smile_late} {lie .6} I'm fond of it.
+> show l_vera
+desmond: She'll be at her sister's. {lie .7} Her sister's a hysteric. It runs on that side.
+> show l_abel
+desmond: The porter? {tell lean_forward} What does a *porter* want with it?
+> show l_weight
+desmond: They're very solid. They don't make them like that. {tell swallow} {lie .6}
+> show l_tap
+desmond: Old wood. {tell breath_hold} {lie .8} It settles.
+> show l_scratch
+desmond: I expect there was a cat. {tell blink} {lie .7}
 > show *
 desmond: I don't know what that is.
 > wrong l_weight
@@ -198,6 +248,30 @@ inez: Going once.
 inez: Going twice.
 > fallback lie
 inez: Withdrawn.
+> show l_weight l_marks
+inez: Three men for a wardrobe. I've moved house with a husband and a pram.
+> show l_dust l_cloth
+inez: Nobody lays a mirror on its back. And nobody covers up the one thing in the room that people want to look in.
+> show l_key
+inez: With the vendor. So he's sold us a box and kept the way into it.
+> show l_vendor l_hand
+inez: I'd like to see him write "seven" for me. I won't say why. I'll say it's for the raffle.
+> show l_vera
+inez: I took that call. {tell eyes_away} That is, somebody at my desk took it. He told her a week. He's a very *young* constable. He's going to be older by tonight.
+> show l_abel l_record
+inez: He's been out eleven months. He's never been late with his card. I'd want to know why a man like that would suddenly get himself looked at.
+> show l_sparrow
+inez: "To any figure." Nobody means that. I've heard people say it about their children, and they didn't mean it then.
+> show l_air l_scratch
+inez: From the *inside*. {tell breath_hold} Crane. Why are we standing here?
+> show l_smell
+inez: I've smelled that on a handkerchief. I'd know it in a flower shop.
+> show l_desmond
+inez: He's looked at that clock nine times. He's not looked at the lot once. I don't think he's here to see what it fetches.
+> show l_tap
+inez: Get it open. {tell lean_forward} Get her to stop the sale, or get me an axe. I'm not particular.
+> show g_bid
+inez: "Until the lot is opened." {tell breath_hold} So somebody else knew, and his contribution was *money*.
 > show *
 inez: Quickly.
 @person abel Roy Abel | bass_tired | stand

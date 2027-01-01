@@ -130,6 +130,72 @@
      }
     ]
    },
+   "l_weight": {
+    "lines": [
+     {
+      "t": "abel: I wrote it down, didn't I? I wrote it down and then I took it out again. That's me all over.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_marks": {
+    "lines": [
+     {
+      "t": "abel: That's my end. I've never dropped a lot. I didn't drop that one. I had to stop.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "l_dust": {
+    "lines": [
+     "abel: Somebody'd had it on its back. You don't lie a mirror on its back. Nobody who cared about the mirror would."
+    ]
+   },
+   "l_cloth": {
+    "lines": [
+     "abel: Somebody'd had it on its back. You don't lie a mirror on its back. Nobody who cared about the mirror would."
+    ]
+   },
+   "l_vera": {
+    "lines": [
+     {
+      "t": "abel: Was that in the paper? Since *Monday*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_record": {
+    "lines": [
+     {
+      "t": "abel: There it is. I wondered how long that'd take. It's usually quicker.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "l_air": {
+    "lines": [
+     {
+      "t": "abel: That's an inch bit. By hand. That'd take you all night, with your arms like this.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "l_tap": {
+    "lines": [
+     {
+      "t": "abel: You heard it? You heard it *as well*? I thought it was me. I thought I'd gone.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_sparrow": {
+    "lines": [
+     {
+      "t": "abel: I don't know him. But he can't be outbid by me. I've got four pounds.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "abel: I only carried it."
@@ -246,6 +312,66 @@
      {
       "t": "vole: The same slope. And the sevens. That's the same hand, Mr Crane.",
       "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_weight": {
+    "lines": [
+     "vole: He crossed that out. My porters may cross things out. They may not cross them out and then *sweat*."
+    ]
+   },
+   "l_marks": {
+    "lines": [
+     "vole: On my floor. That's oak. That's Queen Anne. The floor's the best thing in the room, and I can't sell it."
+    ]
+   },
+   "l_vendor": {
+    "lines": [
+     "vole: No reserve. People say \"no reserve\" as one says \"no hurry\". I've never known it to be true."
+    ]
+   },
+   "l_sparrow": {
+    "lines": [
+     {
+      "t": "vole: I ought to have asked. One gets a name, and a figure, and one hears the word \"any\". I'm only human, and it's ten per cent.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_abel": {
+    "lines": [
+     "vole: He's ninety-one pounds into my wardrobe and his boots let water. I've been taking his bids very slowly. I hoped somebody would ask me why."
+    ]
+   },
+   "l_air": {
+    "lines": [
+     {
+      "t": "vole: Worm. That isn't worm.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_smell": {
+    "lines": [
+     {
+      "t": "vole: I thought that was camphor. I've been telling people it was camphor.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "l_tap": {
+    "lines": [
+     {
+      "t": "vole: Mr Crane. I have been on this rostrum twenty-six years, and I've never once put the hammer down without hitting anything. Tell me what to do.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "g_bid": {
+    "lines": [
+     {
+      "t": "vole: That's not the same hand. And it's not one of ours. Somebody has leaned on my desk, and written on my form, and I said good afternoon to him, I expect.",
+      "tell": "eyes_away"
      }
     ]
    },
@@ -399,6 +525,84 @@
      }
     ]
    },
+   "l_vendor": {
+    "lines": [
+     {
+      "t": "desmond: Yes, yes. That's me. One clears things out.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "l_dust": {
+    "lines": [
+     {
+      "t": "desmond: It's a wardrobe. It's been moved.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   "l_marks": {
+    "lines": [
+     {
+      "t": "desmond: It's a wardrobe. It's been moved.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   "l_cloth": {
+    "lines": [
+     {
+      "t": "desmond: To keep the dust off. I'm fond of it.",
+      "tell": "smile_late",
+      "lie": 0.6
+     }
+    ]
+   },
+   "l_vera": {
+    "lines": [
+     {
+      "t": "desmond: She'll be at her sister's. Her sister's a hysteric. It runs on that side.",
+      "lie": 0.7
+     }
+    ]
+   },
+   "l_abel": {
+    "lines": [
+     {
+      "t": "desmond: The porter? What does a *porter* want with it?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "l_weight": {
+    "lines": [
+     {
+      "t": "desmond: They're very solid. They don't make them like that.",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
+   "l_tap": {
+    "lines": [
+     {
+      "t": "desmond: Old wood. It settles.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     }
+    ]
+   },
+   "l_scratch": {
+    "lines": [
+     {
+      "t": "desmond: I expect there was a cat.",
+      "tell": "blink",
+      "lie": 0.7
+     }
+    ]
+   },
    "*": {
     "lines": [
      "desmond: I don't know what that is."
@@ -518,6 +722,106 @@
    ]
   },
   "show": {
+   "l_weight": {
+    "lines": [
+     "inez: Three men for a wardrobe. I've moved house with a husband and a pram."
+    ]
+   },
+   "l_marks": {
+    "lines": [
+     "inez: Three men for a wardrobe. I've moved house with a husband and a pram."
+    ]
+   },
+   "l_dust": {
+    "lines": [
+     "inez: Nobody lays a mirror on its back. And nobody covers up the one thing in the room that people want to look in."
+    ]
+   },
+   "l_cloth": {
+    "lines": [
+     "inez: Nobody lays a mirror on its back. And nobody covers up the one thing in the room that people want to look in."
+    ]
+   },
+   "l_key": {
+    "lines": [
+     "inez: With the vendor. So he's sold us a box and kept the way into it."
+    ]
+   },
+   "l_vendor": {
+    "lines": [
+     "inez: I'd like to see him write \"seven\" for me. I won't say why. I'll say it's for the raffle."
+    ]
+   },
+   "l_hand": {
+    "lines": [
+     "inez: I'd like to see him write \"seven\" for me. I won't say why. I'll say it's for the raffle."
+    ]
+   },
+   "l_vera": {
+    "lines": [
+     {
+      "t": "inez: I took that call. That is, somebody at my desk took it. He told her a week. He's a very *young* constable. He's going to be older by tonight.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_abel": {
+    "lines": [
+     "inez: He's been out eleven months. He's never been late with his card. I'd want to know why a man like that would suddenly get himself looked at."
+    ]
+   },
+   "l_record": {
+    "lines": [
+     "inez: He's been out eleven months. He's never been late with his card. I'd want to know why a man like that would suddenly get himself looked at."
+    ]
+   },
+   "l_sparrow": {
+    "lines": [
+     "inez: \"To any figure.\" Nobody means that. I've heard people say it about their children, and they didn't mean it then."
+    ]
+   },
+   "l_air": {
+    "lines": [
+     {
+      "t": "inez: From the *inside*. Crane. Why are we standing here?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_scratch": {
+    "lines": [
+     {
+      "t": "inez: From the *inside*. Crane. Why are we standing here?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_smell": {
+    "lines": [
+     "inez: I've smelled that on a handkerchief. I'd know it in a flower shop."
+    ]
+   },
+   "l_desmond": {
+    "lines": [
+     "inez: He's looked at that clock nine times. He's not looked at the lot once. I don't think he's here to see what it fetches."
+    ]
+   },
+   "l_tap": {
+    "lines": [
+     {
+      "t": "inez: Get it open. Get her to stop the sale, or get me an axe. I'm not particular.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "g_bid": {
+    "lines": [
+     {
+      "t": "inez: \"Until the lot is opened.\" So somebody else knew, and his contribution was *money*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Quickly."

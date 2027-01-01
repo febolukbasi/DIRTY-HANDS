@@ -109,6 +109,92 @@
      }
     ]
    },
+   "b_cloud": {
+    "lines": [
+     "rudge: They're at the front door. You'd be cross, if you came home with your shopping and there was no house."
+    ]
+   },
+   "b_home": {
+    "lines": [
+     "rudge: They're at the front door. You'd be cross, if you came home with your shopping and there was no house."
+    ]
+   },
+   "b_stand": {
+    "lines": [
+     "rudge: Forty year, them flags. His father laid 'em. I held the level."
+    ]
+   },
+   "b_moved": {
+    "lines": [
+     {
+      "t": "rudge: That's not how you do a joint. That's a man who's watched somebody else do it.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "b_turf": {
+    "lines": [
+     {
+      "t": "rudge: I'd seen that. I thought, badger. I wanted it to be a badger.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "b_depth": {
+    "lines": [
+     {
+      "t": "rudge: Eleven inches. You'd go deeper for a dog.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_sting": {
+    "lines": [
+     "rudge: They weren't after *him*. They'd never. He was just lying where the trouble was."
+    ]
+   },
+   "b_will": {
+    "lines": [
+     {
+      "t": "rudge: He told me. I get the smoker and the good veil. I'd sooner he'd kept them.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_hands": {
+    "lines": [
+     {
+      "t": "rudge: Wasps, is it? I've been stung by everything that stings. That's bees. And that's bees that *meant* it.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "b_spade": {
+    "lines": [
+     "rudge: You never wash a spade. You knock it on the gate. A man who washes his spade's got visitors coming."
+    ]
+   },
+   "b_boots": {
+    "lines": [
+     "rudge: You never wash a spade. You knock it on the gate. A man who washes his spade's got visitors coming."
+    ]
+   },
+   "b_notice": {
+    "lines": [
+     {
+      "t": "rudge: Fourteen houses. And what'd they think was going to do the apples?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "g_smoker": {
+    "lines": [
+     {
+      "t": "rudge: That isn't mine. Mine's got a dent. And whoever had that going, he knew what he was about. Kept them quiet for hours. What'd he want them quiet *for*?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "rudge: I'd not know. I only do the bees."
@@ -285,6 +371,88 @@
      }
     ]
    },
+   "b_cloud": {
+    "lines": [
+     {
+      "t": "corn: They want shooting.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "b_stand": {
+    "lines": [
+     {
+      "t": "corn: They want shooting.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "b_moved": {
+    "lines": [
+     {
+      "t": "corn: I said. He must have had it done.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   "b_turf": {
+    "lines": [
+     {
+      "t": "corn: Moles.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_sting": {
+    "lines": [
+     "corn: He never wore the gloves. I told him. I've *always* told him."
+    ]
+   },
+   "b_will": {
+    "lines": [
+     {
+      "t": "corn: Read it again. Go on. \"Which he wants more.\" He had that *typed*. He paid a girl to type that.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "b_notice": {
+    "lines": [
+     {
+      "t": "corn: It's only paper. A man can have a bit of paper.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_hands": {
+    "lines": [
+     {
+      "t": "corn: I said. Wasps.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_veil": {
+    "lines": [
+     {
+      "t": "corn: Everybody's got a veil up here. It's like having an umbrella.",
+      "lie": 0.4
+     }
+    ]
+   },
+   "b_dusk": {
+    "lines": [
+     "corn: I've lived next to them fifty years. Nobody ever told me a thing about them. Nobody ever thought I'd *ask*."
+    ]
+   },
+   "b_home": {
+    "lines": [
+     "corn: I've lived next to them fifty years. Nobody ever told me a thing about them. Nobody ever thought I'd *ask*."
+    ]
+   },
    "*": {
     "lines": [
      "corn: That's his. It'll all be his. None of it's mine but the roof."
@@ -400,6 +568,50 @@
      }
     ]
    },
+   "b_will": {
+    "lines": [
+     "lyle: Clause four. I said, \"Ambrose, you can't put that.\" He said, \"I can, I've spelled it right.\""
+    ]
+   },
+   "b_turf": {
+    "lines": [
+     {
+      "t": "lyle: Oh dear. Then it will have to be read. I'd got used to carrying it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_depth": {
+    "lines": [
+     {
+      "t": "lyle: Oh dear. Then it will have to be read. I'd got used to carrying it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_hands": {
+    "lines": [
+     {
+      "t": "lyle: I didn't care to remark on them. One doesn't, across a desk. He kept them in his lap.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "b_boots": {
+    "lines": [
+     "lyle: I do conveyancing, Mr Crane. I've never before been shown the conveyance."
+    ]
+   },
+   "b_spade": {
+    "lines": [
+     "lyle: I do conveyancing, Mr Crane. I've never before been shown the conveyance."
+    ]
+   },
+   "b_cloud": {
+    "lines": [
+     "lyle: I'll stay by the gate, if it's all the same. I've brought the wrong hat."
+    ]
+   },
    "*": {
     "lines": [
      "lyle: I'd not be able to act on that."
@@ -485,6 +697,95 @@
    ]
   },
   "show": {
+   "b_cloud": {
+    "lines": [
+     "inez: I've interviewed witnesses who were less consistent."
+    ]
+   },
+   "b_stand": {
+    "lines": [
+     "inez: I grew up over a fish shop. Talk to me as if I've never seen a hedge."
+    ]
+   },
+   "b_moved": {
+    "lines": [
+     "inez: I grew up over a fish shop. Talk to me as if I've never seen a hedge."
+    ]
+   },
+   "b_dusk": {
+    "lines": [
+     {
+      "t": "inez: So they don't know it's gone. They just know it was *here*. I've got an aunt like that.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "b_home": {
+    "lines": [
+     {
+      "t": "inez: So they don't know it's gone. They just know it was *here*. I've got an aunt like that.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "b_turf": {
+    "lines": [
+     "inez: That's a good lawn to have been cut up and put back. Get somebody to keep them busy, and I'll find you a spade."
+    ]
+   },
+   "b_depth": {
+    "lines": [
+     "inez: Eleven inches. That's not a burial. That's sweeping up."
+    ]
+   },
+   "b_sting": {
+    "lines": [
+     "inez: Forty-one. Bunny counted them twice. He said it was only polite."
+    ]
+   },
+   "b_will": {
+    "lines": [
+     "inez: I've read a lot of wills. That's the first one with a punchline."
+    ]
+   },
+   "b_notice": {
+    "lines": [
+     "inez: A fortnight before. That's either very bad luck or a diary."
+    ]
+   },
+   "b_veil": {
+    "lines": [
+     "inez: Take a picture of one, and a picture of the other, and put them next to each other on my desk. I won't say anything. I'll just look at them."
+    ]
+   },
+   "b_hands": {
+    "lines": [
+     "inez: Take a picture of one, and a picture of the other, and put them next to each other on my desk. I won't say anything. I'll just look at them."
+    ]
+   },
+   "b_boots": {
+    "lines": [
+     "inez: He washed the bits he thought of. They always do. I've been living off the bits they don't think of for eleven years."
+    ]
+   },
+   "b_spade": {
+    "lines": [
+     "inez: He washed the bits he thought of. They always do. I've been living off the bits they don't think of for eleven years."
+    ]
+   },
+   "b_said": {
+    "lines": [
+     "inez: I wrote that down with the time. I underlined \"Monday\". I don't underline much."
+    ]
+   },
+   "g_smoker": {
+    "lines": [
+     {
+      "t": "inez: Flat in one place. Don't say it. I can see what shape it is.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Put it in the bag. Slowly. *Slowly*."

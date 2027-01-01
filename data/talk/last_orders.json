@@ -203,6 +203,77 @@
      }
     ]
    },
+   "o_body": {
+    "lines": [
+     {
+      "t": "ruddle: He drank. I've never held with it. Not on duty.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_five": {
+    "lines": [
+     {
+      "t": "ruddle: Five statements, and not two alike. You'd never run a *branch line* on that.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_doors": {
+    "lines": [
+     {
+      "t": "ruddle: Five statements, and not two alike. You'd never run a *branch line* on that.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_bolts": {
+    "lines": [
+     {
+      "t": "ruddle: At a quarter past. By the bar clock. I'd have heard them from the lane. I was in the lane.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "o_knees": {
+    "lines": [
+     {
+      "t": "ruddle: Straw. There's straw all over. It's a pub.",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
+   "o_tin": {
+    "lines": [
+     {
+      "t": "ruddle: Fifty-eight pounds, four and six. He's left off the four and six.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "o_treasurer": {
+    "lines": [
+     {
+      "t": "ruddle: Fourteen years. They underline it. I've never asked them to.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "o_mallet": {
+    "lines": [
+     "ruddle: He'd be the first thing in this house that ever got a *wash*."
+    ]
+   },
+   "g_sixth": {
+    "lines": [
+     {
+      "t": "ruddle: I didn't see anybody. I'd have noticed. I notice. I did think the corner was very quiet.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "ruddle: I'd want to know what time that was."
@@ -339,6 +410,72 @@
      }
     ]
    },
+   "o_five": {
+    "lines": [
+     {
+      "t": "ivy: Alf says *ten*? He was putting his coat on at ten! Well. I didn't *see* him. I heard a coat.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "o_doors": {
+    "lines": [
+     {
+      "t": "ivy: I suppose you could be in the snug and think that you were the last soul living. I quite liked it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_fast": {
+    "lines": [
+     {
+      "t": "ivy: Ten minutes? He's been robbing me of ten minutes a night for twenty-two *years*? The old devil.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "o_right": {
+    "lines": [
+     {
+      "t": "ivy: Ten minutes? He's been robbing me of ten minutes a night for twenty-two *years*? The old devil.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "o_tin": {
+    "lines": [
+     {
+      "t": "ivy: That's my turkey. That's sixpence a week since January. That's my sister's *tablecloth*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_treasurer": {
+    "lines": [
+     {
+      "t": "ivy: That's my turkey. That's sixpence a week since January. That's my sister's *tablecloth*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_hatch": {
+    "lines": [
+     "ivy: We used to roll out of that as kids. You come up in the lane with straw in your drawers."
+    ]
+   },
+   "o_tenpast": {
+    "lines": [
+     {
+      "t": "ivy: If Eustace says ten past, it was ten past. You could hang your hat on it. Why, what was it *here*?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_watch": {
+    "lines": [
+     "ivy: His wife used to say that she'd been courted to a timetable."
+    ]
+   },
    "*": {
     "lines": [
      "ivy: Don't put it near the whelks."
@@ -451,6 +588,68 @@
       "t": "dabney: Oh, Barty. Oh, you *awful* man.",
       "tell": "breath_hold"
      }
+    ]
+   },
+   "o_body": {
+    "lines": [
+     {
+      "t": "dabney: The top of the head. One bows with that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "o_five": {
+    "lines": [
+     {
+      "t": "dabney: Then we were all of us alone together. I believe there's a hymn.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "o_doors": {
+    "lines": [
+     {
+      "t": "dabney: Then we were all of us alone together. I believe there's a hymn.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "o_fast": {
+    "lines": [
+     "dabney: I have the last verse of everything timed to that clock. If it had been honest, I'd never have finished a song."
+    ]
+   },
+   "o_right": {
+    "lines": [
+     {
+      "t": "dabney: It's keeping *time*? I thought I'd felt something. I came in this morning and the room was in the wrong key.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_bolts": {
+    "lines": [
+     "dabney: That's a rather operatic exit. Up through the floor. One generally goes *down*."
+    ]
+   },
+   "o_hatch": {
+    "lines": [
+     "dabney: That's a rather operatic exit. Up through the floor. One generally goes *down*."
+    ]
+   },
+   "o_treasurer": {
+    "lines": [
+     "dabney: He once told me that my waltz was four seconds over. I've never been so moved."
+    ]
+   },
+   "o_watch": {
+    "lines": [
+     "dabney: He once told me that my waltz was four seconds over. I've never been so moved."
+    ]
+   },
+   "o_mallet": {
+    "lines": [
+     "dabney: He never wiped that in his life. It was how you could tell that it was his."
     ]
    },
    "*": {
@@ -578,6 +777,72 @@
      }
     ]
    },
+   "o_body": {
+    "lines": [
+     {
+      "t": "peg: He'd have gone down on his backside. He always did. He'd sit there at the bottom, and laugh.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "o_mallet": {
+    "lines": [
+     {
+      "t": "peg: I've never washed that. I've never *seen* it washed. Who's been washing my *mallet*?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_five": {
+    "lines": [
+     "peg: They'll have all been here. They hide, bless them. They each want the last of the fire."
+    ]
+   },
+   "o_fast": {
+    "lines": [
+     {
+      "t": "peg: I looked up at it this morning and I thought, that's nice, it's early. It was *right*. He's the only one who ever put it right.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_right": {
+    "lines": [
+     {
+      "t": "peg: I looked up at it this morning and I thought, that's nice, it's early. It was *right*. He's the only one who ever put it right.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_hatch": {
+    "lines": [
+     {
+      "t": "peg: It was open? With him down there? He'd have got up off the *floor* to shut it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_bolts": {
+    "lines": [
+     {
+      "t": "peg: It was open? With him down there? He'd have got up off the *floor* to shut it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "o_knees": {
+    "lines": [
+     "peg: He's no good trousers. He's got the one pair, and he was in them."
+    ]
+   },
+   "o_treasurer": {
+    "lines": [
+     {
+      "t": "peg: Poor Eustace. He'll take it hard. He's that proud of a column.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "peg: That'll want washing."
@@ -664,6 +929,96 @@
    ]
   },
   "show": {
+   "o_body": {
+    "lines": [
+     "inez: I've fallen down stairs. You don't do it on your *head*. Not unless somebody's started you off."
+    ]
+   },
+   "o_mallet": {
+    "lines": [
+     {
+      "t": "inez: A year's dust on everything, and that. Whoever it was, he couldn't leave it dirty. I find that interesting. I find it a bit sad.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_five": {
+    "lines": [
+     "inez: I've had five liars before. I've never had five people who were so *cross* about being believed."
+    ]
+   },
+   "o_doors": {
+    "lines": [
+     "inez: I've had five liars before. I've never had five people who were so *cross* about being believed."
+    ]
+   },
+   "o_fast": {
+    "lines": [
+     "inez: Ten minutes. I've been coming in here for three years, and I've been going home early."
+    ]
+   },
+   "o_right": {
+    "lines": [
+     "inez: My mother's stopped when my dad went. This one got *better*."
+    ]
+   },
+   "o_bolts": {
+    "lines": [
+     "inez: So the front's done up like a bank, and there's a hole in the floor. I do love a thorough man."
+    ]
+   },
+   "o_hatch": {
+    "lines": [
+     "inez: So the front's done up like a bank, and there's a hole in the floor. I do love a thorough man."
+    ]
+   },
+   "o_knees": {
+    "lines": [
+     "inez: Good trousers. I've sent a constable round to look at trousers. He said, \"What shall I tell them?\" I said, \"Tell them it's the Coronation.\""
+    ]
+   },
+   "o_watch": {
+    "lines": [
+     {
+      "t": "inez: So his ten past isn't their ten past. I've had to draw it. Here. Look at the drawing.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_tenpast": {
+    "lines": [
+     {
+      "t": "inez: So his ten past isn't their ten past. I've had to draw it. Here. Look at the drawing.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "o_tin": {
+    "lines": [
+     {
+      "t": "inez: There's a button in it. He put a *button* in, so that it'd rattle.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "o_treasurer": {
+    "lines": [
+     "inez: \"Every penny.\" Fourteen years. What does a man do with that, when he opens the tin?"
+    ]
+   },
+   "o_minute": {
+    "lines": [
+     "inez: He got up and he looked at it, and he was pleased with it. In front of me. I had a mouthful of tea."
+    ]
+   },
+   "g_sixth": {
+    "lines": [
+     {
+      "t": "inez: Washed, and dried, and turned over. Did any of them even say good evening to him? No. They wouldn't know that they hadn't.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Not on the bar, it's wet."

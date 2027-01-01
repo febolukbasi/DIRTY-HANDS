@@ -187,6 +187,112 @@
      }
     ]
    },
+   "r_count": {
+    "lines": [
+     {
+      "t": "lane: There's been some muddle with the tickets. There generally is. So I'm told.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   "r_ticket": {
+    "lines": [
+     {
+      "t": "lane: There's been some muddle with the tickets. There generally is. So I'm told.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   "r_star": {
+    "lines": [
+     {
+      "t": "lane: I wouldn't know about that. It looks like a good clean punch.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "r_change": {
+    "lines": [
+     {
+      "t": "lane: Conductors. They come and they go.",
+      "tell": "smile_late",
+      "lie": 0.6
+     }
+    ]
+   },
+   "r_legs": {
+    "lines": [
+     "lane: I've travelled a good deal. In gloves."
+    ]
+   },
+   "r_minutes": {
+    "lines": [
+     {
+      "t": "lane: One has a watch.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   },
+   "r_bed": {
+    "lines": [
+     "lane: I was brought up to leave a place tidy."
+    ]
+   },
+   "r_coal": {
+    "lines": [
+     {
+      "t": "lane: I've never been up that end. What would I be doing up that end?",
+      "tell": "breath_hold",
+      "lie": 0.9
+     }
+    ]
+   },
+   "r_cap": {
+    "lines": [
+     {
+      "t": "lane: I've never been up that end. What would I be doing up that end?",
+      "tell": "breath_hold",
+      "lie": 0.9
+     }
+    ]
+   },
+   "r_dust": {
+    "lines": [
+     {
+      "t": "lane: I've sensitive ears.",
+      "tell": "blink",
+      "lie": 0.7
+     }
+    ]
+   },
+   "r_mail": {
+    "lines": [
+     {
+      "t": "lane: L.S. That might be anybody. That might be a *lavatory*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_note": {
+    "lines": [
+     {
+      "t": "lane: L.S. That might be anybody. That might be a *lavatory*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_jem": {
+    "lines": [
+     {
+      "t": "lane: He's a good lad. He wants to keep that quiet. He could lose his place.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "lane: You want Lost Property."
@@ -318,6 +424,68 @@
    ]
   },
   "show": {
+   "r_count": {
+    "lines": [
+     {
+      "t": "firth: Ten on, eleven off. I'd never dare. My editor would say, \"Odette, they can *count*.\"",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "r_star": {
+    "lines": [
+     "firth: Oh, that's *lovely*. May I have that? I'll change it to a diamond."
+    ]
+   },
+   "r_neck": {
+    "lines": [
+     "firth: I had that down as a scar. I'd given him a whole regiment."
+    ]
+   },
+   "r_bed": {
+    "lines": [
+     "firth: I said he was too tidy. I said so. Did somebody write down that I said so?"
+    ]
+   },
+   "r_dust": {
+    "lines": [
+     "firth: I said he was too tidy. I said so. Did somebody write down that I said so?"
+    ]
+   },
+   "r_coal": {
+    "lines": [
+     {
+      "t": "firth: Oh. It stops being fun, doesn't it? Just like that. There's always a hat.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_cap": {
+    "lines": [
+     {
+      "t": "firth: Oh. It stops being fun, doesn't it? Just like that. There's always a hat.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_buttons": {
+    "lines": [
+     "firth: I did smell wool. I thought it was the Reverend."
+    ]
+   },
+   "r_note": {
+    "lines": [
+     {
+      "t": "firth: \"Will put it to him at Harrow.\" They always do go and put it to them. I've had eleven people put it to them, and it's never once gone well.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "r_tweedy": {
+    "lines": [
+     "firth: I made it a baby. Then I made it a bomb. I'd got quite a good third act."
+    ]
+   },
    "*": {
     "lines": [
      "firth: Don't tell me. No, do. No, don't."
@@ -456,6 +624,61 @@
    ]
   },
   "show": {
+   "r_count": {
+    "lines": [
+     {
+      "t": "tweedy: I bought two. One for me, and one child's. I told them that he was small for his age.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_ticket": {
+    "lines": [
+     {
+      "t": "tweedy: I bought two. One for me, and one child's. I told them that he was small for his age.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_bed": {
+    "lines": [
+     "tweedy: I'm afraid mine's a disgrace. He digs."
+    ]
+   },
+   "r_coal": {
+    "lines": [
+     {
+      "t": "tweedy: Was he there? When we walked by? I said good evening to the engine. One does. I wish I'd known to say something else.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "r_cap": {
+    "lines": [
+     {
+      "t": "tweedy: Was he there? When we walked by? I said good evening to the engine. One does. I wish I'd known to say something else.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "r_dust": {
+    "lines": [
+     "tweedy: He offered me his hand, and then he thought better of it. I did think that it was odd. People don't generally think better of *me*."
+    ]
+   },
+   "r_mail": {
+    "lines": [
+     {
+      "t": "tweedy: I had a letter in that. To my mother. It only said that we'd had a good run.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "r_change": {
+    "lines": [
+     "tweedy: So the whistling one was *new*. I did think he didn't know where the lights were."
+    ]
+   },
    "*": {
     "lines": [
      "tweedy: Is it evidence? Should I not be touching it?"
@@ -600,6 +823,53 @@
      }
     ]
    },
+   "r_coal": {
+    "lines": [
+     {
+      "t": "jem: That's not how I left it. You dig from the front. You'd never bank it up at the front. You'd be climbing over your own dinner.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_buttons": {
+    "lines": [
+     {
+      "t": "jem: That's what clinkered my grate! I've been at that since the bridge. I thought somebody'd had a tin.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "r_change": {
+    "lines": [
+     "jem: Bram always signs. He does a little line under it."
+    ]
+   },
+   "r_jem": {
+    "lines": [
+     {
+      "t": "jem: I know. I *know* I was. I'm going to know it for a long time.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_dust": {
+    "lines": [
+     "jem: Conductors don't get it in their ears. You've got to be right in it, for the ears."
+    ]
+   },
+   "r_note": {
+    "lines": [
+     {
+      "t": "jem: He never told me. He said, \"You keep out of the van, Thursdays.\" I thought he was after the biscuits.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "r_star": {
+    "lines": [
+     "jem: Star's Bram's. His daughter's called that. Well, Estelle."
+    ]
+   },
    "*": {
     "lines": [
      "jem: Not mine. Mine'd be dirtier."
@@ -688,6 +958,100 @@
    ]
   },
   "show": {
+   "r_count": {
+    "lines": [
+     "inez: Eleven off and ten on. I had them line up. I counted them twice, and then I made them count each other."
+    ]
+   },
+   "r_ticket": {
+    "lines": [
+     "inez: Eleven off and ten on. I had them line up. I counted them twice, and then I made them count each other."
+    ]
+   },
+   "r_star": {
+    "lines": [
+     "inez: Two punches. One signature. I don't like it when the paper's short and the passengers are long."
+    ]
+   },
+   "r_change": {
+    "lines": [
+     "inez: Two punches. One signature. I don't like it when the paper's short and the passengers are long."
+    ]
+   },
+   "r_neck": {
+    "lines": [
+     {
+      "t": "inez: I've got one. From the whistle. It doesn't come off on your day off.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "r_legs": {
+    "lines": [
+     "inez: I fell over twice on the way here, and the train was *stopped*."
+    ]
+   },
+   "r_minutes": {
+    "lines": [
+     "inez: I fell over twice on the way here, and the train was *stopped*."
+    ]
+   },
+   "r_bed": {
+    "lines": [
+     "inez: My mother would've married him. That's not a compliment to either of them."
+    ]
+   },
+   "r_coal": {
+    "lines": [
+     "inez: Somebody did that boy's job for him in the middle of the night, and did it wrong. Who offers to shovel coal?"
+    ]
+   },
+   "r_jem": {
+    "lines": [
+     "inez: Somebody did that boy's job for him in the middle of the night, and did it wrong. Who offers to shovel coal?"
+    ]
+   },
+   "r_cap": {
+    "lines": [
+     {
+      "t": "inez: Bunny's on his way. He's asked us to stop shovelling. I'd stopped.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "r_buttons": {
+    "lines": [
+     "inez: They don't burn. They never think of that. I got a man once on a belt buckle."
+    ]
+   },
+   "r_dust": {
+    "lines": [
+     "inez: Pink hands and black ears. I've got a nephew who washes like that."
+    ]
+   },
+   "r_mail": {
+    "lines": [
+     "inez: So he wrote down what he was going to do, and when, and who to. I wish they'd write it down and give it to *us*."
+    ]
+   },
+   "r_note": {
+    "lines": [
+     "inez: So he wrote down what he was going to do, and when, and who to. I wish they'd write it down and give it to *us*."
+    ]
+   },
+   "r_tweedy": {
+    "lines": [
+     {
+      "t": "inez: I've looked in the bag. It looked back.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "r_clip": {
+    "lines": [
+     "inez: \"We.\" I've hanged men on longer words. I've never liked one better."
+    ]
+   },
    "*": {
     "lines": [
      "inez: And where does that change?"

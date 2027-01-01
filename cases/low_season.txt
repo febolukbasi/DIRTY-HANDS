@@ -97,6 +97,26 @@ wilf: You can hear the sea through the floor, if you like it quiet.
 wilf: Did he? He never said. He doesn't... he never said. {tell swallow}
 > show l_wax l_dust
 wilf: He'd hate to be dusty. {tell breath_hold} {do set wilf_slip}
+> show l_filling
+wilf: He had it done in Harrow. {tell smile_late} He was ever so proud. He used to talk out of that side.
+> show l_boots
+wilf: That's good leather. {tell swallow} You don't want them getting damp.
+> show l_dummy
+wilf: He's all right under there. I told him it was only for a bit.
+> show l_letters l_thursday
+wilf: I do them Thursday nights. {tell eyes_away} It's hard thinking what to have wrong with him. I've done his back four times.
+> show l_hand
+wilf: I tried to do it his way. I'm the other handed. {tell hand_still}
+> show l_wages l_sent
+wilf: She's got the one good eye. She gets a neighbour to read it. He'd want her to have it. Wouldn't he? He'd *want* her to.
+> show l_brake l_dent
+wilf: I heard it. {tell breath_hold} It makes a noise, when it goes. It's not a loud noise.
+> show l_morning
+wilf: She never said anything. {tell swallow} I thought nobody'd heard.
+> show l_spanner
+wilf: He'd lent me that. {tell swallow} I've still got it. I didn't know who to give it back to.
+> show l_mrs_gantz
+wilf: It's real gold leaf. He put that up for her. He was up the ladder two days.
 > show *
 wilf: I'd have to ask Mrs Gantz.
 > wrong l_wax
@@ -150,6 +170,24 @@ gantz: I charge for loitering.
 gantz: Prove it.
 > show l_brake
 gantz: Where'd you get that? That was in his... that's pier property. {tell breath_hold}
+> show l_filling
+gantz: If it's gold, it's mine. {tell lean_forward} It was on my premises.
+> show l_boots l_dust
+gantz: He's very *realistic*. {tell eyes_away} We've had letters.
+> show l_letters l_thursday
+gantz: I've kept every one. That's evidence, that is. That's evidence of a *back*.
+> show l_wages l_sent
+gantz: Every Friday, regular. {tell hand_still} I said to Wilf, I said, he's well enough to be *paid*.
+> show l_morning
+gantz: He talks to all of them. He's simple. {tell lean_back} I've never charged him for it.
+> show l_may
+gantz: It's a sign. People like a sign.
+> show l_dent
+gantz: They all knock about, in the cars. {tell swallow} {lie .7}
+> show l_mrs_gantz
+gantz: That's legal. I had a man look at it. It's the *gold* that makes it legal.
+> show l_dummy
+gantz: What's he doing in there? {tell breath_hold} Then who's... No. Don't tell me. I'd have to know.
 > show *
 gantz: Lost property's a shilling.
 @talk perdita nerve=9
@@ -182,6 +220,18 @@ perdita: You're a Scorpio or a liar.
 perdita: That's what I do, dear. You can't do it back.
 > fallback lie
 perdita: I saw that coming.
+> show l_filling
+perdita: On the right. {tell breath_hold} Oh. Oh, no. I've been past him every day with my sandwiches.
+> show l_boots
+perdita: He had them done for his sister's wedding. He showed me the soles. He was that sort of boy, he'd show you the soles.
+> show l_letters l_hand
+perdita: That's not Dickie. That's somebody trying very hard to be somebody. I get a lot of that.
+> show l_morning
+perdita: I never *said* what I thought. I should have. It's the only time I've ever kept one to myself.
+> show l_sent
+perdita: Four pounds. {tell swallow} He gets three and a half. I've seen him eat bread and nothing.
+> show l_brake l_mrs_gantz
+perdita: I told her it was a bad summer. She asked me to look again. I said, "Florence, it's *leaves*."
 > show *
 perdita: I'm getting nothing. It might be the damp.
 @talk inez
@@ -209,6 +259,30 @@ inez: Go on the scales, they do it for a penny.
 inez: Listen to that sea.
 > fallback lie
 inez: Three tries for sixpence.
+> show l_filling
+inez: I took my hat off. I don't know why. I'd been leaning on his gibbet.
+> show l_boots
+inez: Dummies don't walk. Nobody's ever had to tell a cobbler that.
+> show l_wax l_dust l_beeswax
+inez: Somebody's been looking after him. {tell eyes_away} I've known widows who did less.
+> show l_dummy
+inez: I checked that one for a pulse. I'm not taking any more chances on this pier.
+> show l_letters l_thursday
+inez: Thursday, and the money's Friday. My brother-in-law was poorly like that.
+> show l_hand
+inez: One left, one right. That's not a bad back. That's a different man.
+> show l_wages l_sent
+inez: So he stole it, and he gave it all away, to the person it belonged to. There's a charge for that. I looked. I shut the book again.
+> show l_morning
+inez: Every day. {tell breath_hold} What d'you suppose he waits for?
+> show l_brake l_may
+inez: Nineteen shillings. I've got that in my purse. I keep looking at it.
+> show l_dent
+inez: Put the one against the other. {tell swallow} You don't have to push. It just goes in.
+> show l_mrs_gantz
+inez: I can't arrest a sign. I've asked.
+> show l_spanner
+inez: A gap in the shape of a spanner. I've known stronger cases hang on less. I've known innocent men do it, too.
 > show *
 inez: And?
 @person wilf Wilf Tansy | tenor_soft | clasp

@@ -99,6 +99,22 @@ ruddle: That's not correct.
 ruddle: That's the brewery's. It's nothing to do with the customers. {tell swallow} {lie .7}
 > show o_right
 ruddle: ... Somebody'll have seen to it, then. {tell hand_still} {lie .6}
+> show o_body
+ruddle: He drank. {tell eyes_away} I've never held with it. Not on duty.
+> show o_five o_doors
+ruddle: Five statements, and not two alike. {tell lean_forward} You'd never run a *branch line* on that.
+> show o_bolts
+ruddle: At a quarter past. By the bar clock. {tell hand_still} I'd have heard them from the lane. {lie .6} I was in the lane.
+> show o_knees
+ruddle: Straw. {tell swallow} There's straw all over. {lie .6} It's a pub.
+> show o_tin
+ruddle: {tell breath_hold} Fifty-eight pounds, four and six. {tell hand_still} He's left off the four and six.
+> show o_treasurer
+ruddle: Fourteen years. {tell smile_late} They underline it. I've never asked them to.
+> show o_mallet
+ruddle: He'd be the first thing in this house that ever got a *wash*.
+> show g_sixth
+ruddle: I didn't see anybody. {tell eyes_away} I'd have noticed. I notice. {tell swallow} I did think the corner was very quiet.
 > show *
 ruddle: I'd want to know what time that was.
 > wrong o_right
@@ -141,6 +157,20 @@ ivy: ... What? Have I got something on me?
 ivy: And I'm the Queen of Sheba.
 > show g_sixth
 ivy: There's nobody sits there. It's a draught. {tell worry} No. Nobody was there. I'd have seen. I think I'd have seen.
+> show o_five
+ivy: Alf says *ten*? He was putting his coat on at ten! {tell lean_back} Well. I didn't *see* him. I heard a coat.
+> show o_doors
+ivy: I suppose you could be in the snug and think that you were the last soul living. {tell eyes_away} I quite liked it.
+> show o_fast o_right
+ivy: Ten minutes? He's been robbing me of ten minutes a night for twenty-two *years*? {tell smile_late} The old devil.
+> show o_tin o_treasurer
+ivy: That's my turkey. {tell breath_hold} That's sixpence a week since January. That's my sister's *tablecloth*.
+> show o_hatch
+ivy: We used to roll out of that as kids. You come up in the lane with straw in your drawers.
+> show o_tenpast
+ivy: If Eustace says ten past, it was ten past. {tell lean_forward} You could hang your hat on it. Why, what was it *here*?
+> show o_watch
+ivy: His wife used to say that she'd been courted to a timetable.
 > show *
 ivy: Don't put it near the whelks.
 @talk dabney nerve=99 nolawyer
@@ -176,6 +206,20 @@ dabney: (He plays a chord on the table. It resolves.)
 dabney: In what key?
 > show o_tin
 dabney: Oh, Barty. {tell breath_hold} Oh, you *awful* man.
+> show o_body
+dabney: The top of the head. {tell swallow} One bows with that.
+> show o_five o_doors
+dabney: Then we were all of us alone together. {tell smile_late} I believe there's a hymn.
+> show o_fast
+dabney: I have the last verse of everything timed to that clock. If it had been honest, I'd never have finished a song.
+> show o_right
+dabney: It's keeping *time*? {tell lean_forward} I thought I'd felt something. I came in this morning and the room was in the wrong key.
+> show o_bolts o_hatch
+dabney: That's a rather operatic exit. Up through the floor. One generally goes *down*.
+> show o_treasurer o_watch
+dabney: He once told me that my waltz was four seconds over. I've never been so moved.
+> show o_mallet
+dabney: He never wiped that in his life. It was how you could tell that it was his.
 > show *
 dabney: How very percussive.
 @talk peg nerve=99 nolawyer
@@ -213,6 +257,20 @@ peg: (She's wiping a table that's dry.)
 peg: Don't. I've been married to it.
 > show g_sixth
 peg: I don't stand them that way up. {tell worry} You get a ring. I'd never.
+> show o_body
+peg: He'd have gone down on his backside. {tell swallow} He always did. He'd sit there at the bottom, and laugh.
+> show o_mallet
+peg: I've never washed that. I've never *seen* it washed. {tell lean_forward} Who's been washing my *mallet*?
+> show o_five
+peg: They'll have all been here. They hide, bless them. They each want the last of the fire.
+> show o_fast o_right
+peg: I looked up at it this morning and I thought, that's nice, it's early. {tell breath_hold} It was *right*. He's the only one who ever put it right.
+> show o_hatch o_bolts
+peg: It was open? {tell breath_hold} With him down there? He'd have got up off the *floor* to shut it.
+> show o_knees
+peg: He's no good trousers. He's got the one pair, and he was in them.
+> show o_treasurer
+peg: Poor Eustace. {tell swallow} He'll take it hard. He's that proud of a column.
 > show *
 peg: That'll want washing.
 @talk inez
@@ -241,6 +299,30 @@ inez: Mine's a half.
 inez: (She looks at the clock, then at her watch, then at the clock.)
 > fallback lie
 inez: And you left last, I suppose.
+> show o_body
+inez: I've fallen down stairs. You don't do it on your *head*. Not unless somebody's started you off.
+> show o_mallet
+inez: A year's dust on everything, and that. {tell eyes_away} Whoever it was, he couldn't leave it dirty. I find that interesting. I find it a bit sad.
+> show o_five o_doors
+inez: I've had five liars before. I've never had five people who were so *cross* about being believed.
+> show o_fast
+inez: Ten minutes. I've been coming in here for three years, and I've been going home early.
+> show o_right
+inez: My mother's stopped when my dad went. This one got *better*.
+> show o_bolts o_hatch
+inez: So the front's done up like a bank, and there's a hole in the floor. I do love a thorough man.
+> show o_knees
+inez: Good trousers. I've sent a constable round to look at trousers. He said, "What shall I tell them?" I said, "Tell them it's the Coronation."
+> show o_watch o_tenpast
+inez: So his ten past isn't their ten past. I've had to draw it. {tell lean_forward} Here. Look at the drawing.
+> show o_tin
+inez: There's a button in it. {tell eyes_away} He put a *button* in, so that it'd rattle.
+> show o_treasurer
+inez: "Every penny." Fourteen years. What does a man do with that, when he opens the tin?
+> show o_minute
+inez: He got up and he looked at it, and he was pleased with it. In front of me. I had a mouthful of tea.
+> show g_sixth
+inez: Washed, and dried, and turned over. {tell breath_hold} Did any of them even say good evening to him? No. They wouldn't know that they hadn't.
 > show *
 inez: Not on the bar, it's wet.
 @person ruddle Eustace Ruddle | tenor_precise | stand sit

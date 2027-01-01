@@ -110,6 +110,24 @@ tull: Is that so. I wish I'd longer to look into it.
 tull: That's private. That's... a man may do sums. {tell breath_hold}
 > show t_typed
 tull: I type in the mornings. It might have said anything, at a quarter past eleven. {tell swallow}
+> show t_cups
+tull: Coral poured. I've told you. {tell hand_still} They're a pair. One picks up a cup.
+> show t_sugar t_coral_sugar
+tull: She would leave it in the bottom. {tell swallow} She never stirs. Eleven years I've told that woman to *stir*.
+> show t_book
+tull: One improves oneself. {tell eyes_away} {lie .6} I've had out "The Care of Budgerigars", as well.
+> show t_tin
+tull: For the rats. {tell breath_hold} {lie .7} We've had rats.
+> show t_gloves
+tull: I've delicate hands. {lie .5}
+> show t_love
+tull: Ah. You've got that. {tell lean_forward} Put that in. Put that *first*.
+> show t_hugh_tea
+tull: He stood there like a hat-stand. Then he killed me. {lie .7} I'd put it in that order.
+> show t_hugh_sale
+tull: There! {tell lean_forward} One tin short. I said to look at the stock. Did I say that, or did I only think it?
+> show t_blue
+tull: Is there? {tell swallow} {lie .5} ... Is it difficult to get hold of? I'm only asking for the record.
 > show *
 tull: Put it with my statement.
 > wrong t_dose
@@ -155,6 +173,22 @@ coral: Did he? He never said.
 > show t_diary
 coral: "Re C." That's... I'm C. {tell breath_hold} {do set coral_knows}
 coral: He asked me if I'd drunk it. Oh. Oh, I thought that was *nice*.
+> show t_cups
+coral: That's mine. That's my Coral Reef. {tell eyes_away} I thought he'd washed them up for me. I thought, well, *there's* a first.
+> show t_sugar
+coral: That's how I leave it. I like to get to it with the spoon. {tell breath_hold} But that's his cup.
+> show t_dose
+coral: That's his sevens. Nine stone? {tell swallow} He's not been nine stone since he was a boy. I'm nine stone.
+> show t_book
+coral: That's been by his bed. He's had it inside the "Budgerigars".
+> show t_tin
+coral: We've not got rats. We've got a cat next door like a bolster.
+> show t_typed t_twice
+coral: He was at that typewriter all morning. He asked me how you spell "accomplice".
+> show t_love
+coral: I know. I *know*. I kept thinking, I'll tell him when he's in a good mood. {tell smile_late} And then it's eleven years.
+> show t_blue
+coral: Is that like for washing? I've *got* some. {tell lean_forward} Is it the same? It isn't the same, is it.
 > show *
 coral: I don't know. I just live here.
 @talk hugh nerve=9 lawyer="I'm a pharmacist, not an idiot. I'd like a solicitor."
@@ -194,6 +228,20 @@ hugh: I do love her. I don't know if that helps or not.
 hugh: That's not chemically possible.
 > show t_tin
 hugh: That's my tin. That's my price on the bottom. {tell breath_hold}
+> show t_cups t_sugar
+hugh: There was lipstick on it when he picked it up. I saw that. I thought, that's married people for you.
+> show t_dose
+hugh: {tell breath_hold} That's been worked out properly. He's carried the one. He's used my *tables*.
+> show t_book
+hugh: It's a bad book. It's out of date on arsenic. {tell eyes_away} I told him so. He thanked me.
+> show t_gloves
+hugh: I sold him those. I said, "Doing the roses, Mr Tull?" He said, "In a manner of speaking."
+> show t_typed t_twice
+hugh: He's got me looking him in the eye. {tell swallow} I've never looked that man in the eye. I couldn't have. I've been in love with his *wife*.
+> show t_diary
+hugh: "Re C." {tell hand_still} That isn't me. I'm an H.
+> show t_love
+hugh: I'm not sorry. I'm sorry about the *wallpaper*. I've been sat looking at it for an hour and she told me she chose it to spite him.
 > show *
 hugh: I'd want that in a jar with a label.
 @talk inez
@@ -219,6 +267,32 @@ inez: Mm.
 inez: ...
 > fallback lie
 inez: Try that on the kettle.
+> show t_cups
+inez: So we've got his tea and her mouth. Take that one in a bag. Don't let anyone be helpful with it.
+> show t_sugar t_coral_sugar
+inez: Four years off sugar. I've done three weeks. I know exactly how much you'd remember it.
+> show t_dose
+inez: I did it on my fingers. Then I looked at him in the chair. Then I did it again.
+> show t_book
+inez: It falls open. Mine does that, but it's at the trifle.
+> show t_tin t_gloves
+inez: I don't like a level scrape. People who are after rats just *dig*.
+> show t_typed
+inez: He typed up the murder before he put the kettle on. I can't get constables to do it the same *week*.
+> show t_twice
+inez: Word for word. The pause was in the same place, and all.
+> show t_diary
+inez: I had to go and stand in the garden. {tell swallow} A small neat cross.
+> show t_love
+inez: I'd have written that on the gas bill by now. It's not a clue, it's a *draught*.
+> show t_hugh_tea t_hugh_shop
+inez: He's a terrible suspect. He's told me everything I asked him, and then he told me two things I didn't.
+> show t_hugh_sale
+inez: There's always one tin. I'd want to know who stands by that shelf and reads.
+> show t_blue
+inez: Then *ask* for it! {tell lean_forward} There's a telephone in the hall. I'll do the asking, if you find me what to say.
+> show t_nine
+inez: He was very quick, wasn't he? For a man who's got no idea what's the matter with him.
 > show *
 inez: And that goes with what?
 @person tull Ambrose Tull | tenor_dry | sit

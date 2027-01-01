@@ -82,6 +82,24 @@ silas: (We get on very well, for a bit.) {narr}
 silas: (She taps her ear, and shakes her head.) {narr}
 > show t_fifth
 silas: (She nods. She holds up two fingers. Twice.) {narr}
+> show t_ticket
+silas: (She reads it, and writes: "He has the right ticket. I had the wrong coat ready.") {narr}
+> show t_hand
+silas: (She puts the label beside the shelf, and looks from one to the other. She writes: "I never could do a plain g.") {narr}
+> show t_grille
+silas: (She writes: "Vinegar and a toothbrush. Mondays.") {narr}
+> show t_fare
+silas: (She writes: "I gave her boy some shoes from Shelf C. Left behind, June. They don't fit. He says that they do.") {narr}
+> show t_boot
+silas: (She takes it in both hands. She writes: "He came in every day to ask if his umbrella was here. He never had an umbrella.") {narr}
+> show t_photo
+silas: (She points to herself, at the other end. She's the only one who's looking at him.) {narr}
+> show t_nametape
+silas: (She writes: "I chose a coat that somebody would ask about.") {narr}
+> show t_button
+silas: (She holds it against the collar. It fits. She doesn't write anything. She puts her hand over it.) {narr}
+> show t_memo
+silas: (She writes: "I felt it crackle. I thought it was his sandwich paper. I ought to have looked.") {narr}
 > show *
 silas: (She reaches for a label and ties it on.) {narr}
 @talk dray nerve=99 nolawyer
@@ -116,6 +134,20 @@ dray: (He waits, like a man with thirty years of waiting for hands to go up.)
 dray: See me afterwards.
 > show t_nametape
 dray: Gage? The inspector? I used to give him my seat. He never would take it. {tell breath_hold}
+> show t_pockets
+dray: I graded them in the order I found them. There's a sort of decline, and then that *appalling* competence.
+> show t_hand
+dray: I've only ever seen one better, and he was a monk.
+> show t_tube
+dray: So there was somebody at the other end. {tell swallow} All those Tuesdays. I've told that clock about my *wife*.
+> show t_fare
+dray: Seven out of ten. One believes in the shoes.
+> show t_thorne t_again
+dray: Ah. {tell lean_forward} You've heard it *aloud*? And did he pause in the same place? Boys do, when they've got it on their cuff.
+> show t_boot
+dray: Three inches. {tell swallow} "Two at a time." That isn't even good fiction.
+> show t_report
+dray: "In the habit of." One says that of the dead, when one hadn't noticed them.
 > show *
 dray: Nil. I'm so sorry.
 @talk nan nerve=9
@@ -158,6 +190,18 @@ nan: Ding ding.
 nan: That's not valid on this route.
 > show t_boot
 nan: That's his. He'd two pair, he had them made. He'd not go to the *door* without it. {tell swallow}
+> show t_fare t_pockets
+nan: I said that to a *wall*! {tell breath_hold} I said that with nobody in!
+> show t_thorne t_report
+nan: Two at a *time*? {tell lean_forward} Mr Gage? I'd have paid to see it. I'd have paid one and *nine*.
+> show t_photo
+nan: That's him. He had that box made. {tell smile_late} He said if he was going to be looked at, he'd be looked at level.
+> show t_nametape
+nan: His mum sewed that. He was fifty-three.
+> show t_button
+nan: That's off his coat. I'd know that button, it's what you saw coming up the steps. {tell swallow} You'd see the button, and you'd think, right, tickets.
+> show t_memo
+nan: Fourteen's *mine*. {tell breath_hold} That's what I said! I *said* she doesn't stop!
 > show *
 nan: Hand it in, love. That's what it's for.
 @talk thorne nerve=8 lawyer="The Company has a solicitor for this sort of thing. I'll have him sent up."
@@ -207,6 +251,20 @@ thorne: I find that hard to credit.
 thorne: People leave all sorts. {tell breath_hold} {lie .7}
 > show t_memo
 thorne: The man was a fantasist. {tell swallow} {lie .8}
+> show t_pockets
+thorne: Mawkish stuff. {tell hand_still} One's tempted to have the whole lot pulped.
+> show t_tube
+thorne: A speaking tube. {tell swallow} In *there*? Since when?
+> show t_photo
+thorne: He was sensitive about that. {tell eyes_away} One didn't draw attention.
+> show t_report
+thorne: That's my signature. It's a perfectly ordinary form of words. {lie .5}
+> show t_nametape
+thorne: Coats lose buttons. {tell hand_still} {lie .7} It's what they're known for.
+> show t_button
+thorne: {tell breath_hold} I can't think how that got there. {lie .9} One picks things up. In a depot.
+> show t_fifth
+thorne: In inverted commas. {tell swallow} How very... Who's been *writing down*...
 > show *
 thorne: Miss Fray will give you a receipt.
 > wrong t_memo
@@ -235,6 +293,30 @@ inez: Finders keepers.
 inez: She does it better.
 > fallback lie
 inez: Have you got a ticket for that?
+> show t_ticket
+inez: She's handed out coats for eleven years and never got one wrong. I asked. So that's the first time, or it isn't a mistake.
+> show t_pockets
+inez: I've had men in a cell for nine hours and not got one confession. He's had five out of a *cloakroom*.
+> show t_hand
+inez: I'd like somebody to write my name like that. Just once. On anything.
+> show t_tube t_grille
+inez: I've been sat under that clock for twenty minutes, telling a constable what I think of you. {tell eyes_away} I'd like you to know that I meant it.
+> show t_fare
+inez: I didn't read that. You didn't show me. It's shoes.
+> show t_fifth t_thorne t_again
+inez: I've heard the vicar do that. But he's had it since he was ordained.
+> show t_boot t_photo
+inez: I put it on. {tell swallow} I got as far as the third stair. I had to sit down.
+> show t_report
+inez: "In the habit of hurrying." He's put it in the box marked *cause*.
+> show t_nametape t_button
+inez: That's been pulled. A button that's worn off leaves thread. That one's left with company.
+> show t_memo
+inez: I came in on the 14. {tell breath_hold} I'm going home on foot.
+> show t_fourteen
+inez: You said forty. I nearly corrected you myself. I'm glad I didn't. He did it *so* much better.
+> show g_slip
+inez: "D. Crane." {tell breath_hold} That's the day before. Crane. That's the day *before*. Put it somewhere safe. Not in your pocket.
 > show *
 inez: Who'd lose *that*?
 @person fray Ottoline Fray |  | clasp

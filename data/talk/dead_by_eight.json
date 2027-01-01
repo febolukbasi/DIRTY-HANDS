@@ -267,6 +267,89 @@
      }
     ]
    },
+   "t_cups": {
+    "lines": [
+     {
+      "t": "tull: Coral poured. I've told you. They're a pair. One picks up a cup.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "t_sugar": {
+    "lines": [
+     {
+      "t": "tull: She would leave it in the bottom. She never stirs. Eleven years I've told that woman to *stir*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_coral_sugar": {
+    "lines": [
+     {
+      "t": "tull: She would leave it in the bottom. She never stirs. Eleven years I've told that woman to *stir*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_book": {
+    "lines": [
+     {
+      "t": "tull: One improves oneself. I've had out \"The Care of Budgerigars\", as well.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "t_tin": {
+    "lines": [
+     {
+      "t": "tull: For the rats. We've had rats.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   "t_gloves": {
+    "lines": [
+     {
+      "t": "tull: I've delicate hands.",
+      "lie": 0.5
+     }
+    ]
+   },
+   "t_love": {
+    "lines": [
+     {
+      "t": "tull: Ah. You've got that. Put that in. Put that *first*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "t_hugh_tea": {
+    "lines": [
+     {
+      "t": "tull: He stood there like a hat-stand. Then he killed me. I'd put it in that order.",
+      "lie": 0.7
+     }
+    ]
+   },
+   "t_hugh_sale": {
+    "lines": [
+     {
+      "t": "tull: There! One tin short. I said to look at the stock. Did I say that, or did I only think it?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "t_blue": {
+    "lines": [
+     {
+      "t": "tull: Is there? ... Is it difficult to get hold of? I'm only asking for the record.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   },
    "*": {
     "lines": [
      "tull: Put it with my statement."
@@ -428,6 +511,66 @@
      "coral: He asked me if I'd drunk it. Oh. Oh, I thought that was *nice*."
     ]
    },
+   "t_cups": {
+    "lines": [
+     {
+      "t": "coral: That's mine. That's my Coral Reef. I thought he'd washed them up for me. I thought, well, *there's* a first.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "t_sugar": {
+    "lines": [
+     {
+      "t": "coral: That's how I leave it. I like to get to it with the spoon. But that's his cup.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "t_dose": {
+    "lines": [
+     {
+      "t": "coral: That's his sevens. Nine stone? He's not been nine stone since he was a boy. I'm nine stone.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_book": {
+    "lines": [
+     "coral: That's been by his bed. He's had it inside the \"Budgerigars\"."
+    ]
+   },
+   "t_tin": {
+    "lines": [
+     "coral: We've not got rats. We've got a cat next door like a bolster."
+    ]
+   },
+   "t_typed": {
+    "lines": [
+     "coral: He was at that typewriter all morning. He asked me how you spell \"accomplice\"."
+    ]
+   },
+   "t_twice": {
+    "lines": [
+     "coral: He was at that typewriter all morning. He asked me how you spell \"accomplice\"."
+    ]
+   },
+   "t_love": {
+    "lines": [
+     {
+      "t": "coral: I know. I *know*. I kept thinking, I'll tell him when he's in a good mood. And then it's eleven years.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "t_blue": {
+    "lines": [
+     {
+      "t": "coral: Is that like for washing? I've *got* some. Is it the same? It isn't the same, is it.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "coral: I don't know. I just live here."
@@ -558,6 +701,66 @@
      }
     ]
    },
+   "t_cups": {
+    "lines": [
+     "hugh: There was lipstick on it when he picked it up. I saw that. I thought, that's married people for you."
+    ]
+   },
+   "t_sugar": {
+    "lines": [
+     "hugh: There was lipstick on it when he picked it up. I saw that. I thought, that's married people for you."
+    ]
+   },
+   "t_dose": {
+    "lines": [
+     {
+      "t": "hugh: That's been worked out properly. He's carried the one. He's used my *tables*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "t_book": {
+    "lines": [
+     {
+      "t": "hugh: It's a bad book. It's out of date on arsenic. I told him so. He thanked me.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "t_gloves": {
+    "lines": [
+     "hugh: I sold him those. I said, \"Doing the roses, Mr Tull?\" He said, \"In a manner of speaking.\""
+    ]
+   },
+   "t_typed": {
+    "lines": [
+     {
+      "t": "hugh: He's got me looking him in the eye. I've never looked that man in the eye. I couldn't have. I've been in love with his *wife*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_twice": {
+    "lines": [
+     {
+      "t": "hugh: He's got me looking him in the eye. I've never looked that man in the eye. I couldn't have. I've been in love with his *wife*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_diary": {
+    "lines": [
+     {
+      "t": "hugh: \"Re C.\" That isn't me. I'm an H.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "t_love": {
+    "lines": [
+     "hugh: I'm not sorry. I'm sorry about the *wallpaper*. I've been sat looking at it for an hour and she told me she chose it to spite him."
+    ]
+   },
    "*": {
     "lines": [
      "hugh: I'd want that in a jar with a label."
@@ -654,6 +857,92 @@
    ]
   },
   "show": {
+   "t_cups": {
+    "lines": [
+     "inez: So we've got his tea and her mouth. Take that one in a bag. Don't let anyone be helpful with it."
+    ]
+   },
+   "t_sugar": {
+    "lines": [
+     "inez: Four years off sugar. I've done three weeks. I know exactly how much you'd remember it."
+    ]
+   },
+   "t_coral_sugar": {
+    "lines": [
+     "inez: Four years off sugar. I've done three weeks. I know exactly how much you'd remember it."
+    ]
+   },
+   "t_dose": {
+    "lines": [
+     "inez: I did it on my fingers. Then I looked at him in the chair. Then I did it again."
+    ]
+   },
+   "t_book": {
+    "lines": [
+     "inez: It falls open. Mine does that, but it's at the trifle."
+    ]
+   },
+   "t_tin": {
+    "lines": [
+     "inez: I don't like a level scrape. People who are after rats just *dig*."
+    ]
+   },
+   "t_gloves": {
+    "lines": [
+     "inez: I don't like a level scrape. People who are after rats just *dig*."
+    ]
+   },
+   "t_typed": {
+    "lines": [
+     "inez: He typed up the murder before he put the kettle on. I can't get constables to do it the same *week*."
+    ]
+   },
+   "t_twice": {
+    "lines": [
+     "inez: Word for word. The pause was in the same place, and all."
+    ]
+   },
+   "t_diary": {
+    "lines": [
+     {
+      "t": "inez: I had to go and stand in the garden. A small neat cross.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_love": {
+    "lines": [
+     "inez: I'd have written that on the gas bill by now. It's not a clue, it's a *draught*."
+    ]
+   },
+   "t_hugh_tea": {
+    "lines": [
+     "inez: He's a terrible suspect. He's told me everything I asked him, and then he told me two things I didn't."
+    ]
+   },
+   "t_hugh_shop": {
+    "lines": [
+     "inez: He's a terrible suspect. He's told me everything I asked him, and then he told me two things I didn't."
+    ]
+   },
+   "t_hugh_sale": {
+    "lines": [
+     "inez: There's always one tin. I'd want to know who stands by that shelf and reads."
+    ]
+   },
+   "t_blue": {
+    "lines": [
+     {
+      "t": "inez: Then *ask* for it! There's a telephone in the hall. I'll do the asking, if you find me what to say.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "t_nine": {
+    "lines": [
+     "inez: He was very quick, wasn't he? For a man who's got no idea what's the matter with him."
+    ]
+   },
    "*": {
     "lines": [
      "inez: And that goes with what?"

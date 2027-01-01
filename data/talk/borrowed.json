@@ -169,6 +169,81 @@
      }
     ]
    },
+   "b_outside": {
+    "lines": [
+     {
+      "t": "hector: I pushed him in through it. It closed up. Like custard.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_inside": {
+    "lines": [
+     {
+      "t": "hector: I pushed him in through it. It closed up. Like custard.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_hatch": {
+    "lines": [
+     {
+      "t": "hector: There's a *hatch*? That is to say, yes. I know about the hatch.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "b_wound": {
+    "lines": [
+     {
+      "t": "hector: That'll be the candlestick. They're quite round, some of them. If you get them the right way up.",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_wini": {
+    "lines": [
+     {
+      "t": "hector: She said that? Winifred said that? She hasn't spoken to me since 1913.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_kit": {
+    "lines": [
+     {
+      "t": "hector: Half a sixpence. I see. Yes. I don't suppose it says which half.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "b_pudding": {
+    "lines": [
+     "hector: Percival's been dining out on that for years. I didn't think it'd be his last course."
+    ]
+   },
+   "b_card": {
+    "lines": [
+     "hector: Percival's been dining out on that for years. I didn't think it'd be his last course."
+    ]
+   },
+   "b_spoon": {
+    "lines": [
+     "hector: I never engage the staff. I'm only ever introduced to them when something's on fire."
+    ]
+   },
+   "b_refs": {
+    "lines": [
+     "hector: I never engage the staff. I'm only ever introduced to them when something's on fire."
+    ]
+   },
+   "b_knees": {
+    "lines": [
+     "hector: Don't ask me about icing. I only *murdered* in it."
+    ]
+   },
    "*": {
     "lines": [
      "hector: Yes. That was me."
@@ -324,6 +399,81 @@
      "silas: Nobody else could be in that hat."
     ]
    },
+   "b_outside": {
+    "lines": [
+     {
+      "t": "winifred: I'm very quick with a palette knife. I've opened bazaars.",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_inside": {
+    "lines": [
+     {
+      "t": "winifred: I'm very quick with a palette knife. I've opened bazaars.",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_hector": {
+    "lines": [
+     {
+      "t": "winifred: A *candlestick*. He's never had any imagination. He proposed in a bandstand.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "b_sticks": {
+    "lines": [
+     {
+      "t": "winifred: There, you see. Not one moved. I told you it was a vase.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "b_wound": {
+    "lines": [
+     {
+      "t": "winifred: It was a round vase.",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_kit": {
+    "lines": [
+     {
+      "t": "winifred: In a flour basket. I'd told them a *laundry* basket. I'd told them somewhere warm.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_two": {
+    "lines": [
+     {
+      "t": "winifred: One takes an interest in young people. I'm a patroness.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_pudding": {
+    "lines": [
+     {
+      "t": "winifred: I had two helpings. I'd like that looked into.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "b_spoon": {
+    "lines": [
+     "winifred: She came *very* highly recommended. By five people. Now you say it, they'd all the same way with a capital T."
+    ]
+   },
+   "b_refs": {
+    "lines": [
+     "winifred: She came *very* highly recommended. By five people. Now you say it, they'd all the same way with a capital T."
+    ]
+   },
    "*": {
     "lines": [
      "winifred: Mine. Guilty. Next."
@@ -460,6 +610,79 @@
        "set kit_shells"
       ]
      }
+    ]
+   },
+   "b_inside": {
+    "lines": [
+     {
+      "t": "kit: Number three. She says you can tell a person by their shells. She says mine look sorry.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "b_outside": {
+    "lines": [
+     "kit: That's mine. That's eleven hours, that is. I'd got my tongue out the whole time."
+    ]
+   },
+   "b_hatch": {
+    "lines": [
+     {
+      "t": "kit: That's for the lights. I go in on my back. You have to hold your breath, for the cloth.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "b_knees": {
+    "lines": [
+     {
+      "t": "kit: She's always got sugar on her. It's the trade. Not on her *knees*, though.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "b_pin": {
+    "lines": [
+     "kit: She never lets me wash that. She says marble's got a memory."
+    ]
+   },
+   "b_hector": {
+    "lines": [
+     {
+      "t": "kit: But they weren't even *in* there. I'd have seen them. I was doing the... Why would they *say* it?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_wini": {
+    "lines": [
+     {
+      "t": "kit: But they weren't even *in* there. I'd have seen them. I was doing the... Why would they *say* it?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_photo": {
+    "lines": [
+     "kit: They're either side of where I was stood. I'm the one holding the reflector."
+    ]
+   },
+   "b_kit": {
+    "lines": [
+     "kit: Mrs Quince kept the basket. It's got onions in."
+    ]
+   },
+   "b_pudding": {
+    "lines": [
+     {
+      "t": "kit: She only does it for best. She wouldn't let me taste it. She never won't let me taste.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "b_spoon": {
+    "lines": [
+     "kit: That's not ours. We've got all plate."
     ]
    },
    "*": {
@@ -651,6 +874,100 @@
      }
     ]
    },
+   "b_inside": {
+    "lines": [
+     {
+      "t": "adela: Somebody's taken trouble. I'd sooner have trouble taken than not.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "b_outside": {
+    "lines": [
+     {
+      "t": "adela: Somebody's taken trouble. I'd sooner have trouble taken than not.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "b_hatch": {
+    "lines": [
+     {
+      "t": "adela: That's for the boy. I'm fifty-six, I've got a hip.",
+      "tell": "lean_back",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_wound": {
+    "lines": [
+     {
+      "t": "adela: It's a kitchen. Everything in it's round.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_pin": {
+    "lines": [
+     {
+      "t": "adela: It's a kitchen. Everything in it's round.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_hector": {
+    "lines": [
+     {
+      "t": "adela: Grand people. They'd confess to the weather if they thought it was about them.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "b_wini": {
+    "lines": [
+     {
+      "t": "adela: Grand people. They'd confess to the weather if they thought it was about them.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "b_kit": {
+    "lines": [
+     {
+      "t": "adela: I know what's in his file. I wrote it. \"Clean, willing, sings.\"",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "b_pudding": {
+    "lines": [
+     "adela: People do tell stories about puddings. You want to be careful. They sit heavy."
+    ]
+   },
+   "b_card": {
+    "lines": [
+     "adela: People do tell stories about puddings. You want to be careful. They sit heavy."
+    ]
+   },
+   "b_refs": {
+    "lines": [
+     {
+      "t": "adela: They were all very fond of me.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "b_two": {
+    "lines": [
+     {
+      "t": "adela: Him? They want *him*? Did either of them ask if he'd had his tea?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "adela: Not on the clean side."
@@ -757,6 +1074,96 @@
    ]
   },
   "show": {
+   "b_outside": {
+    "lines": [
+     "inez: I've eaten a slice of every wedding cake I've ever arrested anybody at. I think I'll leave this one."
+    ]
+   },
+   "b_inside": {
+    "lines": [
+     "inez: I've eaten a slice of every wedding cake I've ever arrested anybody at. I think I'll leave this one."
+    ]
+   },
+   "b_hatch": {
+    "lines": [
+     "inez: Of course there is. There's always a hatch. Nobody ever tells the police about the hatch."
+    ]
+   },
+   "b_knees": {
+    "lines": [
+     "inez: One clean thing, and one dirty thing. In my kitchen it's the other way about."
+    ]
+   },
+   "b_pin": {
+    "lines": [
+     "inez: One clean thing, and one dirty thing. In my kitchen it's the other way about."
+    ]
+   },
+   "b_nozzle": {
+    "lines": [
+     "inez: I didn't know they had numbers. I wouldn't have known that she shouldn't."
+    ]
+   },
+   "b_shell": {
+    "lines": [
+     "inez: I didn't know they had numbers. I wouldn't have known that she shouldn't."
+    ]
+   },
+   "b_wound": {
+    "lines": [
+     "inez: Long and even. Bunny says it's the nicest dent he's seen all month."
+    ]
+   },
+   "b_hector": {
+    "lines": [
+     "inez: I've got two confessions and only one form. I've put them both on it. There's a space."
+    ]
+   },
+   "b_wini": {
+    "lines": [
+     "inez: I've got two confessions and only one form. I've put them both on it. There's a space."
+    ]
+   },
+   "b_sticks": {
+    "lines": [
+     "inez: So I've got a candlestick that didn't move and a murderer who was having his picture taken. It's a strong case. It's a strong case for *lunch*."
+    ]
+   },
+   "b_photo": {
+    "lines": [
+     "inez: So I've got a candlestick that didn't move and a murderer who was having his picture taken. It's a strong case. It's a strong case for *lunch*."
+    ]
+   },
+   "b_card": {
+    "lines": [
+     "inez: He'd got a time, a place and a name. That's more than we usually get from the living."
+    ]
+   },
+   "b_pudding": {
+    "lines": [
+     "inez: My mother used to count them, after guests. I thought that was snobbery."
+    ]
+   },
+   "b_spoon": {
+    "lines": [
+     "inez: My mother used to count them, after guests. I thought that was snobbery."
+    ]
+   },
+   "b_refs": {
+    "lines": [
+     "inez: Five households. And every one of them dots an i like a full stop it's cross with."
+    ]
+   },
+   "b_kit": {
+    "lines": [
+     "inez: Nobody in that room's asked him a single question. They just keep looking at his hands."
+    ]
+   },
+   "b_two": {
+    "lines": [
+     "inez: Nobody in that room's asked him a single question. They just keep looking at his hands."
+    ]
+   },
    "*": {
     "lines": [
      "inez: Something old. What's it go with?"

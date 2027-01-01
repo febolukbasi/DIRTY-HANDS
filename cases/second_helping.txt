@@ -87,6 +87,24 @@ scald: Under-seasoned.
 scald: Kitchens are chaos. Anyone could have plated that. {tell hand_still} {lie .7}
 > show s_nothing
 scald: For my throat. {tell swallow}
+> show s_review
+scald: You've read it in proof? {tell smile_late} You'll have ruined it. It wants the crossword next to it.
+> show s_praise
+scald: One can't praise *everything*. {tell hand_still} {lie .5} The reader gets suspicious.
+> show s_safe s_eleven
+scald: I never touched the quail. {tell swallow} I told you. I eat with my pen.
+> show s_soap
+scald: She wrote that *down*? {tell breath_hold} In the *book*?
+> show s_fever
+scald: I was off for a month. {tell eyes_away} {lie .6} One comes back with fresh eyes. I mean, a fresh... yes.
+> show s_guild
+scald: "One of us." {tell hand_still} It might be anybody. {lie .7} You've not met the Guild.
+> show s_oleander
+scald: It's a shrub. {lie .6} They're all over Vesper. They're practically municipal.
+> show s_glove
+scald: I don't wash up, Mr Crane. {tell lean_back} {lie .6} I have never been on that side of a plate.
+> show s_three
+scald: I always have three. {tell smile_late} One's seen, from three.
 > show *
 scald: I'd not put that on a menu.
 > wrong s_review
@@ -126,6 +144,24 @@ stott: That's not how it works. Not in a kitchen.
 stott: That's a left. Where's the right? ... And it's pushed in at the ends. We pull them off by the fingers. {tell lean_forward}
 > show s_plate
 stott: Left to right, always, she'd a thing about it. That one's backwards. That's not hers. {tell breath_hold}
+> show s_review
+stott: "A slap in the face from the sea"? {tell lean_forward} It's *lemon*. It's a lemon sorbet.
+> show s_praise
+stott: It didn't smell of smoke. Well. It *smelled* of it. But it's the taste, with the quail. It's the juniper. Everybody says the juniper.
+> show s_safe
+stott: The quail? {tell swallow} That's the only one I did. I did the birds. I never did anything else. I only did the birds.
+> show s_soap
+stott: So that's where it went! {tell breath_hold} And he *ate* it? With his face like that?
+> show s_oleander
+stott: That's her tub. Somebody's had the top off it. {tell lean_forward} She'd have had their *hands*.
+> show s_guild
+stott: That's not a toast. {tell swallow} I told her it was a nice toast.
+> show s_nothing
+stott: There's tins all down the back of there. We thought it was the last tenants.
+> show s_heat
+stott: You turn them off. It's the *first* thing. She'd have turned them off if she was dying. She *was*...
+> show s_watch
+stott: I was in the yard. {tell swallow} I was only in the yard.
 > show *
 stott: I only do the vegetables.
 @talk thistle nerve=99 nolawyer
@@ -158,6 +194,22 @@ thistle: (She writes that down too.)
 thistle: I'll minute that as "a remark".
 > show s_review
 thistle: Set in type, and the dinner was tonight. {tell breath_hold} He'd filed it before the quail.
+> show s_safe s_eleven
+thistle: I've been called difficult about sauces for three years. {tell smile_late} I'd like that minuted. In ink.
+> show s_praise
+thistle: Nobody says "the room went quiet". I was in the room. Colonel Batty was telling the one about the goat.
+> show s_soap
+thistle: *Soap*. {tell breath_hold} He asked her for the receipt. He asked her for it in front of the Mayor.
+> show s_fever
+thistle: We sent grapes. {tell eyes_away} He wrote back that they were "exquisite". I'd picked up the wax ones.
+> show s_guild
+thistle: I'd put it down as "A Few Words". I've still got it on the agenda. I don't know how to minute it.
+> show s_three
+thistle: He left it, you know. Between the fish and the bird. I'd got him down for "a call of nature". I didn't time it. One *doesn't*.
+> show s_plate
+thistle: I had mine the right way round. He's three, I'm four. I remember thinking, they've done his in a mirror.
+> show g_place
+thistle: I never laid that. {tell breath_hold} And I never saw who sat in it. I've been over and over it. I *know* somebody passed me the salt.
 > show *
 thistle: I'll need a copy for the minutes.
 @talk inez
@@ -184,6 +236,28 @@ inez: Four hundred words, Thursdays.
 inez: Chef's special.
 > fallback lie
 inez: Send it back.
+> show s_review s_praise
+inez: I had pie for my tea. It was nice. I've just realized that's a better review than any of those.
+> show s_safe s_eleven
+inez: So the only people who are all right are the two that made a fuss. My mother's going to be *unbearable*.
+> show s_soap
+inez: She tested him. She didn't shout, she didn't tell anyone, she just put soap in his butter and *watched*. I'd have liked her.
+> show s_fever s_nothing
+inez: My dad lost his after the gas. He used to put mustard on everything, so he'd know that he was eating.
+> show s_guild
+inez: Three lines. That's a whole career, on the back of an order for haddock.
+> show s_oleander
+inez: I've told everyone to stop touching the flowers. They'd all been touching the flowers.
+> show s_glove
+inez: Whose hands are bigger than hers? That's everybody. She was five foot nothing.
+> show s_watch s_heat
+inez: She's on the floor, and there's a bird going out. So somebody stepped *over* her. Twice. Once with a tray.
+> show s_plate s_three
+inez: The odd one went to the man at three. Well, he'd hardly complain.
+> show s_said
+inez: He knew it was dry. I've got a man who says he never touched it, telling me what it was like in the mouth.
+> show g_place
+inez: Fourteen for thirteen. {tell breath_hold} Used, and folded. He ate. He sat there and ate his dinner, and he *watched the door*.
 > show *
 inez: Put it on the pass.
 @person scald Wilbur Scald | tenor_plum | sit stand

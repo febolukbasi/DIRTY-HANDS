@@ -77,6 +77,28 @@ rudge: ... That's it. That's exactly it. You'd do.
 rudge: You've gone all flappy again.
 > show b_veil
 rudge: Forty holes. He's had his hands in among them, in the dark, and they've had him. {tell breath_hold}
+> show b_cloud b_home
+rudge: They're at the front door. You'd be cross, if you came home with your shopping and there was no house.
+> show b_stand
+rudge: Forty year, them flags. His father laid 'em. I held the level.
+> show b_moved
+rudge: That's not how you do a joint. {tell lean_forward} That's a man who's watched somebody else do it.
+> show b_turf
+rudge: I'd seen that. I thought, badger. {tell eyes_away} I wanted it to be a badger.
+> show b_depth
+rudge: Eleven inches. {tell swallow} You'd go deeper for a dog.
+> show b_sting
+rudge: They weren't after *him*. They'd never. He was just lying where the trouble was.
+> show b_will
+rudge: He told me. I get the smoker and the good veil. {tell swallow} I'd sooner he'd kept them.
+> show b_hands
+rudge: Wasps, is it? {tell lean_back} I've been stung by everything that stings. That's bees. And that's bees that *meant* it.
+> show b_spade b_boots
+rudge: You never wash a spade. You knock it on the gate. A man who washes his spade's got visitors coming.
+> show b_notice
+rudge: Fourteen houses. {tell breath_hold} And what'd they think was going to do the apples?
+> show g_smoker
+rudge: That isn't mine. Mine's got a dent. {tell lean_forward} And whoever had that going, he knew what he was about. Kept them quiet for hours. What'd he want them quiet *for*?
 > show *
 rudge: I'd not know. I only do the bees.
 @talk corn nerve=8 lawyer="I'll have Mr Lyle. He's the family's. He did the will."
@@ -122,6 +144,24 @@ corn: We're a family of liars. Ours are better.
 corn: Everybody's got clay on their boots. It's an orchard. {tell swallow}
 > show b_spade
 corn: I turned the vegetable bed. {tell hand_still} {lie .8}
+> show b_cloud b_stand
+corn: They want shooting. {tell lean_back}
+> show b_moved
+corn: I said. He must have had it done. {tell eyes_away} {lie .5}
+> show b_turf
+corn: Moles. {tell hand_still} {lie .6}
+> show b_sting
+corn: He never wore the gloves. I told him. I've *always* told him.
+> show b_will
+corn: Read it again. Go on. {tell lean_forward} "Which he wants more." He had that *typed*. He paid a girl to type that.
+> show b_notice
+corn: It's only paper. A man can have a bit of paper. {tell swallow}
+> show b_hands
+corn: I said. Wasps. {tell hand_still} {lie .6}
+> show b_veil
+corn: Everybody's got a veil up here. {lie .4} It's like having an umbrella.
+> show b_dusk b_home
+corn: I've lived next to them fifty years. Nobody ever told me a thing about them. Nobody ever thought I'd *ask*.
 > show *
 corn: That's his. It'll all be his. None of it's mine but the roof.
 > wrong b_moved
@@ -159,6 +199,16 @@ lyle: (He looks at the bees, and waits with you. He's good at waiting.)
 lyle: I'd want that in writing.
 > show b_notice
 lyle: That's a fortnight before he died. {tell breath_hold} I'd like to sit down.
+> show b_will
+lyle: Clause four. I said, "Ambrose, you can't put that." He said, "I can, I've spelled it right."
+> show b_turf b_depth
+lyle: Oh dear. {tell swallow} Then it will have to be read. I'd got used to carrying it.
+> show b_hands
+lyle: I didn't care to remark on them. One doesn't, across a desk. {tell eyes_away} He kept them in his lap.
+> show b_boots b_spade
+lyle: I do conveyancing, Mr Crane. I've never before been shown the conveyance.
+> show b_cloud
+lyle: I'll stay by the gate, if it's all the same. I've brought the wrong hat.
 > show *
 lyle: I'd not be able to act on that.
 @talk inez
@@ -188,6 +238,30 @@ inez: Keep it for the queen.
 inez: Listen to that.
 > fallback lie
 inez: They'd know.
+> show b_cloud
+inez: I've interviewed witnesses who were less consistent.
+> show b_stand b_moved
+inez: I grew up over a fish shop. Talk to me as if I've never seen a hedge.
+> show b_dusk b_home
+inez: So they don't know it's gone. They just know it was *here*. {tell eyes_away} I've got an aunt like that.
+> show b_turf
+inez: That's a good lawn to have been cut up and put back. Get somebody to keep them busy, and I'll find you a spade.
+> show b_depth
+inez: Eleven inches. That's not a burial. That's sweeping up.
+> show b_sting
+inez: Forty-one. Bunny counted them twice. He said it was only polite.
+> show b_will
+inez: I've read a lot of wills. That's the first one with a punchline.
+> show b_notice
+inez: A fortnight before. That's either very bad luck or a diary.
+> show b_veil b_hands
+inez: Take a picture of one, and a picture of the other, and put them next to each other on my desk. I won't say anything. I'll just look at them.
+> show b_boots b_spade
+inez: He washed the bits he thought of. They always do. I've been living off the bits they don't think of for eleven years.
+> show b_said
+inez: I wrote that down with the time. I underlined "Monday". I don't underline much.
+> show g_smoker
+inez: Flat in one place. {tell breath_hold} Don't say it. I can see what shape it is.
 > show *
 inez: Put it in the bag. Slowly. *Slowly*.
 @person rudge Josiah Tapsell | bass_tired | stand

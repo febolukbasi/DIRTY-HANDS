@@ -83,6 +83,24 @@ cosima: There's something under that. I'd need a swab.
 cosima: There's a spindle out! I thought he'd got lazy. ... So it's a picture of how it *was*. {tell breath_hold}
 > show a_copies
 cosima: Lot nine? I cleaned lot nine. I said to him, this is very *fresh*. He said it had been kept out of the light.
+> show a_match
+cosima: I put them side by side and went and made a cup of tea. Then I turned them both to the wall.
+> show a_hard
+cosima: I did it eleven times. I thought it was the scraper.
+> show a_paid
+cosima: Twenty guineas. {tell eyes_away} I've never had twenty guineas for anything I did on *purpose*.
+> show a_watch a_hat
+cosima: He's got everything right but the head. {tell lean_forward} You'd never get a hat wrong if you were looking at the man. You'd get it wrong if you were looking at the *picture*.
+> show a_lamp
+cosima: No oil? There'd be a stain I'd be paid forty pounds to get out.
+> show a_corner
+cosima: That's what I said. Nobody *starts* in a corner. Not unless they've been there before.
+> show a_sketch a_left
+cosima: Left-handed. Both. {tell smile_late} I'm left-handed. They beat it out of me, so I only do it when I'm happy.
+> show a_hale
+cosima: So he's never *met* him? Oh, that poor idiot. It's a good arm, you know.
+> show g_second
+cosima: I didn't like the job, and I didn't like how he listened. {tell swallow} I told him I don't do chairs. I do. I do beautiful chairs.
 > show *
 cosima: Hold it up to the window. No. It doesn't say anything to me.
 @talk hale nerve=9 lawyer="I want a solicitor. I can't pay him. I could *draw* him."
@@ -123,6 +141,22 @@ hale: Is that a way of saying you didn't like it?
 hale: That's what he sent. I remember that it made my wrist hurt to look at. It's all the wrong way round. {tell lean_forward}
 > show a_hard
 hale: Lead white, and a bit of cobalt. It'd be like *iron* by now. Is that good? Is that good for me?
+> show a_match
+hale: It's *better* than the photograph. {tell swallow} I don't think I'm supposed to say that.
+> show a_rail a_joiner
+hale: It wasn't there! I thought, that's nice, that breaks up the line. I nearly put it in, and then I thought, no, be *honest*.
+> show a_paid
+hale: I bought coal. I bought a hat. {tell eyes_away} I bought the mouse a bit of Stilton.
+> show a_watch
+hale: That's when the light goes. Ten past four. {tell breath_hold} Nobody'd die at ten past four just because I ran out of *light*.
+> show a_hat
+hale: That's a seven. That's mine, in the picture. I've got a small head. It's been remarked on.
+> show a_wound
+hale: I never put a wound. I thought that it'd be morbid.
+> show a_corner
+hale: I did sign it. It's ever so small. It's in the corner, under his shoe. {tell swallow} That's the corner, isn't it.
+> show a_hale
+hale: I've still got the envelope. I kept it. I thought, one day, when they do my *letters*...
 > show *
 hale: I've only got the one lamp. Would you read it out?
 @talk amory nerve=8 lawyer="My solicitor buys from me. He'll be along."
@@ -172,6 +206,22 @@ amory: I've sold too many of those to buy one.
 amory: Miss Wray's very gifted. But she's a *cleaner*. {tell swallow}
 > show a_hat
 amory: He must have borrowed it. {tell hand_still} {lie .7}
+> show a_match
+amory: It's quite horrible. {tell lean_forward} And quite conclusive. I can't think why you're still walking about with it.
+> show a_rail a_joiner
+amory: One has things mended. {tell hand_still} I leave the stairs to Edgar. I left.
+> show a_paid
+amory: Twenty guineas is a great deal, for a boy like that. {tell eyes_away} I wonder that he wasn't curious.
+> show a_watch
+amory: He was a punctual man. {tell swallow} {lie .5}
+> show a_lamp a_wound
+amory: It was dark. He fell. One needn't *diagram* it. {lie .7}
+> show a_corner
+amory: It caught the light. {tell hand_still} {lie .7} One has an instinct.
+> show a_sketch a_left
+amory: Half the trade's left-handed. {tell blink} {lie .6} It's the other half you want to watch.
+> show a_copies
+amory: {tell breath_hold} Where was that? ... Edgar would have his little *lists*.
 > show *
 amory: It has no provenance, Mr Crane.
 > wrong a_corner
@@ -204,6 +254,30 @@ inez: Is that oil, or just varnish?
 inez: Landscape. With idiot.
 > fallback lie
 inez: School of Crane. It's a copy.
+> show a_match
+inez: I had the one in this hand and the other in that hand, and I got them muddled. That's when I sat down.
+> show a_hard
+inez: Six weeks, she says. He's been dead since Thursday. I've checked my diary. It's still only a week.
+> show a_rail a_joiner
+inez: I love a tradesman. He's told us more with "fourth up" than that whole gallery's said since breakfast.
+> show a_paid a_hale
+inez: He put an exclamation mark. Nobody who's planning a murder puts an exclamation mark.
+> show a_watch
+inez: It's going. I held it to my ear. I don't know what I was expecting. It was very *cheerful*.
+> show a_hat
+inez: My head's seven and a quarter. I tried them all on. I'd like to be honest about that.
+> show a_lamp
+inez: I did the floor with my handkerchief. Dry. So somebody broke a lamp that nobody'd filled.
+> show a_wound
+inez: Stairs on the right, dent on the left. He'd have had to fall *past* himself.
+> show a_corner a_said
+inez: He's never looked at it, and he knows what's in the corner. I've got a sister like that about the biscuit tin.
+> show a_sketch a_left
+inez: Same lean. I'd like to hand him a pencil, and not say why.
+> show a_copies
+inez: "Ask him Thursday." {tell swallow} He did, then.
+> show g_second
+inez: A lady seated, and an empty chair. {tell breath_hold} When was this? What did he *sound* like? ... No. I know. She said. He didn't. He listened.
 > show *
 inez: Put it with the others. And don't lean on the cardinal.
 @person cosima Cosima Wray | alto_dry | cross

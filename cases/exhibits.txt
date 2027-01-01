@@ -76,6 +76,22 @@ bream: Did they? They never said.
 bream: Pink. I thought that was a nice touch.
 > show e_parcel
 bream: That's not mine. That's never even been *warm*. {tell breath_hold} Oh, I've had it in the drawer with hers.
+> show e_mark
+bream: That's me. W.B. {tell smile_late} I did the B twice. She said it looked like an 8.
+> show e_nick
+bream: That's the clam. {tell swallow} It wasn't a clam. It was Whitby.
+> show e_burgled e_sorry
+bream: I thought that was *nice*, that note. I kept it on the mantelpiece. I showed it to the milkman.
+> show e_seal
+bream: They broke it with a butter knife. {tell lean_forward} I did wince.
+> show e_readback
+bream: But he couldn't have... {tell breath_hold} I was there. I was sat there. I thought, that's funny, mine's got one of those. And then I had a sandwich.
+> show e_ransome
+bream: She does my crossword, when I've got stuck. She doesn't ask.
+> show e_dolly
+bream: She smiled at me, the first day. I thought, oh, you poor girl, you think that's allowed.
+> show e_pledge
+bream: I pawned my lathe there, when Edie was ill. He gave me more than it was worth. {tell eyes_away} He wrote down her birthday.
 > show *
 bream: I couldn't say, sir. I only do edges.
 @talk ransome nerve=99 nolawyer
@@ -112,6 +128,18 @@ ransome: That's the oven. That's what that silence is.
 ransome: And you a consultant.
 > show e_readback
 ransome: He said that *Tuesday*? ... I was looking straight at him. I wrote down his cufflinks.
+> show e_nick e_mark
+ransome: Let's see. Well, it's small, isn't it? You'd want to know it was there.
+> show e_seal
+ransome: It was ever so dull, the seal. He held it up like a christening.
+> show e_burgled e_parcel
+ransome: He never said! Eleven days I've sat by that man. He told me about his *knees*.
+> show e_sorry
+ransome: That's nice paper to apologise on. We had that at the bank. Before the bank.
+> show e_tape e_brief
+ransome: I've a drawer full of that at home. My brother's a solicitor's clerk. {tell eyes_away} He's always been light-fingered with a ribbon.
+> show e_dolly e_pledge
+ransome: Nobody told *us* that. {tell lean_forward} Eleven days, and nobody thought we'd like to know that?
 > show *
 ransome: Is that going to take long?
 @talk dolly nerve=9
@@ -148,6 +176,18 @@ dolly: I count the panels. There's sixty-four. One's been put in upside down.
 dolly: All right. If you say so.
 > show e_pledge
 dolly: That's his writing. S.R. He always laughed when he did that page.
+> show e_mark e_nick
+dolly: That's the one. {tell swallow} I didn't look at it, much. I looked at him.
+> show e_seal
+dolly: They let me see it, the first day, in its parcel. It looked like somebody's lunch.
+> show e_dolly
+dolly: I *did* say. {tell breath_hold} I said it to the constable and I said it to Mr Rusk. I didn't know how many times you had to.
+> show e_brief e_tape
+dolly: He's got my whole life in that. It's not very thick, is it?
+> show e_readback
+dolly: He's good at remembering things, Mr Rusk. He remembered I take sugar.
+> show e_sorry
+dolly: Well, that's manners. {tell eyes_away} That's more than I've had.
 > show *
 dolly: I don't know, sir. I only did the dusting.
 @talk rusk nerve=8 lawyer="I am my own lawyer, Mr Crane. I'm told I'm very good."
@@ -195,6 +235,18 @@ rusk: Leading the witness, Mr Crane.
 rusk: S.R. Half of Vesper is S.R. {tell hand_still} {lie .7}
 > show e_tape e_brief
 rusk: Pink tape. Congratulations. You've arrested the entire Bar. {tell swallow}
+> show e_mark e_nick
+rusk: One knife's very like another. {tell hand_still} {lie .6} That's rather the case for the defence.
+> show e_burgled e_parcel
+rusk: A burglar with a conscience. How refreshing. I've defended dozens, and they've never had so much as a stamp.
+> show e_seal
+rusk: Yes, yes. Thursday. {tell eyes_away} I was there. I rather enjoyed the gasp.
+> show e_sorry
+rusk: Foolscap. {tell swallow} Half of Vesper's written on foolscap.
+> show e_dolly
+rusk: My client is confused. {tell lean_forward} {lie .7} I've told her so, several times.
+> show e_ransome
+rusk: A juror's notes? You shouldn't have read those. {tell smile_late} *I* shouldn't have read those. What does she say about me?
 > show *
 rusk: Inadmissible. I say that in my sleep.
 > wrong e_burgled
@@ -230,6 +282,18 @@ poole: It is only typing.
 silas: (Neither of us says anything. He seems to be enjoying it.) {narr}
 > fallback lie
 poole: I see. And would you like that to be the record?
+> show e_readback
+poole: Page eighty-eight, line eleven. I remember thinking that it was a very particular sort of knife, for an anyone.
+> show e_seal
+poole: Page one hundred and thirty-one. I had ruled the line in red beforehand. One likes to be ready.
+> show e_ransome
+poole: She is a sound witness. She has put "goes on". I am not permitted to put "goes on".
+> show e_sorry
+poole: That is court stock. There are four people in this building who sign for it. I am one. {tell smile_late} I have never apologised on it.
+> show e_ninth
+poole: "The ninth." Yes. I should be glad to take that down, if you would both say it again.
+> show g_ear
+poole: You have noticed that. {tell smile_late} People generally think I am being rude.
 > show *
 poole: That has a page number, I believe.
 @talk inez
@@ -255,6 +319,28 @@ inez: Is this for the record?
 inez: Let it show that he shrugged.
 > fallback lie
 inez: On what Bible?
+> show e_mark e_burgled
+inez: So the murder weapon was stolen, and then returned, and it was a different one. I'm going to need a bigger form.
+> show e_nick
+inez: Blink and you'd miss it. I did. I'd had it in my hands.
+> show e_parcel e_sorry
+inez: In eleven years I've never had a burglar say sorry. I had one wave.
+> show e_tape
+inez: We use string. We're not proud.
+> show e_seal
+inez: I know that constable. He can't spell "exhibit", but when he shuts a thing it's *shut*.
+> show e_ransome e_readback
+inez: She's got the days, and the record's got the words. Somebody ought to introduce them.
+> show e_pledge
+inez: Forty pounds and a wig. What does he do on the days he can't get it out?
+> show e_dolly
+inez: She told the constable too. I've found his notes. He's put "hysterical", and he's spelled it with an X.
+> show e_brief
+inez: Leave it on the table. Leave it exactly where it is on the table. I'll stand next to it.
+> show e_ninth
+inez: Say nothing. Don't even look pleased. {tell eyes_away} You look pleased.
+> show g_ear
+inez: Is that against the law now? My father did that. It was the boilers.
 > show *
 inez: Has it got a letter on it? Then put it back.
 @person bream Walter Bream | tenor_soft | clasp

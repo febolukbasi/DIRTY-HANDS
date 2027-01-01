@@ -47,7 +47,7 @@
     "ask": "They'll hang this on you.",
     "lines": [
      {
-      "t": "dowd: They will. I'd hang it on me. Nine men, and a boy with a cat.",
+      "t": "dowd: They will. I'd hang it on me. Nine men, and one of them with a cat.",
       "tell": "swallow"
      }
     ]
@@ -64,7 +64,7 @@
    },
    {
     "id": "boy_d",
-    "ask": "Did you know the boy?",
+    "ask": "Did you know the one with the cat?",
     "lines": [
      {
       "t": "dowd: He brought me my tea. He'd put the sugar in already, he thought that I looked like sugar. I don't take it. I drank it.",
@@ -116,6 +116,64 @@
       "do": [
        "set dowd_sure"
       ]
+     }
+    ]
+   },
+   "f_course": {
+    "lines": [
+     {
+      "t": "dowd: That's my line. Lay it against Brannock, and we're home. You see it? We're *home*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "f_pilot": {
+    "lines": [
+     {
+      "t": "dowd: Four hundred and nine. They'll paint out the four hundred and eight.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "f_brannock": {
+    "lines": [
+     {
+      "t": "dowd: Albie set it. Albie's never missed. Then what was I steering on?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "f_rope": {
+    "lines": [
+     {
+      "t": "dowd: Somebody's had hold of that. While I was out there, listening for it.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "f_tea": {
+    "lines": [
+     "dowd: He had a cup of *tea*?"
+    ]
+   },
+   "f_tug": {
+    "lines": [
+     {
+      "t": "dowd: Under way at *five*. I hadn't made my turn at five.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "f_claim": {
+    "lines": [
+     "dowd: There's nobody been in that hold. I know. I've been trying to get into it since six."
+    ]
+   },
+   "f_nine": {
+    "lines": [
+     {
+      "t": "dowd: Will Parry. He asked if he could bring the cat on the bridge. I said no. I said it'd be in the way.",
+      "tell": "swallow"
      }
     ]
    },
@@ -194,7 +252,7 @@
     ],
     "press": {
      "provoke": {
-      "ask": "Nine men, Mr Crisp. One of them was sixteen.",
+      "ask": "Nine men, Mr Crisp. One of them had a cat in his coat.",
       "lines": [
        {
         "t": "crisp: I didn't put her on the Teeth! A pilot put her on the Teeth!",
@@ -287,6 +345,92 @@
       "t": "crisp: I've not been in that church since my mother's funeral.",
       "tell": "hand_still",
       "lie": 0.7
+     }
+    ]
+   },
+   "f_pilot": {
+    "lines": [
+     {
+      "t": "crisp: A good record. It happens to good ones. That's what I'll say, if I'm asked.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "f_course": {
+    "lines": [
+     {
+      "t": "crisp: She's misread it. Fog gets in your ears.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "f_sack": {
+    "lines": [
+     {
+      "t": "crisp: I know nothing about churches. I'm chapel.",
+      "tell": "lean_back",
+      "lie": 0.7
+     }
+    ]
+   },
+   "f_brannock": {
+    "lines": [
+     {
+      "t": "crisp: I know nothing about churches. I'm chapel.",
+      "tell": "lean_back",
+      "lie": 0.7
+     }
+    ]
+   },
+   "f_tea": {
+    "lines": [
+     {
+      "t": "crisp: Somebody's sexton likes his tea.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "f_tug": {
+    "lines": [
+     {
+      "t": "crisp: That's the mate's hand. He writes down what he's told. I mean, what he *sees*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "f_claim": {
+    "lines": [
+     {
+      "t": "crisp: I'm an early riser.",
+      "tell": "smile_late",
+      "lie": 0.5
+     }
+    ]
+   },
+   "f_cargo": {
+    "lines": [
+     {
+      "t": "crisp: Copper, is it? Well. That's a bit of luck for somebody.",
+      "tell": "blink",
+      "lie": 0.7
+     }
+    ]
+   },
+   "f_bank": {
+    "lines": [
+     {
+      "t": "crisp: That was in my *coat*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "f_nine": {
+    "lines": [
+     {
+      "t": "crisp: I've seen the list. I don't need to see it again.",
+      "tell": "swallow"
      }
     ]
    },
@@ -400,6 +544,64 @@
      }
     ]
    },
+   "f_pilot": {
+    "lines": [
+     "verger: She always gives us a toot, going by. Four hundred and nine toots."
+    ]
+   },
+   "f_jude": {
+    "lines": [
+     {
+      "t": "verger: The *rope's* been pulled? Then I did hear her. I'm not going soft. Oh, I wish I was.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "f_rope": {
+    "lines": [
+     {
+      "t": "verger: The *rope's* been pulled? Then I did hear her. I'm not going soft. Oh, I wish I was.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "f_tea": {
+    "lines": [
+     "verger: There's never been tea in Jude's. There's no tap."
+    ]
+   },
+   "f_boots": {
+    "lines": [
+     {
+      "t": "verger: That's a big foot. I take a seven. My wife'll have to be told that it wasn't me.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "f_crisp": {
+    "lines": [
+     {
+      "t": "verger: Green? That's off a bell, that is. You can't shift it. I've been married nineteen years with green hands.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "f_nine": {
+    "lines": [
+     {
+      "t": "verger: I'll ring for them. All nine. I'll do it by hand, I don't trust the clockwork.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_pew": {
+    "lines": [
+     {
+      "t": "verger: That's the vestry chair. It lives in the vestry. It's got no business being sat in, in the dark, by *anybody*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "verger: I'd have to get my glasses."
@@ -469,7 +671,7 @@
     "inez: Not today."
    ],
    "provoke": [
-    "inez: There's a sixteen-year-old on that shingle."
+    "inez: There's a lad of twenty-two on that shingle."
    ],
    "flatter": [
     "inez: Steady."
@@ -482,6 +684,101 @@
    ]
   },
   "show": {
+   "f_pilot": {
+    "lines": [
+     "inez: She keeps telling me it was her. I've never had to talk somebody *out* of it before."
+    ]
+   },
+   "f_course": {
+    "lines": [
+     "inez: She keeps telling me it was her. I've never had to talk somebody *out* of it before."
+    ]
+   },
+   "f_jude": {
+    "lines": [
+     "inez: The key's on a nail. Of course it is. The whole parish knows, and nobody thought to mention it, in case I worried."
+    ]
+   },
+   "f_sack": {
+    "lines": [
+     {
+      "t": "inez: He gave it a coat. A hundred and eight steps, in the dark, with a wet sack. You'd have time to change your mind.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "f_brannock": {
+    "lines": [
+     {
+      "t": "inez: He gave it a coat. A hundred and eight steps, in the dark, with a wet sack. You'd have time to change your mind.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "f_rope": {
+    "lines": [
+     "inez: I'm five foot four. I can't reach that."
+    ]
+   },
+   "f_tea": {
+    "lines": [
+     "inez: He sat down and waited. I'd been hoping that he ran."
+    ]
+   },
+   "f_tug": {
+    "lines": [
+     "inez: \"On information.\" I'd like to meet Information. I'd like to ask it where it was at five o'clock."
+    ]
+   },
+   "f_claim": {
+    "lines": [
+     "inez: He's got the case numbers. Nobody's been below. I've had burglars less prepared than that."
+    ]
+   },
+   "f_cargo": {
+    "lines": [
+     "inez: He's got the case numbers. Nobody's been below. I've had burglars less prepared than that."
+    ]
+   },
+   "f_crisp": {
+    "lines": [
+     {
+      "t": "inez: He's scrubbed them raw. You don't scrub like that for salt.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "f_bank": {
+    "lines": [
+     "inez: Three months. It's always a letter. Nobody ever wrecks a ship over something you'd be *ashamed* to say aloud."
+    ]
+   },
+   "f_boots": {
+    "lines": [
+     "inez: I've asked to see his other boots. He said, \"What other boots?\" He's got a line round his trousers where they stop."
+    ]
+   },
+   "f_nine": {
+    "lines": [
+     {
+      "t": "inez: Don't. I've got the cat. Somebody has to have him. He's in the car.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "f_said": {
+    "lines": [
+     "inez: There's four churches. I counted them coming over. You only said two miles."
+    ]
+   },
+   "g_pew": {
+    "lines": [
+     {
+      "t": "inez: Somebody else was in there. In the dark. Sat behind him, while he rang it. And *let* him.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Bag it, and keep it dry."

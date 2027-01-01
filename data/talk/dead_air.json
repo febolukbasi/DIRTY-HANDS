@@ -204,6 +204,102 @@
      }
     ]
    },
+   "d_cold": {
+    "lines": [
+     {
+      "t": "dace: One can do wonders with the tone control.",
+      "tell": "smile_late",
+      "lie": 0.6
+     }
+    ]
+   },
+   "d_weather": {
+    "lines": [
+     {
+      "t": "dace: He never looked out of a window in his life.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ]
+   },
+   "d_almanac": {
+    "lines": [
+     {
+      "t": "dace: I don't see what the *weather*...",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "d_caller": {
+    "lines": [
+     {
+      "t": "dace: He could be short with them. It's the strain. They want such a lot.",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
+   "d_sleeves": {
+    "lines": [
+     {
+      "t": "dace: We're always throwing things out. One has to. They *pile up*.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   "d_melted": {
+    "lines": [
+     {
+      "t": "dace: We're always throwing things out. One has to. They *pile up*.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
+   "d_tea": {
+    "lines": [
+     {
+      "t": "dace: I said I'd see that he got it. One forgets. One had a programme to run.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "d_bunny": {
+    "lines": [
+     {
+      "t": "dace: Half past *eight*? He can't have been. You *heard* him. Everybody heard him.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     }
+    ]
+   },
+   "d_cord": {
+    "lines": [
+     {
+      "t": "dace: Over and under. We all do it. They teach you it the first day. You do it without thinking.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "d_switch": {
+    "lines": [
+     {
+      "t": "dace: Is it? I must have knocked it. With my sleeve.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "d_letter": {
+    "lines": [
+     {
+      "t": "dace: I knew about that. I was very pleased for him. I was going to say so.",
+      "tell": "smile_late",
+      "lie": 0.7
+     }
+    ]
+   },
    "*": {
     "lines": [
      "dace: I don't think we've time for that."
@@ -347,6 +443,69 @@
      "queenie: That's off a blank. They cut them here, for the archive. You get it everywhere, it's like Christmas trees."
     ]
    },
+   "d_cold": {
+    "lines": [
+     {
+      "t": "queenie: He was *streaming*. I did him a poultice. And then he comes on like a cello, and I thought, well, that's my mustard.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "d_almanac": {
+    "lines": [
+     "queenie: It was lovely yesterday. I did my gravel out on the steps."
+    ]
+   },
+   "d_caller": {
+    "lines": [
+     {
+      "t": "queenie: He'd never talk over Mrs Orrin. He had her birthday in his *diary*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "d_sleeves": {
+    "lines": [
+     "queenie: We write on them. We always write on them. I put a little picture, for the horses."
+    ]
+   },
+   "d_tea": {
+    "lines": [
+     {
+      "t": "queenie: I only ever give him the one biscuit. He breaks it. He hasn't broken it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "d_cord": {
+    "lines": [
+     {
+      "t": "queenie: That's nicely done. Oh. Oh, that's *nicely done*, isn't it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "d_switch": {
+    "lines": [
+     {
+      "t": "queenie: DISC? We'd no discs tonight. I was live. I was on my *knees*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "d_cuff": {
+    "lines": [
+     "queenie: I thought that was tobacco. He doesn't smoke, though. He says that it gets in the grooves."
+    ]
+   },
+   "d_letter": {
+    "lines": [
+     {
+      "t": "queenie: \"Your own producer isn't required.\" He'd have told him. He'd have done it *nicely*. He'd have got him a cake.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "queenie: I don't know what that'd sound like."
@@ -462,6 +621,64 @@
      }
     ]
    },
+   "d_cold": {
+    "lines": [
+     {
+      "t": "lorne: I counted thirty-one coughs before tea. I was keeping a little tally. I'm not proud of it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "d_weather": {
+    "lines": [
+     {
+      "t": "lorne: \"Dry, still evening.\" I've got \"rain, heavy\" in the bulletin. I thought that one of us would have to apologise. I assumed it'd be *me*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "d_almanac": {
+    "lines": [
+     {
+      "t": "lorne: \"Dry, still evening.\" I've got \"rain, heavy\" in the bulletin. I thought that one of us would have to apologise. I assumed it'd be *me*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "d_tea": {
+    "lines": [
+     "lorne: I saw that go in. I thought, that'll set him right, blast it."
+    ]
+   },
+   "d_cord": {
+    "lines": [
+     {
+      "t": "lorne: I've tripped over that. Every night. He'd say, \"Mind my flex, Percy.\"",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "d_key": {
+    "lines": [
+     "lorne: Nobody goes in the disc room. It's all Elgar."
+    ]
+   },
+   "d_bunny": {
+    "lines": [
+     {
+      "t": "lorne: Half past eight? But I was *outside*. I had my ear to the door. I heard him *breathe*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "g_pause": {
+    "lines": [
+     {
+      "t": "lorne: That's the Shorthand lot. They're very quick. I did once ask them how they do it so fast, and the gentleman said that he simply listened.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "lorne: Is that for the late bulletin?"
@@ -536,6 +753,105 @@
    ]
   },
   "show": {
+   "d_cold": {
+    "lines": [
+     "inez: Eleven handkerchiefs. I did *count* them. I used a pencil."
+    ]
+   },
+   "d_weather": {
+    "lines": [
+     "inez: I got soaked coming over. I was listening to him in the car, telling me it was dry. I thought, all right, Basil."
+    ]
+   },
+   "d_almanac": {
+    "lines": [
+     "inez: I got soaked coming over. I was listening to him in the car, telling me it was dry. I thought, all right, Basil."
+    ]
+   },
+   "d_caller": {
+    "lines": [
+     {
+      "t": "inez: My mum rings in. She'd have said the same. She'd have said, \"He wasn't *there*.\"",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "d_curl": {
+    "lines": [
+     "inez: It gets in everything. I've got some in my notebook. It's like being followed about by a very small pig."
+    ]
+   },
+   "d_cuff": {
+    "lines": [
+     "inez: It gets in everything. I've got some in my notebook. It's like being followed about by a very small pig."
+    ]
+   },
+   "d_sleeves": {
+    "lines": [
+     "inez: Four envelopes and no letters."
+    ]
+   },
+   "d_melted": {
+    "lines": [
+     "inez: I stuck a pencil in it. It's still soft. I've lost the pencil."
+    ]
+   },
+   "d_tea": {
+    "lines": [
+     "inez: A man with a throat like that doesn't leave his tea. Not hot tea, somebody *brought* him."
+    ]
+   },
+   "d_bunny": {
+    "lines": [
+     "inez: So he was dead at half past eight and he said good night at ten. I've checked that with Bunny twice. He's humming."
+    ]
+   },
+   "d_cord": {
+    "lines": [
+     {
+      "t": "inez: Somebody killed him with it, and then *tidied it up*. I couldn't do that if you paid me. I can't do it with the hose.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "d_switch": {
+    "lines": [
+     "inez: I don't know what it does. I know it's pointing at the wrong word."
+    ]
+   },
+   "d_key": {
+    "lines": [
+     "inez: He's signed for it. People will do *anything*, and then they'll sign for it."
+    ]
+   },
+   "d_script": {
+    "lines": [
+     "inez: Every quarter of an hour. I've been sat here trying to think of something that wants turning over that often. I've only got bacon."
+    ]
+   },
+   "d_letter": {
+    "lines": [
+     "inez: After eleven years. And they told him to *bring the programme*. Like a dog with a lead in its mouth."
+    ]
+   },
+   "d_queenie": {
+    "lines": [
+     "inez: Nobody saw his face. All evening. I've asked them all, and they all said, \"But I heard him.\""
+    ]
+   },
+   "d_ten": {
+    "lines": [
+     "inez: I'd never have known there was one. I'd have said, \"Ten past *what*?\""
+    ]
+   },
+   "g_pause": {
+    "lines": [
+     {
+      "t": "inez: They typed it up *before*... no. They typed it up, and they heard the join. Who listens like that?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Read it into the microphone. No. *Don't*."

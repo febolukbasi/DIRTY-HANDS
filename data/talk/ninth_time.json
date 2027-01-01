@@ -230,6 +230,110 @@
      }
     ]
    },
+   "m_callus": {
+    "lines": [
+     {
+      "t": "leonard: He trained, in secret. One doesn't like to spoil an illusion.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "m_bruise": {
+    "lines": [
+     {
+      "t": "leonard: He trained, in secret. One doesn't like to spoil an illusion.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "m_soft": {
+    "lines": [
+     {
+      "t": "leonard: I use a cream. The water's very drying.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "m_rabbit": {
+    "lines": [
+     {
+      "t": "leonard: She's fond of anybody with a lettuce.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   "m_catch": {
+    "lines": [
+     {
+      "t": "leonard: How dreadful. Jammed? Kirk's so *careful*, as a rule.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "m_wax": {
+    "lines": [
+     {
+      "t": "leonard: How dreadful. Jammed? Kirk's so *careful*, as a rule.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "m_stub": {
+    "lines": [
+     {
+      "t": "leonard: One has a candle. For the atmosphere. For the *spirit gum*.",
+      "tell": "blink",
+      "lie": 0.6
+     }
+    ]
+   },
+   "m_kirk_wax": {
+    "lines": [
+     {
+      "t": "leonard: He says that he checked it. They do always say that, don't they, afterwards?",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "m_policy": {
+    "lines": [
+     {
+      "t": "leonard: Did he? For *me*? He never said a word. How like him.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "m_offer": {
+    "lines": [
+     {
+      "t": "leonard: Somebody had to notice me eventually.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "m_debts": {
+    "lines": [
+     {
+      "t": "leonard: He lived largely. I had no idea there were so many letters in the alphabet.",
+      "tell": "lean_back",
+      "lie": 0.5
+     }
+    ]
+   },
+   "m_bow": {
+    "lines": [
+     {
+      "t": "leonard: Reflex. One picks things up. I've watched him do it a thousand times.",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
    "*": {
     "lines": [
      "leonard: I'm sure it means something. Things did, around him."
@@ -442,6 +546,90 @@
      }
     ]
    },
+   "m_poster": {
+    "lines": [
+     "lottie: They touched up his chin. He'd stand in front of it, in the street, and wait."
+    ]
+   },
+   "m_callus": {
+    "lines": [
+     {
+      "t": "lottie: That's from the cabinet. But that's... he'd have to have been doing it for *years*. He'd never done it once.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "m_bruise": {
+    "lines": [
+     {
+      "t": "lottie: That's from the cabinet. But that's... he'd have to have been doing it for *years*. He'd never done it once.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "m_soft": {
+    "lines": [
+     {
+      "t": "lottie: Leonard's? No. Leonard's hands are like a *ladder*. I've held them. I mean, to get down.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "m_rabbit": {
+    "lines": [
+     {
+      "t": "lottie: She never goes to Leonard. She *bit* Leonard. Why's she going to Leonard?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "m_catch": {
+    "lines": [
+     {
+      "t": "lottie: I was stood right there. I was pointing at it. I was *pointing* at it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "m_wax": {
+    "lines": [
+     {
+      "t": "lottie: I was stood right there. I was pointing at it. I was *pointing* at it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "m_offer": {
+    "lines": [
+     {
+      "t": "lottie: He'd have been so good. He'd got a card trick he'd never shown anyone but me.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "m_policy": {
+    "lines": [
+     "lottie: Eight *thousand*? He docked me for a sequin."
+    ]
+   },
+   "m_debts": {
+    "lines": [
+     "lottie: So that's what was in there. He told me it was a hat."
+    ]
+   },
+   "m_bow": {
+    "lines": [
+     {
+      "t": "lottie: Leonard doesn't bow. He sort of ducks. He's never bowed in his life.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "m_ring": {
+    "lines": [
+     "lottie: He never took that off. It didn't *come* off. He used to do a bit about it, with butter."
+    ]
+   },
    "*": {
     "lines": [
      "lottie: I don't know. I only hold them up."
@@ -601,6 +789,81 @@
      "kirk: Wax. Not in my dock. There's no naked flame back here, not since the pantomime."
     ]
    },
+   "m_ear": {
+    "lines": [
+     "kirk: I never look at ears. I look at feet. Actors lie with everything else."
+    ]
+   },
+   "m_poster": {
+    "lines": [
+     "kirk: I never look at ears. I look at feet. Actors lie with everything else."
+    ]
+   },
+   "m_callus": {
+    "lines": [
+     {
+      "t": "kirk: That's work, that is. That's nine shows a week in a tin box. *He* never did nine shows of anything.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "m_bruise": {
+    "lines": [
+     {
+      "t": "kirk: That's work, that is. That's nine shows a week in a tin box. *He* never did nine shows of anything.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "m_soft": {
+    "lines": [
+     "kirk: Those've never pulled a rope."
+    ]
+   },
+   "m_rabbit": {
+    "lines": [
+     "kirk: That rabbit's a better judge than the *Courier*. No offense."
+    ]
+   },
+   "m_policy": {
+    "lines": [
+     "kirk: I had him down for the coal, the gas and a tenner. I'd got as far as thinking I'd sell the otter."
+    ]
+   },
+   "m_debts": {
+    "lines": [
+     "kirk: I had him down for the coal, the gas and a tenner. I'd got as far as thinking I'd sell the otter."
+    ]
+   },
+   "m_offer": {
+    "lines": [
+     {
+      "t": "kirk: The Tivoli's a good house. Dry. I was pleased for the lad. I'd got him a card.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "m_ring": {
+    "lines": [
+     {
+      "t": "kirk: You get that off a wet hand with soap. You don't get it off a *dead* one without meaning to.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "m_row": {
+    "lines": [
+     "kirk: She threw the prop dove. I've got it down in the book. \"Dove, one, thrown.\""
+    ]
+   },
+   "m_demo": {
+    "lines": [
+     {
+      "t": "kirk: The wrong side? He's been in and out of that box a *thousand times*. He could do it in his sleep. I've seen him do it in his sleep.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "kirk: Props is next door."
@@ -695,6 +958,123 @@
    ]
   },
   "show": {
+   "m_ear": {
+    "lines": [
+     {
+      "t": "inez: I've been looking at the face. That's what he'd want, isn't it?",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "m_poster": {
+    "lines": [
+     {
+      "t": "inez: I've been looking at the face. That's what he'd want, isn't it?",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "m_callus": {
+    "lines": [
+     "inez: My brother was on the trapeze for a summer. He's still got hands like that. He keeps an eel stall."
+    ]
+   },
+   "m_bruise": {
+    "lines": [
+     "inez: My brother was on the trapeze for a summer. He's still got hands like that. He keeps an eel stall."
+    ]
+   },
+   "m_soft": {
+    "lines": [
+     "inez: I shook it. I thought, that's a very *rested* hand, for a man who works underneath."
+    ]
+   },
+   "m_rabbit": {
+    "lines": [
+     {
+      "t": "inez: I'm not putting a rabbit in the box. I'm writing it down. But I'm not putting her in the *box*.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "m_catch": {
+    "lines": [
+     "inez: It sets in cold water. So it'd be right as rain at six, and then you'd fill it."
+    ]
+   },
+   "m_wax": {
+    "lines": [
+     "inez: It sets in cold water. So it'd be right as rain at six, and then you'd fill it."
+    ]
+   },
+   "m_stub": {
+    "lines": [
+     "inez: Melted at the wrong end. I'd never have looked. I don't look at candles. I'm going to look at candles."
+    ]
+   },
+   "m_kirk_wax": {
+    "lines": [
+     "inez: \"Like a kiss.\" He's been on his own down there too long."
+    ]
+   },
+   "m_cramp": {
+    "lines": [
+     "inez: I put my hand in. I couldn't feel my ring. Bunny had his sleeves rolled up, he was having a lovely time."
+    ]
+   },
+   "m_costume": {
+    "lines": [
+     "inez: It's got a name in it. People will believe anything that's sewn on."
+    ]
+   },
+   "m_policy": {
+    "lines": [
+     "inez: He owes everybody from A to W, and the only man he's left any money to is the one in the trap."
+    ]
+   },
+   "m_debts": {
+    "lines": [
+     "inez: He owes everybody from A to W, and the only man he's left any money to is the one in the trap."
+    ]
+   },
+   "m_offer": {
+    "lines": [
+     "inez: I rang the Tivoli. They said he was shy. They said that he'd *cried*."
+    ]
+   },
+   "m_row": {
+    "lines": [
+     "inez: A stuffed one. I'd got the charge half written."
+    ]
+   },
+   "m_fire": {
+    "lines": [
+     "inez: By *postcard*."
+    ]
+   },
+   "m_demo": {
+    "lines": [
+     "inez: I've seen him in the water eight times, on the poster. That's a man who doesn't know where the door is."
+    ]
+   },
+   "m_bow": {
+    "lines": [
+     {
+      "t": "inez: I dropped it. You're welcome.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "m_ring": {
+    "lines": [
+     "inez: It's too big for a waistcoat. He keeps patting it."
+    ]
+   },
+   "m_said_wax": {
+    "lines": [
+     "inez: I hadn't told him. You hadn't. I've asked everybody here if they had. I'm enjoying asking."
+    ]
+   },
    "*": {
     "lines": [
      "inez: Go on, then. Join it to something."

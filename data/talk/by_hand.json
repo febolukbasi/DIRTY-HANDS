@@ -157,6 +157,83 @@
      }
     ]
    },
+   "y_wax": {
+    "lines": [
+     {
+      "t": "hettie: They've come up nicely. Whoever did them.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "y_real": {
+    "lines": [
+     {
+      "t": "hettie: You want to keep him in the cool. *It*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "y_ink": {
+    "lines": [
+     "hettie: It doesn't come off, violet. I should think that somebody tried. I should think they tried for an hour."
+    ]
+   },
+   "y_labels": {
+    "lines": [
+     {
+      "t": "hettie: It's a good clear hand. You'd be amazed how few people take the trouble.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "y_ledger": {
+    "lines": [
+     {
+      "t": "hettie: Every Friday. He did like to be regular.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "y_split": {
+    "lines": [
+     {
+      "t": "hettie: Ten shillings. He used to send me five. He used to go *without*, and send me five.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "y_rota": {
+    "lines": [
+     {
+      "t": "hettie: I do there, and the bank, and the Temperance. You move a jar, to dust under it. That's all it is.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "y_pym": {
+    "lines": [
+     {
+      "t": "hettie: \"A shame.\" \"Unchanged health.\" People do find such *nice* words, don't they? I get them all in here, in the end.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "y_nunn": {
+    "lines": [
+     {
+      "t": "hettie: \"A shame.\" \"Unchanged health.\" People do find such *nice* words, don't they? I get them all in here, in the end.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_fund": {
+    "lines": [
+     {
+      "t": "hettie: I wrote to her, twice. It came back, and it came back. I thought, she's moved. Then I thought, no, she just doesn't want it from *them*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "hettie: That's not been stamped."
@@ -335,6 +412,78 @@
      }
     ]
    },
+   "y_wax": {
+    "lines": [
+     "ledbetter: It's *wax*? I've been ill over that! I've been ill over a *candle*?"
+    ]
+   },
+   "y_real": {
+    "lines": [
+     {
+      "t": "ledbetter: Which of them got the... who's got it? Who's got it *now*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "y_ink": {
+    "lines": [
+     {
+      "t": "ledbetter: It's a stock ink. We all use it. It's very hard to get off.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "y_ledger": {
+    "lines": [
+     {
+      "t": "ledbetter: It's all in order. You'll not find a neater book in the ward.",
+      "tell": "lean_back",
+      "lie": 0.6
+     }
+    ]
+   },
+   "y_wick": {
+    "lines": [
+     {
+      "t": "ledbetter: The dead letter woman? She does my *floors*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "y_photo": {
+    "lines": [
+     {
+      "t": "ledbetter: The dead letter woman? She does my *floors*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "y_rota": {
+    "lines": [
+     {
+      "t": "ledbetter: She's very thorough. I've always *said* she was thorough.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "y_pym": {
+    "lines": [
+     {
+      "t": "ledbetter: Olive talks. I've told her that. I've told her she'll talk herself into trouble.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "y_nunn": {
+    "lines": [
+     {
+      "t": "ledbetter: There you are. A doctor's signed it. Who am I to argue with a doctor?",
+      "tell": "lean_forward",
+      "lie": 0.7
+     }
+    ]
+   },
    "*": {
     "lines": [
      "ledbetter: Wrong counter."
@@ -483,6 +632,56 @@
      "pym: He used to do the crossword with that. He couldn't read it. He just liked filling it in."
     ]
    },
+   "y_wax": {
+    "lines": [
+     {
+      "t": "pym: Mine was a wax one? I've been saying the Lord's Prayer at it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "y_ink": {
+    "lines": [
+     {
+      "t": "pym: It gets everywhere. I had it on a pillowcase once. I couldn't think how to explain it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "y_labels": {
+    "lines": [
+     {
+      "t": "pym: \"To one who has shaken it.\" Well, I *did*. When he took the room. He'd a very nice firm shake.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "y_ledger": {
+    "lines": [
+     {
+      "t": "pym: Three hundred and sixty. You don't count them, when it's you. It's always just *this* Friday.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "y_photo": {
+    "lines": [
+     {
+      "t": "pym: That's Mr Sedley. He'd never said that he'd a sister. He said he'd somebody he wrote to. I thought he meant a *lady*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "y_ring": {
+    "lines": [
+     "pym: I never went in there. Crispin said, \"Don't look in the cupboard, Olive.\" I've not looked in a cupboard since."
+    ]
+   },
+   "y_nunn": {
+    "lines": [
+     "pym: He came and looked round the door. He said, \"He's a good color.\""
+    ]
+   },
    "*": {
     "lines": [
      "pym: Not in front of the lodgers."
@@ -602,6 +801,65 @@
      "nunn: It's perfectly accurate. He *was* unchanged."
     ]
    },
+   "y_wax": {
+    "lines": [
+     {
+      "t": "nunn: Mine's the real one? No? I did wonder. It had rather a good expression.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "y_real": {
+    "lines": [
+     {
+      "t": "nunn: Mine's the real one? No? I did wonder. It had rather a good expression.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "y_ink": {
+    "lines": [
+     "nunn: I'd noticed that. I thought, that hand's been working."
+    ]
+   },
+   "y_split": {
+    "lines": [
+     {
+      "t": "nunn: There's my two shillings. It looks so *small*, written down.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "y_ledger": {
+    "lines": [
+     {
+      "t": "nunn: He never varied. It's a very good sign, medically.",
+      "tell": "hand_still",
+      "lie": 0.4
+     }
+    ]
+   },
+   "y_ring": {
+    "lines": [
+     {
+      "t": "nunn: Ten per cent solution, I'd say. I did tell him to change it. I mean that one *would* have to.",
+      "tell": "blink"
+     }
+    ]
+   },
+   "y_pym": {
+    "lines": [
+     {
+      "t": "nunn: His heart. I did go, you know. The first time. I did take my hat off. Nobody'll put that down.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "y_photo": {
+    "lines": [
+     "nunn: He'd got that scar when I knew him. Or *didn't* know him. I've shaken that hand more often than I've shaken my own son's."
+    ]
+   },
    "*": {
     "lines": [
      "nunn: Take two and see me in the morning."
@@ -684,6 +942,87 @@
    ]
   },
   "show": {
+   "y_wax": {
+    "lines": [
+     "inez: I put them in a row, and told a constable to pick the real one. He's gone home."
+    ]
+   },
+   "y_real": {
+    "lines": [
+     "inez: I put them in a row, and told a constable to pick the real one. He's gone home."
+    ]
+   },
+   "y_ink": {
+    "lines": [
+     {
+      "t": "inez: Just the thumb. Somebody used him like a *rubber stamp*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "y_labels": {
+    "lines": [
+     "inez: Six people open a hand at breakfast, and not one of them asks whose it is. I noticed that. Did you notice that?"
+    ]
+   },
+   "y_wick": {
+    "lines": [
+     "inez: My gran did candles. You always get a hole. I've been trying to think who'd have a mould."
+    ]
+   },
+   "y_thumb": {
+    "lines": [
+     "inez: You never said \"thumb\". I was listening for it."
+    ]
+   },
+   "y_photo": {
+    "lines": [
+     "inez: Look at his face. He's holding her up so that she can see. You can't see her feet, but you can tell."
+    ]
+   },
+   "y_ledger": {
+    "lines": [
+     "inez: People wobble. I sign for a parcel, and it's different every time. That's three hundred and sixty of the *same Friday*."
+    ]
+   },
+   "y_split": {
+    "lines": [
+     "inez: And the others two shillings each. They had a *scale*."
+    ]
+   },
+   "y_ring": {
+    "lines": [
+     "inez: I've moved the cupboard. I've smelled the cupboard. I'm never going to have a pickled onion again."
+    ]
+   },
+   "y_jar": {
+    "lines": [
+     "inez: I've moved the cupboard. I've smelled the cupboard. I'm never going to have a pickled onion again."
+    ]
+   },
+   "y_rota": {
+    "lines": [
+     "inez: So somebody's in there every week with a duster, and nobody's ever once wondered what she dusts. They never do. I've done three cases on cleaners alone."
+    ]
+   },
+   "y_pym": {
+    "lines": [
+     "inez: \"It seemed a shame.\" I've got that written on my blotter. I think it's the worst thing I've ever heard anybody say nicely."
+    ]
+   },
+   "y_nunn": {
+    "lines": [
+     "inez: \"It seemed a shame.\" I've got that written on my blotter. I think it's the worst thing I've ever heard anybody say nicely."
+    ]
+   },
+   "g_fund": {
+    "lines": [
+     {
+      "t": "inez: Harrow Ferry. Thirteen took the money, and she sent hers back. Keep that one. Put it on your wall.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Put it down and wash. In that order."

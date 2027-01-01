@@ -98,6 +98,26 @@ teague: Everybody goes down there. It's where the blanks are. {tell breath_hold}
 teague: ... That's how he wore it. {tell breath_hold}
 silas: That's how who wore it, Mr Teague?
 teague: (Nothing. For a long time.)
+> show u_figure
+teague: He's caught the mouth. {tell smile_late} I didn't think that he would. It's the hardest thing, the mouth.
+> show u_press
+teague: They always flop them. {tell eyes_away} Nobody *looks*. I've written to them about it.
+> show u_goss
+teague: Somebody must have sent it. {tell hand_still} {lie .5} It's rather well lit, for an amateur.
+> show u_photo
+teague: {tell breath_hold} It's two lamps and a sheet. ... I'd say. From looking at it.
+> show u_type
+teague: We all use that typewriter. {tell lean_back} {lie .4} It sticks for everybody.
+> show u_cellar
+teague: I don't go down there. {tell hand_still} {lie .8} It's bad for the lens.
+> show u_body
+teague: {tell swallow} I don't want to see it. {lie .6} ... Is the light still on him?
+> show u_suit
+teague: It didn't sit right on the shoulder. {tell breath_hold} On the *figure*.
+> show u_debt
+teague: Forty pounds. {tell eyes_away} He underlined it *twice*. He needn't have done it twice.
+> show u_oil
+teague: Beddoe does the locks. {tell blink} {lie .7}
 > show *
 teague: I'd have to see it in better light.
 @talk goss nerve=99 nolawyer
@@ -130,6 +150,22 @@ goss: (He goes on with the hands. He has not stopped once.)
 goss: That's not what's in front of me.
 > show u_border
 goss: That's the museum's paper. We use it for the postcards. {tell breath_hold}
+> show u_figure
+goss: I had trouble with the neck. It wasn't how a neck goes. {tell swallow} I thought that it was me.
+> show u_press
+goss: That's back to front. {tell lean_forward} Look at the parting! Forty-four years, and they want to know why I don't take a paper.
+> show u_photo
+goss: I had that propped up by my sandwich. {tell swallow} For a *week*.
+> show u_type
+goss: I thought it was her machine. It's always her machine. I've had my notice off that machine twice.
+> show u_body
+goss: Is that him? {tell breath_hold} ... I got the ears wrong.
+> show u_cellar
+goss: I've been up and down there for my wax. {tell swallow} I said good morning to that dust sheet. I thought it was Napoleon.
+> show u_suit
+goss: I had the devil of a time with that sleeve. I thought, who *made* this?
+> show u_hypo u_debt
+goss: The boy? {tell eyes_away} He came and watched me work. He stood there for two hours. I thought he was *interested*.
 > show *
 goss: I'd have to put my glasses on, and then I'd have to put the other ones on.
 @talk bevin nerve=9 lawyer="I shall telephone my brother-in-law, who is a solicitor and a disappointment."
@@ -165,6 +201,22 @@ bevin: (She looks at the tableau and folds her arms, and does not look away.)
 bevin: I've been in Margate. Ask the dog.
 > show u_body
 bevin: In my cellar. {tell breath_hold} In *my* cellar. And upstairs they're queueing.
+> show u_figure
+bevin: It's the best thing we've ever had in here. {tell swallow} I do wish I hadn't said that to the *Courier*.
+> show u_watch u_press
+bevin: I never noticed. I've had four hundred people through at ninepence, and not one of them noticed.
+> show u_photo u_border
+bevin: That's our paper. I know what it costs. I've *spoken* to him about what it costs.
+> show u_type
+bevin: That e's been broken since the Armistice. I rather like it. It looks as if it's winking.
+> show u_suit
+bevin: That's not one of ours. Ours have all got a label in. {tell lean_forward} Where did he *get* it?
+> show u_hypo
+bevin: He gets through fixer like gin. {tell lean_forward} And I've not had a postcard out of him since the first.
+> show u_debt
+bevin: Forty *pounds*? {tell swallow} I'd have given it to him. I'd have been unbearable about it, but I'd have given it to him.
+> show u_oil
+bevin: I can't get the front door oiled.
 > show *
 bevin: Put it where I can see it.
 @talk beddoe nerve=99 nolawyer
@@ -197,6 +249,22 @@ beddoe: (He straightens a rope stanchion that didn't need it.)
 beddoe: No.
 > show g_fifteen
 beddoe: That's it. That's exactly how much. {tell breath_hold} Who does that?
+> show u_figure
+beddoe: I say good morning to them all. I couldn't say it to him. {tell eyes_away} I thought it was the newness.
+> show u_watch
+beddoe: Right wrist. Yes. {tell lean_forward} I dusted it. I thought, he's a left-hander, like our Joan.
+> show u_press
+beddoe: I've pawned my clock with him! {tell breath_hold} That's *Mr Marl*. I've dusted him for a week. I never knew him, sat still.
+> show u_cellar
+beddoe: I don't like it down there. There's a chair that's been sat in, and nobody who sits.
+> show u_body u_sheet
+beddoe: I fold in thirds. {tell swallow} That's been done in half. Somebody's been coming down and having a look, and tucking him back in.
+> show u_suit
+beddoe: It smells like my nan's drawers. Orris.
+> show u_hypo
+beddoe: That's his trade, orange fingers. He had a *smoke* with them yesterday and I thought, you're shaking, lad.
+> show u_oil
+beddoe: That wasn't me. I've asked for oil. I've asked in *writing*.
 > show *
 beddoe: I'd not like to touch it.
 @talk inez
@@ -230,6 +298,36 @@ inez: Go on, then.
 inez: (She watches the figure. Everybody does. That's the trouble with it.)
 > fallback lie
 inez: Not to me.
+> show u_figure
+inez: I asked it a question. {tell eyes_away} I'd like that to stay between us.
+> show u_watch u_press
+inez: So the papers have got it backwards, and the dummy's got it right. I'm never reading the *Courier* again. I'm going to hold it up to a mirror.
+> show u_goss
+inez: He thought it was from her, and she thought it was from us. I've checked. It wasn't us. We'd never pay two guineas.
+> show u_photo
+inez: I keep looking at the hands. {tell swallow} Nobody's hands do that while they're waiting for the birdie.
+> show u_border
+inez: Every darkroom does it differently. I've got a cousin who can tell you which chemist did your holiday.
+> show u_type
+inez: We've *all* got a letter like that. Mine's the g. I've confessed to it.
+> show u_cellar
+inez: The arms are worn. I've been trying to think who'd come down here for a sit.
+> show u_body
+inez: Nine days, and all those people upstairs with their ninepences. {tell swallow} I came with my *mother*.
+> show u_suit
+inez: It's been cut for somebody else. {tell breath_hold} And let down lovely. I've smelled that before. I've had that smell in my *car*.
+> show u_hypo
+inez: All week in the dark, and nothing to show for it. That's either very bad photographs, or very good ones.
+> show u_debt
+inez: He called it in on the first. It's his eyes, that camera. I'm not excusing it. I'm only saying what it was.
+> show u_oil
+inez: One lock. In the whole building. My shoes are louder than that door.
+> show u_nine
+inez: He said nine. I said, "Nine what?" in my head. Out loud I said, "Would you like a biscuit?"
+> show u_sheet
+inez: He kept coming back to look at it. {tell eyes_away} Not at *him*. At it.
+> show g_fifteen
+inez: Somebody was in here in the night, and he moved a chair, and that's all. {tell breath_hold} The doors were barred. Check the bar. I've checked the bar. *You* check the bar.
 > show *
 inez: Label it, and keep it out of the gas light.
 @person teague Rowan Teague | tenor_quick | stand pockets

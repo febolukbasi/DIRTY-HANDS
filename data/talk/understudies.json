@@ -196,6 +196,91 @@
      "teague: (Nothing. For a long time.)"
     ]
    },
+   "u_figure": {
+    "lines": [
+     {
+      "t": "teague: He's caught the mouth. I didn't think that he would. It's the hardest thing, the mouth.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "u_press": {
+    "lines": [
+     {
+      "t": "teague: They always flop them. Nobody *looks*. I've written to them about it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "u_goss": {
+    "lines": [
+     {
+      "t": "teague: Somebody must have sent it. It's rather well lit, for an amateur.",
+      "tell": "hand_still",
+      "lie": 0.5
+     }
+    ]
+   },
+   "u_photo": {
+    "lines": [
+     {
+      "t": "teague: It's two lamps and a sheet. ... I'd say. From looking at it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "u_type": {
+    "lines": [
+     {
+      "t": "teague: We all use that typewriter. It sticks for everybody.",
+      "tell": "lean_back",
+      "lie": 0.4
+     }
+    ]
+   },
+   "u_cellar": {
+    "lines": [
+     {
+      "t": "teague: I don't go down there. It's bad for the lens.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "u_body": {
+    "lines": [
+     {
+      "t": "teague: I don't want to see it. ... Is the light still on him?",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
+   "u_suit": {
+    "lines": [
+     {
+      "t": "teague: It didn't sit right on the shoulder. On the *figure*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "u_debt": {
+    "lines": [
+     {
+      "t": "teague: Forty pounds. He underlined it *twice*. He needn't have done it twice.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "u_oil": {
+    "lines": [
+     {
+      "t": "teague: Beddoe does the locks.",
+      "tell": "blink",
+      "lie": 0.7
+     }
+    ]
+   },
    "*": {
     "lines": [
      "teague: I'd have to see it in better light."
@@ -301,6 +386,72 @@
      {
       "t": "goss: That's the museum's paper. We use it for the postcards.",
       "tell": "breath_hold"
+     }
+    ]
+   },
+   "u_figure": {
+    "lines": [
+     {
+      "t": "goss: I had trouble with the neck. It wasn't how a neck goes. I thought that it was me.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_press": {
+    "lines": [
+     {
+      "t": "goss: That's back to front. Look at the parting! Forty-four years, and they want to know why I don't take a paper.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "u_photo": {
+    "lines": [
+     {
+      "t": "goss: I had that propped up by my sandwich. For a *week*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_type": {
+    "lines": [
+     "goss: I thought it was her machine. It's always her machine. I've had my notice off that machine twice."
+    ]
+   },
+   "u_body": {
+    "lines": [
+     {
+      "t": "goss: Is that him? ... I got the ears wrong.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "u_cellar": {
+    "lines": [
+     {
+      "t": "goss: I've been up and down there for my wax. I said good morning to that dust sheet. I thought it was Napoleon.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_suit": {
+    "lines": [
+     "goss: I had the devil of a time with that sleeve. I thought, who *made* this?"
+    ]
+   },
+   "u_hypo": {
+    "lines": [
+     {
+      "t": "goss: The boy? He came and watched me work. He stood there for two hours. I thought he was *interested*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "u_debt": {
+    "lines": [
+     {
+      "t": "goss: The boy? He came and watched me work. He stood there for two hours. I thought he was *interested*.",
+      "tell": "eyes_away"
      }
     ]
    },
@@ -420,6 +571,68 @@
      }
     ]
    },
+   "u_figure": {
+    "lines": [
+     {
+      "t": "bevin: It's the best thing we've ever had in here. I do wish I hadn't said that to the *Courier*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_watch": {
+    "lines": [
+     "bevin: I never noticed. I've had four hundred people through at ninepence, and not one of them noticed."
+    ]
+   },
+   "u_press": {
+    "lines": [
+     "bevin: I never noticed. I've had four hundred people through at ninepence, and not one of them noticed."
+    ]
+   },
+   "u_photo": {
+    "lines": [
+     "bevin: That's our paper. I know what it costs. I've *spoken* to him about what it costs."
+    ]
+   },
+   "u_border": {
+    "lines": [
+     "bevin: That's our paper. I know what it costs. I've *spoken* to him about what it costs."
+    ]
+   },
+   "u_type": {
+    "lines": [
+     "bevin: That e's been broken since the Armistice. I rather like it. It looks as if it's winking."
+    ]
+   },
+   "u_suit": {
+    "lines": [
+     {
+      "t": "bevin: That's not one of ours. Ours have all got a label in. Where did he *get* it?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "u_hypo": {
+    "lines": [
+     {
+      "t": "bevin: He gets through fixer like gin. And I've not had a postcard out of him since the first.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "u_debt": {
+    "lines": [
+     {
+      "t": "bevin: Forty *pounds*? I'd have given it to him. I'd have been unbearable about it, but I'd have given it to him.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_oil": {
+    "lines": [
+     "bevin: I can't get the front door oiled."
+    ]
+   },
    "*": {
     "lines": [
      "bevin: Put it where I can see it."
@@ -515,6 +728,66 @@
       "t": "beddoe: That's it. That's exactly how much. Who does that?",
       "tell": "breath_hold"
      }
+    ]
+   },
+   "u_figure": {
+    "lines": [
+     {
+      "t": "beddoe: I say good morning to them all. I couldn't say it to him. I thought it was the newness.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "u_watch": {
+    "lines": [
+     {
+      "t": "beddoe: Right wrist. Yes. I dusted it. I thought, he's a left-hander, like our Joan.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "u_press": {
+    "lines": [
+     {
+      "t": "beddoe: I've pawned my clock with him! That's *Mr Marl*. I've dusted him for a week. I never knew him, sat still.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "u_cellar": {
+    "lines": [
+     "beddoe: I don't like it down there. There's a chair that's been sat in, and nobody who sits."
+    ]
+   },
+   "u_body": {
+    "lines": [
+     {
+      "t": "beddoe: I fold in thirds. That's been done in half. Somebody's been coming down and having a look, and tucking him back in.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_sheet": {
+    "lines": [
+     {
+      "t": "beddoe: I fold in thirds. That's been done in half. Somebody's been coming down and having a look, and tucking him back in.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_suit": {
+    "lines": [
+     "beddoe: It smells like my nan's drawers. Orris."
+    ]
+   },
+   "u_hypo": {
+    "lines": [
+     "beddoe: That's his trade, orange fingers. He had a *smoke* with them yesterday and I thought, you're shaking, lad."
+    ]
+   },
+   "u_oil": {
+    "lines": [
+     "beddoe: That wasn't me. I've asked for oil. I've asked in *writing*."
     ]
    },
    "*": {
@@ -631,6 +904,104 @@
    ]
   },
   "show": {
+   "u_figure": {
+    "lines": [
+     {
+      "t": "inez: I asked it a question. I'd like that to stay between us.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "u_watch": {
+    "lines": [
+     "inez: So the papers have got it backwards, and the dummy's got it right. I'm never reading the *Courier* again. I'm going to hold it up to a mirror."
+    ]
+   },
+   "u_press": {
+    "lines": [
+     "inez: So the papers have got it backwards, and the dummy's got it right. I'm never reading the *Courier* again. I'm going to hold it up to a mirror."
+    ]
+   },
+   "u_goss": {
+    "lines": [
+     "inez: He thought it was from her, and she thought it was from us. I've checked. It wasn't us. We'd never pay two guineas."
+    ]
+   },
+   "u_photo": {
+    "lines": [
+     {
+      "t": "inez: I keep looking at the hands. Nobody's hands do that while they're waiting for the birdie.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_border": {
+    "lines": [
+     "inez: Every darkroom does it differently. I've got a cousin who can tell you which chemist did your holiday."
+    ]
+   },
+   "u_type": {
+    "lines": [
+     "inez: We've *all* got a letter like that. Mine's the g. I've confessed to it."
+    ]
+   },
+   "u_cellar": {
+    "lines": [
+     "inez: The arms are worn. I've been trying to think who'd come down here for a sit."
+    ]
+   },
+   "u_body": {
+    "lines": [
+     {
+      "t": "inez: Nine days, and all those people upstairs with their ninepences. I came with my *mother*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "u_suit": {
+    "lines": [
+     {
+      "t": "inez: It's been cut for somebody else. And let down lovely. I've smelled that before. I've had that smell in my *car*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "u_hypo": {
+    "lines": [
+     "inez: All week in the dark, and nothing to show for it. That's either very bad photographs, or very good ones."
+    ]
+   },
+   "u_debt": {
+    "lines": [
+     "inez: He called it in on the first. It's his eyes, that camera. I'm not excusing it. I'm only saying what it was."
+    ]
+   },
+   "u_oil": {
+    "lines": [
+     "inez: One lock. In the whole building. My shoes are louder than that door."
+    ]
+   },
+   "u_nine": {
+    "lines": [
+     "inez: He said nine. I said, \"Nine what?\" in my head. Out loud I said, \"Would you like a biscuit?\""
+    ]
+   },
+   "u_sheet": {
+    "lines": [
+     {
+      "t": "inez: He kept coming back to look at it. Not at *him*. At it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "g_fifteen": {
+    "lines": [
+     {
+      "t": "inez: Somebody was in here in the night, and he moved a chair, and that's all. The doors were barred. Check the bar. I've checked the bar. *You* check the bar.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Label it, and keep it out of the gas light."

@@ -83,6 +83,24 @@ hettie: No, dear. I read letters for a living.
 hettie: I do them for the church. It's only the mould that's different. {tell hand_still}
 > show y_photo
 hettie: That was the toffee-apple year. {do set hettie_told}
+> show y_wax
+hettie: They've come up nicely. {tell eyes_away} Whoever did them.
+> show y_real
+hettie: You want to keep him in the cool. {tell swallow} *It*.
+> show y_ink
+hettie: It doesn't come off, violet. I should think that somebody tried. I should think they tried for an hour.
+> show y_labels
+hettie: It's a good clear hand. You'd be amazed how few people take the trouble. {tell smile_late}
+> show y_ledger
+hettie: Every Friday. {tell hand_still} He did like to be regular.
+> show y_split
+hettie: Ten shillings. {tell breath_hold} He used to send me five. He used to go *without*, and send me five.
+> show y_rota
+hettie: I do there, and the bank, and the Temperance. {tell eyes_away} You move a jar, to dust under it. That's all it is.
+> show y_pym y_nunn
+hettie: "A shame." {tell swallow} "Unchanged health." People do find such *nice* words, don't they? I get them all in here, in the end.
+> show g_fund
+hettie: I wrote to her, twice. It came back, and it came back. I thought, she's moved. {tell eyes_away} Then I thought, no, she just doesn't want it from *them*.
 > show *
 hettie: That's not been stamped.
 @talk ledbetter nerve=8 lawyer="I'd like that in writing. And then I'd like a solicitor to read it to me."
@@ -130,6 +148,22 @@ ledbetter: I'd need to see that countersigned.
 ledbetter: Ink. A big bottle of ink. {tell swallow} {lie .7}
 > show y_split
 ledbetter: That's a tea club. {tell hand_still} {lie .8}
+> show y_wax
+ledbetter: It's *wax*? I've been ill over that! I've been ill over a *candle*?
+> show y_real
+ledbetter: {tell breath_hold} Which of them got the... who's got it? Who's got it *now*?
+> show y_ink
+ledbetter: It's a stock ink. We all use it. {tell eyes_away} {lie .6} It's very hard to get off.
+> show y_ledger
+ledbetter: It's all in order. {tell lean_back} {lie .6} You'll not find a neater book in the ward.
+> show y_wick y_photo
+ledbetter: The dead letter woman? {tell breath_hold} She does my *floors*.
+> show y_rota
+ledbetter: She's very thorough. {tell swallow} I've always *said* she was thorough.
+> show y_pym
+ledbetter: Olive talks. {tell hand_still} I've told her that. I've told her she'll talk herself into trouble.
+> show y_nunn
+ledbetter: There you are. A doctor's signed it. {tell lean_forward} {lie .7} Who am I to argue with a doctor?
 > show *
 ledbetter: Wrong counter.
 > wrong y_ring
@@ -173,6 +207,20 @@ pym: Is that so.
 pym: Three shillings. It doesn't look like much, written down.
 > show y_real
 pym: He used to do the crossword with that. He couldn't read it. He just liked filling it in.
+> show y_wax
+pym: Mine was a wax one? {tell swallow} I've been saying the Lord's Prayer at it.
+> show y_ink
+pym: It gets everywhere. {tell eyes_away} I had it on a pillowcase once. I couldn't think how to explain it.
+> show y_labels
+pym: "To one who has shaken it." Well, I *did*. {tell breath_hold} When he took the room. He'd a very nice firm shake.
+> show y_ledger
+pym: Three hundred and sixty. {tell swallow} You don't count them, when it's you. It's always just *this* Friday.
+> show y_photo
+pym: That's Mr Sedley. {tell lean_forward} He'd never said that he'd a sister. He said he'd somebody he wrote to. I thought he meant a *lady*.
+> show y_ring
+pym: I never went in there. Crispin said, "Don't look in the cupboard, Olive." I've not looked in a cupboard since.
+> show y_nunn
+pym: He came and looked round the door. He said, "He's a good color."
 > show *
 pym: Not in front of the lodgers.
 @talk nunn nerve=8 lawyer="I shall say nothing without my union. We've got a very good union."
@@ -208,6 +256,20 @@ nunn: That's generally how the bad news starts.
 nunn: I'd want a second opinion.
 > show y_nunn
 nunn: It's perfectly accurate. He *was* unchanged.
+> show y_wax y_real
+nunn: Mine's the real one? No? {tell smile_late} I did wonder. It had rather a good expression.
+> show y_ink
+nunn: I'd noticed that. I thought, that hand's been working.
+> show y_split
+nunn: There's my two shillings. {tell eyes_away} It looks so *small*, written down.
+> show y_ledger
+nunn: He never varied. {tell hand_still} {lie .4} It's a very good sign, medically.
+> show y_ring
+nunn: Ten per cent solution, I'd say. I did tell him to change it. {tell blink} I mean that one *would* have to.
+> show y_pym
+nunn: His heart. I did go, you know. The first time. I did take my hat off. {tell swallow} Nobody'll put that down.
+> show y_photo
+nunn: He'd got that scar when I knew him. Or *didn't* know him. I've shaken that hand more often than I've shaken my own son's.
 > show *
 nunn: Take two and see me in the morning.
 @talk inez
@@ -231,6 +293,30 @@ inez: Second class.
 inez: Yes, all right. I felt it move as well. It's the damp.
 > fallback lie
 inez: Return to sender.
+> show y_wax y_real
+inez: I put them in a row, and told a constable to pick the real one. He's gone home.
+> show y_ink
+inez: Just the thumb. {tell eyes_away} Somebody used him like a *rubber stamp*.
+> show y_labels
+inez: Six people open a hand at breakfast, and not one of them asks whose it is. I noticed that. Did you notice that?
+> show y_wick
+inez: My gran did candles. You always get a hole. I've been trying to think who'd have a mould.
+> show y_thumb
+inez: You never said "thumb". I was listening for it.
+> show y_photo
+inez: Look at his face. He's holding her up so that she can see. You can't see her feet, but you can tell.
+> show y_ledger
+inez: People wobble. I sign for a parcel, and it's different every time. That's three hundred and sixty of the *same Friday*.
+> show y_split
+inez: And the others two shillings each. They had a *scale*.
+> show y_ring y_jar
+inez: I've moved the cupboard. I've smelled the cupboard. I'm never going to have a pickled onion again.
+> show y_rota
+inez: So somebody's in there every week with a duster, and nobody's ever once wondered what she dusts. They never do. I've done three cases on cleaners alone.
+> show y_pym y_nunn
+inez: "It seemed a shame." I've got that written on my blotter. I think it's the worst thing I've ever heard anybody say nicely.
+> show g_fund
+inez: Harrow Ferry. {tell breath_hold} Thirteen took the money, and she sent hers back. Keep that one. Put it on your wall.
 > show *
 inez: Put it down and wash. In that order.
 @person hettie Hettie Garland | alto_tired | clasp

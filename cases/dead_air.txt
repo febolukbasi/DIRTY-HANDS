@@ -95,6 +95,26 @@ dace: That didn't sound true. I'd do it again, and *smile*.
 dace: It's fluff. {tell hand_still} {lie .8}
 > show d_script
 dace: They're for the music. "CH." It's... charm. More charm. {tell swallow} {lie .8}
+> show d_cold
+dace: One can do wonders with the tone control. {tell smile_late} {lie .6}
+> show d_weather
+dace: He never looked out of a window in his life. {tell eyes_away} {lie .4}
+> show d_almanac
+dace: I don't see what the *weather*... {tell hand_still}
+> show d_caller
+dace: He could be short with them. {tell swallow} {lie .6} It's the strain. They want such a lot.
+> show d_sleeves d_melted
+dace: We're always throwing things out. {tell breath_hold} {lie .7} One has to. They *pile up*.
+> show d_tea
+dace: I said I'd see that he got it. {tell eyes_away} One forgets. One had a programme to run.
+> show d_bunny
+dace: Half past *eight*? {tell breath_hold} He can't have been. {lie .8} You *heard* him. Everybody heard him.
+> show d_cord
+dace: Over and under. {tell swallow} We all do it. They teach you it the first day. You do it without thinking.
+> show d_switch
+dace: Is it? {tell hand_still} {lie .7} I must have knocked it. With my sleeve.
+> show d_letter
+dace: I knew about that. {tell smile_late} {lie .7} I was very pleased for him. I was going to say so.
 > show *
 dace: I don't think we've time for that.
 > wrong d_sleeves
@@ -138,6 +158,24 @@ queenie: I make noises for a living. I know a tin tray when I hear one.
 queenie: "The lamps are very fine on the water." ... That's *last night's*. We did a run-through. I did him a seagull. {tell breath_hold}
 > show d_curl
 queenie: That's off a blank. They cut them here, for the archive. You get it everywhere, it's like Christmas trees.
+> show d_cold
+queenie: He was *streaming*. {tell lean_forward} I did him a poultice. And then he comes on like a cello, and I thought, well, that's my mustard.
+> show d_almanac
+queenie: It was lovely yesterday. I did my gravel out on the steps.
+> show d_caller
+queenie: He'd never talk over Mrs Orrin. {tell swallow} He had her birthday in his *diary*.
+> show d_sleeves
+queenie: We write on them. We always write on them. I put a little picture, for the horses.
+> show d_tea
+queenie: I only ever give him the one biscuit. He breaks it. {tell breath_hold} He hasn't broken it.
+> show d_cord
+queenie: That's nicely done. {tell swallow} Oh. Oh, that's *nicely done*, isn't it.
+> show d_switch
+queenie: DISC? {tell lean_forward} We'd no discs tonight. I was live. I was on my *knees*.
+> show d_cuff
+queenie: I thought that was tobacco. He doesn't smoke, though. He says that it gets in the grooves.
+> show d_letter
+queenie: "Your own producer isn't required." {tell breath_hold} He'd have told him. He'd have done it *nicely*. He'd have got him a cake.
 > show *
 queenie: I don't know what that'd sound like.
 @talk lorne nerve=9 lawyer="I'll read a prepared statement. Somebody will have to prepare it."
@@ -172,6 +210,20 @@ lorne: ... Vesper. ... Two-V-R. ... I'm so sorry. I can't leave them.
 lorne: I couldn't read that out. Not without a second source.
 > show d_letter
 lorne: "Your own producer isn't required." Oh, *Clement*. He keeps Basil's old scripts, you know. Under his bed. {tell worry}
+> show d_cold
+lorne: I counted thirty-one coughs before tea. I was keeping a little tally. {tell eyes_away} I'm not proud of it.
+> show d_weather d_almanac
+lorne: "Dry, still evening." {tell lean_forward} I've got "rain, heavy" in the bulletin. I thought that one of us would have to apologise. I assumed it'd be *me*.
+> show d_tea
+lorne: I saw that go in. I thought, that'll set him right, blast it.
+> show d_cord
+lorne: {tell swallow} I've tripped over that. Every night. He'd say, "Mind my flex, Percy."
+> show d_key
+lorne: Nobody goes in the disc room. It's all Elgar.
+> show d_bunny
+lorne: Half past eight? But I was *outside*. {tell breath_hold} I had my ear to the door. I heard him *breathe*.
+> show g_pause
+lorne: That's the Shorthand lot. They're very quick. {tell eyes_away} I did once ask them how they do it so fast, and the gentleman said that he simply listened.
 > show *
 lorne: Is that for the late bulletin?
 @talk inez
@@ -199,6 +251,38 @@ inez: You've a face for this.
 inez: Four seconds. That's the record, I'm told.
 > fallback lie
 inez: I'm getting some interference.
+> show d_cold
+inez: Eleven handkerchiefs. I did *count* them. I used a pencil.
+> show d_weather d_almanac
+inez: I got soaked coming over. I was listening to him in the car, telling me it was dry. I thought, all right, Basil.
+> show d_caller
+inez: My mum rings in. {tell eyes_away} She'd have said the same. She'd have said, "He wasn't *there*."
+> show d_curl d_cuff
+inez: It gets in everything. I've got some in my notebook. It's like being followed about by a very small pig.
+> show d_sleeves
+inez: Four envelopes and no letters.
+> show d_melted
+inez: I stuck a pencil in it. It's still soft. I've lost the pencil.
+> show d_tea
+inez: A man with a throat like that doesn't leave his tea. Not hot tea, somebody *brought* him.
+> show d_bunny
+inez: So he was dead at half past eight and he said good night at ten. I've checked that with Bunny twice. He's humming.
+> show d_cord
+inez: Somebody killed him with it, and then *tidied it up*. {tell swallow} I couldn't do that if you paid me. I can't do it with the hose.
+> show d_switch
+inez: I don't know what it does. I know it's pointing at the wrong word.
+> show d_key
+inez: He's signed for it. People will do *anything*, and then they'll sign for it.
+> show d_script
+inez: Every quarter of an hour. I've been sat here trying to think of something that wants turning over that often. I've only got bacon.
+> show d_letter
+inez: After eleven years. And they told him to *bring the programme*. Like a dog with a lead in its mouth.
+> show d_queenie
+inez: Nobody saw his face. All evening. I've asked them all, and they all said, "But I heard him."
+> show d_ten
+inez: I'd never have known there was one. I'd have said, "Ten past *what*?"
+> show g_pause
+inez: They typed it up *before*... no. They typed it up, and they heard the join. {tell breath_hold} Who listens like that?
 > show *
 inez: Read it into the microphone. No. *Don't*.
 @person dace Clement Dace | tenor_neat | stand

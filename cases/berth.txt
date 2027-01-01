@@ -94,6 +94,26 @@ lane: Really? That's not in the timetable.
 lane: Buttons. I couldn't say. Gloves are more my... {tell swallow}
 > show r_neck
 lane: I burn easily. {tell hand_still} {lie .6}
+> show r_count r_ticket
+lane: There's been some muddle with the tickets. {tell eyes_away} {lie .5} There generally is. So I'm told.
+> show r_star
+lane: I wouldn't know about that. {tell hand_still} {lie .7} It looks like a good clean punch.
+> show r_change
+lane: Conductors. They come and they go. {tell smile_late} {lie .6}
+> show r_legs
+lane: I've travelled a good deal. In gloves.
+> show r_minutes
+lane: One has a watch. {tell swallow} {lie .5}
+> show r_bed
+lane: I was brought up to leave a place tidy.
+> show r_coal r_cap
+lane: I've never been up that end. {tell breath_hold} {lie .9} What would I be doing up that end?
+> show r_dust
+lane: I've sensitive ears. {tell blink} {lie .7}
+> show r_mail r_note
+lane: L.S. {tell swallow} That might be anybody. That might be a *lavatory*.
+> show r_jem
+lane: He's a good lad. He wants to keep that quiet. {tell lean_forward} He could lose his place.
 > show *
 lane: You want Lost Property.
 > wrong r_ticket
@@ -133,6 +153,22 @@ firth: Which one have you read? ... No. I thought not.
 firth: Chapter end. Very effective.
 > fallback lie
 firth: Now *that* I don't believe, and I wrote "The Severed Aunt".
+> show r_count
+firth: Ten on, eleven off. {tell lean_forward} I'd never dare. My editor would say, "Odette, they can *count*."
+> show r_star
+firth: Oh, that's *lovely*. May I have that? I'll change it to a diamond.
+> show r_neck
+firth: I had that down as a scar. I'd given him a whole regiment.
+> show r_bed r_dust
+firth: I said he was too tidy. I said so. Did somebody write down that I said so?
+> show r_coal r_cap
+firth: Oh. {tell swallow} It stops being fun, doesn't it? Just like that. There's always a hat.
+> show r_buttons
+firth: I did smell wool. I thought it was the Reverend.
+> show r_note
+firth: "Will put it to him at Harrow." {tell eyes_away} They always do go and put it to them. I've had eleven people put it to them, and it's never once gone well.
+> show r_tweedy
+firth: I made it a baby. Then I made it a bomb. I'd got quite a good third act.
 > show *
 firth: Don't tell me. No, do. No, don't.
 @talk tweedy nerve=9
@@ -169,6 +205,18 @@ tweedy: Oh, it's only a small parish.
 tweedy: ... He likes lettuce.
 > fallback lie
 tweedy: I'd rather you didn't tell me that. I'd have to do something about it.
+> show r_count r_ticket
+tweedy: I bought two. {tell swallow} One for me, and one child's. I told them that he was small for his age.
+> show r_bed
+tweedy: I'm afraid mine's a disgrace. He digs.
+> show r_coal r_cap
+tweedy: Was he there? When we walked by? {tell breath_hold} I said good evening to the engine. One does. I wish I'd known to say something else.
+> show r_dust
+tweedy: He offered me his hand, and then he thought better of it. I did think that it was odd. People don't generally think better of *me*.
+> show r_mail
+tweedy: I had a letter in that. To my mother. {tell eyes_away} It only said that we'd had a good run.
+> show r_change
+tweedy: So the whistling one was *new*. I did think he didn't know where the lights were.
 > show *
 tweedy: Is it evidence? Should I not be touching it?
 @talk jem nerve=8
@@ -208,6 +256,20 @@ jem: She ticks when she cools. Hear that?
 jem: News to me.
 > show r_cap
 jem: That's Bram's. {tell breath_hold} Where was that? ... I've been stood on him. I've been stood on him since Harrow.
+> show r_coal
+jem: That's not how I left it. {tell swallow} You dig from the front. You'd never bank it up at the front. You'd be climbing over your own dinner.
+> show r_buttons
+jem: That's what clinkered my grate! {tell lean_forward} I've been at that since the bridge. I thought somebody'd had a tin.
+> show r_change
+jem: Bram always signs. He does a little line under it.
+> show r_jem
+jem: I know. {tell swallow} I *know* I was. I'm going to know it for a long time.
+> show r_dust
+jem: Conductors don't get it in their ears. You've got to be right in it, for the ears.
+> show r_note
+jem: He never told me. He said, "You keep out of the van, Thursdays." {tell breath_hold} I thought he was after the biscuits.
+> show r_star
+jem: Star's Bram's. His daughter's called that. Well, Estelle.
 > show *
 jem: Not mine. Mine'd be dirtier.
 @talk inez
@@ -233,6 +295,30 @@ inez: First class, that.
 inez: That's not steam. That's my breath.
 > fallback lie
 inez: And I'm the Flying Scotswoman.
+> show r_count r_ticket
+inez: Eleven off and ten on. I had them line up. I counted them twice, and then I made them count each other.
+> show r_star r_change
+inez: Two punches. One signature. I don't like it when the paper's short and the passengers are long.
+> show r_neck
+inez: I've got one. From the whistle. {tell eyes_away} It doesn't come off on your day off.
+> show r_legs r_minutes
+inez: I fell over twice on the way here, and the train was *stopped*.
+> show r_bed
+inez: My mother would've married him. That's not a compliment to either of them.
+> show r_coal r_jem
+inez: Somebody did that boy's job for him in the middle of the night, and did it wrong. Who offers to shovel coal?
+> show r_cap
+inez: Bunny's on his way. He's asked us to stop shovelling. {tell swallow} I'd stopped.
+> show r_buttons
+inez: They don't burn. They never think of that. I got a man once on a belt buckle.
+> show r_dust
+inez: Pink hands and black ears. I've got a nephew who washes like that.
+> show r_mail r_note
+inez: So he wrote down what he was going to do, and when, and who to. I wish they'd write it down and give it to *us*.
+> show r_tweedy
+inez: I've looked in the bag. {tell smile_late} It looked back.
+> show r_clip
+inez: "We." I've hanged men on longer words. I've never liked one better.
 > show *
 inez: And where does that change?
 @person lane Mr Lane | tenor_neat | stand

@@ -152,6 +152,80 @@
      "sparrow: He'd never go out like that. He polished them. He'd polish the *bottoms*."
     ]
    },
+   "p_nomap": {
+    "lines": [
+     {
+      "t": "sparrow: She came up the lane with the wheel. I nearly got on my bike.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "p_card": {
+    "lines": [
+     "sparrow: I never could do that one. It's i before e, and then it isn't."
+    ]
+   },
+   "p_stamps": {
+    "lines": [
+     {
+      "t": "sparrow: It's a cork from a cough mixture. I did the lettering with a pin. I'm on my ninth.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_paint": {
+    "lines": [
+     {
+      "t": "sparrow: It's only what was left in the tin. I did think it came up nice.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_maud": {
+    "lines": [
+     {
+      "t": "sparrow: Nineteen year. I didn't know that. I thought she'd just stopped. I thought people just *stopped*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "p_bunny": {
+    "lines": [
+     {
+      "t": "sparrow: So he wasn't... he wasn't waiting for me? He hadn't come out to wait for me?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "p_back": {
+    "lines": [
+     {
+      "t": "sparrow: So he wasn't... he wasn't waiting for me? He hadn't come out to wait for me?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "p_pills": {
+    "lines": [
+     "sparrow: He had them in a row. He'd say, \"That's my regiment, Mr Sparrow.\""
+    ]
+   },
+   "p_track": {
+    "lines": [
+     {
+      "t": "sparrow: I don't use a cart. I've got the bag. I did hear something in the lane, Monday night. Squeaking. I thought it was mine.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_pension": {
+    "lines": [
+     {
+      "t": "sparrow: That's not his hand. I'd know his hand. I've had nine hundred and eleven *replies*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "sparrow: It wants another penny on it."
@@ -271,6 +345,69 @@
    "p_paint": {
     "lines": [
      "rule: That's Post Office red. That's *number four*. They won't let anyone else have it. I've asked."
+    ]
+   },
+   "p_nomap": {
+    "lines": [
+     "rule: I should hope I did say so. I've said it every spring for nine years. Nobody's ever asked before."
+    ]
+   },
+   "p_sister": {
+    "lines": [
+     {
+      "t": "rule: I see. He'd have had that postmark in a second. He engraved the *dies* for the Post Office.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "p_stamps": {
+    "lines": [
+     {
+      "t": "rule: I see. He'd have had that postmark in a second. He engraved the *dies* for the Post Office.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "p_card": {
+    "lines": [
+     {
+      "t": "rule: He's spelled it wrong. All nine hundred?",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_boots": {
+    "lines": [
+     "rule: No mud. You can't get from that gate to that chair without mud. I've surveyed it."
+    ]
+   },
+   "p_track": {
+    "lines": [
+     {
+      "t": "rule: There. Three-eighths. I said three-eighths. One does like to be *met* by a thing.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_wheel": {
+    "lines": [
+     {
+      "t": "rule: There. Three-eighths. I said three-eighths. One does like to be *met* by a thing.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_maud": {
+    "lines": [
+     "rule: I remember that. He asked for the afternoon. He was back at his bench by four."
+    ]
+   },
+   "p_knew": {
+    "lines": [
+     {
+      "t": "rule: \"I engraved the plate for that ward.\" Yes. He did. He left me a blank, just there. I always thought it was a slip. He never made slips.",
+      "tell": "swallow"
+     }
     ]
    },
    "*": {
@@ -438,6 +575,87 @@
      }
     ]
    },
+   "p_bunny": {
+    "lines": [
+     {
+      "t": "grice: I'm not a doctor. He looked poorly Sunday. He always looked poorly.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "p_back": {
+    "lines": [
+     {
+      "t": "grice: I'm not a doctor. He looked poorly Sunday. He always looked poorly.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "p_pills": {
+    "lines": [
+     {
+      "t": "grice: I've not touched a thing in there. I've only aired it.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "p_sister": {
+    "lines": [
+     {
+      "t": "grice: I did wonder. He'd come back reading, with his lips going. He never got a letter *here*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "p_track": {
+    "lines": [
+     {
+      "t": "grice: There's a lot of carts. They all wobble. It's the cobbles.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "p_wheel": {
+    "lines": [
+     {
+      "t": "grice: There's a lot of carts. They all wobble. It's the cobbles.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "p_let": {
+    "lines": [
+     "grice: That's in case. You've got to be quick, with a quiet one."
+    ]
+   },
+   "p_pension": {
+    "lines": [
+     {
+      "t": "grice: He'd a bad hand. It got better.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     }
+    ]
+   },
+   "p_maud": {
+    "lines": [
+     {
+      "t": "grice: I don't read the lodgers' things. It's sad, though, isn't it? The black edge.",
+      "lie": 0.6
+     }
+    ]
+   },
+   "p_nobody": {
+    "lines": [
+     {
+      "t": "grice: There. Nobody's touched him. So there's no *harm* been done.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "grice: That's not covered in the rent."
@@ -537,6 +755,114 @@
    ]
   },
   "show": {
+   "p_nomap": {
+    "lines": [
+     "inez: She's got it written down that it isn't there. I've never before been shown proof of a *nothing*."
+    ]
+   },
+   "p_sister": {
+    "lines": [
+     {
+      "t": "inez: I read six. Then I read another six. There's a parrot. I want to know what happens to the parrot.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_card": {
+    "lines": [
+     "inez: I'd noticed the spelling. I thought it was the Argentine."
+    ]
+   },
+   "p_stamps": {
+    "lines": [
+     {
+      "t": "inez: Technically, that's forging His Majesty's mails. I'll look into it. I'll look into it for years.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_paint": {
+    "lines": [
+     {
+      "t": "inez: Technically, that's forging His Majesty's mails. I'll look into it. I'll look into it for years.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_maud": {
+    "lines": [
+     {
+      "t": "inez: So who's been... Oh. Oh, that's the saddest thing I ever heard, and there's a *parrot* in it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "p_bunny": {
+    "lines": [
+     "inez: So he's been dead since Sunday, and somebody's been moving him about like an armchair."
+    ]
+   },
+   "p_back": {
+    "lines": [
+     "inez: So he's been dead since Sunday, and somebody's been moving him about like an armchair."
+    ]
+   },
+   "p_boots": {
+    "lines": [
+     "inez: My youngest does that. Nobody does it to himself."
+    ]
+   },
+   "p_pills": {
+    "lines": [
+     "inez: That's a man who was going to get up in the morning."
+    ]
+   },
+   "p_nobody": {
+    "lines": [
+     {
+      "t": "inez: A peppermint. I don't know why it should be that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "p_track": {
+    "lines": [
+     "inez: I followed it. It goes to a gate. I'd like to see who comes out to shut it."
+    ]
+   },
+   "p_wheel": {
+    "lines": [
+     "inez: I followed it. It goes to a gate. I'd like to see who comes out to shut it."
+    ]
+   },
+   "p_let": {
+    "lines": [
+     "inez: Monday. He wasn't found until today. That's a very *forward* sort of landlord."
+    ]
+   },
+   "p_pension": {
+    "lines": [
+     "inez: He signed for his pension two days after he died. I've got an uncle who'd love to know how."
+    ]
+   },
+   "p_knot": {
+    "lines": [
+     "inez: I do a granny. Everybody I know does a granny. That's a knot with a *job*."
+    ]
+   },
+   "p_sat": {
+    "lines": [
+     "inez: I said \"found\". You said \"lying down\". He said \"up\". I'll write it all out in a row, and we'll look at it."
+    ]
+   },
+   "p_knew": {
+    "lines": [
+     {
+      "t": "inez: Give me a minute. I've got something in my eye. It's the whole of Dock Ward.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Put it with the letters. Put it *neatly*. He's got them in order."

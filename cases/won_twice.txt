@@ -84,6 +84,24 @@ bryony: That's not true, and you knew it before I did.
 bryony: That's off the club set. They're lead in the base, so they don't go over in the wind. {tell breath_hold}
 > show g_mirror
 bryony: I never knew what to do with those. He just copies me. I stopped answering and the cards kept coming. {tell worry}
+> show m_lichen
+bryony: I know. I saw it. {tell swallow} I opened the lid every spring, and told him what the winter had been like.
+> show m_pension
+bryony: I practised. {tell eyes_away} He'd a loop on his Q like a dropped rope. I've got it better than he had it, and I'm not proud of that.
+> show m_tides
+bryony: He rounded. I don't round. {tell lean_forward} There's men come home on the difference.
+> show m_letters
+bryony: I read the first one. Then I knew what the other twenty-two would say.
+> show m_cards m_better
+bryony: He'd have been so *cross*. {tell smile_late} Forty years he tried to play like that.
+> show m_sixty
+bryony: That's where I sit. After the lamp. You don't hear the sea, once there's a game on.
+> show m_tenancy
+bryony: That's the one I know by heart. Fourteen days. It took me longer than that to stop laying two cups.
+> show m_visit m_boat
+bryony: He had tea. {tell breath_hold} He sat there, and he had tea, and he said what a good clean kitchen.
+> show m_said
+bryony: I never told anybody the day. {tell hand_still} Nobody ever asked me the day.
 > show *
 bryony: Put it on the dresser, out of the damp.
 @talk kessel nerve=8 lawyer="I shall want Pryor. He's in the book, under solicitors, between the prawns and the pianos."
@@ -133,6 +151,18 @@ kessel: Resign, man.
 kessel: The fish boat stinks. Anybody would pay not to be in that book. {tell swallow} {lie .7}
 > show m_knight
 kessel: They're all alike. There's a hundred of those. {tell hand_still} {lie .8}
+> show m_lichen m_tides
+kessel: Two winters. {tell swallow} In the wet. He hated the wet.
+> show m_cards m_better
+kessel: That's the game from March. Look at that bishop. I walked about the town all night with that bishop.
+> show m_her m_sixty
+kessel: *Her?* {tell lean_forward} The girl? With the kettle?
+> show m_visit
+kessel: I signed out. It's there. I'm a tidy man. {tell hand_still} {lie .5}
+> show m_adjud
+kessel: They gave it on the pawns. {tell lean_forward} Three men who'd never won anything, in a room over a chemist's, and they gave it on the *pawns*.
+> show m_kessel
+kessel: I don't mind losing. {tell eyes_away} {lie .6} You learn a great deal from it, they say.
 > show *
 kessel: I'd want to see that adjudicated.
 > wrong m_lichen
@@ -170,6 +200,18 @@ renn: (He looks out at the water, and counts something.)
 renn: That's not in the schedule.
 > show m_pension
 renn: Eight quarters. {tell breath_hold} And better each time. I'd have given it to her, you know. If she'd asked. I'd have *fought* them.
+> show m_lichen
+renn: Is there a form for that? I don't believe there's a form for that.
+> show m_letters
+renn: Those are ours. That's our good envelope.
+> show m_tides
+renn: That's the best table on the coast. The Board's had it *copied*. {tell swallow} Who've we been copying?
+> show m_bryony
+renn: Eleven years old, she used to hold the lamp cloth for him. {tell eyes_away} I ought to have gone in, last spring. I saw the two cups, and I was relieved.
+> show m_tenancy
+renn: I didn't write it. {tell hand_still} I've only ever posted it.
+> show m_boat m_visit
+renn: That's the boatman's hand. He's honest, mostly. I'd look at the places where he's pressed hard.
 > show *
 renn: I'd have to refer that upward.
 @talk inez
@@ -198,6 +240,32 @@ inez: Your move.
 inez: Listen to that. That's what she's had for two years.
 > fallback lie
 inez: Adjudicated: nonsense.
+> show m_lichen
+inez: Bunny wants to keep the boots. I said they're evidence. He said so's he.
+> show m_pension
+inez: My signature's got worse every year since the Academy. I thought that was the job.
+> show m_tides m_bryony
+inez: So somebody's been doing the work, and doing it right, and not being paid for it. Well, that narrows it down to every woman in Vesper.
+> show m_letters
+inez: Twenty-three letters, and not one of them says "how are you".
+> show m_cards m_better
+inez: I play draughts. In draughts, if a man suddenly gets good, you look at who's standing behind him.
+> show m_sixty m_her
+inez: No second chair. I noticed that. I wasn't going to say anything.
+> show m_tenancy
+inez: Fourteen days. I've had longer than that to return a library book.
+> show m_visit m_boat
+inez: One of those is what he wrote, and one's what somebody wrote about him. I know which I'd take to a magistrate.
+> show m_knight
+inez: Keep that somewhere dry. It's been the only witness for two years.
+> show m_adjud
+inez: Nine pages. I've had murderers confess in two.
+> show m_kessel
+inez: Most people give up something they lose at. Unless it isn't the winning they're there for.
+> show m_said
+inez: I was standing behind you. I heard it too. I didn't breathe.
+> show g_mirror
+inez: Somebody played her against herself, and then got bored. Or got what he came for. {tell eyes_away} I don't like that one.
 > show *
 inez: Keep it dry.
 @person bryony Bryony Quay | alto_soft | sit stand

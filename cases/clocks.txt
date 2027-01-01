@@ -97,6 +97,26 @@ vail: It's a clock. Stopped clocks are right twice a day. {tell swallow}
 silas: This one only needed once.
 > show g_polish
 vail: I'm a tactile man. I touch the rail. {tell hand_still} {lie .6}
+> show g_lobby
+vail: It's a great pity. That's a Lorrimer. It was the only thing in the building that was paid for.
+> show g_hooked
+vail: He had his little ways. {tell eyes_away} One let him have them. They were cheaper than a rise.
+> show g_c1140 g_c115
+vail: The guests' movements are the guests' affair. {tell lean_back} I shouldn't dream of noticing.
+> show g_book
+vail: I've seen that. {tell hand_still} I may have laughed. One does laugh, at a night porter's memoirs.
+> show g_register
+vail: It's a *register*. People write in it what they'd like to be true. It's the whole charm of an hotel.
+> show g_ladder
+vail: He was always up that ladder. {tell smile_late} {lie .6} I must have told him a hundred times.
+> show g_key
+vail: Then he'd finished winding. {tell swallow} {lie .6} It was a Sunday sort of thing to be doing.
+> show g_wound
+vail: He was seventy, and it's a marble floor. {tell eyes_away} {lie .7}
+> show g_safe
+vail: {tell breath_hold} You've opened the... The guests mustn't hear the word "glass". I'd sooner that you said "fire".
+> show g_pawn
+vail: Those are a friend's. {tell blink} {lie .8} A friend with my initials.
 > show *
 vail: I'll have someone see to it.
 > wrong g_c305
@@ -136,6 +156,20 @@ countess: Continue.
 countess: One doesn't fill silences. One has people.
 > fallback lie
 countess: Fancy.
+> show g_c1140
+countess: He had it to the minute. {tell smile_late} He'd have made a shocking butler. They're never meant to be *right*.
+> show g_hooked
+countess: Up in the wire, and not a scratch on it. He'd hang up your coat like that.
+> show g_lobby g_wound
+countess: I was lying there with my eyes open. {tell swallow} I could have gone down. I thought, a countess doesn't go down.
+> show g_safe
+countess: I've had paste since 1926, love. I thought it was just me.
+> show g_rudd
+countess: That poor little man. I saw him on the stairs in his socks. He was carrying his boots as if they'd died.
+> show g_pawn
+countess: That's Lovell's, on the quay. {tell lean_forward} Ask for the back window. He'll give you twice as much if you cry.
+> show g_polish
+countess: You can't get that out. I've tried with bread. You have to wait until you don't mind it.
 > show *
 countess: I couldn't possibly say. Is it valuable?
 @talk rudd nerve=7
@@ -169,6 +203,20 @@ rudd: You wouldn't want a brush?
 rudd: I'd cry, if you left me long enough. I'm just saying.
 > fallback lie
 rudd: Was I? I might have been. It was that sort of night.
+> show g_c115
+rudd: That's me. Quarter past one. {tell swallow} That's the only time anybody's ever written down that I came in.
+> show g_hooked
+rudd: With one finger. Like you'd chuck a baby under the chin.
+> show g_register
+rudd: I put ten. {tell eyes_away} I always put ten. My wife rings up, sometimes, and asks.
+> show g_book
+rudd: He'd read me bits. He never said the names. He'd say, "A gentleman in brushes, sir, was unlucky again."
+> show g_ladder g_key
+rudd: He never went up that ladder at night. He said that the lamp made two of it, and he'd only trust one.
+> show g_safe g_pawn
+rudd: I left my watch in there. {tell breath_hold} No. No, I didn't. I lost that in March.
+> show g_countess
+rudd: She gave me an egg, once. At one in the morning. She said, "One has them sent."
 > show *
 rudd: Is it worth anything?
 @talk poole nolawyer
@@ -202,6 +250,18 @@ poole: I only type.
 silas: (He waits. He's better at it than I am.) {narr}
 > fallback lie
 poole: I see. Shall I put that down?
+> show g_lobby
+poole: Twenty past three. I did not hear it. {tell smile_late} I felt it, in the floor. I thought that it was a guest.
+> show g_hooked
+poole: He did it with great consideration. He might have left it to be found broken. He wished it to be read.
+> show g_register
+poole: I have compared it with the wall. They do not agree in any particular, except for me.
+> show g_asleep
+poole: "Like a child." People do say that. I have taken it down forty-one times, and I do not think that any of them had met one.
+> show g_polish
+poole: About three. Yes. One could have set a clock by him. One did.
+> show g_corrected
+poole: He corrected you. {tell smile_late} I have noticed that people will let almost anything stand, apart from a wrong number.
 > show *
 poole: I am not permitted an opinion. It is very restful.
 @talk inez
@@ -227,6 +287,30 @@ inez: After coffee.
 inez: Lovely.
 > fallback lie
 inez: Is that right by any of these?
+> show g_lobby
+inez: Twenty past three. Somebody broke that one. The others, somebody *minded*.
+> show g_hooked
+inez: I thought they'd all just gone at once. I've had watches do that. I've had men do that.
+> show g_c1140 g_c115 g_register
+inez: They wrote one thing, and he hung up another. I know which of them I'd have in a witness box.
+> show g_c305
+inez: Five past three. Whose door's that? {tell eyes_away} I'm only asking.
+> show g_book
+inez: "Where they can't rub it out." I've worked for five superintendents. I want that on a sampler.
+> show g_ladder g_key
+inez: So he fell off a ladder, got up, folded it, put it away, buttoned his waistcoat, and died. He was *very* tidy.
+> show g_wound
+inez: He had his back to somebody. At that hour, you only turn your back on people you call "sir".
+> show g_polish
+inez: Bunny says it doesn't wash out. He said it like a man who's tried.
+> show g_asleep g_corrected
+inez: If I'd slept like a child, I wouldn't know what time anything was. I'd know I'd been sick.
+> show g_safe g_pawn
+inez: Glass. All of it? {tell lean_back} I'm going to have to tell a dowager. I'm going to send a constable to tell a dowager.
+> show g_rudd g_countess
+inez: They're both liars. They're lying about being *poor*. I've never been able to get cross about that.
+> show g_poole
+inez: He's got a clock that doesn't go, and he keeps it dusted round, but not on. {tell eyes_away} It's probably nothing. My gran had a parrot like that.
 > show *
 inez: Put it next to something.
 @person vail Cosmo Vail | tenor_plum | clasp

@@ -163,6 +163,91 @@
      }
     ]
    },
+   "p_body": {
+    "lines": [
+     {
+      "t": "tench: I came in by the front and I went straight through. There was no lamp. I thought that he was asleep over his money. It'd be like him.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "p_coins": {
+    "lines": [
+     {
+      "t": "tench: I had to do it in the pram. It was my sister's. It's got a wheel that sings.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_book": {
+    "lines": [
+     {
+      "t": "tench: I was taught to write with the other. I was *hit* to write with the other. It didn't take.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_left": {
+    "lines": [
+     {
+      "t": "tench: I was taught to write with the other. I was *hit* to write with the other. It didn't take.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_one": {
+    "lines": [
+     {
+      "t": "tench: I can read, Mr Crane. I read that page, and I turned it over, and I did the next one.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "p_box": {
+    "lines": [
+     {
+      "t": "tench: I put back every penny of it. I'd like that written down before you write the rest.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "p_eleven": {
+    "lines": [
+     {
+      "t": "tench: You may ask me on a Sunday, and you may ask me on oath.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "p_why": {
+    "lines": [
+     {
+      "t": "tench: You may ask me on a Sunday, and you may ask me on oath.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "p_cert": {
+    "lines": [
+     {
+      "t": "tench: So that's what it was. I only knew he was frightened, and that it was about a woman. You do know, when it's a woman.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "p_said": {
+    "lines": [
+     {
+      "t": "tench: I told nobody it was four. I never told *him*. I've never in my life had a conversation with that man.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "p_night": {
+    "lines": [
+     "tench: I had my hat on. I expect that he thought I was the wash."
+    ]
+   },
    "*": {
     "lines": [
      "tench: Put it down there, I've flour on me."
@@ -348,6 +433,65 @@
      }
     ]
    },
+   "p_body": {
+    "lines": [
+     {
+      "t": "verrall: One blow. He'd have known nothing. I'm told that there was only the one.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   "p_coins": {
+    "lines": [
+     {
+      "t": "verrall: Pennies. All that *chinking*. I should imagine.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "p_book": {
+    "lines": [
+     {
+      "t": "verrall: How extraordinary. And nobody knows who?",
+      "tell": "smile_late",
+      "lie": 0.5
+     }
+    ]
+   },
+   "p_tench": {
+    "lines": [
+     {
+      "t": "verrall: She's a strong woman. I'd look at that, if I were you. I'd look at her *shoulders*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "p_cert": {
+    "lines": [
+     {
+      "t": "verrall: Where was that? ... Where *was* it?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "p_glove": {
+    "lines": [
+     {
+      "t": "verrall: There must be a dozen men in Vesper with small hands.",
+      "tell": "hand_still",
+      "lie": 0.8
+     }
+    ]
+   },
+   "p_night": {
+    "lines": [
+     {
+      "t": "verrall: The boy was there *all evening*? At the front.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "verrall: I'd want to see that in a better light, with my glasses."
@@ -472,6 +616,75 @@
      "ashby: She would. She would put it back twice and still think she'd stolen it."
     ]
    },
+   "p_body": {
+    "lines": [
+     {
+      "t": "ashby: I said a prayer for him. It took me four goes to get to the end.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_coins": {
+    "lines": [
+     {
+      "t": "ashby: She asked me for the key to the poor box. I gave it to her. I never said, \"What for?\" I ought to be braver than I am.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "p_book": {
+    "lines": [
+     {
+      "t": "ashby: That's her hand. She does my sermons out, large, so I can see them. I'd know that P anywhere.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_left": {
+    "lines": [
+     {
+      "t": "ashby: That's her hand. She does my sermons out, large, so I can see them. I'd know that P anywhere.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_tench": {
+    "lines": [
+     {
+      "t": "ashby: She said it was the oven. I said she ought to put butter on it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "p_one": {
+    "lines": [
+     {
+      "t": "ashby: She left one? She never leaves anything. She'd have had a reason, and she'd have been sorry about it, and she'd have done it anyway.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_eleven": {
+    "lines": [
+     "ashby: Since 1925. I worked it out once. It would have been a new roof."
+    ]
+   },
+   "p_cert": {
+    "lines": [
+     {
+      "t": "ashby: I buried that lady. I took the service. I remember that the coffin seemed... I thought, how *light* they get.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "g_counted": {
+    "lines": [
+     {
+      "t": "ashby: It wasn't I. A penny? I don't know why that should frighten me more than all the rest.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "ashby: I'd rather not touch it."
@@ -562,6 +775,101 @@
    ]
   },
   "show": {
+   "p_body": {
+    "lines": [
+     "inez: He let them in, and he stood there, and he had his hand on the book. I don't think that he was frightened. I don't think he had the sense."
+    ]
+   },
+   "p_coins": {
+    "lines": [
+     "inez: It took four of us to lift it. She did it on her *own*. I've told the lads to stand up when she comes in."
+    ]
+   },
+   "p_book": {
+    "lines": [
+     {
+      "t": "inez: I've got an aunt in there. Page nine. She doesn't know that I know. She doesn't know that it's paid.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_left": {
+    "lines": [
+     {
+      "t": "inez: I've got an aunt in there. Page nine. She doesn't know that I know. She doesn't know that it's paid.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "p_one": {
+    "lines": [
+     "inez: Forty get let off, and one doesn't. I'd mind that. I'd want to know what I'd *done*."
+    ]
+   },
+   "p_tench": {
+    "lines": [
+     "inez: She's got a blister, and she's looking at me as if I'm the one who ought to explain."
+    ]
+   },
+   "p_eleven": {
+    "lines": [
+     "inez: She's got a blister, and she's looking at me as if I'm the one who ought to explain."
+    ]
+   },
+   "p_box": {
+    "lines": [
+     "inez: So it's theft, technically, for about nine hours. I was never much good at technically."
+    ]
+   },
+   "p_why": {
+    "lines": [
+     "inez: She won't say. I've asked her nicely, and I've asked her the other way. I felt about six."
+    ]
+   },
+   "p_verrall": {
+    "lines": [
+     "inez: They go up. Debts go *down*, or you get your legs broken. That's not a man paying off. That's a man being *milked*."
+    ]
+   },
+   "p_cert": {
+    "lines": [
+     {
+      "t": "inez: Buried in '31, and eating whelks in '33. Well, *somebody's* in that grave. Or somebody isn't.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "p_bag": {
+    "lines": [
+     {
+      "t": "inez: They burned the wrong one. I'd have stood there and watched. It must've been such a lovely fire.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "p_glove": {
+    "lines": [
+     "inez: It doesn't fit me. I've got my father's hands."
+    ]
+   },
+   "p_said": {
+    "lines": [
+     "inez: Four times. The boy says once. I've been trying to think where you'd have to be stood, to count four. I don't like the answer. It's got a *curtain*."
+    ]
+   },
+   "p_night": {
+    "lines": [
+     "inez: He's a good lad. He gave us three descriptions of her and they were all of the hat."
+    ]
+   },
+   "g_counted": {
+    "lines": [
+     {
+      "t": "inez: Fourteen. I counted it again. He'd been dead an hour, and somebody pulled up a chair and did the *sums*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Bag it and label it, and don't lose any of it, for God's sake."

@@ -136,6 +136,79 @@
      "cosima: Lot nine? I cleaned lot nine. I said to him, this is very *fresh*. He said it had been kept out of the light."
     ]
    },
+   "a_match": {
+    "lines": [
+     "cosima: I put them side by side and went and made a cup of tea. Then I turned them both to the wall."
+    ]
+   },
+   "a_hard": {
+    "lines": [
+     "cosima: I did it eleven times. I thought it was the scraper."
+    ]
+   },
+   "a_paid": {
+    "lines": [
+     {
+      "t": "cosima: Twenty guineas. I've never had twenty guineas for anything I did on *purpose*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "a_watch": {
+    "lines": [
+     {
+      "t": "cosima: He's got everything right but the head. You'd never get a hat wrong if you were looking at the man. You'd get it wrong if you were looking at the *picture*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "a_hat": {
+    "lines": [
+     {
+      "t": "cosima: He's got everything right but the head. You'd never get a hat wrong if you were looking at the man. You'd get it wrong if you were looking at the *picture*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "a_lamp": {
+    "lines": [
+     "cosima: No oil? There'd be a stain I'd be paid forty pounds to get out."
+    ]
+   },
+   "a_corner": {
+    "lines": [
+     "cosima: That's what I said. Nobody *starts* in a corner. Not unless they've been there before."
+    ]
+   },
+   "a_sketch": {
+    "lines": [
+     {
+      "t": "cosima: Left-handed. Both. I'm left-handed. They beat it out of me, so I only do it when I'm happy.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "a_left": {
+    "lines": [
+     {
+      "t": "cosima: Left-handed. Both. I'm left-handed. They beat it out of me, so I only do it when I'm happy.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "a_hale": {
+    "lines": [
+     "cosima: So he's never *met* him? Oh, that poor idiot. It's a good arm, you know."
+    ]
+   },
+   "g_second": {
+    "lines": [
+     {
+      "t": "cosima: I didn't like the job, and I didn't like how he listened. I told him I don't do chairs. I do. I do beautiful chairs.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "cosima: Hold it up to the window. No. It doesn't say anything to me."
@@ -268,6 +341,63 @@
    "a_hard": {
     "lines": [
      "hale: Lead white, and a bit of cobalt. It'd be like *iron* by now. Is that good? Is that good for me?"
+    ]
+   },
+   "a_match": {
+    "lines": [
+     {
+      "t": "hale: It's *better* than the photograph. I don't think I'm supposed to say that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "a_rail": {
+    "lines": [
+     "hale: It wasn't there! I thought, that's nice, that breaks up the line. I nearly put it in, and then I thought, no, be *honest*."
+    ]
+   },
+   "a_joiner": {
+    "lines": [
+     "hale: It wasn't there! I thought, that's nice, that breaks up the line. I nearly put it in, and then I thought, no, be *honest*."
+    ]
+   },
+   "a_paid": {
+    "lines": [
+     {
+      "t": "hale: I bought coal. I bought a hat. I bought the mouse a bit of Stilton.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "a_watch": {
+    "lines": [
+     {
+      "t": "hale: That's when the light goes. Ten past four. Nobody'd die at ten past four just because I ran out of *light*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "a_hat": {
+    "lines": [
+     "hale: That's a seven. That's mine, in the picture. I've got a small head. It's been remarked on."
+    ]
+   },
+   "a_wound": {
+    "lines": [
+     "hale: I never put a wound. I thought that it'd be morbid."
+    ]
+   },
+   "a_corner": {
+    "lines": [
+     {
+      "t": "hale: I did sign it. It's ever so small. It's in the corner, under his shoe. That's the corner, isn't it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "a_hale": {
+    "lines": [
+     "hale: I've still got the envelope. I kept it. I thought, one day, when they do my *letters*..."
     ]
    },
    "*": {
@@ -457,6 +587,98 @@
      }
     ]
    },
+   "a_match": {
+    "lines": [
+     {
+      "t": "amory: It's quite horrible. And quite conclusive. I can't think why you're still walking about with it.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "a_rail": {
+    "lines": [
+     {
+      "t": "amory: One has things mended. I leave the stairs to Edgar. I left.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "a_joiner": {
+    "lines": [
+     {
+      "t": "amory: One has things mended. I leave the stairs to Edgar. I left.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "a_paid": {
+    "lines": [
+     {
+      "t": "amory: Twenty guineas is a great deal, for a boy like that. I wonder that he wasn't curious.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "a_watch": {
+    "lines": [
+     {
+      "t": "amory: He was a punctual man.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   },
+   "a_lamp": {
+    "lines": [
+     {
+      "t": "amory: It was dark. He fell. One needn't *diagram* it.",
+      "lie": 0.7
+     }
+    ]
+   },
+   "a_wound": {
+    "lines": [
+     {
+      "t": "amory: It was dark. He fell. One needn't *diagram* it.",
+      "lie": 0.7
+     }
+    ]
+   },
+   "a_corner": {
+    "lines": [
+     {
+      "t": "amory: It caught the light. One has an instinct.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "a_sketch": {
+    "lines": [
+     {
+      "t": "amory: Half the trade's left-handed. It's the other half you want to watch.",
+      "tell": "blink",
+      "lie": 0.6
+     }
+    ]
+   },
+   "a_left": {
+    "lines": [
+     {
+      "t": "amory: Half the trade's left-handed. It's the other half you want to watch.",
+      "tell": "blink",
+      "lie": 0.6
+     }
+    ]
+   },
+   "a_copies": {
+    "lines": [
+     {
+      "t": "amory: Where was that? ... Edgar would have his little *lists*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "amory: It has no provenance, Mr Crane."
@@ -549,6 +771,92 @@
    ]
   },
   "show": {
+   "a_match": {
+    "lines": [
+     "inez: I had the one in this hand and the other in that hand, and I got them muddled. That's when I sat down."
+    ]
+   },
+   "a_hard": {
+    "lines": [
+     "inez: Six weeks, she says. He's been dead since Thursday. I've checked my diary. It's still only a week."
+    ]
+   },
+   "a_rail": {
+    "lines": [
+     "inez: I love a tradesman. He's told us more with \"fourth up\" than that whole gallery's said since breakfast."
+    ]
+   },
+   "a_joiner": {
+    "lines": [
+     "inez: I love a tradesman. He's told us more with \"fourth up\" than that whole gallery's said since breakfast."
+    ]
+   },
+   "a_paid": {
+    "lines": [
+     "inez: He put an exclamation mark. Nobody who's planning a murder puts an exclamation mark."
+    ]
+   },
+   "a_hale": {
+    "lines": [
+     "inez: He put an exclamation mark. Nobody who's planning a murder puts an exclamation mark."
+    ]
+   },
+   "a_watch": {
+    "lines": [
+     "inez: It's going. I held it to my ear. I don't know what I was expecting. It was very *cheerful*."
+    ]
+   },
+   "a_hat": {
+    "lines": [
+     "inez: My head's seven and a quarter. I tried them all on. I'd like to be honest about that."
+    ]
+   },
+   "a_lamp": {
+    "lines": [
+     "inez: I did the floor with my handkerchief. Dry. So somebody broke a lamp that nobody'd filled."
+    ]
+   },
+   "a_wound": {
+    "lines": [
+     "inez: Stairs on the right, dent on the left. He'd have had to fall *past* himself."
+    ]
+   },
+   "a_corner": {
+    "lines": [
+     "inez: He's never looked at it, and he knows what's in the corner. I've got a sister like that about the biscuit tin."
+    ]
+   },
+   "a_said": {
+    "lines": [
+     "inez: He's never looked at it, and he knows what's in the corner. I've got a sister like that about the biscuit tin."
+    ]
+   },
+   "a_sketch": {
+    "lines": [
+     "inez: Same lean. I'd like to hand him a pencil, and not say why."
+    ]
+   },
+   "a_left": {
+    "lines": [
+     "inez: Same lean. I'd like to hand him a pencil, and not say why."
+    ]
+   },
+   "a_copies": {
+    "lines": [
+     {
+      "t": "inez: \"Ask him Thursday.\" He did, then.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_second": {
+    "lines": [
+     {
+      "t": "inez: A lady seated, and an empty chair. When was this? What did he *sound* like? ... No. I know. She said. He didn't. He listened.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Put it with the others. And don't lean on the cardinal."

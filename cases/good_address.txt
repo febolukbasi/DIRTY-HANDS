@@ -83,6 +83,24 @@ sparrow: ... Is it "i" before "e"? {tell breath_hold} Three years. He never *sai
 sparrow: (He reads it. He reads it again. He folds it up, and puts it in his bag, in the place for the first delivery.) {tell breath_hold} {do set gave_letter}
 > show p_boots
 sparrow: He'd never go out like that. He polished them. He'd polish the *bottoms*.
+> show p_nomap
+sparrow: She came up the lane with the wheel. {tell swallow} I nearly got on my bike.
+> show p_card
+sparrow: I never could do that one. It's i before e, and then it isn't.
+> show p_stamps
+sparrow: It's a cork from a cough mixture. {tell smile_late} I did the lettering with a pin. I'm on my ninth.
+> show p_paint
+sparrow: It's only what was left in the tin. {tell eyes_away} I did think it came up nice.
+> show p_maud
+sparrow: Nineteen year. {tell breath_hold} I didn't know that. I thought she'd just stopped. I thought people just *stopped*.
+> show p_bunny p_back
+sparrow: So he wasn't... he wasn't waiting for me? {tell swallow} He hadn't come out to wait for me?
+> show p_pills
+sparrow: He had them in a row. He'd say, "That's my regiment, Mr Sparrow."
+> show p_track
+sparrow: I don't use a cart. I've got the bag. {tell eyes_away} I did hear something in the lane, Monday night. Squeaking. I thought it was mine.
+> show p_pension
+sparrow: That's not his hand. {tell lean_forward} I'd know his hand. I've had nine hundred and eleven *replies*.
 > show *
 sparrow: It wants another penny on it.
 @talk rule nerve=99 nolawyer
@@ -120,6 +138,20 @@ rule: Eleven feet. By nineteen.
 rule: That's not to scale.
 > show p_paint
 rule: That's Post Office red. That's *number four*. They won't let anyone else have it. I've asked.
+> show p_nomap
+rule: I should hope I did say so. I've said it every spring for nine years. Nobody's ever asked before.
+> show p_sister p_stamps
+rule: I see. {tell breath_hold} He'd have had that postmark in a second. He engraved the *dies* for the Post Office.
+> show p_card
+rule: He's spelled it wrong. {tell smile_late} All nine hundred?
+> show p_boots
+rule: No mud. You can't get from that gate to that chair without mud. I've surveyed it.
+> show p_track p_wheel
+rule: There. Three-eighths. I said three-eighths. {tell smile_late} One does like to be *met* by a thing.
+> show p_maud
+rule: I remember that. He asked for the afternoon. He was back at his bench by four.
+> show p_knew
+rule: {tell swallow} "I engraved the plate for that ward." Yes. He did. He left me a blank, just there. I always thought it was a slip. He never made slips.
 > show *
 rule: I'd need a grid reference.
 @talk grice nerve=8 lawyer="I've a cousin who's a solicitor. He's in number six. He's behind."
@@ -167,6 +199,22 @@ grice: I've had that one off a tenor.
 grice: Everybody ties it like that. If they've been on the carts. {tell swallow}
 > show p_boots
 grice: He was in a hurry. {tell hand_still} {lie .8}
+> show p_bunny p_back
+grice: I'm not a doctor. {tell lean_back} He looked poorly Sunday. He always looked poorly.
+> show p_pills
+grice: I've not touched a thing in there. {tell eyes_away} {lie .6} I've only aired it.
+> show p_sister
+grice: I did wonder. He'd come back reading, with his lips going. {tell hand_still} He never got a letter *here*.
+> show p_track p_wheel
+grice: There's a lot of carts. {tell swallow} {lie .7} They all wobble. It's the cobbles.
+> show p_let
+grice: That's in case. You've got to be quick, with a quiet one.
+> show p_pension
+grice: He'd a bad hand. {tell breath_hold} {lie .8} It got better.
+> show p_maud
+grice: I don't read the lodgers' things. {lie .6} It's sad, though, isn't it? The black edge.
+> show p_nobody
+grice: There. Nobody's touched him. {tell lean_forward} So there's no *harm* been done.
 > show *
 grice: That's not covered in the rent.
 > wrong p_let
@@ -201,6 +249,36 @@ inez: It'll have gone to the wrong house.
 inez: I had a pen friend, once. She was my aunt.
 > fallback lie
 inez: Insufficient postage.
+> show p_nomap
+inez: She's got it written down that it isn't there. I've never before been shown proof of a *nothing*.
+> show p_sister
+inez: I read six. {tell eyes_away} Then I read another six. There's a parrot. I want to know what happens to the parrot.
+> show p_card
+inez: I'd noticed the spelling. I thought it was the Argentine.
+> show p_stamps p_paint
+inez: Technically, that's forging His Majesty's mails. {tell eyes_away} I'll look into it. I'll look into it for years.
+> show p_maud
+inez: So who's been... Oh. {tell breath_hold} Oh, that's the saddest thing I ever heard, and there's a *parrot* in it.
+> show p_bunny p_back
+inez: So he's been dead since Sunday, and somebody's been moving him about like an armchair.
+> show p_boots
+inez: My youngest does that. Nobody does it to himself.
+> show p_pills
+inez: That's a man who was going to get up in the morning.
+> show p_nobody
+inez: A peppermint. {tell swallow} I don't know why it should be that.
+> show p_track p_wheel
+inez: I followed it. It goes to a gate. I'd like to see who comes out to shut it.
+> show p_let
+inez: Monday. He wasn't found until today. That's a very *forward* sort of landlord.
+> show p_pension
+inez: He signed for his pension two days after he died. I've got an uncle who'd love to know how.
+> show p_knot
+inez: I do a granny. Everybody I know does a granny. That's a knot with a *job*.
+> show p_sat
+inez: I said "found". You said "lying down". He said "up". I'll write it all out in a row, and we'll look at it.
+> show p_knew
+inez: {tell swallow} Give me a minute. I've got something in my eye. It's the whole of Dock Ward.
 > show *
 inez: Put it with the letters. Put it *neatly*. He's got them in order.
 @person sparrow Tom Sparrow | tenor_quick | clasp

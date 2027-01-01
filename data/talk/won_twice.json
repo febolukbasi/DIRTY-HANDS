@@ -144,6 +144,85 @@
      }
     ]
    },
+   "m_lichen": {
+    "lines": [
+     {
+      "t": "bryony: I know. I saw it. I opened the lid every spring, and told him what the winter had been like.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "m_pension": {
+    "lines": [
+     {
+      "t": "bryony: I practised. He'd a loop on his Q like a dropped rope. I've got it better than he had it, and I'm not proud of that.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "m_tides": {
+    "lines": [
+     {
+      "t": "bryony: He rounded. I don't round. There's men come home on the difference.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "m_letters": {
+    "lines": [
+     "bryony: I read the first one. Then I knew what the other twenty-two would say."
+    ]
+   },
+   "m_cards": {
+    "lines": [
+     {
+      "t": "bryony: He'd have been so *cross*. Forty years he tried to play like that.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "m_better": {
+    "lines": [
+     {
+      "t": "bryony: He'd have been so *cross*. Forty years he tried to play like that.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "m_sixty": {
+    "lines": [
+     "bryony: That's where I sit. After the lamp. You don't hear the sea, once there's a game on."
+    ]
+   },
+   "m_tenancy": {
+    "lines": [
+     "bryony: That's the one I know by heart. Fourteen days. It took me longer than that to stop laying two cups."
+    ]
+   },
+   "m_visit": {
+    "lines": [
+     {
+      "t": "bryony: He had tea. He sat there, and he had tea, and he said what a good clean kitchen.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "m_boat": {
+    "lines": [
+     {
+      "t": "bryony: He had tea. He sat there, and he had tea, and he said what a good clean kitchen.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "m_said": {
+    "lines": [
+     {
+      "t": "bryony: I never told anybody the day. Nobody ever asked me the day.",
+      "tell": "hand_still"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "bryony: Put it on the dresser, out of the damp."
@@ -329,6 +408,74 @@
      }
     ]
    },
+   "m_lichen": {
+    "lines": [
+     {
+      "t": "kessel: Two winters. In the wet. He hated the wet.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "m_tides": {
+    "lines": [
+     {
+      "t": "kessel: Two winters. In the wet. He hated the wet.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "m_cards": {
+    "lines": [
+     "kessel: That's the game from March. Look at that bishop. I walked about the town all night with that bishop."
+    ]
+   },
+   "m_better": {
+    "lines": [
+     "kessel: That's the game from March. Look at that bishop. I walked about the town all night with that bishop."
+    ]
+   },
+   "m_her": {
+    "lines": [
+     {
+      "t": "kessel: *Her?* The girl? With the kettle?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "m_sixty": {
+    "lines": [
+     {
+      "t": "kessel: *Her?* The girl? With the kettle?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "m_visit": {
+    "lines": [
+     {
+      "t": "kessel: I signed out. It's there. I'm a tidy man.",
+      "tell": "hand_still",
+      "lie": 0.5
+     }
+    ]
+   },
+   "m_adjud": {
+    "lines": [
+     {
+      "t": "kessel: They gave it on the pawns. Three men who'd never won anything, in a room over a chemist's, and they gave it on the *pawns*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "m_kessel": {
+    "lines": [
+     {
+      "t": "kessel: I don't mind losing. You learn a great deal from it, they say.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
    "*": {
     "lines": [
      "kessel: I'd want to see that adjudicated."
@@ -452,6 +599,50 @@
      }
     ]
    },
+   "m_lichen": {
+    "lines": [
+     "renn: Is there a form for that? I don't believe there's a form for that."
+    ]
+   },
+   "m_letters": {
+    "lines": [
+     "renn: Those are ours. That's our good envelope."
+    ]
+   },
+   "m_tides": {
+    "lines": [
+     {
+      "t": "renn: That's the best table on the coast. The Board's had it *copied*. Who've we been copying?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "m_bryony": {
+    "lines": [
+     {
+      "t": "renn: Eleven years old, she used to hold the lamp cloth for him. I ought to have gone in, last spring. I saw the two cups, and I was relieved.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "m_tenancy": {
+    "lines": [
+     {
+      "t": "renn: I didn't write it. I've only ever posted it.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "m_boat": {
+    "lines": [
+     "renn: That's the boatman's hand. He's honest, mostly. I'd look at the places where he's pressed hard."
+    ]
+   },
+   "m_visit": {
+    "lines": [
+     "renn: That's the boatman's hand. He's honest, mostly. I'd look at the places where he's pressed hard."
+    ]
+   },
    "*": {
     "lines": [
      "renn: I'd have to refer that upward."
@@ -530,6 +721,94 @@
    ]
   },
   "show": {
+   "m_lichen": {
+    "lines": [
+     "inez: Bunny wants to keep the boots. I said they're evidence. He said so's he."
+    ]
+   },
+   "m_pension": {
+    "lines": [
+     "inez: My signature's got worse every year since the Academy. I thought that was the job."
+    ]
+   },
+   "m_tides": {
+    "lines": [
+     "inez: So somebody's been doing the work, and doing it right, and not being paid for it. Well, that narrows it down to every woman in Vesper."
+    ]
+   },
+   "m_bryony": {
+    "lines": [
+     "inez: So somebody's been doing the work, and doing it right, and not being paid for it. Well, that narrows it down to every woman in Vesper."
+    ]
+   },
+   "m_letters": {
+    "lines": [
+     "inez: Twenty-three letters, and not one of them says \"how are you\"."
+    ]
+   },
+   "m_cards": {
+    "lines": [
+     "inez: I play draughts. In draughts, if a man suddenly gets good, you look at who's standing behind him."
+    ]
+   },
+   "m_better": {
+    "lines": [
+     "inez: I play draughts. In draughts, if a man suddenly gets good, you look at who's standing behind him."
+    ]
+   },
+   "m_sixty": {
+    "lines": [
+     "inez: No second chair. I noticed that. I wasn't going to say anything."
+    ]
+   },
+   "m_her": {
+    "lines": [
+     "inez: No second chair. I noticed that. I wasn't going to say anything."
+    ]
+   },
+   "m_tenancy": {
+    "lines": [
+     "inez: Fourteen days. I've had longer than that to return a library book."
+    ]
+   },
+   "m_visit": {
+    "lines": [
+     "inez: One of those is what he wrote, and one's what somebody wrote about him. I know which I'd take to a magistrate."
+    ]
+   },
+   "m_boat": {
+    "lines": [
+     "inez: One of those is what he wrote, and one's what somebody wrote about him. I know which I'd take to a magistrate."
+    ]
+   },
+   "m_knight": {
+    "lines": [
+     "inez: Keep that somewhere dry. It's been the only witness for two years."
+    ]
+   },
+   "m_adjud": {
+    "lines": [
+     "inez: Nine pages. I've had murderers confess in two."
+    ]
+   },
+   "m_kessel": {
+    "lines": [
+     "inez: Most people give up something they lose at. Unless it isn't the winning they're there for."
+    ]
+   },
+   "m_said": {
+    "lines": [
+     "inez: I was standing behind you. I heard it too. I didn't breathe."
+    ]
+   },
+   "g_mirror": {
+    "lines": [
+     {
+      "t": "inez: Somebody played her against herself, and then got bored. Or got what he came for. I don't like that one.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Keep it dry."

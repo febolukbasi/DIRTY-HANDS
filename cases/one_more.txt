@@ -81,6 +81,26 @@ hallam: (She lets me have it. She's got eighty years' practice.) {narr}
 hallam: How nice.
 > show o_accounts
 hallam: I've a very good hand for my age. {tell eyes_away} {lie .7}
+> show o_five o_four
+hallam: My late husband was forever adding things. {tell smile_late} {lie .4} One loses count of a husband's windows.
+> show o_curtain
+hallam: There's a draught. {tell eyes_away} {lie .4} It's a very well-read draught.
+> show o_paper
+hallam: I chose that pattern. I hadn't thought of it as *difficult*. {tell hand_still}
+> show o_warm o_scrape
+hallam: It's the sermons. They were always rather heated.
+> show o_tray
+hallam: I eat twice. {tell smile_late} {lie .4} At my age one forgets, and it would be wasteful not to.
+> show o_books
+hallam: I'm a slow reader, and a quick returner.
+> show o_letter
+hallam: She writes a good plain hand, doesn't she? {tell swallow} I taught her to address an envelope.
+> show o_bruise
+hallam: I saw that on the day. {tell eyes_away} I said, "What pretty gloves." I've had two years to think of something better.
+> show o_edwin
+hallam: He was the sweetest little boy, Mr Crane. {tell swallow} People say that as if it helped.
+> show o_search o_edwin_wants
+hallam: I signed where he pointed. And then I thought, well, if they send a *clever* one...
 > show *
 hallam: I haven't my glasses.
 @talk edwin nerve=8 lawyer="I'm a solicitor, Mr Crane. I'll be representing me."
@@ -127,6 +147,24 @@ edwin: You've a very unpleasant way of listening.
 edwin: Is that so?
 > show o_bruise
 edwin: She bruises. She's always... she's that sort of skin. {tell breath_hold}
+> show o_five o_four
+edwin: Four. {tell lean_forward} Five? Say that again. Say it slowly.
+> show o_tray
+edwin: There. *There*. {tell lean_forward} You see? I'm not imagining it.
+> show o_books
+edwin: My mother doesn't read. She holds a book up and listens.
+> show o_paper o_warm o_scrape
+edwin: Where's that? {tell lean_forward} Which landing? Show me where.
+> show o_curtain
+edwin: I've seen that. From the drive. {tell breath_hold} I thought it was the light.
+> show o_accounts
+edwin: That's a seven with a bar through. {tell breath_hold} *She* does that. She started doing that in France.
+> show o_letter
+edwin: I've read that a great many times. {tell hand_still} I never turned it over.
+> show o_edwin
+edwin: It's an old house. Things stick. {tell hand_still} {lie .7}
+> show o_search
+edwin: That's a private matter. {tell lean_back} A man's allowed to look for his own wife.
 > show *
 edwin: That's a household matter.
 @talk dora nerve=9
@@ -168,6 +206,26 @@ dora: It's only beeswax.
 dora: You'll want to get on.
 > fallback lie
 dora: I'm sure I couldn't say.
+> show o_five o_four
+dora: I do the front step and the grates. I don't do *sums*.
+> show o_paper
+dora: It wants a good eye, that pattern. {tell eyes_away} It's birds. It took me till four in the morning to get the birds to fly the same way.
+> show o_warm
+dora: I keep the hot bottles behind there. {lie .4} For the sermons.
+> show o_scrape
+dora: That's the sweeping. {tell hand_still} {lie .5} I sweep in circles.
+> show o_tray
+dora: I told you. I eat. {lie .4}
+> show o_books
+dora: I've read all of them. {tell smile_late} Ask me one. Go on. No, don't.
+> show o_plaster
+dora: My own bedroom ceiling came down. {lie .4} Two years ago. In the night. Very quietly.
+> show o_bruise
+dora: I took them gloves off her, that evening. {tell swallow} I've not got a word for it. I've got a trowel.
+> show o_edwin
+dora: I oiled that lock. It doesn't stick. It's never stuck.
+> show o_cat
+dora: ... It comes and goes. {tell blink}
 > show *
 dora: I'll put that back where it goes, shall I?
 > wrong o_tray
@@ -206,6 +264,20 @@ clara: I've got very good at sums.
 clara: It's a nice quiet, this. I picked it.
 > fallback lie
 clara: You needn't. I've heard the good ones.
+> show o_curtain
+clara: I know. I do know. But it was the first dry day for a week, and you'd got such a silly hat on.
+> show o_tray o_cat
+clara: Dora has never told a good lie in her life. She's had to do it with pastry.
+> show o_accounts
+clara: They were eleven years behind. He'd been paying the coal merchant twice, and the coal merchant was too embarrassed to say.
+> show o_letter
+clara: I posted it from Harrow, and came home on the next tram. {tell smile_late} It's the only crime I've ever done. I was sick with pride.
+> show o_bruise
+clara: The left one. {tell eyes_away} It tells me when it's going to rain.
+> show o_edwin
+clara: It was a good door. {tell breath_hold} I was behind it.
+> show o_books
+clara: I've done the whole of the top shelf. I'm frightened of what happens when I get to the railway timetables.
 > show *
 clara: You can keep it. It's one less thing to dust.
 @talk inez
@@ -231,6 +303,26 @@ inez: Mm.
 inez: Did you hear that? Upstairs. ... No. Nor did I.
 > fallback lie
 inez: All right.
+> show o_five o_four
+inez: I've counted it from the lawn, and I've counted it from the landing, and I've sat down in the hall and had a word with myself.
+> show o_curtain
+inez: Somebody's nosy. I like them already.
+> show o_paper o_scrape o_warm
+inez: That's somebody's good work. I don't want to spoil it. {tell eyes_away} I'd *knock*.
+> show o_tray o_cat
+inez: No saucer, no hair, no mouse. That's the tidiest cat in Vesper.
+> show o_books o_accounts
+inez: So she's robbing them of bread, and she's paying for the roof. We've got it down as theft. I'm going to need a smaller word.
+> show o_letter
+inez: I had a letter like that off my sister. I knew where she was. You always know. It's whether they want you to.
+> show o_edwin
+inez: I looked at that lock. {tell hand_still} I looked at which side the paint's gone.
+> show o_plaster
+inez: Two years dry. That's the same two years as everything else in this house.
+> show o_bruise
+inez: I've got a drawer of photographs like that. They've all got lovely gloves.
+> show o_search o_edwin_wants
+inez: He couldn't find her with a detective, so he sent for the police, and the police sent you. {tell lean_back} I don't care for being somebody's second detective.
 > show *
 inez: What's that when it's at home?
 @person hallam Augusta Hallam | alto_grand | sit

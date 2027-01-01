@@ -116,6 +116,66 @@
      }
     ]
    },
+   "e_mark": {
+    "lines": [
+     {
+      "t": "bream: That's me. W.B. I did the B twice. She said it looked like an 8.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "e_nick": {
+    "lines": [
+     {
+      "t": "bream: That's the clam. It wasn't a clam. It was Whitby.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "e_burgled": {
+    "lines": [
+     "bream: I thought that was *nice*, that note. I kept it on the mantelpiece. I showed it to the milkman."
+    ]
+   },
+   "e_sorry": {
+    "lines": [
+     "bream: I thought that was *nice*, that note. I kept it on the mantelpiece. I showed it to the milkman."
+    ]
+   },
+   "e_seal": {
+    "lines": [
+     {
+      "t": "bream: They broke it with a butter knife. I did wince.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "e_readback": {
+    "lines": [
+     {
+      "t": "bream: But he couldn't have... I was there. I was sat there. I thought, that's funny, mine's got one of those. And then I had a sandwich.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "e_ransome": {
+    "lines": [
+     "bream: She does my crossword, when I've got stuck. She doesn't ask."
+    ]
+   },
+   "e_dolly": {
+    "lines": [
+     "bream: She smiled at me, the first day. I thought, oh, you poor girl, you think that's allowed."
+    ]
+   },
+   "e_pledge": {
+    "lines": [
+     {
+      "t": "bream: I pawned my lathe there, when Edie was ill. He gave me more than it was worth. He wrote down her birthday.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "bream: I couldn't say, sir. I only do edges."
@@ -230,6 +290,68 @@
    "e_readback": {
     "lines": [
      "ransome: He said that *Tuesday*? ... I was looking straight at him. I wrote down his cufflinks."
+    ]
+   },
+   "e_nick": {
+    "lines": [
+     "ransome: Let's see. Well, it's small, isn't it? You'd want to know it was there."
+    ]
+   },
+   "e_mark": {
+    "lines": [
+     "ransome: Let's see. Well, it's small, isn't it? You'd want to know it was there."
+    ]
+   },
+   "e_seal": {
+    "lines": [
+     "ransome: It was ever so dull, the seal. He held it up like a christening."
+    ]
+   },
+   "e_burgled": {
+    "lines": [
+     "ransome: He never said! Eleven days I've sat by that man. He told me about his *knees*."
+    ]
+   },
+   "e_parcel": {
+    "lines": [
+     "ransome: He never said! Eleven days I've sat by that man. He told me about his *knees*."
+    ]
+   },
+   "e_sorry": {
+    "lines": [
+     "ransome: That's nice paper to apologise on. We had that at the bank. Before the bank."
+    ]
+   },
+   "e_tape": {
+    "lines": [
+     {
+      "t": "ransome: I've a drawer full of that at home. My brother's a solicitor's clerk. He's always been light-fingered with a ribbon.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "e_brief": {
+    "lines": [
+     {
+      "t": "ransome: I've a drawer full of that at home. My brother's a solicitor's clerk. He's always been light-fingered with a ribbon.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "e_dolly": {
+    "lines": [
+     {
+      "t": "ransome: Nobody told *us* that. Eleven days, and nobody thought we'd like to know that?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "e_pledge": {
+    "lines": [
+     {
+      "t": "ransome: Nobody told *us* that. Eleven days, and nobody thought we'd like to know that?",
+      "tell": "lean_forward"
+     }
     ]
    },
    "*": {
@@ -347,6 +469,58 @@
    "e_pledge": {
     "lines": [
      "dolly: That's his writing. S.R. He always laughed when he did that page."
+    ]
+   },
+   "e_mark": {
+    "lines": [
+     {
+      "t": "dolly: That's the one. I didn't look at it, much. I looked at him.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "e_nick": {
+    "lines": [
+     {
+      "t": "dolly: That's the one. I didn't look at it, much. I looked at him.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "e_seal": {
+    "lines": [
+     "dolly: They let me see it, the first day, in its parcel. It looked like somebody's lunch."
+    ]
+   },
+   "e_dolly": {
+    "lines": [
+     {
+      "t": "dolly: I *did* say. I said it to the constable and I said it to Mr Rusk. I didn't know how many times you had to.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "e_brief": {
+    "lines": [
+     "dolly: He's got my whole life in that. It's not very thick, is it?"
+    ]
+   },
+   "e_tape": {
+    "lines": [
+     "dolly: He's got my whole life in that. It's not very thick, is it?"
+    ]
+   },
+   "e_readback": {
+    "lines": [
+     "dolly: He's good at remembering things, Mr Rusk. He remembered I take sugar."
+    ]
+   },
+   "e_sorry": {
+    "lines": [
+     {
+      "t": "dolly: Well, that's manners. That's more than I've had.",
+      "tell": "eyes_away"
+     }
     ]
    },
    "*": {
@@ -526,6 +700,67 @@
      }
     ]
    },
+   "e_mark": {
+    "lines": [
+     {
+      "t": "rusk: One knife's very like another. That's rather the case for the defence.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "e_nick": {
+    "lines": [
+     {
+      "t": "rusk: One knife's very like another. That's rather the case for the defence.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "e_burgled": {
+    "lines": [
+     "rusk: A burglar with a conscience. How refreshing. I've defended dozens, and they've never had so much as a stamp."
+    ]
+   },
+   "e_parcel": {
+    "lines": [
+     "rusk: A burglar with a conscience. How refreshing. I've defended dozens, and they've never had so much as a stamp."
+    ]
+   },
+   "e_seal": {
+    "lines": [
+     {
+      "t": "rusk: Yes, yes. Thursday. I was there. I rather enjoyed the gasp.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "e_sorry": {
+    "lines": [
+     {
+      "t": "rusk: Foolscap. Half of Vesper's written on foolscap.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "e_dolly": {
+    "lines": [
+     {
+      "t": "rusk: My client is confused. I've told her so, several times.",
+      "tell": "lean_forward",
+      "lie": 0.7
+     }
+    ]
+   },
+   "e_ransome": {
+    "lines": [
+     {
+      "t": "rusk: A juror's notes? You shouldn't have read those. *I* shouldn't have read those. What does she say about me?",
+      "tell": "smile_late"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "rusk: Inadmissible. I say that in my sleep."
@@ -633,6 +868,42 @@
    ]
   },
   "show": {
+   "e_readback": {
+    "lines": [
+     "poole: Page eighty-eight, line eleven. I remember thinking that it was a very particular sort of knife, for an anyone."
+    ]
+   },
+   "e_seal": {
+    "lines": [
+     "poole: Page one hundred and thirty-one. I had ruled the line in red beforehand. One likes to be ready."
+    ]
+   },
+   "e_ransome": {
+    "lines": [
+     "poole: She is a sound witness. She has put \"goes on\". I am not permitted to put \"goes on\"."
+    ]
+   },
+   "e_sorry": {
+    "lines": [
+     {
+      "t": "poole: That is court stock. There are four people in this building who sign for it. I am one. I have never apologised on it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "e_ninth": {
+    "lines": [
+     "poole: \"The ninth.\" Yes. I should be glad to take that down, if you would both say it again."
+    ]
+   },
+   "g_ear": {
+    "lines": [
+     {
+      "t": "poole: You have noticed that. People generally think I am being rude.",
+      "tell": "smile_late"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "poole: That has a page number, I believe."
@@ -722,6 +993,79 @@
    ]
   },
   "show": {
+   "e_mark": {
+    "lines": [
+     "inez: So the murder weapon was stolen, and then returned, and it was a different one. I'm going to need a bigger form."
+    ]
+   },
+   "e_burgled": {
+    "lines": [
+     "inez: So the murder weapon was stolen, and then returned, and it was a different one. I'm going to need a bigger form."
+    ]
+   },
+   "e_nick": {
+    "lines": [
+     "inez: Blink and you'd miss it. I did. I'd had it in my hands."
+    ]
+   },
+   "e_parcel": {
+    "lines": [
+     "inez: In eleven years I've never had a burglar say sorry. I had one wave."
+    ]
+   },
+   "e_sorry": {
+    "lines": [
+     "inez: In eleven years I've never had a burglar say sorry. I had one wave."
+    ]
+   },
+   "e_tape": {
+    "lines": [
+     "inez: We use string. We're not proud."
+    ]
+   },
+   "e_seal": {
+    "lines": [
+     "inez: I know that constable. He can't spell \"exhibit\", but when he shuts a thing it's *shut*."
+    ]
+   },
+   "e_ransome": {
+    "lines": [
+     "inez: She's got the days, and the record's got the words. Somebody ought to introduce them."
+    ]
+   },
+   "e_readback": {
+    "lines": [
+     "inez: She's got the days, and the record's got the words. Somebody ought to introduce them."
+    ]
+   },
+   "e_pledge": {
+    "lines": [
+     "inez: Forty pounds and a wig. What does he do on the days he can't get it out?"
+    ]
+   },
+   "e_dolly": {
+    "lines": [
+     "inez: She told the constable too. I've found his notes. He's put \"hysterical\", and he's spelled it with an X."
+    ]
+   },
+   "e_brief": {
+    "lines": [
+     "inez: Leave it on the table. Leave it exactly where it is on the table. I'll stand next to it."
+    ]
+   },
+   "e_ninth": {
+    "lines": [
+     {
+      "t": "inez: Say nothing. Don't even look pleased. You look pleased.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "g_ear": {
+    "lines": [
+     "inez: Is that against the law now? My father did that. It was the boilers."
+    ]
+   },
    "*": {
     "lines": [
      "inez: Has it got a letter on it? Then put it back."

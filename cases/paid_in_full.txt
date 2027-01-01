@@ -91,6 +91,24 @@ tench: That's not true, and you've been in the kitchen long enough to know it.
 tench: That's not mine. Look at the size of my hands. {tell breath_hold}
 > show g_counted
 tench: I counted in fifteens. {tell worry} Every column, fifteen. I'd not leave one short. I'd not be able to.
+> show p_body
+tench: I came in by the front and I went straight through. {tell hand_still} There was no lamp. I thought that he was asleep over his money. It'd be like him.
+> show p_coins
+tench: I had to do it in the pram. {tell eyes_away} It was my sister's. It's got a wheel that sings.
+> show p_book p_left
+tench: I was taught to write with the other. {tell smile_late} I was *hit* to write with the other. It didn't take.
+> show p_one
+tench: I can read, Mr Crane. {tell lean_forward} I read that page, and I turned it over, and I did the next one.
+> show p_box
+tench: I put back every penny of it. {tell lean_forward} I'd like that written down before you write the rest.
+> show p_eleven p_why
+tench: You may ask me on a Sunday, and you may ask me on oath. {tell hand_still}
+> show p_cert
+tench: So that's what it was. {tell breath_hold} I only knew he was frightened, and that it was about a woman. You do know, when it's a woman.
+> show p_said
+tench: I told nobody it was four. I never told *him*. {tell lean_forward} I've never in my life had a conversation with that man.
+> show p_night
+tench: I had my hat on. I expect that he thought I was the wash.
 > show *
 tench: Put it down there, I've flour on me.
 @talk verrall nerve=7 lawyer="I shall have Pryor. He did my partnership and he can do this."
@@ -141,6 +159,20 @@ verrall: That is not clinically possible.
 verrall: Everybody burns paper. It's a cold shop. {tell swallow} {lie .8}
 > show p_one
 verrall: Then I'm the only honest man in the parish, because I'm the only one who still owes him. {tell smile_late}
+> show p_body
+verrall: One blow. He'd have known nothing. {tell eyes_away} {lie .5} I'm told that there was only the one.
+> show p_coins
+verrall: Pennies. {tell swallow} All that *chinking*. {tell hand_still} I should imagine.
+> show p_book
+verrall: How extraordinary. {tell smile_late} {lie .5} And nobody knows who?
+> show p_tench
+verrall: She's a strong woman. {tell lean_forward} I'd look at that, if I were you. I'd look at her *shoulders*.
+> show p_cert
+verrall: {tell breath_hold} Where was that? ... Where *was* it?
+> show p_glove
+verrall: There must be a dozen men in Vesper with small hands. {tell hand_still} {lie .8}
+> show p_night
+verrall: The boy was there *all evening*? {tell swallow} At the front.
 > show *
 verrall: I'd want to see that in a better light, with my glasses.
 > wrong p_cert
@@ -180,6 +212,22 @@ ashby: I should know. I have been lying since 1925.
 ashby: The poor box. {tell breath_hold} Oh, Mrs Tench.
 silas: It went back in, twice.
 ashby: She would. She would put it back twice and still think she'd stolen it.
+> show p_body
+ashby: I said a prayer for him. {tell eyes_away} It took me four goes to get to the end.
+> show p_coins
+ashby: She asked me for the key to the poor box. I gave it to her. I never said, "What for?" {tell swallow} I ought to be braver than I am.
+> show p_book p_left
+ashby: That's her hand. {tell smile_late} She does my sermons out, large, so I can see them. I'd know that P anywhere.
+> show p_tench
+ashby: She said it was the oven. {tell breath_hold} I said she ought to put butter on it.
+> show p_one
+ashby: She left one? {tell eyes_away} She never leaves anything. She'd have had a reason, and she'd have been sorry about it, and she'd have done it anyway.
+> show p_eleven
+ashby: Since 1925. I worked it out once. It would have been a new roof.
+> show p_cert
+ashby: I buried that lady. {tell breath_hold} I took the service. I remember that the coffin seemed... I thought, how *light* they get.
+> show g_counted
+ashby: It wasn't I. {tell swallow} A penny? I don't know why that should frighten me more than all the rest.
 > show *
 ashby: I'd rather not touch it.
 @talk inez
@@ -209,6 +257,34 @@ inez: Mm.
 inez: (She looks at the columns of coin, and starts counting one, and stops.)
 > fallback lie
 inez: Not in a parish this size.
+> show p_body
+inez: He let them in, and he stood there, and he had his hand on the book. I don't think that he was frightened. I don't think he had the sense.
+> show p_coins
+inez: It took four of us to lift it. She did it on her *own*. I've told the lads to stand up when she comes in.
+> show p_book p_left
+inez: I've got an aunt in there. Page nine. {tell eyes_away} She doesn't know that I know. She doesn't know that it's paid.
+> show p_one
+inez: Forty get let off, and one doesn't. I'd mind that. I'd want to know what I'd *done*.
+> show p_tench p_eleven
+inez: She's got a blister, and she's looking at me as if I'm the one who ought to explain.
+> show p_box
+inez: So it's theft, technically, for about nine hours. I was never much good at technically.
+> show p_why
+inez: She won't say. I've asked her nicely, and I've asked her the other way. I felt about six.
+> show p_verrall
+inez: They go up. Debts go *down*, or you get your legs broken. That's not a man paying off. That's a man being *milked*.
+> show p_cert
+inez: Buried in '31, and eating whelks in '33. {tell lean_forward} Well, *somebody's* in that grave. Or somebody isn't.
+> show p_bag
+inez: They burned the wrong one. {tell smile_late} I'd have stood there and watched. It must've been such a lovely fire.
+> show p_glove
+inez: It doesn't fit me. I've got my father's hands.
+> show p_said
+inez: Four times. The boy says once. I've been trying to think where you'd have to be stood, to count four. I don't like the answer. It's got a *curtain*.
+> show p_night
+inez: He's a good lad. He gave us three descriptions of her and they were all of the hat.
+> show g_counted
+inez: Fourteen. {tell breath_hold} I counted it again. He'd been dead an hour, and somebody pulled up a chair and did the *sums*.
 > show *
 inez: Bag it and label it, and don't lose any of it, for God's sake.
 @person tench Mrs Tench | alto_low | stand clasp

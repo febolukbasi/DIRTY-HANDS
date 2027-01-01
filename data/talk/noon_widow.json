@@ -135,6 +135,88 @@
      }
     ]
    },
+   "w_liver": {
+    "lines": [
+     {
+      "t": "dot: It's a very popular dish.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "w_liver2": {
+    "lines": [
+     {
+      "t": "dot: It's a very popular dish.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "w_sandwich": {
+    "lines": [
+     {
+      "t": "dot: You get to know what people like. In a *cab*. It's surprising, what comes up.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "w_photo": {
+    "lines": [
+     {
+      "t": "dot: That was the day it rained. Oh, *bother*.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "w_rota": {
+    "lines": [
+     {
+      "t": "dot: I rule a good line. I was in insurance. Somebody had to do it. He'd put all three of us down for Easter.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "w_hole": {
+    "lines": [
+     {
+      "t": "dot: I'd mended that shirt. Twice. You'd think I'd have seen it go in, somehow. You'd think you'd feel it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "w_knit": {
+    "lines": [
+     "dot: Don't you look at Winnie's needles. She couldn't hurt a *pattern*."
+    ]
+   },
+   "w_ferrule": {
+    "lines": [
+     "dot: That's Norman's work. He does all of ours. He won't take a tip."
+    ]
+   },
+   "w_tags": {
+    "lines": [
+     "dot: That's Norman's work. He does all of ours. He won't take a tip."
+    ]
+   },
+   "w_banns": {
+    "lines": [
+     {
+      "t": "dot: Oh, lord. I told her to ask if they could put \"Miss\". I did say.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "w_phone": {
+    "lines": [
+     {
+      "t": "dot: She went to powder her nose. That's all. And if anyone says different, it was me that went.",
+      "tell": "lean_forward",
+      "lie": 0.7
+     }
+    ]
+   },
    "*": {
     "lines": [
      "dot: I'd ask Winnie. She keeps things."
@@ -272,6 +354,93 @@
      }
     ]
    },
+   "w_liver": {
+    "lines": [
+     {
+      "t": "winnie: Did Dot say that too? Well, there you are. It must have been a *lot* of liver.",
+      "tell": "blink",
+      "lie": 0.6
+     }
+    ]
+   },
+   "w_liver2": {
+    "lines": [
+     {
+      "t": "winnie: Did Dot say that too? Well, there you are. It must have been a *lot* of liver.",
+      "tell": "blink",
+      "lie": 0.6
+     }
+    ]
+   },
+   "w_sandwich": {
+    "lines": [
+     {
+      "t": "winnie: I just had a *feeling* about the cucumber.",
+      "lie": 0.6
+     }
+    ]
+   },
+   "w_rota": {
+    "lines": [
+     {
+      "t": "winnie: I'm green. I got August this year. I mean, that's a pretty green.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "w_pictures": {
+    "lines": [
+     {
+      "t": "winnie: It was ever so sad. There was a dog. I missed the end, I was watching the door.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "w_knit": {
+    "lines": [
+     {
+      "t": "winnie: It's the left front. He was forty-four chest. It won't go round anybody I know.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "w_ferrule": {
+    "lines": [
+     "winnie: That's his good one. I bought him that. We all did. We went thirds."
+    ]
+   },
+   "w_tags": {
+    "lines": [
+     "winnie: That's lovely waxing, that is. He does it so the wet can't find the hole."
+    ]
+   },
+   "w_wax": {
+    "lines": [
+     "winnie: That's lovely waxing, that is. He does it so the wet can't find the hole."
+    ]
+   },
+   "w_ring": {
+    "lines": [
+     "winnie: Garnet! Oh, he *listened*. I told him garnet."
+    ]
+   },
+   "w_banns": {
+    "lines": [
+     {
+      "t": "winnie: It's only the one word that's wrong. And it isn't wrong *now*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "w_phone": {
+    "lines": [
+     {
+      "t": "winnie: Who told you that? She was with us. The whole time. I held her *hat*.",
+      "tell": "breath_hold",
+      "lie": 0.7
+     }
+    ]
+   },
    "*": {
     "lines": [
      "winnie: Would you hold it further off? I've only got my wool glasses."
@@ -398,6 +567,71 @@
       "t": "elsie: That's his tag. That's Norman's. He does a tag for everyone, he's so *proud* of them.",
       "tell": "breath_hold"
      }
+    ]
+   },
+   "w_photo": {
+    "lines": [
+     {
+      "t": "elsie: I'm the one in the middle. They'd only known me a week. They'd bought me a hat.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "w_rota": {
+    "lines": [
+     "elsie: I'm the pink. Dot said I could have Sundays, because I'm young."
+    ]
+   },
+   "w_liver": {
+    "lines": [
+     {
+      "t": "elsie: We practised it in the cab. I said, can't it be chops?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "w_liver2": {
+    "lines": [
+     {
+      "t": "elsie: We practised it in the cab. I said, can't it be chops?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "w_pictures": {
+    "lines": [
+     "elsie: Eleven, twelve and thirteen. I'm always thirteen."
+    ]
+   },
+   "w_hole": {
+    "lines": [
+     {
+      "t": "elsie: It's so *little*. I keep thinking he'd have said, if it hurt.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "w_wax": {
+    "lines": [
+     "elsie: That's what his fingers smell of. Norman's. Like a church."
+    ]
+   },
+   "w_tags": {
+    "lines": [
+     "elsie: That's what his fingers smell of. Norman's. Like a church."
+    ]
+   },
+   "w_ring": {
+    "lines": [
+     {
+      "t": "elsie: It's *garnet*? He said it was going to be a surprise. I've gone and... is that evidence? Can I still have it?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "w_banns": {
+    "lines": [
+     "elsie: They read it out last Sunday. I was sat there. I thought, somebody's going to stand up. And nobody did, and I was so *happy*."
     ]
    },
    "*": {
@@ -572,6 +806,80 @@
      }
     ]
    },
+   "w_photo": {
+    "lines": [
+     {
+      "t": "keel: I've seen it. I've seen one like it. They're very common, charabancs.",
+      "tell": "breath_hold",
+      "lie": 0.6
+     }
+    ]
+   },
+   "w_hole": {
+    "lines": [
+     {
+      "t": "keel: I shouldn't know about that. It's very... it's neat.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "w_ferrule": {
+    "lines": [
+     {
+      "t": "keel: They go missing. Ribs. You put them down, and then you've got one left over.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "w_tags": {
+    "lines": [
+     "keel: I like to sign my work. Nobody looks. I've always thought, one day somebody'll look."
+    ]
+   },
+   "w_docket": {
+    "lines": [
+     {
+      "t": "keel: I meant to go. I never went. I crossed it out because I never went.",
+      "tell": "eyes_away",
+      "lie": 0.8
+     }
+    ]
+   },
+   "w_phone": {
+    "lines": [
+     {
+      "t": "keel: I told her. I was washing my hair.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "w_liver": {
+    "lines": [
+     {
+      "t": "keel: They told me that as well. All three of them. They've got it ever so neat. I thought, you're doing it for *her*. And she's done nothing.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "w_liver2": {
+    "lines": [
+     {
+      "t": "keel: They told me that as well. All three of them. They've got it ever so neat. I thought, you're doing it for *her*. And she's done nothing.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "w_banns": {
+    "lines": [
+     {
+      "t": "keel: \"Widow.\" I had that in my pocket when I... I've had that in my pocket all week.",
+      "tell": "lean_back"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "keel: That's past mending."
@@ -671,6 +979,100 @@
    ]
   },
   "show": {
+   "w_liver": {
+    "lines": [
+     "inez: I've taken the liver down twice. I'm not taking it down a third time. I'm just going to put \"ditto\"."
+    ]
+   },
+   "w_liver2": {
+    "lines": [
+     "inez: I've taken the liver down twice. I'm not taking it down a third time. I'm just going to put \"ditto\"."
+    ]
+   },
+   "w_sandwich": {
+    "lines": [
+     "inez: No crusts, no mustard, no cucumber. I've worked with you for two years and I don't know if you take *milk*."
+    ]
+   },
+   "w_photo": {
+    "lines": [
+     "inez: That's not three women who met this morning. That's three women who've shared a bag of chips."
+    ]
+   },
+   "w_rota": {
+    "lines": [
+     "inez: I've seen worse run police stations. I've *been in* worse run police stations."
+    ]
+   },
+   "w_pictures": {
+    "lines": [
+     "inez: So they've got an alibi, it's a good one, and they'd sooner tell me about liver. Who are they frightened *for*?"
+    ]
+   },
+   "w_hole": {
+    "lines": [
+     "inez: Bunny got a ruler out. He says it isn't a knife, and it isn't a needle, and would I please stop guessing."
+    ]
+   },
+   "w_wax": {
+    "lines": [
+     "inez: Bunny got a ruler out. He says it isn't a knife, and it isn't a needle, and would I please stop guessing."
+    ]
+   },
+   "w_knit": {
+    "lines": [
+     "inez: Number twelves. I measured them against the hole. I felt dreadful. She asked if I'd like the pattern."
+    ]
+   },
+   "w_ferrule": {
+    "lines": [
+     {
+      "t": "inez: I'd never looked at my own umbrella. I've looked at it now. It's got a tag.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "w_tags": {
+    "lines": [
+     {
+      "t": "inez: I'd never looked at my own umbrella. I've looked at it now. It's got a tag.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "w_ring": {
+    "lines": [
+     "inez: He's on his third payment, and the banns are up. That's either the luckiest man in Vesper, or it's the other thing."
+    ]
+   },
+   "w_banns": {
+    "lines": [
+     "inez: He's on his third payment, and the banns are up. That's either the luckiest man in Vesper, or it's the other thing."
+    ]
+   },
+   "w_docket": {
+    "lines": [
+     "inez: He ticked it, and then he thought about it. I like a man who thinks about it. He leaves such a lot of ink."
+    ]
+   },
+   "w_phone": {
+    "lines": [
+     "inez: That's why they can't look at each other. They each think that the other one hasn't noticed."
+    ]
+   },
+   "w_stick": {
+    "lines": [
+     "inez: You have to lift it. I had to put my shoulder to it. I'd been up there *twice*."
+    ]
+   },
+   "g_sat": {
+    "lines": [
+     {
+      "t": "inez: Forty minutes. I rang the desk. It wasn't us. Nobody at the desk liked the sound of it, and I didn't tell them why.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: I'd ask all three. Separately. If you can get them to *be* separate."

@@ -201,6 +201,98 @@
      }
     ]
    },
+   "l_filling": {
+    "lines": [
+     {
+      "t": "wilf: He had it done in Harrow. He was ever so proud. He used to talk out of that side.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "l_boots": {
+    "lines": [
+     {
+      "t": "wilf: That's good leather. You don't want them getting damp.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "l_dummy": {
+    "lines": [
+     "wilf: He's all right under there. I told him it was only for a bit."
+    ]
+   },
+   "l_letters": {
+    "lines": [
+     {
+      "t": "wilf: I do them Thursday nights. It's hard thinking what to have wrong with him. I've done his back four times.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_thursday": {
+    "lines": [
+     {
+      "t": "wilf: I do them Thursday nights. It's hard thinking what to have wrong with him. I've done his back four times.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_hand": {
+    "lines": [
+     {
+      "t": "wilf: I tried to do it his way. I'm the other handed.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "l_wages": {
+    "lines": [
+     "wilf: She's got the one good eye. She gets a neighbour to read it. He'd want her to have it. Wouldn't he? He'd *want* her to."
+    ]
+   },
+   "l_sent": {
+    "lines": [
+     "wilf: She's got the one good eye. She gets a neighbour to read it. He'd want her to have it. Wouldn't he? He'd *want* her to."
+    ]
+   },
+   "l_brake": {
+    "lines": [
+     {
+      "t": "wilf: I heard it. It makes a noise, when it goes. It's not a loud noise.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_dent": {
+    "lines": [
+     {
+      "t": "wilf: I heard it. It makes a noise, when it goes. It's not a loud noise.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_morning": {
+    "lines": [
+     {
+      "t": "wilf: She never said anything. I thought nobody'd heard.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "l_spanner": {
+    "lines": [
+     {
+      "t": "wilf: He'd lent me that. I've still got it. I didn't know who to give it back to.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "l_mrs_gantz": {
+    "lines": [
+     "wilf: It's real gold leaf. He put that up for her. He was up the ladder two days."
+    ]
+   },
    "*": {
     "lines": [
      "wilf: I'd have to ask Mrs Gantz."
@@ -400,6 +492,91 @@
      }
     ]
    },
+   "l_filling": {
+    "lines": [
+     {
+      "t": "gantz: If it's gold, it's mine. It was on my premises.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "l_boots": {
+    "lines": [
+     {
+      "t": "gantz: He's very *realistic*. We've had letters.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_dust": {
+    "lines": [
+     {
+      "t": "gantz: He's very *realistic*. We've had letters.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_letters": {
+    "lines": [
+     "gantz: I've kept every one. That's evidence, that is. That's evidence of a *back*."
+    ]
+   },
+   "l_thursday": {
+    "lines": [
+     "gantz: I've kept every one. That's evidence, that is. That's evidence of a *back*."
+    ]
+   },
+   "l_wages": {
+    "lines": [
+     {
+      "t": "gantz: Every Friday, regular. I said to Wilf, I said, he's well enough to be *paid*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "l_sent": {
+    "lines": [
+     {
+      "t": "gantz: Every Friday, regular. I said to Wilf, I said, he's well enough to be *paid*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "l_morning": {
+    "lines": [
+     {
+      "t": "gantz: He talks to all of them. He's simple. I've never charged him for it.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "l_may": {
+    "lines": [
+     "gantz: It's a sign. People like a sign."
+    ]
+   },
+   "l_dent": {
+    "lines": [
+     {
+      "t": "gantz: They all knock about, in the cars.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "l_mrs_gantz": {
+    "lines": [
+     "gantz: That's legal. I had a man look at it. It's the *gold* that makes it legal."
+    ]
+   },
+   "l_dummy": {
+    "lines": [
+     {
+      "t": "gantz: What's he doing in there? Then who's... No. Don't tell me. I'd have to know.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "gantz: Lost property's a shilling."
@@ -503,6 +680,52 @@
    ]
   },
   "show": {
+   "l_filling": {
+    "lines": [
+     {
+      "t": "perdita: On the right. Oh. Oh, no. I've been past him every day with my sandwiches.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_boots": {
+    "lines": [
+     "perdita: He had them done for his sister's wedding. He showed me the soles. He was that sort of boy, he'd show you the soles."
+    ]
+   },
+   "l_letters": {
+    "lines": [
+     "perdita: That's not Dickie. That's somebody trying very hard to be somebody. I get a lot of that."
+    ]
+   },
+   "l_hand": {
+    "lines": [
+     "perdita: That's not Dickie. That's somebody trying very hard to be somebody. I get a lot of that."
+    ]
+   },
+   "l_morning": {
+    "lines": [
+     "perdita: I never *said* what I thought. I should have. It's the only time I've ever kept one to myself."
+    ]
+   },
+   "l_sent": {
+    "lines": [
+     {
+      "t": "perdita: Four pounds. He gets three and a half. I've seen him eat bread and nothing.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "l_brake": {
+    "lines": [
+     "perdita: I told her it was a bad summer. She asked me to look again. I said, \"Florence, it's *leaves*.\""
+    ]
+   },
+   "l_mrs_gantz": {
+    "lines": [
+     "perdita: I told her it was a bad summer. She asked me to look again. I said, \"Florence, it's *leaves*.\""
+    ]
+   },
    "*": {
     "lines": [
      "perdita: I'm getting nothing. It might be the damp."
@@ -594,6 +817,106 @@
    ]
   },
   "show": {
+   "l_filling": {
+    "lines": [
+     "inez: I took my hat off. I don't know why. I'd been leaning on his gibbet."
+    ]
+   },
+   "l_boots": {
+    "lines": [
+     "inez: Dummies don't walk. Nobody's ever had to tell a cobbler that."
+    ]
+   },
+   "l_wax": {
+    "lines": [
+     {
+      "t": "inez: Somebody's been looking after him. I've known widows who did less.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_dust": {
+    "lines": [
+     {
+      "t": "inez: Somebody's been looking after him. I've known widows who did less.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_beeswax": {
+    "lines": [
+     {
+      "t": "inez: Somebody's been looking after him. I've known widows who did less.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "l_dummy": {
+    "lines": [
+     "inez: I checked that one for a pulse. I'm not taking any more chances on this pier."
+    ]
+   },
+   "l_letters": {
+    "lines": [
+     "inez: Thursday, and the money's Friday. My brother-in-law was poorly like that."
+    ]
+   },
+   "l_thursday": {
+    "lines": [
+     "inez: Thursday, and the money's Friday. My brother-in-law was poorly like that."
+    ]
+   },
+   "l_hand": {
+    "lines": [
+     "inez: One left, one right. That's not a bad back. That's a different man."
+    ]
+   },
+   "l_wages": {
+    "lines": [
+     "inez: So he stole it, and he gave it all away, to the person it belonged to. There's a charge for that. I looked. I shut the book again."
+    ]
+   },
+   "l_sent": {
+    "lines": [
+     "inez: So he stole it, and he gave it all away, to the person it belonged to. There's a charge for that. I looked. I shut the book again."
+    ]
+   },
+   "l_morning": {
+    "lines": [
+     {
+      "t": "inez: Every day. What d'you suppose he waits for?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "l_brake": {
+    "lines": [
+     "inez: Nineteen shillings. I've got that in my purse. I keep looking at it."
+    ]
+   },
+   "l_may": {
+    "lines": [
+     "inez: Nineteen shillings. I've got that in my purse. I keep looking at it."
+    ]
+   },
+   "l_dent": {
+    "lines": [
+     {
+      "t": "inez: Put the one against the other. You don't have to push. It just goes in.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "l_mrs_gantz": {
+    "lines": [
+     "inez: I can't arrest a sign. I've asked."
+    ]
+   },
+   "l_spanner": {
+    "lines": [
+     "inez: A gap in the shape of a spanner. I've known stronger cases hang on less. I've known innocent men do it, too."
+    ]
+   },
    "*": {
     "lines": [
      "inez: And?"

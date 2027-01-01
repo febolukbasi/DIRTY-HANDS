@@ -167,6 +167,90 @@
      }
     ]
    },
+   "s_review": {
+    "lines": [
+     {
+      "t": "scald: You've read it in proof? You'll have ruined it. It wants the crossword next to it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "s_praise": {
+    "lines": [
+     {
+      "t": "scald: One can't praise *everything*. The reader gets suspicious.",
+      "tell": "hand_still",
+      "lie": 0.5
+     }
+    ]
+   },
+   "s_safe": {
+    "lines": [
+     {
+      "t": "scald: I never touched the quail. I told you. I eat with my pen.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "s_eleven": {
+    "lines": [
+     {
+      "t": "scald: I never touched the quail. I told you. I eat with my pen.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "s_soap": {
+    "lines": [
+     {
+      "t": "scald: She wrote that *down*? In the *book*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "s_fever": {
+    "lines": [
+     {
+      "t": "scald: I was off for a month. One comes back with fresh eyes. I mean, a fresh... yes.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "s_guild": {
+    "lines": [
+     {
+      "t": "scald: \"One of us.\" It might be anybody. You've not met the Guild.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "s_oleander": {
+    "lines": [
+     {
+      "t": "scald: It's a shrub. They're all over Vesper. They're practically municipal.",
+      "lie": 0.6
+     }
+    ]
+   },
+   "s_glove": {
+    "lines": [
+     {
+      "t": "scald: I don't wash up, Mr Crane. I have never been on that side of a plate.",
+      "tell": "lean_back",
+      "lie": 0.6
+     }
+    ]
+   },
+   "s_three": {
+    "lines": [
+     {
+      "t": "scald: I always have three. One's seen, from three.",
+      "tell": "smile_late"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "scald: I'd not put that on a menu."
@@ -299,6 +383,69 @@
      }
     ]
    },
+   "s_review": {
+    "lines": [
+     {
+      "t": "stott: \"A slap in the face from the sea\"? It's *lemon*. It's a lemon sorbet.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "s_praise": {
+    "lines": [
+     "stott: It didn't smell of smoke. Well. It *smelled* of it. But it's the taste, with the quail. It's the juniper. Everybody says the juniper."
+    ]
+   },
+   "s_safe": {
+    "lines": [
+     {
+      "t": "stott: The quail? That's the only one I did. I did the birds. I never did anything else. I only did the birds.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "s_soap": {
+    "lines": [
+     {
+      "t": "stott: So that's where it went! And he *ate* it? With his face like that?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "s_oleander": {
+    "lines": [
+     {
+      "t": "stott: That's her tub. Somebody's had the top off it. She'd have had their *hands*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "s_guild": {
+    "lines": [
+     {
+      "t": "stott: That's not a toast. I told her it was a nice toast.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "s_nothing": {
+    "lines": [
+     "stott: There's tins all down the back of there. We thought it was the last tenants."
+    ]
+   },
+   "s_heat": {
+    "lines": [
+     "stott: You turn them off. It's the *first* thing. She'd have turned them off if she was dying. She *was*..."
+    ]
+   },
+   "s_watch": {
+    "lines": [
+     {
+      "t": "stott: I was in the yard. I was only in the yard.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "stott: I only do the vegetables."
@@ -405,6 +552,66 @@
      }
     ]
    },
+   "s_safe": {
+    "lines": [
+     {
+      "t": "thistle: I've been called difficult about sauces for three years. I'd like that minuted. In ink.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "s_eleven": {
+    "lines": [
+     {
+      "t": "thistle: I've been called difficult about sauces for three years. I'd like that minuted. In ink.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "s_praise": {
+    "lines": [
+     "thistle: Nobody says \"the room went quiet\". I was in the room. Colonel Batty was telling the one about the goat."
+    ]
+   },
+   "s_soap": {
+    "lines": [
+     {
+      "t": "thistle: *Soap*. He asked her for the receipt. He asked her for it in front of the Mayor.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "s_fever": {
+    "lines": [
+     {
+      "t": "thistle: We sent grapes. He wrote back that they were \"exquisite\". I'd picked up the wax ones.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "s_guild": {
+    "lines": [
+     "thistle: I'd put it down as \"A Few Words\". I've still got it on the agenda. I don't know how to minute it."
+    ]
+   },
+   "s_three": {
+    "lines": [
+     "thistle: He left it, you know. Between the fish and the bird. I'd got him down for \"a call of nature\". I didn't time it. One *doesn't*."
+    ]
+   },
+   "s_plate": {
+    "lines": [
+     "thistle: I had mine the right way round. He's three, I'm four. I remember thinking, they've done his in a mirror."
+    ]
+   },
+   "g_place": {
+    "lines": [
+     {
+      "t": "thistle: I never laid that. And I never saw who sat in it. I've been over and over it. I *know* somebody passed me the salt.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "thistle: I'll need a copy for the minutes."
@@ -481,6 +688,89 @@
    ]
   },
   "show": {
+   "s_review": {
+    "lines": [
+     "inez: I had pie for my tea. It was nice. I've just realized that's a better review than any of those."
+    ]
+   },
+   "s_praise": {
+    "lines": [
+     "inez: I had pie for my tea. It was nice. I've just realized that's a better review than any of those."
+    ]
+   },
+   "s_safe": {
+    "lines": [
+     "inez: So the only people who are all right are the two that made a fuss. My mother's going to be *unbearable*."
+    ]
+   },
+   "s_eleven": {
+    "lines": [
+     "inez: So the only people who are all right are the two that made a fuss. My mother's going to be *unbearable*."
+    ]
+   },
+   "s_soap": {
+    "lines": [
+     "inez: She tested him. She didn't shout, she didn't tell anyone, she just put soap in his butter and *watched*. I'd have liked her."
+    ]
+   },
+   "s_fever": {
+    "lines": [
+     "inez: My dad lost his after the gas. He used to put mustard on everything, so he'd know that he was eating."
+    ]
+   },
+   "s_nothing": {
+    "lines": [
+     "inez: My dad lost his after the gas. He used to put mustard on everything, so he'd know that he was eating."
+    ]
+   },
+   "s_guild": {
+    "lines": [
+     "inez: Three lines. That's a whole career, on the back of an order for haddock."
+    ]
+   },
+   "s_oleander": {
+    "lines": [
+     "inez: I've told everyone to stop touching the flowers. They'd all been touching the flowers."
+    ]
+   },
+   "s_glove": {
+    "lines": [
+     "inez: Whose hands are bigger than hers? That's everybody. She was five foot nothing."
+    ]
+   },
+   "s_watch": {
+    "lines": [
+     "inez: She's on the floor, and there's a bird going out. So somebody stepped *over* her. Twice. Once with a tray."
+    ]
+   },
+   "s_heat": {
+    "lines": [
+     "inez: She's on the floor, and there's a bird going out. So somebody stepped *over* her. Twice. Once with a tray."
+    ]
+   },
+   "s_plate": {
+    "lines": [
+     "inez: The odd one went to the man at three. Well, he'd hardly complain."
+    ]
+   },
+   "s_three": {
+    "lines": [
+     "inez: The odd one went to the man at three. Well, he'd hardly complain."
+    ]
+   },
+   "s_said": {
+    "lines": [
+     "inez: He knew it was dry. I've got a man who says he never touched it, telling me what it was like in the mouth."
+    ]
+   },
+   "g_place": {
+    "lines": [
+     {
+      "t": "inez: Fourteen for thirteen. Used, and folded. He ate. He sat there and ate his dinner, and he *watched the door*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Put it on the pass."

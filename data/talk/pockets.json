@@ -187,6 +187,78 @@
      }
     ]
    },
+   "t_ticket": {
+    "lines": [
+     {
+      "t": "silas: (She reads it, and writes: \"He has the right ticket. I had the wrong coat ready.\")",
+      "narr": true
+     }
+    ]
+   },
+   "t_hand": {
+    "lines": [
+     {
+      "t": "silas: (She puts the label beside the shelf, and looks from one to the other. She writes: \"I never could do a plain g.\")",
+      "narr": true
+     }
+    ]
+   },
+   "t_grille": {
+    "lines": [
+     {
+      "t": "silas: (She writes: \"Vinegar and a toothbrush. Mondays.\")",
+      "narr": true
+     }
+    ]
+   },
+   "t_fare": {
+    "lines": [
+     {
+      "t": "silas: (She writes: \"I gave her boy some shoes from Shelf C. Left behind, June. They don't fit. He says that they do.\")",
+      "narr": true
+     }
+    ]
+   },
+   "t_boot": {
+    "lines": [
+     {
+      "t": "silas: (She takes it in both hands. She writes: \"He came in every day to ask if his umbrella was here. He never had an umbrella.\")",
+      "narr": true
+     }
+    ]
+   },
+   "t_photo": {
+    "lines": [
+     {
+      "t": "silas: (She points to herself, at the other end. She's the only one who's looking at him.)",
+      "narr": true
+     }
+    ]
+   },
+   "t_nametape": {
+    "lines": [
+     {
+      "t": "silas: (She writes: \"I chose a coat that somebody would ask about.\")",
+      "narr": true
+     }
+    ]
+   },
+   "t_button": {
+    "lines": [
+     {
+      "t": "silas: (She holds it against the collar. It fits. She doesn't write anything. She puts her hand over it.)",
+      "narr": true
+     }
+    ]
+   },
+   "t_memo": {
+    "lines": [
+     {
+      "t": "silas: (She writes: \"I felt it crackle. I thought it was his sandwich paper. I ought to have looked.\")",
+      "narr": true
+     }
+    ]
+   },
    "*": {
     "lines": [
      {
@@ -300,6 +372,58 @@
       "t": "dray: Gage? The inspector? I used to give him my seat. He never would take it.",
       "tell": "breath_hold"
      }
+    ]
+   },
+   "t_pockets": {
+    "lines": [
+     "dray: I graded them in the order I found them. There's a sort of decline, and then that *appalling* competence."
+    ]
+   },
+   "t_hand": {
+    "lines": [
+     "dray: I've only ever seen one better, and he was a monk."
+    ]
+   },
+   "t_tube": {
+    "lines": [
+     {
+      "t": "dray: So there was somebody at the other end. All those Tuesdays. I've told that clock about my *wife*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_fare": {
+    "lines": [
+     "dray: Seven out of ten. One believes in the shoes."
+    ]
+   },
+   "t_thorne": {
+    "lines": [
+     {
+      "t": "dray: Ah. You've heard it *aloud*? And did he pause in the same place? Boys do, when they've got it on their cuff.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "t_again": {
+    "lines": [
+     {
+      "t": "dray: Ah. You've heard it *aloud*? And did he pause in the same place? Boys do, when they've got it on their cuff.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "t_boot": {
+    "lines": [
+     {
+      "t": "dray: Three inches. \"Two at a time.\" That isn't even good fiction.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_report": {
+    "lines": [
+     "dray: \"In the habit of.\" One says that of the dead, when one hadn't noticed them."
     ]
    },
    "*": {
@@ -470,6 +594,67 @@
      {
       "t": "nan: That's his. He'd two pair, he had them made. He'd not go to the *door* without it.",
       "tell": "swallow"
+     }
+    ]
+   },
+   "t_fare": {
+    "lines": [
+     {
+      "t": "nan: I said that to a *wall*! I said that with nobody in!",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "t_pockets": {
+    "lines": [
+     {
+      "t": "nan: I said that to a *wall*! I said that with nobody in!",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "t_thorne": {
+    "lines": [
+     {
+      "t": "nan: Two at a *time*? Mr Gage? I'd have paid to see it. I'd have paid one and *nine*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "t_report": {
+    "lines": [
+     {
+      "t": "nan: Two at a *time*? Mr Gage? I'd have paid to see it. I'd have paid one and *nine*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "t_photo": {
+    "lines": [
+     {
+      "t": "nan: That's him. He had that box made. He said if he was going to be looked at, he'd be looked at level.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "t_nametape": {
+    "lines": [
+     "nan: His mum sewed that. He was fifty-three."
+    ]
+   },
+   "t_button": {
+    "lines": [
+     {
+      "t": "nan: That's off his coat. I'd know that button, it's what you saw coming up the steps. You'd see the button, and you'd think, right, tickets.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_memo": {
+    "lines": [
+     {
+      "t": "nan: Fourteen's *mine*. That's what I said! I *said* she doesn't stop!",
+      "tell": "breath_hold"
      }
     ]
    },
@@ -661,6 +846,64 @@
      }
     ]
    },
+   "t_pockets": {
+    "lines": [
+     {
+      "t": "thorne: Mawkish stuff. One's tempted to have the whole lot pulped.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "t_tube": {
+    "lines": [
+     {
+      "t": "thorne: A speaking tube. In *there*? Since when?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_photo": {
+    "lines": [
+     {
+      "t": "thorne: He was sensitive about that. One didn't draw attention.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "t_report": {
+    "lines": [
+     {
+      "t": "thorne: That's my signature. It's a perfectly ordinary form of words.",
+      "lie": 0.5
+     }
+    ]
+   },
+   "t_nametape": {
+    "lines": [
+     {
+      "t": "thorne: Coats lose buttons. It's what they're known for.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "t_button": {
+    "lines": [
+     {
+      "t": "thorne: I can't think how that got there. One picks things up. In a depot.",
+      "tell": "breath_hold",
+      "lie": 0.9
+     }
+    ]
+   },
+   "t_fifth": {
+    "lines": [
+     {
+      "t": "thorne: In inverted commas. How very... Who's been *writing down*...",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "thorne: Miss Fray will give you a receipt."
@@ -760,6 +1003,109 @@
    ]
   },
   "show": {
+   "t_ticket": {
+    "lines": [
+     "inez: She's handed out coats for eleven years and never got one wrong. I asked. So that's the first time, or it isn't a mistake."
+    ]
+   },
+   "t_pockets": {
+    "lines": [
+     "inez: I've had men in a cell for nine hours and not got one confession. He's had five out of a *cloakroom*."
+    ]
+   },
+   "t_hand": {
+    "lines": [
+     "inez: I'd like somebody to write my name like that. Just once. On anything."
+    ]
+   },
+   "t_tube": {
+    "lines": [
+     {
+      "t": "inez: I've been sat under that clock for twenty minutes, telling a constable what I think of you. I'd like you to know that I meant it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "t_grille": {
+    "lines": [
+     {
+      "t": "inez: I've been sat under that clock for twenty minutes, telling a constable what I think of you. I'd like you to know that I meant it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "t_fare": {
+    "lines": [
+     "inez: I didn't read that. You didn't show me. It's shoes."
+    ]
+   },
+   "t_fifth": {
+    "lines": [
+     "inez: I've heard the vicar do that. But he's had it since he was ordained."
+    ]
+   },
+   "t_thorne": {
+    "lines": [
+     "inez: I've heard the vicar do that. But he's had it since he was ordained."
+    ]
+   },
+   "t_again": {
+    "lines": [
+     "inez: I've heard the vicar do that. But he's had it since he was ordained."
+    ]
+   },
+   "t_boot": {
+    "lines": [
+     {
+      "t": "inez: I put it on. I got as far as the third stair. I had to sit down.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_photo": {
+    "lines": [
+     {
+      "t": "inez: I put it on. I got as far as the third stair. I had to sit down.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "t_report": {
+    "lines": [
+     "inez: \"In the habit of hurrying.\" He's put it in the box marked *cause*."
+    ]
+   },
+   "t_nametape": {
+    "lines": [
+     "inez: That's been pulled. A button that's worn off leaves thread. That one's left with company."
+    ]
+   },
+   "t_button": {
+    "lines": [
+     "inez: That's been pulled. A button that's worn off leaves thread. That one's left with company."
+    ]
+   },
+   "t_memo": {
+    "lines": [
+     {
+      "t": "inez: I came in on the 14. I'm going home on foot.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "t_fourteen": {
+    "lines": [
+     "inez: You said forty. I nearly corrected you myself. I'm glad I didn't. He did it *so* much better."
+    ]
+   },
+   "g_slip": {
+    "lines": [
+     {
+      "t": "inez: \"D. Crane.\" That's the day before. Crane. That's the day *before*. Put it somewhere safe. Not in your pocket.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Who'd lose *that*?"

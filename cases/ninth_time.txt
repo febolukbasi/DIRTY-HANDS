@@ -105,6 +105,26 @@ leonard: How extraordinary. And you saw this yourself?
 > show m_ear m_poster | after: set oz_shaken
 leonard: Ears. {tell breath_hold}
 leonard: I suppose nobody looks at a double's ears. That's rather the point of us. {tell swallow}
+> show m_callus m_bruise
+leonard: He trained, in secret. {tell swallow} {lie .7} One doesn't like to spoil an illusion.
+> show m_soft
+leonard: I use a cream. {tell hand_still} {lie .6} The water's very drying.
+> show m_rabbit
+leonard: She's fond of anybody with a lettuce. {tell eyes_away} {lie .5}
+> show m_catch m_wax
+leonard: How dreadful. {tell breath_hold} Jammed? Kirk's so *careful*, as a rule.
+> show m_stub
+leonard: One has a candle. For the atmosphere. {tell blink} {lie .6} For the *spirit gum*.
+> show m_kirk_wax
+leonard: He says that he checked it. {tell smile_late} They do always say that, don't they, afterwards?
+> show m_policy
+leonard: Did he? {tell hand_still} {lie .8} For *me*? He never said a word. How like him.
+> show m_offer
+leonard: Somebody had to notice me eventually. {tell smile_late}
+> show m_debts
+leonard: He lived largely. {tell lean_back} {lie .5} I had no idea there were so many letters in the alphabet.
+> show m_bow
+leonard: Reflex. {tell swallow} {lie .6} One picks things up. I've watched him do it a thousand times.
 > show *
 leonard: I'm sure it means something. Things did, around him.
 > wrong m_wax
@@ -162,6 +182,26 @@ lottie: If you say so.
 > show m_ear | after: set lottie_knows
 lottie: That's... {tell breath_hold} That nick was a budgerigar. He was nine. {tell swallow}
 lottie: That's not him. That's not Ozimund. Mr Crane, that's *Leonard*. {do set lottie_ident}
+> show m_poster
+lottie: They touched up his chin. He'd stand in front of it, in the street, and wait.
+> show m_callus m_bruise
+lottie: That's from the cabinet. {tell breath_hold} But that's... he'd have to have been doing it for *years*. He'd never done it once.
+> show m_soft
+lottie: Leonard's? {tell lean_forward} No. Leonard's hands are like a *ladder*. I've held them. I mean, to get down.
+> show m_rabbit
+lottie: She never goes to Leonard. She *bit* Leonard. {tell breath_hold} Why's she going to Leonard?
+> show m_catch m_wax
+lottie: I was stood right there. I was pointing at it. {tell swallow} I was *pointing* at it.
+> show m_offer
+lottie: He'd have been so good. {tell smile_late} He'd got a card trick he'd never shown anyone but me.
+> show m_policy
+lottie: Eight *thousand*? He docked me for a sequin.
+> show m_debts
+lottie: So that's what was in there. He told me it was a hat.
+> show m_bow
+lottie: Leonard doesn't bow. He sort of ducks. {tell breath_hold} He's never bowed in his life.
+> show m_ring
+lottie: He never took that off. It didn't *come* off. He used to do a bit about it, with butter.
 > show *
 lottie: I don't know. I only hold them up.
 @talk kirk nerve=8
@@ -207,6 +247,24 @@ kirk: I can stand in the dark all night. It's the job.
 kirk: That's what the last manager said.
 > show m_wax m_stub
 kirk: Wax. Not in my dock. There's no naked flame back here, not since the pantomime.
+> show m_ear m_poster
+kirk: I never look at ears. I look at feet. Actors lie with everything else.
+> show m_callus m_bruise
+kirk: That's work, that is. {tell lean_forward} That's nine shows a week in a tin box. *He* never did nine shows of anything.
+> show m_soft
+kirk: Those've never pulled a rope.
+> show m_rabbit
+kirk: That rabbit's a better judge than the *Courier*. No offense.
+> show m_policy m_debts
+kirk: I had him down for the coal, the gas and a tenner. I'd got as far as thinking I'd sell the otter.
+> show m_offer
+kirk: The Tivoli's a good house. Dry. {tell eyes_away} I was pleased for the lad. I'd got him a card.
+> show m_ring
+kirk: {tell lean_forward} You get that off a wet hand with soap. You don't get it off a *dead* one without meaning to.
+> show m_row
+kirk: She threw the prop dove. I've got it down in the book. "Dove, one, thrown."
+> show m_demo
+kirk: The wrong side? {tell breath_hold} He's been in and out of that box a *thousand times*. He could do it in his sleep. I've seen him do it in his sleep.
 > show *
 kirk: Props is next door.
 @talk inez
@@ -234,6 +292,40 @@ inez: That's three.
 inez: Good. Yes.
 > fallback lie
 inez: Pick a card, Silas. {tell eyes_away}
+> show m_ear m_poster
+inez: I've been looking at the face. {tell eyes_away} That's what he'd want, isn't it?
+> show m_callus m_bruise
+inez: My brother was on the trapeze for a summer. He's still got hands like that. He keeps an eel stall.
+> show m_soft
+inez: I shook it. I thought, that's a very *rested* hand, for a man who works underneath.
+> show m_rabbit
+inez: I'm not putting a rabbit in the box. {tell smile_late} I'm writing it down. But I'm not putting her in the *box*.
+> show m_catch m_wax
+inez: It sets in cold water. So it'd be right as rain at six, and then you'd fill it.
+> show m_stub
+inez: Melted at the wrong end. I'd never have looked. I don't look at candles. I'm going to look at candles.
+> show m_kirk_wax
+inez: "Like a kiss." He's been on his own down there too long.
+> show m_cramp
+inez: I put my hand in. I couldn't feel my ring. Bunny had his sleeves rolled up, he was having a lovely time.
+> show m_costume
+inez: It's got a name in it. People will believe anything that's sewn on.
+> show m_policy m_debts
+inez: He owes everybody from A to W, and the only man he's left any money to is the one in the trap.
+> show m_offer
+inez: I rang the Tivoli. They said he was shy. They said that he'd *cried*.
+> show m_row
+inez: A stuffed one. I'd got the charge half written.
+> show m_fire
+inez: By *postcard*.
+> show m_demo
+inez: I've seen him in the water eight times, on the poster. That's a man who doesn't know where the door is.
+> show m_bow
+inez: I dropped it. {tell smile_late} You're welcome.
+> show m_ring
+inez: It's too big for a waistcoat. He keeps patting it.
+> show m_said_wax
+inez: I hadn't told him. You hadn't. I've asked everybody here if they had. I'm enjoying asking.
 > show *
 inez: Go on, then. Join it to something.
 @person leonard Leonard Pike | tenor_plum | clasp

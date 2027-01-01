@@ -85,6 +85,22 @@ fipps: Is that in the script?
 fipps: Second *Gentleman*. I've two lines, and they cut one.
 > show n_oil n_open
 fipps: I don't want to be him any more, please.
+> show n_order
+fipps: "Mr A. Penhale, deceased." {tell smile_late} That's me! I'm not in it very much, am I?
+> show n_trestle n_lime
+fipps: Is that part of the set? It's ever so realistic.
+> show n_letter
+fipps: That's my contract. {tell eyes_away} I was going to ask about the other half of the five guineas.
+> show n_spirit
+fipps: Is it coming up? {tell breath_hold} It's the heat. It's all these *candles*.
+> show n_book
+fipps: I don't read what I sign. {tell swallow} I've been to South Shields twice because of that.
+> show n_trust
+fipps: Sixty-one *thousand*? {tell lean_forward} And he beat me down over the bus fare!
+> show n_type
+fipps: He's got the same broken e as my letter. {tell smile_late} It's funny, you'd think they'd get that seen to. ... Oh.
+> show n_back
+fipps: {tell breath_hold} He knows where the... I've been sat next to him. He offered me a *mint*.
 > show *
 fipps: Is that a prop?
 @talk imogen nerve=99 nolawyer
@@ -121,6 +137,26 @@ imogen: He hummed. I'd forgotten that. When he shaved.
 imogen: People have been so careful what they tell me. I'd know that tone anywhere.
 > show n_open
 imogen: Is it the yellow one? ... Then he's been here. The whole time, he's been *here*. {tell breath_hold}
+> show n_order
+imogen: I chose that line. "The sea having kept its own." {tell swallow} I thought that it was kind of it.
+> show n_trestle n_bearers
+imogen: I saw Mr Dunn's face when he took the weight. He looked at me, and I smiled at him. I smiled.
+> show n_letter n_playbill
+imogen: Oh, the poor man. {tell smile_late} Has he had anything to eat?
+> show n_spirit
+imogen: I didn't need the chin. {tell eyes_away} You do know. You know in your hand.
+> show n_book
+imogen: "I, Alaric Penhale." {tell swallow} He never wrote it out like that. He put "Al", and a little boat.
+> show n_trust
+imogen: Forty pounds. {tell breath_hold} I've been turning my collars. Mr Crake said that it was the *market*.
+> show n_oil n_shop
+imogen: I'd never seen a yellow one. {tell lean_forward} I'd have noticed. He'd have looked like a duck.
+> show n_dinghy
+imogen: You found somebody to believe me. {tell swallow} It was green. It was tied with two half hitches. I've said it over every night, so as I shouldn't lose it.
+> show n_type
+imogen: He did it himself. He told me so. He said, "I wanted to find the words." {tell swallow}
+> show n_back
+imogen: How did he... {tell breath_hold} Nobody's *told* him that.
 > show *
 imogen: I'm afraid Mr Crake dealt with all that.
 @talk gwen nerve=99 nolawyer
@@ -157,6 +193,22 @@ gwen: Other ear.
 gwen: Rubbish.
 > show n_trust
 gwen: Forty pounds? That's not a trust. That's a ham.
+> show n_trestle
+gwen: I've got eyes. I said, those'll go. I said it out loud, in the Nunc Dimittis.
+> show n_order
+gwen: "Empty." {tell lean_back} They've printed it in italics. You don't put the truth in italics.
+> show n_letter n_playbill
+gwen: An *actor*. {tell smile_late} Well, I'll say this, he's better company than Alaric.
+> show n_open
+gwen: {tell breath_hold} Is he in his oilskin? ... He did get to show it me, then. {tell swallow} Shut the lid, there's a draught.
+> show n_book
+gwen: I signed that book. {tell lean_forward} What have *I* let him off?
+> show n_dinghy
+gwen: She told me that, at the time. {tell eyes_away} I said, "You're upset, dear." I've been meaning to take that back.
+> show n_oil
+gwen: In his yellow one. He said that at the inquest, with his hat on his knee. I thought, well, you've a better eye than me.
+> show n_lime
+gwen: That's for roses. Or it's for the other thing.
 > show *
 gwen: Speak up, and hold it further off.
 @talk crake nerve=8 lawyer="I am a solicitor, Mr Crane. I shall retain myself."
@@ -209,6 +261,24 @@ crake: Without prejudice, I don't believe you.
 crake: Half the machines in Vesper chip an e. {tell swallow} {lie .7}
 > show n_trust
 crake: Markets, Mr Crane. {tell hand_still} {lie .8}
+> show n_order
+crake: I drafted that. {tell smile_late} {lie .5} I think that it strikes the note.
+> show n_trestle n_bearers
+crake: They're hired. {tell eyes_away} {lie .6} One can't get the trestles.
+> show n_lime
+crake: It'll be for the damp. {tell hand_still} {lie .7} Churches are martyrs to it.
+> show n_spirit
+crake: The sea air does dreadful things to the skin. {lie .7}
+> show n_playbill
+crake: How amusing. {tell swallow} {lie .7} Somebody's left their hat.
+> show n_book
+crake: A formality. {tell hand_still} {lie .6} It's quite usual. When a beneficiary's, ah, resumed.
+> show n_shop
+crake: That afternoon? {tell breath_hold} Was it. {tell blink} I must have... he'll have mentioned it.
+> show n_dinghy
+crake: Mrs Penhale was distraught. {tell lean_back} {lie .6} One made allowances.
+> show n_open
+crake: {tell breath_hold} You had no right to... That's a *consecrated*... {tell swallow} I should like to sit down.
 > show *
 crake: I should want that notarised.
 > wrong n_open
@@ -238,6 +308,30 @@ inez: I'd like that read out at mine.
 inez: That's respectful. For you.
 > fallback lie
 inez: He was a good man, a kind man, and other things people say.
+> show n_order
+inez: I've been to some funerals. I've never been to one where the corpse had seconds.
+> show n_trestle n_bearers
+inez: I leaned on it. Don't look at me like that. I *leaned* on it. It doesn't lean back like a box.
+> show n_lime
+inez: I've got it on my good coat. It fizzes.
+> show n_open
+inez: {tell swallow} It's very yellow. {tell eyes_away} You'd think that it'd have faded.
+> show n_letter
+inez: "Say you know nobody." That's the only honest thing that he's done all day.
+> show n_spirit n_playbill
+inez: Second Gentleman. I had him down as a ghost, and then as a fraud. It turns out he's just out of *work*.
+> show n_book
+inez: A carbon. {tell lean_forward} So you put your name to being sorry, and it goes straight through.
+> show n_trust
+inez: Sixty-one thousand down to forty pounds. I thought I'd dropped some noughts. I looked on the floor.
+> show n_type
+inez: I do love a broken letter. They never notice. They sit there looking straight at it.
+> show n_oil n_shop
+inez: He waved at it. I'd like to know how you wave at a coat that's still in the bag.
+> show n_dinghy
+inez: Seven years. She told them where the boat was, and they gave her a *sedative*.
+> show n_back
+inez: You said face, and he said back. {tell smile_late} I do like it when you're wrong. You do it so nicely.
 > show *
 inez: He's not taking it with him.
 @person fipps Denis Fipps | tenor_young | clasp

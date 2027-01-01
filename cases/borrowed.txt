@@ -89,6 +89,22 @@ hector: I dare say. I did that as well.
 hector: That's a different twenty to two. {tell swallow}
 > show b_sticks
 hector: I put it back. I *lit* it, and I put it back. {tell breath_hold} {lie .7}
+> show b_outside b_inside
+hector: I pushed him in through it. {tell eyes_away} {lie .6} It closed up. Like custard.
+> show b_hatch
+hector: There's a *hatch*? {tell smile_late} That is to say, yes. I know about the hatch.
+> show b_wound
+hector: That'll be the candlestick. {lie .6} They're quite round, some of them. If you get them the right way up.
+> show b_wini
+hector: She said that? {tell swallow} Winifred said that? She hasn't spoken to me since 1913.
+> show b_kit
+hector: Half a sixpence. {tell breath_hold} I see. Yes. I don't suppose it says which half.
+> show b_pudding b_card
+hector: Percival's been dining out on that for years. I didn't think it'd be his last course.
+> show b_spoon b_refs
+hector: I never engage the staff. I'm only ever introduced to them when something's on fire.
+> show b_knees
+hector: Don't ask me about icing. I only *murdered* in it.
 > show *
 hector: Yes. That was me.
 @talk winifred nerve=99 nolawyer
@@ -133,6 +149,22 @@ winifred: How interesting. Do they do that in prison?
 > show b_photo
 winifred: That could be anyone in that hat.
 silas: Nobody else could be in that hat.
+> show b_outside b_inside
+winifred: I'm very quick with a palette knife. {lie .6} I've opened bazaars.
+> show b_hector
+winifred: A *candlestick*. He's never had any imagination. {tell eyes_away} He proposed in a bandstand.
+> show b_sticks
+winifred: There, you see. Not one moved. I told you it was a vase. {tell smile_late}
+> show b_wound
+winifred: It was a round vase. {lie .6}
+> show b_kit
+winifred: In a flour basket. {tell swallow} I'd told them a *laundry* basket. I'd told them somewhere warm.
+> show b_two
+winifred: One takes an interest in young people. {tell hand_still} {lie .6} I'm a patroness.
+> show b_pudding
+winifred: I had two helpings. {tell lean_back} I'd like that looked into.
+> show b_spoon b_refs
+winifred: She came *very* highly recommended. By five people. Now you say it, they'd all the same way with a capital T.
 > show *
 winifred: Mine. Guilty. Next.
 @talk kit nerve=99 nolawyer
@@ -173,6 +205,26 @@ kit: ... I could do you one without crusts.
 kit: Did she? She never said.
 > show b_nozzle
 kit: That's a number three. That's... mine are fours. {tell swallow} {do set kit_shells}
+> show b_inside
+kit: Number three. {tell eyes_away} She says you can tell a person by their shells. She says mine look sorry.
+> show b_outside
+kit: That's mine. That's eleven hours, that is. I'd got my tongue out the whole time.
+> show b_hatch
+kit: That's for the lights. I go in on my back. {tell lean_forward} You have to hold your breath, for the cloth.
+> show b_knees
+kit: She's always got sugar on her. It's the trade. {tell eyes_away} Not on her *knees*, though.
+> show b_pin
+kit: She never lets me wash that. She says marble's got a memory.
+> show b_hector b_wini
+kit: But they weren't even *in* there. I'd have seen them. I was doing the... {tell swallow} Why would they *say* it?
+> show b_photo
+kit: They're either side of where I was stood. I'm the one holding the reflector.
+> show b_kit
+kit: Mrs Quince kept the basket. It's got onions in.
+> show b_pudding
+kit: She only does it for best. {tell breath_hold} She wouldn't let me taste it. She never won't let me taste.
+> show b_spoon
+kit: That's not ours. We've got all plate.
 > show *
 kit: I'd have to ask Mrs Quince.
 @talk adela nerve=9 lawyer="I'll say no more without somebody in a wig."
@@ -222,6 +274,22 @@ adela: Well, there you are, then.
 adela: That's a serving spoon. B for "big". {tell breath_hold} {lie .8}
 > show b_knees b_nozzle
 adela: I dropped something. {tell swallow}
+> show b_inside b_outside
+adela: Somebody's taken trouble. {tell hand_still} I'd sooner have trouble taken than not.
+> show b_hatch
+adela: That's for the boy. I'm fifty-six, I've got a hip. {tell lean_back} {lie .6}
+> show b_wound b_pin
+adela: It's a kitchen. Everything in it's round. {tell eyes_away} {lie .6}
+> show b_hector b_wini
+adela: Grand people. {tell smile_late} They'd confess to the weather if they thought it was about them.
+> show b_kit
+adela: I know what's in his file. I wrote it. {tell swallow} "Clean, willing, sings."
+> show b_pudding b_card
+adela: People do tell stories about puddings. You want to be careful. They sit heavy.
+> show b_refs
+adela: They were all very fond of me. {tell hand_still} {lie .6}
+> show b_two
+adela: Him? They want *him*? {tell breath_hold} Did either of them ask if he'd had his tea?
 > show *
 adela: Not on the clean side.
 > wrong b_nozzle
@@ -252,6 +320,28 @@ inez: You didn't see me in the hat.
 inez: Is there any of that ham?
 > fallback lie
 inez: And do you take this woman?
+> show b_outside b_inside
+inez: I've eaten a slice of every wedding cake I've ever arrested anybody at. I think I'll leave this one.
+> show b_hatch
+inez: Of course there is. There's always a hatch. Nobody ever tells the police about the hatch.
+> show b_knees b_pin
+inez: One clean thing, and one dirty thing. In my kitchen it's the other way about.
+> show b_nozzle b_shell
+inez: I didn't know they had numbers. I wouldn't have known that she shouldn't.
+> show b_wound
+inez: Long and even. Bunny says it's the nicest dent he's seen all month.
+> show b_hector b_wini
+inez: I've got two confessions and only one form. I've put them both on it. There's a space.
+> show b_sticks b_photo
+inez: So I've got a candlestick that didn't move and a murderer who was having his picture taken. It's a strong case. It's a strong case for *lunch*.
+> show b_card
+inez: He'd got a time, a place and a name. That's more than we usually get from the living.
+> show b_pudding b_spoon
+inez: My mother used to count them, after guests. I thought that was snobbery.
+> show b_refs
+inez: Five households. And every one of them dots an i like a full stop it's cross with.
+> show b_kit b_two
+inez: Nobody in that room's asked him a single question. They just keep looking at his hands.
 > show *
 inez: Something old. What's it go with?
 @person hector Sir Hector Thrupp | bass_plum | cross

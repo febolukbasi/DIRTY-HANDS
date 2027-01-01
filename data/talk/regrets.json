@@ -171,6 +171,72 @@
      "fipps: I don't want to be him any more, please."
     ]
    },
+   "n_order": {
+    "lines": [
+     {
+      "t": "fipps: \"Mr A. Penhale, deceased.\" That's me! I'm not in it very much, am I?",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "n_trestle": {
+    "lines": [
+     "fipps: Is that part of the set? It's ever so realistic."
+    ]
+   },
+   "n_lime": {
+    "lines": [
+     "fipps: Is that part of the set? It's ever so realistic."
+    ]
+   },
+   "n_letter": {
+    "lines": [
+     {
+      "t": "fipps: That's my contract. I was going to ask about the other half of the five guineas.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "n_spirit": {
+    "lines": [
+     {
+      "t": "fipps: Is it coming up? It's the heat. It's all these *candles*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "n_book": {
+    "lines": [
+     {
+      "t": "fipps: I don't read what I sign. I've been to South Shields twice because of that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "n_trust": {
+    "lines": [
+     {
+      "t": "fipps: Sixty-one *thousand*? And he beat me down over the bus fare!",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "n_type": {
+    "lines": [
+     {
+      "t": "fipps: He's got the same broken e as my letter. It's funny, you'd think they'd get that seen to. ... Oh.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "n_back": {
+    "lines": [
+     {
+      "t": "fipps: He knows where the... I've been sat next to him. He offered me a *mint*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "fipps: Is that a prop?"
@@ -301,6 +367,104 @@
      }
     ]
    },
+   "n_order": {
+    "lines": [
+     {
+      "t": "imogen: I chose that line. \"The sea having kept its own.\" I thought that it was kind of it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "n_trestle": {
+    "lines": [
+     "imogen: I saw Mr Dunn's face when he took the weight. He looked at me, and I smiled at him. I smiled."
+    ]
+   },
+   "n_bearers": {
+    "lines": [
+     "imogen: I saw Mr Dunn's face when he took the weight. He looked at me, and I smiled at him. I smiled."
+    ]
+   },
+   "n_letter": {
+    "lines": [
+     {
+      "t": "imogen: Oh, the poor man. Has he had anything to eat?",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "n_playbill": {
+    "lines": [
+     {
+      "t": "imogen: Oh, the poor man. Has he had anything to eat?",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "n_spirit": {
+    "lines": [
+     {
+      "t": "imogen: I didn't need the chin. You do know. You know in your hand.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "n_book": {
+    "lines": [
+     {
+      "t": "imogen: \"I, Alaric Penhale.\" He never wrote it out like that. He put \"Al\", and a little boat.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "n_trust": {
+    "lines": [
+     {
+      "t": "imogen: Forty pounds. I've been turning my collars. Mr Crake said that it was the *market*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "n_oil": {
+    "lines": [
+     {
+      "t": "imogen: I'd never seen a yellow one. I'd have noticed. He'd have looked like a duck.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "n_shop": {
+    "lines": [
+     {
+      "t": "imogen: I'd never seen a yellow one. I'd have noticed. He'd have looked like a duck.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "n_dinghy": {
+    "lines": [
+     {
+      "t": "imogen: You found somebody to believe me. It was green. It was tied with two half hitches. I've said it over every night, so as I shouldn't lose it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "n_type": {
+    "lines": [
+     {
+      "t": "imogen: He did it himself. He told me so. He said, \"I wanted to find the words.\"",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "n_back": {
+    "lines": [
+     {
+      "t": "imogen: How did he... Nobody's *told* him that.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "imogen: I'm afraid Mr Crake dealt with all that."
@@ -410,6 +574,69 @@
    "n_trust": {
     "lines": [
      "gwen: Forty pounds? That's not a trust. That's a ham."
+    ]
+   },
+   "n_trestle": {
+    "lines": [
+     "gwen: I've got eyes. I said, those'll go. I said it out loud, in the Nunc Dimittis."
+    ]
+   },
+   "n_order": {
+    "lines": [
+     {
+      "t": "gwen: \"Empty.\" They've printed it in italics. You don't put the truth in italics.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "n_letter": {
+    "lines": [
+     {
+      "t": "gwen: An *actor*. Well, I'll say this, he's better company than Alaric.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "n_playbill": {
+    "lines": [
+     {
+      "t": "gwen: An *actor*. Well, I'll say this, he's better company than Alaric.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "n_open": {
+    "lines": [
+     {
+      "t": "gwen: Is he in his oilskin? ... He did get to show it me, then. Shut the lid, there's a draught.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "n_book": {
+    "lines": [
+     {
+      "t": "gwen: I signed that book. What have *I* let him off?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "n_dinghy": {
+    "lines": [
+     {
+      "t": "gwen: She told me that, at the time. I said, \"You're upset, dear.\" I've been meaning to take that back.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "n_oil": {
+    "lines": [
+     "gwen: In his yellow one. He said that at the inquest, with his hat on his knee. I thought, well, you've a better eye than me."
+    ]
+   },
+   "n_lime": {
+    "lines": [
+     "gwen: That's for roses. Or it's for the other thing."
     ]
    },
    "*": {
@@ -602,6 +829,93 @@
      }
     ]
    },
+   "n_order": {
+    "lines": [
+     {
+      "t": "crake: I drafted that. I think that it strikes the note.",
+      "tell": "smile_late",
+      "lie": 0.5
+     }
+    ]
+   },
+   "n_trestle": {
+    "lines": [
+     {
+      "t": "crake: They're hired. One can't get the trestles.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "n_bearers": {
+    "lines": [
+     {
+      "t": "crake: They're hired. One can't get the trestles.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "n_lime": {
+    "lines": [
+     {
+      "t": "crake: It'll be for the damp. Churches are martyrs to it.",
+      "tell": "hand_still",
+      "lie": 0.7
+     }
+    ]
+   },
+   "n_spirit": {
+    "lines": [
+     {
+      "t": "crake: The sea air does dreadful things to the skin.",
+      "lie": 0.7
+     }
+    ]
+   },
+   "n_playbill": {
+    "lines": [
+     {
+      "t": "crake: How amusing. Somebody's left their hat.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   "n_book": {
+    "lines": [
+     {
+      "t": "crake: A formality. It's quite usual. When a beneficiary's, ah, resumed.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "n_shop": {
+    "lines": [
+     {
+      "t": "crake: That afternoon? Was it. I must have... he'll have mentioned it.",
+      "tell": "blink"
+     }
+    ]
+   },
+   "n_dinghy": {
+    "lines": [
+     {
+      "t": "crake: Mrs Penhale was distraught. One made allowances.",
+      "tell": "lean_back",
+      "lie": 0.6
+     }
+    ]
+   },
+   "n_open": {
+    "lines": [
+     {
+      "t": "crake: You had no right to... That's a *consecrated*... I should like to sit down.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "crake: I should want that notarised."
@@ -708,6 +1022,90 @@
    ]
   },
   "show": {
+   "n_order": {
+    "lines": [
+     "inez: I've been to some funerals. I've never been to one where the corpse had seconds."
+    ]
+   },
+   "n_trestle": {
+    "lines": [
+     "inez: I leaned on it. Don't look at me like that. I *leaned* on it. It doesn't lean back like a box."
+    ]
+   },
+   "n_bearers": {
+    "lines": [
+     "inez: I leaned on it. Don't look at me like that. I *leaned* on it. It doesn't lean back like a box."
+    ]
+   },
+   "n_lime": {
+    "lines": [
+     "inez: I've got it on my good coat. It fizzes."
+    ]
+   },
+   "n_open": {
+    "lines": [
+     {
+      "t": "inez: It's very yellow. You'd think that it'd have faded.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "n_letter": {
+    "lines": [
+     "inez: \"Say you know nobody.\" That's the only honest thing that he's done all day."
+    ]
+   },
+   "n_spirit": {
+    "lines": [
+     "inez: Second Gentleman. I had him down as a ghost, and then as a fraud. It turns out he's just out of *work*."
+    ]
+   },
+   "n_playbill": {
+    "lines": [
+     "inez: Second Gentleman. I had him down as a ghost, and then as a fraud. It turns out he's just out of *work*."
+    ]
+   },
+   "n_book": {
+    "lines": [
+     {
+      "t": "inez: A carbon. So you put your name to being sorry, and it goes straight through.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "n_trust": {
+    "lines": [
+     "inez: Sixty-one thousand down to forty pounds. I thought I'd dropped some noughts. I looked on the floor."
+    ]
+   },
+   "n_type": {
+    "lines": [
+     "inez: I do love a broken letter. They never notice. They sit there looking straight at it."
+    ]
+   },
+   "n_oil": {
+    "lines": [
+     "inez: He waved at it. I'd like to know how you wave at a coat that's still in the bag."
+    ]
+   },
+   "n_shop": {
+    "lines": [
+     "inez: He waved at it. I'd like to know how you wave at a coat that's still in the bag."
+    ]
+   },
+   "n_dinghy": {
+    "lines": [
+     "inez: Seven years. She told them where the boat was, and they gave her a *sedative*."
+    ]
+   },
+   "n_back": {
+    "lines": [
+     {
+      "t": "inez: You said face, and he said back. I do like it when you're wrong. You do it so nicely.",
+      "tell": "smile_late"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: He's not taking it with him."
