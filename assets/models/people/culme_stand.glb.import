@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://o3qugsr07l2i"
-path="res://.godot/imported/culme_slump.glb-a239f9abb6657b0ba806f75d66c55270.scn"
+uid="uid://xuoy3irk2xj3"
+path="res://.godot/imported/culme_stand.glb-66425affdbe5fec32c076bdf929cfacf.scn"
 
 [deps]
 
-source_file="res://assets/models/people/culme_slump.glb"
-dest_files=["res://.godot/imported/culme_slump.glb-a239f9abb6657b0ba806f75d66c55270.scn"]
+source_file="res://assets/models/people/culme_stand.glb"
+dest_files=["res://.godot/imported/culme_stand.glb-66425affdbe5fec32c076bdf929cfacf.scn"]
 
 [params]
 

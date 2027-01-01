@@ -225,19 +225,15 @@
  "people": [
   {
    "who": "culme",
-   "pose": "slump",
+   "pose": "stand",
    "at": [
-    0.8,
-    0,
-    -0.6
+    0.9,
+    0.09,
+    0.2
    ],
    "look_at_player": false,
-   "yaw": 60.0,
-   "head_turn": [
-    0.0,
-    0.06,
-    0.0
-   ],
+   "rx": -90.0,
+   "yaw": 20.0,
    "details": {
     "head": {
      "note": "o_body"
