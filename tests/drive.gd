@@ -426,6 +426,14 @@ func reach() -> void:
 			if not await _can_aim(p):
 				bad.append(id)
 		ok(bad.is_empty(), "%s: %d things, unreachable: %s" % [sc, n, bad])
+		# People, and things that only turn up later: somewhere to stand beside each.
+		var cut: Array = []
+		for p: Dictionary in DB.scenes[sc]["people"] + DB.scenes[sc]["props"].filter(func(x: Dictionary) -> bool: return x.has("x") and not x.has("far")):
+			var at: Vector3 = Builder.v3(p["at"])
+			var near: float = 1.6 if p.has("who") else 2.1
+			if not floor_map.keys().any(func(c: Vector2i) -> bool: return Vector2(c.x * STEP - at.x, c.y * STEP - at.z).length() < near):
+				cut.append(p.get("who", p.get("id", p.get("m"))))
+		ok(cut.is_empty(), "%s: cut off: %s" % [sc, cut])
 
 
 var floor_map: Dictionary = {}
@@ -607,6 +615,16 @@ func ride_ways(b: Dictionary, at: String) -> Array:
 
 
 ## Silas's rooms and the station: travel, the wall, the wireless, the tray.
+func autosave() -> void:
+	await to_case("laundry", [])
+	State.apply(["set tripped_here"])
+	g.player.global_position = Vector3(0, 0.1, 1)
+	g.unsaved = Game.AUTOSAVE
+	await frames(3)
+	ok(State.load_game("auto") and State.data.flags.has("tripped_here") and absf(float(State.data.player["at"][0])) < 0.2, "the game saves itself as you go, where you stand")
+	ok(g.unsaved < 1.0, "and not every frame")
+
+
 ## Out of the bottom drawer, through to the end, and home with nothing changed.
 func replay() -> void:
 	State.new_game()
@@ -639,6 +657,7 @@ func replay() -> void:
 
 
 func hub() -> void:
+	await autosave()
 	State.new_game()
 	State.data.outcomes["opening"] = "late"
 	for n: String in ["h_chair", "h_dots", "h_square"]:

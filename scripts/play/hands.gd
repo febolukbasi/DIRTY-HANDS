@@ -71,6 +71,8 @@ func pick(p: Prop) -> void:
 		var at: Vector3 = hit.get("point", p.global_position)
 		var back: Vector3 = (cam_from.origin - at).normalized()
 		cam_to = Transform3D(Basis.looking_at(-back), at + back * clampf(sz * 0.55, 0.3, 0.75))
+		if p.data.has("far") and not p.info.has("details"):
+			cam_to = Transform3D(Basis.looking_at(-back), cam_from.origin)  # too far off: he only stares
 	game.set_mode(Game.Mode.HOLD)
 	game.hud.cursor = game.hud.dot.size / 2
 	Sound.play("pick_up", -10.0)

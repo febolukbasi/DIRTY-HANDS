@@ -314,6 +314,11 @@ func next_case() -> void:
 
 # --- frame
 
+## Most cases stay in one place, so going somewhere isn't often enough to save on.
+const AUTOSAVE: float = 120.0
+var unsaved: float = 0.0
+
+
 func _process(dt: float) -> void:
 	var real: float = dt / maxf(Engine.time_scale, 0.01)
 	time += dt
@@ -337,6 +342,10 @@ func _process(dt: float) -> void:
 	tutor.tick(real)
 	hud.hint.visible = not (pages.root.visible or notebook.root.visible)
 	st().player = {"at": [player.global_position.x, player.global_position.y, player.global_position.z], "yaw": player.yaw, "pitch": player.pitch}
+	unsaved += real
+	if unsaved > AUTOSAVE and mode == Mode.WALK and st().outcome == "" and DB.cases.has(st().case_id):
+		unsaved = 0.0
+		State.save_game("auto")
 
 
 func _clock(dt: float) -> void:

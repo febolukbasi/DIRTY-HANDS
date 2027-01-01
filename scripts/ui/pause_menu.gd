@@ -84,10 +84,11 @@ func _menu() -> void:
 			if State.save_game("manual"):
 				game.hud.hint.text = "Saved."
 			go(), "type", Look.PAPER))
-		if _latest() != "":
-			v.add_child(Look.choice("Load the last save", 42, func() -> void:
-				if State.load_game(_latest()):
-					go(game.pages.recap), "type", Look.PAPER))
+		for k: Array in [["Load your last save", _latest(["manual", "quick"])], ["Load the last automatic save", _latest(["auto"])]]:
+			if k[1] != "":
+				v.add_child(Look.choice(k[0], 42, func() -> void:
+					if State.load_game(k[1]):
+						go(game.pages.recap), "type", Look.PAPER))
 		v.add_child(Look.choice("Measure this room (12 seconds)", 42, go.bind(_measure), "type", Look.PAPER))
 		v.add_child(Look.choice("Leave to the title", 42, go.bind(game.pages.title), "type", Look.PAPER))
 	else:

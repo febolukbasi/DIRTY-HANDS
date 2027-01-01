@@ -124,7 +124,7 @@ def metal(r,cols,rough,scr=1.,rust=0):
         x,y=r.uniform(0,N,2);a=r.uniform(0,np.pi);l=r.uniform(20,220);t=np.arange(0,l);sc[(y+t*np.sin(a)).astype(int)%N,(x+t*np.cos(a)).astype(int)%N]=r.random()
     c=ramp(b,*cols);c=np.clip(mul(c,1+.35*sc),0,1);ro=rough[0]+(rough[1]-rough[0])*b-.1*sc;h=b*.08-sc*.05
     if rust:
-        m=np.clip((fbm(r,4,7,.6)-.62+rust*.3)*6,0,1);rc=ramp(fbm(r,12,5),'#2e130a','#5f2a12','#8a4520','#a8632f');c=c*(1-m[...,None])+rc*m[...,None];ro=ro*(1-m)+.9*m;h=h+m*.15*fbm(r,40,3)
+        m=np.clip((fbm(r,4,7,.6)-.62+rust*.3)*6,0,1);rc=ramp(fbm(r,12,5),'#21150f','#38231a','#4c3225','#604434');c=c*(1-m[...,None])+rc*m[...,None];ro=ro*(1-m)+.9*m;h=h+m*.15*fbm(r,40,3)
     return c,h,ro
 def m_iron(r): save('iron',*metal(r,('#17191b','#26292b','#34383a','#404446'),(.35,.7)),1.2)
 def m_iron_rust(r): save('iron_rust',*metal(r,('#1c1c1c','#2c2d2d','#3d3e3d'),(.45,.8),1,.3),1.8)

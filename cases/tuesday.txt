@@ -380,7 +380,7 @@ name 9 Gannet Row
 ambience rain_window
 music parlor
 floor_sound wood
-spawn -2.3,1.7,-65
+spawn -1.4,2.2,-45
 enter silas: A clean hall, a good rug, and a stepladder lying on its side. It's the dullest thing I've ever been called out to.
 env sky=#6a7880 ambient=#6a5e4e ambient_energy=0.55 fog=0.015 fog_color=#c8b89a exposure=1.05
 room 0,0 6.4x5.6 h=2.9 wall=wallpaper floor=floor_wood ceil=plaster_cream dado=wood_mid

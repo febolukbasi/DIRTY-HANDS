@@ -201,7 +201,7 @@ func _process(dt: float) -> void:
 
 
 ## Only sends a volume that has really changed. Godot swaps out a small record for each one, and very rarely its sound thread
-## reads that record as it goes (a crash seen once, 31 Dec, in about 400 runs). So: thirty times a second at most, and never for nothing.
+## reads that record as it goes (a crash seen twice in many hundreds of test runs, never on demand). So: thirty times a second at most, and never for nothing.
 func _toward(p: AudioStreamPlayer, goal: float, step: float) -> void:
 	var v: float = move_toward(p.volume_db, goal, step)
 	if absf(v - p.volume_db) > 0.02:

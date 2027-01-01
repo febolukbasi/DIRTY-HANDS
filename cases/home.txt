@@ -736,7 +736,7 @@ wreath 24,1.05,-5.3 id=ferry_wreath
  look It's a brass plate on the rail, where the landing stage starts. There are fourteen names.
  d 0,0,0,0.8 Somebody's added a fifteenth, properly, with a chisel. T. WREN. The council's paid for it. | when: k_ferry_public
  d 0,0,0,0.8 Somebody's scratched in a fifteenth, with something small and sharp. It's a very neat hand. | when: !k_ferry_public
-bentwood_chair 24.5,0.1,-20.5 rot=15 id=sea_chair
+bentwood_chair 24.5,0.1,-20.5 rot=15 id=sea_chair far=30 aim=true
  when k_ch2; !k_ch8
  name A chair, at the end of the pier
  fixed

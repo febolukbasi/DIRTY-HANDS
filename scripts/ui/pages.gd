@@ -128,10 +128,10 @@ func manual(ret: Callable) -> void:
 	Look.grab_first.call_deferred(v)
 
 
-func _latest() -> String:
+func _latest(slots: Array = ["auto", "manual", "quick"]) -> String:
 	var best: String = ""
 	var bt: int = 0
-	for s: String in ["auto", "quick", "manual"]:
+	for s: String in slots:
 		if State.has_save(s):
 			var mt: int = FileAccess.get_modified_time("%s/%s.json" % [StateBridge.SAVE_DIR, s])
 			if mt >= bt:
