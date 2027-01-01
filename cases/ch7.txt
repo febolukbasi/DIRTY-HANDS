@@ -82,6 +82,20 @@ quilter: (Behind her, somebody's typing. She's moving her lips to it.)
 quilter: Is that for the record?
 > show cl_tremor
 quilter: I thought that it was the pen. {tell swallow} I bought him a new pen.
+> show cl_rota
+quilter: It's only who's out. {tell eyes_away} I do it in pencil. He's the only one who never asks me to change it.
+> show cl_four
+quilter: He initials everything. {tell swallow} I've got a drawer of his initials. I used to think, if they were all like that.
+> show cl_donot
+quilter: "Reporters are not present." {tell smile_late} That was my father's. It's meant to be a *joke*. I think that it was meant to be a joke.
+> show cl_ear
+quilter: It's so that he can hear. {tell breath_hold} He's never heard on the other side. Not since he was a boy. He never makes a fuss.
+> show cl_cushion
+quilter: He gets his cushions done. {tell swallow} I thought, well, it's a hard chair, in Number Two.
+> show cl_paper
+quilter: Those ought to have gone in the archive. {tell lean_forward} "Strake, A." We never *did* a Strake, A.
+> show cl_blank
+quilter: He drew one out of stores. {tell swallow} He signed for it. I said, "What's it for, Mr Poole?" and he said, "I have not begun it."
 > show *
 quilter: I only do the bookings.
 @talk ada nolawyer
@@ -111,6 +125,16 @@ ada: That's what most people come for.
 ada: Not in *here*, dear.
 > show cl_212
 ada: That's all that it was? {tell swallow} One *page*?
+> show cl_marriage
+ada: They stood just there. {tell smile_late} She'd got flowers off the railway bank. He'd borrowed the boots.
+> show cl_inquest
+ada: That's Tobias's chin. {tell breath_hold} That's the boy's, as well. Look at that. They were in the same *room*.
+> show cl_mine
+ada: He left one of those on the grave. {tell swallow} Under a stone. I thought that it was the nicest thing I'd ever seen in a paper.
+> show cl_paper
+ada: He used to write it all down. {tell eyes_away} I'd say, "It's going to rain," and he'd put it in the book.
+> show cl_tremor
+ada: He couldn't do his coat up, in October. {tell swallow} I did it for him. He said, "Thank you. It is the left that is worst."
 > show *
 ada: I'd ask the vicar. He's fishing.
 @talk mara nolawyer
@@ -138,6 +162,20 @@ mara: You used to be better at this.
 mara: I'll print it. I'll put "he said".
 > show cl_paper
 mara: He wrote them all *down*? {tell swallow} That's not evidence. That's... he's got better notes than me.
+> show cl_four
+mara: The fourth copy. {tell breath_hold} I had eleven of those. They came on my *birthday*.
+> show cl_donot
+mara: "Reporters are not present." {tell swallow} They mean the typists. I thought, for a second, that they meant me.
+> show cl_ear
+mara: He always put me on his right. {tell breath_hold} He said that there was a draught.
+> show cl_inquest
+mara: I've *run* that picture. {tell lean_forward} I've run it three times. I cropped him out.
+> show cl_mine
+mara: You were twenty-three. {tell swallow} You wrote one decent line about a dead man, and somebody's been carrying it around ever since. Mine get used for *chips*.
+> show cl_212
+mara: He framed it. {tell breath_hold} Don't touch it. I want a photograph. ... I want to sit down, and then I want a photograph.
+> show cl_pell_alibi
+mara: It's the first time that Pell's ever been useful. Don't tell him. I'd like to.
 > show *
 mara: I can't use that.
 @talk inez nolawyer
@@ -172,6 +210,32 @@ inez: Take your time.
 inez: He's listening. I meant Him. I didn't mean... God, now I'm doing it.
 > show cl_blank
 inez: He's got one ready for *himself*. {tell worry} That's the saddest thing I've ever seen, and I hate him.
+> show cl_rota
+inez: Three of them working, and the same one off. Every time. {tell swallow} It was on a *wall*. It had a drawing pin in it.
+> show cl_four
+inez: He's signed for every one. "For checking." {tell breath_hold} He's been *marking* you.
+> show cl_donot
+inez: "Do not contract." {tell breath_hold} "Do not get up." Silas. I've heard that voice. He asked me to spell *Inez*.
+> show cl_ear
+inez: Fifteen degrees. {tell swallow} It was never a *message*. He's a bit deaf.
+> show cl_cushion
+inez: There's pollen on it. I've got the other half of that square in a photograph. I've had it on my wall since she died.
+> show cl_marriage
+inez: "One son." {tell swallow} That's all he gets. It's the same as in yours.
+> show cl_inquest
+inez: He's looking right at him. {tell breath_hold} His hands haven't stopped.
+> show cl_paper
+inez: He's labelled them. He's got them in *order*. {tell swallow} I could convict him with one hand. I don't know why I want to cry.
+> show cl_212
+inez: So that's all that it was. One page. I'd have read it out on the steps myself.
+> show cl_mine
+inez: He's mended it with stamp paper. {tell swallow} You did that, you know. It's the one kind thing that anybody'd said. I don't know what you're supposed to do about it.
+> show cl_tremor
+inez: I had him down as somebody who'd never stop. {tell eyes_away} He's going to have to.
+> show cl_pell_alibi
+inez: Forty minutes, wrong, and *live*. That's the best alibi I ever heard.
+> show cl_holl_alibi
+inez: He stands in the porch. {tell swallow} Every year. And he came into work the next day and shouted at me about *overtime*.
 > show *
 inez: Will it stand up?
 @person quilter Miss Joan Quilter | alto_soft | clasp

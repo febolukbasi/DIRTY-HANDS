@@ -171,6 +171,94 @@
      }
     ]
    },
+   "ec_chair": {
+    "lines": [
+     {
+      "t": "thea: It goes by the bookcase. It's always been by the bookcase. Nobody's ever sat and *looked* at her.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_radio": {
+    "lines": [
+     {
+      "t": "thea: She'd never turn that off. She'd turn it *down*. She had it on all night. She said that it was company for the plants.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ec_glasses": {
+    "lines": [
+     {
+      "t": "thea: They're on the jam shelf. She'd have had a fit.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ec_drink": {
+    "lines": [
+     {
+      "t": "thea: I drank that stuff for twenty years. It's got lemon in. It doesn't smell of *green*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_diary": {
+    "lines": [
+     {
+      "t": "thea: \"Wear the pearls.\" She'd put them on for him. She never put them on for *me*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_door": {
+    "lines": [
+     {
+      "t": "thea: She took the chain off? She didn't take it off for the *vicar*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ec_hers": {
+    "lines": [
+     {
+      "t": "thea: \"And who said.\" What did she say? ... He's just *left* it. Where's the rest?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_judge": {
+    "lines": [
+     {
+      "t": "thea: That's the quay. I'd a red coat. I thought that it was a party.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ec_will": {
+    "lines": [
+     {
+      "t": "thea: I *know* what it looks like. I'd been practising how to say sorry. I'd got as far as the gate.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_penn": {
+    "lines": [
+     {
+      "t": "thea: Four minutes? He was longer than that over my *tonsils*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ec_call": {
+    "lines": [
+     {
+      "t": "thea: At eleven. That's when I answered it. I called out, \"Mummy, it's for you.\"",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "thea: I don't know. I was always at practice."
@@ -321,6 +409,86 @@
      }
     ]
    },
+   "ec_drink": {
+    "lines": [
+     {
+      "t": "penn: Barley water's excellent for the heart. I've always said so. In the *ordinary* way.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_glasses": {
+    "lines": [
+     {
+      "t": "penn: I didn't count the crockery. I suppose that I did see a wet tea towel.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ec_feet": {
+    "lines": [
+     {
+      "t": "penn: I'm a physician, not an upholsterer.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "ec_square": {
+    "lines": [
+     {
+      "t": "penn: I'm a physician, not an upholsterer.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "ec_diary": {
+    "lines": [
+     {
+      "t": "penn: She'd an *appointment*? She told me that she never saw a soul.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_penn": {
+    "lines": [
+     {
+      "t": "penn: It's my signature. One signs for what one's told. By the *face*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "ec_page": {
+    "lines": [
+     {
+      "t": "penn: I saw that. I took it for a letter. One doesn't read a lady's letters. I did think, it's very well *typed*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_hers": {
+    "lines": [
+     {
+      "t": "penn: I saw that. I took it for a letter. One doesn't read a lady's letters. I did think, it's very well *typed*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_will": {
+    "lines": [
+     {
+      "t": "penn: There! There's your girl. Ask about the girl.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ec_call": {
+    "lines": [
+     {
+      "t": "penn: From the courthouse? That's very respectable.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "penn: That's not medical."
@@ -439,6 +607,72 @@
      }
     ]
    },
+   "ec_chair": {
+    "lines": [
+     {
+      "t": "bunny: I've put it back. I've put it *exactly* back. I got down and did it with a ruler.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_feet": {
+    "lines": [
+     {
+      "t": "bunny: He leaned in. Oh, I do that. You do it when somebody's voice is going.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ec_drink": {
+    "lines": [
+     "bunny: I tried a bit on my tongue. Don't fuss, it was only a bit. I've gone all tingly, it's *fascinating*."
+    ]
+   },
+   "ec_glasses": {
+    "lines": [
+     {
+      "t": "bunny: He washed up. They never wash up. I nearly liked him.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "ec_square": {
+    "lines": [
+     {
+      "t": "bunny: Is that from where he *sat*? That's a narrow man. That's narrower than my sandwich tin.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ec_diary": {
+    "lines": [
+     {
+      "t": "bunny: She'd got powder on. Just a bit, for the pearls. I didn't put that in. I thought that it was hers.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_hers": {
+    "lines": [
+     {
+      "t": "bunny: That's under her hand. I had to lift each finger. I said excuse me.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_page": {
+    "lines": [
+     {
+      "t": "bunny: Silas, that's *you*. ... That's not finished. That's good, isn't it? That it's not *finished*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_penn": {
+    "lines": [
+     "bunny: Ivor's not a wicked man. He's just always about to be somewhere else."
+    ]
+   },
    "*": {
     "lines": [
      "bunny: Ooh. I don't know. Can I keep it?"
@@ -545,6 +779,58 @@
      {
       "t": "poole: \"Who was asked about it once, and who said.\" It is very plain. I should not have thought that there was anything to correct.",
       "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_chair": {
+    "lines": [
+     "poole: I believe that it is usual to photograph it before it is moved."
+    ]
+   },
+   "ec_radio": {
+    "lines": [
+     {
+      "t": "poole: One cannot hear a witness over a wireless. I have had to ask, in people's homes.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "ec_diary": {
+    "lines": [
+     "poole: It is kept very neatly. I see that she has abbreviated \"regarding\". It is quite correct."
+    ]
+   },
+   "ec_page": {
+    "lines": [
+     {
+      "t": "poole: It is incomplete. You will want to know how it goes on.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ec_blotter": {
+    "lines": [
+     {
+      "t": "poole: It is backwards. One would need a glass. \"That a page was taken out.\" I have not got a page marked for that.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ec_judge": {
+    "lines": [
+     "poole: Mr Justice Pask. He had a habit of looking at the clock. I left it out."
+    ]
+   },
+   "ec_penn": {
+    "lines": [
+     "poole: The doctor gave four minutes. I have it down. I did not put \"with his hat on\". He did not say it."
+    ]
+   },
+   "ec_call": {
+    "lines": [
+     {
+      "t": "poole: There are two boxes in the hall. The left one has an echo. The staff all use the right.",
+      "tell": "smile_late"
      }
     ]
    },
@@ -741,6 +1027,101 @@
     "lines": [
      {
       "t": "inez: \"Camera tripod, ours.\" That card's been on every scene that I've worked. Odile's only just parked.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_chair": {
+    "lines": [
+     {
+      "t": "inez: I walked in, and I saw that, and I thought of you. I nearly sent somebody else to fetch you.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_feet": {
+    "lines": [
+     {
+      "t": "inez: He leaned in. That isn't watching. I lean in like that when somebody's telling me something *good*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_square": {
+    "lines": [
+     "inez: He's small behind. I've got that down as \"slight build\"."
+    ]
+   },
+   "ec_radio": {
+    "lines": [
+     "inez: I turn mine off at the knob. He's gone all the way to the wall, so that it wouldn't *hum*."
+    ]
+   },
+   "ec_glasses": {
+    "lines": [
+     "inez: He's done the glasses, he's dried his hands, and he's put them on the wrong shelf. It's nearly funny. He didn't *live* here."
+    ]
+   },
+   "ec_drink": {
+    "lines": [
+     "inez: There's one in my mother's porch. I've rung her. She says that she's had it for years and it's no trouble."
+    ]
+   },
+   "ec_diary": {
+    "lines": [
+     {
+      "t": "inez: She'd got her pearls on. She thought that somebody was finally going to *ask* her.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ec_door": {
+    "lines": [
+     "inez: No force. She stood back to let him by. She'll have said, \"Mind the mat.\""
+    ]
+   },
+   "ec_page": {
+    "lines": [
+     {
+      "t": "inez: That one's going in my bag. Not the evidence bag. *My* bag. \"Who was able to describe anybody.\" Silas. He's read you.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ec_hers": {
+    "lines": [
+     "inez: \"And who said.\" He's stopped where she stopped. It isn't a *taunt*. I wish that it was. I know what to do with a taunt."
+    ]
+   },
+   "ec_blotter": {
+    "lines": [
+     "inez: \"And who said.\" He's stopped where she stopped. It isn't a *taunt*. I wish that it was. I know what to do with a taunt."
+    ]
+   },
+   "ec_judge": {
+    "lines": [
+     "inez: She's turned him round. I'd have done that *years* ago."
+    ]
+   },
+   "ec_will": {
+    "lines": [
+     "inez: A hundred pounds, for a cello. I've had killings for less. I've never had one where she'd bought the thing a *tram ticket*."
+    ]
+   },
+   "ec_penn": {
+    "lines": [
+     "inez: Four minutes. I've taken longer than that to find my hat."
+    ]
+   },
+   "ec_ticket": {
+    "lines": [
+     "inez: He remembers the cello. He said that it was no trouble at all. He said that it stood up for a lady."
+    ]
+   },
+   "ec_call": {
+    "lines": [
+     {
+      "t": "inez: It's from *our* hall. It's from downstairs. I've used that telephone.",
       "tell": "breath_hold"
      }
     ]

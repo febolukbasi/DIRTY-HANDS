@@ -131,6 +131,26 @@ pike: They *are* correct. The results. {tell lean_forward} I should think. From 
 > show pr_missed
 pike: Where? {tell breath_hold} ... Oh. The bishop. Oh, that's a pity. {tell swallow} {do set pike_bishop}
 silas: I hadn't said which game.
+> show pr_board
+pike: That's how it finished. {tell hand_still} I mean, it looks finished.
+> show pr_king
+pike: That's the proper way. {tell smile_late} A lot of them just get up.
+> show pr_fast
+pike: She never has time for hers. {tell eyes_away} I take it away again. It's still full.
+> show pr_leaf
+pike: I use a good leaf. {tell hand_still} {lie .6} It's the lemon. It turns.
+> show pr_ring
+pike: It'll come out, with a bit of vinegar. {tell swallow} I always say, *use the mat*.
+> show pr_struck
+pike: {tell breath_hold} ... They were quite right. {lie .8} It was only a friendly.
+> show pr_sheets
+pike: I'd a cold. {tell eyes_away} {lie .4} I generally have a cold.
+> show pr_barred
+pike: I typed those up. {tell lean_back} They don't ask me what I think. I spelled "declined" right.
+> show pr_book
+pike: That's private. {tell breath_hold} That's only... They *signed* it. You can see that they signed it.
+> show g_misprint
+pike: I saw that. {tell lean_forward} Well, he's right. It ought to be put down the way it went.
 > show *
 pike: I couldn't tell you, sir. I only do the tea.
 > wrong pr_king
@@ -187,6 +207,22 @@ ilse: No queens. {tell lean_forward} He can't bear them, can he? He'd swap his o
 ilse: An hour and fifty? For *that*? I'd have been home. I'd have had a bath.
 > show pr_struck
 ilse: They did that to Norris? {tell breath_hold} ... They used to do it to me.
+> show pr_king
+ilse: Ormerod *resigned*? {tell lean_forward} He'd never resign to me. He used to offer me a draw, when I had two rooks.
+> show pr_missed
+ilse: It's there. Bishop takes. {tell smile_late} A *dog* would play it. So that's not me, is it? Thank you. Write that down.
+> show pr_tea pr_urn
+ilse: I don't drink it. I've never had a hot drink in that club. I've never had the *time*.
+> show pr_ring pr_tray
+ilse: Somebody brought him a tray? At home? {tell eyes_away} I've never been in their homes. None of us has. I mean, none of the *women*.
+> show pr_sheets pr_played
+ilse: That's every uncle I've ever had. {tell lean_forward} Move three, he locks the shed.
+> show pr_letter
+ilse: KINDLY. {tell lean_back} He wants to be *printed*. I've been printed. It's nothing.
+> show pr_barred
+ilse: Third time. They had it typed up in advance. There's a gap for the date.
+> show pr_book
+ilse: He makes you sign? {tell swallow} ... I signed. In October. I thought it was for a collection.
 > show *
 ilse: It's not a chess thing. I only do chess things.
 @talk strand nerve=8 lawyer="My brother-in-law's in chambers. He's a *dreadful* player, but he's in chambers."
@@ -234,6 +270,24 @@ strand: ... It's your move, I think. {tell eyes_away}
 strand: Unsound. But pretty.
 > show pr_leaf
 strand: Is that what it *was*? It said in the paper that it was a dart. I said that it was a dart. {tell swallow}
+> show pr_board pr_three
+strand: It's not a composition. I did hope. {tell eyes_away} Nobody'd compose that. It's got no *wit*.
+> show pr_king
+strand: He laid it down himself? {tell swallow} That's good manners. That's appalling good manners.
+> show pr_missed
+strand: One sees it at once. {tell breath_hold} I saw it at once, and I thought, "Ah, a *blunder*." I didn't think, "Ah, a *man*."
+> show pr_clock
+strand: An hour and fifty. To play *that*?
+> show pr_tea pr_urn
+strand: I'm down as "Mr S: as it comes". {tell swallow} It comes very sweet. I've never liked to say.
+> show pr_sheets
+strand: Rook's pawn. {tell lean_forward} I've seen forty of those. One stops seeing them. That's the awful thing about a dull move.
+> show pr_struck
+strand: Struck *out*? {tell breath_hold} You can't strike out a game. It *happened*.
+> show pr_letter
+strand: I did print it. {tell swallow} I put "An amusing position, from a correspondent".
+> show g_misprint
+strand: I had that one on the spike. I took it for a pedant. {tell breath_hold} "I was present." Present at *what*?
 > show *
 strand: Could I use that? No? Thursday, then.
 @talk ketter nerve=9 lawyer="The club retains a man. He plays on board six."
@@ -279,6 +333,24 @@ ketter: Hm. I'd want to see that written down.
 ketter: Yes, that's my ruling. It's quite usual. One can't have the tea-man on the *board*. {tell shoulders_up}
 > show pr_barred
 ketter: It wasn't personal. There's only the one lavatory.
+> show pr_board pr_three
+ketter: Poor Hugo. Mated by a *nobody*. {tell eyes_away} I do hope I'm not being callous.
+> show pr_king
+ketter: Good man. {tell swallow} One does tip it. Even then.
+> show pr_clock pr_missed
+ketter: Well, that's no master. {tell lean_back} A master'd have been home by ten.
+> show pr_fast
+ketter: We had to ask her to slow down. {tell smile_late} {lie .4} It upsets the clocks.
+> show pr_tea pr_urn
+ketter: He's very good. {tell breath_hold} He knew about my *liver* before I did.
+> show pr_ring pr_tray
+ketter: That's one of ours. {tell lean_forward} What was it doing at Hugo's? One doesn't take the *trays* home.
+> show pr_sheets
+ketter: Out in the first round. {tell smile_late} Every year. We give him a sherry.
+> show pr_letter
+ketter: "Kindly print." {tell eyes_away} It's rather sad, isn't it? The "kindly".
+> show pr_book
+ketter: He did ask me for a game, last week. {tell breath_hold} I said, "Any time, Norris." I said, "Pop *round*."
 > show *
 ketter: Not my department. Try the committee. ... Ah.
 @talk inez
@@ -315,6 +387,38 @@ inez: It's the coat.
 inez: Is this a tactic?
 > fallback lie
 inez: That's not how the horse moves.
+> show pr_board pr_three
+inez: I only know how the horse goes. But I can see it's the same bit of fence, three times.
+> show pr_king
+inez: He knocked his own king over. {tell swallow} He was *dying*, and he minded his manners.
+> show pr_missed
+inez: So he's not a genius. Good. I've had my fill of geniuses. I work with one. He can't boil an egg.
+> show pr_clock
+inez: An hour and fifty. He'd have been sat there, *thinking*, and watching the man go gray.
+> show pr_fast
+inez: She beat me in four moves. She didn't sit down.
+> show pr_tea pr_leaf
+inez: Right down to which side the spoon goes. I've been married to people who couldn't do that. One person. I've been married to one.
+> show pr_ring pr_tray
+inez: Six on the rack, and five there. I do like it when it's only *counting*.
+> show pr_urn
+inez: I'm on it. {tell breath_hold} "Det. Rook: strong, 1, no saucer." I've been in there *once*.
+> show pr_struck
+inez: "Does not count." {tell eyes_away} Three times. In ink. I'd have gone home and kicked something.
+> show pr_sheets pr_played
+inez: You played him? I've been *interviewing* people, and you've been playing *games*? ... Was he any good?
+> show pr_letter
+inez: He wants it in the paper. {tell swallow} He'd have cut it out. He'd have had a frame.
+> show pr_barred
+inez: I know that one. I've had that one. They always say "declined", as if you'd offered them a *cake*.
+> show pr_book
+inez: They signed. They'd have thought, humor him. It was the last thing any of them wrote.
+> show pr_snap
+inez: I saw that from the door. He set them all up again after. Every one. He got them dead center.
+> show pr_corrected
+inez: He put you *right*. On a dead man's last move. And then he said, "Biscuit?"
+> show g_misprint
+inez: "He was interrupted." {tell breath_hold} By *what*? By *you*, you... It's him, isn't it. He's cross about the *paperwork*.
 > show *
 inez: Looks like a clue. I could be wrong. I thought that the castle was a *hat*.
 @person pike Norris Peel | tenor_soft | stand sit

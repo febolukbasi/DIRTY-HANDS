@@ -90,6 +90,30 @@
      }
     ]
    },
+   "di_gil": {
+    "lines": [
+     {
+      "t": "gil: That's me! I look like I've been *shot*.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "di_why": {
+    "lines": [
+     {
+      "t": "gil: Four years. I did the last two in the laundry. I've still got the hands.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "di_list": {
+    "lines": [
+     {
+      "t": "gil: I'm not on that, am I? ... No. Good. I don't like a list. I've generally been on it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "gil: I don't do reading."
@@ -283,6 +307,62 @@
     "lines": [
      {
       "t": "moll: That's Harold. That's Dr Finn. That's me. He's spelled me right. They mostly put a U.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "di_ruled": {
+    "lines": [
+     {
+      "t": "moll: I knew all of them. They were so much younger than me. I used to send a card.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "di_moll_gates": {
+    "lines": [
+     {
+      "t": "moll: That's what I said. Is it down? Have you got \"little\"? It was a *little* key.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "di_moll_wren": {
+    "lines": [
+     {
+      "t": "moll: He'd his cap in his hand. He said, \"Please, Mrs Moll.\" I told him not to be familiar.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "di_moll_ready": {
+    "lines": [
+     {
+      "t": "moll: I've put the good cushion out. He'd got a bad back, by the sound of him. You can hear it when they sit.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "di_two_cups": {
+    "lines": [
+     {
+      "t": "moll: I've put the good cushion out. He'd got a bad back, by the sound of him. You can hear it when they sit.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "di_steno_pad": {
+    "lines": [
+     {
+      "t": "moll: Oh, that's nice. \"Your name.\" That's an easy one. Edda. They never asked me that, the first time.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "di_ear": {
+    "lines": [
+     {
+      "t": "moll: He'd very sore eyes. I wanted to give him my handkerchief. I thought, no, they'll think that I've something to be sorry for.",
       "tell": "swallow"
      }
     ]
@@ -491,6 +571,85 @@
      {
       "t": "inez: That gets Gil off. That's a terrible face. Where did you... Why've *you* got it?",
       "tell": "smile_late"
+     }
+    ]
+   },
+   "di_list": {
+    "lines": [
+     {
+      "t": "inez: Ten out of eleven. He's used a *ruler*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "di_ruled": {
+    "lines": [
+     {
+      "t": "inez: There's one here that I went to. A gas tap. I was a constable. I remember thinking, that's a funny place for a chair.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "di_gil": {
+    "lines": [
+     {
+      "t": "inez: Gil couldn't open a tin. He's the only man in Vesper I'd swear was innocent, and nobody'd ask me.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "di_why": {
+    "lines": [
+     {
+      "t": "inez: Gil couldn't open a tin. He's the only man in Vesper I'd swear was innocent, and nobody'd ask me.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "di_moll_gates": {
+    "lines": [
+     {
+      "t": "inez: A little key. Fourteen people, and it was a *little* key.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "di_moll_wren": {
+    "lines": [
+     {
+      "t": "inez: \"In writing.\" I don't want to like her. I've had two cups of tea.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "di_moll_call": {
+    "lines": [
+     "inez: She's had her hat on since *Monday*. She's been sleeping in the chair, so as not to squash it."
+    ]
+   },
+   "di_moll_ready": {
+    "lines": [
+     "inez: She's had her hat on since *Monday*. She's been sleeping in the chair, so as not to squash it."
+    ]
+   },
+   "di_two_cups": {
+    "lines": [
+     "inez: She's got a cushion out for him. He's coming to kill her, and she's worried about his back."
+    ]
+   },
+   "di_steno_pad": {
+    "lines": [
+     {
+      "t": "inez: He's written your questions. Has he done them well? ... Don't answer that. Your face did.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "di_ear": {
+    "lines": [
+     {
+      "t": "inez: He was crying, and nobody noticed. Who's in a room like that and doesn't get noticed? No, go on. Say it out loud. I want to hear if it sounds as bad as it does in here.",
+      "tell": "breath_hold"
      }
     ]
    },

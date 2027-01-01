@@ -319,6 +319,134 @@
      }
     ]
    },
+   "tu_ladder": {
+    "lines": [
+     {
+      "t": "loam: I do wish people would throw the old one out. They never do. They think it'll be hurt.",
+      "tell": "smile_late",
+      "lie": 0.4
+     }
+    ]
+   },
+   "tu_oldladder": {
+    "lines": [
+     {
+      "t": "loam: I do wish people would throw the old one out. They never do. They think it'll be hurt.",
+      "tell": "smile_late",
+      "lie": 0.4
+     }
+    ]
+   },
+   "tu_bulb": {
+    "lines": [
+     {
+      "t": "loam: They work loose, dear. It's the trams.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "tu_dent": {
+    "lines": [
+     {
+      "t": "loam: Doors will. You want a felt pad on that.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "tu_cups": {
+    "lines": [
+     {
+      "t": "loam: I always wash up. It's only manners. I mean, I'm *sure* he did.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_watch": {
+    "lines": [
+     {
+      "t": "loam: Four o'clock. People do like a round number, at the end.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_policy_n": {
+    "lines": [
+     {
+      "t": "loam: I told them they were worth more. They went quite pink.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "tu_policy_t": {
+    "lines": [
+     {
+      "t": "loam: I told them they were worth more. They went quite pink.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "tu_wax": {
+    "lines": [
+     {
+      "t": "loam: It's a lovely shine, though. She must have treated herself.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "tu_soda": {
+    "lines": [
+     {
+      "t": "loam: It's a lovely shine, though. She must have treated herself.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     }
+    ]
+   },
+   "tu_bell": {
+    "lines": [
+     {
+      "t": "loam: It'd be boys. They ring, and then they run.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "tu_chart": {
+    "lines": [
+     {
+      "t": "loam: Isn't it beautiful? I do the ink. You have to hold your breath.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_stamp": {
+    "lines": [
+     {
+      "t": "loam: That's the wrong... that stamp wants adjusting. I'll see to it. Leave it with me, dear.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     }
+    ]
+   },
+   "tu_order": {
+    "lines": [
+     {
+      "t": "loam: It's for my talks. I do the Mothers' Union.",
+      "tell": "smile_late",
+      "lie": 0.6
+     }
+    ]
+   },
+   "tu_short": {
+    "lines": [
+     {
+      "t": "loam: Poor Mr Quire. He did look so worried. Nobody ever *helps* that man.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "loam: That seems about right."
@@ -534,6 +662,86 @@
      "quire: She showed me that once. She was *upset*. She said, \"This one's cheating.\""
     ]
    },
+   "tu_leaflet": {
+    "lines": [
+     {
+      "t": "quire: Fig. 3 and Fig. 5. They're in order of frequency. Would you mind telling me what Fig. 7 is? No. Don't.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_fig5": {
+    "lines": [
+     {
+      "t": "quire: Fig. 3 and Fig. 5. They're in order of frequency. Would you mind telling me what Fig. 7 is? No. Don't.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_ladder": {
+    "lines": [
+     {
+      "t": "quire: A door opens inward. One hurries. Yes. That's the largest single category. I'd never thought of it as a *door*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "tu_dent": {
+    "lines": [
+     {
+      "t": "quire: A door opens inward. One hurries. Yes. That's the largest single category. I'd never thought of it as a *door*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "tu_watch": {
+    "lines": [
+     {
+      "t": "quire: The hour exactly. The odds of the hour exactly are one in sixty. I'm sorry. I can't stop.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_chart": {
+    "lines": [
+     {
+      "t": "quire: I ought to be pleased. Nobody's ever been right for five months. It's like being *watched*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "tu_stamp": {
+    "lines": [
+     {
+      "t": "quire: 3.40. He died at four. ... That isn't an average. That's an *appointment*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_order": {
+    "lines": [
+     {
+      "t": "quire: Three ladders. I've only heard about the one.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_fourteen": {
+    "lines": [
+     {
+      "t": "quire: It isn't *meant* to come out. It's meant to come out on *average*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_short": {
+    "lines": [
+     {
+      "t": "quire: It was a *joke*. I don't make many. I shan't again.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "quire: I'd need a larger sample."
@@ -701,6 +909,102 @@
      {
       "t": "boon: Three pairs of slippers? What, for the *ladders*?",
       "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_ladder": {
+    "lines": [
+     {
+      "t": "boon: Nothing wrong with that ladder! It's the *gentleman* that broke.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_dent": {
+    "lines": [
+     {
+      "t": "boon: Nothing wrong with that ladder! It's the *gentleman* that broke.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_leaflet": {
+    "lines": [
+     {
+      "t": "boon: Petty drew those. Clever, aren't they? I never look at the rug without thinking of it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "tu_fig5": {
+    "lines": [
+     {
+      "t": "boon: Petty drew those. Clever, aren't they? I never look at the rug without thinking of it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "tu_stamp": {
+    "lines": [
+     {
+      "t": "boon: Twenty to four. Prompt! That's the sort of service that... What time did he fall?",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "tu_chart": {
+    "lines": [
+     {
+      "t": "boon: Ah, that's the good one. That's the one where the lines are friends.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "tu_policy_n": {
+    "lines": [
+     {
+      "t": "boon: Generous. I'd call that generous. Did I sign those? I sign a lot of things before lunch.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_policy_t": {
+    "lines": [
+     {
+      "t": "boon: Generous. I'd call that generous. Did I sign those? I sign a lot of things before lunch.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_short": {
+    "lines": [
+     {
+      "t": "boon: Oh, we *roared*. ... I roared.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_wax": {
+    "lines": [
+     {
+      "t": "boon: Floors aren't my side. I've people for floors.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "tu_soda": {
+    "lines": [
+     {
+      "t": "boon: Floors aren't my side. I've people for floors.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "tu_fourteen": {
+    "lines": [
+     {
+      "t": "boon: There you are. Reliable! It's very... You know, when you say it in *that* voice, it isn't very nice.",
+      "tell": "eyes_away"
      }
     ]
    },
@@ -881,6 +1185,78 @@
      "bess: That's not one of ours. Whose is it? It's been nowhere. Look at the sole."
     ]
    },
+   "tu_wax": {
+    "lines": [
+     {
+      "t": "bess: I've been round that patch for a week. I walk *round* it. I didn't know why.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_soda": {
+    "lines": [
+     {
+      "t": "bess: I've been round that patch for a week. I walk *round* it. I didn't know why.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_fig5": {
+    "lines": [
+     {
+      "t": "bess: That's not ours. Mum wouldn't have that up. She said that it made the kettle look common.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_cups": {
+    "lines": [
+     {
+      "t": "bess: She'd put the handles to the wall. So they don't get knocked. I do it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "tu_policy_t": {
+    "lines": [
+     {
+      "t": "bess: She never told me. I'd been cross with her that day about the coal.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_ladder": {
+    "lines": [
+     {
+      "t": "bess: Is that the gentleman's? Mr Nye's? I'd like to write to somebody. Has he got anybody?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_lefts": {
+    "lines": [
+     {
+      "t": "bess: One tin of wax. She wrote it *down*. She wrote it down next to the slippers.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_order": {
+    "lines": [
+     {
+      "t": "bess: One tin of wax. She wrote it *down*. She wrote it down next to the slippers.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_stamp": {
+    "lines": [
+     {
+      "t": "bess: She came the next morning, with the envelope. When did she do *mine*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "bess: I don't know, love. I only sew."
@@ -1042,6 +1418,67 @@
      "dudley: He loved that ladder. I'd have had to have it at the wedding."
     ]
    },
+   "tu_ladder": {
+    "lines": [
+     {
+      "t": "dudley: That's rather a good ladder. I was going to ask if I could have it. I don't think I will.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_bulb": {
+    "lines": [
+     {
+      "t": "dudley: It's all *right*? He rang me up about that bulb. He said, \"I think it's poorly, Dudley.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_dent": {
+    "lines": [
+     "dudley: He'd have said sorry to the door."
+    ]
+   },
+   "tu_leaflet": {
+    "lines": [
+     {
+      "t": "dudley: It's the same rug! I mean it's *the same rug*. He'd had it since the old King.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_cups": {
+    "lines": [
+     {
+      "t": "dudley: He only had two cups. He'd one for him, and one for if anybody came. I didn't come, much.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "tu_watch": {
+    "lines": [
+     {
+      "t": "dudley: I gave him that. Well. I won it, and it didn't go with anything.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_policy_n": {
+    "lines": [
+     {
+      "t": "dudley: I spent it before I'd got it. It was *green*. It had a strap round the bonnet.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "tu_stamp": {
+    "lines": [
+     {
+      "t": "dudley: Twenty to *four*? He'd only just put the phone down. He was telling me about a *cake*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "dudley: That's his. I mean, that's mine. ... You can have it."
@@ -1164,6 +1601,150 @@
    ]
   },
   "show": {
+   "tu_ladder": {
+    "lines": [
+     "inez: He'd painted DON'T on it. That's a man who reads the instructions."
+    ]
+   },
+   "tu_oldladder": {
+    "lines": [
+     "inez: He'd painted DON'T on it. That's a man who reads the instructions."
+    ]
+   },
+   "tu_bulb": {
+    "lines": [
+     {
+      "t": "inez: Half a turn. He died for half a turn.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "tu_slipper": {
+    "lines": [
+     "inez: I've been looking for the other one for two hours. I've had the coal out."
+    ]
+   },
+   "tu_lefts": {
+    "lines": [
+     "inez: I've been looking for the other one for two hours. I've had the coal out."
+    ]
+   },
+   "tu_dent": {
+    "lines": [
+     "inez: I went in and out of that door nine times, and I only looked at the outside of it."
+    ]
+   },
+   "tu_leaflet": {
+    "lines": [
+     {
+      "t": "inez: I've got that at *home*. It's on the back of the larder door. It came free.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_fig5": {
+    "lines": [
+     {
+      "t": "inez: I've got that at *home*. It's on the back of the larder door. It came free.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_cups": {
+    "lines": [
+     "inez: Somebody washed up, and then somebody died. I'd have thought it'd be the other way about."
+    ]
+   },
+   "tu_watch": {
+    "lines": [
+     "inez: Next door said it went with the pips. She said that it was \"ever so neat\"."
+    ]
+   },
+   "tu_policy_n": {
+    "lines": [
+     "inez: Same day of the week, same nice lady. I'm not saying anything. I'm *pointing*."
+    ]
+   },
+   "tu_policy_t": {
+    "lines": [
+     "inez: Same day of the week, same nice lady. I'm not saying anything. I'm *pointing*."
+    ]
+   },
+   "tu_wax": {
+    "lines": [
+     "inez: One square yard. You'd have to put it just where a person'd come round the corner with her mind on something else."
+    ]
+   },
+   "tu_soda": {
+    "lines": [
+     "inez: One square yard. You'd have to put it just where a person'd come round the corner with her mind on something else."
+    ]
+   },
+   "tu_bell": {
+    "lines": [
+     "inez: Nobody can leave a bell. I've tried it. I've sat on my hands."
+    ]
+   },
+   "tu_chart": {
+    "lines": [
+     "inez: It's a picture of people falling over, and somebody's *pleased* with it. You can tell from the ink."
+    ]
+   },
+   "tu_stamp": {
+    "lines": [
+     {
+      "t": "inez: I've had the clock in that office checked. It's right. I do so wish it wasn't.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "tu_order": {
+    "lines": [
+     "inez: \"For demonstration.\""
+    ]
+   },
+   "tu_short": {
+    "lines": [
+     "inez: I've said worse in a canteen. Nobody ever *took me up* on it."
+    ]
+   },
+   "tu_fourteen": {
+    "lines": [
+     "inez: She said that to me, and then she gave me a shortbread. I ate it. I was halfway down the stairs."
+    ]
+   },
+   "tu_quire": {
+    "lines": [
+     {
+      "t": "inez: Don't touch it. And don't let him hear a bell.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_fifth": {
+    "lines": [
+     {
+      "t": "inez: Don't touch it. And don't let him hear a bell.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "tu_left": {
+    "lines": [
+     {
+      "t": "inez: \"It's the one you step off with.\" I've been going down stairs sideways.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_table": {
+    "lines": [
+     {
+      "t": "inez: Nine, in thirteen years. All off one boat. He's put \"somebody ought to look\", and he's filed it. In the right place.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Looks ordinary. ... I'm starting to hate that word."

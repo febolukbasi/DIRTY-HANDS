@@ -90,6 +90,28 @@ tam: (He looks me straight in the eye. I can see his lips. One. Two. Three.)
 tam: Is that good? You said it as if it was good.
 > show wh_statement
 tam: He never wrote *anything* down. {tell breath_hold} He used to say, "A pen's a witness."
+> show wh_chair
+tam: That's the client's chair. {tell swallow} They never stay in it. It's got a bad spring. Mr Strake had it put in.
+> show wh_porter
+tam: He'd never say a thing twice. {tell lean_forward} He'd make *you* say it twice.
+> show wh_glass
+tam: I do the glasses! {tell breath_hold} I do them on a tray. I've never done one on a *hanky*.
+> show wh_dictating
+tam: I change the cylinders. {tell eyes_away} He shouts at it. He calls it Miss Potts.
+> show wh_neat
+tam: You mean it's supposed to be *me*? {tell breath_hold} All of it? Somebody sat down and did that?
+> show wh_tam_home
+tam: She *kept* it? {tell smile_late} She kept my tie?
+> show wh_tam_hand
+tam: It's gone green. Do you want to see? {tell smile_late} The goalpost's all right.
+> show wh_tam_told
+tam: I did it, and all. I counted to three. {tell swallow} The sergeant wrote something down.
+> show wh_tam_row
+tam: It was nine people? {tell swallow} I thought that it was only the stairs.
+> show wh_pell_tip
+tam: "Consider the boy." {tell eyes_away} That's me, is it. I'm twenty next month.
+> show wh_gun
+tam: I didn't put that there. {tell breath_hold} That's where he keeps his slippers.
 > show *
 tam: I don't know, sir. I only do pencils.
 @talk porter nolawyer
@@ -123,6 +145,20 @@ porter: I used to do days.
 porter: ...Mm? No. I'm here.
 > fallback lie
 porter: You don't say.
+> show wh_statement
+porter: That'd be it. {tell lean_forward} There was a pen going. You can hear it, on that floor. It went on after the talking stopped. {tell swallow} No. It stopped first.
+> show wh_glass
+porter: I do them upside down. On a cloth. {tell eyes_away} My mum did. You don't see young people do it.
+> show wh_dictating
+porter: So it wasn't the machine. {tell swallow} I'd told myself that it was the machine.
+> show wh_tam_home wh_tam_hand
+porter: The lad went at six. He said good night, and he dropped his hat. He always drops his hat.
+> show wh_tam_row
+porter: He said that to the whole stairs. {tell smile_late} He said sorry to me, after. He said sorry to the *banister*.
+> show wh_page
+porter: "One honest hand." {tell eyes_away} I've been trying to think which of his I saw. He'd gloves. Gray. He took one off to sign.
+> show wh_dots
+porter: He'd have stood it there. By the fire. {tell lean_forward} The case. I thought, that'll be to keep it dry.
 > show *
 porter: I only do the door.
 @talk pell nerve=9 lawyer="I shall ring the Attorney General. He'll know who it is."
@@ -162,6 +198,22 @@ pell: I know this one. I'm not to fill it. {tell swallow} ...It's just that I th
 pell: You touched your ear. No? You ought to. You told a judge that people do.
 > show wh_tam_hand
 pell: He might have used the *other*... {tell breath_hold} Damn. Damn. It was such a nice clean line.
+> show wh_chair
+pell: I'd noted the chair. {tell swallow} {lie .6} I'd put it down to housekeeping.
+> show wh_porter
+pell: One voice. Talking to *himself*. {tell smile_late} Guilt. Chapter four.
+> show wh_statement
+pell: A confession! {tell lean_forward} Under duress. From a tea boy. {tell eyes_away} It loses something, out loud.
+> show wh_neat
+pell: Elegant, I call it. {tell breath_hold} Whoever... *however* it came about.
+> show wh_tam_home
+pell: An aunt. {tell lean_back} Aunts have been bought.
+> show wh_page
+pell: That's one of yours. {tell lean_forward} April. I've got it underlined. {tell swallow} How would a *tea boy* get hold of it?
+> show wh_stamp
+pell: Four of four. Mine are all threes. {tell eyes_away} I've checked. I checked very quickly.
+> show wh_gun
+pell: For *you*? {tell swallow} There wasn't one for me. I did look.
 > show *
 pell: Page twelve. I've read it.
 @talk poole nolawyer
@@ -194,6 +246,22 @@ poole: I shall put it down as it was said.
 poole: "Everybody has one honest hand." {tell hand_still} The fourteenth of the month. You had been asked about a glove. It got a laugh.
 silas: You remember that?
 poole: I remember all of it. It is not a gift that one would choose.
+> show wh_chair
+poole: I shall describe it as "moved". {tell lean_forward} Unless you would prefer "turned". It is not quite the same.
+> show wh_porter
+poole: "As if he had been asked to repeat something." It is well observed. {tell smile_late} They do drop their voices at the end.
+> show wh_statement
+poole: It is not finished. {tell hand_still} It is a pity. He had begun quite well.
+> show wh_dictating
+poole: They are not reliable. {tell eyes_away} They will take down a cough, and miss a name.
+> show wh_tam_hand
+poole: Then it ought to be in the record. {tell lean_forward} If you will say it, I shall see that it is there.
+> show wh_tam_told
+poole: He counted to three. I have it down as a pause.
+> show wh_sixpence
+poole: It is for the ribbon. They have never put it up.
+> show wh_stamp
+poole: That would be the public copy. {tell smile_late} They are quite faint by the fourth. I do press.
 > show *
 poole: It ought to have a number.
 @talk inez
@@ -231,6 +299,34 @@ inez: Mm.
 inez: No.
 > show wh_tam_told
 inez: "Just a hat." {tell worry} Fourteen witnesses in two years, and that's the best description that I've had.
+> show wh_chair
+inez: Same turn. Same leg. {tell swallow} I don't even need the ruler now. I can feel it, like a picture that's not straight.
+> show wh_porter
+inez: An hour and twenty minutes, and only the one voice. What's the *other* one doing?
+> show wh_statement
+inez: "I now wish to correct the record." He's never wished that in his life. {tell breath_hold} So who wished it for him?
+> show wh_glass
+inez: He's washed up again. He's got better manners than my *brother*.
+> show wh_dictating
+inez: He's put the lid back on the box. He took the one thing that'd hang him, and he put the *lid* back on.
+> show wh_neat
+inez: It's you. {tell swallow} I looked round this room, and I thought, Silas has been here. I had to check where you were. I'm sorry. I did check.
+> show wh_tam_home wh_tam_hand
+inez: He can't lift a teapot, and he was doing the foxtrot. I've *met* Mrs Dunphy. She gave me a demonstration.
+> show wh_tam_row
+inez: Nine witnesses. If you want to kill a man quietly, don't tell the stairs.
+> show wh_pell_tip
+inez: He framed it. He's got it on the *wall*. I had to lift it off the hook.
+> show wh_page
+inez: When did you say that? {tell lean_forward} Who was *in*?
+> show wh_sixpence
+inez: You've been giving lessons. {tell swallow} We both have. I've explained my whole *job* to that room.
+> show wh_stamp
+inez: Fours. One for the judge, one for the file. So who's had the fourth? I'll ask. I'll ask *nicely*. It's four floors of typists.
+> show wh_dots
+inez: There's my card on it. OURS. {tell breath_hold} We never brought a tripod. I asked. It was raining, and they left it in the van.
+> show wh_gun
+inez: Don't drink it. {tell swallow} Why am I saying that? You were *looking* at it.
 > show *
 inez: Put it on the pile.
 @person tam Tam Fisk | tenor_smooth | clasp

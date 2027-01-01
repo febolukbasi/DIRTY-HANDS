@@ -71,6 +71,12 @@ gil: ...There! No.
 gil: Is it? Blimey.
 > show di_photo
 gil: That's my winning face. {tell smile_late} My mum's asked for a copy.
+> show di_gil
+gil: That's me! {tell smile_late} I look like I've been *shot*.
+> show di_why
+gil: Four years. {tell swallow} I did the last two in the laundry. I've still got the hands.
+> show di_list
+gil: I'm not on that, am I? {tell breath_hold} ... No. Good. I don't like a list. I've generally been on it.
 > show *
 gil: I don't do reading.
 @talk moll nolawyer
@@ -119,6 +125,18 @@ moll: I said that sort of thing, too. It's all right for a year or two.
 moll: Oh, that's pretty. {tell breath_hold} It's not for a buttonhole, is it?
 > show di_list
 moll: That's Harold. That's Dr Finn. {tell swallow} That's me. He's spelled me right. They mostly put a U.
+> show di_ruled
+moll: I knew all of them. {tell smile_late} They were so much younger than me. I used to send a card.
+> show di_moll_gates
+moll: That's what I said. {tell lean_forward} Is it down? Have you got "little"? It was a *little* key.
+> show di_moll_wren
+moll: He'd his cap in his hand. {tell swallow} He said, "Please, Mrs Moll." I told him not to be familiar.
+> show di_moll_ready di_two_cups
+moll: I've put the good cushion out. {tell smile_late} He'd got a bad back, by the sound of him. You can hear it when they sit.
+> show di_steno_pad
+moll: Oh, that's nice. {tell lean_forward} "Your name." That's an easy one. Edda. They never asked me that, the first time.
+> show di_ear
+moll: He'd very sore eyes. {tell swallow} I wanted to give him my handkerchief. I thought, no, they'll think that I've something to be sorry for.
 > show *
 moll: I've not got my glasses, dear.
 @talk inez nolawyer
@@ -164,6 +182,24 @@ inez: All right. {tell worry} If that's what you want me to have.
 inez: "Exhibit 1." {tell breath_hold} He's labelled the *murder weapon*. Before.
 > show di_photo
 inez: That gets Gil off. {tell smile_late} That's a terrible face. Where did you... Why've *you* got it?
+> show di_list
+inez: Ten out of eleven. {tell breath_hold} He's used a *ruler*.
+> show di_ruled
+inez: There's one here that I went to. {tell swallow} A gas tap. I was a constable. I remember thinking, that's a funny place for a chair.
+> show di_gil di_why
+inez: Gil couldn't open a tin. {tell eyes_away} He's the only man in Vesper I'd swear was innocent, and nobody'd ask me.
+> show di_moll_gates
+inez: A little key. {tell swallow} Fourteen people, and it was a *little* key.
+> show di_moll_wren
+inez: "In writing." {tell breath_hold} I don't want to like her. I've had two cups of tea.
+> show di_moll_call di_moll_ready
+inez: She's had her hat on since *Monday*. She's been sleeping in the chair, so as not to squash it.
+> show di_two_cups
+inez: She's got a cushion out for him. He's coming to kill her, and she's worried about his back.
+> show di_steno_pad
+inez: He's written your questions. {tell lean_forward} Has he done them well? ... Don't answer that. Your face did.
+> show di_ear
+inez: He was crying, and nobody noticed. {tell breath_hold} Who's in a room like that and doesn't get noticed? No, go on. Say it out loud. I want to hear if it sounds as bad as it does in here.
 > show *
 inez: Put it down there. Not on the ironing.
 @person gil Gil Sallow | tenor_smooth | clasp

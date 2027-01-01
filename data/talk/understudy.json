@@ -326,6 +326,101 @@
      }
     ]
    },
+   "un_chair": {
+    "lines": [
+     {
+      "t": "vale: Plush! Well, it reads. I'm told. I'm told that it was plush.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   },
+   "un_scrape": {
+    "lines": [
+     {
+      "t": "vale: He must be enormously strong. One pictures *shoulders*.",
+      "tell": "smile_late",
+      "lie": 0.6
+     }
+    ]
+   },
+   "un_real": {
+    "lines": [
+     {
+      "t": "vale: Is that... May I? It's terribly *bare*. Where's the... Doesn't he say how he *felt*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "un_gum": {
+    "lines": [
+     {
+      "t": "vale: I get through a great deal of gum. It gets on everything. It gets on the *cat*.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "un_poster": {
+    "lines": [
+     {
+      "t": "vale: I never read them. \"Unattended.\" I never read them at all.",
+      "tell": "swallow",
+      "lie": 0.9
+     }
+    ]
+   },
+   "un_five": {
+    "lines": [
+     {
+      "t": "vale: I never read them. \"Unattended.\" I never read them at all.",
+      "tell": "swallow",
+      "lie": 0.9
+     }
+    ]
+   },
+   "un_ledger": {
+    "lines": [
+     {
+      "t": "vale: It's seasonal. People are fickle about horror. They go off it in the spring.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     }
+    ]
+   },
+   "un_detail": {
+    "lines": [
+     {
+      "t": "vale: I've my sources. I'd a gentleman on the walk who knew it all *cold*.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "un_heard": {
+    "lines": [
+     {
+      "t": "vale: He didn't clap. I did notice that. They all clapped, and he put his gloves on.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "un_dot": {
+    "lines": [
+     {
+      "t": "vale: Dot's imaginative. It was a laundry list.",
+      "tell": "blink",
+      "lie": 0.6
+     }
+    ]
+   },
+   "un_wax": {
+    "lines": [
+     {
+      "t": "vale: It's so much kinder, from below. In *general*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "vale: I could use that. Is it spoken for?"
@@ -506,6 +601,90 @@
      {
       "t": "plumb: That's it, you see. We do ever so well when there's been a nice... Oh, that's *horrible*. I've been doing that sum for two years.",
       "tell": "breath_hold"
+     }
+    ]
+   },
+   "un_chair": {
+    "lines": [
+     {
+      "t": "plumb: That's one of ours. You can see where I've mended the fringe. I'd hoped that it was going to be somebody else's fringe.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "un_scrape": {
+    "lines": [
+     "plumb: He'd never lift it. He does his back."
+    ]
+   },
+   "un_page": {
+    "lines": [
+     {
+      "t": "plumb: He can't help it. He puts \"tragically\" on the *milk note*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "un_gum": {
+    "lines": [
+     "plumb: I've told him and told him to do it with the lid on."
+    ]
+   },
+   "un_poster": {
+    "lines": [
+     {
+      "t": "plumb: He learns them off. He'll be washing up, and he'll just say one. \"A long evening, made longer.\" He's ever so still when he does it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "un_five": {
+    "lines": [
+     {
+      "t": "plumb: He learns them off. He'll be washing up, and he'll just say one. \"A long evening, made longer.\" He's ever so still when he does it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "un_stock": {
+    "lines": [
+     {
+      "t": "plumb: Twelve, they came as. I've dusted twelve. I dusted eleven on Thursday, and I did the last one *twice*, so it'd come out.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "un_early": {
+    "lines": [
+     {
+      "t": "plumb: I know. I've got the order slip. I've had it in my shoe.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "un_detail": {
+    "lines": [
+     "plumb: He had the one seat by the wall. He didn't take a biscuit. He thanked me by *name*. I don't wear a name."
+    ]
+   },
+   "un_heard": {
+    "lines": [
+     "plumb: He had the one seat by the wall. He didn't take a biscuit. He thanked me by *name*. I don't wear a name."
+    ]
+   },
+   "un_wax": {
+    "lines": [
+     {
+      "t": "plumb: That's where my candles went! ... Oh, dear. I wish I'd not said that so cheerfully.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_correct": {
+    "lines": [
+     {
+      "t": "plumb: It's beautiful handwriting. It was still warm, that page. Mr Vale hadn't moved. I said, \"Who's been?\" and he said, \"Nobody came in, Dot.\"",
+      "tell": "swallow"
      }
     ]
    },
@@ -690,6 +869,87 @@
      }
     ]
    },
+   "un_chair": {
+    "lines": [
+     {
+      "t": "pell: A chair. As I said. The upholstery's neither here nor there.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "un_scrape": {
+    "lines": [
+     {
+      "t": "pell: He'd brought it with him. That's *commitment*. Characteristic number six.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "un_gum": {
+    "lines": [
+     {
+      "t": "pell: A disguise! I've a whole chapter on disguise. It's only that I'd said he wouldn't need one.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "un_poster": {
+    "lines": [
+     {
+      "t": "pell: The man had enemies. So have I. He once called my *Method* \"a long walk round a short pier\".",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "un_five": {
+    "lines": [
+     {
+      "t": "pell: The man had enemies. So have I. He once called my *Method* \"a long walk round a short pier\".",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "un_stock": {
+    "lines": [
+     {
+      "t": "pell: Twelve. And it's a *set*. How many pamphlets can one recall, do you know, once they've gone to the printer?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "un_early": {
+    "lines": [
+     {
+      "t": "pell: Before the... That's a misprint. Printers are very slack.",
+      "tell": "blink",
+      "lie": 0.5
+     }
+    ]
+   },
+   "un_pell": {
+    "lines": [
+     {
+      "t": "pell: It's tenpence. I can do you one for sixpence.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "un_wax": {
+    "lines": [
+     {
+      "t": "pell: I'd noticed a smell of church. I put it down to the gravity of the occasion.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_angle": {
+    "lines": [
+     {
+      "t": "pell: It's turned. It wasn't turned in my *photograph*. I've got it square on the cover.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "pell: Consistent. It's all entirely consistent."
@@ -849,6 +1109,109 @@
      {
       "t": "inez: He's *marked* it. That line at the bottom. That's how they write it up when somebody won't answer. I've seen that. I see it every week. Where do I see that?",
       "tell": "eyes_away"
+     }
+    ]
+   },
+   "un_chair": {
+    "lines": [
+     {
+      "t": "inez: It's got a *fringe*. I came up those stairs with my heart going, and it's got a fringe on it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "un_scrape": {
+    "lines": [
+     "inez: Ours never leaves so much as a smear. That one's come in like the coal."
+    ]
+   },
+   "un_page": {
+    "lines": [
+     "inez: I've read all of them. I know them by heart, God help me. He'd never put \"tragically\". He doesn't think that it *is*."
+    ]
+   },
+   "un_real": {
+    "lines": [
+     "inez: I've read all of them. I know them by heart, God help me. He'd never put \"tragically\". He doesn't think that it *is*."
+    ]
+   },
+   "un_gum": {
+    "lines": [
+     "inez: So we're after a man with somebody else's beard. I'll put it out on the wire. I'd like to hear them read it back."
+    ]
+   },
+   "un_poster": {
+    "lines": [
+     "inez: \"The evening dies, unattended.\" That's very good. I can see how you'd want to hit him."
+    ]
+   },
+   "un_five": {
+    "lines": [
+     "inez: He's pasted them in. He's put them in *order*. I burned mine. I had one from a superintendent."
+    ]
+   },
+   "un_stock": {
+    "lines": [
+     "inez: Twelve, less one. I did it on my fingers, for the pleasure."
+    ]
+   },
+   "un_early": {
+    "lines": [
+     {
+      "t": "inez: He sold tickets to it before he'd *done* it. There's people who'd bought one.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "un_ledger": {
+    "lines": [
+     "inez: Every time we lose somebody, he has a good month. I don't think that I'll be taking the shilling tour."
+    ]
+   },
+   "un_detail": {
+    "lines": [
+     {
+      "t": "inez: The drawer. There's five people alive who know about that drawer, and I've had dinner with four of them.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "un_heard": {
+    "lines": [
+     {
+      "t": "inez: The drawer. There's five people alive who know about that drawer, and I've had dinner with four of them.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "un_pell": {
+    "lines": [
+     "inez: Eight in the morning. I'd not even got my *shoes* on."
+    ]
+   },
+   "un_dot": {
+    "lines": [
+     "inez: She knows. She's known since Wednesday. She's only waiting for somebody to ask her kindly."
+    ]
+   },
+   "un_wax": {
+    "lines": [
+     "inez: Lit from underneath. Like when you put a torch under your chin. That's how grown-up this is."
+    ]
+   },
+   "un_candle": {
+    "lines": [
+     {
+      "t": "inez: You insulted his lighting. He'd have let you call him a murderer all night.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "g_angle": {
+    "lines": [
+     {
+      "t": "inez: It was square when I came in. I've got it in my notes. \"Square.\" So somebody's been in since me. And he *fixed* it.",
+      "tell": "breath_hold"
      }
     ]
    },

@@ -359,6 +359,106 @@
      }
     ]
    },
+   "la_big": {
+    "lines": [
+     {
+      "t": "acre: People always say \"small\", when they go back. I think that it must be such a disappointment.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "la_window": {
+    "lines": [
+     {
+      "t": "acre: Blossom. That's nice. That's a nice thing to have left on.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "la_wall": {
+    "lines": [
+     {
+      "t": "acre: Somebody's taken a lot of trouble. I should think that his wrist hurt.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "la_flat": {
+    "lines": [
+     {
+      "t": "acre: Well, they sell it off, after a run. You see it in greenhouses.",
+      "tell": "blink",
+      "lie": 0.6
+     }
+    ]
+   },
+   "la_milk": {
+    "lines": [
+     {
+      "t": "acre: You don't let a skin... I mean, she'd have let it stand.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "la_smile": {
+    "lines": [
+     {
+      "t": "acre: Did she? ... Oh, *good*. I mean. It's a comfort. For the family.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "la_lost": {
+    "lines": [
+     {
+      "t": "acre: They all lost something. You can hear it, when they get to question three. They stop, and they look at their hands.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_three": {
+    "lines": [
+     {
+      "t": "acre: Is that the signalman? He'd got a brother who used to do all the ships' hooters.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "la_form": {
+    "lines": [
+     {
+      "t": "acre: It's only to help me find the right place. There isn't one, generally. I do look.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ]
+   },
+   "la_keys": {
+    "lines": [
+     {
+      "t": "acre: One gives the brass a rub.",
+      "lie": 0.6,
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "la_blanket": {
+    "lines": [
+     {
+      "t": "acre: That's only for the draught. It's only an old... Would you put it *back*, please? The way it was?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "la_draught": {
+    "lines": [
+     {
+      "t": "acre: She left her bag. I sent it straight round. I put a note in.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
+    ]
+   },
    "*": {
     "lines": [
      "acre: That'd go nicely on a mantelpiece."
@@ -555,6 +655,61 @@
      }
     ]
    },
+   "la_big": {
+    "lines": [
+     "hobb: I thought it was for a *giant*. I thought, that's a big window, what's he filming, Jack and the Beanstalk?"
+    ]
+   },
+   "la_window": {
+    "lines": [
+     {
+      "t": "hobb: That's mine. That's a *dry* brush, that, for the blossom. You have to sort of sneeze it on.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "la_flat": {
+    "lines": [
+     "hobb: That's off \"Babes in the Wood\". Seven weeks, and a goose."
+    ]
+   },
+   "la_smile": {
+    "lines": [
+     {
+      "t": "hobb: Is that how she... Was she looking at my *window*?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_three": {
+    "lines": [
+     {
+      "t": "hobb: That's my sea. That's my snow. There's people in them. He never said that there'd be *people* in them.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_form": {
+    "lines": [
+     {
+      "t": "hobb: I did one of those! I put the coal shed. I said that we'd had a tortoise. He asked me ever such a lot about the tortoise.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "la_keys": {
+    "lines": [
+     {
+      "t": "hobb: Those are the three. That's where I dropped the canvases. Only I never went in. He said, \"Leave it in the porch, Gus.\"",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "la_blanket": {
+    "lines": [
+     "hobb: He's always got that. He had it over his knees in *July*."
+    ]
+   },
    "*": {
     "lines": [
      "hobb: I could paint you one."
@@ -716,6 +871,72 @@
      }
     ]
    },
+   "la_big": {
+    "lines": [
+     {
+      "t": "walter: I was up to the handle. That's right. That's how it *was*. ... It wasn't, though, was it? I've grown.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "la_window": {
+    "lines": [
+     {
+      "t": "walter: There was a tree. It never had blossom like that. It had a cat in it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_wall": {
+    "lines": [
+     "walter: We did count them. Forty-one boats. She'd say, \"Which one are you on?\""
+    ]
+   },
+   "la_rabbit": {
+    "lines": [
+     {
+      "t": "walter: I don't understand who'd cut an *ear* off. It was me that pulled it. I never told her.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_lost": {
+    "lines": [
+     {
+      "t": "walter: I don't understand who'd cut an *ear* off. It was me that pulled it. I never told her.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_milk": {
+    "lines": [
+     {
+      "t": "walter: She couldn't abide milk. She *sold* it. She'd only have drunk it to be polite.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "la_form": {
+    "lines": [
+     {
+      "t": "walter: That's her writing. \"3. What did you lose?\" She's put, \"Mr Tibbs. And I think Walter's stopped listening.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "la_three": {
+    "lines": [
+     {
+      "t": "walter: They look like her. They've not got the same face, but they look like her.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_keys": {
+    "lines": [
+     "walter: Number eleven. I walked past that house on the Sunday. There was hammering. I thought, that's nice, somebody's moving in."
+    ]
+   },
    "*": {
     "lines": [
      "walter: Aggie'd have known."
@@ -854,6 +1075,79 @@
      {
       "t": "lunn: Pear drops. That's chloral. There's enough in that for a horse. He's put *nutmeg* on it.",
       "tell": "breath_hold"
+     }
+    ]
+   },
+   "la_big": {
+    "lines": [
+     {
+      "t": "lunn: You'd want that, for a proper sleep. Somewhere that's too big for you to be in charge of.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "la_smile": {
+    "lines": [
+     {
+      "t": "lunn: That's the chloral. Partly. I've laid out four hundred, and I've not seen many that were *pleased*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_rabbit": {
+    "lines": [
+     "lunn: I've seen one of those go in with a man of eighty. You don't say anything. You do the lid up."
+    ]
+   },
+   "la_lost": {
+    "lines": [
+     "lunn: They all tell it wrong. I don't correct them. It's *theirs*."
+    ]
+   },
+   "la_side": {
+    "lines": [
+     "lunn: They all tell it wrong. I don't correct them. It's *theirs*."
+    ]
+   },
+   "la_three": {
+    "lines": [
+     {
+      "t": "lunn: The signalman was mine. Mr Pargeter. Left knee. I did his dressing on the Monday. He said that he'd been asked such *nice* questions.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "la_form": {
+    "lines": [
+     {
+      "t": "lunn: Two pages of it, in a house agent's. I asked him what it'd got to do with the *drains*.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "la_keys": {
+    "lines": [
+     "lunn: He never told me a thing about himself. I noticed. It's my trade. He just turned it round, and asked about my feet."
+    ]
+   },
+   "la_blank": {
+    "lines": [
+     "lunn: He never told me a thing about himself. I noticed. It's my trade. He just turned it round, and asked about my feet."
+    ]
+   },
+   "la_blanket": {
+    "lines": [
+     {
+      "t": "lunn: St Brannock's. I trained there. Forty in a row, and a number on everything. They'd fold them over the edge so tight that you couldn't turn over. Then nobody fell out.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "la_draught": {
+    "lines": [
+     {
+      "t": "lunn: That's my bottle. I signed for it. I'd better have it down that I signed for it.",
+      "tell": "swallow"
      }
     ]
    },
@@ -1006,6 +1300,133 @@
    ]
   },
   "show": {
+   "la_big": {
+    "lines": [
+     {
+      "t": "inez: I got in it. Nobody was looking. I felt about five. I'd like you never to bring it up.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "la_window": {
+    "lines": [
+     "inez: I went to open it. I had my hand out, and everything."
+    ]
+   },
+   "la_wall": {
+    "lines": [
+     "inez: Look at the ones near the floor. They've got no sails. He'd have been on his stomach by then."
+    ]
+   },
+   "la_flat": {
+    "lines": [
+     "inez: THIS WAY UP. I do like a clue that knows its own mind."
+    ]
+   },
+   "la_milk": {
+    "lines": [
+     "inez: I smelled it. I had to go and stand in a real room."
+    ]
+   },
+   "la_smile": {
+    "lines": [
+     {
+      "t": "inez: I've done this for eleven years, and they look surprised, or they look cross. I don't know what to do with *that*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_rabbit": {
+    "lines": [
+     {
+      "t": "inez: He's sandpapered it. It's fifty years of being loved, and he's done it with *sandpaper*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "la_lost": {
+    "lines": [
+     {
+      "t": "inez: He's sandpapered it. It's fifty years of being loved, and he's done it with *sandpaper*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "la_side": {
+    "lines": [
+     "inez: Her brother says left, and she always said right, and the room's right. So whose room is it? It isn't *his*."
+    ]
+   },
+   "la_three": {
+    "lines": [
+     "inez: They all had somebody who'd stopped asking. I checked. I rang my mother after."
+    ]
+   },
+   "la_form": {
+    "lines": [
+     {
+      "t": "inez: I filled one in. For a joke. I got to number three, and I had to go and find a pen that worked.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_keys": {
+    "lines": [
+     "inez: Thirty hooks, and three that somebody's kept nice."
+    ]
+   },
+   "la_hobb": {
+    "lines": [
+     "inez: He's painted three people their last look out of a window, and he was proud of the *blossom*. Don't tell him till I've got him sat down."
+    ]
+   },
+   "la_blanket": {
+    "lines": [
+     {
+      "t": "inez: He's got a number, and no answers. I don't want to be sorry for him. I've got three families.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_blank": {
+    "lines": [
+     {
+      "t": "inez: He's got a number, and no answers. I don't want to be sorry for him. I've got three families.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "la_slip": {
+    "lines": [
+     "inez: \"So small in it.\" I wrote that down. Then I wrote down everyone who's been in that room. He's not on it."
+    ]
+   },
+   "la_draught": {
+    "lines": [
+     "inez: Half the street's signed for it. We're a *tired* town."
+    ]
+   },
+   "la_mine": {
+    "lines": [
+     {
+      "t": "inez: Don't go in there on your own. I mean that. What's he put in it? ... No. Don't tell me. Did you *tell* him?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "la_ear": {
+    "lines": [
+     "inez: He put you right about a dead woman's rabbit. Ever so gently. I think that's the worst bit."
+    ]
+   },
+   "g_nursery": {
+    "lines": [
+     {
+      "t": "inez: Everything in there's got a shadow. That chair hasn't. So it's not *his*. Somebody else brought it in, and sat, and watched her sleep.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Put it back exactly where you found it. *He* did."

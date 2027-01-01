@@ -74,6 +74,20 @@ inez: If you like.
 inez: "She corrected my spelling." {tell breath_hold} Oh, Silas. He's kept that for two years, and he thinks it's a *present*.
 > show of_lock
 inez: He hung it the wrong way round so that you'd know. {tell worry} It's manners. God.
+> show of_script
+inez: I read both parts. {tell swallow} I did you in my head. I could hear you. I couldn't hear *him*.
+> show of_offer
+inez: "There are only two of us who do." {tell eyes_away} That isn't true. I listen. I've been listening to you for two *years*.
+> show of_blank
+inez: He's left gaps for you. {tell breath_hold} They're the right *length*.
+> show of_cup
+inez: He did your washing-up? {tell eyes_away} I've been in here. I've *seen* your sink. It'd have taken him an hour.
+> show of_cards
+inez: He's nervous. {tell breath_hold} He's written it down in case he forgets. I did that when I asked for my sergeant's stripes.
+> show of_figure
+inez: He'd got his head on one side. {tell swallow} Don't tell me any more, I'll see it on everybody.
+> show of_wreath
+inez: Somebody's put him back. {tell lean_forward} It's neat. It's as neat as the others. He'd have been out there on his knees.
 > show *
 inez: Is that a thing? Everything's a thing.
 @person nobody Somebody |  | stand

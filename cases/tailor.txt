@@ -129,6 +129,28 @@ sole: Do they fit? {tell lean_forward} ... I only had her hands to go by. She he
 sole: That'll be an old tape. {tell hand_still} They get stiff. {lie .6}
 > show g_cushion
 sole: Such a nice man. He'd a cushion he took everywhere. I went on for an hour about Lise, and he never said that he was sorry. He only got me to go back over things, to be sure that he'd got them right. {tell breath_hold}
+> show ta_fit
+sole: It fits him very well. {tell hand_still} It's Mr Orme that it doesn't fit.
+> show ta_shoulder
+sole: You'd want to build that up. {tell eyes_away} A man like that, you can't have him going down crooked.
+> show ta_photos
+sole: They've creased it. {tell swallow} Whoever moved them's *creased* it.
+> show ta_summons ta_jury
+sole: They'd all got new hats. {tell lean_forward} I noticed. I'd been up all night with a hem, so that I'd look nice. And they'd all gone and bought *hats*.
+> show ta_alibi
+sole: I made his sort of coat for thirty years. {tell hand_still} You don't fit a man at six in April. You can't see the chalk.
+> show ta_poppers ta_studs
+sole: Eleven seconds. {tell smile_late} You have to, for the Ghost.
+> show ta_block ta_hem
+sole: It's for the slope. {tell eyes_away} You put a straight hem on that stage, and it looks as if everybody's going downhill.
+> show ta_chalk
+sole: It keeps the moth out. {lie .4} It's only an old thing. {tell hand_still} Lise used to say that I smelled like a drawer.
+> show ta_programme
+sole: That's the good one. {tell swallow} In the others she's got her eyes shut.
+> show ta_pattern
+sole: {tell breath_hold} Don't fold it. ... It doesn't like to be folded.
+> show ta_box
+sole: That's to go at eight. {tell hand_still} {lie .5} It's only for the theatre.
 > show *
 sole: That wants pressing.
 > wrong ta_photos
@@ -191,6 +213,22 @@ finch: If sir says so.
 finch: It's all to the same block. {tell lean_forward} Forty chest, thirty-six sleeve, left... {tell breath_hold} Oh, dear God.
 > show ta_poppers ta_hem
 finch: That's not a tailor. A tailor wants it to stay *on*.
+> show ta_shoulder
+finch: One inch. The left. {tell swallow} I've only ever had the one gentleman.
+> show ta_tape
+finch: That's a good tape. {tell eyes_away} Linen. Mine's linen. They mostly are, sir. I do hope that they mostly are.
+> show ta_summons ta_jury
+finch: They all looked at me. {tell swallow} When I said "six". The lady with the gloves wrote it down.
+> show ta_ledger
+finch: That's a six. {tell breath_hold} {lie .8} It's got a... it's a *sort* of six.
+> show ta_block
+finch: I've never seen one that sloped. {tell lean_forward} How very clever. You'd never get a straight man off that.
+> show ta_pattern
+finch: That's him. {tell breath_hold} That's him to the *inch*. I never gave her those. She must have done it by eye. From the *gallery*.
+> show ta_lise ta_programme
+finch: I saw her dance. I had a seat on the side. {tell swallow} I've not been since.
+> show ta_box
+finch: With the compliments of the... {tell swallow} That's my ribbon. She came in and bought a yard of ribbon. She said, "Thank you, Mr Finch." She was ever so *polite*.
 > show *
 finch: It isn't cloth, sir. I only really know cloth.
 @talk farr nerve=8 lawyer="I've got a marvellous lawyer. You'll remember him. Everybody does."
@@ -246,6 +284,22 @@ farr: I can do this all day, you know. I did it for a week. {tell smile_late}
 farr: Are we telling stories? I'm good at those.
 > show ta_ledger ta_lied
 farr: Finch has a tremor. Poor old boy. It'd be cruel to put him on a stand. {tell hand_still}
+> show ta_fit
+farr: It's a shocking coat on *him*. {tell lean_back} It's rather a nice coat.
+> show ta_shoulder
+farr: Everyone's got one. {tell hand_still} Finch swore that you couldn't see it.
+> show ta_photos
+farr: Is that the baker? {tell smile_late} They're my sort of trousers.
+> show ta_summons ta_jury
+farr: Lovely people. {tell lean_back} I winked at that one.
+> show ta_alibi
+farr: Six o'clock, on the dot. {tell smile_late} {lie .7} Ask my tailor.
+> show ta_pattern
+farr: Is that *me*? {tell breath_hold} I look like something you'd *carve*.
+> show ta_lise ta_programme
+farr: She'd a laugh. {tell eyes_away} She laughed at me. {tell hand_still} Well. There we are.
+> show ta_box
+farr: For *me*? {tell smile_late} Oh, how charming. ... Why's there a lily?
 > show *
 farr: Is that evidence? Do be careful with it. They do like to drop it.
 @talk udall nerve=99 nolawyer
@@ -288,6 +342,20 @@ udall: (Her fingers go, on her knee. It's a scale.) {narr}
 udall: That was a wrong note, dear.
 > show ta_jury
 udall: That's me, with the umbrella. I'm the only one who isn't smiling. {tell swallow}
+> show ta_photos
+udall: That's Mr Lamb. {tell swallow} He's got flour in his eyebrows. He always had. Nobody's wiped it off.
+> show ta_summons
+udall: I've still got mine. {tell eyes_away} It's in the piano stool. I can't play anything that's under it.
+> show ta_fit ta_shoulder
+udall: It isn't *his*, is it? {tell breath_hold} There was only one person in that room with a shoulder like that. We had a week to look at it.
+> show ta_alibi ta_lied
+udall: *Four*? {tell breath_hold} I said that! I said, "What if he's only *wrong*?" And Mr Orme said, "Madam, he's a tailor."
+> show ta_lise ta_programme
+udall: They passed that round. In a little frame. {tell swallow} It went along the row, and Mr Lamb breathed on it, and wiped it.
+> show ta_gloves ta_chalk
+udall: They've still got a smell to them. {tell smile_late} Violets. I thought, how kind. She's scented them.
+> show ta_box
+udall: There's gloves in there as well. {tell swallow} White ones. Mine are only grey. I don't know why that makes me feel better.
 > show *
 udall: I'm no use. I'm so sorry. I'm never any use *at the time*.
 @talk inez
@@ -322,6 +390,42 @@ inez: It's *also* the coat.
 inez: You're letting the damp in.
 > fallback lie
 inez: That's coming apart at the seams.
+> show ta_fit
+inez: I thought he'd shrunk. I asked Bunny if they *shrink*.
+> show ta_shoulder
+inez: So somewhere there's a man who leans to the left. I've been looking at everyone as if I'd put up a shelf.
+> show ta_poppers ta_studs
+inez: It comes off in one. {tell eyes_away} I did it twice. Don't tell Bunny.
+> show ta_hem ta_block
+inez: I put a marble down in there, and it went home.
+> show ta_tape
+inez: You can read it. {tell swallow} Fourteen and a half, fifteen. She could've told you his collar size.
+> show ta_photos
+inez: Trousers, shirt, coat. {tell breath_hold} It's one man. Somebody's putting a man together, and they're using people for *hangers*.
+> show ta_summons ta_jury
+inez: Front row. Left to right. {tell swallow} There's nine more. I've sent a car to every one. I've run out of cars.
+> show ta_ledger ta_lied
+inez: I can do a better six than that. With my *left*.
+> show ta_alibi
+inez: I was on that door. I was a sergeant. I saw her mother's face, and I held it open for *him*.
+> show ta_chalk
+inez: I know that smell. It's my nan's Sunday drawer. I've been standing here feeling eight.
+> show ta_lise
+inez: There's only the one cuff to do. {tell swallow} I thought, well, why doesn't she *finish* it? And then I thought about it.
+> show ta_programme
+inez: She's gone round the corners with nail scissors.
+> show ta_pattern
+inez: Three ticks. Seven pieces. I can take three from seven. I just don't want to.
+> show ta_box
+inez: White gloves and a lily. {tell breath_hold} She's not going to *dress* somebody in that. That one's for *him*.
+> show ta_gloves
+inez: She put her hand up, and she wrote to say sorry, and she got a pair of gloves. So *one* of them's all right.
+> show ta_blue
+inez: "I haven't done the gloves." I had to look at my shoes.
+> show ta_shirt
+inez: She put you right. They all do it. They could let you be wrong, and go home. They never can.
+> show g_cushion
+inez: "Gentleman waited." {tell breath_hold} He sat in there. He had her *talk* to him. What did he want with a cushion?
 > show *
 inez: Very nice. Does it come in a forty?
 @person sole Margit Sole | alto_soft | clasp

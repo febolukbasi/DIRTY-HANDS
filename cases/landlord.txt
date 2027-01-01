@@ -144,6 +144,30 @@ acre: Oh, you've brought him! {tell lean_forward} ... It. You've brought it. Wha
 acre: No, it was on the *right*. She told... {tell breath_hold} One would think. With the light.
 > show la_blank
 acre: One has to test the form. {tell eyes_away} It wasn't applicable.
+> show la_big
+acre: People always say "small", when they go back. {tell eyes_away} I think that it must be such a disappointment.
+> show la_window
+acre: Blossom. {tell smile_late} That's nice. That's a nice thing to have left on.
+> show la_wall
+acre: Somebody's taken a lot of trouble. {tell hand_still} I should think that his wrist hurt.
+> show la_flat
+acre: Well, they sell it off, after a run. {tell blink} {lie .6} You see it in greenhouses.
+> show la_milk
+acre: You don't let a skin... {tell breath_hold} I mean, she'd have let it stand.
+> show la_smile
+acre: {tell lean_forward} Did she? ... Oh, *good*. I mean. It's a comfort. For the family.
+> show la_lost
+acre: They all lost something. {tell swallow} You can hear it, when they get to question three. They stop, and they look at their hands.
+> show la_three
+acre: {tell hand_still} Is that the signalman? He'd got a brother who used to do all the ships' hooters.
+> show la_form
+acre: It's only to help me find the right place. {tell eyes_away} {lie .4} There isn't one, generally. I do look.
+> show la_keys
+acre: One gives the brass a rub. {lie .6} {tell hand_still}
+> show la_blanket
+acre: That's only for the draught. {tell breath_hold} It's only an old... Would you put it *back*, please? The way it was?
+> show la_draught
+acre: She left her bag. I sent it straight round. {tell swallow} {lie .5} I put a note in.
 > show *
 acre: That'd go nicely on a mantelpiece.
 > wrong la_rabbit
@@ -196,6 +220,22 @@ hobb: (He whistles. It's got a sky in it.)
 hobb: Is that so? Well, I never.
 > show la_wall
 hobb: Not me. I'd have used a roller. That's somebody with all night. {tell lean_forward}
+> show la_big
+hobb: I thought it was for a *giant*. I thought, that's a big window, what's he filming, Jack and the Beanstalk?
+> show la_window
+hobb: That's mine. That's a *dry* brush, that, for the blossom. {tell smile_late} You have to sort of sneeze it on.
+> show la_flat
+hobb: That's off "Babes in the Wood". Seven weeks, and a goose.
+> show la_smile
+hobb: {tell swallow} Is that how she... Was she looking at my *window*?
+> show la_three
+hobb: That's my sea. {tell breath_hold} That's my snow. {tell swallow} There's people in them. He never said that there'd be *people* in them.
+> show la_form
+hobb: I did one of those! I put the coal shed. {tell eyes_away} I said that we'd had a tortoise. He asked me ever such a lot about the tortoise.
+> show la_keys
+hobb: Those are the three. {tell lean_forward} That's where I dropped the canvases. Only I never went in. He said, "Leave it in the porch, Gus."
+> show la_blanket
+hobb: He's always got that. He had it over his knees in *July*.
 > show *
 hobb: I could paint you one.
 @talk walter nerve=99 nolawyer
@@ -238,6 +278,22 @@ walter: ... It smelled the same. How's he got it to *smell* the same?
 walter: I'd sooner you didn't.
 > show la_smile
 walter: I know. {tell breath_hold} I can't make up my mind if I want to thank him. That's a terrible thing, isn't it?
+> show la_big
+walter: I was up to the handle. {tell lean_forward} That's right. That's how it *was*. ... It wasn't, though, was it? I've grown.
+> show la_window
+walter: There was a tree. {tell swallow} It never had blossom like that. It had a cat in it.
+> show la_wall
+walter: We did count them. Forty-one boats. She'd say, "Which one are you on?"
+> show la_rabbit la_lost
+walter: I don't understand who'd cut an *ear* off. {tell swallow} It was me that pulled it. I never told her.
+> show la_milk
+walter: She couldn't abide milk. {tell smile_late} She *sold* it. She'd only have drunk it to be polite.
+> show la_form
+walter: That's her writing. {tell breath_hold} "3. What did you lose?" She's put, "Mr Tibbs. And I think Walter's stopped listening."
+> show la_three
+walter: They look like her. {tell swallow} They've not got the same face, but they look like her.
+> show la_keys
+walter: Number eleven. I walked past that house on the Sunday. There was hammering. I thought, that's nice, somebody's moving in.
 > show *
 walter: Aggie'd have known.
 @talk lunn nerve=9 lawyer="I'll have Matron. You don't want Matron."
@@ -278,6 +334,24 @@ lunn: And breathe.
 lunn: Your pulse has gone up.
 > show la_milk
 lunn: Pear drops. That's chloral. There's enough in that for a horse. {tell breath_hold} He's put *nutmeg* on it.
+> show la_big
+lunn: You'd want that, for a proper sleep. {tell eyes_away} Somewhere that's too big for you to be in charge of.
+> show la_smile
+lunn: That's the chloral. Partly. {tell swallow} I've laid out four hundred, and I've not seen many that were *pleased*.
+> show la_rabbit
+lunn: I've seen one of those go in with a man of eighty. You don't say anything. You do the lid up.
+> show la_lost la_side
+lunn: They all tell it wrong. I don't correct them. It's *theirs*.
+> show la_three
+lunn: The signalman was mine. Mr Pargeter. Left knee. {tell lean_forward} I did his dressing on the Monday. He said that he'd been asked such *nice* questions.
+> show la_form
+lunn: Two pages of it, in a house agent's. {tell lean_back} I asked him what it'd got to do with the *drains*.
+> show la_keys la_blank
+lunn: He never told me a thing about himself. I noticed. It's my trade. He just turned it round, and asked about my feet.
+> show la_blanket
+lunn: St Brannock's. {tell breath_hold} I trained there. Forty in a row, and a number on everything. They'd fold them over the edge so tight that you couldn't turn over. Then nobody fell out.
+> show la_draught
+lunn: That's my bottle. {tell swallow} I signed for it. I'd better have it down that I signed for it.
 > show *
 lunn: That's not medical.
 @talk inez
@@ -317,6 +391,42 @@ inez: It's the coat.
 inez: Don't you drop off.
 > fallback lie
 inez: Is that a bedtime story?
+> show la_big
+inez: I got in it. Nobody was looking. I felt about five. {tell eyes_away} I'd like you never to bring it up.
+> show la_window
+inez: I went to open it. I had my hand out, and everything.
+> show la_wall
+inez: Look at the ones near the floor. They've got no sails. He'd have been on his stomach by then.
+> show la_flat
+inez: THIS WAY UP. I do like a clue that knows its own mind.
+> show la_milk
+inez: I smelled it. I had to go and stand in a real room.
+> show la_smile
+inez: I've done this for eleven years, and they look surprised, or they look cross. {tell swallow} I don't know what to do with *that*.
+> show la_rabbit la_lost
+inez: He's sandpapered it. {tell breath_hold} It's fifty years of being loved, and he's done it with *sandpaper*.
+> show la_side
+inez: Her brother says left, and she always said right, and the room's right. So whose room is it? It isn't *his*.
+> show la_three
+inez: They all had somebody who'd stopped asking. I checked. I rang my mother after.
+> show la_form
+inez: I filled one in. For a joke. {tell swallow} I got to number three, and I had to go and find a pen that worked.
+> show la_keys
+inez: Thirty hooks, and three that somebody's kept nice.
+> show la_hobb
+inez: He's painted three people their last look out of a window, and he was proud of the *blossom*. Don't tell him till I've got him sat down.
+> show la_blanket la_blank
+inez: He's got a number, and no answers. {tell swallow} I don't want to be sorry for him. I've got three families.
+> show la_slip
+inez: "So small in it." I wrote that down. Then I wrote down everyone who's been in that room. He's not on it.
+> show la_draught
+inez: Half the street's signed for it. We're a *tired* town.
+> show la_mine
+inez: Don't go in there on your own. {tell lean_forward} I mean that. What's he put in it? ... No. Don't tell me. Did you *tell* him?
+> show la_ear
+inez: He put you right about a dead woman's rabbit. Ever so gently. I think that's the worst bit.
+> show g_nursery
+inez: Everything in there's got a shadow. {tell breath_hold} That chair hasn't. So it's not *his*. Somebody else brought it in, and sat, and watched her sleep.
 > show *
 inez: Put it back exactly where you found it. *He* did.
 @person acre Desmond Acre | tenor_soft | clasp sit

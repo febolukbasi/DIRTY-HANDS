@@ -151,6 +151,94 @@
      }
     ]
    },
+   "wh_chair": {
+    "lines": [
+     {
+      "t": "tam: That's the client's chair. They never stay in it. It's got a bad spring. Mr Strake had it put in.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_porter": {
+    "lines": [
+     {
+      "t": "tam: He'd never say a thing twice. He'd make *you* say it twice.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "wh_glass": {
+    "lines": [
+     {
+      "t": "tam: I do the glasses! I do them on a tray. I've never done one on a *hanky*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "wh_dictating": {
+    "lines": [
+     {
+      "t": "tam: I change the cylinders. He shouts at it. He calls it Miss Potts.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "wh_neat": {
+    "lines": [
+     {
+      "t": "tam: You mean it's supposed to be *me*? All of it? Somebody sat down and did that?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "wh_tam_home": {
+    "lines": [
+     {
+      "t": "tam: She *kept* it? She kept my tie?",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "wh_tam_hand": {
+    "lines": [
+     {
+      "t": "tam: It's gone green. Do you want to see? The goalpost's all right.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "wh_tam_told": {
+    "lines": [
+     {
+      "t": "tam: I did it, and all. I counted to three. The sergeant wrote something down.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_tam_row": {
+    "lines": [
+     {
+      "t": "tam: It was nine people? I thought that it was only the stairs.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_pell_tip": {
+    "lines": [
+     {
+      "t": "tam: \"Consider the boy.\" That's me, is it. I'm twenty next month.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "wh_gun": {
+    "lines": [
+     {
+      "t": "tam: I didn't put that there. That's where he keeps his slippers.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "tam: I don't know, sir. I only do pencils."
@@ -266,6 +354,64 @@
    ]
   },
   "show": {
+   "wh_statement": {
+    "lines": [
+     {
+      "t": "porter: That'd be it. There was a pen going. You can hear it, on that floor. It went on after the talking stopped. No. It stopped first.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_glass": {
+    "lines": [
+     {
+      "t": "porter: I do them upside down. On a cloth. My mum did. You don't see young people do it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "wh_dictating": {
+    "lines": [
+     {
+      "t": "porter: So it wasn't the machine. I'd told myself that it was the machine.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_tam_home": {
+    "lines": [
+     "porter: The lad went at six. He said good night, and he dropped his hat. He always drops his hat."
+    ]
+   },
+   "wh_tam_hand": {
+    "lines": [
+     "porter: The lad went at six. He said good night, and he dropped his hat. He always drops his hat."
+    ]
+   },
+   "wh_tam_row": {
+    "lines": [
+     {
+      "t": "porter: He said that to the whole stairs. He said sorry to me, after. He said sorry to the *banister*.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "wh_page": {
+    "lines": [
+     {
+      "t": "porter: \"One honest hand.\" I've been trying to think which of his I saw. He'd gloves. Gray. He took one off to sign.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "wh_dots": {
+    "lines": [
+     {
+      "t": "porter: He'd have stood it there. By the fire. The case. I thought, that'll be to keep it dry.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "porter: I only do the door."
@@ -412,6 +558,71 @@
      }
     ]
    },
+   "wh_chair": {
+    "lines": [
+     {
+      "t": "pell: I'd noted the chair. I'd put it down to housekeeping.",
+      "tell": "swallow",
+      "lie": 0.6
+     }
+    ]
+   },
+   "wh_porter": {
+    "lines": [
+     {
+      "t": "pell: One voice. Talking to *himself*. Guilt. Chapter four.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "wh_statement": {
+    "lines": [
+     {
+      "t": "pell: A confession! Under duress. From a tea boy. It loses something, out loud.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "wh_neat": {
+    "lines": [
+     {
+      "t": "pell: Elegant, I call it. Whoever... *however* it came about.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "wh_tam_home": {
+    "lines": [
+     {
+      "t": "pell: An aunt. Aunts have been bought.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "wh_page": {
+    "lines": [
+     {
+      "t": "pell: That's one of yours. April. I've got it underlined. How would a *tea boy* get hold of it?",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_stamp": {
+    "lines": [
+     {
+      "t": "pell: Four of four. Mine are all threes. I've checked. I checked very quickly.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "wh_gun": {
+    "lines": [
+     {
+      "t": "pell: For *you*? There wasn't one for me. I did look.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "pell: Page twelve. I've read it."
@@ -505,6 +716,64 @@
      },
      "silas: You remember that?",
      "poole: I remember all of it. It is not a gift that one would choose."
+    ]
+   },
+   "wh_chair": {
+    "lines": [
+     {
+      "t": "poole: I shall describe it as \"moved\". Unless you would prefer \"turned\". It is not quite the same.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "wh_porter": {
+    "lines": [
+     {
+      "t": "poole: \"As if he had been asked to repeat something.\" It is well observed. They do drop their voices at the end.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "wh_statement": {
+    "lines": [
+     {
+      "t": "poole: It is not finished. It is a pity. He had begun quite well.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "wh_dictating": {
+    "lines": [
+     {
+      "t": "poole: They are not reliable. They will take down a cough, and miss a name.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "wh_tam_hand": {
+    "lines": [
+     {
+      "t": "poole: Then it ought to be in the record. If you will say it, I shall see that it is there.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "wh_tam_told": {
+    "lines": [
+     "poole: He counted to three. I have it down as a pause."
+    ]
+   },
+   "wh_sixpence": {
+    "lines": [
+     "poole: It is for the ribbon. They have never put it up."
+    ]
+   },
+   "wh_stamp": {
+    "lines": [
+     {
+      "t": "poole: That would be the public copy. They are quite faint by the fourth. I do press.",
+      "tell": "smile_late"
+     }
     ]
    },
    "*": {
@@ -656,6 +925,102 @@
      {
       "t": "inez: \"Just a hat.\" Fourteen witnesses in two years, and that's the best description that I've had.",
       "tell": "worry"
+     }
+    ]
+   },
+   "wh_chair": {
+    "lines": [
+     {
+      "t": "inez: Same turn. Same leg. I don't even need the ruler now. I can feel it, like a picture that's not straight.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_porter": {
+    "lines": [
+     "inez: An hour and twenty minutes, and only the one voice. What's the *other* one doing?"
+    ]
+   },
+   "wh_statement": {
+    "lines": [
+     {
+      "t": "inez: \"I now wish to correct the record.\" He's never wished that in his life. So who wished it for him?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "wh_glass": {
+    "lines": [
+     "inez: He's washed up again. He's got better manners than my *brother*."
+    ]
+   },
+   "wh_dictating": {
+    "lines": [
+     "inez: He's put the lid back on the box. He took the one thing that'd hang him, and he put the *lid* back on."
+    ]
+   },
+   "wh_neat": {
+    "lines": [
+     {
+      "t": "inez: It's you. I looked round this room, and I thought, Silas has been here. I had to check where you were. I'm sorry. I did check.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_tam_home": {
+    "lines": [
+     "inez: He can't lift a teapot, and he was doing the foxtrot. I've *met* Mrs Dunphy. She gave me a demonstration."
+    ]
+   },
+   "wh_tam_hand": {
+    "lines": [
+     "inez: He can't lift a teapot, and he was doing the foxtrot. I've *met* Mrs Dunphy. She gave me a demonstration."
+    ]
+   },
+   "wh_tam_row": {
+    "lines": [
+     "inez: Nine witnesses. If you want to kill a man quietly, don't tell the stairs."
+    ]
+   },
+   "wh_pell_tip": {
+    "lines": [
+     "inez: He framed it. He's got it on the *wall*. I had to lift it off the hook."
+    ]
+   },
+   "wh_page": {
+    "lines": [
+     {
+      "t": "inez: When did you say that? Who was *in*?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "wh_sixpence": {
+    "lines": [
+     {
+      "t": "inez: You've been giving lessons. We both have. I've explained my whole *job* to that room.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "wh_stamp": {
+    "lines": [
+     "inez: Fours. One for the judge, one for the file. So who's had the fourth? I'll ask. I'll ask *nicely*. It's four floors of typists."
+    ]
+   },
+   "wh_dots": {
+    "lines": [
+     {
+      "t": "inez: There's my card on it. OURS. We never brought a tripod. I asked. It was raining, and they left it in the van.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "wh_gun": {
+    "lines": [
+     {
+      "t": "inez: Don't drink it. Why am I saying that? You were *looking* at it.",
+      "tell": "swallow"
      }
     ]
    },

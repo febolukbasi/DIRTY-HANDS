@@ -303,6 +303,89 @@
      "silas: I hadn't said which game."
     ]
    },
+   "pr_board": {
+    "lines": [
+     {
+      "t": "pike: That's how it finished. I mean, it looks finished.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "pr_king": {
+    "lines": [
+     {
+      "t": "pike: That's the proper way. A lot of them just get up.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pr_fast": {
+    "lines": [
+     {
+      "t": "pike: She never has time for hers. I take it away again. It's still full.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_leaf": {
+    "lines": [
+     {
+      "t": "pike: I use a good leaf. It's the lemon. It turns.",
+      "tell": "hand_still",
+      "lie": 0.6
+     }
+    ]
+   },
+   "pr_ring": {
+    "lines": [
+     {
+      "t": "pike: It'll come out, with a bit of vinegar. I always say, *use the mat*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pr_struck": {
+    "lines": [
+     {
+      "t": "pike: ... They were quite right. It was only a friendly.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     }
+    ]
+   },
+   "pr_sheets": {
+    "lines": [
+     {
+      "t": "pike: I'd a cold. I generally have a cold.",
+      "tell": "eyes_away",
+      "lie": 0.4
+     }
+    ]
+   },
+   "pr_barred": {
+    "lines": [
+     {
+      "t": "pike: I typed those up. They don't ask me what I think. I spelled \"declined\" right.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "pr_book": {
+    "lines": [
+     {
+      "t": "pike: That's private. That's only... They *signed* it. You can see that they signed it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "g_misprint": {
+    "lines": [
+     {
+      "t": "pike: I saw that. Well, he's right. It ought to be put down the way it went.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "pike: I couldn't tell you, sir. I only do the tea."
@@ -500,6 +583,85 @@
      }
     ]
    },
+   "pr_king": {
+    "lines": [
+     {
+      "t": "ilse: Ormerod *resigned*? He'd never resign to me. He used to offer me a draw, when I had two rooks.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_missed": {
+    "lines": [
+     {
+      "t": "ilse: It's there. Bishop takes. A *dog* would play it. So that's not me, is it? Thank you. Write that down.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pr_tea": {
+    "lines": [
+     "ilse: I don't drink it. I've never had a hot drink in that club. I've never had the *time*."
+    ]
+   },
+   "pr_urn": {
+    "lines": [
+     "ilse: I don't drink it. I've never had a hot drink in that club. I've never had the *time*."
+    ]
+   },
+   "pr_ring": {
+    "lines": [
+     {
+      "t": "ilse: Somebody brought him a tray? At home? I've never been in their homes. None of us has. I mean, none of the *women*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_tray": {
+    "lines": [
+     {
+      "t": "ilse: Somebody brought him a tray? At home? I've never been in their homes. None of us has. I mean, none of the *women*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_sheets": {
+    "lines": [
+     {
+      "t": "ilse: That's every uncle I've ever had. Move three, he locks the shed.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_played": {
+    "lines": [
+     {
+      "t": "ilse: That's every uncle I've ever had. Move three, he locks the shed.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_letter": {
+    "lines": [
+     {
+      "t": "ilse: KINDLY. He wants to be *printed*. I've been printed. It's nothing.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "pr_barred": {
+    "lines": [
+     "ilse: Third time. They had it typed up in advance. There's a gap for the date."
+    ]
+   },
+   "pr_book": {
+    "lines": [
+     {
+      "t": "ilse: He makes you sign? ... I signed. In October. I thought it was for a collection.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "ilse: It's not a chess thing. I only do chess things."
@@ -676,6 +838,91 @@
      }
     ]
    },
+   "pr_board": {
+    "lines": [
+     {
+      "t": "strand: It's not a composition. I did hope. Nobody'd compose that. It's got no *wit*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_three": {
+    "lines": [
+     {
+      "t": "strand: It's not a composition. I did hope. Nobody'd compose that. It's got no *wit*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_king": {
+    "lines": [
+     {
+      "t": "strand: He laid it down himself? That's good manners. That's appalling good manners.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pr_missed": {
+    "lines": [
+     {
+      "t": "strand: One sees it at once. I saw it at once, and I thought, \"Ah, a *blunder*.\" I didn't think, \"Ah, a *man*.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pr_clock": {
+    "lines": [
+     "strand: An hour and fifty. To play *that*?"
+    ]
+   },
+   "pr_tea": {
+    "lines": [
+     {
+      "t": "strand: I'm down as \"Mr S: as it comes\". It comes very sweet. I've never liked to say.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pr_urn": {
+    "lines": [
+     {
+      "t": "strand: I'm down as \"Mr S: as it comes\". It comes very sweet. I've never liked to say.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pr_sheets": {
+    "lines": [
+     {
+      "t": "strand: Rook's pawn. I've seen forty of those. One stops seeing them. That's the awful thing about a dull move.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_struck": {
+    "lines": [
+     {
+      "t": "strand: Struck *out*? You can't strike out a game. It *happened*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pr_letter": {
+    "lines": [
+     {
+      "t": "strand: I did print it. I put \"An amusing position, from a correspondent\".",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_misprint": {
+    "lines": [
+     {
+      "t": "strand: I had that one on the spike. I took it for a pedant. \"I was present.\" Present at *what*?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "strand: Could I use that? No? Thursday, then."
@@ -828,6 +1075,111 @@
      "ketter: It wasn't personal. There's only the one lavatory."
     ]
    },
+   "pr_board": {
+    "lines": [
+     {
+      "t": "ketter: Poor Hugo. Mated by a *nobody*. I do hope I'm not being callous.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_three": {
+    "lines": [
+     {
+      "t": "ketter: Poor Hugo. Mated by a *nobody*. I do hope I'm not being callous.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_king": {
+    "lines": [
+     {
+      "t": "ketter: Good man. One does tip it. Even then.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pr_clock": {
+    "lines": [
+     {
+      "t": "ketter: Well, that's no master. A master'd have been home by ten.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "pr_missed": {
+    "lines": [
+     {
+      "t": "ketter: Well, that's no master. A master'd have been home by ten.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "pr_fast": {
+    "lines": [
+     {
+      "t": "ketter: We had to ask her to slow down. It upsets the clocks.",
+      "tell": "smile_late",
+      "lie": 0.4
+     }
+    ]
+   },
+   "pr_tea": {
+    "lines": [
+     {
+      "t": "ketter: He's very good. He knew about my *liver* before I did.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pr_urn": {
+    "lines": [
+     {
+      "t": "ketter: He's very good. He knew about my *liver* before I did.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pr_ring": {
+    "lines": [
+     {
+      "t": "ketter: That's one of ours. What was it doing at Hugo's? One doesn't take the *trays* home.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_tray": {
+    "lines": [
+     {
+      "t": "ketter: That's one of ours. What was it doing at Hugo's? One doesn't take the *trays* home.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pr_sheets": {
+    "lines": [
+     {
+      "t": "ketter: Out in the first round. Every year. We give him a sherry.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pr_letter": {
+    "lines": [
+     {
+      "t": "ketter: \"Kindly print.\" It's rather sad, isn't it? The \"kindly\".",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_book": {
+    "lines": [
+     {
+      "t": "ketter: He did ask me for a game, last week. I said, \"Any time, Norris.\" I said, \"Pop *round*.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "ketter: Not my department. Try the committee. ... Ah."
@@ -964,6 +1316,121 @@
    ]
   },
   "show": {
+   "pr_board": {
+    "lines": [
+     "inez: I only know how the horse goes. But I can see it's the same bit of fence, three times."
+    ]
+   },
+   "pr_three": {
+    "lines": [
+     "inez: I only know how the horse goes. But I can see it's the same bit of fence, three times."
+    ]
+   },
+   "pr_king": {
+    "lines": [
+     {
+      "t": "inez: He knocked his own king over. He was *dying*, and he minded his manners.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pr_missed": {
+    "lines": [
+     "inez: So he's not a genius. Good. I've had my fill of geniuses. I work with one. He can't boil an egg."
+    ]
+   },
+   "pr_clock": {
+    "lines": [
+     "inez: An hour and fifty. He'd have been sat there, *thinking*, and watching the man go gray."
+    ]
+   },
+   "pr_fast": {
+    "lines": [
+     "inez: She beat me in four moves. She didn't sit down."
+    ]
+   },
+   "pr_tea": {
+    "lines": [
+     "inez: Right down to which side the spoon goes. I've been married to people who couldn't do that. One person. I've been married to one."
+    ]
+   },
+   "pr_leaf": {
+    "lines": [
+     "inez: Right down to which side the spoon goes. I've been married to people who couldn't do that. One person. I've been married to one."
+    ]
+   },
+   "pr_ring": {
+    "lines": [
+     "inez: Six on the rack, and five there. I do like it when it's only *counting*."
+    ]
+   },
+   "pr_tray": {
+    "lines": [
+     "inez: Six on the rack, and five there. I do like it when it's only *counting*."
+    ]
+   },
+   "pr_urn": {
+    "lines": [
+     {
+      "t": "inez: I'm on it. \"Det. Rook: strong, 1, no saucer.\" I've been in there *once*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pr_struck": {
+    "lines": [
+     {
+      "t": "inez: \"Does not count.\" Three times. In ink. I'd have gone home and kicked something.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pr_sheets": {
+    "lines": [
+     "inez: You played him? I've been *interviewing* people, and you've been playing *games*? ... Was he any good?"
+    ]
+   },
+   "pr_played": {
+    "lines": [
+     "inez: You played him? I've been *interviewing* people, and you've been playing *games*? ... Was he any good?"
+    ]
+   },
+   "pr_letter": {
+    "lines": [
+     {
+      "t": "inez: He wants it in the paper. He'd have cut it out. He'd have had a frame.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pr_barred": {
+    "lines": [
+     "inez: I know that one. I've had that one. They always say \"declined\", as if you'd offered them a *cake*."
+    ]
+   },
+   "pr_book": {
+    "lines": [
+     "inez: They signed. They'd have thought, humor him. It was the last thing any of them wrote."
+    ]
+   },
+   "pr_snap": {
+    "lines": [
+     "inez: I saw that from the door. He set them all up again after. Every one. He got them dead center."
+    ]
+   },
+   "pr_corrected": {
+    "lines": [
+     "inez: He put you *right*. On a dead man's last move. And then he said, \"Biscuit?\""
+    ]
+   },
+   "g_misprint": {
+    "lines": [
+     {
+      "t": "inez: \"He was interrupted.\" By *what*? By *you*, you... It's him, isn't it. He's cross about the *paperwork*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Looks like a clue. I could be wrong. I thought that the castle was a *hat*."

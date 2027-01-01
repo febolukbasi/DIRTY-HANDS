@@ -137,6 +137,30 @@ silas: He took a seven.
 loam: Did he? ... Well, somebody has to. {tell swallow}
 > show g_table
 loam: Oh, that. That's not one of mine. That's not *anybody's*. It's quite the worst thing in the building. {tell breath_hold}
+> show tu_ladder tu_oldladder
+loam: I do wish people would throw the old one out. {tell smile_late} {lie .4} They never do. They think it'll be hurt.
+> show tu_bulb
+loam: They work loose, dear. {tell hand_still} {lie .6} It's the trams.
+> show tu_dent
+loam: Doors will. {tell smile_late} You want a felt pad on that.
+> show tu_cups
+loam: I always wash up. {tell swallow} It's only manners. I mean, I'm *sure* he did.
+> show tu_watch
+loam: Four o'clock. {tell lean_forward} People do like a round number, at the end.
+> show tu_policy_n tu_policy_t
+loam: I told them they were worth more. {tell smile_late} They went quite pink.
+> show tu_wax tu_soda
+loam: It's a lovely shine, though. {tell eyes_away} {lie .6} She must have treated herself.
+> show tu_bell
+loam: It'd be boys. {tell hand_still} {lie .6} They ring, and then they run.
+> show tu_chart
+loam: Isn't it beautiful? {tell lean_forward} I do the ink. You have to hold your breath.
+> show tu_stamp
+loam: {tell breath_hold} That's the wrong... that stamp wants adjusting. {lie .8} I'll see to it. Leave it with me, dear.
+> show tu_order
+loam: It's for my talks. {tell smile_late} {lie .6} I do the Mothers' Union.
+> show tu_short
+loam: Poor Mr Quire. He did look so worried. {tell lean_forward} Nobody ever *helps* that man.
 > show *
 loam: That seems about right.
 > wrong tu_slipper
@@ -192,6 +216,22 @@ quire: How likely is that? No, I'm really asking.
 quire: And a fortnight apart. And a Tuesday. {tell breath_hold} She posts the premiums on a Tuesday.
 > show g_table
 quire: She showed me that once. She was *upset*. She said, "This one's cheating."
+> show tu_leaflet tu_fig5
+quire: Fig. 3 and Fig. 5. {tell swallow} They're in order of frequency. Would you mind telling me what Fig. 7 is? No. Don't.
+> show tu_ladder tu_dent
+quire: A door opens inward. One hurries. Yes. {tell hand_still} That's the largest single category. I'd never thought of it as a *door*.
+> show tu_watch
+quire: The hour exactly. {tell breath_hold} The odds of the hour exactly are one in sixty. I'm sorry. I can't stop.
+> show tu_chart
+quire: I ought to be pleased. {tell eyes_away} Nobody's ever been right for five months. It's like being *watched*.
+> show tu_stamp
+quire: 3.40. {tell breath_hold} He died at four. ... That isn't an average. That's an *appointment*.
+> show tu_order
+quire: Three ladders. {tell swallow} I've only heard about the one.
+> show tu_fourteen
+quire: It isn't *meant* to come out. {tell lean_forward} It's meant to come out on *average*.
+> show tu_short
+quire: It was a *joke*. {tell swallow} I don't make many. I shan't again.
 > show *
 quire: I'd need a larger sample.
 @talk boon nerve=9 lawyer="I'm told that I don't have to have this conversation. I'm told it for free, on the third floor."
@@ -237,6 +277,22 @@ boon: Yes. Well. Quite. {tell eyes_away}
 boon: Is it, by Jove?
 > show tu_order
 boon: Three pairs of slippers? What, for the *ladders*? {tell lean_forward}
+> show tu_ladder tu_dent
+boon: Nothing wrong with that ladder! {tell lean_forward} It's the *gentleman* that broke.
+> show tu_leaflet tu_fig5
+boon: Petty drew those. Clever, aren't they? {tell eyes_away} I never look at the rug without thinking of it.
+> show tu_stamp
+boon: Twenty to four. Prompt! {tell smile_late} That's the sort of service that... What time did he fall?
+> show tu_chart
+boon: Ah, that's the good one. {tell lean_back} That's the one where the lines are friends.
+> show tu_policy_n tu_policy_t
+boon: Generous. {tell swallow} I'd call that generous. Did I sign those? I sign a lot of things before lunch.
+> show tu_short
+boon: Oh, we *roared*. {tell breath_hold} ... I roared.
+> show tu_wax tu_soda
+boon: Floors aren't my side. {tell lean_back} I've people for floors.
+> show tu_fourteen
+boon: There you are. Reliable! {tell eyes_away} It's very... You know, when you say it in *that* voice, it isn't very nice.
 > show *
 boon: Give it to Quire. If it's got a number on it, give it to Quire.
 @talk bess nerve=99 nolawyer
@@ -283,6 +339,20 @@ bess: (We listen to the tap.) {narr}
 bess: If you say so.
 > show tu_slipper
 bess: That's not one of ours. Whose is it? It's been nowhere. Look at the sole.
+> show tu_wax tu_soda
+bess: I've been round that patch for a week. {tell swallow} I walk *round* it. I didn't know why.
+> show tu_fig5
+bess: That's not ours. {tell lean_forward} Mum wouldn't have that up. She said that it made the kettle look common.
+> show tu_cups
+bess: She'd put the handles to the wall. So they don't get knocked. {tell eyes_away} I do it.
+> show tu_policy_t
+bess: She never told me. {tell swallow} I'd been cross with her that day about the coal.
+> show tu_ladder
+bess: Is that the gentleman's? Mr Nye's? {tell swallow} I'd like to write to somebody. Has he got anybody?
+> show tu_lefts tu_order
+bess: One tin of wax. {tell breath_hold} She wrote it *down*. She wrote it down next to the slippers.
+> show tu_stamp
+bess: She came the next morning, with the envelope. {tell breath_hold} When did she do *mine*?
 > show *
 bess: I don't know, love. I only sew.
 @talk dudley nerve=7 lawyer="I've a friend who's nearly a solicitor."
@@ -326,6 +396,22 @@ dudley: Gosh.
 dudley: Uncle C? In *slippers*? He said they were the thin end of the wedge.
 > show tu_oldladder
 dudley: He loved that ladder. I'd have had to have it at the wedding.
+> show tu_ladder
+dudley: That's rather a good ladder. {tell swallow} I was going to ask if I could have it. I don't think I will.
+> show tu_bulb
+dudley: It's all *right*? {tell breath_hold} He rang me up about that bulb. He said, "I think it's poorly, Dudley."
+> show tu_dent
+dudley: He'd have said sorry to the door.
+> show tu_leaflet
+dudley: It's the same rug! {tell lean_forward} I mean it's *the same rug*. He'd had it since the old King.
+> show tu_cups
+dudley: He only had two cups. He'd one for him, and one for if anybody came. {tell eyes_away} I didn't come, much.
+> show tu_watch
+dudley: I gave him that. {tell swallow} Well. I won it, and it didn't go with anything.
+> show tu_policy_n
+dudley: I spent it before I'd got it. {tell eyes_away} It was *green*. It had a strap round the bonnet.
+> show tu_stamp
+dudley: Twenty to *four*? {tell lean_forward} He'd only just put the phone down. He was telling me about a *cake*.
 > show *
 dudley: That's his. I mean, that's mine. ... You can have it.
 @talk inez
@@ -358,6 +444,42 @@ inez: I'm above average. It's on my file.
 inez: It's a nice hall. That's what's wrong with it.
 > fallback lie
 inez: What're the odds?
+> show tu_ladder tu_oldladder
+inez: He'd painted DON'T on it. That's a man who reads the instructions.
+> show tu_bulb
+inez: Half a turn. {tell swallow} He died for half a turn.
+> show tu_slipper tu_lefts
+inez: I've been looking for the other one for two hours. I've had the coal out.
+> show tu_dent
+inez: I went in and out of that door nine times, and I only looked at the outside of it.
+> show tu_leaflet tu_fig5
+inez: I've got that at *home*. {tell breath_hold} It's on the back of the larder door. It came free.
+> show tu_cups
+inez: Somebody washed up, and then somebody died. I'd have thought it'd be the other way about.
+> show tu_watch
+inez: Next door said it went with the pips. She said that it was "ever so neat".
+> show tu_policy_n tu_policy_t
+inez: Same day of the week, same nice lady. I'm not saying anything. I'm *pointing*.
+> show tu_wax tu_soda
+inez: One square yard. You'd have to put it just where a person'd come round the corner with her mind on something else.
+> show tu_bell
+inez: Nobody can leave a bell. I've tried it. I've sat on my hands.
+> show tu_chart
+inez: It's a picture of people falling over, and somebody's *pleased* with it. You can tell from the ink.
+> show tu_stamp
+inez: I've had the clock in that office checked. It's right. {tell breath_hold} I do so wish it wasn't.
+> show tu_order
+inez: "For demonstration."
+> show tu_short
+inez: I've said worse in a canteen. Nobody ever *took me up* on it.
+> show tu_fourteen
+inez: She said that to me, and then she gave me a shortbread. I ate it. I was halfway down the stairs.
+> show tu_quire tu_fifth
+inez: Don't touch it. {tell lean_forward} And don't let him hear a bell.
+> show tu_left
+inez: "It's the one you step off with." {tell swallow} I've been going down stairs sideways.
+> show g_table
+inez: Nine, in thirteen years. {tell breath_hold} All off one boat. He's put "somebody ought to look", and he's filed it. In the right place.
 > show *
 inez: Looks ordinary. ... I'm starting to hate that word.
 @person loam Perpetua Loam | alto_warm | clasp

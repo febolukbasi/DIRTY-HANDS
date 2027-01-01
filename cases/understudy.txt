@@ -136,6 +136,26 @@ vale: Now, that's *moving*. {tell lean_forward} "Tragically." You can't teach th
 vale: One was damaged. {tell eyes_away} {lie .8} A lady from Marl went straight through it.
 > show un_early
 vale: The printer's a very *forward* man. {tell swallow}
+> show un_chair
+vale: Plush! {tell lean_forward} Well, it reads. {tell swallow} {lie .5} I'm told. I'm told that it was plush.
+> show un_scrape
+vale: He must be enormously strong. {tell smile_late} {lie .6} One pictures *shoulders*.
+> show un_real
+vale: {tell breath_hold} Is that... May I? It's terribly *bare*. Where's the... Doesn't he say how he *felt*?
+> show un_gum
+vale: I get through a great deal of gum. {tell hand_still} {lie .6} It gets on everything. It gets on the *cat*.
+> show un_poster un_five
+vale: I never read them. {tell swallow} {lie .9} "Unattended." I never read them at all.
+> show un_ledger
+vale: It's seasonal. {tell eyes_away} {lie .5} People are fickle about horror. They go off it in the spring.
+> show un_detail
+vale: I've my sources. {tell lean_back} I'd a gentleman on the walk who knew it all *cold*.
+> show un_heard
+vale: He didn't clap. {tell eyes_away} I did notice that. They all clapped, and he put his gloves on.
+> show un_dot
+vale: Dot's imaginative. {tell blink} {lie .6} It was a laundry list.
+> show un_wax
+vale: It's so much kinder, from below. {tell breath_hold} In *general*.
 > show *
 vale: I could use that. Is it spoken for?
 > wrong un_wax
@@ -183,6 +203,26 @@ plumb: That's a shilling's worth.
 plumb: Is it? Is it really?
 > show un_ledger
 plumb: That's it, you see. We do ever so well when there's been a nice... {tell breath_hold} Oh, that's *horrible*. I've been doing that sum for two years.
+> show un_chair
+plumb: That's one of ours. {tell swallow} You can see where I've mended the fringe. I'd hoped that it was going to be somebody else's fringe.
+> show un_scrape
+plumb: He'd never lift it. He does his back.
+> show un_page
+plumb: He can't help it. {tell eyes_away} He puts "tragically" on the *milk note*.
+> show un_gum
+plumb: I've told him and told him to do it with the lid on.
+> show un_poster un_five
+plumb: He learns them off. {tell swallow} He'll be washing up, and he'll just say one. "A long evening, made longer." He's ever so still when he does it.
+> show un_stock
+plumb: Twelve, they came as. I've dusted twelve. {tell eyes_away} I dusted eleven on Thursday, and I did the last one *twice*, so it'd come out.
+> show un_early
+plumb: I know. {tell breath_hold} I've got the order slip. I've had it in my shoe.
+> show un_detail un_heard
+plumb: He had the one seat by the wall. He didn't take a biscuit. He thanked me by *name*. I don't wear a name.
+> show un_wax
+plumb: That's where my candles went! {tell swallow} ... Oh, dear. I wish I'd not said that so cheerfully.
+> show g_correct
+plumb: It's beautiful handwriting. {tell swallow} It was still warm, that page. Mr Vale hadn't moved. I said, "Who's been?" and he said, "Nobody came in, Dot."
 > show *
 plumb: I'd put it on a towel.
 @talk pell nerve=9 lawyer="I'm on terms with the Attorney General. We've *corresponded*."
@@ -231,6 +271,24 @@ pell: I can see that I've given you something to think about.
 pell: I *knew* that. I'd already known that.
 > show un_page un_real
 pell: He's developing his style! {tell shoulders_up} It's warmer.
+> show un_chair
+pell: A chair. As I said. {tell lean_back} The upholstery's neither here nor there.
+> show un_scrape
+pell: He'd brought it with him. {tell smile_late} That's *commitment*. Characteristic number six.
+> show un_gum
+pell: A disguise! {tell lean_forward} I've a whole chapter on disguise. {tell swallow} It's only that I'd said he wouldn't need one.
+> show un_poster un_five
+pell: The man had enemies. {tell eyes_away} So have I. He once called my *Method* "a long walk round a short pier".
+> show un_stock
+pell: {tell breath_hold} Twelve. And it's a *set*. {tell swallow} How many pamphlets can one recall, do you know, once they've gone to the printer?
+> show un_early
+pell: Before the... That's a misprint. {tell blink} {lie .5} Printers are very slack.
+> show un_pell
+pell: It's tenpence. {tell smile_late} I can do you one for sixpence.
+> show un_wax
+pell: I'd noticed a smell of church. {tell swallow} I put it down to the gravity of the occasion.
+> show g_angle
+pell: It's turned. {tell lean_forward} It wasn't turned in my *photograph*. I've got it square on the cover.
 > show *
 pell: Consistent. It's all entirely consistent.
 @talk inez
@@ -272,6 +330,36 @@ inez: ... Yes. Me too.
 inez: All right. If you like.
 > show g_correct
 inez: He's *marked* it. {tell breath_hold} That line at the bottom. That's how they write it up when somebody won't answer. I've seen that. I see it every week. {tell eyes_away} Where do I see that?
+> show un_chair
+inez: It's got a *fringe*. {tell eyes_away} I came up those stairs with my heart going, and it's got a fringe on it.
+> show un_scrape
+inez: Ours never leaves so much as a smear. That one's come in like the coal.
+> show un_page un_real
+inez: I've read all of them. I know them by heart, God help me. He'd never put "tragically". He doesn't think that it *is*.
+> show un_gum
+inez: So we're after a man with somebody else's beard. I'll put it out on the wire. I'd like to hear them read it back.
+> show un_poster
+inez: "The evening dies, unattended." That's very good. I can see how you'd want to hit him.
+> show un_five
+inez: He's pasted them in. He's put them in *order*. I burned mine. I had one from a superintendent.
+> show un_stock
+inez: Twelve, less one. I did it on my fingers, for the pleasure.
+> show un_early
+inez: He sold tickets to it before he'd *done* it. {tell swallow} There's people who'd bought one.
+> show un_ledger
+inez: Every time we lose somebody, he has a good month. I don't think that I'll be taking the shilling tour.
+> show un_detail un_heard
+inez: The drawer. {tell breath_hold} There's five people alive who know about that drawer, and I've had dinner with four of them.
+> show un_pell
+inez: Eight in the morning. I'd not even got my *shoes* on.
+> show un_dot
+inez: She knows. She's known since Wednesday. She's only waiting for somebody to ask her kindly.
+> show un_wax
+inez: Lit from underneath. Like when you put a torch under your chin. That's how grown-up this is.
+> show un_candle
+inez: You insulted his lighting. {tell smile_late} He'd have let you call him a murderer all night.
+> show g_angle
+inez: It was square when I came in. I've got it in my notes. "Square." {tell breath_hold} So somebody's been in since me. And he *fixed* it.
 > show *
 inez: Go on. I'm listening.
 @person vale Caspian Vale | tenor_smooth | clasp

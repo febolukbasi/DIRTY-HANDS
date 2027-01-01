@@ -170,6 +170,86 @@
      }
     ]
    },
+   "pt_gap": {
+    "lines": [
+     {
+      "t": "corder: It's only the one leaf. I'm so sorry. I've never told anybody. I've been putting people off it for *years*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "pt_thread": {
+    "lines": [
+     {
+      "t": "corder: We've only ever had red. I should have to sign for green.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pt_index": {
+    "lines": [
+     {
+      "t": "corder: Oh. They never thought of the *index*. Nobody does. I'm so glad. I'm sorry.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pt_211": {
+    "lines": [
+     {
+      "t": "corder: It just stops. I used to think that if I turned over quickly enough, it'd be there.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_register": {
+    "lines": [
+     {
+      "t": "corder: Mr Strake said that it was routine. I was a junior. I fetched him the book.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pt_carbon": {
+    "lines": [
+     {
+      "t": "corder: You found the place. It's open at the third verse. I never could sing the third verse.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_chair": {
+    "lines": [
+     {
+      "t": "corder: She never pushed it in. I used to fall over it. I'd give anything.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pt_asked": {
+    "lines": [
+     {
+      "t": "corder: I sharpened that pencil for her. \"To see the reporter.\" She'd say that if she meant a *person*. Not the newspaper. She'd have put *press*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pt_pencil": {
+    "lines": [
+     {
+      "t": "corder: She bit them all. I've got a jar.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_stitch": {
+    "lines": [
+     {
+      "t": "corder: Three hundred and forty. I've counted that so many times. I thought that it was me.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "corder: That's shelf nineteen. I'm sorry. It's all that I ever know about anything."
@@ -384,6 +464,78 @@
      }
     ]
    },
+   "pt_gap": {
+    "lines": [
+     {
+      "t": "strake: It's a very neat piece of work. I had a girl who did our wills.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pt_thread": {
+    "lines": [
+     {
+      "t": "strake: It's a very neat piece of work. I had a girl who did our wills.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pt_index": {
+    "lines": [
+     {
+      "t": "strake: An *index*. Well, well. One can't think of everything. One pays people to.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "pt_211": {
+    "lines": [
+     {
+      "t": "strake: Ambiguous, isn't it? \"We were.\" It might have been anything. We were *cold*.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pt_register": {
+    "lines": [
+     {
+      "t": "strake: It's been there for nineteen years. It's open from ten until four. You're the second person who's looked.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "pt_slip": {
+    "lines": [
+     {
+      "t": "strake: She wrote to me. Did you know that? I had it filed.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pt_survived": {
+    "lines": [
+     {
+      "t": "strake: There was a widow. She sent the money back. People will be theatrical.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "pt_obit": {
+    "lines": [
+     {
+      "t": "strake: You *wrote* that? How did you come by that phrase?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "g_stitch": {
+    "lines": [
+     {
+      "t": "strake: Three hundred and forty. The man *certified* it? After? ... Nobody told me that he'd *certified* it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "strake: Inadmissible. And dull."
@@ -555,6 +707,70 @@
      }
     ]
    },
+   "pt_gap": {
+    "lines": [
+     {
+      "t": "holloway: So that's what it was. One page. I'd pictured something bigger.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_register": {
+    "lines": [
+     {
+      "t": "holloway: That's my hand. Look at the size of it. I was so damned *proud*.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "pt_fee": {
+    "lines": [
+     {
+      "t": "holloway: Two hundred *guineas*. I got a cigar.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pt_211": {
+    "lines": [
+     {
+      "t": "holloway: I was there for that. I was on the door. I remember the lad's voice. I don't remember what he said. I've *tried* not to.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_slip": {
+    "lines": [
+     {
+      "t": "holloway: She came up to my office. That week. I said that I was in a meeting. I was eating a *pie*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_asked": {
+    "lines": [
+     {
+      "t": "holloway: She came up to my office. That week. I said that I was in a meeting. I was eating a *pie*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_obit": {
+    "lines": [
+     {
+      "t": "holloway: I cut that out. I've never told you. I had it in my wallet until it came apart.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pt_survived": {
+    "lines": [
+     {
+      "t": "holloway: I went to the house, with the sergeant. There was a boy. He gave me a chair.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "holloway: Put it in the report. No. This time put it in the *report*."
@@ -714,6 +930,66 @@
      }
     ]
    },
+   "pt_gap": {
+    "lines": [
+     "poole: Yes. It has been closed up very well. One would have to be counting."
+    ]
+   },
+   "pt_thread": {
+    "lines": [
+     "poole: Red is the court's. I have always thought that it was so that one should be able to tell."
+    ]
+   },
+   "pt_slip": {
+    "lines": [
+     {
+      "t": "poole: She has underlined it. One ought not to underline. She generally did.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pt_index": {
+    "lines": [
+     "poole: That is Mr Ames's work. He was most thorough. He has been dead for some time."
+    ]
+   },
+   "pt_211": {
+    "lines": [
+     {
+      "t": "poole: The answer is not complete. I find that I do not care to read it. One wishes to turn the page.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "pt_register": {
+    "lines": [
+     "poole: It is in order. Everything that was done was done in order."
+    ]
+   },
+   "pt_carbon": {
+    "lines": [
+     {
+      "t": "poole: It has been typed from a good original. She has kept the line breaks. Most people would not.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "pt_survived": {
+    "lines": [
+     {
+      "t": "poole: \"And one son.\" That is so. You were always careful about who was left.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "pt_asked": {
+    "lines": [
+     {
+      "t": "poole: It is her hand. It does not say which. I have said that there were four.",
+      "tell": "hand_still"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "poole: It is exhibit nineteen. I typed the label."
@@ -847,6 +1123,102 @@
       "t": "inez: He kept it for *two years*? That's the nicest thing that anybody's done in this building.",
       "tell": "swallow"
      }
+    ]
+   },
+   "pt_gap": {
+    "lines": [
+     "inez: Somebody's done that with a *needle*. I've had murders with less care taken."
+    ]
+   },
+   "pt_thread": {
+    "lines": [
+     "inez: Somebody's done that with a *needle*. I've had murders with less care taken."
+    ]
+   },
+   "pt_slip": {
+    "lines": [
+     {
+      "t": "inez: She's funny. You never said that she was funny.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_index": {
+    "lines": [
+     "inez: It's always the boring bit that gets them. I'm having that on my headstone. \"See under: Rook.\""
+    ]
+   },
+   "pt_211": {
+    "lines": [
+     {
+      "t": "inez: \"We were.\" Were *what*? I've been round the back of it with a lamp.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pt_register": {
+    "lines": [
+     {
+      "t": "inez: That's our Captain. That's his *name*. I've had him in there with the door shut for eleven years, and he's never once said.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_fee": {
+    "lines": [
+     "inez: For *tidying*. I'm going to charge for that."
+    ]
+   },
+   "pt_holl": {
+    "lines": [
+     {
+      "t": "inez: He was twenty-four. I know what I signed at twenty-four. I signed for a motorcycle.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "pt_chair": {
+    "lines": [
+     {
+      "t": "inez: It's been dusted, and everything's straight. I've worked with people who didn't get that while they were *in*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "pt_carbon": {
+    "lines": [
+     "inez: In the hymn book. Two years. She's been singing over the top of it."
+    ]
+   },
+   "pt_corder": {
+    "lines": [
+     "inez: She isn't cold. She's been wanting somebody to ask her since the day it happened."
+    ]
+   },
+   "pt_obit": {
+    "lines": [
+     {
+      "t": "inez: You had the line. You had it nineteen years ago, when nobody had it. So who *gave* it you?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "pt_survived": {
+    "lines": [
+     "inez: There was a son. He'd be... what? He'd be my age. He'd be *about*."
+    ]
+   },
+   "pt_asked": {
+    "lines": [
+     {
+      "t": "inez: \"The reporter.\" You were a reporter. Did she mean *you*? ... I'm only asking because you'd ask me.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "g_stitch": {
+    "lines": [
+     "inez: He says 340, and there's 339. So either he can't count, or he's been telling us for nineteen years, and nobody *read* it."
     ]
    },
    "*": {

@@ -128,6 +128,62 @@
      }
     ]
    },
+   "cl_rota": {
+    "lines": [
+     {
+      "t": "quilter: It's only who's out. I do it in pencil. He's the only one who never asks me to change it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "cl_four": {
+    "lines": [
+     {
+      "t": "quilter: He initials everything. I've got a drawer of his initials. I used to think, if they were all like that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_donot": {
+    "lines": [
+     {
+      "t": "quilter: \"Reporters are not present.\" That was my father's. It's meant to be a *joke*. I think that it was meant to be a joke.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "cl_ear": {
+    "lines": [
+     {
+      "t": "quilter: It's so that he can hear. He's never heard on the other side. Not since he was a boy. He never makes a fuss.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "cl_cushion": {
+    "lines": [
+     {
+      "t": "quilter: He gets his cushions done. I thought, well, it's a hard chair, in Number Two.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_paper": {
+    "lines": [
+     {
+      "t": "quilter: Those ought to have gone in the archive. \"Strake, A.\" We never *did* a Strake, A.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "cl_blank": {
+    "lines": [
+     {
+      "t": "quilter: He drew one out of stores. He signed for it. I said, \"What's it for, Mr Poole?\" and he said, \"I have not begun it.\"",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "quilter: I only do the bookings."
@@ -220,6 +276,46 @@
      }
     ]
    },
+   "cl_marriage": {
+    "lines": [
+     {
+      "t": "ada: They stood just there. She'd got flowers off the railway bank. He'd borrowed the boots.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "cl_inquest": {
+    "lines": [
+     {
+      "t": "ada: That's Tobias's chin. That's the boy's, as well. Look at that. They were in the same *room*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "cl_mine": {
+    "lines": [
+     {
+      "t": "ada: He left one of those on the grave. Under a stone. I thought that it was the nicest thing I'd ever seen in a paper.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_paper": {
+    "lines": [
+     {
+      "t": "ada: He used to write it all down. I'd say, \"It's going to rain,\" and he'd put it in the book.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "cl_tremor": {
+    "lines": [
+     {
+      "t": "ada: He couldn't do his coat up, in October. I did it for him. He said, \"Thank you. It is the left that is worst.\"",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "ada: I'd ask the vicar. He's fishing."
@@ -305,6 +401,59 @@
       "t": "mara: He wrote them all *down*? That's not evidence. That's... he's got better notes than me.",
       "tell": "swallow"
      }
+    ]
+   },
+   "cl_four": {
+    "lines": [
+     {
+      "t": "mara: The fourth copy. I had eleven of those. They came on my *birthday*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "cl_donot": {
+    "lines": [
+     {
+      "t": "mara: \"Reporters are not present.\" They mean the typists. I thought, for a second, that they meant me.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_ear": {
+    "lines": [
+     {
+      "t": "mara: He always put me on his right. He said that there was a draught.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "cl_inquest": {
+    "lines": [
+     {
+      "t": "mara: I've *run* that picture. I've run it three times. I cropped him out.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "cl_mine": {
+    "lines": [
+     {
+      "t": "mara: You were twenty-three. You wrote one decent line about a dead man, and somebody's been carrying it around ever since. Mine get used for *chips*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_212": {
+    "lines": [
+     {
+      "t": "mara: He framed it. Don't touch it. I want a photograph. ... I want to sit down, and then I want a photograph.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "cl_pell_alibi": {
+    "lines": [
+     "mara: It's the first time that Pell's ever been useful. Don't tell him. I'd like to."
     ]
    },
    "*": {
@@ -454,6 +603,101 @@
      {
       "t": "inez: He's got one ready for *himself*. That's the saddest thing I've ever seen, and I hate him.",
       "tell": "worry"
+     }
+    ]
+   },
+   "cl_rota": {
+    "lines": [
+     {
+      "t": "inez: Three of them working, and the same one off. Every time. It was on a *wall*. It had a drawing pin in it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_four": {
+    "lines": [
+     {
+      "t": "inez: He's signed for every one. \"For checking.\" He's been *marking* you.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "cl_donot": {
+    "lines": [
+     {
+      "t": "inez: \"Do not contract.\" \"Do not get up.\" Silas. I've heard that voice. He asked me to spell *Inez*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "cl_ear": {
+    "lines": [
+     {
+      "t": "inez: Fifteen degrees. It was never a *message*. He's a bit deaf.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_cushion": {
+    "lines": [
+     "inez: There's pollen on it. I've got the other half of that square in a photograph. I've had it on my wall since she died."
+    ]
+   },
+   "cl_marriage": {
+    "lines": [
+     {
+      "t": "inez: \"One son.\" That's all he gets. It's the same as in yours.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_inquest": {
+    "lines": [
+     {
+      "t": "inez: He's looking right at him. His hands haven't stopped.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "cl_paper": {
+    "lines": [
+     {
+      "t": "inez: He's labelled them. He's got them in *order*. I could convict him with one hand. I don't know why I want to cry.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_212": {
+    "lines": [
+     "inez: So that's all that it was. One page. I'd have read it out on the steps myself."
+    ]
+   },
+   "cl_mine": {
+    "lines": [
+     {
+      "t": "inez: He's mended it with stamp paper. You did that, you know. It's the one kind thing that anybody'd said. I don't know what you're supposed to do about it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "cl_tremor": {
+    "lines": [
+     {
+      "t": "inez: I had him down as somebody who'd never stop. He's going to have to.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "cl_pell_alibi": {
+    "lines": [
+     "inez: Forty minutes, wrong, and *live*. That's the best alibi I ever heard."
+    ]
+   },
+   "cl_holl_alibi": {
+    "lines": [
+     {
+      "t": "inez: He stands in the porch. Every year. And he came into work the next day and shouted at me about *overtime*.",
+      "tell": "swallow"
      }
     ]
    },

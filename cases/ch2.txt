@@ -99,6 +99,28 @@ thea: Is that true? I'd really rather have the true ones.
 thea: But that's *you*. {tell breath_hold} Why've they left it with my mother?
 > show ec_blotter
 thea: That's her writing. It's what she said to Daddy, through the study door. I thought they were talking about a book. {tell swallow}
+> show ec_chair
+thea: It goes by the bookcase. It's always been by the bookcase. {tell swallow} Nobody's ever sat and *looked* at her.
+> show ec_radio
+thea: She'd never turn that off. She'd turn it *down*. {tell eyes_away} She had it on all night. She said that it was company for the plants.
+> show ec_glasses
+thea: They're on the jam shelf. {tell lean_forward} She'd have had a fit.
+> show ec_drink
+thea: I drank that stuff for twenty years. {tell breath_hold} It's got lemon in. It doesn't smell of *green*.
+> show ec_diary
+thea: "Wear the pearls." {tell swallow} She'd put them on for him. She never put them on for *me*.
+> show ec_door
+thea: She took the chain off? {tell lean_forward} She didn't take it off for the *vicar*.
+> show ec_hers
+thea: {tell breath_hold} "And who said." What did she say? ... He's just *left* it. Where's the rest?
+> show ec_judge
+thea: That's the quay. {tell eyes_away} I'd a red coat. I thought that it was a party.
+> show ec_will
+thea: I *know* what it looks like. {tell swallow} I'd been practising how to say sorry. I'd got as far as the gate.
+> show ec_penn
+thea: Four minutes? {tell lean_forward} He was longer than that over my *tonsils*.
+> show ec_call
+thea: At eleven. That's when I answered it. {tell swallow} I called out, "Mummy, it's for you."
 > show *
 thea: I don't know. I was always at practice.
 @talk penn nerve=9 lawyer="The Medical Defence people. They know my voice."
@@ -139,6 +161,22 @@ penn: ... Was there something else? {tell eyes_away}
 penn: I'm sure that's quite in order.
 > show ec_chair
 penn: Yes. It was like that. {tell swallow} I moved it, to get my bag down. I put it back. I put it back the way that it was. One does.
+> show ec_drink
+penn: Barley water's excellent for the heart. {tell swallow} I've always said so. In the *ordinary* way.
+> show ec_glasses
+penn: I didn't count the crockery. {tell eyes_away} I suppose that I did see a wet tea towel.
+> show ec_feet ec_square
+penn: I'm a physician, not an upholsterer. {tell lean_back}
+> show ec_diary
+penn: She'd an *appointment*? {tell breath_hold} She told me that she never saw a soul.
+> show ec_penn
+penn: It's my signature. {tell hand_still} One signs for what one's told. By the *face*.
+> show ec_page ec_hers
+penn: I saw that. {tell swallow} I took it for a letter. One doesn't read a lady's letters. I did think, it's very well *typed*.
+> show ec_will
+penn: There! {tell lean_forward} There's your girl. Ask about the girl.
+> show ec_call
+penn: From the courthouse? {tell eyes_away} That's very respectable.
 > show *
 penn: That's not medical.
 @talk bunny nolawyer
@@ -176,6 +214,24 @@ bunny: I don't mind quiet. All my friends are quiet.
 bunny: Fibber.
 > show ec_dots
 bunny: Tripod. It's Odile's. Except that Odile hasn't been yet. {tell breath_hold} ... That's funny.
+> show ec_chair
+bunny: I've put it back. {tell swallow} I've put it *exactly* back. I got down and did it with a ruler.
+> show ec_feet
+bunny: He leaned in. Oh, I do that. {tell eyes_away} You do it when somebody's voice is going.
+> show ec_drink
+bunny: I tried a bit on my tongue. Don't fuss, it was only a bit. I've gone all tingly, it's *fascinating*.
+> show ec_glasses
+bunny: He washed up. {tell smile_late} They never wash up. I nearly liked him.
+> show ec_square
+bunny: Is that from where he *sat*? {tell lean_forward} That's a narrow man. That's narrower than my sandwich tin.
+> show ec_diary
+bunny: She'd got powder on. Just a bit, for the pearls. {tell swallow} I didn't put that in. I thought that it was hers.
+> show ec_hers
+bunny: That's under her hand. I had to lift each finger. {tell swallow} I said excuse me.
+> show ec_page
+bunny: Silas, that's *you*. {tell breath_hold} ... That's not finished. That's good, isn't it? That it's not *finished*?
+> show ec_penn
+bunny: Ivor's not a wicked man. He's just always about to be somewhere else.
 > show *
 bunny: Ooh. I don't know. Can I keep it?
 @talk poole nolawyer
@@ -210,6 +266,22 @@ poole: (He waits. His fingers rest upon the keys, and they do not move.)
 poole: Shall I put that down?
 > show ec_hers
 poole: "Who was asked about it once, and who said." {tell breath_hold} It is very plain. I should not have thought that there was anything to correct.
+> show ec_chair
+poole: I believe that it is usual to photograph it before it is moved.
+> show ec_radio
+poole: One cannot hear a witness over a wireless. {tell smile_late} I have had to ask, in people's homes.
+> show ec_diary
+poole: It is kept very neatly. I see that she has abbreviated "regarding". It is quite correct.
+> show ec_page
+poole: It is incomplete. {tell lean_forward} You will want to know how it goes on.
+> show ec_blotter
+poole: It is backwards. One would need a glass. {tell eyes_away} "That a page was taken out." I have not got a page marked for that.
+> show ec_judge
+poole: Mr Justice Pask. He had a habit of looking at the clock. I left it out.
+> show ec_penn
+poole: The doctor gave four minutes. I have it down. I did not put "with his hat on". He did not say it.
+> show ec_call
+poole: There are two boxes in the hall. The left one has an echo. {tell smile_late} The staff all use the right.
 > show *
 poole: It has not been entered yet. When it is entered, I shall know what it is.
 @talk inez
@@ -258,6 +330,36 @@ inez: Yes.
 inez: Try that again, when we're outside.
 > show ec_dots
 inez: "Camera tripod, ours." That card's been on every scene that I've worked. {tell breath_hold} Odile's only just parked.
+> show ec_chair
+inez: I walked in, and I saw that, and I thought of you. {tell swallow} I nearly sent somebody else to fetch you.
+> show ec_feet
+inez: He leaned in. {tell breath_hold} That isn't watching. I lean in like that when somebody's telling me something *good*.
+> show ec_square
+inez: He's small behind. I've got that down as "slight build".
+> show ec_radio
+inez: I turn mine off at the knob. He's gone all the way to the wall, so that it wouldn't *hum*.
+> show ec_glasses
+inez: He's done the glasses, he's dried his hands, and he's put them on the wrong shelf. It's nearly funny. He didn't *live* here.
+> show ec_drink
+inez: There's one in my mother's porch. I've rung her. She says that she's had it for years and it's no trouble.
+> show ec_diary
+inez: She'd got her pearls on. {tell swallow} She thought that somebody was finally going to *ask* her.
+> show ec_door
+inez: No force. She stood back to let him by. She'll have said, "Mind the mat."
+> show ec_page
+inez: That one's going in my bag. Not the evidence bag. *My* bag. {tell breath_hold} "Who was able to describe anybody." Silas. He's read you.
+> show ec_hers ec_blotter
+inez: "And who said." He's stopped where she stopped. It isn't a *taunt*. I wish that it was. I know what to do with a taunt.
+> show ec_judge
+inez: She's turned him round. I'd have done that *years* ago.
+> show ec_will
+inez: A hundred pounds, for a cello. I've had killings for less. I've never had one where she'd bought the thing a *tram ticket*.
+> show ec_penn
+inez: Four minutes. I've taken longer than that to find my hat.
+> show ec_ticket
+inez: He remembers the cello. He said that it was no trouble at all. He said that it stood up for a lady.
+> show ec_call
+inez: It's from *our* hall. {tell breath_hold} It's from downstairs. I've used that telephone.
 > show *
 inez: I see it. I don't know what it is. But I see it.
 @person thea Thea Pask | alto_soft | clasp

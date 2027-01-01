@@ -149,6 +149,62 @@
      }
     ]
    },
+   "of_script": {
+    "lines": [
+     {
+      "t": "inez: I read both parts. I did you in my head. I could hear you. I couldn't hear *him*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "of_offer": {
+    "lines": [
+     {
+      "t": "inez: \"There are only two of us who do.\" That isn't true. I listen. I've been listening to you for two *years*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "of_blank": {
+    "lines": [
+     {
+      "t": "inez: He's left gaps for you. They're the right *length*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "of_cup": {
+    "lines": [
+     {
+      "t": "inez: He did your washing-up? I've been in here. I've *seen* your sink. It'd have taken him an hour.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "of_cards": {
+    "lines": [
+     {
+      "t": "inez: He's nervous. He's written it down in case he forgets. I did that when I asked for my sergeant's stripes.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "of_figure": {
+    "lines": [
+     {
+      "t": "inez: He'd got his head on one side. Don't tell me any more, I'll see it on everybody.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "of_wreath": {
+    "lines": [
+     {
+      "t": "inez: Somebody's put him back. It's neat. It's as neat as the others. He'd have been out there on his knees.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Is that a thing? Everything's a thing."

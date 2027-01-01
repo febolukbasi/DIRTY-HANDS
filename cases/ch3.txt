@@ -98,6 +98,26 @@ corder: I'm sorry, did you say something?
 corder: I'm sure that you're right.
 > show pt_slip
 corder: She always wrote a joke on them. {tell swallow} I've kept them all. I never got the jokes till later.
+> show pt_gap
+corder: It's only the one leaf. {tell hand_still} I'm so sorry. I've never told anybody. I've been putting people off it for *years*.
+> show pt_thread
+corder: We've only ever had red. {tell eyes_away} I should have to sign for green.
+> show pt_index
+corder: Oh. {tell breath_hold} They never thought of the *index*. Nobody does. I'm so glad. I'm sorry.
+> show pt_211
+corder: It just stops. {tell swallow} I used to think that if I turned over quickly enough, it'd be there.
+> show pt_register
+corder: Mr Strake said that it was routine. I was a junior. {tell eyes_away} I fetched him the book.
+> show pt_carbon
+corder: You found the place. {tell swallow} It's open at the third verse. I never could sing the third verse.
+> show pt_chair
+corder: She never pushed it in. {tell smile_late} I used to fall over it. I'd give anything.
+> show pt_asked
+corder: I sharpened that pencil for her. {tell breath_hold} "To see the reporter." She'd say that if she meant a *person*. Not the newspaper. She'd have put *press*.
+> show pt_pencil
+corder: She bit them all. {tell swallow} I've got a jar.
+> show g_stitch
+corder: Three hundred and forty. {tell lean_forward} I've counted that so many times. I thought that it was me.
 > show *
 corder: That's shelf nineteen. I'm sorry. It's all that I ever know about anything.
 @talk strake nerve=9 lawyer="I *am* a lawyer, Mr Crane. I'm the one that you'd be ringing."
@@ -149,6 +169,22 @@ strake: I'd never let a client say that.
 strake: "Tidying." {tell swallow} That's a perfectly proper word. I'd like it back.
 > show pt_carbon
 strake: Where did you... {tell breath_hold} That's a typist's copy of a *hearsay*. That's nothing at all. {tell shoulders_up} How many are there?
+> show pt_gap pt_thread
+strake: It's a very neat piece of work. {tell smile_late} I had a girl who did our wills.
+> show pt_index
+strake: An *index*. {tell hand_still} Well, well. One can't think of everything. One pays people to.
+> show pt_211
+strake: Ambiguous, isn't it? {tell smile_late} "We were." It might have been anything. We were *cold*.
+> show pt_register
+strake: It's been there for nineteen years. It's open from ten until four. {tell lean_back} You're the second person who's looked.
+> show pt_slip
+strake: She wrote to me. {tell eyes_away} Did you know that? I had it filed.
+> show pt_survived
+strake: There was a widow. {tell hand_still} She sent the money back. People will be theatrical.
+> show pt_obit
+strake: You *wrote* that? {tell lean_forward} How did you come by that phrase?
+> show g_stitch
+strake: Three hundred and forty. {tell breath_hold} The man *certified* it? After? ... Nobody told me that he'd *certified* it.
 > show *
 strake: Inadmissible. And dull.
 @talk holloway nerve=99 nolawyer
@@ -193,6 +229,20 @@ holloway: Yes. I know. I *know*.
 holloway: You needn't be kind about it.
 > show pt_carbon
 holloway: "He tied the ropes he was told to tie." {tell breath_hold} I cut him down. Wren. I was the one they sent. There was a man there, just... writing something.
+> show pt_gap
+holloway: So that's what it was. {tell swallow} One page. I'd pictured something bigger.
+> show pt_register
+holloway: That's my hand. {tell hand_still} Look at the size of it. I was so damned *proud*.
+> show pt_fee
+holloway: Two hundred *guineas*. {tell breath_hold} I got a cigar.
+> show pt_211
+holloway: I was there for that. I was on the door. {tell swallow} I remember the lad's voice. I don't remember what he said. I've *tried* not to.
+> show pt_slip pt_asked
+holloway: She came up to my office. That week. {tell swallow} I said that I was in a meeting. I was eating a *pie*.
+> show pt_obit
+holloway: I cut that out. {tell eyes_away} I've never told you. I had it in my wallet until it came apart.
+> show pt_survived
+holloway: I went to the house, with the sergeant. {tell swallow} There was a boy. He gave me a chair.
 > show *
 holloway: Put it in the report. No. This time put it in the *report*.
 @talk poole nolawyer
@@ -236,6 +286,24 @@ poole: I have read it. {tell breath_hold} It is the only true thing that was eve
 silas: Nobody. I looked at a photograph of his hands. The knots were so *neat*. {narr}
 > show g_stitch
 poole: Three hundred and forty. {tell hand_still} That is what was said. It is not what was kept.
+> show pt_gap
+poole: Yes. It has been closed up very well. One would have to be counting.
+> show pt_thread
+poole: Red is the court's. I have always thought that it was so that one should be able to tell.
+> show pt_slip
+poole: She has underlined it. {tell smile_late} One ought not to underline. She generally did.
+> show pt_index
+poole: That is Mr Ames's work. He was most thorough. He has been dead for some time.
+> show pt_211
+poole: The answer is not complete. {tell hand_still} I find that I do not care to read it. One wishes to turn the page.
+> show pt_register
+poole: It is in order. Everything that was done was done in order.
+> show pt_carbon
+poole: It has been typed from a good original. {tell lean_forward} She has kept the line breaks. Most people would not.
+> show pt_survived
+poole: "And one son." That is so. {tell smile_late} You were always careful about who was left.
+> show pt_asked
+poole: It is her hand. It does not say which. {tell hand_still} I have said that there were four.
 > show *
 poole: It is exhibit nineteen. I typed the label.
 @talk inez
@@ -269,6 +337,34 @@ inez: I'm here.
 inez: All right.
 > show pt_pencil
 inez: He kept it for *two years*? {tell swallow} That's the nicest thing that anybody's done in this building.
+> show pt_gap pt_thread
+inez: Somebody's done that with a *needle*. I've had murders with less care taken.
+> show pt_slip
+inez: She's funny. {tell swallow} You never said that she was funny.
+> show pt_index
+inez: It's always the boring bit that gets them. I'm having that on my headstone. "See under: Rook."
+> show pt_211
+inez: "We were." {tell breath_hold} Were *what*? I've been round the back of it with a lamp.
+> show pt_register
+inez: That's our Captain. That's his *name*. {tell swallow} I've had him in there with the door shut for eleven years, and he's never once said.
+> show pt_fee
+inez: For *tidying*. I'm going to charge for that.
+> show pt_holl
+inez: He was twenty-four. I know what I signed at twenty-four. {tell eyes_away} I signed for a motorcycle.
+> show pt_chair
+inez: It's been dusted, and everything's straight. {tell swallow} I've worked with people who didn't get that while they were *in*.
+> show pt_carbon
+inez: In the hymn book. Two years. She's been singing over the top of it.
+> show pt_corder
+inez: She isn't cold. She's been wanting somebody to ask her since the day it happened.
+> show pt_obit
+inez: You had the line. {tell breath_hold} You had it nineteen years ago, when nobody had it. So who *gave* it you?
+> show pt_survived
+inez: There was a son. He'd be... what? He'd be my age. He'd be *about*.
+> show pt_asked
+inez: "The reporter." You were a reporter. {tell swallow} Did she mean *you*? ... I'm only asking because you'd ask me.
+> show g_stitch
+inez: He says 340, and there's 339. So either he can't count, or he's been telling us for nineteen years, and nobody *read* it.
 > show *
 inez: Copy it down. Copy *everything* down. Twice.
 @person corder Miss Ivy Corder | alto_soft | clasp

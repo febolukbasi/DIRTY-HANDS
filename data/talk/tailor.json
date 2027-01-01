@@ -280,6 +280,120 @@
      }
     ]
    },
+   "ta_fit": {
+    "lines": [
+     {
+      "t": "sole: It fits him very well. It's Mr Orme that it doesn't fit.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "ta_shoulder": {
+    "lines": [
+     {
+      "t": "sole: You'd want to build that up. A man like that, you can't have him going down crooked.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ta_photos": {
+    "lines": [
+     {
+      "t": "sole: They've creased it. Whoever moved them's *creased* it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_summons": {
+    "lines": [
+     {
+      "t": "sole: They'd all got new hats. I noticed. I'd been up all night with a hem, so that I'd look nice. And they'd all gone and bought *hats*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ta_jury": {
+    "lines": [
+     {
+      "t": "sole: They'd all got new hats. I noticed. I'd been up all night with a hem, so that I'd look nice. And they'd all gone and bought *hats*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ta_alibi": {
+    "lines": [
+     {
+      "t": "sole: I made his sort of coat for thirty years. You don't fit a man at six in April. You can't see the chalk.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "ta_poppers": {
+    "lines": [
+     {
+      "t": "sole: Eleven seconds. You have to, for the Ghost.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "ta_studs": {
+    "lines": [
+     {
+      "t": "sole: Eleven seconds. You have to, for the Ghost.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "ta_block": {
+    "lines": [
+     {
+      "t": "sole: It's for the slope. You put a straight hem on that stage, and it looks as if everybody's going downhill.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ta_hem": {
+    "lines": [
+     {
+      "t": "sole: It's for the slope. You put a straight hem on that stage, and it looks as if everybody's going downhill.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ta_chalk": {
+    "lines": [
+     {
+      "t": "sole: It keeps the moth out. It's only an old thing. Lise used to say that I smelled like a drawer.",
+      "lie": 0.4,
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "ta_programme": {
+    "lines": [
+     {
+      "t": "sole: That's the good one. In the others she's got her eyes shut.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_pattern": {
+    "lines": [
+     {
+      "t": "sole: Don't fold it. ... It doesn't like to be folded.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_box": {
+    "lines": [
+     {
+      "t": "sole: That's to go at eight. It's only for the theatre.",
+      "tell": "hand_still",
+      "lie": 0.5
+     }
+    ]
+   },
    "*": {
     "lines": [
      "sole: That wants pressing."
@@ -542,6 +656,87 @@
      "finch: That's not a tailor. A tailor wants it to stay *on*."
     ]
    },
+   "ta_shoulder": {
+    "lines": [
+     {
+      "t": "finch: One inch. The left. I've only ever had the one gentleman.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_tape": {
+    "lines": [
+     {
+      "t": "finch: That's a good tape. Linen. Mine's linen. They mostly are, sir. I do hope that they mostly are.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ta_summons": {
+    "lines": [
+     {
+      "t": "finch: They all looked at me. When I said \"six\". The lady with the gloves wrote it down.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_jury": {
+    "lines": [
+     {
+      "t": "finch: They all looked at me. When I said \"six\". The lady with the gloves wrote it down.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_ledger": {
+    "lines": [
+     {
+      "t": "finch: That's a six. It's got a... it's a *sort* of six.",
+      "tell": "breath_hold",
+      "lie": 0.8
+     }
+    ]
+   },
+   "ta_block": {
+    "lines": [
+     {
+      "t": "finch: I've never seen one that sloped. How very clever. You'd never get a straight man off that.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   "ta_pattern": {
+    "lines": [
+     {
+      "t": "finch: That's him. That's him to the *inch*. I never gave her those. She must have done it by eye. From the *gallery*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_lise": {
+    "lines": [
+     {
+      "t": "finch: I saw her dance. I had a seat on the side. I've not been since.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_programme": {
+    "lines": [
+     {
+      "t": "finch: I saw her dance. I had a seat on the side. I've not been since.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_box": {
+    "lines": [
+     {
+      "t": "finch: With the compliments of the... That's my ribbon. She came in and bought a yard of ribbon. She said, \"Thank you, Mr Finch.\" She was ever so *polite*.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "finch: It isn't cloth, sir. I only really know cloth."
@@ -776,6 +971,87 @@
      }
     ]
    },
+   "ta_fit": {
+    "lines": [
+     {
+      "t": "farr: It's a shocking coat on *him*. It's rather a nice coat.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "ta_shoulder": {
+    "lines": [
+     {
+      "t": "farr: Everyone's got one. Finch swore that you couldn't see it.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "ta_photos": {
+    "lines": [
+     {
+      "t": "farr: Is that the baker? They're my sort of trousers.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "ta_summons": {
+    "lines": [
+     {
+      "t": "farr: Lovely people. I winked at that one.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "ta_jury": {
+    "lines": [
+     {
+      "t": "farr: Lovely people. I winked at that one.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   "ta_alibi": {
+    "lines": [
+     {
+      "t": "farr: Six o'clock, on the dot. Ask my tailor.",
+      "tell": "smile_late",
+      "lie": 0.7
+     }
+    ]
+   },
+   "ta_pattern": {
+    "lines": [
+     {
+      "t": "farr: Is that *me*? I look like something you'd *carve*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_lise": {
+    "lines": [
+     {
+      "t": "farr: She'd a laugh. She laughed at me. Well. There we are.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "ta_programme": {
+    "lines": [
+     {
+      "t": "farr: She'd a laugh. She laughed at me. Well. There we are.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   "ta_box": {
+    "lines": [
+     {
+      "t": "farr: For *me*? Oh, how charming. ... Why's there a lily?",
+      "tell": "smile_late"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "farr: Is that evidence? Do be careful with it. They do like to drop it."
@@ -935,6 +1211,94 @@
      }
     ]
    },
+   "ta_photos": {
+    "lines": [
+     {
+      "t": "udall: That's Mr Lamb. He's got flour in his eyebrows. He always had. Nobody's wiped it off.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_summons": {
+    "lines": [
+     {
+      "t": "udall: I've still got mine. It's in the piano stool. I can't play anything that's under it.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ta_fit": {
+    "lines": [
+     {
+      "t": "udall: It isn't *his*, is it? There was only one person in that room with a shoulder like that. We had a week to look at it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_shoulder": {
+    "lines": [
+     {
+      "t": "udall: It isn't *his*, is it? There was only one person in that room with a shoulder like that. We had a week to look at it.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_alibi": {
+    "lines": [
+     {
+      "t": "udall: *Four*? I said that! I said, \"What if he's only *wrong*?\" And Mr Orme said, \"Madam, he's a tailor.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_lied": {
+    "lines": [
+     {
+      "t": "udall: *Four*? I said that! I said, \"What if he's only *wrong*?\" And Mr Orme said, \"Madam, he's a tailor.\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_lise": {
+    "lines": [
+     {
+      "t": "udall: They passed that round. In a little frame. It went along the row, and Mr Lamb breathed on it, and wiped it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_programme": {
+    "lines": [
+     {
+      "t": "udall: They passed that round. In a little frame. It went along the row, and Mr Lamb breathed on it, and wiped it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_gloves": {
+    "lines": [
+     {
+      "t": "udall: They've still got a smell to them. Violets. I thought, how kind. She's scented them.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "ta_chalk": {
+    "lines": [
+     {
+      "t": "udall: They've still got a smell to them. Violets. I thought, how kind. She's scented them.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   "ta_box": {
+    "lines": [
+     {
+      "t": "udall: There's gloves in there as well. White ones. Mine are only grey. I don't know why that makes me feel better.",
+      "tell": "swallow"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "udall: I'm no use. I'm so sorry. I'm never any use *at the time*."
@@ -1078,6 +1442,143 @@
    ]
   },
   "show": {
+   "ta_fit": {
+    "lines": [
+     "inez: I thought he'd shrunk. I asked Bunny if they *shrink*."
+    ]
+   },
+   "ta_shoulder": {
+    "lines": [
+     "inez: So somewhere there's a man who leans to the left. I've been looking at everyone as if I'd put up a shelf."
+    ]
+   },
+   "ta_poppers": {
+    "lines": [
+     {
+      "t": "inez: It comes off in one. I did it twice. Don't tell Bunny.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ta_studs": {
+    "lines": [
+     {
+      "t": "inez: It comes off in one. I did it twice. Don't tell Bunny.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   "ta_hem": {
+    "lines": [
+     "inez: I put a marble down in there, and it went home."
+    ]
+   },
+   "ta_block": {
+    "lines": [
+     "inez: I put a marble down in there, and it went home."
+    ]
+   },
+   "ta_tape": {
+    "lines": [
+     {
+      "t": "inez: You can read it. Fourteen and a half, fifteen. She could've told you his collar size.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_photos": {
+    "lines": [
+     {
+      "t": "inez: Trousers, shirt, coat. It's one man. Somebody's putting a man together, and they're using people for *hangers*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_summons": {
+    "lines": [
+     {
+      "t": "inez: Front row. Left to right. There's nine more. I've sent a car to every one. I've run out of cars.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_jury": {
+    "lines": [
+     {
+      "t": "inez: Front row. Left to right. There's nine more. I've sent a car to every one. I've run out of cars.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_ledger": {
+    "lines": [
+     "inez: I can do a better six than that. With my *left*."
+    ]
+   },
+   "ta_lied": {
+    "lines": [
+     "inez: I can do a better six than that. With my *left*."
+    ]
+   },
+   "ta_alibi": {
+    "lines": [
+     "inez: I was on that door. I was a sergeant. I saw her mother's face, and I held it open for *him*."
+    ]
+   },
+   "ta_chalk": {
+    "lines": [
+     "inez: I know that smell. It's my nan's Sunday drawer. I've been standing here feeling eight."
+    ]
+   },
+   "ta_lise": {
+    "lines": [
+     {
+      "t": "inez: There's only the one cuff to do. I thought, well, why doesn't she *finish* it? And then I thought about it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   "ta_programme": {
+    "lines": [
+     "inez: She's gone round the corners with nail scissors."
+    ]
+   },
+   "ta_pattern": {
+    "lines": [
+     "inez: Three ticks. Seven pieces. I can take three from seven. I just don't want to."
+    ]
+   },
+   "ta_box": {
+    "lines": [
+     {
+      "t": "inez: White gloves and a lily. She's not going to *dress* somebody in that. That one's for *him*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   "ta_gloves": {
+    "lines": [
+     "inez: She put her hand up, and she wrote to say sorry, and she got a pair of gloves. So *one* of them's all right."
+    ]
+   },
+   "ta_blue": {
+    "lines": [
+     "inez: \"I haven't done the gloves.\" I had to look at my shoes."
+    ]
+   },
+   "ta_shirt": {
+    "lines": [
+     "inez: She put you right. They all do it. They could let you be wrong, and go home. They never can."
+    ]
+   },
+   "g_cushion": {
+    "lines": [
+     {
+      "t": "inez: \"Gentleman waited.\" He sat in there. He had her *talk* to him. What did he want with a cushion?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Very nice. Does it come in a forty?"
