@@ -9,9 +9,11 @@
  {"at": [-7.72, 0], "size": [6, 5.4], "h": 3, "wall": "plaster_green", "floor": "floor_grey", "ceil": "plaster_cream", "skip": ["e"], "trim_mat": "wood_mid",
   "open": [{"side": "n", "x": 1.2, "w": 1.9, "h": 1.3, "y": 1.0, "fill": "window_factory"}, {"side": "n", "x": -1.6, "w": 1.0, "h": 2.1, "y": 0, "fill": "door", "id": "street_door", "x_": {"name": "The street door", "use": {"label": "Go", "travel": true}}}]},
  {"at": [-1.5, 6.94], "size": [19, 6], "h": 7, "wall": "brick", "floor": "cobble", "wet_floor": true, "trim": false,
-  "open": [{"side": "n", "x": 4.1, "w": 1.0, "h": 2.1, "y": 0, "fill": "door_service", "id": "back_door", "x_": {"name": "The back door", "fixed": true, "look": "Heavy, green, and not a mark on it.", "details": [{"at": [0.3, 1.3, -0.05], "r": 0.3, "note": "h_bolt"}, {"at": [0.36, 1.05, 0.06], "r": 0.3, "note": "h_bolt"}, {"at": [0, 1.0, 0], "r": 0.7, "say": "Service door. It shuts itself, if you let it."}], "use": {"label": "Push it", "do": ["emit door_back"], "sound": "creak"}}}, {"side": "n", "x": -4.6, "w": 1.9, "h": 1.3, "y": 3.4, "fill": "window_factory"}]}
+  "open": [{"side": "n", "x": 4.1, "w": 1.0, "h": 2.1, "y": 0, "fill": "door_service", "id": "back_door", "ajar_when": "back_open", "x_": {"name": "The back door", "fixed": true, "look": "Heavy, green, and not a mark on it.", "details": [{"at": [0.3, 1.3, -0.05], "r": 0.3, "note": "h_bolt"}, {"at": [0.36, 1.05, 0.06], "r": 0.3, "note": "h_bolt"}, {"at": [0, 1.0, 0], "r": 0.7, "say": "Service door. It shuts itself, if you let it."}], "use": {"label": "Push it", "when": "!back_open", "do": ["set back_open"], "sound": "creak"}}}, {"side": "n", "x": -4.6, "w": 1.9, "h": 1.3, "y": 3.4, "fill": "window_factory"}]}
 ],
 "blocks": [
+  {"mat": "stone_wet", "at": [2.6, -0.05, 3.72], "size": [1.0, 0.1, 0.46]},
+  {"mat": "stone_wet", "at": [-4.61, -0.05, 1.0], "size": [0.24, 0.1, 1.1]},
  {"mat": "floor_grey", "at": [2.5, 2.83, 0], "size": [2.0, 0.14, 7]}, {"mat": "floor_grey", "at": [4.0, 2.83, -2.05], "size": [1.0, 0.14, 2.9]},
  {"mat": "wood_dark", "at": [1.56, 2.68, 0], "size": [0.14, 0.2, 7]}, {"mat": "iron", "at": [1.56, 1.35, 1.9], "size": [0.12, 2.7, 0.12]}, {"mat": "iron", "at": [1.56, 1.35, -1.2], "size": [0.12, 2.7, 0.12]},
  {"mat": "stone_wet", "at": [2.6, 0.02, 4.35], "size": [1.6, 0.1, 0.8]},

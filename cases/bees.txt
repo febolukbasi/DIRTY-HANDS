@@ -204,8 +204,8 @@ name Yarrow's orchard, Candle Hill
 ambience sea
 music obituary
 floor_sound stone
-spawn 0,6.6,180
-from hale_shed 2.4,-3.6,0
+spawn 0,6.6,0
+from hale_shed 2.4,-3.6,180
 enter silas: Four days they've been doing it. A column of bees standing in the air over a patch of grass, like a man waiting for a door to open.
 env sky=#9aa6b0 ambient=#8c9684 ambient_energy=1.5 fog=0.01 fog_color=#c8ccbc exposure=1.2
 room 0,0 44x40 h=9 wall=weed floor=lawn trim=false skip=n,e,w
@@ -270,7 +270,7 @@ name Yarrow's, the bee shed
 ambience rain_roof
 music night
 floor_sound wood
-spawn 0,2.6,180
+spawn -0.3,-1.6,175
 enter silas: Smoke, wax, old sacks and sugar. If a church smelled like this, I'd go.
 env sky=#8a94a0 ambient=#5e5a4c ambient_energy=0.5 fog=0.016 fog_color=#c4b088 exposure=1.0
 room 0,0 5.4x4.4 h=2.6 wall=wood_wall floor=floor_wood ceil=wood_dark
@@ -292,7 +292,7 @@ boot_built 2.2,0,1.4 rot=-50 id=boots
  name A pair of boots
  look Scrubbed, and put at the back, behind the sacks. Four days, and they're still damp inside.
  d 0,0.1,0,0.3 note b_boots
-saw 2.4,1.2,-0.2 rot=-90
+saw 2.66,1.2,-0.7 rot=-90
 spade_x -2.4,0,1.5 rot=70 id=spade
  name A spade
  look The blade's been washed and dried and put up. Nobody washes a spade.
@@ -300,11 +300,12 @@ spade_x -2.4,0,1.5 rot=70 id=spade
 d_sacks 1.0,0,1.9 rot=20
 crate -0.4,0,1.6 rot=-12
 shelf_parcels -2.5,1.7,1.0 rot=90
-d_oilcan 0.6,0.87,-1.5 rot=40
-ledger 0.0,0.87,-1.75 rot=-8 id=beebook
+workbench 1.5,0,-1.75
+d_oilcan 1.2,0.86,-1.6 rot=40
+ledger 1.6,0.86,-1.65 rot=-8 id=beebook
  name The bee book
  look Forty years of weather, and swarms, and what the queens were like. The last entry's Sunday: "Fed. Quiet. C. up again about the field."
-candle_x 1.4,0.87,-1.9
+candle_x 2.1,0.86,-1.8
 @recon
 {"scene":"orchard","truth":{"who":"corn","door":"night","weapon":"spade","after":"hives"},"slots":[
 {"id":"who","ask":"Who did it?","options":[["rudge","Josiah Tapsell"],["lyle","Mr Lyle"],["corn","Cornelius Yarrow"]]},

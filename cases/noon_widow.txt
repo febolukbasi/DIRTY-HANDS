@@ -265,7 +265,7 @@ name Mrs Tapp's, the front parlor
 ambience rain_window clock
 music parlor
 floor_sound wood
-spawn 2.7,1.7,55
+spawn 2.1,1.5,55
 from crown_room -3.0,1.2,-60
 enter silas: Three women in black, one tablecloth, and a smell of egg. I've been to worse funerals. I've been to worse *weddings*.
 env sky=#66747e ambient=#645a4c ambient_energy=0.55 fog=0.016 fog_color=#d0b890 exposure=1.05
@@ -280,7 +280,7 @@ lamp -2.8,1.5,-2.0 e=1.8 r=3.5 c=#ffcf8e
 lamp_ceiling 0,2.9,0.2
 rug_big 0,0.004,0.2
 fireplace 0,0,-2.5
-mantel_clock 0.0,1.2,-2.55
+mantel_clock 0.0,1.132,-2.55
 tea_table -0.3,0,0.5 rot=6 s=1.25
 biscuit_plate -0.5,0.632,0.55 rot=20
 d_plates -0.02,0.632,0.35
@@ -355,12 +355,12 @@ umbrella_big -1.6,0.1,-0.75 rx=-14 id=brolly
  look It's his. It's got a button for a handle, a very big one. He'd have thought that was funny.
  d 0,0.6,0,0.35 note w_ferrule
 fireplace -0.6,0,-2.2
-candle_stub -0.9,1.2,-2.25
-bell_x -0.3,1.2,-2.2 id=bell
+candle_stub -0.9,1.132,-2.25
+bell_x -0.3,1.132,-2.2 id=bell
  name A little brass bell
  look "RING FOR TEA." The clapper's been taken out. I should think that was Mrs Tapp.
  hearing Send down for everybody
-photo_frame -1.1,1.2,-2.22 rot=10 id=photo
+photo_frame -1.1,1.132,-2.22 rot=10 id=photo
  name A photograph
  look He's got it where he can see it from the chair.
  d 0,0.12,0.02,0.16 note w_photo

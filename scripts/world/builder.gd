@@ -210,7 +210,7 @@ func _wall(o: Vector3, axis: Vector3, length: float, h: float, mat: String, open
 			last = b
 		if op.get("fill", "") != "":
 			var pd: Dictionary = {"m": op["fill"], "id": op.get("id", ""), "at": [0, 0, 0], "x": op.get("x_", {}), "s": op.get("s", 1.0)}
-			for k: String in ["when", "hide_when"]:
+			for k: String in ["when", "hide_when", "ajar_when"]:
 				if op.has(k):
 					pd[k] = op[k]
 			var p: Prop = add_prop(pd, null)

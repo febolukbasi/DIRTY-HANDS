@@ -209,7 +209,7 @@ name The Teeth, from the shingle
 ambience sea rain_street
 music tide
 floor_sound stone
-spawn 0,5.6,180
+spawn 0,5.6,0
 enter silas: Nine stretchers on a beach, and a ship standing on her nose two hundred yards out, in a fog that's just beginning to lift.
 env sky=#9aa4ac ambient=#78808a ambient_energy=1.1 fog=0.09 fog_color=#c0c6ca exposure=1.1
 room 0,0 30x22 h=9 wall=stone_wet floor=cobble trim=false skip=n,e,w
@@ -276,7 +276,7 @@ name St Jude's, by the tower door
 ambience rain_roof clock
 music obituary
 floor_sound stone
-spawn 0,3.4,180
+spawn 0,3.4,0
 enter silas: A church nobody uses, with a rope hanging in it, and the rope has been used.
 env sky=#9aa4ac ambient=#5e6058 ambient_energy=0.55 fog=0.02 fog_color=#b0aa94 exposure=1.05
 room 0,0 7.0x9.0 h=6.5 wall=stone_wet floor=tile_floor ceil=wood_dark
@@ -300,7 +300,7 @@ chair_wood -3.0,0,2.6 rot=-35 id=pillarchair
  name A chair
  look A plain one, out of the vestry, with the number still on it. It's by itself, back here, and it's facing the turned pew.
  d 0,0.46,0,0.4 note g_pew
-teacup -1.8,0.92,-1.9 rot=20 id=cup
+teacup -1.8,0,-1.7 rot=20 id=cup
  name A cup of tea
  look On the ledge behind the turned pew. Stone cold, with a skin on it. Somebody drank half of it, and had time to.
  d 0,0.03,0,0.12 note f_tea
@@ -322,7 +322,7 @@ name St Brannock's, the bell frame
 ambience rain_roof
 music night
 floor_sound wood
-spawn 0,2.4,180
+spawn 1.2,1.5,25
 enter silas: Up a ladder in the dark, in a tower, with a bell the size of a hansom cab and a potato sack folded like a napkin.
 env sky=#9aa4ac ambient=#56544c ambient_energy=0.5 fog=0.02 fog_color=#a89c80 exposure=1.0
 room 0,0 4.4x4.4 h=4.0 wall=stone_wet floor=floor_wood ceil=wood_dark
@@ -330,12 +330,13 @@ open s 0 fill=door id=tower_hatch
  name The hatch
 open n 1.4 fill=window_painted
 lamp 0,3.2,0 e=2.4 r=7 c=#e8dcc0
-big_bell 0,0,2.0 id=bell
+big_bell 0,0,-0.9 id=bell
  name The bell
  fixed
  look Three hundredweight of it, dark with a hundred years of hands. The clapper's hanging true. There's something caught in the leather of it.
  d 0,0.6,0.5,0.4 note f_sack
-sack_folded -1.4,0.9,-0.2 rot=20 id=sack
+crate -1.5,0,0.3 rot=8
+sack_folded -1.5,0.45,0.3 rot=20 id=sack
  name A wet sack
  look Folded, on the frame, where a careful man put it down. It's heavy with water and it's been round something round.
  d 0,0.1,0,0.3 note f_sack

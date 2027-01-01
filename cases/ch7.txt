@@ -232,7 +232,7 @@ cupboard_x 3.4,0,-1.4 rot=-90 id=cupboard
  look It's got four hooks in it, and there's a case on the fourth.
  open Open his case | when: case_ok; !got_case | note cl_cushion | do: item ev_case; set got_case
  lock 4 | note cl_cushion; item ev_case tainted; set got_case; act forced_agency; method breakin 1
-kettle 2.8,0.9,-2.3
+kettle 2.8,0.782,-2.3
 side_table 2.8,0.1,-2.3
 person quilter clasp 1.7,0.1 yaw=40
  hand_r There's a rubber thimble on one finger. She's forgotten that she's got it on.

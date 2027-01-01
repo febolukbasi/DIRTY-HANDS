@@ -265,7 +265,7 @@ bookshelf -3.2,0,-1.9 rot=90
 bed_iron -2.3,0,2.0 rot=90
 lamp_floor -2.9,0,1.2
 workbench 2.75,0,-0.4 rot=-90 s=0.9
-kettle 2.7,0.86,0.1
+kettle 2.7,0.776,0.1
 @events
 21:00 | when: 4 of arch:cl_rota,arch:cl_cushion,arch:cl_paper,arch:cl_marriage,arch:cl_212; !act:forced_agency; !act:forced_room_six; k_told_inez_name | do: set clean_file
 @deadline

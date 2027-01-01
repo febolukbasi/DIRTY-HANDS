@@ -121,7 +121,7 @@ fireplace -3.3,0,0.0 rot=90 id=fire
  look He's laid it. He hasn't lit it.
  use Burn all three pages | when: note:of_script | do: set burned; act burned_offer; outcome refused | say: It takes three matches. Page two goes last. I read it while it goes, and then nobody's got it but him.
 workbench 2.75,0,-0.4 rot=-90 s=0.9
-kettle 2.7,0.86,0.1 id=kettle
+kettle 2.7,0.776,0.1 id=kettle
  name The kettle
  look It's full. It's full enough for one.
  smell It smells of tea. I look for the other smell, and I look for a good long time.
@@ -132,7 +132,7 @@ picture_frame 2.9,1.6,1.5 rot=-90 s=0.4 id=key
 bed_iron -2.3,0,2.0 rot=90
 bookshelf -3.2,0,-1.9 rot=90
 lamp_floor -2.9,0,1.2
-telephone 2.75,0.86,-0.8 rot=-90 id=phone
+telephone 2.75,0.776,-0.8 rot=-90 id=phone
  name The telephone
  look I could ring her. I pick it up, and I hear how quiet the line is, and I think about who else is good at listening. I put it down.
 @scene rook_flat

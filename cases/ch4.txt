@@ -283,7 +283,7 @@ tumbler 0.2,0.757,-1.25 id=glass
  name A whisky glass
  look It's his. It's still got a finger left in it.
  smell It smells of whisky, and under that of a garden. | note wh_glass
-adding_machine -2.6,0.75,1.6 rot=70 id=dictating
+adding_machine -2.6,0.69,1.6 rot=70 id=dictating
  name A dictating machine
  fixed
  look You talk into the tube, and a girl on the second floor types it. He used to shout.
@@ -345,7 +345,7 @@ door_service 2.6,0,-2.25
 boot_built -0.35,0,-1.9 rot=10
 pew -3.4,0,0.6 rot=90
 side_table 1.6,0,-1.7
-guest_book 1.6,0.72,-1.7 rot=-6 id=register
+guest_book 1.6,0.682,-1.7 rot=-6 id=register
  name The remand book
  look "FISK, T. Murder." It's been filled in already, in ink.
  hearing Call the magistrate in

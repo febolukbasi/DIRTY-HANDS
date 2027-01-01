@@ -254,7 +254,7 @@ ledger -0.62,0.865,-2.12 rot=8 id=dockets
  name The docket book
  look Every picture that's come in, and what's been done to it. "Husband removed." "Husband removed." "Husband put back."
  open Read back through it | note g_second
-paper_sheet -2.0,0.555,1.6 rot=-15 s=0.7 id=order
+paper_sheet -2.0,0.502,1.6 rot=-15 s=0.7 id=order
  name The order for the picture
  look Typed. "One dead man, at the foot of a stair. In the old style. Sketch enclosed." The sketch's pinned to it.
  d 0,0,0.02,0.2 note a_sketch

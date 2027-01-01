@@ -280,7 +280,7 @@ person inez pockets 3.4,0.0 yaw=70
 name Merriment Pier, the workshop
 ambience sea
 music tide
-spawn 2.6,1.7,45
+spawn 1.9,1.5,45
 env sky=#4a5a64 ambient=#48545a ambient_energy=0.42 fog=0.022 fog_color=#b0bcc0 exposure=1.05
 room 0,0 7x5.4 h=3.0 wall=wood_wall floor=floor_grey ceil=wood_dark
 open w 1.2 fill=door id=to_ride

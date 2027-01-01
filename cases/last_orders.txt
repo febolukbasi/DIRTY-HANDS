@@ -263,8 +263,8 @@ name The Perpetual, the bar
 ambience rain_window clock
 music parlor
 floor_sound wood
-spawn 0,3.3,180
-from perpetual_cellar -3.4,-2.2,90
+spawn 0,3.2,0
+from perpetual_cellar -3.4,-2.2,-90
 enter silas: Old beer, new rain, and five people who've each got the best seat in the house and won't look at each other.
 env sky=#6a7682 ambient=#7a6a50 ambient_energy=0.85 fog=0.016 fog_color=#c8ac80 exposure=1.1
 room 0,0 10x8 h=3.1 wall=wallpaper_red floor=floor_wood ceil=plaster_cream dado=wood_dark
@@ -282,11 +282,11 @@ lamp 2.0,2.2,-2.4 e=2.0 r=5 c=#ffc27a
 lamp -3.0,2.2,1.8 e=1.8 r=5 c=#ffcf8e
 lamp_ceiling 0,3.1,0.6
 counter 1.6,0,-2.2 rot=0
-bell_counter 0.9,1.06,-2.1 id=barbell
+bell_counter 0.9,0.997,-2.1 id=barbell
  name The bell
  look For time. The handle's been worn to the shape of one man's hand.
  hearing Ring time, and make them all sit down
-club_tin 2.3,1.06,-2.2 rot=12 id=tin
+club_tin 2.3,0.997,-2.2 rot=12 id=tin
  name The Christmas club tin
  look Red, with a robin on it. There's a slot in the lid that's been worn wide by ninety families and one table knife.
  open Lift the lid | note o_tin
@@ -310,8 +310,8 @@ tea_table 4.0,0,-3.0 rot=5 id=cornertable
  look There's one glass on it, clean, and standing on its head. The chair's been drawn out, and it's facing the bar.
  d 0,0.72,0,0.35 note g_sixth
 chair_wood 3.2,0,-3.2 rot=75
-pub_glass 4.0,0.74,-3.0 up=true
-glasses_dirty 1.0,1.06,-2.45 id=glasses
+pub_glass 4.0,0.502,-3.0 up=true
+glasses_dirty 1.0,0.997,-2.45 id=glasses
  name Last night's glasses
  look Five, with the dregs in. Two of them have been put as far apart as a bar allows.
 settle_x -1.0,0,-3.5 id=snug
@@ -336,7 +336,7 @@ name The Perpetual, the cellar
 ambience cold_hum
 music morgue
 floor_sound stone
-spawn 2.6,2.4,-140
+spawn 2.9,2.0,50
 enter silas: Cold, hops, and wet straw. He's at the bottom of the steps, lying as neatly as a man in a shop window.
 env sky=#5a6a72 ambient=#626058 ambient_energy=0.75 fog=0.02 fog_color=#a09a8a exposure=1.08
 room 0,0 7.4x6.4 h=2.7 wall=brick floor=stone_wet ceil=wood_dark

@@ -312,7 +312,7 @@ teapot 0.55,0.42,-1.35 id=jug
  name Barley water
  look There's a third of it left. There's a slice of lemon, and a very small leaf.
  smell It smells of green stalks, and sugar. | note ec_drink
-radio 2.9,0.72,-1.9 rot=-30 id=wireless
+radio 2.9,0.682,-1.9 rot=-30 id=wireless
  name A wireless
  look It's a good one. I put my hand on it. It's cold.
  d 0,0.12,0.1,0.25 note ec_radio

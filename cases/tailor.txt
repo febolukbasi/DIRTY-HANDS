@@ -366,7 +366,7 @@ person orme stand 0.1,0.09,0.85 rx=-90 yaw=0 look_at_player=false
  act hand_l Smell the lapel: Violets. On an ironmonger. | do: note ta_chalk
 armchair -2.1,0,0.9 rot=70
 side_table -2.4,0,-0.4 rot=90
-lamp_table -2.4,0.72,-0.4 s=0.8
+lamp_table -2.4,0.682,-0.4 s=0.8
 desk 1.9,0,-1.75 rot=0
 trunk_box -1.5,0,-2.2 id=deed
  name A deed box

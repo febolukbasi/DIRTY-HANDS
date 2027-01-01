@@ -34,8 +34,26 @@ func refresh(st: StateData) -> void:
 	visible = show_it
 	for b: Node in find_children("*", "CollisionShape3D", true, false):
 		(b as CollisionShape3D).disabled = not show_it
+	if data.has("ajar_when"):
+		_ajar(Rules.check(data["ajar_when"], st))
 	if info.has("parts"):
 		Dismantle.refresh(self, st)
+
+
+var ajar: bool = false
+
+
+## Swings a door back on its hinge, and lets people through.
+func _ajar(open: bool) -> void:
+	for s: Node in get_node("Walk").get_children():
+		(s as CollisionShape3D).disabled = open or not visible
+	if open == ajar:
+		return
+	ajar = open
+	var hinge: Vector3 = Vector3(-size.x * 0.5, 0, 0)
+	create_tween().tween_method(func(a: float) -> void:
+		transform = home * Transform3D(Basis.IDENTITY, hinge) * Transform3D(Basis(Vector3.UP, a), Vector3.ZERO) * Transform3D(Basis.IDENTITY, -hinge),
+		0.0 if open else -1.75, -1.75 if open else 0.0, 0.7)
 
 
 ## Details near a point given in this prop's own space.

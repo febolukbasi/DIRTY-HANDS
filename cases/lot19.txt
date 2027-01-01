@@ -214,8 +214,8 @@ name Vole and Pell, the saleroom
 ambience clock
 music urgent
 floor_sound wood
-spawn 0,5.4,180
-from sale_yard 3.4,-3.0,-70
+spawn -3.0,3.8,-25
+from sale_yard 3.4,-3.0,135
 enter silas: Ninety people, four hundred objects, and one of the objects is breathing.
 env sky=#6a7682 ambient=#6a6250 ambient_energy=0.6 fog=0.014 fog_color=#d0bc94 exposure=1.1
 room 0,0 13x9 h=4.6 wall=plaster_cream floor=floor_wood ceil=wood_pale dado=wood_dark
@@ -284,7 +284,7 @@ name Vole and Pell, the loading yard
 ambience rain_street
 music urgent
 floor_sound stone
-spawn 0,3.0,180
+spawn 0,3.0,0
 enter silas: Rain, straw, and the back of every beautiful thing in the sale.
 env sky=#5c6a76 ambient=#5e6468 ambient_energy=0.7 fog=0.028 fog_color=#aeb6ba exposure=1.05
 room 0,0 10x8 h=6 wall=brick floor=stone_wet
@@ -297,7 +297,7 @@ d_cart 2.6,0,-1.4 rot=30
 crate -3.2,0,-1.0 rot=10
 crate -2.6,0,-2.0 rot=-20
 d_sacks 3.4,0,2.0 rot=40
-ledger -1.0,0.9,1.4 rot=-10 id=porterbook
+ledger -1.0,0.862,1.4 rot=-10 id=porterbook
  name The porters' book
  look Who carried what, and with how many men. Abel signs with a cross. The weights are in his hand.
  open Look at Tuesday | note l_weight

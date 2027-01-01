@@ -219,7 +219,7 @@ ambience rain_window
 music
 floor_sound wood
 spawn 2.9,1.7,55
-from disc_room -3.2,1.4,-60
+from disc_room -2.3,1.3,-60
 enter silas: It's the quietest room I've ever been in. You can hear your own opinions.
 env sky=#2a3440 ambient=#5a5248 ambient_energy=0.5 fog=0.018 fog_color=#c8a878 exposure=1.05
 room 0,0 8.0x5.6 h=3.0 wall=wool_brown floor=floor_wood ceil=canvas_paint dado=wood_dark
@@ -280,7 +280,7 @@ wall_chart 0.9,1.35,-2.72 s=0.55 id=almanac
  fixed
  look Somebody writes it up every day at noon.
  d 0,0.3,0.02,0.4 note d_almanac
-paper_sheet -2.9,0.555,1.95 rot=20 s=0.8 id=transcript
+paper_sheet -2.9,0.502,1.95 rot=20 s=0.8 id=transcript
  name Tonight's transcript
  look Forty pages, typed, in an envelope from the Shorthand Agency. It was on the mat by a quarter past ten. That's quick.
  open Read through it | note g_pause

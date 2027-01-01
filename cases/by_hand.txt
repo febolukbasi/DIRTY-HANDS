@@ -366,7 +366,7 @@ trunk_box 2.7,0,-1.7 rot=-20 id=old_fund
  fixed
  look HARROW FERRY RELIEF FUND. CLOSED. It's got a kettle on it.
  open Look through it | note g_fund
-kettle 2.7,0.5,-1.75
+kettle 2.7,0.467,-1.75
 wall_clock -0.4,2.2,-2.44 clock=true
 bentwood_chair -2.4,0,-1.3 rot=180
 person ledbetter clasp -0.9,-0.95 yaw=10

@@ -267,7 +267,7 @@ name Sorrel's, the private room
 ambience clock
 music parlor
 floor_sound wood
-spawn -3.0,1.4,60
+spawn -3.0,1.9,-55
 enter silas: Thirteen chairs pushed back in a hurry, and one pulled out neatly, at the end.
 env sky=#2a3440 ambient=#605648 ambient_energy=0.5 fog=0.018 fog_color=#d0a870 exposure=1.05
 room 0,0 8.4x5.6 h=3.4 wall=velvet_ox floor=floor_wood ceil=plaster_cream dado=wood_dark
@@ -282,7 +282,7 @@ lamp_ceiling 0,3.4,0.2
 banquet_table 0,0,-0.4
 wine_glass -1.4,0.78,-0.5 rot=20
 wine_glass 0.3,0.78,-0.2 rot=-30
-wine_glass 1.9,0.78,-0.6
+wine_glass 1.45,0.78,-0.6
 teacup 1.1,0.78,-0.9 rot=40
 d_cruet -0.4,0.78,-0.4
 chair_plush -1.6,0,1.0 rot=170
@@ -294,17 +294,17 @@ chair_plush 3.2,0,-0.4 rot=-90 id=fourteenth
  name A chair at the end
  look It's pulled out and turned a little, to face the kitchen door. The napkin on the table in front of it has been used, and folded again, in four.
  d 0,0.9,0,0.4 note g_place
-paper_sheet -2.2,0.78,-0.2 rot=-16 s=0.7 id=seating
+paper_sheet -1.15,0.78,-0.2 rot=-16 s=0.7 id=seating
  name The seating plan
  look Thirteen names, in Mrs Thistle's hand, with the Guild crest. Place three is ringed twice.
  d 0,0,0,0.2 note s_three
-clipboard 2.3,0.78,0.3 rot=20 id=proof
+clipboard 1.1,0.78,-0.25 rot=20 id=proof
  name Tomorrow's column, in proof
  look Galley proof, still smelling of ink. It came up from the paper at eleven, for his corrections.
  open Read it | note s_review
  d 0,0,0.03,0.14 note s_praise
  hearing Hold up the menu card, and ask them all to sit
-envelope -2.6,0.78,0.6 rot=30 id=clipping
+envelope -0.75,0.78,-0.15 rot=30 id=clipping
  name An old clipping
  look It's been folded and unfolded so often that the creases have gone furry.
  open Read it | note s_fever

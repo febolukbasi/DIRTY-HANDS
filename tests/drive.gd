@@ -391,7 +391,23 @@ func reach() -> void:
 		g.pages.close()
 		g.enter(sc)
 		await until(walking, sc)
+		if sc == "laundry":
+			g.hands.pick(g.builder.props["back_door"])
+			await frames(5)
+			await click(g.hands.list, "Push it")
+			await until(walking, "the back door lets go of you")
+			await frames(60)
+			ok(not g.builder.props["back_door"].transform.is_equal_approx(g.builder.props["back_door"].home), "laundry: and it stays open")
+			ok((await _legs(Vector3(2.6, 0.05, 2.5), 180.0, 150)).z > 4.4, "laundry: out of the back door and into the yard on his own legs")
+			g.player.global_position = Builder.v3(DB.scenes[sc]["spawn"]["at"])
 		g.player.set_physics_process(false)
+		floor_map = _walk(g.player.global_position)
+		for from: String in [""] + Array((DB.scenes[sc].get("spawns", {}) as Dictionary).keys()):
+			var sp: Dictionary = DB.scenes[sc]["spawns"][from] if from != "" else DB.scenes[sc]["spawn"]
+			var eye: Vector3 = Builder.v3(sp["at"]) + Vector3.UP * 1.5
+			var look: Vector3 = Basis(Vector3.UP, deg_to_rad(sp["yaw"])) * Vector3.FORWARD
+			var wall: Dictionary = get_viewport().world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(eye, eye + look * 1.4, 1))
+			ok(floor_map.has(_cell(eye)) and wall.is_empty(), "%s: you come in%s on your feet, facing the room" % [sc, " from " + from if from != "" else ""])
 		var bad: Array = []
 		var n: int = 0
 		for id: String in g.builder.props:
@@ -412,6 +428,62 @@ func reach() -> void:
 		ok(bad.is_empty(), "%s: %d things, unreachable: %s" % [sc, n, bad])
 
 
+var floor_map: Dictionary = {}
+const STEP: float = 0.25
+
+
+func _cell(v: Vector3) -> Vector2i:
+	return Vector2i(roundi(v.x / STEP), roundi(v.z / STEP))
+
+
+## Holds "forward" and sees where that gets him.
+func _legs(from: Vector3, yaw: float, n: int) -> Vector3:
+	g.player.global_position = from
+	g.player.yaw = deg_to_rad(yaw)
+	g.player.pitch = 0.0
+	g.player._aim()
+	Input.action_press("forward")
+	await frames(n)
+	Input.action_release("forward")
+	return g.player.global_position
+
+
+## Everywhere you can get to on foot from here: spot -> floor height.
+func _walk(from: Vector3) -> Dictionary:
+	var space: PhysicsDirectSpaceState3D = get_viewport().world_3d.direct_space_state
+	var cap: CapsuleShape3D = CapsuleShape3D.new()
+	cap.radius = 0.24
+	cap.height = 1.5
+	var sq: PhysicsShapeQueryParameters3D = PhysicsShapeQueryParameters3D.new()
+	sq.shape = cap
+	sq.collision_mask = 9
+	sq.exclude = [g.player.get_rid()]
+	var seen: Dictionary = {}
+	var out: Dictionary = {}
+	var todo: Array = [[_cell(from), from.y]]
+	var i: int = 0
+	while i < todo.size() and out.size() < 90000:
+		var c: Array = todo[i]
+		i += 1
+		if seen.has(c[0]):
+			continue
+		seen[c[0]] = true
+		var at: Vector3 = Vector3(c[0].x * STEP, c[1], c[0].y * STEP)
+		# A hair off the grid, so as not to land exactly on the edge of a step.
+		var q: Vector3 = at + Vector3(0.011, 0, 0.013)
+		var dn: Dictionary = space.intersect_ray(PhysicsRayQueryParameters3D.create(q + Vector3.UP * 0.5, q + Vector3.DOWN * 0.6, 1))
+		if dn.is_empty() or (dn["normal"] as Vector3).y < 0.6:
+			continue
+		at.y = dn["position"].y
+		sq.transform.origin = at + Vector3.UP * 1.0
+		if not space.intersect_shape(sq, 1).is_empty():
+			continue
+		out[c[0]] = at.y
+		for n: Vector2i in [Vector2i.LEFT, Vector2i.RIGHT, Vector2i.UP, Vector2i.DOWN]:
+			todo.append([c[0] + n, at.y])
+	return out
+
+
 func _can_aim(p: Prop) -> bool:
 	var pts: Array = [p.global_transform * g.hands_centre(p)]
 	for d: Dictionary in p.info.get("details", []):
@@ -429,6 +501,8 @@ func _can_aim(p: Prop) -> bool:
 				if dn.is_empty() or (dn["normal"] as Vector3).y < 0.7:
 					continue
 				at.y = dn["position"].y
+				if not floor_map.has(_cell(at)):
+					continue
 				var sq: PhysicsShapeQueryParameters3D = PhysicsShapeQueryParameters3D.new()
 				sq.shape = cap
 				sq.transform.origin = at + Vector3.UP * 0.9

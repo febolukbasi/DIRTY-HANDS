@@ -100,6 +100,7 @@ func _physics_process(dt: float) -> void:
 	velocity.x = move_toward(velocity.x, dir.x * sp, dt * 11.0)
 	velocity.z = move_toward(velocity.z, dir.z * sp, dt * 11.0)
 	velocity.y = velocity.y - 9.8 * dt if not is_on_floor() else -0.1
+	_step_up(Vector3(velocity.x, 0, velocity.z) * dt)
 	move_and_slide()
 	var h: float = Vector2(velocity.x, velocity.z).length()
 	bob += h * dt * 4.6
@@ -107,6 +108,20 @@ func _physics_process(dt: float) -> void:
 	if step_acc > 0.78:
 		step_acc = 0.0
 		step.emit()
+
+
+const RISE: float = 0.2
+
+
+## Kerbs, thresholds and the seams between floors: up, along, and down again.
+func _step_up(way: Vector3) -> void:
+	if not is_on_floor() or way.length() < 0.001 or not test_move(global_transform, way):
+		return
+	var up: Transform3D = global_transform.translated(Vector3.UP * RISE)
+	if test_move(global_transform, Vector3.UP * RISE) or test_move(up, way):
+		return
+	global_position = up.origin + way
+	move_and_collide(Vector3.DOWN * RISE)
 
 
 ## Gentle depth of field while handling something close.

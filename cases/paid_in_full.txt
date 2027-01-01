@@ -230,7 +230,7 @@ name Quirk's, the counting shop
 ambience rain_window clock
 music obituary
 floor_sound wood
-spawn 0,4.0,180
+spawn 0,3.7,0
 enter silas: A narrow shop with a high counter, a stove, and a man across the counter who spent his life on the other side of it.
 env sky=#6a6e76 ambient=#6a6254 ambient_energy=0.95 fog=0.02 fog_color=#a89c88 exposure=1.05
 room 0,0 6.0x9.0 h=3.4 wall=wallpaper_green floor=floor_wood ceil=plaster_cream dado=wood_dark
@@ -242,7 +242,7 @@ counter 0,0,-1.4 rot=0 id=counter
  name The counter
  look High, worn along the customer's edge and not along his. There's a brass rule let into the top for measuring nothing in particular.
  d 0,0.5,0.3,0.4 note p_body
-ledger 0.6,1.12,-1.6 rot=-12 id=debtbook
+ledger 0.6,0.997,-1.6 rot=-12 id=debtbook
  name The debt book
  look Forty-one names. Forty of them have PAID IN FULL across the page, in the same round hand, with Saturday's date.
  open Go through it | note p_book
@@ -272,8 +272,8 @@ satchel 1.0,0,-0.7 rot=30 id=bunnybag
  use Go and get the key out of Mr Quirk myself: [[You go in under the ribs, and you don't think about it, and it's warmer than you'd expect of a moneylender. Chops. Peas. A great many peas. He didn't chew. Then something with teeth on it.~~I look at the calendar on the wall, and let my hands get on with it. It's a picture of a donkey. It takes me four minutes, and I shan't be having peas again.]] "Is that hygienic?" says Dr Verrall, and nobody answers him. | when: !drawer_open; saw_chain | do: set drawer_open; act searched_stomach; method cruelty 1; time 8
 bolt_shelf 2.74,1.5,-0.6 rot=-90
 chair_wood 0,0,-0.4 rot=0
-d_inkwell 1.0,1.12,-1.5 rot=20
-d_tin -0.8,1.12,-1.5
+d_inkwell 1.0,0.997,-1.5 rot=20
+d_tin -0.8,0.997,-1.5
 wall_clock -2.9,2.0,-2.0 rot=90
 d_notices 2.9,1.7,0.6 rot=-90
 bin 1.8,0,3.4 rot=-20 id=alleybin
@@ -293,7 +293,7 @@ name St Chad's, the vicarage kitchen
 ambience rain_roof clock
 music parlor
 floor_sound stone
-spawn 0,3.4,180
+spawn 0,2.8,0
 enter silas: A warm kitchen, two chickens going, and the cleanest poor box in the diocese.
 env sky=#6e7278 ambient=#7a6e5c ambient_energy=0.9 fog=0.015 fog_color=#b0a48c exposure=1.1
 room 0,0 6.0x7.0 h=3.0 wall=plaster_cream floor=tile_floor ceil=wood_dark dado=wood_mid
@@ -304,11 +304,12 @@ range_x -2.2,0,-2.4 rot=60
 tea_table 0.2,0,-0.2 rot=6
 chair_wood -0.8,0,0.6 rot=170
 chair_wood 1.2,0,0.6 rot=190
-poor_box 2.6,1.1,-2.6 rot=-40 id=poorbox
+side_table 2.6,0,-2.6 rot=-40
+poor_box 2.6,0.75,-2.6 rot=-40 id=poorbox
  name The parish poor box
  look Emptied, and filled again, and emptied, and filled again. The lock has been opened with the proper key every time, and the key is on her belt.
  d 0,0.1,0,0.3 note p_box
-cashbook 0.4,0.78,-0.4 rot=-14 id=cashbook
+cashbook 0.45,0.502,-0.4 rot=-14 id=cashbook
  name The Reverend's cashbook
  look Eleven years of small sums going out on a Tuesday, with no name beside them, in a hand that is ashamed of itself.
  open Read the Tuesdays | note p_eleven
@@ -316,8 +317,8 @@ d_dresser -2.74,0,0.8 rot=90
 d_plates -2.5,1.5,0.8 rot=90
 d_jars 2.74,1.6,0.4 rot=-90
 d_laundry 1.8,0,2.6 rot=-30
-d_bread_board 0.9,0.78,-0.6 rot=20
-teapot -0.2,0.78,-0.1 rot=-20
+d_bread_board 0.06,0.5,-0.32 rot=20
+teapot -0.2,0.502,-0.1 rot=-20
 person tench stand -1.4,-1.2 yaw=-40
  hand_r note p_tench
  hand_l Ink on the side of the left little finger, the way it gets on a left-handed writer and nobody else.
