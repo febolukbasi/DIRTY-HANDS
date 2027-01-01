@@ -14,6 +14,8 @@ static func files(scene: String) -> Array[String]:
 		if p.has("m"):
 			_put(out, "res://assets/models/%s.glb" % p["m"])
 	for p: Dictionary in d.get("people", []):
+		if p.get("maybe", false) and not State.check(p.get("when")):
+			continue
 		_put(out, "res://assets/models/people/%s_%s.glb" % [p["who"], p["pose"]])
 		var hat: String = (DB.people.get(p["who"], {}) as Dictionary).get("look", {}).get("hat", "")
 		if hat != "":

@@ -42,6 +42,8 @@ func build(d: Dictionary, st: StateData) -> Node3D:
 	for p: Dictionary in d.get("props", []):
 		add_prop(p, st)
 	for p: Dictionary in d.get("people", []):
+		if p.get("maybe", false) and not Rules.check(p.get("when"), st):
+			continue
 		var person: Person = Person.new()
 		person.setup(p)
 		root.add_child(person)

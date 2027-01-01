@@ -1062,7 +1062,7 @@
      "q": "You told my client there was a witness. Was there?",
      "truth": "\"There was a dog.\" Struck, with some regret, by a judge who has a dog.",
      "lie": "\"I told her there might be.\" The stenographer types it twice as fast as you said it.",
-     "caught_when": "k_lied_on_record",
+     "caught_when": "k_lied_on_record>=1",
      "caught": "\"Might be,\" repeats counsel, and reads out what you actually said."
     }
    },

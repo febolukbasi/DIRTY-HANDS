@@ -388,7 +388,7 @@ x d_x_curls | Black curls in a bin, and four empty sleeves | dace | recorded | w
 x d_x_key | One key, and one name in the book | dace | hand | when: note:d_key
 x d_x_cuff | Lacquer, in a cardigan | dace | hand | when: note:d_cuff
 x d_x_red | Three red lines, ten seconds before the quarter | dace | hand recorded | when: note:d_script
-x d_x_broke | "It won't. I put the poker through it." | dace | hand | when: dace_broke | tainted: discs_play
+x d_x_broke | "It won't. I put the poker through it." | dace | hand | when: dace_broke | tainted: said:dace:discs_play
 q Mr Crane told my client that a record had survived. Has one? | "No. I made it up." Rook writes it down. The bench doesn't care for it, but the poker's still in the bucket, and so is the hole. | "There were pieces." It passes. The red light hums. | "There weren't any pieces," says Queenie. "I looked. I wanted one to keep."
 caught note:d_melted
 x d_x_letter | "Your own producer isn't required." | dace | motive | when: note:d_letter

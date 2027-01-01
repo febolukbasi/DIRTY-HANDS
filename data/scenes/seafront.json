@@ -507,6 +507,63 @@
     "time>=7:00",
     "time<19:30"
    ]
+  },
+  {
+   "who": "crisp",
+   "pose": "stand",
+   "at": [
+    -6.0,
+    0,
+    -3.4
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "maybe": true,
+   "details": {
+    "head": {
+     "say": "Mr Crisp. He's watching the weather come in. He nods at me. He's in no hurry."
+    }
+   },
+   "when": "k_crisp_free"
+  },
+  {
+   "who": "dace",
+   "pose": "stand",
+   "at": [
+    12.0,
+    0,
+    2.4
+   ],
+   "look_at_player": true,
+   "yaw": 180.0,
+   "still": true,
+   "maybe": true,
+   "details": {
+    "head": {
+     "say": "Mr Dace. He's by himself, and his lips are moving. He's counting something in."
+    }
+   },
+   "when": "k_dace_free"
+  },
+  {
+   "who": "kit",
+   "pose": "clasp",
+   "at": [
+    21.0,
+    0,
+    -3.4
+   ],
+   "look_at_player": true,
+   "yaw": 90.0,
+   "still": true,
+   "maybe": true,
+   "details": {
+    "head": {
+     "say": "Kit Fennel, with a cake box. He's holding it level, with both hands. He's been asked to somebody's tea."
+    }
+   },
+   "when": "k_kit_friend"
   }
  ],
  "on_enter": [

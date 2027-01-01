@@ -23,6 +23,7 @@ func _ready() -> void:
 	replay()
 	witnesses()
 	asks()
+	news()
 	lives()
 	Sound.ambience(["sea"])
 	for f: int in 400:
@@ -168,6 +169,26 @@ func asks() -> void:
 			continue
 		for k: Array in [["hints", "hint"], ["report", "report"]]:
 			ok((c.get(k[0], {}) as Dictionary).is_empty() or ts.any(func(t: Dictionary) -> bool: return t.get(k[1], false)), "%s: Rook can be asked for her %s" % [id, k[0]])
+
+
+## After every case, and however it went, the hub has something to say about that one and no other.
+func news() -> void:
+	var home: Dictionary = DB.cases["home"]
+	for id: String in DB.cases:
+		if id in ["home", "ch8"]:
+			continue
+		for how: String in DB.cases[id]["outcomes"]:
+			var st: StateData = StateData.new()
+			st.outcomes["house_arrest"] = "clean"
+			st.begin_case(id, DB.cases[id])
+			st.finish(how)
+			st.begin_case("home", home)
+			ok(Rules.check("last:%s:%s" % [id, how], st) and not Rules.check("last:clocks", st) == (id != "clocks"), "the last case is remembered: " + id)
+			var said: Array = Talk.new("pip", home, st).ask("news")
+			ok(said.size() == 1, "Pip has one line about %s, %s (%d)" % [id, how, said.size()])
+			if Talk.new("inez", home, st).topics().any(func(t: Dictionary) -> bool: return t["id"] == "last_i"):
+				ok(Talk.new("inez", home, st).ask("last_i").size() == 1, "and Rook has one")
+			ok(Talk.new("odile", home, st).ask("line").size() == 1, "and Odile has one")
 
 
 func witnesses() -> void:

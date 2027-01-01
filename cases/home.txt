@@ -21,8 +21,8 @@ street | Out, on foot | do: time 1; clear at_home; goto street | say: The bulb o
 station | Constitution Street police station | when: at_home | do: time 9; clear at_home; goto station | say: Nine minutes, eight of them red lights.
 home | Home | when: !at_home | do: time 9; set at_home; goto apartment | say: Up four flights. The third-floor bulb has been out since spring, and I've grown to rely on it.
 @events
-0:00 | when: 2 of done:house_arrest,done:ninth_time,done:dead_by_eight,done:clocks,done:low_season,done:one_more | do: set k_guest_page
-0:00 | when: 4 of done:house_arrest,done:ninth_time,done:dead_by_eight,done:clocks,done:low_season,done:one_more | do: set k_chair_moved
+0:00 | when: 2 of done:house_arrest,done:ninth_time,done:dead_by_eight,done:clocks,done:low_season,done:one_more,done:borrowed,done:berth,done:exhibits,done:by_hand,done:regrets,done:pockets,done:understain,done:dead_air,done:noon_widow,done:good_address,done:second_helping,done:bees,done:lot19,done:won_twice,done:fog_signal,done:understudies,done:paid_in_full,done:last_orders,done:landlord,done:understudy,done:problemist,done:tailor,done:tuesday | do: set k_guest_page
+0:00 | when: 4 of done:house_arrest,done:ninth_time,done:dead_by_eight,done:clocks,done:low_season,done:one_more,done:borrowed,done:berth,done:exhibits,done:by_hand,done:regrets,done:pockets,done:understain,done:dead_air,done:noon_widow,done:good_address,done:second_helping,done:bees,done:lot19,done:won_twice,done:fog_signal,done:understudies,done:paid_in_full,done:last_orders,done:landlord,done:understudy,done:problemist,done:tailor,done:tuesday | do: set k_chair_moved
 @hints
 none: Go home, Silas.
 @talk inez
@@ -59,10 +59,42 @@ inez: ... It isn't closed. It's just in a drawer that sticks. {tell eyes_away}
 inez: I'll have a word with the drawer. {do set k_asked_file}
 > ask dots | Three dots in a triangle, in dust. Whose tripod do we use? | when: k_loft_chair; !k_dots_asked
 inez: Ask Odile. She's the one with the camera. She'll be insulted, so stand back. {do set k_dots_asked}
-> ask notebook | What's in the other notebook? | when: k_owes_inez / k_wrong_jailed / k_lied_on_record
+> ask notebook | What's in the other notebook? | when: k_owes_inez / k_wrong_jailed / k_lied_on_record>=1
 inez: Shopping. {tell hand_still} {lie .6}
 silas: It has my name on it.
 inez: You're on the list. {do set k_seen_inez_file}
+> ask last_i | That last one. | repeat | when: !last:house_arrest; last:*:clean / last:*:saved / last:*:found / last:*:kept / last:*:collapse / last:*:wrong / last:*:open / last:*:too_late
+inez: It held. I've read it three times, looking for the hole that you usually leave. {if last:*:clean}
+inez: Nobody's dead who wasn't dead already. I'll take that. I'd have it framed, if I'd got a wall. {if last:*:saved / last:*:found / last:*:kept}
+inez: It was true, and it was no good to anybody. They put their hat on, and they walked down the steps. {tell hand_still} {if last:*:collapse}
+inez: Somebody's in a cell, and I signed for them. {tell eyes_away} Tell me that you're sure. No. Don't. {if last:*:wrong}
+inez: It's still on my desk. I lift it up when I dust. {if last:*:open}
+inez: We were late. I've put it at the back of the drawer, and now the drawer won't shut. {tell swallow} {if last:*:too_late}
+> ask folder | That's a new folder. It's got my name on it. | when: proven>=3; !k_file_talk
+inez: I don't ask them, you know. {tell eyes_away} They stop me in corridors, and they look *sorry*, and then they tell me what you did.
+> choice Tell her the rest of it.
+silas: I told her the rest of it. It took as long as a cup of tea takes to go cold. {narr}
+inez: ... That's worse than what I'd got. {tell swallow}
+silas: She took one page out of the folder. She folded it up very small, and she put it in her shoe. {narr} {do set k_file_talk; set k_came_clean; add k_lies_to_inez -1; add k_inez_trust 1}
+> choice Is it a long one?
+inez: It's getting that way. {tell smile_late} {do set k_file_talk; add k_inez_suspects 1}
+> ask after2 | You keep looking at me. | when: k_ch2; !k_ch3
+inez: You've had two meals since Marine Parade. I've been counting.
+inez: You told me about the envelope. I think about it on the stairs. I'm glad. I wish you hadn't had to. {if k_told_envelope}
+inez: You'd tell me, wouldn't you? If there was something about Della. {tell hand_still} {if k_lied_della}
+silas: I said that I would. She wrote nothing down, very carefully. {narr} {if k_lied_della}
+> ask after3 | Does the captain talk to you? | when: k_ch3; !k_ch4
+inez: He says good morning. He says it to my shoulder.
+inez: Miss Corder came in to sign for her things. All those years, and it went in one bag. {tell eyes_away} {if k_corder_hurt}
+> ask after4 | You shut the door when I started talking. | when: k_ch4; !k_ch5
+inez: You explain yourself to people. You can't help it, you're like a tap. Well, somebody's been holding a cup under it.
+> ask after5 | You haven't asked me where I was. | when: k_ch5; !k_ch6
+inez: I've ironed everything. I've ironed a *tea towel*. {tell breath_hold} Don't tell me here. {if k_told_inez}
+inez: No. I haven't, have I? {tell eyes_away} {if k_joined; !k_told_inez}
+inez: You were at home. There's soot on your cuff. And you've slept, you horrible man. It's the first time I've ever seen it on you. {if k_refused; !k_told_inez}
+> ask after6 | I keep thinking about the sweet shop. | when: k_ch6; !k_ch7
+inez: She's sent me a card. She's corrected the printing on it. {if k_moll_alive}
+inez: There was a hat on the bed. {tell swallow} She'd got her good hat out, Silas. {if k_moll_dead / k_killed_moll}
 > fallback charm
 inez: That works on widows.
 > fallback provoke
@@ -91,6 +123,13 @@ holloway: I signed what I was handed. I was twenty-four. There were fourteen cof
 holloway: The company had lawyers. We had a sergeant with a cold. It's nineteen years, Crane. Let it be nineteen years. {do set k_holloway_ferry}
 >> provoke | ask: And you've been holding the door ever since.
 holloway: Get out of my office. Shut it after you. Yes. Very good. {tell lean_back} {do set k_holloway_cross}
+> ask books | Am I still on the books? | repeat | when: !last:house_arrest; last:*
+holloway: I've had two letters thanking you. I've had them framed. They're facing the wall. {if k_standing>=4}
+holloway: You're under Sundries. So's the cat. {if k_standing<4; k_standing>=0}
+holloway: The mayor asked me what you're *for*. I said that I'd look into it. {if k_standing<0}
+> ask inside | There's somebody inside who shouldn't be. | when: k_wrong_jailed
+holloway: I signed it because you were sure, Crane. {tell swallow}
+holloway: I've been trying to remember what that looked like. It looked a lot like this.
 > fallback charm
 holloway: Save it for the jury.
 > fallback provoke
@@ -115,6 +154,22 @@ odile: In dust? I never put legs in dust. I hold the camera like an adult. {jot 
 odile: Somebody's been filing those marks as mine. For years. I've written to say so. I get a very nice card back.
 > ask chair | The chairs, in the Guest photographs. Are they all the same? | when: note:z_odile
 odile: All different chairs. All the same angle. I thought it was my lens. I had the lens checked. {do set k_chair_angle}
+> ask line | What's on the line? | repeat | when: last:*
+odile: Clocks. I could have kissed them. Not one of them moved. {if last:clocks}
+odile: Bees. I said "hold still", for a joke, and forty thousand of them did. {if last:bees}
+odile: A cake. Both the mothers have asked for prints. Of the *cake*. {if last:borrowed}
+odile: Waxworks. I asked the wrong one to lift his chin. {if last:understudies}
+odile: Nine of them, in a church. {tell swallow} I don't want to be funny about it. {if last:fog_signal}
+odile: A cellar. I came up smelling of it, and the whole tram gave me room. {if last:last_orders}
+odile: A painting of a death, and then the death. I've hung them side by side. The painting's better lit. {if last:understain}
+odile: A street that isn't there. It's come out quite well. {if last:good_address}
+odile: A hand. I've done it from six sides. He had lovely nails. {if last:by_hand}
+odile: Eleven people on a platform, and every one of them gave me their good side. It isn't natural. {if last:berth}
+odile: Eight courses. I was sick of it by the fish, and I'd only *looked*. {if last:second_helping}
+odile: A wardrobe. I don't keep mine shut any more. {if last:lot19}
+odile: A chessboard, and the sea. I was seasick on both of them. {if last:won_twice}
+odile: A child's bedroom. {tell breath_hold} I had to sit on the stairs for a bit. {if last:landlord}
+odile: Rain, mostly. It gets into everything. {if !last:clocks; !last:bees; !last:borrowed; !last:understudies; !last:fog_signal; !last:last_orders; !last:understain; !last:good_address; !last:by_hand; !last:berth; !last:second_helping; !last:lot19; !last:won_twice; !last:landlord}
 > fallback charm
 odile: Left a bit. No, your whole self.
 > fallback provoke
@@ -145,6 +200,10 @@ mara: You may see one line, from the door. "(No audible response.)" There's a lo
 > ask me | What are you writing about me?
 mara: That depends what you do next, doesn't it. {if !k_wrong_jailed}
 mara: I'm writing to the person you put away. They write back. It's a very good hand. {if k_wrong_jailed}
+> ask corr | Do you ever print corrections? | when: k_lied_on_record>=1
+mara: Page nine, under the tides. {tell lean_forward} I've read what you swore to. It scans *beautifully*. That's how I knew.
+> ask pell_m | You've given Pell a column. | when: last:*; !last:house_arrest
+mara: He's cheap, dear, and he's nearly right. The readers like to finish him off at home.
 > fallback charm
 mara: I taught you that one.
 > fallback provoke
@@ -163,16 +222,47 @@ pip: Courier! Late Courier! Oh, it's you. I'd give you one, but you're on page f
 > again
 pip: Nothing new. It's all in here, mind, it only *feels* like nothing new.
 > ask news | What are they saying? | repeat
-pip: They're saying rain. {if !done:house_arrest}
-pip: They're saying that probation woman never blinked. They're saying you did. {if outcome:house_arrest:clean}
-pip: They're saying you had her and you dropped her. I said, he's got a lot to carry. {if outcome:house_arrest:collapse}
-pip: They're saying the wrong one's inside, over the laundry. I don't say it. I only sell it. {if outcome:house_arrest:wrong}
-pip: My sister sleeps with a poker, since the drainpipe. {if outcome:house_arrest:open}
-pip: Dead conjuror gets arrested. Best day I've had since the war. {if outcome:ninth_time:clean}
-pip: That Pike's giving autographs. Lovely manners. Something about his ears. {if outcome:ninth_time:collapse}
-pip: Chap who rang in his own murder's sitting up and taking soup. I had to read it twice. {if outcome:dead_by_eight:saved}
-pip: They've put clocks on the front page, and not one of them right. {if done:clocks}
-pip: Pier's opening again, come spring. I shan't go on the ghosts. {if done:low_season}
+pip: They're saying rain. {if !last:* / last:opening}
+pip: They're saying that probation woman never blinked. They're saying you did. {if last:house_arrest:clean}
+pip: They're saying you had her and you dropped her. I said, he's got a lot to carry. {if last:house_arrest:collapse}
+pip: They're saying the wrong one's inside, over the laundry. I don't say it. I only sell it. {if last:house_arrest:wrong}
+pip: My sister sleeps with a poker, since the drainpipe. {if last:house_arrest:open}
+pip: Dead conjuror gets arrested. Best day I've had since the war. {if last:ninth_time:clean}
+pip: They've put a board up outside the Alhambra. "No drowning." {if last:ninth_time; !last:ninth_time:clean}
+pip: Chap who rang in his own murder's sitting up and taking soup. I had to read it twice. {if last:dead_by_eight:saved}
+pip: They're saying he rang up about it, and *still* nobody came. {if last:dead_by_eight; !last:dead_by_eight:saved}
+pip: They've put clocks on the front page, and not one of them right. {if last:clocks}
+pip: Pier's opening again, come spring. I shan't go on the ghosts. {if last:low_season}
+pip: They're all out measuring their houses. My landlord's found a cupboard. He's put the rent up. {if last:one_more}
+pip: They want to know who got the cake. Nobody'll say. {if last:borrowed}
+pip: They've started counting people onto the train. There was a queue for it. {if last:berth}
+pip: Nobody wants to do a jury now. They're all looking in their kitchen drawers. {if last:exhibits}
+pip: Parcels are down. There's people won't open their own hats. {if last:by_hand}
+pip: Three people have gone to funerals this week to see if they're in them. {if last:regrets}
+pip: They're all going through their coats. I found a shilling. It was a good coat, that. {if last:pockets}
+pip: Somebody offered me five pounds to paint him *not* dying. {if last:understain}
+pip: They're still listening to him of a night. They say it's the same. It isn't the same. {if last:dead_air}
+pip: Three of them, and one of him. My sister says that it's the wrong way round for the washing. {if last:noon_widow}
+pip: They want to know where it is. I say, it isn't. They say, yes, but which tram? {if last:good_address}
+pip: Nobody's eating out. I've sold more pies this week than papers, and I don't sell pies. {if last:second_helping}
+pip: Honey's gone up. They say that it knows things. {if last:bees}
+pip: They're all knocking on their wardrobes. {if last:lot19}
+pip: They want the chess in it. I've got a docker out there who wants the *chess* in it. {if last:won_twice}
+pip: Nobody shouted for that one. I just held it up, and they took it. {tell eyes_away} {if last:fog_signal}
+pip: There's a queue round Bevin's. They say, which one was it? They all look dead to me. {if last:understudies}
+pip: They'd all like to know who paid. They're not asking very loud. {if last:paid_in_full}
+pip: They've drunk his health in every pub on the lane. He'd have charged them for it. {if last:last_orders}
+pip: They've been burning wallpaper on Fennel Street. It's the pretty ones that they're burning. {if last:landlord}
+pip: They say that it wasn't him. Then they say, so he's still about. They don't say it loud. {if last:understudy}
+pip: Chess club's full. You'd think it'd be the other way. {if last:problemist}
+pip: Nobody'll buy a second-hand coat. I've had to lend mine. {if last:tailor}
+pip: They're all walking downstairs sideways. {if last:tuesday}
+pip: Ironmonger's run out of door chains. {if last:ch2}
+pip: Old stuff. Ferry stuff. I said I'd never shout that again, and I've been shouting it since six. {tell eyes_away} {if last:ch3}
+pip: They say he was talking to somebody. Everyone I sell it to looks at their own chairs. {if last:ch4}
+pip: Quiet, they say. They don't like it. They keep asking me if that's *all*. {if last:ch5}
+pip: They're saying that's the last of the ferry lot. Nineteen years. I've still got the shoes. {if last:ch6}
+pip: They're saying it's over. I've been shouting that it's over. It don't shout right. {if last:ch7}
 > ask you | How long have you had this pitch?
 pip: Nineteen years. First thing I ever sold was the ferry. Three editions. I was hoarse for a week, and I bought shoes. {tell eyes_away}
 pip: I've never liked those shoes.
@@ -496,6 +586,15 @@ person mara cross 11,-4.9 yaw=0 still=true
 person pip pockets -2.6,3.6 yaw=180
  head Weather, mostly. She's got a laugh line for every edition.
  hand_l Fingerless gloves. The ink's gone into the prints; she could be booked by leaning on the desk.
+person scald stand 27,5.1 yaw=180 still=true maybe=true
+ when k_scald_free
+ head Mr Scald. He's reading a menu in somebody's window. He lifts his hat to me, a good deal higher than he needs to.
+person thorne clasp -31,-4.9 yaw=0 still=true maybe=true
+ when k_thorne_free
+ head Mr Thorne. He's waiting for a tram, like anybody would. He's got the whole stop to himself.
+person fray clasp -12,5.1 yaw=180 still=true maybe=true
+ when k_fray_friend
+ head Miss Fray. She's talking to a tram driver. He's leaning out of the cab, with the bell going behind him, and he's waiting.
 @scene station
 name Constitution Street
 ambience rain_window
@@ -660,6 +759,15 @@ person dolly clasp 18,2.6 yaw=-90 still=true
 person nell clasp -24,-3.2 yaw=90 still=true
  when time>=7:00; time<19:30
  head She's looking at the boats, and moving her lips. She's counting them back in.
+person crisp stand -6,-3.4 yaw=90 still=true maybe=true
+ when k_crisp_free
+ head Mr Crisp. He's watching the weather come in. He nods at me. He's in no hurry.
+person dace stand 12,2.4 yaw=180 still=true maybe=true
+ when k_dace_free
+ head Mr Dace. He's by himself, and his lips are moving. He's counting something in.
+person kit clasp 21,-3.4 yaw=90 still=true maybe=true
+ when k_kit_friend
+ head Kit Fennel, with a cake box. He's holding it level, with both hands. He's been asked to somebody's tea.
 @scene larks_hill
 name Larks Hill
 ambience rain_street
@@ -718,3 +826,12 @@ person gwen cross -20,-3.8 yaw=90 still=true
 person hugh cross 16,3.9 yaw=-90 still=true
  when time>=7:00; time<23:00; !k_penrose_jailed
  head He's walking a dog that isn't there. He's still holding the lead.
+person corn pockets -9,3.9 yaw=180 still=true maybe=true
+ when k_corn_free
+ head Mr Yarrow. He's looking at the hedges, as if he were adding them up. Something goes past his ear, and he jumps.
+person verrall stand 9,-3.8 yaw=0 still=true maybe=true
+ when k_verrall_free
+ head Dr Verrall, with his bag. He's calling on somebody. The curtain moves, and the door's opened before he's knocked.
+person coral clasp 21,-3.8 yaw=0 still=true maybe=true
+ when k_coral_friend
+ head Mrs Tull. She's got a small suitcase and a big hat. She isn't waiting for anybody.

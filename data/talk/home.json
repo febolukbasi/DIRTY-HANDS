@@ -125,7 +125,7 @@
      "any": [
       "k_owes_inez",
       "k_wrong_jailed",
-      "k_lied_on_record"
+      "k_lied_on_record>=1"
      ]
     },
     "lines": [
@@ -140,6 +140,213 @@
       "do": [
        "set k_seen_inez_file"
       ]
+     }
+    ]
+   },
+   {
+    "id": "last_i",
+    "ask": "That last one.",
+    "repeat": true,
+    "when": [
+     "!last:house_arrest",
+     {
+      "any": [
+       "last:*:clean",
+       "last:*:saved",
+       "last:*:found",
+       "last:*:kept",
+       "last:*:collapse",
+       "last:*:wrong",
+       "last:*:open",
+       "last:*:too_late"
+      ]
+     }
+    ],
+    "lines": [
+     {
+      "t": "inez: It held. I've read it three times, looking for the hole that you usually leave.",
+      "if": "last:*:clean"
+     },
+     {
+      "t": "inez: Nobody's dead who wasn't dead already. I'll take that. I'd have it framed, if I'd got a wall.",
+      "if": {
+       "any": [
+        "last:*:saved",
+        "last:*:found",
+        "last:*:kept"
+       ]
+      }
+     },
+     {
+      "t": "inez: It was true, and it was no good to anybody. They put their hat on, and they walked down the steps.",
+      "tell": "hand_still",
+      "if": "last:*:collapse"
+     },
+     {
+      "t": "inez: Somebody's in a cell, and I signed for them. Tell me that you're sure. No. Don't.",
+      "tell": "eyes_away",
+      "if": "last:*:wrong"
+     },
+     {
+      "t": "inez: It's still on my desk. I lift it up when I dust.",
+      "if": "last:*:open"
+     },
+     {
+      "t": "inez: We were late. I've put it at the back of the drawer, and now the drawer won't shut.",
+      "tell": "swallow",
+      "if": "last:*:too_late"
+     }
+    ]
+   },
+   {
+    "id": "folder",
+    "ask": "That's a new folder. It's got my name on it.",
+    "when": [
+     "proven>=3",
+     "!k_file_talk"
+    ],
+    "choices": [
+     {
+      "label": "Tell her the rest of it.",
+      "lines": [
+       {
+        "t": "silas: I told her the rest of it. It took as long as a cup of tea takes to go cold.",
+        "narr": true
+       },
+       {
+        "t": "inez: ... That's worse than what I'd got.",
+        "tell": "swallow"
+       },
+       {
+        "t": "silas: She took one page out of the folder. She folded it up very small, and she put it in her shoe.",
+        "narr": true,
+        "do": [
+         "set k_file_talk",
+         "set k_came_clean",
+         "add k_lies_to_inez -1",
+         "add k_inez_trust 1"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Is it a long one?",
+      "lines": [
+       {
+        "t": "inez: It's getting that way.",
+        "tell": "smile_late",
+        "do": [
+         "set k_file_talk",
+         "add k_inez_suspects 1"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "after2",
+    "ask": "You keep looking at me.",
+    "when": [
+     "k_ch2",
+     "!k_ch3"
+    ],
+    "lines": [
+     "inez: You've had two meals since Marine Parade. I've been counting.",
+     {
+      "t": "inez: You told me about the envelope. I think about it on the stairs. I'm glad. I wish you hadn't had to.",
+      "if": "k_told_envelope"
+     },
+     {
+      "t": "inez: You'd tell me, wouldn't you? If there was something about Della.",
+      "tell": "hand_still",
+      "if": "k_lied_della"
+     },
+     {
+      "t": "silas: I said that I would. She wrote nothing down, very carefully.",
+      "narr": true,
+      "if": "k_lied_della"
+     }
+    ]
+   },
+   {
+    "id": "after3",
+    "ask": "Does the captain talk to you?",
+    "when": [
+     "k_ch3",
+     "!k_ch4"
+    ],
+    "lines": [
+     "inez: He says good morning. He says it to my shoulder.",
+     {
+      "t": "inez: Miss Corder came in to sign for her things. All those years, and it went in one bag.",
+      "tell": "eyes_away",
+      "if": "k_corder_hurt"
+     }
+    ]
+   },
+   {
+    "id": "after4",
+    "ask": "You shut the door when I started talking.",
+    "when": [
+     "k_ch4",
+     "!k_ch5"
+    ],
+    "lines": [
+     "inez: You explain yourself to people. You can't help it, you're like a tap. Well, somebody's been holding a cup under it."
+    ]
+   },
+   {
+    "id": "after5",
+    "ask": "You haven't asked me where I was.",
+    "when": [
+     "k_ch5",
+     "!k_ch6"
+    ],
+    "lines": [
+     {
+      "t": "inez: I've ironed everything. I've ironed a *tea towel*. Don't tell me here.",
+      "tell": "breath_hold",
+      "if": "k_told_inez"
+     },
+     {
+      "t": "inez: No. I haven't, have I?",
+      "tell": "eyes_away",
+      "if": [
+       "k_joined",
+       "!k_told_inez"
+      ]
+     },
+     {
+      "t": "inez: You were at home. There's soot on your cuff. And you've slept, you horrible man. It's the first time I've ever seen it on you.",
+      "if": [
+       "k_refused",
+       "!k_told_inez"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "after6",
+    "ask": "I keep thinking about the sweet shop.",
+    "when": [
+     "k_ch6",
+     "!k_ch7"
+    ],
+    "lines": [
+     {
+      "t": "inez: She's sent me a card. She's corrected the printing on it.",
+      "if": "k_moll_alive"
+     },
+     {
+      "t": "inez: There was a hat on the bed. She'd got her good hat out, Silas.",
+      "tell": "swallow",
+      "if": {
+       "any": [
+        "k_moll_dead",
+        "k_killed_moll"
+       ]
+      }
      }
     ]
    }
@@ -233,6 +440,44 @@
       ]
      }
     }
+   },
+   {
+    "id": "books",
+    "ask": "Am I still on the books?",
+    "repeat": true,
+    "when": [
+     "!last:house_arrest",
+     "last:*"
+    ],
+    "lines": [
+     {
+      "t": "holloway: I've had two letters thanking you. I've had them framed. They're facing the wall.",
+      "if": "k_standing>=4"
+     },
+     {
+      "t": "holloway: You're under Sundries. So's the cat.",
+      "if": [
+       "k_standing<4",
+       "k_standing>=0"
+      ]
+     },
+     {
+      "t": "holloway: The mayor asked me what you're *for*. I said that I'd look into it.",
+      "if": "k_standing<0"
+     }
+    ]
+   },
+   {
+    "id": "inside",
+    "ask": "There's somebody inside who shouldn't be.",
+    "when": "k_wrong_jailed",
+    "lines": [
+     {
+      "t": "holloway: I signed it because you were sure, Crane.",
+      "tell": "swallow"
+     },
+     "holloway: I've been trying to remember what that looked like. It looked a lot like this."
+    ]
    }
   ],
   "fallback": {
@@ -302,6 +547,91 @@
       "t": "odile: All different chairs. All the same angle. I thought it was my lens. I had the lens checked.",
       "do": [
        "set k_chair_angle"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "line",
+    "ask": "What's on the line?",
+    "repeat": true,
+    "when": "last:*",
+    "lines": [
+     {
+      "t": "odile: Clocks. I could have kissed them. Not one of them moved.",
+      "if": "last:clocks"
+     },
+     {
+      "t": "odile: Bees. I said \"hold still\", for a joke, and forty thousand of them did.",
+      "if": "last:bees"
+     },
+     {
+      "t": "odile: A cake. Both the mothers have asked for prints. Of the *cake*.",
+      "if": "last:borrowed"
+     },
+     {
+      "t": "odile: Waxworks. I asked the wrong one to lift his chin.",
+      "if": "last:understudies"
+     },
+     {
+      "t": "odile: Nine of them, in a church. I don't want to be funny about it.",
+      "tell": "swallow",
+      "if": "last:fog_signal"
+     },
+     {
+      "t": "odile: A cellar. I came up smelling of it, and the whole tram gave me room.",
+      "if": "last:last_orders"
+     },
+     {
+      "t": "odile: A painting of a death, and then the death. I've hung them side by side. The painting's better lit.",
+      "if": "last:understain"
+     },
+     {
+      "t": "odile: A street that isn't there. It's come out quite well.",
+      "if": "last:good_address"
+     },
+     {
+      "t": "odile: A hand. I've done it from six sides. He had lovely nails.",
+      "if": "last:by_hand"
+     },
+     {
+      "t": "odile: Eleven people on a platform, and every one of them gave me their good side. It isn't natural.",
+      "if": "last:berth"
+     },
+     {
+      "t": "odile: Eight courses. I was sick of it by the fish, and I'd only *looked*.",
+      "if": "last:second_helping"
+     },
+     {
+      "t": "odile: A wardrobe. I don't keep mine shut any more.",
+      "if": "last:lot19"
+     },
+     {
+      "t": "odile: A chessboard, and the sea. I was seasick on both of them.",
+      "if": "last:won_twice"
+     },
+     {
+      "t": "odile: A child's bedroom. I had to sit on the stairs for a bit.",
+      "tell": "breath_hold",
+      "if": "last:landlord"
+     },
+     {
+      "t": "odile: Rain, mostly. It gets into everything.",
+      "if": [
+       "!last:clocks",
+       "!last:bees",
+       "!last:borrowed",
+       "!last:understudies",
+       "!last:fog_signal",
+       "!last:last_orders",
+       "!last:understain",
+       "!last:good_address",
+       "!last:by_hand",
+       "!last:berth",
+       "!last:second_helping",
+       "!last:lot19",
+       "!last:won_twice",
+       "!last:landlord"
       ]
      }
     ]
@@ -399,6 +729,28 @@
       "if": "k_wrong_jailed"
      }
     ]
+   },
+   {
+    "id": "corr",
+    "ask": "Do you ever print corrections?",
+    "when": "k_lied_on_record>=1",
+    "lines": [
+     {
+      "t": "mara: Page nine, under the tides. I've read what you swore to. It scans *beautifully*. That's how I knew.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "pell_m",
+    "ask": "You've given Pell a column.",
+    "when": [
+     "last:*",
+     "!last:house_arrest"
+    ],
+    "lines": [
+     "mara: He's cheap, dear, and he's nearly right. The readers like to finish him off at home."
+    ]
    }
   ],
   "fallback": {
@@ -442,43 +794,180 @@
     "lines": [
      {
       "t": "pip: They're saying rain.",
-      "if": "!done:house_arrest"
+      "if": {
+       "any": [
+        "!last:*",
+        "last:opening"
+       ]
+      }
      },
      {
       "t": "pip: They're saying that probation woman never blinked. They're saying you did.",
-      "if": "outcome:house_arrest:clean"
+      "if": "last:house_arrest:clean"
      },
      {
       "t": "pip: They're saying you had her and you dropped her. I said, he's got a lot to carry.",
-      "if": "outcome:house_arrest:collapse"
+      "if": "last:house_arrest:collapse"
      },
      {
       "t": "pip: They're saying the wrong one's inside, over the laundry. I don't say it. I only sell it.",
-      "if": "outcome:house_arrest:wrong"
+      "if": "last:house_arrest:wrong"
      },
      {
       "t": "pip: My sister sleeps with a poker, since the drainpipe.",
-      "if": "outcome:house_arrest:open"
+      "if": "last:house_arrest:open"
      },
      {
       "t": "pip: Dead conjuror gets arrested. Best day I've had since the war.",
-      "if": "outcome:ninth_time:clean"
+      "if": "last:ninth_time:clean"
      },
      {
-      "t": "pip: That Pike's giving autographs. Lovely manners. Something about his ears.",
-      "if": "outcome:ninth_time:collapse"
+      "t": "pip: They've put a board up outside the Alhambra. \"No drowning.\"",
+      "if": [
+       "last:ninth_time",
+       "!last:ninth_time:clean"
+      ]
      },
      {
       "t": "pip: Chap who rang in his own murder's sitting up and taking soup. I had to read it twice.",
-      "if": "outcome:dead_by_eight:saved"
+      "if": "last:dead_by_eight:saved"
+     },
+     {
+      "t": "pip: They're saying he rang up about it, and *still* nobody came.",
+      "if": [
+       "last:dead_by_eight",
+       "!last:dead_by_eight:saved"
+      ]
      },
      {
       "t": "pip: They've put clocks on the front page, and not one of them right.",
-      "if": "done:clocks"
+      "if": "last:clocks"
      },
      {
       "t": "pip: Pier's opening again, come spring. I shan't go on the ghosts.",
-      "if": "done:low_season"
+      "if": "last:low_season"
+     },
+     {
+      "t": "pip: They're all out measuring their houses. My landlord's found a cupboard. He's put the rent up.",
+      "if": "last:one_more"
+     },
+     {
+      "t": "pip: They want to know who got the cake. Nobody'll say.",
+      "if": "last:borrowed"
+     },
+     {
+      "t": "pip: They've started counting people onto the train. There was a queue for it.",
+      "if": "last:berth"
+     },
+     {
+      "t": "pip: Nobody wants to do a jury now. They're all looking in their kitchen drawers.",
+      "if": "last:exhibits"
+     },
+     {
+      "t": "pip: Parcels are down. There's people won't open their own hats.",
+      "if": "last:by_hand"
+     },
+     {
+      "t": "pip: Three people have gone to funerals this week to see if they're in them.",
+      "if": "last:regrets"
+     },
+     {
+      "t": "pip: They're all going through their coats. I found a shilling. It was a good coat, that.",
+      "if": "last:pockets"
+     },
+     {
+      "t": "pip: Somebody offered me five pounds to paint him *not* dying.",
+      "if": "last:understain"
+     },
+     {
+      "t": "pip: They're still listening to him of a night. They say it's the same. It isn't the same.",
+      "if": "last:dead_air"
+     },
+     {
+      "t": "pip: Three of them, and one of him. My sister says that it's the wrong way round for the washing.",
+      "if": "last:noon_widow"
+     },
+     {
+      "t": "pip: They want to know where it is. I say, it isn't. They say, yes, but which tram?",
+      "if": "last:good_address"
+     },
+     {
+      "t": "pip: Nobody's eating out. I've sold more pies this week than papers, and I don't sell pies.",
+      "if": "last:second_helping"
+     },
+     {
+      "t": "pip: Honey's gone up. They say that it knows things.",
+      "if": "last:bees"
+     },
+     {
+      "t": "pip: They're all knocking on their wardrobes.",
+      "if": "last:lot19"
+     },
+     {
+      "t": "pip: They want the chess in it. I've got a docker out there who wants the *chess* in it.",
+      "if": "last:won_twice"
+     },
+     {
+      "t": "pip: Nobody shouted for that one. I just held it up, and they took it.",
+      "tell": "eyes_away",
+      "if": "last:fog_signal"
+     },
+     {
+      "t": "pip: There's a queue round Bevin's. They say, which one was it? They all look dead to me.",
+      "if": "last:understudies"
+     },
+     {
+      "t": "pip: They'd all like to know who paid. They're not asking very loud.",
+      "if": "last:paid_in_full"
+     },
+     {
+      "t": "pip: They've drunk his health in every pub on the lane. He'd have charged them for it.",
+      "if": "last:last_orders"
+     },
+     {
+      "t": "pip: They've been burning wallpaper on Fennel Street. It's the pretty ones that they're burning.",
+      "if": "last:landlord"
+     },
+     {
+      "t": "pip: They say that it wasn't him. Then they say, so he's still about. They don't say it loud.",
+      "if": "last:understudy"
+     },
+     {
+      "t": "pip: Chess club's full. You'd think it'd be the other way.",
+      "if": "last:problemist"
+     },
+     {
+      "t": "pip: Nobody'll buy a second-hand coat. I've had to lend mine.",
+      "if": "last:tailor"
+     },
+     {
+      "t": "pip: They're all walking downstairs sideways.",
+      "if": "last:tuesday"
+     },
+     {
+      "t": "pip: Ironmonger's run out of door chains.",
+      "if": "last:ch2"
+     },
+     {
+      "t": "pip: Old stuff. Ferry stuff. I said I'd never shout that again, and I've been shouting it since six.",
+      "tell": "eyes_away",
+      "if": "last:ch3"
+     },
+     {
+      "t": "pip: They say he was talking to somebody. Everyone I sell it to looks at their own chairs.",
+      "if": "last:ch4"
+     },
+     {
+      "t": "pip: Quiet, they say. They don't like it. They keep asking me if that's *all*.",
+      "if": "last:ch5"
+     },
+     {
+      "t": "pip: They're saying that's the last of the ferry lot. Nineteen years. I've still got the shoes.",
+      "if": "last:ch6"
+     },
+     {
+      "t": "pip: They're saying it's over. I've been shouting that it's over. It don't shout right.",
+      "if": "last:ch7"
      }
     ]
    },

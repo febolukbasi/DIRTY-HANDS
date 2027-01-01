@@ -6,6 +6,7 @@ extends RefCounted
 ##   "flag"            flag is set            "!x"               negation of any string condition
 ##   "note:id"         written in notebook    "believe:id"       conclusion currently held
 ##   "item:id"         carried / in evidence  "knows:npc:fact"   that person knows the fact
+##   "last:case:how"   the case closed most recently, and how; either can be "*" or how can be left out
 ##   "said:npc:claim"  Silas told them that   "var>=3" "<" "=="  numeric variable
 ##   "time>=21:30"     game clock             "clean:id" / "taint:id" provenance of an item
 ## Effects: array of strings. See apply().
@@ -68,6 +69,9 @@ static func check(cond: Variant, st: StateData) -> bool:
 			"knows": return st.knows(p[1], p[2])
 			"said": return st.said(p[1], p[2])
 			"habit": return st.flags.has("habit_" + p[1])
+			"last":
+				var l: String = str(st.flags.get("k_last", ""))
+				return l != "" and p[1] in ["*", l] and (p.size() < 3 or st.outcomes.get(l, "") == p[2])
 			"outcome": return st.outcomes.get(p[1], "") == p[2]
 		push_error("Unknown condition '%s'" % s)
 		return false

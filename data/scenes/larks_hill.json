@@ -349,6 +349,63 @@
     "time<23:00",
     "!k_penrose_jailed"
    ]
+  },
+  {
+   "who": "corn",
+   "pose": "pockets",
+   "at": [
+    -9.0,
+    0,
+    3.9
+   ],
+   "look_at_player": true,
+   "yaw": 180.0,
+   "still": true,
+   "maybe": true,
+   "details": {
+    "head": {
+     "say": "Mr Yarrow. He's looking at the hedges, as if he were adding them up. Something goes past his ear, and he jumps."
+    }
+   },
+   "when": "k_corn_free"
+  },
+  {
+   "who": "verrall",
+   "pose": "stand",
+   "at": [
+    9.0,
+    0,
+    -3.8
+   ],
+   "look_at_player": true,
+   "yaw": 0.0,
+   "still": true,
+   "maybe": true,
+   "details": {
+    "head": {
+     "say": "Dr Verrall, with his bag. He's calling on somebody. The curtain moves, and the door's opened before he's knocked."
+    }
+   },
+   "when": "k_verrall_free"
+  },
+  {
+   "who": "coral",
+   "pose": "clasp",
+   "at": [
+    21.0,
+    0,
+    -3.8
+   ],
+   "look_at_player": true,
+   "yaw": 0.0,
+   "still": true,
+   "maybe": true,
+   "details": {
+    "head": {
+     "say": "Mrs Tull. She's got a small suitcase and a big hat. She isn't waiting for anybody."
+    }
+   },
+   "when": "k_coral_friend"
   }
  ],
  "on_enter": [

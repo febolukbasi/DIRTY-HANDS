@@ -600,7 +600,7 @@
      "hand"
     ],
     "when": "dace_broke",
-    "tainted_when": "discs_play",
+    "tainted_when": "said:dace:discs_play",
     "challenge": {
      "q": "Mr Crane told my client that a record had survived. Has one?",
      "truth": "\"No. I made it up.\" Rook writes it down. The bench doesn't care for it, but the poker's still in the bucket, and so is the hole.",

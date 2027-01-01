@@ -139,6 +139,7 @@ func finish(o: String) -> void:
 		return
 	outcome = o
 	outcomes[case_id] = o
+	flags["k_last"] = case_id
 	keep_notes()
 	finished.emit(o)
 
