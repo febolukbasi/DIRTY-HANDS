@@ -184,8 +184,10 @@ func ways() -> void:
 				if e.begins_with("goto "):
 					at.append(e.substr(5))
 		for s: String in at:
-			if at.size() > 1 and DB.scenes.has(s) and s != "court":
-				ok('"travel":true' in JSON.stringify(DB.scenes[s]), "%s: a way out of %s" % [id, s])
+			# Two places are meant to be the end of the road.
+			if at.size() > 1 and DB.scenes.has(s) and not s in ["court", "boathouse", "last_flat"]:
+				var t: String = JSON.stringify(DB.scenes[s])
+				ok('"travel":true' in t or '"goto ' in t, "%s: a way out of %s" % [id, s])
 		if c.has("hearing"):
 			ok('"hearing":true' in JSON.stringify(DB.scenes[c["hearing"].get("scene", "court")]), "%s: something to end it with" % id)
 

@@ -292,8 +292,8 @@ pedestal 3.2,0,-1.0 rot=-40
 pedestal -3.2,0,0.8
 d_notices -4.9,1.8,2.6 rot=90
 bench_row 0,0,3.4 rot=180
-side_table -4.3,0,3.9
-bell_counter -4.3,0.61,3.9 id=closebell
+tea_table -4.3,0,3.9
+bell_counter -4.3,0.5,3.9 id=closebell
  name The closing bell
  look Beddoe rings it at six, and everyone who can goes home.
  hearing Ring it, and shut the doors on all of them

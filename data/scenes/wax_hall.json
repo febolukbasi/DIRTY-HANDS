@@ -247,7 +247,7 @@
    "rot": 180.0
   },
   {
-   "m": "side_table",
+   "m": "tea_table",
    "at": [
     -4.3,
     0.0,
@@ -258,7 +258,7 @@
    "m": "bell_counter",
    "at": [
     -4.3,
-    0.61,
+    0.5,
     3.9
    ],
    "id": "closebell",

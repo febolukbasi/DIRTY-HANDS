@@ -91,7 +91,7 @@ func _menu() -> void:
 	title.text = held.info.get("name", "")
 	title.add_theme_font_size_override("font_size", Look.size(28))
 	var i: Dictionary = held.info
-	if i.has("open"):
+	if i.has("open") and Rules.check(i["open"].get("when"), State.data):
 		_verb(i["open"].get("label", "Open it"), func() -> void:
 			Sound.play("open", -6.0)
 			arms.reach(held.global_transform * centre if not fixed else last_point_or_middle(), "l")
@@ -102,7 +102,7 @@ func _menu() -> void:
 			_result(i["smell"]))
 	if i.has("use") and Rules.check(i["use"].get("show_when"), State.data):
 		_verb(i["use"]["label"], _use)
-	if i.has("lock") and not Rules.check("item:key_" + held.id(), State.data):
+	if i.has("lock") and not Rules.check("item:key_" + held.id(), State.data) and not _picked(i["lock"]):
 		_verb("Pick it", func() -> void: _lock(i["lock"]))
 	for b: Dictionary in ([i["break"]] if i.has("break") else []) + (i.get("work", []) as Array):
 		if Rules.check(b.get("when"), State.data) and (not b.has("needs") or State.data.items.has(b["needs"])):
@@ -132,6 +132,12 @@ func _menu() -> void:
 	panel.reset_size()
 	Look.grab_first.call_deferred(list)
 	_place_panel.call_deferred()
+
+
+## A lock that has given once has nothing more to give.
+func _picked(l: Dictionary) -> bool:
+	return (l["do"] as Array).any(func(e: String) -> bool:
+		return e.begins_with("set ") and State.data.flags.has(e.substr(4)) or e.begins_with("act ") and State.data.acts.has(e.substr(4)))
 
 
 func _place_panel() -> void:

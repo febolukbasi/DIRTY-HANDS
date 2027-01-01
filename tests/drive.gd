@@ -438,8 +438,19 @@ func reach() -> void:
 					continue
 				State.data.begin_case(_home_of(finds[0]), DB.cases[_home_of(finds[0])])
 				g._connect()
+				if str(o.get("when", "")).begins_with("note:"):
+					State.data.write_note(str(o["when"]).substr(5))
+				if p.info.has("lock") and not Rules.check(o.get("when"), State.data):
+					g.hands.pick(p)
+					await frames(1)
+					ok(not buttons(g.hands.list).any(func(b: Button) -> bool: return b.text == o.get("label", "Open it")), "%s: %s stays shut until it's unlocked" % [sc, id])
+					g.hands.drop()
+					await until(walking, "leaving it")
+					State.apply(p.info["lock"]["do"])
 				g.hands.pick(p)
-				await click(g.hands.list, o.get("label", "Open it" if k == "open" else "Smell it"))
+				# Some locks hand over what's inside as they give.
+				if k != "open" or Rules.check(o.get("when"), State.data):
+					await click(g.hands.list, o.get("label", "Open it" if k == "open" else "Smell it"))
 				if not finds.all(func(n: String) -> bool: return State.data.notes.has(n) and DB.note_text(n) != "" and DB.note_text(n) in g.hud.scribble_label.text):
 					mute.append([id, k])
 				g.hands.drop()
@@ -985,6 +996,21 @@ func finish(id: String) -> void:
 	await until(walking, id)
 	for n: String in c["notes"]:
 		State.data.write_note(n)
+	# Round every place the case has, by its doors.
+	for t: Dictionary in c.get("travel", []):
+		var to: Array = (t["do"] as Array).filter(func(e: String) -> bool: return e.begins_with("goto "))
+		if to.is_empty() or t.has("confirm") or not State.check(t.get("when")) or State.data.scene_id == to[0].substr(5):
+			continue
+		var out: Array = g.builder.props.values().filter(func(p: Prop) -> bool: return p.visible and (p.info.get("travel", false) or p.info.get("use", {}).get("travel", false)))
+		ok(not out.is_empty(), "%s: a door out of %s" % [id, State.data.scene_id])
+		if out.is_empty():
+			break
+		g.hands.pick(out[0])
+		await frames(3)
+		await click(g.hands.list, "Go" if out[0].info.get("travel", false) else out[0].info["use"]["label"])
+		await frames(2)
+		await click(g.pages.body, t["label"])
+		await until(func() -> bool: return walking() and State.data.scene_id == to[0].substr(5), "%s: to %s by the door" % [id, to[0]])
 	for d: Dictionary in c["conclusions"]:
 		if not d.get("true", false):
 			continue
