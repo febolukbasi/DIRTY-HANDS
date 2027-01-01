@@ -205,6 +205,14 @@
      }
     ]
    },
+   "of_inez_script": {
+    "lines": [
+     {
+      "t": "inez: I don't talk like that. Do I talk like that? ... He's left out the joke. That's the worst thing that anybody's ever done to me.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Is that a thing? Everything's a thing."

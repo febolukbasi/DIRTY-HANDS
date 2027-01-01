@@ -947,6 +947,14 @@
      }
     ]
    },
+   "g_c212": {
+    "lines": [
+     {
+      "t": "inez: Nobody's dusted it in years, and they've dusted everything else. So somebody told them not to.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Put it next to something."

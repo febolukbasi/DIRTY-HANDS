@@ -852,6 +852,14 @@
      }
     ]
    },
+   "d_lorne": {
+    "lines": [
+     {
+      "t": "inez: Eleven years in the next chair. I've had a sergeant look at my desk like that. I started locking the drawer.",
+      "tell": "lean_back"
+     }
+    ]
+   },
    "*": {
     "lines": [
      "inez: Read it into the microphone. No. *Don't*."

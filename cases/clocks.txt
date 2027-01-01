@@ -311,6 +311,8 @@ inez: Glass. All of it? {tell lean_back} I'm going to have to tell a dowager. I'
 inez: They're both liars. They're lying about being *poor*. I've never been able to get cross about that.
 > show g_poole
 inez: He's got a clock that doesn't go, and he keeps it dusted round, but not on. {tell eyes_away} It's probably nothing. My gran had a parrot like that.
+> show g_c212
+inez: Nobody's dusted it in years, and they've dusted everything else. {tell eyes_away} So somebody told them not to.
 > show *
 inez: Put it next to something.
 @person vail Cosmo Vail | tenor_plum | clasp

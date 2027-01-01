@@ -283,6 +283,8 @@ inez: Nobody saw his face. All evening. I've asked them all, and they all said, 
 inez: I'd never have known there was one. I'd have said, "Ten past *what*?"
 > show g_pause
 inez: They typed it up *before*... no. They typed it up, and they heard the join. {tell breath_hold} Who listens like that?
+> show d_lorne
+inez: Eleven years in the next chair. {tell lean_back} I've had a sergeant look at my desk like that. I started locking the drawer.
 > show *
 inez: Read it into the microphone. No. *Don't*.
 @person dace Clement Dace | tenor_neat | stand

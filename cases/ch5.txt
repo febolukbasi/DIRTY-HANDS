@@ -88,6 +88,8 @@ inez: He's nervous. {tell breath_hold} He's written it down in case he forgets. 
 inez: He'd got his head on one side. {tell swallow} Don't tell me any more, I'll see it on everybody.
 > show of_wreath
 inez: Somebody's put him back. {tell lean_forward} It's neat. It's as neat as the others. He'd have been out there on his knees.
+> show of_inez_script
+inez: I don't talk like that. {tell eyes_away} Do I talk like that? ... He's left out the joke. That's the worst thing that anybody's ever done to me.
 > show *
 inez: Is that a thing? Everything's a thing.
 @person nobody Somebody |  | stand
