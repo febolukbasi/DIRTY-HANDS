@@ -219,7 +219,8 @@ func _reach(u: Dictionary) -> void:
 	var w: ReachWork = ReachWork.new()
 	w.setup(game)
 	work = w
-	layer.add_child(w)
+	game.hud.add_child(w)
+	game.hud.move_child(w, 0)  # it's dark in there, but he can still be heard
 	w.done.connect(func(ok: bool) -> void:
 		w.queue_free()
 		work = null

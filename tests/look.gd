@@ -139,6 +139,13 @@ func _ready() -> void:
 						sw.side = -0.9 if k == "saw" else 0.9
 						sw.depth = 0.4
 						await get_tree().process_frame
+					"feel":
+						g.hands.pick(g.builder.props[a["who"]])
+						g.hands._reach({})
+						var rw: ReachWork = g.hands.work as ReachWork
+						rw.move(rw.lumps[1]["p"])
+						g.say_raw(rw.lumps[1]["say"])
+						await get_tree().process_frame
 					"wheel":
 						var car: Prop = g.builder.props["my_car"]
 						var dr: Drive = Drive.new()

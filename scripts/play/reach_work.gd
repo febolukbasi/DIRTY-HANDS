@@ -61,4 +61,5 @@ func _draw() -> void:
 	draw_circle(c + at, 5.0, Color(Look.PAPER, 0.8))
 	var f: Font = Look.font("hand")
 	var line: String = lumps[under]["feel"] if under >= 0 else "You can't see a thing. Feel for it."
-	draw_string(f, Vector2(0, size.y * 0.8), line, HORIZONTAL_ALIGNMENT_CENTER, size.x, Look.size(30), Look.PAPER)
+	draw_string(f, Vector2(0, size.y * 0.74), line, HORIZONTAL_ALIGNMENT_CENTER, size.x, Look.size(30), Look.PAPER)
+	draw_string(Look.font("type"), Vector2(0, size.y * 0.08), "%s take hold    %s leave it" % [Controls.key("touch"), Controls.key("cancel")], HORIZONTAL_ALIGNMENT_CENTER, size.x, Look.size(17), Look.FADED)

@@ -295,7 +295,7 @@ func _process(dt: float) -> void:
 	shoulders_goal = move_toward(shoulders_goal, 0.0, dt * 0.35)
 	lean = lerpf(lean, lean_goal, 1.0 - exp(-dt * 2.0))
 	lean_goal = move_toward(lean_goal, 0.0, dt * 0.12)
-	_bone("chest", Vector3(-0.012 * br + 0.09 * -lean * -1.0, 0.012 * sin(time * 0.31), 0.01 * sin(time * 0.23)))
+	_bone("chest", Vector3(-0.012 * br + 0.14 * lean, 0.012 * sin(time * 0.31), 0.01 * sin(time * 0.23)))
 	for s: String in ["l", "r"]:
 		var sg: float = 1.0 if s == "l" else -1.0
 		var i: int = bones["arm_" + s]

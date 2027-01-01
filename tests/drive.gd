@@ -103,6 +103,13 @@ func motion() -> void:
 			for k: String in who.motion.hands:
 				most = maxf(most, (who.motion.hands[k] as Vector3).length())
 	ok(most > 0.1, "hands move with the words: %.2f" % most)
+	var reach_: Array[float] = []
+	for l: String in ["lean_back", "lean_forward"]:
+		who.tell(l)
+		await frames(60)
+		var sk: Skeleton3D = who.skel
+		reach_.append((sk.get_bone_global_pose(sk.find_bone("head")).origin).z)
+	ok(reach_[1] > reach_[0] + 0.05, "leaning in and back shows: %.3f m apart" % (reach_[1] - reach_[0]))
 	who.tell("hand_still")
 	await frames(90)
 	ok(who.motion.want.is_empty(), "and stop when it matters")
