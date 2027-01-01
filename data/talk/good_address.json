@@ -74,6 +74,37 @@
       "tell": "worry"
      }
     ]
+   },
+   {
+    "id": "horses",
+    "ask": "What did you put in the letters?",
+    "lines": [
+     {
+      "t": "sparrow: The ranch. I got it all out of the library. There's a horse called Captain. I killed him off last winter and I had to bring him *back*. The old man was off his food.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "cost",
+    "ask": "What did it cost you?",
+    "lines": [
+     {
+      "t": "sparrow: Stamps. A tin of paint. Forty minutes, every morning. I was late for the whole of Dock Ward for three years. Nobody's ever asked why.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "saw",
+    "ask": "Did you see anyone else near the yard?",
+    "lines": [
+     {
+      "t": "sparrow: There were marks. Like a snake had been in. I thought it was the bin men. They don't come down here. It isn't on their map, either.",
+      "tell": "worry",
+      "jot": "p_track"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -152,7 +183,7 @@
    },
    {
     "id": "lisle",
-    "ask": "Did you know Mr Lisle?",
+    "ask": "Did you know Mr Merrow?",
     "lines": [
      {
       "t": "rule: He engraved the city plate. The whole of it, by hand, on copper, back to front. I've got it on my wall. He never got a street wrong in his life.",
@@ -197,6 +228,26 @@
       ]
      }
     }
+   },
+   {
+    "id": "found_r",
+    "ask": "How do you lose a street?",
+    "lines": [
+     {
+      "t": "rule: You don't. You *retire* it.",
+      "tell": "lean_back"
+     }
+    ]
+   },
+   {
+    "id": "lisle_r",
+    "ask": "Did you know him?",
+    "lines": [
+     {
+      "t": "rule: We corresponded. He wrote to tell me that my north was four minutes out. It was. I've kept the letter. I never told a soul.",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -241,7 +292,7 @@
   "topics": [
    {
     "id": "lisle",
-    "ask": "Tell me about Mr Lisle.",
+    "ask": "Tell me about Mr Merrow.",
     "lines": [
      {
       "t": "grice: Quiet. Paid to the quarter. Went out every morning in a tie, God knows where to. Then he went out on Sunday, and he never came back.",
@@ -325,6 +376,31 @@
       ]
      }
     ]
+   },
+   {
+    "id": "food",
+    "ask": "Did you feed him?",
+    "lines": [
+     {
+      "t": "grice: Breakfast's extra. He had toast. He used to save the crust for that *postman*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "sunday",
+    "ask": "When did you last go into his room?",
+    "lines": [
+     {
+      "t": "grice: I respect a man's privacy.",
+      "lie": 0.8
+     },
+     "silas: There's a card in the window. You measured up for it.",
+     {
+      "t": "grice: I did that from the *door*.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -403,7 +479,7 @@
     "id": "case",
     "ask": "Who was he?",
     "lines": [
-     "inez: Aubrey Lisle, seventy-four. He engraved maps. He'd a room at Grice's, on Bone Lane, five minutes off. It's through the gap, there. He's no family. He'd a sister, by the look of all this. He'd a great *deal* of sister."
+     "inez: Aubrey Merrow, seventy-four. He engraved maps. He'd a room at Grice's, on Bone Lane, five minutes off. It's through the gap, there. He's no family. He'd a sister, by the look of all this. He'd a great *deal* of sister."
     ]
    },
    {

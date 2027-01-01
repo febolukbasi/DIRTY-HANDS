@@ -295,7 +295,7 @@
    "id": "pension",
    "x": {
     "name": "A pension book",
-    "look": "\"LISLE, A. Payable Tuesdays.\"",
+    "look": "\"MERROW, A. Payable Tuesdays.\"",
     "open": {
      "label": "Look at the last page",
      "note": "p_pension"

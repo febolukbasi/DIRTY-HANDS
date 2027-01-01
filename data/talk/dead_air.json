@@ -123,6 +123,46 @@
       ]
      }
     ]
+   },
+   {
+    "id": "live_d",
+    "ask": "What goes wrong, on a live programme?",
+    "lines": [
+     {
+      "t": "dace: Everything. Coughs, doors, a dog. I've had a tenor faint. You never get a *clean* one.",
+      "tell": "lean_forward"
+     },
+     "silas: And tonight?",
+     {
+      "t": "dace: Tonight was clean. ...",
+      "tell": "blink"
+     }
+    ]
+   },
+   {
+    "id": "rain",
+    "ask": "Did you hear the rain, in the box?",
+    "lines": [
+     {
+      "t": "dace: One's sealed in. It could be the end of the world, and we'd find out from Lorne.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "replace",
+    "ask": "Who'll do the programme now?",
+    "lines": [
+     {
+      "t": "dace: Nobody *could*. I shall do a tribute. We've got... one might put something together. From old recordings.",
+      "tell": "hand_still"
+     },
+     "silas: You said you don't keep any.",
+     {
+      "t": "dace: One might *find* some.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -244,6 +284,36 @@
       "jot": "d_lorne"
      }
     ]
+   },
+   {
+    "id": "years_q",
+    "ask": "How long have you worked together?",
+    "lines": [
+     {
+      "t": "queenie: Since the crystal sets. I've been his horse, his door and both his wives.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "noise",
+    "ask": "Did you hear anything odd tonight?",
+    "lines": [
+     {
+      "t": "queenie: A hiss. Just a little one, under him. I thought it was the steam kettle. But that was in with *him*. I'd not have heard it from the box.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "quiet",
+    "ask": "What does a dead room sound like?",
+    "lines": [
+     {
+      "t": "queenie: It doesn't, love. That's how you know. I said good night, and the room didn't say it back.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -342,6 +412,26 @@
      {
       "t": "lorne: Leaving? You mean if I'd just waited until the *spring*...",
       "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "chance",
+    "ask": "You've wanted that chair for eleven years.",
+    "lines": [
+     {
+      "t": "lorne: Yes. I've sat in it, you know. Sundays. I said good evening to nobody at all. It went rather well.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "dace_l",
+    "ask": "What do you make of Dace?",
+    "lines": [
+     {
+      "t": "lorne: He mouths the words. Through the glass, all through, every night. He's half a second ahead. I've never seen him do it tonight, though. He had the blind down.",
+      "tell": "eyes_away"
      }
     ]
    }

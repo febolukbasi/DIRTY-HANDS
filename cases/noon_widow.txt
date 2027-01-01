@@ -64,6 +64,12 @@ dot: ... He kept double-booking Christmas. {tell breath_hold}
 dot: She was sat on the next bench, at the infirmary, with his hat. I said, that's my Arthur's hat. She said, no, it's *my* Arthur's. We had a cup of tea. Then we went and found the third. We thought she'd be a *hussy*. She was knitting him a balaclava.
 >> silence
 dot: You mustn't think it of Elsie. She's only a girl. She was out of that picture-house for ten minutes. {tell worry} {jot w_phone}
+> ask divide | How did you divide him up?
+dot: Mondays and Tuesdays me, Wednesdays and Thursdays Winnie, and Elsie had the weekends, being younger. {tell smile_late} Sunday he'd come here, and have a lie down.
+silas: So Thursday was Winnie's.
+dot: ... Yes. {tell swallow} It was, wasn't it? We didn't think of that.
+> ask norman_d | What do you make of Norman?
+dot: Ever so careful. He'll not have a thing wasted. {tell smile_late} He found out I'd thrown away a good handle once, and he went quite white.
 > fallback charm
 dot: No, thank you. I've had a third of one, and it was plenty.
 > fallback provoke
@@ -100,6 +106,10 @@ winnie: She went out in the middle of the picture. She came back with her hat al
 winnie: Oh! We were *practicing*. It's on Saturday week. I've got the form somewhere, I was going to have it framed. {jot w_banns} {tell smile_late}
 > ask money | Did he leave any money?
 winnie: Thirty-one pounds, and nine hundred gross of buttons. We've divided it. I've got the *toggles*.
+> ask film | What was the picture?
+winnie: "The Other Woman". {tell eyes_away} We thought it'd be a comedy.
+> ask miss | What'll you miss?
+winnie: He used to warm the buttons in his hand, before he did them up. {tell breath_hold} All of them. Right down to the bottom.
 > fallback charm
 winnie: Oh, he's lovely. Dot, isn't he lovely? He's trying to get round me.
 > fallback provoke
@@ -132,6 +142,10 @@ elsie: He's got ever such short hair. {tell worry}
 elsie: I said that I was a widow. *They* said that I should say it. I was going to tell him. I was going to tell him after the cake. {tell hand_still}
 > ask banns | You're getting married. | when: note:w_banns
 elsie: On Saturday week. I'd have been arrested, wouldn't I? I thought, well, at least I'd have had the *morning*. {tell worry}
+> ask love_e | Did you love him?
+elsie: He was the first person who ever carried anything for me. {tell swallow} I think I'd have loved a *porter*.
+> ask norman_e | And Norman?
+elsie: He's very sure. I thought that'd be restful. {tell worry} He gets this look when a thing's been broken and nobody's told him.
 > fallback charm
 elsie: I've got two already. I've got one, I mean. I haven't... Oh, dear.
 > fallback provoke
@@ -171,6 +185,16 @@ keel: ... I expect that he'd have said it. {tell breath_hold} {lie .8}
 keel: I left it on the step. {tell swallow} {lie .7}
 silas: It's by his chair.
 keel: He must have come down for it.
+> ask trade_k | Show me how you mend one.
+keel: You take the old rib out, and you slide the new one in. Steady. You don't force it. {tell smile_late} It finds its own way, if it's sharp.
+silas: ...
+keel: They want oiling after. {tell blink}
+> ask elsie_k | When did you find out she'd been married?
+keel: They told me at the start. Widow. {tell hand_still}
+silas: And that he was still alive?
+keel: This morning. In the cab. {lie .8} {tell eyes_away}
+silas: From all three of them, crying?
+keel: They were very clear. {tell swallow}
 > fallback charm
 keel: It's the handle I'd look at, if I were you. You can tell a man by his handle.
 > fallback provoke

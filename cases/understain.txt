@@ -63,6 +63,12 @@ cosima: ... He watched me write it down. He asked if I could manage it by Wednes
 cosima: He said he hadn't. He said he'd bought it in a job lot, for the frame. It's not much of a frame.
 > ask odd | Do people ask you for odd things?
 cosima: They ask me to take out husbands. That's most of it. And there was one who wanted something put *in*. It's in the docket book. I didn't care for him. I couldn't tell you why. He was so polite.
+> ask tell | How do you know a good fake?
+cosima: It's too *pleased* with itself. {tell smile_late} A real one's got a bit where he was fed up, and it was raining.
+> ask amory_c | What's Mr Amory like to work for?
+cosima: Prompt. He's the only one who is. {tell eyes_away} I've done four for him since Christmas. All very fresh. All very brown. I did wonder who he'd got them from, and then I paid the gas.
+> ask father | Does your father still paint?
+cosima: He does eyes. Only eyes. He gets one right about once a month and then he wants waking up to look at it.
 > fallback charm
 cosima: You've got lovely bones. I'd have to take off a good deal to get to them.
 > fallback provoke
@@ -97,6 +103,12 @@ hale: Here. In bed, in my coat. I've nobody to say so. {tell worry} I've got a m
 hale: I *know*! {tell breath_hold} I saw it in the paper. I thought, that's my arm. I was *pleased* with that arm.
 > ask model | Who sat for him?
 hale: Me. In the mirror, on the floor. It's my watch, too. Well, it was my watch. I put it at ten past four as that's when the light went. {tell smile_late} {do set hale_watch}
+> ask others_h | Did you ever do any other old ones?
+hale: Four. For a man in a brown envelope. {tell eyes_away} They said they were for a *restaurant*. Ships, mostly. One cow.
+> ask live | How do you live?
+hale: There's a lady downstairs who thinks I'm her nephew. {tell worry} I've started to think so as well.
+> ask new_h | What would you paint, if you could paint anything?
+hale: A stove. {tell smile_late} A lit one.
 > fallback charm
 hale: Would you like a drawing? I could do you in charcoal, there's plenty of that.
 > fallback provoke
@@ -136,6 +148,16 @@ amory: ... Edgar was tired. He saw fakes everywhere, at the end. He'd have said 
 > ask left | Would you sign this for me? | when: note:a_sketch | do: set amory_left; note a_left
 amory: With pleasure. What is it? {tell smile_late}
 silas: It's a blank sheet. I only wanted to see which hand you'd use.
+> ask will_a | Who gets his half?
+amory: I do. It's in the articles. {tell smile_late} And he'd have got mine. It was very affectionate.
+> ask lots | How's trade been?
+amory: We've had a run of early marines. One can't keep them on the wall. {tell eyes_away}
+silas: Where do you find them?
+amory: Widows. {lie .7}
+> ask stairs_a | You had the stair mended, just before.
+amory: Did we? {tell hand_still}
+silas: There's a bill.
+amory: Edgar saw to the house. I'm hopeless with a hammer. {tell swallow} {lie .5}
 > fallback charm
 amory: You're wasted on the police. Do you know anyone who collects?
 > fallback provoke

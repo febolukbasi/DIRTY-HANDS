@@ -74,6 +74,31 @@
       ]
      }
     }
+   },
+   {
+    "id": "divide",
+    "ask": "How did you divide him up?",
+    "lines": [
+     {
+      "t": "dot: Mondays and Tuesdays me, Wednesdays and Thursdays Winnie, and Elsie had the weekends, being younger. Sunday he'd come here, and have a lie down.",
+      "tell": "smile_late"
+     },
+     "silas: So Thursday was Winnie's.",
+     {
+      "t": "dot: ... Yes. It was, wasn't it? We didn't think of that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "norman_d",
+    "ask": "What do you make of Norman?",
+    "lines": [
+     {
+      "t": "dot: Ever so careful. He'll not have a thing wasted. He found out I'd thrown away a good handle once, and he went quite white.",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -191,6 +216,26 @@
     "lines": [
      "winnie: Thirty-one pounds, and nine hundred gross of buttons. We've divided it. I've got the *toggles*."
     ]
+   },
+   {
+    "id": "film",
+    "ask": "What was the picture?",
+    "lines": [
+     {
+      "t": "winnie: \"The Other Woman\". We thought it'd be a comedy.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "miss",
+    "ask": "What'll you miss?",
+    "lines": [
+     {
+      "t": "winnie: He used to warm the buttons in his hand, before he did them up. All of them. Right down to the bottom.",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -296,6 +341,26 @@
     "lines": [
      {
       "t": "elsie: On Saturday week. I'd have been arrested, wouldn't I? I thought, well, at least I'd have had the *morning*.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "love_e",
+    "ask": "Did you love him?",
+    "lines": [
+     {
+      "t": "elsie: He was the first person who ever carried anything for me. I think I'd have loved a *porter*.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "norman_e",
+    "ask": "And Norman?",
+    "lines": [
+     {
+      "t": "elsie: He's very sure. I thought that'd be restful. He gets this look when a thing's been broken and nobody's told him.",
       "tell": "worry"
      }
     ]
@@ -431,6 +496,42 @@
      },
      "silas: It's by his chair.",
      "keel: He must have come down for it."
+    ]
+   },
+   {
+    "id": "trade_k",
+    "ask": "Show me how you mend one.",
+    "lines": [
+     {
+      "t": "keel: You take the old rib out, and you slide the new one in. Steady. You don't force it. It finds its own way, if it's sharp.",
+      "tell": "smile_late"
+     },
+     "silas: ...",
+     {
+      "t": "keel: They want oiling after.",
+      "tell": "blink"
+     }
+    ]
+   },
+   {
+    "id": "elsie_k",
+    "ask": "When did you find out she'd been married?",
+    "lines": [
+     {
+      "t": "keel: They told me at the start. Widow.",
+      "tell": "hand_still"
+     },
+     "silas: And that he was still alive?",
+     {
+      "t": "keel: This morning. In the cab.",
+      "lie": 0.8,
+      "tell": "eyes_away"
+     },
+     "silas: From all three of them, crying?",
+     {
+      "t": "keel: They were very clear.",
+      "tell": "swallow"
+     }
     ]
    }
   ],

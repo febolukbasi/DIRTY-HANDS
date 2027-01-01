@@ -71,6 +71,16 @@ dace: I *made* him! He was reading the fatstock prices! I told him to slow down.
 dace: It won't. I put the poker through it. {tell hand_still}
 silas: ...
 dace: That's what you do. With... with faulty stock. {tell swallow} {do set dace_broke}
+> ask live_d | What goes wrong, on a live programme?
+dace: Everything. {tell lean_forward} Coughs, doors, a dog. I've had a tenor faint. You never get a *clean* one.
+silas: And tonight?
+dace: Tonight was clean. {tell smile_late} ... {tell blink}
+> ask rain | Did you hear the rain, in the box?
+dace: One's sealed in. It could be the end of the world, and we'd find out from Lorne. {tell eyes_away}
+> ask replace | Who'll do the programme now?
+dace: Nobody *could*. I shall do a tribute. We've got... one might put something together. From old recordings. {tell hand_still}
+silas: You said you don't keep any.
+dace: One might *find* some. {tell swallow}
 > fallback charm
 dace: That's a very nice voice. It's a little nasal. Have you ever thought of slowing down?
 > fallback provoke
@@ -108,6 +118,12 @@ queenie: I look at his hands. He does a little finger, for the horses. But the b
 queenie: He was early with the horses. Mr Dace was. I came in with the hooves, and Basil was still on about the *milk*.
 > ask rows | Did anybody not get on with him?
 queenie: They all loved him. That's not the same. Mr Lorne used to stand outside the door with a glass of water, in case. {jot d_lorne}
+> ask years_q | How long have you worked together?
+queenie: Since the crystal sets. I've been his horse, his door and both his wives. {tell smile_late}
+> ask noise | Did you hear anything odd tonight?
+queenie: A hiss. Just a little one, under him. I thought it was the steam kettle. {tell breath_hold} But that was in with *him*. I'd not have heard it from the box.
+> ask quiet | What does a dead room sound like?
+queenie: It doesn't, love. That's how you know. {tell swallow} I said good night, and the room didn't say it back.
 > fallback charm
 queenie: Go on. I'm sixty-one, and I've got a coconut in each hand.
 > fallback provoke
@@ -140,6 +156,10 @@ lorne: In the canteen, gargling. There were nine people there. They've asked me 
 lorne: Mrs Orrin, she's a regular. The girl on the board put her through. She rang back in *tears*. "He talked straight over me," she said. "I said it's my birthday, and he said, how very true." {jot d_caller}
 > ask leaving | Did you know that he was leaving?
 lorne: Leaving? {tell breath_hold} You mean if I'd just waited until the *spring*...
+> ask chance | You've wanted that chair for eleven years.
+lorne: Yes. {tell swallow} I've sat in it, you know. Sundays. I said good evening to nobody at all. It went rather well.
+> ask dace_l | What do you make of Dace?
+lorne: He mouths the words. {tell eyes_away} Through the glass, all through, every night. He's half a second ahead. I've never seen him do it tonight, though. He had the blind down.
 > fallback charm
 lorne: And now, the weather. Warm, I think. Isn't it?
 > fallback provoke

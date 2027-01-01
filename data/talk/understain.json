@@ -68,6 +68,33 @@
     "lines": [
      "cosima: They ask me to take out husbands. That's most of it. And there was one who wanted something put *in*. It's in the docket book. I didn't care for him. I couldn't tell you why. He was so polite."
     ]
+   },
+   {
+    "id": "tell",
+    "ask": "How do you know a good fake?",
+    "lines": [
+     {
+      "t": "cosima: It's too *pleased* with itself. A real one's got a bit where he was fed up, and it was raining.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "amory_c",
+    "ask": "What's Mr Amory like to work for?",
+    "lines": [
+     {
+      "t": "cosima: Prompt. He's the only one who is. I've done four for him since Christmas. All very fresh. All very brown. I did wonder who he'd got them from, and then I paid the gas.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "father",
+    "ask": "Does your father still paint?",
+    "lines": [
+     "cosima: He does eyes. Only eyes. He gets one right about once a month and then he wants waking up to look at it."
+    ]
    }
   ],
   "fallback": {
@@ -178,6 +205,36 @@
       "do": [
        "set hale_watch"
       ]
+     }
+    ]
+   },
+   {
+    "id": "others_h",
+    "ask": "Did you ever do any other old ones?",
+    "lines": [
+     {
+      "t": "hale: Four. For a man in a brown envelope. They said they were for a *restaurant*. Ships, mostly. One cow.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "live",
+    "ask": "How do you live?",
+    "lines": [
+     {
+      "t": "hale: There's a lady downstairs who thinks I'm her nephew. I've started to think so as well.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "new_h",
+    "ask": "What would you paint, if you could paint anything?",
+    "lines": [
+     {
+      "t": "hale: A stove. A lit one.",
+      "tell": "smile_late"
      }
     ]
    }
@@ -321,6 +378,47 @@
       "tell": "smile_late"
      },
      "silas: It's a blank sheet. I only wanted to see which hand you'd use."
+    ]
+   },
+   {
+    "id": "will_a",
+    "ask": "Who gets his half?",
+    "lines": [
+     {
+      "t": "amory: I do. It's in the articles. And he'd have got mine. It was very affectionate.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "lots",
+    "ask": "How's trade been?",
+    "lines": [
+     {
+      "t": "amory: We've had a run of early marines. One can't keep them on the wall.",
+      "tell": "eyes_away"
+     },
+     "silas: Where do you find them?",
+     {
+      "t": "amory: Widows.",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "stairs_a",
+    "ask": "You had the stair mended, just before.",
+    "lines": [
+     {
+      "t": "amory: Did we?",
+      "tell": "hand_still"
+     },
+     "silas: There's a bill.",
+     {
+      "t": "amory: Edgar saw to the house. I'm hopeless with a hammer.",
+      "tell": "swallow",
+      "lie": 0.5
+     }
     ]
    }
   ],
