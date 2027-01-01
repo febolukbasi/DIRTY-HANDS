@@ -101,6 +101,48 @@
       ]
      }
     ]
+   },
+   {
+    "id": "trade",
+    "ask": "How's business, in gloves?",
+    "lines": [
+     {
+      "t": "lane: Brisk. Very much a... pair of each.",
+      "tell": "hand_still"
+     },
+     "silas: Who do you sell to, in Harrow?",
+     {
+      "t": "lane: Shops.",
+      "lie": 0.8,
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "luggage",
+    "ask": "Where are your samples?",
+    "lines": [
+     "lane: I travel light.",
+     "silas: You've no bag at all.",
+     {
+      "t": "lane: I left it. On the... It'll be at Harrow. They keep things for seven days, and then it's the auction.",
+      "tell": "swallow",
+      "lie": 0.7
+     }
+    ]
+   },
+   {
+    "id": "coat_l",
+    "ask": "That's a good coat. It's not your size.",
+    "lines": [
+     {
+      "t": "lane: I've lost flesh.",
+      "tell": "lean_back",
+      "lie": 0.9
+     },
+     "silas: Since when?",
+     "lane: It's been a trying month."
+    ]
    }
   ],
   "fallback": {
@@ -223,6 +265,39 @@
       ]
      }
     }
+   },
+   {
+    "id": "plot",
+    "ask": "If this were one of yours, who'd it be?",
+    "lines": [
+     {
+      "t": "firth: The one who's too tidy. Real people have a sock hanging out. Look down the corridor, darling. Ten of those berths are a disgrace.",
+      "tell": "smile_late",
+      "jot": "r_bed"
+     }
+    ]
+   },
+   {
+    "id": "harrow",
+    "ask": "You heard two men at Harrow.",
+    "lines": [
+     {
+      "t": "firth: One of them was tired, and one of them was *reasonable*. I always worry about the reasonable one.",
+      "tell": "breath_hold"
+     },
+     "silas: Did either of them get off?",
+     "firth: I heard the steps go down. I didn't hear the steps go *away*."
+    ]
+   },
+   {
+    "id": "smell",
+    "ask": "Anything else you'd put in a book?",
+    "lines": [
+     {
+      "t": "firth: Burning wool. About three. I thought, somebody's dropped a cigar on a bishop.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -336,6 +411,31 @@
       "tell": "breath_hold"
      }
     ]
+   },
+   {
+    "id": "conf",
+    "ask": "Do people tell you things, on trains?",
+    "lines": [
+     {
+      "t": "tweedy: Constantly. It's the collar. A man told me at Brannock that he'd stolen a bridge.",
+      "tell": "smile_late"
+     },
+     "silas: And last night?",
+     {
+      "t": "tweedy: I nearly had one. The conductor stood by my door for some time. I could see his boots. I ought to have opened it, oughtn't I?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "wash",
+    "ask": "You said he was black as your hat.",
+    "lines": [
+     {
+      "t": "tweedy: To the elbows. I offered him my flannel. He said he'd wash at the end of the line. He said it rather as one might in a hymn.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -441,6 +541,37 @@
       ]
      }
     ]
+   },
+   {
+    "id": "dig",
+    "ask": "How do you take coal off a tender?",
+    "lines": [
+     {
+      "t": "jem: From the front, working back. You end up with a hole. You'd never end up with a *heap*. Who's been making a heap?",
+      "tell": "lean_forward",
+      "jot": "r_coal"
+     }
+    ]
+   },
+   {
+    "id": "strake_j",
+    "ask": "What's Strake like?",
+    "lines": [
+     {
+      "t": "jem: All right. Keeps himself nice. He's always got a few bob at the end of the week, for a conductor. Buys his round. You don't ask, do you?",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "daughter",
+    "ask": "When's Oakes's daughter's wedding?",
+    "lines": [
+     {
+      "t": "jem: Saturday week. We've had a whip-round. It's a clock. It's in my locker. He doesn't know.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -497,6 +628,23 @@
     "ask": "I want all of them where I can see them.",
     "lines": [
      "inez: Station bell, on the lamp post. Ring it and they'll stand still. They think it means something."
+    ]
+   },
+   {
+    "id": "names",
+    "ask": "Have you got all eleven names?",
+    "lines": [
+     {
+      "t": "inez: Ten of them gave me an address. One of them gave me the name of a *street*. Lane. You'd think he'd read it off something.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "ask": "What does the railway say?",
+    "lines": [
+     "inez: That both conductors signed on and nobody's signed off. They'd like to know who's going to pay for the overtime."
     ]
    }
   ],

@@ -81,6 +81,57 @@
       "jot": "b_pudding"
      }
     ]
+   },
+   {
+    "id": "brother",
+    "ask": "Did you like him?",
+    "lines": [
+     {
+      "t": "hector: Nobody *liked* Percival. He remembered things. He'd remember them at dinner.",
+      "tell": "lean_back"
+     },
+     "silas: Was there anything he remembered about you?",
+     {
+      "t": "hector: The teashop. Every Christmas.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "when_h",
+    "ask": "You had time for it, did you? Between the photograph and the speeches?",
+    "lines": [
+     {
+      "t": "hector: Ample. I'm very quick.",
+      "lie": 0.8
+     },
+     "silas: You had to be helped out of the car.",
+     {
+      "t": "hector: Going *into* things. I'm quick going *out*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "winifred_h",
+    "ask": "And Mrs Loame?",
+    "lines": [
+     {
+      "t": "hector: Impossible woman. She's confessed, did you know? To my murder! She's never had an idea of her own in her life.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "now",
+    "ask": "What will you do about Kit?",
+    "when": "hector_recants",
+    "lines": [
+     {
+      "t": "hector: Ask him whether he'd like a coat. One starts with a coat, doesn't one?",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -218,6 +269,35 @@
      },
      "winifred: Don't tell him. He's only just been nice to me."
     ]
+   },
+   {
+    "id": "percival_w",
+    "ask": "Did you know Percival?",
+    "lines": [
+     "winifred: I sat next to him at the rehearsal. He told me what was wrong with everyone at the table, and then he told everyone at the table what was wrong with me."
+    ]
+   },
+   {
+    "id": "lunch",
+    "ask": "Was there anything odd at the lunch?",
+    "lines": [
+     {
+      "t": "winifred: The pudding didn't come. It was on the card. Lemon. And then she sent word it was to be *trifle*. I've never forgiven a trifle.",
+      "tell": "blink"
+     },
+     "silas: When did it change?",
+     "winifred: After his story. He'd hardly sat down."
+    ]
+   },
+   {
+    "id": "bride",
+    "ask": "How's your daughter?",
+    "lines": [
+     {
+      "t": "winifred: Married. She says she'd like to cut something, she doesn't mind what.",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -314,6 +394,41 @@
      {
       "t": "kit: Me. You get under the table, there's a hatch. It was my idea.",
       "jot": "b_hatch"
+     }
+    ]
+   },
+   {
+    "id": "quince",
+    "ask": "What's she like to work for?",
+    "lines": [
+     {
+      "t": "kit: She shouts when it's fine, and goes quiet when it isn't. She's been ever so quiet.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "moved",
+    "ask": "Did anybody move the cake?",
+    "lines": [
+     {
+      "t": "kit: You couldn't. It's fourteen stone, and that's without... You'd have to build it round him.",
+      "tell": "swallow"
+     },
+     "silas: How long would that take?",
+     {
+      "t": "kit: Me? An hour. There's only one person could do it in twenty minutes. I don't want to have said that.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "learn",
+    "ask": "What did you think it'd be like, a wedding?",
+    "lines": [
+     {
+      "t": "kit: I thought there'd be more sitting down. A lady gave me a flower. A man asked me what I wanted to be. I've never had two in one day.",
+      "tell": "smile_late"
      }
     ]
    }
@@ -447,6 +562,50 @@
       ]
      }
     ]
+   },
+   {
+    "id": "firm",
+    "ask": "How did you start?",
+    "lines": [
+     {
+      "t": "adela: With one pan. In service, before that. Big houses.",
+      "tell": "eyes_away"
+     },
+     "silas: Which?",
+     {
+      "t": "adela: They all run together. Cold kitchens and a bell on the wall.",
+      "lie": 0.5,
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "trifle",
+    "ask": "There was going to be a lemon pudding.",
+    "lines": [
+     {
+      "t": "adela: The lemons were off.",
+      "lie": 0.8,
+      "tell": "swallow"
+     },
+     "silas: There's a bowl of them on your table.",
+     "adela: Those are the ones that *weren't*."
+    ]
+   },
+   {
+    "id": "cook_t",
+    "ask": "You iced the top tier yourself?",
+    "lines": [
+     {
+      "t": "adela: This morning. All of it. Nobody touches it but me and the lad, and he was on the front steps with a fuse in his mouth.",
+      "tell": "lean_forward"
+     },
+     "silas: So if anyone had opened it up again...",
+     {
+      "t": "adela: I'd have known. I'd know my own edges anywhere.",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -538,6 +697,23 @@
     "ask": "I want to say it in front of everyone.",
     "lines": [
      "inez: Tap a glass. It's a wedding. They'll all go quiet and look at you, it's a reflex."
+    ]
+   },
+   {
+    "id": "pell_b",
+    "ask": "What's Pell's theory now?",
+    "lines": [
+     "inez: The best man, because he was sweating. He'd lost the ring. It was in the ham."
+    ]
+   },
+   {
+    "id": "both",
+    "ask": "Two confessions. Can we charge them both?",
+    "lines": [
+     {
+      "t": "inez: I can charge them with wasting my time. Ask them about the boy. They go soft as butter, the pair of them.",
+      "tell": "eyes_away"
+     }
     ]
    }
   ],

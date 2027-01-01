@@ -63,6 +63,14 @@ fipps: She touched my face. She said, "Oh, you're not." And she thanked me for c
 fipps: What's my motivation?
 silas: He's alive, he's remembered everything, and he's looking at the man in the good coat.
 fipps: Oh, I can do *that*. {do set fipps_plays; method bluff 1}
+> ask face | Who did your make-up?
+fipps: I did. There was a photograph in with the letter. {tell lean_forward} The chin's wrong, I know it's wrong. I had to do it on a tram.
+> ask learnt | What did they tell you about him?
+fipps: "Quiet. Likes boats." {tell eyes_away} I've built whole evenings on less.
+> ask frightened | What would you have done, after you'd signed?
+fipps: There's a boat ticket. Harrow, tonight, one way. He said there'd be a man to meet me with the rest of it. {tell smile_late} At the end of the quay. {tell blink}
+silas: At night.
+fipps: ... I see what you mean.
 > fallback charm
 fipps: You're very kind. Are you a producer?
 > fallback provoke
@@ -95,6 +103,12 @@ imogen: It isn't, is it. I watched them carry it.
 imogen: Yes. Please. I'd like somebody to have asked. {do set imogen_yes; time 6}
 > ask new | Is there somebody new?
 imogen: Mr Tibbs. He's in hats. He's waiting outside with an umbrella. He says he'll wait as long as it takes. {tell smile_late} He's *got* a cold nose.
+> ask seven | What do you do with seven years?
+imogen: You keep the boots by the door. Then one day you move them to dust, and you don't put them back. {tell swallow} I was so ashamed. I put them back.
+> ask trust_i | Did you know what was in the trust?
+imogen: I asked once. Mr Crake said figures were unkind to widows. {tell hand_still}
+> ask alaric | Would he have gone sailing that night?
+imogen: In October? He didn't *like* sailing. He liked the boat. He used to sit in it, on the shingle, and do the crossword. {tell smile_late}
 > fallback charm
 imogen: That's a nice thing to say at a funeral. If that's what this is.
 > fallback provoke
@@ -125,6 +139,12 @@ silas: No.
 gwen: Then how did Tobit know it was yellow?
 > ask crake | How long has Mr Crake looked after things?
 gwen: Since Father. He sends me a ham at Christmas. It's been getting smaller. {tell eyes_away}
+> ask boy_g | What was he like as a boy?
+gwen: Trusting. {tell eyes_away} I sold him the same rabbit twice.
+> ask inquest | Were you at the inquest?
+gwen: Front row. Crake cried. I thought, that's funny, he didn't cry for Father, and Father *paid* him.
+> ask hold | Who decided to have the funeral now?
+gwen: Crake. He said seven years is the law, and the coffin was a gift from the firm. {tell lean_forward} I've known that firm forty years. They charge for the *stamp*.
 > fallback charm
 gwen: Get on with it.
 > fallback provoke
@@ -162,6 +182,19 @@ crake: ... {tell breath_hold}
 fipps: I had my back to you.
 crake: You were *dead*. I stood there an hour. I put the *lime* on. {tell lean_back} You were dead! {do set crake_broke}
 fipps: ... Was that all right?
+> ask coffin | You paid for the coffin.
+crake: A gesture. {tell smile_late}
+silas: And had it screwed down.
+crake: It's customary. {lie .5}
+silas: On an empty one?
+crake: One doesn't like a rattle. {tell hand_still}
+> ask inquest_c | You were the last to see him.
+crake: It's a heavy thing to carry. {tell eyes_away}
+silas: The bearers said that.
+> ask wealthy | How's the firm doing?
+crake: We've weathered it. {tell lean_back} {lie .6}
+silas: Crake and Crake. Who's the other one?
+crake: My father. He's been dead since the war. One keeps the name on, for confidence.
 > fallback charm
 crake: How kind. I'll make a note of it. Six and eightpence.
 > fallback provoke
@@ -191,6 +224,10 @@ inez: The vicar's asked if he should finish. I said give it ten minutes.
 inez: I think a man who's come back from the dead would ask for a drink. That one asked where he should stand.
 > ask end | I'd like to say a few words.
 inez: Lectern's free. It's that or the hymn.
+> ask vicar_r | What does the vicar say?
+inez: That he's never had one turn up before. He asked if it affects the fee.
+> ask old_case | Who looked into it, seven years ago?
+inez: Nobody. There was a sworn statement from a solicitor, and it was raining. {tell eyes_away}
 > fallback charm
 inez: Flowers only.
 > fallback provoke

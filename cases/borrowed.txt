@@ -63,6 +63,18 @@ hector: He's got my mother's hands. You'll have seen. He does those roses. {do s
 hector: You don't? ... Then who the devil have I been confessing for? {tell lean_back} {do set hector_recants}
 > ask percival | What was your brother like at lunch?
 hector: He told a story about a pudding. Percival always told a story about a pudding. This one had a corpse in it. {jot b_pudding}
+> ask brother | Did you like him?
+hector: Nobody *liked* Percival. He remembered things. {tell lean_back} He'd remember them at dinner.
+silas: Was there anything he remembered about you?
+hector: The teashop. {tell swallow} Every Christmas.
+> ask when_h | You had time for it, did you? Between the photograph and the speeches?
+hector: Ample. I'm very quick. {lie .8}
+silas: You had to be helped out of the car.
+hector: Going *into* things. I'm quick going *out*. {tell eyes_away}
+> ask winifred_h | And Mrs Loame?
+hector: Impossible woman. She's confessed, did you know? To my murder! {tell lean_forward} She's never had an idea of her own in her life.
+> ask now | What will you do about Kit? | when: hector_recants
+hector: Ask him whether he'd like a coat. {tell breath_hold} One starts with a coat, doesn't one?
 > fallback charm
 hector: I'm a murderer, sir. One doesn't charm murderers.
 > fallback provoke
@@ -100,6 +112,14 @@ winifred: Then I needn't have... Oh, how *annoying*. In this hat. {tell lean_bac
 winifred: Half a... no. I left a christening spoon. {tell swallow}
 winifred: It wasn't a sixpence. It was a spoon. Oh. Oh, then he isn't. {do set wini_not}
 winifred: Don't tell him. He's only just been nice to me.
+> ask percival_w | Did you know Percival?
+winifred: I sat next to him at the rehearsal. He told me what was wrong with everyone at the table, and then he told everyone at the table what was wrong with me.
+> ask lunch | Was there anything odd at the lunch?
+winifred: The pudding didn't come. {tell blink} It was on the card. Lemon. And then she sent word it was to be *trifle*. I've never forgiven a trifle.
+silas: When did it change?
+winifred: After his story. He'd hardly sat down.
+> ask bride | How's your daughter?
+winifred: Married. She says she'd like to cut something, she doesn't mind what. {tell smile_late}
 > fallback charm
 winifred: I'm confessing, dear. Do keep up.
 > fallback provoke
@@ -133,6 +153,14 @@ kit: On my... why would they do that? {tell swallow}
 kit: Nobody's ever even come to a school play.
 > ask hatch | Who works the lights in the cake?
 kit: Me. You get under the table, there's a hatch. It was my idea. {jot b_hatch}
+> ask quince | What's she like to work for?
+kit: She shouts when it's fine, and goes quiet when it isn't. {tell eyes_away} She's been ever so quiet.
+> ask moved | Did anybody move the cake?
+kit: You couldn't. It's fourteen stone, and that's without... {tell swallow} You'd have to build it round him.
+silas: How long would that take?
+kit: Me? An hour. There's only one person could do it in twenty minutes. {tell breath_hold} I don't want to have said that.
+> ask learn | What did you think it'd be like, a wedding?
+kit: I thought there'd be more sitting down. {tell smile_late} A lady gave me a flower. A man asked me what I wanted to be. I've never had two in one day.
 > fallback charm
 kit: Thank you. Do you want a sandwich?
 > fallback provoke
@@ -168,6 +196,18 @@ adela: They're what? No. He was out the front, doing the lights. He never came n
 silas: How do you know he never came near?
 adela: Because I was... {tell swallow}
 adela: Get your hands off him. Tell them to get their hands off him. It was me. I'd do it again. No. I wouldn't. He was going to tell the *bride*. {do set adela_told}
+> ask firm | How did you start?
+adela: With one pan. In service, before that. Big houses. {tell eyes_away}
+silas: Which?
+adela: They all run together. Cold kitchens and a bell on the wall. {lie .5} {tell hand_still}
+> ask trifle | There was going to be a lemon pudding.
+adela: The lemons were off. {lie .8} {tell swallow}
+silas: There's a bowl of them on your table.
+adela: Those are the ones that *weren't*.
+> ask cook_t | You iced the top tier yourself?
+adela: This morning. All of it. Nobody touches it but me and the lad, and he was on the front steps with a fuse in his mouth. {tell lean_forward}
+silas: So if anyone had opened it up again...
+adela: I'd have known. {tell breath_hold} I'd know my own edges anywhere.
 > fallback charm
 adela: I've no time for that. Hold this.
 > fallback provoke
@@ -198,6 +238,10 @@ inez: Pell's arrested the best man. I've un-arrested him.
 inez: One of them says a candlestick, the other says a vase. And they both keep asking has the boy had his tea.
 > ask end | I want to say it in front of everyone.
 inez: Tap a glass. It's a wedding. They'll all go quiet and look at you, it's a reflex.
+> ask pell_b | What's Pell's theory now?
+inez: The best man, because he was sweating. He'd lost the ring. It was in the ham.
+> ask both | Two confessions. Can we charge them both?
+inez: I can charge them with wasting my time. {tell eyes_away} Ask them about the boy. They go soft as butter, the pair of them.
 > fallback charm
 inez: Always a bridesmaid.
 > fallback provoke

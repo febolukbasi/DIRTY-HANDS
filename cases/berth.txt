@@ -67,6 +67,18 @@ lane: ... Medium. {tell swallow} {do set lane_gloves}
 > ask trap | The guard's blown for the 7.14 and the starter's still at red. | when: believe:conductor | do: method bluff 1
 lane: He can't, he'll foul the... {tell lean_forward}
 lane: He'll... I read a good deal. About trains. {tell breath_hold} {do set lane_slip}
+> ask trade | How's business, in gloves?
+lane: Brisk. {tell hand_still} Very much a... pair of each.
+silas: Who do you sell to, in Harrow?
+lane: Shops. {lie .8} {tell eyes_away}
+> ask luggage | Where are your samples?
+lane: I travel light.
+silas: You've no bag at all.
+lane: I left it. On the... It'll be at Harrow. {tell swallow} They keep things for seven days, and then it's the auction. {lie .7}
+> ask coat_l | That's a good coat. It's not your size.
+lane: I've lost flesh. {tell lean_back} {lie .9}
+silas: Since when?
+lane: It's been a trying month.
 > fallback charm
 lane: Very good of you. Is that my train?
 > fallback provoke
@@ -103,6 +115,14 @@ firth: The Reverend, half past two, with a bag. The bag moved. I've written it d
 firth: I heard it. Two men in the vestibule at Harrow. One of them said, "Not again, Lionel." Then the whistle, and then only one pair of feet. {do set firth_heard}
 >> flatter | ask: You ought to be doing my job.
 firth: I'd be dreadful. I always want it to be the nice one. {tell smile_late}
+> ask plot | If this were one of yours, who'd it be?
+firth: The one who's too tidy. {tell smile_late} Real people have a sock hanging out. Look down the corridor, darling. Ten of those berths are a disgrace. {jot r_bed}
+> ask harrow | You heard two men at Harrow.
+firth: One of them was tired, and one of them was *reasonable*. {tell breath_hold} I always worry about the reasonable one.
+silas: Did either of them get off?
+firth: I heard the steps go down. I didn't hear the steps go *away*.
+> ask smell | Anything else you'd put in a book?
+firth: Burning wool. About three. I thought, somebody's dropped a cigar on a bishop. {tell eyes_away}
 > fallback charm
 firth: Oh, that's good. Say it again, I'll use it.
 > fallback provoke
@@ -133,6 +153,12 @@ tweedy: I only saw the uniform. That's a dreadful thing to say about a man, isn'
 tweedy: He whistled, though. Through his teeth. "Abide With Me". Rather flat. {do set tweedy_tune}
 > ask whistle | Listen to Mr Lane for a moment. | when: tweedy_tune; believe:conductor
 tweedy: ... Oh, my goodness. That's flat. {do set tweedy_ident} {tell breath_hold}
+> ask conf | Do people tell you things, on trains?
+tweedy: Constantly. It's the collar. A man told me at Brannock that he'd stolen a bridge. {tell smile_late}
+silas: And last night?
+tweedy: I nearly had one. The conductor stood by my door for some time. I could see his boots. {tell breath_hold} I ought to have opened it, oughtn't I?
+> ask wash | You said he was black as your hat.
+tweedy: To the elbows. I offered him my flannel. He said he'd wash at the end of the line. {tell eyes_away} He said it rather as one might in a hymn.
 > fallback charm
 tweedy: Bless you.
 > fallback provoke
@@ -164,6 +190,12 @@ jem: Bram? Went off at Harrow, didn't he? He'd usually shout up. He's got a daug
 > ask know_strake | Can you see Strake here now? | when: believe:conductor
 jem: No, he'll be... Hang on. {tell lean_forward}
 jem: What's he doing in a *hat*? {do set jem_ident}
+> ask dig | How do you take coal off a tender?
+jem: From the front, working back. You end up with a hole. {tell lean_forward} You'd never end up with a *heap*. Who's been making a heap? {jot r_coal}
+> ask strake_j | What's Strake like?
+jem: All right. Keeps himself nice. He's always got a few bob at the end of the week, for a conductor. {tell eyes_away} Buys his round. You don't ask, do you?
+> ask daughter | When's Oakes's daughter's wedding?
+jem: Saturday week. We've had a whip-round. It's a clock. {tell swallow} It's in my locker. He doesn't know.
 > fallback charm
 jem: You want to stand on that side, it's warmer.
 > fallback provoke
@@ -187,6 +219,10 @@ inez: They all want their breakfast. So do I.
 inez: Everyone's cross. One of them's helping. He told a porter where to put the steps.
 > ask end | I want all of them where I can see them.
 inez: Station bell, on the lamp post. Ring it and they'll stand still. They think it means something.
+> ask names | Have you got all eleven names?
+inez: Ten of them gave me an address. One of them gave me the name of a *street*. {tell eyes_away} Lane. You'd think he'd read it off something.
+> ask company | What does the railway say?
+inez: That both conductors signed on and nobody's signed off. They'd like to know who's going to pay for the overtime.
 > fallback charm
 inez: Mind the gap.
 > fallback provoke

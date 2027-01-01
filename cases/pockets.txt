@@ -64,6 +64,12 @@ silas: (She writes for a long while.) {narr}
 silas: ("Tram 9, the Friday. She'd left it in a hurry. She came in on the Saturday to ask, and I was at lunch. I've been in at lunch ever since.") {narr} {do set fray_della}
 > ask court | Would you say it to a room, if they'd wait while you wrote? | when: believe:clerk
 silas: (She thinks about it. She puts on her hat.) {narr} {do set fray_witness}
+> ask lost | What do people lose the most?
+silas: (She writes: "Umbrellas. Gloves, left. Teeth, more than you'd think." She thinks, and adds: "Nobody ever comes in for the teeth.") {narr}
+> ask write | You've written down everything they say.
+silas: (She writes: "Not everything." She turns the label over. "I let them keep the ones that were only sad.") {narr}
+> ask after_f | What'll you do when this is over?
+silas: (She writes: "Saturday I am having lunch with a person." She reads it through, and underlines nothing. She's gone pink.) {narr}
 > fallback charm
 silas: (She writes: "You'd be surprised how often I hear that one. It's about Tuesdays.") {narr}
 > fallback provoke
@@ -92,6 +98,12 @@ dray: The last. The rest are sorry. That one's only *tidy*. And it's in inverted
 dray: I lose a glove most weeks. {tell smile_late} One has to talk to somebody.
 silas: She doesn't talk.
 dray: No. It's very restful. {tell eyes_away} She has a beautiful g.
+> ask latin | What would you give the fifth one, out of ten?
+dray: For composition? Nine. {tell eyes_away} One could carve it. That's what's wrong with it. Nobody grieves in two clauses.
+> ask reason | Why did you bring it in, and not just take the coat?
+dray: Somebody had gone to a great deal of trouble to hand me a piece of homework. {tell smile_late} It'd have been rude not to do it.
+> ask brother_d | There's an Augustin Dray in the laundry trade.
+dray: My brother. We don't speak. He took my good umbrella in 1919. {tell eyes_away} I daresay it's on one of these shelves.
 > fallback charm
 dray: Bene dictum.
 > fallback provoke
@@ -123,6 +135,12 @@ nan: One and nine. It's the boy's shoes. I've wrote it all down, I'm going to pu
 nan: One and nine, Sundays. Mr Gage knew. He said he'd not seen anything, and he'd not see it till Christmas. {do set nan_fare}
 > ask brakes | Is there anything wrong with the 14? | when: note:t_memo
 nan: She doesn't stop. She sort of *considers* it. I told Mr Thorne. He said new blocks went on in August. {tell lean_forward} {do set nan_brakes}
+> ask last_day | When did you last see Gage?
+nan: The eighth. He'd got a pencil and he was lying under my tram, in his good coat. He said, "Nan, who signs for these?" {tell breath_hold}
+> ask depot | Who's up at the depot at that hour?
+nan: The Super, and the cat. The Super stops on, end of the month. To do his "figures". {tell eyes_away}
+> ask scared | Are you frightened of the 14?
+nan: There's a hill, love. There's a school at the bottom of it. {tell lean_forward} I ring the bell from the top.
 > fallback charm
 nan: Fares, please.
 > fallback provoke
@@ -158,6 +176,18 @@ thorne: I do. They were fitted in August. {tell eyes_away} {lie .7} It's all in 
 thorne: By whom? There was nobody there. I *looked*. {tell breath_hold}
 silas: Looked where?
 thorne: In the... I sat under the clock and there wasn't a soul. {tell lean_back} One's allowed to *practise*, isn't one? One's allowed to be nervous? {do set thorne_told}
+> ask funeral_t | Did you go to his funeral?
+thorne: I gave the address. It was very well received. {tell smile_late}
+silas: What did you say?
+thorne: That he missed his... I spoke of his service. {tell breath_hold}
+> ask waiting | Do you use the waiting room?
+thorne: I have an office. {tell eyes_away} {lie .6}
+silas: It's draughty down there, they say. Under the clock.
+thorne: I find it quiet. I'd *imagine* it's quiet. {tell swallow}
+> ask sums | Brake blocks for thirty-one trams. What does that come to?
+thorne: I couldn't tell you offhand. {lie .9}
+silas: Roughly.
+thorne: Four hundred and eighteen pounds, eleven shillings. {tell hand_still} Roughly.
 > fallback charm
 thorne: Put it in writing to the Company.
 > fallback provoke
@@ -188,6 +218,8 @@ inez: I handed in a glove here in March. She's still got it. She's *mended* it.
 inez: Four of them made me feel sorry. One of them made me feel I was being told something.
 > ask end | I want everybody in here, and I want them quiet.
 inez: Bell on the counter. She rings it when a thing's been claimed.
+> ask why_back | Why'd you never fetch the glove?
+inez: I like knowing where it is. {tell smile_late}
 > fallback charm
 inez: I'll put you on a shelf.
 > fallback provoke

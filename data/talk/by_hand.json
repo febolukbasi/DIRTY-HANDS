@@ -86,6 +86,39 @@
       ]
      }
     ]
+   },
+   {
+    "id": "worst",
+    "ask": "What's the saddest thing you've opened?",
+    "lines": [
+     {
+      "t": "hettie: A birthday card, with a shilling in it, to a boy at an address that had been a hole since the spring. I sent the shilling on. I don't know who to. I just picked somebody.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "six",
+    "ask": "How would you choose who to send a thing like that to?",
+    "lines": [
+     {
+      "t": "hettie: You'd want to know who'd held it. I should think it'd be written down somewhere. People who share things out generally do a list.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "which",
+    "ask": "Only one of them was real.",
+    "when": "hettie_told",
+    "lines": [
+     {
+      "t": "hettie: I did think about that. I put the six in a row and I shut my eyes.",
+      "tell": "swallow"
+     },
+     "silas: Who got it?",
+     "hettie: I didn't look. I thought, let them all wonder."
+    ]
    }
   ],
   "fallback": {
@@ -220,6 +253,47 @@
       ]
      }
     ]
+   },
+   {
+    "id": "nineteen",
+    "ask": "Nineteen years, and never an error.",
+    "lines": [
+     {
+      "t": "ledbetter: Not one. Everything that's gone out has been signed for.",
+      "tell": "smile_late"
+     },
+     "silas: By whom?",
+     {
+      "t": "ledbetter: By... the recipient. In his usual manner.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "fridays",
+    "ask": "He comes in every Friday?",
+    "lines": [
+     {
+      "t": "ledbetter: Like clockwork. Same time, same window. Same expression.",
+      "tell": "eyes_away",
+      "lie": 0.5
+     },
+     "silas: In the snow, in '33? They shut the trams.",
+     {
+      "t": "ledbetter: He's a very determined man.",
+      "lie": 0.9
+     }
+    ]
+   },
+   {
+    "id": "cleaner",
+    "ask": "Who cleans in here?",
+    "lines": [
+     {
+      "t": "ledbetter: Some woman. I've never spoken to her. She's moved my ruler, I know that.",
+      "tell": "lean_back"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -349,6 +423,36 @@
       "tell": "swallow"
      }
     ]
+   },
+   {
+    "id": "others_p",
+    "ask": "There are six of you.",
+    "lines": [
+     {
+      "t": "pym: There were only the three. Then the undertaker had to be squared, and his brother-in-law, and the man who does the stones. That's why he never got one. We'd paid the man not to.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "room_p",
+    "ask": "What's in his room now?",
+    "lines": [
+     {
+      "t": "pym: His cap. His other pipe. I change the sheets. I've never let it. I'm not a *monster*.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "sister_p",
+    "ask": "Did he have any family?",
+    "lines": [
+     {
+      "t": "pym: There was a sister. He'd a picture. I meant to write. But you'd have to say when, wouldn't you? You'd have to put a date.",
+      "tell": "breath_hold"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -448,6 +552,31 @@
       "tell": "breath_hold"
      }
     ]
+   },
+   {
+    "id": "take",
+    "ask": "How does a hand get taken off?",
+    "lines": [
+     {
+      "t": "nunn: With a saw and a steady nerve. Not mine. I was asked. I said there are limits.",
+      "tell": "smile_late"
+     },
+     "silas: What were they?",
+     {
+      "t": "nunn: Ten shillings.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "patients",
+    "ask": "What do your patients think of you?",
+    "lines": [
+     {
+      "t": "nunn: The living ones are devoted. I've only the one complaint, and he's never made it.",
+      "tell": "eyes_away"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -502,6 +631,16 @@
     "ask": "I want to give it back to whoever it belongs to.",
     "lines": [
      "inez: The counter bell. Ring it. They work for the Crown, they'll come."
+    ]
+   },
+   {
+    "id": "labels_i",
+    "ask": "Anything on the parcels?",
+    "lines": [
+     {
+      "t": "inez: Same post office, same afternoon, same knot. And whoever it was paid the right postage. To the farthing.",
+      "jot": "y_labels"
+     }
     ]
    }
   ],

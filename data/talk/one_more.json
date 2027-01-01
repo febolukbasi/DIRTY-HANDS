@@ -101,9 +101,9 @@
     "ask": "Who do you play draughts with?",
     "lines": [
      "hallam: Dora.",
-     "silas: Dora says she can't abide draughts.",
+     "silas: Who won last night?",
      {
-      "t": "hallam: She's a very poor loser.",
+      "t": "hallam: She did. She always... Dora did.",
       "tell": "eyes_away",
       "lie": 0.8
      }

@@ -56,6 +56,12 @@ bream: The usher fetched it. It's there on the table. I've not touched it. I've 
 bream: Not guilty. They've been very patient with me. Mrs Ransome's got a roast in.
 >> silence
 bream: It's eleven to one. I've never been the one before. {tell breath_hold}
+> ask room_j | What's it been like, in there?
+bream: Mr Cole wants his bus, Mrs Ransome wants her oven. There's a young lady who's been crying on and off, and nobody's asked her which way.
+> ask found | When did you know it was yours?
+bream: The minute she unwrapped it. Thursday. {tell swallow} I told myself there's a lot of knives. I told myself that all night, and then all the next day. I'm not proud of how long it took.
+> ask accuse | You do know that they'll think it was you?
+bream: I thought of that. {tell hand_still} I thought, well, I've had my go. She's twenty-two.
 > fallback charm
 bream: That's kind. Would you like half a biscuit?
 > fallback provoke
@@ -88,6 +94,12 @@ ransome: I think it's Friday.
 ransome: ... I know they do. I can read. Why d'you suppose I keep talking about the beef? {tell swallow}
 > ask unwrap | When did you first see the knife?
 ransome: Thursday. After lunch. Three days of "the weapon, the weapon", and out comes a thing for fish. {jot e_ransome}
+> ask bream_r | What do you think of Mr Bream?
+ransome: He brought a cushion the first day. By Wednesday he'd given it to me. {tell eyes_away} I could *throttle* him.
+> ask judge_r | And the judge?
+ransome: Asleep from two till quarter past. He does it with his eyes open. You can tell by the eyebrows.
+> ask change | If you voted again now?
+ransome: ... Ask me when I've seen his face when he hears it. {tell lean_forward} Mr Rusk's. I'd know. I've raised five.
 > fallback charm
 ransome: Save it for the gravy.
 > fallback provoke
@@ -118,6 +130,12 @@ dolly: To say sorry. He said juries like it. I said, but I'm not. He said, well,
 > ask wig | Did you ever see the gentleman? | when: note:e_dolly
 dolly: Only from the back stairs. I know his cough. He'd do two little ones, like a car that won't start.
 dolly: Mr Rusk does that. {tell breath_hold} ... Lots of people do that. Don't they? {do set dolly_cough}
+> ask mott_d | What was Mott like?
+dolly: He remembered everybody's birthday. {tell eyes_away} He'd write it in the book, next to what they owed.
+> ask knife_d | Had you ever seen that knife before?
+dolly: Only in him. {tell swallow} It was such a *nice* knife. I thought, somebody's going to be wanting that back.
+> ask after_d | What'll you do, if they let you go?
+dolly: Get my umbrella. It's Exhibit C.
 > fallback charm
 dolly: You're the first one who's sat down.
 > fallback provoke
@@ -151,6 +169,18 @@ rusk: Was it Tuesday? They run together. {tell eyes_away} {do set rusk_tuesday}
 rusk: He'll find mine, naturally. I handled it on the *Thursday*, when they... {tell breath_hold}
 silas: They kept the wrapping from May, Mr Rusk. Mr Bream's parcel.
 rusk: ... I should like to sit down. In that chair, I think. I never have. {tell lean_back} {do set rusk_broke}
+> ask fee | Who's paying you for this?
+rusk: Nobody. I asked for it. {tell smile_late} One likes to give something back.
+silas: You asked to defend her.
+rusk: I read about it. I was moved. {lie .6} {tell eyes_away}
+> ask losing | They say you're losing this one.
+rusk: The evidence is losing it. I'm merely standing next to it. {tell lean_back}
+silas: You were winning on Tuesday.
+rusk: Was I? One peaks. {tell swallow}
+> ask watch_r | What's the time, Mr Rusk?
+rusk: It's... (His hand goes to his waistcoat, and there's no chain on it.) About five, I imagine. {tell hand_still}
+silas: Is it being mended?
+rusk: It's with a friend.
 > fallback charm
 rusk: Save it for the bench.
 > fallback provoke
@@ -211,6 +241,10 @@ inez: The judge has given us till supper. He's having it sent in.
 inez: Either he's a murderer who couldn't sit still, or he's the only honest man in the building. They look the same from the back.
 > ask end | I want to reopen it. Tonight, in there.
 inez: Bang the gavel. I'll fetch the judge. He'll be livid, he's on the soup.
+> ask police | Did we get this one wrong?
+inez: We found a girl with blood up to the elbow, next to a dead man. {tell eyes_away} I signed it. So I'd like to know before supper, if it's all the same to you.
+> ask kept_e | Who knew what the knife looked like, before Thursday?
+inez: The constable who wrapped it. And whoever stuck it in. Nobody else. That's what the wax is *for*.
 > fallback charm
 inez: Contempt of court, that.
 > fallback provoke

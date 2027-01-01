@@ -61,6 +61,14 @@ hettie: Seven Christmases. Just a card, and the thumb. I thought he'd got shy.
 hettie: I moved the jar to dust behind it.
 > ask why | Why send them back? Why not the police? | when: hettie_told
 hettie: I didn't want them arrested. I wanted them to open something. {do set hettie_why}
+> ask worst | What's the saddest thing you've opened?
+hettie: A birthday card, with a shilling in it, to a boy at an address that had been a hole since the spring. {tell eyes_away} I sent the shilling on. I don't know who to. I just picked somebody.
+> ask six | How would you choose who to send a thing like that to?
+hettie: You'd want to know who'd held it. {tell hand_still} I should think it'd be written down somewhere. People who share things out generally do a list.
+> ask which | Only one of them was real. | when: hettie_told
+hettie: I did think about that. I put the six in a row and I shut my eyes. {tell swallow}
+silas: Who got it?
+hettie: I didn't look. I thought, let them all wonder.
 > fallback charm
 hettie: You've a nice way with you. You'll have had practice.
 > fallback provoke
@@ -98,6 +106,16 @@ ledbetter: Stationery. {tell eyes_away} {lie .7}
 ledbetter: He can't be. {tell breath_hold}
 silas: He's asking for you by name.
 ledbetter: He can't be, he's in the... I had him in the... I *dusted* round him. I said good evening to him. Every Friday, I said good evening. {tell lean_forward} {do set led_told}
+> ask nineteen | Nineteen years, and never an error.
+ledbetter: Not one. {tell smile_late} Everything that's gone out has been signed for.
+silas: By whom?
+ledbetter: By... the recipient. In his usual manner. {tell swallow}
+> ask fridays | He comes in every Friday?
+ledbetter: Like clockwork. Same time, same window. {tell eyes_away} Same expression. {lie .5}
+silas: In the snow, in '33? They shut the trams.
+ledbetter: He's a very determined man. {lie .9}
+> ask cleaner | Who cleans in here?
+ledbetter: Some woman. I've never spoken to her. {tell lean_back} She's moved my ruler, I know that.
 > fallback charm
 ledbetter: There's a form for that.
 > fallback provoke
@@ -135,6 +153,12 @@ pym: Mine was only the one Friday. To pay for a stone. Then Crispin said, well, 
 pym: He never did get the stone.
 > ask share | What did you do with the money? | when: note:y_pym
 pym: Coal, mostly. I kept his room warm. {tell swallow} I know. I know how it sounds.
+> ask others_p | There are six of you.
+pym: There were only the three. Then the undertaker had to be squared, and his brother-in-law, and the man who does the stones. {tell swallow} That's why he never got one. We'd paid the man not to.
+> ask room_p | What's in his room now?
+pym: His cap. His other pipe. I change the sheets. {tell eyes_away} I've never let it. I'm not a *monster*.
+> ask sister_p | Did he have any family?
+pym: There was a sister. He'd a picture. I meant to write. {tell breath_hold} But you'd have to say when, wouldn't you? You'd have to put a date.
 > fallback charm
 pym: You'd make a lovely lodger.
 > fallback provoke
@@ -166,6 +190,12 @@ nunn: I did. I certified him in unchanged health. {jot y_nunn} {tell smile_late}
 nunn: One doesn't always *find* a pulse. {tell eyes_away} {lie .5}
 > ask know | You've all met before. | when: believe:stamp
 nunn: Once a year. At Christmas. We had a sherry. Nobody ever said his name. One of us would just say, "To absent friends." {do set nunn_told} {tell breath_hold}
+> ask take | How does a hand get taken off?
+nunn: With a saw and a steady nerve. Not mine. I was asked. I said there are limits. {tell smile_late}
+silas: What were they?
+nunn: Ten shillings. {tell swallow}
+> ask patients | What do your patients think of you?
+nunn: The living ones are devoted. {tell eyes_away} I've only the one complaint, and he's never made it.
 > fallback charm
 nunn: Say "ah".
 > fallback provoke
@@ -189,6 +219,8 @@ inez: The undertaker and the other two have been taken ill. Same illness. It's g
 inez: They say they've never met. They came in together, sat down together, and passed the sugar without being asked.
 > ask end | I want to give it back to whoever it belongs to.
 inez: The counter bell. Ring it. They work for the Crown, they'll come.
+> ask labels_i | Anything on the parcels?
+inez: Same post office, same afternoon, same knot. And whoever it was paid the right postage. To the farthing. {jot y_labels}
 > fallback charm
 inez: Hands off.
 > fallback provoke

@@ -104,6 +104,38 @@
       ]
      }
     ]
+   },
+   {
+    "id": "face",
+    "ask": "Who did your make-up?",
+    "lines": [
+     {
+      "t": "fipps: I did. There was a photograph in with the letter. The chin's wrong, I know it's wrong. I had to do it on a tram.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "learnt",
+    "ask": "What did they tell you about him?",
+    "lines": [
+     {
+      "t": "fipps: \"Quiet. Likes boats.\" I've built whole evenings on less.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "frightened",
+    "ask": "What would you have done, after you'd signed?",
+    "lines": [
+     {
+      "t": "fipps: There's a boat ticket. Harrow, tonight, one way. He said there'd be a man to meet me with the rest of it. At the end of the quay.",
+      "tell": "blink"
+     },
+     "silas: At night.",
+     "fipps: ... I see what you mean."
+    ]
    }
   ],
   "fallback": {
@@ -211,6 +243,36 @@
       "tell": "smile_late"
      }
     ]
+   },
+   {
+    "id": "seven",
+    "ask": "What do you do with seven years?",
+    "lines": [
+     {
+      "t": "imogen: You keep the boots by the door. Then one day you move them to dust, and you don't put them back. I was so ashamed. I put them back.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "trust_i",
+    "ask": "Did you know what was in the trust?",
+    "lines": [
+     {
+      "t": "imogen: I asked once. Mr Crake said figures were unkind to widows.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "alaric",
+    "ask": "Would he have gone sailing that night?",
+    "lines": [
+     {
+      "t": "imogen: In October? He didn't *like* sailing. He liked the boat. He used to sit in it, on the shingle, and do the crossword.",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -296,6 +358,33 @@
      {
       "t": "gwen: Since Father. He sends me a ham at Christmas. It's been getting smaller.",
       "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "boy_g",
+    "ask": "What was he like as a boy?",
+    "lines": [
+     {
+      "t": "gwen: Trusting. I sold him the same rabbit twice.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "inquest",
+    "ask": "Were you at the inquest?",
+    "lines": [
+     "gwen: Front row. Crake cried. I thought, that's funny, he didn't cry for Father, and Father *paid* him."
+    ]
+   },
+   {
+    "id": "hold",
+    "ask": "Who decided to have the funeral now?",
+    "lines": [
+     {
+      "t": "gwen: Crake. He said seven years is the law, and the coffin was a gift from the firm. I've known that firm forty years. They charge for the *stamp*.",
+      "tell": "lean_forward"
      }
     ]
    }
@@ -422,6 +511,50 @@
      },
      "fipps: ... Was that all right?"
     ]
+   },
+   {
+    "id": "coffin",
+    "ask": "You paid for the coffin.",
+    "lines": [
+     {
+      "t": "crake: A gesture.",
+      "tell": "smile_late"
+     },
+     "silas: And had it screwed down.",
+     {
+      "t": "crake: It's customary.",
+      "lie": 0.5
+     },
+     "silas: On an empty one?",
+     {
+      "t": "crake: One doesn't like a rattle.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "inquest_c",
+    "ask": "You were the last to see him.",
+    "lines": [
+     {
+      "t": "crake: It's a heavy thing to carry.",
+      "tell": "eyes_away"
+     },
+     "silas: The bearers said that."
+    ]
+   },
+   {
+    "id": "wealthy",
+    "ask": "How's the firm doing?",
+    "lines": [
+     {
+      "t": "crake: We've weathered it.",
+      "tell": "lean_back",
+      "lie": 0.6
+     },
+     "silas: Crake and Crake. Who's the other one?",
+     "crake: My father. He's been dead since the war. One keeps the name on, for confidence."
+    ]
    }
   ],
   "fallback": {
@@ -515,6 +648,23 @@
     "ask": "I'd like to say a few words.",
     "lines": [
      "inez: Lectern's free. It's that or the hymn."
+    ]
+   },
+   {
+    "id": "vicar_r",
+    "ask": "What does the vicar say?",
+    "lines": [
+     "inez: That he's never had one turn up before. He asked if it affects the fee."
+    ]
+   },
+   {
+    "id": "old_case",
+    "ask": "Who looked into it, seven years ago?",
+    "lines": [
+     {
+      "t": "inez: Nobody. There was a sworn statement from a solicitor, and it was raining.",
+      "tell": "eyes_away"
+     }
     ]
    }
   ],

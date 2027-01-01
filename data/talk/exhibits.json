@@ -56,6 +56,33 @@
       ]
      }
     }
+   },
+   {
+    "id": "room_j",
+    "ask": "What's it been like, in there?",
+    "lines": [
+     "bream: Mr Cole wants his bus, Mrs Ransome wants her oven. There's a young lady who's been crying on and off, and nobody's asked her which way."
+    ]
+   },
+   {
+    "id": "found",
+    "ask": "When did you know it was yours?",
+    "lines": [
+     {
+      "t": "bream: The minute she unwrapped it. Thursday. I told myself there's a lot of knives. I told myself that all night, and then all the next day. I'm not proud of how long it took.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "accuse",
+    "ask": "You do know that they'll think it was you?",
+    "lines": [
+     {
+      "t": "bream: I thought of that. I thought, well, I've had my go. She's twenty-two.",
+      "tell": "hand_still"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -153,6 +180,33 @@
       "jot": "e_ransome"
      }
     ]
+   },
+   {
+    "id": "bream_r",
+    "ask": "What do you think of Mr Bream?",
+    "lines": [
+     {
+      "t": "ransome: He brought a cushion the first day. By Wednesday he'd given it to me. I could *throttle* him.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "judge_r",
+    "ask": "And the judge?",
+    "lines": [
+     "ransome: Asleep from two till quarter past. He does it with his eyes open. You can tell by the eyebrows."
+    ]
+   },
+   {
+    "id": "change",
+    "ask": "If you voted again now?",
+    "lines": [
+     {
+      "t": "ransome: ... Ask me when I've seen his face when he hears it. Mr Rusk's. I'd know. I've raised five.",
+      "tell": "lean_forward"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -242,6 +296,33 @@
        "set dolly_cough"
       ]
      }
+    ]
+   },
+   {
+    "id": "mott_d",
+    "ask": "What was Mott like?",
+    "lines": [
+     {
+      "t": "dolly: He remembered everybody's birthday. He'd write it in the book, next to what they owed.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "knife_d",
+    "ask": "Had you ever seen that knife before?",
+    "lines": [
+     {
+      "t": "dolly: Only in him. It was such a *nice* knife. I thought, somebody's going to be wanting that back.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "after_d",
+    "ask": "What'll you do, if they let you go?",
+    "lines": [
+     "dolly: Get my umbrella. It's Exhibit C."
     ]
    }
   ],
@@ -356,6 +437,49 @@
        "set rusk_broke"
       ]
      }
+    ]
+   },
+   {
+    "id": "fee",
+    "ask": "Who's paying you for this?",
+    "lines": [
+     {
+      "t": "rusk: Nobody. I asked for it. One likes to give something back.",
+      "tell": "smile_late"
+     },
+     "silas: You asked to defend her.",
+     {
+      "t": "rusk: I read about it. I was moved.",
+      "lie": 0.6,
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "losing",
+    "ask": "They say you're losing this one.",
+    "lines": [
+     {
+      "t": "rusk: The evidence is losing it. I'm merely standing next to it.",
+      "tell": "lean_back"
+     },
+     "silas: You were winning on Tuesday.",
+     {
+      "t": "rusk: Was I? One peaks.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "watch_r",
+    "ask": "What's the time, Mr Rusk?",
+    "lines": [
+     {
+      "t": "rusk: It's... (His hand goes to his waistcoat, and there's no chain on it.) About five, I imagine.",
+      "tell": "hand_still"
+     },
+     "silas: Is it being mended?",
+     "rusk: It's with a friend."
     ]
    }
   ],
@@ -538,6 +662,23 @@
     "ask": "I want to reopen it. Tonight, in there.",
     "lines": [
      "inez: Bang the gavel. I'll fetch the judge. He'll be livid, he's on the soup."
+    ]
+   },
+   {
+    "id": "police",
+    "ask": "Did we get this one wrong?",
+    "lines": [
+     {
+      "t": "inez: We found a girl with blood up to the elbow, next to a dead man. I signed it. So I'd like to know before supper, if it's all the same to you.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "kept_e",
+    "ask": "Who knew what the knife looked like, before Thursday?",
+    "lines": [
+     "inez: The constable who wrapped it. And whoever stuck it in. Nobody else. That's what the wax is *for*."
     ]
    }
   ],

@@ -114,6 +114,36 @@
       ]
      }
     ]
+   },
+   {
+    "id": "lost",
+    "ask": "What do people lose the most?",
+    "lines": [
+     {
+      "t": "silas: (She writes: \"Umbrellas. Gloves, left. Teeth, more than you'd think.\" She thinks, and adds: \"Nobody ever comes in for the teeth.\")",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "write",
+    "ask": "You've written down everything they say.",
+    "lines": [
+     {
+      "t": "silas: (She writes: \"Not everything.\" She turns the label over. \"I let them keep the ones that were only sad.\")",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "after_f",
+    "ask": "What'll you do when this is over?",
+    "lines": [
+     {
+      "t": "silas: (She writes: \"Saturday I am having lunch with a person.\" She reads it through, and underlines nothing. She's gone pink.)",
+      "narr": true
+     }
+    ]
    }
   ],
   "fallback": {
@@ -211,6 +241,36 @@
      "silas: She doesn't talk.",
      {
       "t": "dray: No. It's very restful. She has a beautiful g.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "latin",
+    "ask": "What would you give the fifth one, out of ten?",
+    "lines": [
+     {
+      "t": "dray: For composition? Nine. One could carve it. That's what's wrong with it. Nobody grieves in two clauses.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "reason",
+    "ask": "Why did you bring it in, and not just take the coat?",
+    "lines": [
+     {
+      "t": "dray: Somebody had gone to a great deal of trouble to hand me a piece of homework. It'd have been rude not to do it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "brother_d",
+    "ask": "There's an Augustin Dray in the laundry trade.",
+    "lines": [
+     {
+      "t": "dray: My brother. We don't speak. He took my good umbrella in 1919. I daresay it's on one of these shelves.",
       "tell": "eyes_away"
      }
     ]
@@ -326,6 +386,36 @@
       "do": [
        "set nan_brakes"
       ]
+     }
+    ]
+   },
+   {
+    "id": "last_day",
+    "ask": "When did you last see Gage?",
+    "lines": [
+     {
+      "t": "nan: The eighth. He'd got a pencil and he was lying under my tram, in his good coat. He said, \"Nan, who signs for these?\"",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "depot",
+    "ask": "Who's up at the depot at that hour?",
+    "lines": [
+     {
+      "t": "nan: The Super, and the cat. The Super stops on, end of the month. To do his \"figures\".",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "scared",
+    "ask": "Are you frightened of the 14?",
+    "lines": [
+     {
+      "t": "nan: There's a hill, love. There's a school at the bottom of it. I ring the bell from the top.",
+      "tell": "lean_forward"
      }
     ]
    }
@@ -457,6 +547,52 @@
       ]
      }
     ]
+   },
+   {
+    "id": "funeral_t",
+    "ask": "Did you go to his funeral?",
+    "lines": [
+     {
+      "t": "thorne: I gave the address. It was very well received.",
+      "tell": "smile_late"
+     },
+     "silas: What did you say?",
+     {
+      "t": "thorne: That he missed his... I spoke of his service.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "waiting",
+    "ask": "Do you use the waiting room?",
+    "lines": [
+     {
+      "t": "thorne: I have an office.",
+      "tell": "eyes_away",
+      "lie": 0.6
+     },
+     "silas: It's draughty down there, they say. Under the clock.",
+     {
+      "t": "thorne: I find it quiet. I'd *imagine* it's quiet.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "sums",
+    "ask": "Brake blocks for thirty-one trams. What does that come to?",
+    "lines": [
+     {
+      "t": "thorne: I couldn't tell you offhand.",
+      "lie": 0.9
+     },
+     "silas: Roughly.",
+     {
+      "t": "thorne: Four hundred and eighteen pounds, eleven shillings. Roughly.",
+      "tell": "hand_still"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -544,6 +680,16 @@
     "ask": "I want everybody in here, and I want them quiet.",
     "lines": [
      "inez: Bell on the counter. She rings it when a thing's been claimed."
+    ]
+   },
+   {
+    "id": "why_back",
+    "ask": "Why'd you never fetch the glove?",
+    "lines": [
+     {
+      "t": "inez: I like knowing where it is.",
+      "tell": "smile_late"
+     }
     ]
    }
   ],

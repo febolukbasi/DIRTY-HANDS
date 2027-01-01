@@ -65,8 +65,8 @@ hallam: Loud. {tell smile_late} Edwin has his jaw. I used to think it was only t
 hallam: She's on the third volume. {tell hand_still} ... One would be. By now. If one had taken it in March. {lie .6}
 > ask chess_h | Who do you play draughts with?
 hallam: Dora.
-silas: Dora says she can't abide draughts.
-hallam: She's a very poor loser. {tell eyes_away} {lie .8}
+silas: Who won last night?
+hallam: She did. She always... {tell eyes_away} Dora did. {lie .8}
 > ask will_h | Who gets the house?
 hallam: My son believes that he does. {tell lean_forward} He's read the will. He hasn't read the *last* one. I had it witnessed by the fishmonger.
 > fallback charm
