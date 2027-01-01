@@ -21,7 +21,24 @@
    "wall": "char",
    "floor": "tile_floor",
    "ceil": "char",
-   "open": []
+   "open": [
+    {
+     "side": "s",
+     "x": 0.9,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "d_door",
+     "x_": {
+      "name": "The darkroom door",
+      "use": {
+       "label": "Go",
+       "travel": true
+      }
+     }
+    }
+   ]
   }
  ],
  "lights": [

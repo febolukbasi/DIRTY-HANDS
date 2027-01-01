@@ -31,7 +31,11 @@
      "fill": "door",
      "id": "tower_hatch",
      "x_": {
-      "name": "The hatch"
+      "name": "The hatch",
+      "use": {
+       "label": "Go",
+       "travel": true
+      }
      }
     },
     {

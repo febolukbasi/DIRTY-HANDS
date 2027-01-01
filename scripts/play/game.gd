@@ -299,6 +299,8 @@ func conclude() -> void:
 
 
 func next_case() -> void:
+	if not ending:
+		return  # a double click on the last page
 	ending = false
 	if State.replaying():
 		State.end_replay()

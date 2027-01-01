@@ -24,6 +24,22 @@
    "dado": "wood_mid",
    "open": [
     {
+     "side": "s",
+     "x": -1.6,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "v_door",
+     "x_": {
+      "name": "The kitchen door",
+      "use": {
+       "label": "Leave",
+       "travel": true
+      }
+     }
+    },
+    {
      "side": "n",
      "x": 1.6,
      "w": 1.3,

@@ -32,6 +32,10 @@
      "id": "church_door",
      "x_": {
       "name": "The church door",
+      "use": {
+       "label": "Go",
+       "travel": true
+      },
       "look": "It hasn't been forced. It hasn't been touched. The key's on its nail in the porch, where everybody knows it is."
      }
     },

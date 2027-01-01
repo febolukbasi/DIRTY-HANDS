@@ -22,7 +22,24 @@
    "floor": "floor_wood",
    "ceil": "plaster_cream",
    "dado": "wood_dark",
-   "open": []
+   "open": [
+    {
+     "side": "s",
+     "x": -2.6,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "h_door",
+     "x_": {
+      "name": "The staff door",
+      "use": {
+       "label": "Go",
+       "travel": true
+      }
+     }
+    }
+   ]
   }
  ],
  "lights": [
@@ -228,6 +245,31 @@
     3.4
    ],
    "rot": 180.0
+  },
+  {
+   "m": "side_table",
+   "at": [
+    -4.3,
+    0.0,
+    3.9
+   ]
+  },
+  {
+   "m": "bell_counter",
+   "at": [
+    -4.3,
+    0.61,
+    3.9
+   ],
+   "id": "closebell",
+   "x": {
+    "name": "The closing bell",
+    "look": "Beddoe rings it at six, and everyone who can goes home.",
+    "use": {
+     "label": "Ring it, and shut the doors on all of them",
+     "hearing": true
+    }
+   }
   },
   {
    "m": "d_gas_bracket",

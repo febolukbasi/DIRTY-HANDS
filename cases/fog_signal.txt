@@ -6,6 +6,7 @@ title: Fog Signal
 subtitle: The Teeth, and two churches
 clock: 06:40
 start: wreck_shore
+begin: set at_shore
 card: The Marianne Clay came in on the tide in fog, with a pilot who has taken four hundred ships through that channel, and put her on the Teeth. Nine men are dead. The pilot says she followed the bell, and the bell was where it has always been.
 @travel
 shore | The Teeth, the shingle below the point | when: !at_shore | do: time 8; set at_shore; clear at_judes; clear at_brannock; goto wreck_shore | say: Down the cliff path. You can hear them working before you can see them.
@@ -260,6 +261,10 @@ ledger 8.0,0.9,-3.2 rot=-40 id=tuglog
  open Read this morning | note f_tug
  d 0.06,0,0.03,0.12 note f_claim
 barrel 8.0,0,-3.2
+signpost 2.6,0,7.2 rot=180 id=shore_sign
+ name A signpost
+ look The cliff path. Two churches, two miles apart, and the sign points to them both without an opinion.
+ travel Go
 person dowd stand -1.8,3.0 yaw=10
  hand_r Her hands are steady, which is the worst thing about her.
  head She's looking out at the ship, and she has not stopped since I got here.
@@ -282,6 +287,7 @@ env sky=#9aa4ac ambient=#5e6058 ambient_energy=0.55 fog=0.02 fog_color=#b0aa94 e
 room 0,0 7.0x9.0 h=6.5 wall=stone_wet floor=tile_floor ceil=wood_dark
 open s 0 fill=door id=church_door
  name The church door
+ travel Go
  look It hasn't been forced. It hasn't been touched. The key's on its nail in the porch, where everybody knows it is.
 open e 2.4 fill=window_tall
 lamp 0,4.4,0 e=2.8 r=10 c=#e8e0c8
@@ -328,6 +334,7 @@ env sky=#9aa4ac ambient=#56544c ambient_energy=0.5 fog=0.02 fog_color=#a89c80 ex
 room 0,0 4.4x4.4 h=4.0 wall=stone_wet floor=floor_wood ceil=wood_dark
 open s 0 fill=door id=tower_hatch
  name The hatch
+ travel Go
 open n 1.4 fill=window_painted
 lamp 0,3.2,0 e=2.4 r=7 c=#e8dcc0
 big_bell 0,0,-0.9 id=bell

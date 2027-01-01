@@ -824,6 +824,7 @@ func hub() -> void:
 
 ## Any case built from cases/*.txt: every room loads, every object and person answers.
 func tour(id: String) -> void:
+	await finish(id)
 	State.new_game()
 	g.pages.close()
 	g.start_case(id)
@@ -971,6 +972,55 @@ func _home_of(note: String) -> String:
 		if (DB.cases[c].get("notes", {}) as Dictionary).has(note):
 			return c
 	return State.data.case_id
+
+
+## Everything known, every true thing worked out on the page, the right name given, and out the other side. By the buttons.
+func finish(id: String) -> void:
+	var c: Dictionary = DB.cases[id]
+	if not c.has("hearing"):
+		return
+	State.new_game()
+	g.pages.close()
+	g.start_case(id)
+	await until(walking, id)
+	for n: String in c["notes"]:
+		State.data.write_note(n)
+	for d: Dictionary in c["conclusions"]:
+		if not d.get("true", false):
+			continue
+		g.notebook.open()
+		for n: String in d["from"]:
+			g.notebook._tick(n)
+		await frames(1)
+		await click(g.notebook.right, d["statement"])
+		ok(State.data.believes(d["id"]), "%s: worked out: %s" % [id, d["id"]])
+		g.notebook.close()
+		await frames(1)
+	var h: Dictionary = c["hearing"]
+	if State.data.scene_id != h["scene"]:
+		g.enter(h["scene"])
+		await until(func() -> bool: return walking() and State.data.scene_id == h["scene"], "where it ends")
+	var bell: Prop = g.builder.props.values().filter(func(p: Prop) -> bool: return p.info.get("use", {}).get("hearing", false))[0]
+	ok(bell.visible, "%s: the thing that ends it is there" % id)
+	g.hands.pick(bell)
+	await frames(3)
+	await click(g.hands.list, bell.info["use"]["label"])
+	var who: String = (h["charge"] as Dictionary).keys().filter(func(k: String) -> bool: return k != "*")[0]
+	for a: Array in h["accusable"]:
+		if a[0] == who:
+			await click(g.pages.body, a[1])
+	for e: Dictionary in g.pages.court.available():
+		if not g.pages.court.is_tainted(e["id"]):
+			await click(g.pages.body, e["name"])
+	await click(g.pages.body, g.pages._word("done", "That's the case"))
+	for i: int in 400:
+		if State.data.scene_id != h["scene"] and walking():
+			break
+		if g.pages.root.visible and not buttons(g.pages.body).is_empty():
+			buttons(g.pages.body)[0].pressed.emit()
+		await frames(5)
+	ok(State.data.outcomes.get(id, "") == h["charge"][who]["held"], "%s: proved, by hand: %s" % [id, State.data.outcomes.get(id, "")])
+	ok(walking(), "%s: and life goes on, in %s" % [id, State.data.scene_id])
 
 
 func _belongs(s: String, id: String) -> bool:

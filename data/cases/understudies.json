@@ -199,6 +199,11 @@
  "title": "Understudies' Night",
  "subtitle": "Bevin's Waxworks, Lantern Street",
  "clock": "10:10",
+ "begin": [
+  "add nerve_bevin 9",
+  "add nerve_teague 7",
+  "set at_hall"
+ ],
  "card": "Bevin's unveiled a new tableau on Thursday: a man in a chair, murdered, under a card reading A RECENT AND TERRIBLE CRIME. Nobody has reported the crime. Nobody has reported the man.",
  "start_scene": "wax_hall",
  "recon": {
@@ -664,9 +669,5 @@
    "lie": "Lie, in a room with a waxwork of it"
   },
   "in_place": true
- },
- "begin": [
-  "add nerve_bevin 9",
-  "add nerve_teague 7"
- ]
+ }
 }

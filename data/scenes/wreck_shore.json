@@ -381,6 +381,24 @@
     0.0,
     -3.2
    ]
+  },
+  {
+   "m": "signpost",
+   "at": [
+    2.6,
+    0.0,
+    7.2
+   ],
+   "rot": 180.0,
+   "id": "shore_sign",
+   "x": {
+    "name": "A signpost",
+    "look": "The cliff path. Two churches, two miles apart, and the sign points to them both without an opinion.",
+    "use": {
+     "label": "Go",
+     "travel": true
+    }
+   }
   }
  ],
  "people": [

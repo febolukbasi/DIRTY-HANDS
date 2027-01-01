@@ -5,6 +5,7 @@ title: Understudies' Night
 subtitle: Bevin's Waxworks, Lantern Street
 clock: 10:10
 start: wax_hall
+begin: set at_hall
 card: Bevin's unveiled a new tableau on Thursday: a man in a chair, murdered, under a card reading A RECENT AND TERRIBLE CRIME. Nobody has reported the crime. Nobody has reported the man.
 @notes
 u_figure: The new figure: a man of fifty in a brown suit, in a chair, with his head back. The modelling is extraordinary. The face is nobody the Yard has on a list.
@@ -262,6 +263,9 @@ spawn 0,4.4,0
 enter silas: Gas light, forty people shuffling, and at the end of it a man in a chair with his head back, done so well that nobody is talking.
 env sky=#6a6a72 ambient=#70665a ambient_energy=0.95 fog=0.02 fog_color=#b4a894 exposure=1.1
 room 0,0 10x12 h=4.2 wall=wallpaper_red floor=floor_wood ceil=plaster_cream dado=wood_dark
+open s -2.6 fill=door id=h_door
+ name The staff door
+ travel Go
 lamp 0,3.6,0 e=3.4 r=13 c=#ffd49a
 lamp -2.6,2.2,-3.6 e=1.8 r=5 c=#ffc888
 lamp 2.6,2.2,-3.6 e=1.8 r=5 c=#ffc888
@@ -288,6 +292,11 @@ pedestal 3.2,0,-1.0 rot=-40
 pedestal -3.2,0,0.8
 d_notices -4.9,1.8,2.6 rot=90
 bench_row 0,0,3.4 rot=180
+side_table -4.3,0,3.9
+bell_counter -4.3,0.61,3.9 id=closebell
+ name The closing bell
+ look Beddoe rings it at six, and everyone who can goes home.
+ hearing Ring it, and shut the doors on all of them
 d_gas_bracket 4.9,2.2,0.4 rot=-90
 d_gas_bracket -4.9,2.2,0.4 rot=90
 person goss clasp -2.0,-2.6 yaw=-30
@@ -311,6 +320,9 @@ spawn 0,3.2,0
 enter silas: Whitewashed brick, forty bodies with no faces, and a cold that comes up through the boots. It is the room in the photograph. It was always going to be.
 env sky=#5a606a ambient=#555048 ambient_energy=0.5 fog=0.02 fog_color=#8c8678 exposure=1.0
 room 0,0 7.0x8.0 h=3.0 wall=tile_white floor=stone_wet ceil=wood_dark
+open s -1.8 fill=door id=c_door
+ name The cellar door
+ travel Go
 lamp 0,2.6,0 e=2.2 r=8 c=#e8dcc0
 lamp -2.0,1.6,-2.6 e=1.4 r=4
 shelf_blanks -3.3,0,-1.0 rot=90
@@ -350,6 +362,9 @@ spawn -1.0,2.0,-15
 enter silas: Red light, four trays, and a smell that gets into your mouth. A careful man works here, and he has been working very hard at nothing.
 env sky=#3a2a2a ambient=#6a3a34 ambient_energy=0.5 fog=0.015 fog_color=#6a3630 exposure=1.05
 room 0,0 4.6x5.0 h=2.8 wall=char floor=tile_floor ceil=char
+open s 0.9 fill=door id=d_door
+ name The darkroom door
+ travel Go
 lamp 0,2.4,0 e=2.6 r=7 c=#ff6a5a
 lamp -1.4,1.5,-1.8 e=1.0 r=3 c=#ff8a6a
 dev_trays 0,0,-1.8 rot=0 id=trays

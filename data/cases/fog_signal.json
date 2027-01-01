@@ -203,6 +203,11 @@
  "title": "Fog Signal",
  "subtitle": "The Teeth, and two churches",
  "clock": "06:40",
+ "begin": [
+  "add nerve_crisp 8",
+  "add nerve_dowd 10",
+  "set at_shore"
+ ],
  "card": "The Marianne Clay came in on the tide in fog, with a pilot who has taken four hundred ships through that channel, and put her on the Teeth. Nine men are dead. The pilot says she followed the bell, and the bell was where it has always been.",
  "start_scene": "wreck_shore",
  "recon": {
@@ -674,9 +679,5 @@
    "lie": "Lie, in a church"
   },
   "in_place": true
- },
- "begin": [
-  "add nerve_crisp 8",
-  "add nerve_dowd 10"
- ]
+ }
 }

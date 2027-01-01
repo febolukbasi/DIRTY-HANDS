@@ -21,7 +21,24 @@
    "wall": "tile_white",
    "floor": "stone_wet",
    "ceil": "wood_dark",
-   "open": []
+   "open": [
+    {
+     "side": "s",
+     "x": -1.8,
+     "w": 1.0,
+     "h": 2.1,
+     "y": 0,
+     "fill": "door",
+     "id": "c_door",
+     "x_": {
+      "name": "The cellar door",
+      "use": {
+       "label": "Go",
+       "travel": true
+      }
+     }
+    }
+   ]
   }
  ],
  "lights": [

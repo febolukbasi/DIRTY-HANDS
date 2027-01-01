@@ -21,6 +21,7 @@ func _ready() -> void:
 		play(id)
 	saves()
 	opens()
+	ways()
 	replay()
 	witnesses()
 	asks()
@@ -171,6 +172,22 @@ func confession() -> void:
 ## Anything that waits for something from another case can't be seen from inside this one.
 func _offer(d: Dictionary, what: String) -> void:
 	ok(Bot.offered.has(what) or Array(BY_HAND).any(func(x: String) -> bool: return what == "house_arrest " + x) or "k_" in JSON.stringify(d.get("when")), "nobody's ever offered: " + what)
+
+
+## A case in more than one place has a way out of each, and something that ends it where it ends.
+func ways() -> void:
+	for id: String in DB.cases:
+		var c: Dictionary = DB.cases[id]
+		var at: Array = [c["start_scene"]]
+		for t: Dictionary in c.get("travel", []):
+			for e: String in t["do"]:
+				if e.begins_with("goto "):
+					at.append(e.substr(5))
+		for s: String in at:
+			if at.size() > 1 and DB.scenes.has(s) and s != "court":
+				ok('"travel":true' in JSON.stringify(DB.scenes[s]), "%s: a way out of %s" % [id, s])
+		if c.has("hearing"):
+			ok('"hearing":true' in JSON.stringify(DB.scenes[c["hearing"].get("scene", "court")]), "%s: something to end it with" % id)
 
 
 ## Whatever you open shows you something.

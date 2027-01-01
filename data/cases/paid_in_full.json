@@ -183,6 +183,12 @@
  "title": "Paid in Full",
  "subtitle": "Quirk's, on Saltmarket Row",
  "clock": "08:50",
+ "begin": [
+  "add nerve_ashby 9",
+  "add nerve_verrall 7",
+  "add nerve_tench 11",
+  "set at_shop"
+ ],
  "card": "Absalom Quirk, moneylender, was killed in his back room on Friday night. By Saturday morning every debt in his book had been paid in full, in coppers and silver, by somebody who would not give a name.",
  "start_scene": "quirk_office",
  "recon": {
@@ -646,10 +652,5 @@
    "lie": "Lie, with the money still counted behind you"
   },
   "in_place": true
- },
- "begin": [
-  "add nerve_ashby 9",
-  "add nerve_verrall 7",
-  "add nerve_tench 11"
- ]
+ }
 }
