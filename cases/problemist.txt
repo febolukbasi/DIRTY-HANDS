@@ -96,6 +96,22 @@ pike: (His hand comes down flat on the board. All the pieces jump.) {narr}
 pike: It *does* count. You sat down. You had the white. If you sit down and you play then it *counts*. {tell shoulders_up} They all wrote it down in the end. {do set pike_snapped}
 silas: Who did?
 pike: ... I'll get a cloth. {tell eyes_away}
+> ask tea_p | What's the secret of a good cup of tea?
+pike: Remembering. {tell smile_late} Anybody can boil a kettle. But if you put it down by somebody's elbow, and it's right, and they don't have to *look*... {tell breath_hold}
+silas: They don't look.
+pike: No, sir. That's how you know that it's right.
+> ask learn | Who taught you to play?
+pike: I had it out of a library book. I never had anyone to play with, so I'd turn the board round. {tell eyes_away} I used to lose quite a lot.
+> ask best_p | What was your best game? | when: note:pr_struck / pike_plays / chess_played
+pike: I've got it here. {tell lean_forward} (He takes it out of his inside pocket. It's been folded so often that it's come apart into four.) {narr}
+pike: That's Dr Ormerod's king, and it's got nowhere to go. You can see that. Anybody could see. {tell breath_hold}
+pike: My mother had it on the mantelpiece, till he crossed it out. Then she took it down. She said that she wouldn't have a *lie* up there. {do set pike_mother}
+> ask queens | Why do you always swap the queens? | when: chess_played / note:pr_sheets / note:pr_three
+pike: They go everywhere, don't they? You can't get on with anything. {tell hand_still} It's a much more *ordinary* game without them.
+> ask after_p | What do you do, when you've locked up?
+pike: I go and see people, sometimes. I take a flask. {tell smile_late}
+silas: Club people?
+pike: It's nice to see where they live. They've all got such a lot of books. {tell eyes_away} {do set pike_visits}
 > fallback charm
 pike: You're very kind. Mind, it's hot.
 > fallback provoke
@@ -143,6 +159,18 @@ ilse: Everyone. Everyone's uncle. {do set ilse_dull}
 > ask pike | Have you ever played Mr Peel?
 ilse: Norris? Once. Most people won't. He's slow. He's *so* slow. But he thanked me, and he asked me to sign his book. {tell smile_late} {do set ilse_book}
 ilse: I think it's the only time that anybody's kept one of mine.
+> ask beat_i | What's it like, being better than everyone in the room?
+ilse: Boring. Then lonely. Then it's your turn to do the washing-up. {tell eyes_away}
+> ask shaw | What did Colonel Shaw say, when you beat him?
+ilse: "Well played, my dear. I had a cold." {tell shoulders_up} Miss Crale had the sun in her eyes. It was *January*. Dr Ormerod said that he'd been letting me.
+silas: Did it bother you?
+ilse: I went home, and I wrote it down in my own book, in ink. {tell lean_forward} It did happen. I don't need them to say so. ... Most people do, though. Don't they?
+> ask slow_i | Could a slow player beat Ormerod?
+ilse: If Ormerod wasn't well. {tell breath_hold} Look at the end of it. He's putting pieces where they used to be *safe*. He isn't thinking. It's his hands that are playing.
+silas: He'd been given something.
+ilse: Then it isn't a good win. {tell eyes_away} He'll have known that. Whoever he is. That's why he had to do it again. {do set ilse_ill}
+> ask waitress | Do you like the other job?
+ilse: I've eleven tables, and I know what they'll all order, and I'm always right, and nobody writes that down either.
 > fallback charm
 ilse: I get that with the soup.
 > fallback provoke
@@ -182,6 +210,18 @@ silas: Can anyone vouch for you?
 strand: The knight. {tell eyes_away}
 > ask old | Do readers often write in?
 strand: They do nothing else. There's a drawer. They're all furious, apart from one. {tell breath_hold} He's only ever *accurate*. I find that I don't care for it. {do set strand_drawer}
+> ask vicar | You said that a vicar won the guinea.
+strand: He'd set it up with salt cellars. {tell smile_late} He wrote, "Black is no genius, but he is very *sincere*." I cut that. One doesn't contradict the front page.
+> ask crale | You knew Miss Crale?
+strand: I proposed to her. Twice. {tell swallow} By post. She sent the first one back with the spelling corrected, and to the second one she put, "Knight to king's bishop three."
+silas: What did that mean?
+strand: I've been trying to work that out for nineteen years. {tell breath_hold} I think that it only meant "your move".
+> ask tea_s | Did you ever have tea with any of them?
+strand: One doesn't *have* tea. Tea simply occurs. {tell lean_back} There's a cup, and one drinks it, and there's another. I've no idea how it gets there.
+silas: Somebody brings it.
+strand: ... D'you know, I suppose that they must. {tell eyes_away} {do set strand_tea}
+> ask capitals | What did you make of the notes? | when: note:pr_letter
+strand: They weren't *boasting*. It's what puzzled me. {tell lean_forward} A man who's killed somebody, and he writes, "Kindly print." It's how you'd write in about a wrong score at the bowls.
 > fallback charm
 strand: I'm often told that I'm funnier in print.
 > fallback provoke
@@ -213,6 +253,18 @@ silas: Whose?
 ketter: ... D'you know, I'm not sure. {tell swallow} {do set ketter_feelings}
 > ask member | Is he a member?
 ketter: He's staff. {tell eyes_away} One doesn't like to mention it. He does ask, every Christmas.
+> ask standards | What does it take, to be a member?
+ketter: Two guineas, and a proposer. {tell lean_back} And one ought to be the sort of fellow that one wouldn't mind *losing* to.
+silas: Have you many of those?
+ketter: We're looking for one.
+> ask nights_k | Did any of them mention having a visitor?
+ketter: Rupert did, now that you say so. He'd rung me up, to put off our game. He said that he'd "got somebody coming, and it would be unkind not to." {tell breath_hold}
+silas: Unkind to whom?
+ketter: I didn't ask. {tell swallow} One didn't think that there'd be anybody. {do set ketter_rupert}
+> ask doctor_k | Was Dr Ormerod a real doctor?
+ketter: Of divinity. {tell smile_late} Dreadful player in the endgame. He always thought that something would turn up.
+> ask afraid_k | You're keeping your coat on.
+ketter: I'm board four. {tell swallow} I've been living on tinned salmon. I open it *myself*. ... Is that my cup? Who put that there?
 > fallback charm
 ketter: You'd make a decent board nine.
 > fallback provoke
@@ -245,6 +297,14 @@ inez: Then you'll have a nice time. {if chess_won}
 inez: So he'll beat you. Ask him nicely. Some of them get talkative. {if !chess_won}
 > ask end | I want them all round that board.
 inez: There's a bell on the president's table. It means that your time's up.
+> ask scene_p | How did he get in?
+inez: They let him in. All three of them. There's no lock forced, there's two chairs pulled up, and there's a fire been lit. {tell lean_forward} You don't light a fire for somebody you're frightened of.
+silas: Or for somebody you've noticed.
+inez: No. {tell eyes_away} You'd do it if you were sorry for them.
+> ask poison | What did Bunny say that it was?
+inez: Foxglove. It takes an hour or two. You go green, and you see yellow, and you can't count. {tell breath_hold} He'd have sat there and watched them lose the thread.
+> ask horse | Would you like me to teach you?
+inez: I had a go, with the desk sergeant. He beat me in four moves, and I said that I'd been thinking about my tea. {tell eyes_away} I heard myself say it.
 > fallback charm
 inez: Check.
 > fallback provoke

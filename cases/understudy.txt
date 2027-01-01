@@ -100,6 +100,26 @@ vale: Then I'd want ten minutes, for my hair. {tell smile_late} {do set vale_hel
 vale: Let him come! {tell lean_back} He might learn something. {do set vale_warned}
 > choice (I don't say anything. I look at the chair.)
 vale: What? {tell swallow} ... What is it? What's wrong with it? {do set k_left_vale}
+> ask start | How did the walk begin?
+vale: I was resting. {tell eyes_away} I'd been resting since the *spring*. And a lady outside the fish market asked me, was this where it happened? And I said, "Madam... it was a night like this."
+vale: She gave me sixpence. {tell lean_forward} She *cried*. Eleven years in the profession, and I'd never made anybody cry on purpose.
+> ask parts | What parts have you played?
+vale: Third Citizen. Second Murderer! {tell smile_late} A Voice. I was four nights as Horatio, when Dennis Orr had his tooth, and I'm told that one could hear a *pin*.
+silas: "Mr Vale's Horatio listens to the Prince as if he were waiting for a tram."
+vale: ... You've read it. {tell swallow}
+silas: I sat across from the man who wrote it. He read it out to us. {narr}
+> ask page_v | What would you put in an obituary, Mr Vale?
+vale: *Feeling!* That's what these are all missing. They're so terribly dry. {tell lean_forward} You want a "tragically". You want a "wasn't he, though?" You've got to *reach* people.
+silas: The real ones don't do that.
+vale: No. Well. {tell shoulders_up} He isn't trained.
+> ask beard | Do you wear a beard, for the tour?
+vale: For the Third House only. Grey. It's real hair. {tell smile_late} It's murder to get off, the gum gets into absolutely... {tell breath_hold} Why?
+silas: You've missed a bit.
+vale: (His hand's at his jaw before he can stop it.) {narr} {do set vale_beard}
+> ask afraid | Are you frightened of him?
+vale: Of *him*? I've been him nine times a week! {tell lean_back} One grows rather fond.
+silas: I've met people who've been in the same room as him. They were all dead. {narr}
+vale: ... Do you suppose he's ever come? On the walk? {tell worry} One would like to think that he'd come.
 > fallback charm
 vale: Were you never on the stage? The *cheekbones*.
 > fallback provoke
@@ -140,6 +160,17 @@ plumb: It went out in a cab, on Wednesday. {tell eyes_away} He said that it was 
 > ask found | You found him. | when: vale_dead
 plumb: I'd brought him his cocoa. {tell breath_hold} He was sat ever so *quiet*. In eleven years I've never known him leave a gap.
 plumb: There was his bit of typing on his knee. Somebody'd marked it. Like at school. {tell worry}
+> ask walkers | What sort of person comes on a thing like this?
+plumb: Couples. It gets them holding hands. {tell smile_late} Widows. Policemen, on their day off. And you get the quiet ones, by themselves, who know it better than he does.
+plumb: There's one who's been more than once. He always brings his cup back. Nobody ever brings their *cup* back. {tell eyes_away}
+> ask urn | How long have you been doing this?
+plumb: Eleven years. I came in to get out of the wet. He was doing his voices to four people and a dog. He was ever so bad. {tell breath_hold} And he looked up, as if I'd come specially.
+> ask quiet_p | Did Mr Vale seem different, this week?
+plumb: He was *happy*. {tell worry} He came in on Thursday, and he'd had his hair cut, and he said, "Dorothy, we're going to need more cups."
+silas: Before the papers?
+plumb: He'd brought me a bun. {tell swallow} It was ten to seven. The papers don't come till half past. {do set plumb_bun}
+> ask towels | Who designs the tea towels?
+plumb: I do. It's all in the best possible taste. There's a chair, and it says, "Wish You Were Here." {tell hand_still} ... Oh, dear. I've never read it out loud before.
 > fallback charm
 plumb: You can have a tea towel.
 > fallback provoke
@@ -174,6 +205,20 @@ silas: So does he. {do set pell_gaps}
 pell: I generally am. {tell smile_late} {do time 2}
 silas: You were wrong for the whole of it, and then he turned up and made you right.
 pell: ... I don't care for how you put that. {tell swallow}
+> ask pamphlet | What's in the pamphlet?
+pell: Eleven characteristics. {tell lean_back} He's a bachelor. He's methodical. He was unhappy at school.
+silas: That's you.
+pell: ... It's a *type*, Crane. {tell eyes_away}
+> ask knew_s | Did you know Sloane?
+pell: He reviewed my book. {tell shoulders_up} "Mr Pell has solved a great many crimes, and one hopes that some day one of them will have happened."
+silas: I laughed. I'd told myself that I wouldn't. {narr}
+pell: Yes. Everyone did that. {tell swallow}
+> ask shop_p | Have you ever been on the walk?
+pell: Professionally. {tell hand_still} {lie .4} He does a voice for me. He's made me *stout*.
+> ask why_p | Why do you do this, Pell?
+pell: Why do you?
+silas: You know why.
+pell: ... Yes. {tell breath_hold} I had a mother, and a great deal of time. It isn't the same. I do know that it isn't the same. {do set pell_mother}
 > fallback charm
 pell: You're being pleasant. What have you missed?
 > fallback provoke
@@ -207,6 +252,14 @@ inez: ... I'll put a man on the door. {tell eyes_away} He'll be stood there admi
 inez: He says that nobody went in. "Only a gentleman." {tell breath_hold} I said, what gentleman? He said, "You know. *A* gentleman."
 > ask end | I want them all in that shop.
 inez: There's a bell. It's for the start of the tour. God forgive me.
+> ask sleep_u | Did you sleep?
+inez: I came past yours at two, and your light was on. {tell eyes_away} I stood there and I thought, I'll go up. And then I thought, he'll only make me a cup of tea, and be funny at me.
+silas: I'd have been very funny.
+inez: I know. I was too tired for it.
+> ask critic | Who'd want to kill a critic?
+inez: I've got a list. It's the *telephone directory*. {tell smile_late} There's a tenor who's offered to confess. He wasn't even in the country.
+> ask press_u | How did the papers get it so fast?
+inez: Somebody rang them up. Four of them, before seven. A man's voice. They all said the same thing, that he'd got a *lovely* voice, and that he went on a bit. {tell lean_forward}
 > fallback charm
 inez: Not today.
 > fallback provoke

@@ -164,6 +164,92 @@
       ]
      }
     ]
+   },
+   {
+    "id": "average",
+    "ask": "Have you ever met an average person?",
+    "lines": [
+     {
+      "t": "loam: Oh, yes! Mr Nye, very nearly. He was a quarter of an inch out. And there was a lady in Marl who'd two and a half children. She'd one on the way.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "loam: They're the ones that I worry about. It's always got to be *somebody*, and who'd notice?",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "drawings",
+    "ask": "Who did the pictures in the leaflet?",
+    "when": {
+     "any": [
+      "note:tu_leaflet",
+      "note:tu_fig5"
+     ]
+    },
+    "lines": [
+     {
+      "t": "loam: I did. They wanted a proper artist, but he made it all so *dramatic*. It isn't, you know. They go over like a coat coming off a hook.",
+      "tell": "hand_still"
+     },
+     "silas: You've seen one?",
+     {
+      "t": "loam: ... One has to imagine it, dear.",
+      "tell": "swallow",
+      "lie": 0.6,
+      "do": [
+       "set loam_seen"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "tuesdays",
+    "ask": "Why Tuesdays?",
+    "lines": [
+     {
+      "t": "loam: Mondays are washing. Wednesdays are half-day closing. Everybody's in, on a Tuesday. More people fall on a Tuesday than on any other day. It's in the Table.",
+      "tell": "smile_late"
+     },
+     "silas: Is that why you go on Tuesdays, or is it why they fall?",
+     {
+      "t": "loam: (She thinks about it. She really does think about it.)",
+      "narr": true
+     },
+     {
+      "t": "loam: What a *good* question.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "widows",
+    "ask": "What do you say to them, when you bring the money?",
+    "lines": [
+     {
+      "t": "loam: I tell them that it was nobody's fault. It's what they want. They've been lying awake, thinking that if they'd only moved the rug.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "loam: And I can say to them, \"No, dear. It was coming. It was only ever a matter of which house.\" You should see their *faces*.",
+      "do": [
+       "set loam_faces"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "short_l",
+    "ask": "What would happen if it never came out right?",
+    "when": "loam_owing",
+    "lines": [
+     {
+      "t": "loam: Then he'd have been lying to me. The man with the book.",
+      "tell": "swallow"
+     },
+     "loam: I was *nine*. I've built rather a lot on it."
+    ]
    }
   ],
   "fallback": {
@@ -355,6 +441,55 @@
       ]
      }
     ]
+   },
+   {
+    "id": "nobody_q",
+    "ask": "When did you first think that something was wrong?",
+    "lines": [
+     {
+      "t": "quire: July. I'd a bet on, with myself. I bet that we'd be out by two. I've made that bet every month for nineteen years, and I've lost it about half of the time. That's how I know that I'm awake.",
+      "tell": "lean_forward"
+     },
+     "quire: I lost it in May, and June, and July."
+    ]
+   },
+   {
+    "id": "police_q",
+    "ask": "Why did you write to the police?",
+    "lines": [
+     {
+      "t": "quire: I told Sir Hartley first. He gave me a cigar. I said, \"Sir, it's too good,\" and he said, \"That's the *spirit*, Quire.\"",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "loam_q",
+    "ask": "Do you like Miss Loam?",
+    "lines": [
+     {
+      "t": "quire: Everybody does. She brought me soup, when I'd the influenza. She'd worked out how many days it would last. She brought exactly enough.",
+      "tell": "swallow"
+     },
+     "silas: Was she right?",
+     {
+      "t": "quire: To the *bowl*. I've been thinking about that soup.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "joke",
+    "ask": "It was a good joke. \"Will nobody oblige?\"",
+    "lines": [
+     {
+      "t": "quire: I don't make them, as a rule. I'd written it on my cuff. It's the only time that anyone's laughed, in nineteen years. And there was one person in that room who thought that I was *asking*.",
+      "tell": "worry",
+      "do": [
+       "set quire_joke"
+      ]
+     }
+    ]
    }
   ],
   "fallback": {
@@ -476,6 +611,61 @@
        "set k_bess_paid"
       ]
      }
+    ]
+   },
+   {
+    "id": "founder",
+    "ask": "Who started the Mutual?",
+    "lines": [
+     {
+      "t": "boon: My grandfather. He was hit by a cab, and he thought, there's money in this. There he is, over the clock. You can see the dent.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "leaflet_b",
+    "ask": "How many of those leaflets did you send out?",
+    "when": {
+     "any": [
+      "note:tu_leaflet",
+      "note:tu_fig5"
+     ]
+    },
+    "lines": [
+     {
+      "t": "boon: Forty thousand! It was all Petty's idea. Draw the accident, d'you see, and people won't have it.",
+      "tell": "lean_back"
+     },
+     "silas: And did they stop?",
+     {
+      "t": "boon: Went *up*, oddly enough. Right up to the line. Quire said something about it. I gave him a cigar.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "stores_b",
+    "ask": "Who signs for things from the stores?",
+    "lines": [
+     {
+      "t": "boon: Department heads. Ladders, and whatnot. Petty had three in the summer. For demonstrating. I did wonder what one demonstrates with a *ladder*. I mean, one goes up it.",
+      "tell": "eyes_away",
+      "do": [
+       "set boon_stores"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "scared",
+    "ask": "Are you an average sort of man, Sir Hartley?",
+    "lines": [
+     {
+      "t": "boon: Certainly not! ... Why? Is that bad?",
+      "tell": "shoulders_up"
+     },
+     "silas: At the moment it's very good."
     ]
    }
   ],
@@ -613,6 +803,56 @@
       ]
      }
     ]
+   },
+   {
+    "id": "mum",
+    "ask": "What was your mother like?",
+    "lines": [
+     {
+      "t": "bess: Loud. You could hear her in the next street, telling people that she wasn't one to talk.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "bess: She'd never had a day off in her life, and she'd just had her *first*. She'd taken her shoes off. She'd have been in her stockings. On that floor.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "loam_b",
+    "ask": "What did they talk about, at tea?",
+    "lines": [
+     {
+      "t": "bess: Everything. She asked Mum how tall she was. And when did she generally put the kettle on, and did she run to the door or did she walk? Mum thought that it was ever so *thorough*.",
+      "tell": "eyes_away",
+      "do": [
+       "set bess_thorough"
+      ]
+     },
+     "silas: And which was it?",
+     "bess: She ran. She always thought that it'd be good news."
+    ]
+   },
+   {
+    "id": "leaflet_t",
+    "ask": "Where did that leaflet come from?",
+    "when": "note:tu_fig5",
+    "lines": [
+     {
+      "t": "bess: Miss Loam put it up. She'd brought her own nail. She stood back and looked at it, and then she looked at the floor. I thought that she was thinking about the *lino*.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "shop_t",
+    "ask": "What sort of shop?",
+    "lines": [
+     {
+      "t": "bess: Dresses. For big women. Mum could never get anything. She used to say, \"They think that we all died in the war.\"",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -716,6 +956,54 @@
      {
       "t": "dudley: He'd got me down for fifty. She talked him up. I thought, good old girl. I didn't think anything *else*. I ought to have, oughtn't I?",
       "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "nobody_d",
+    "ask": "Would anybody have wanted to hurt him?",
+    "lines": [
+     {
+      "t": "dudley: Uncle C? He apologised to *furniture*. There was a man at the bowls club who thought that he was two different people.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "tea_d",
+    "ask": "Did he like having the insurance lady round?",
+    "lines": [
+     {
+      "t": "dudley: He'd bought a cake! He'd got the good cups down. He said, \"She's most interested in me, Dudley. She says that I'm almost exactly in the middle.\" He was *chuffed*. Nobody'd ever said that he was in the middle of anything.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "car_d",
+    "ask": "What sort of car is it?",
+    "lines": [
+     {
+      "t": "dudley: Red. It's got a horn that does two notes. I sat in it, and I thought, I'd like to take him out in this. And then I thought, oh.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "time_d",
+    "ask": "You're sure he rang at three?",
+    "when": "dudley_ladder",
+    "lines": [
+     {
+      "t": "dudley: The landlord called time on the darts, and that's at three. He said, \"I've got to go, she's washing up, and I don't know where she's putting things.\"",
+      "tell": "lean_forward"
+     },
+     "silas: She was still there.",
+     {
+      "t": "dudley: She'd just brought the ladder in.",
+      "do": [
+       "set dudley_three"
+      ]
      }
     ]
    }
@@ -823,6 +1111,38 @@
     "ask": "I want them all at the Mutual, looking at that chart.",
     "lines": [
      "inez: They've a quarterly meeting. It's the only time anybody lets Mr Quire speak."
+    ]
+   },
+   {
+    "id": "trombone",
+    "ask": "Tell me about the trombone.",
+    "lines": [
+     {
+      "t": "inez: Man on Dock Road. He'd gone up to hit a pigeon with it. He was all right. The pigeon's got a limp. ... You see? You don't *forget* that one. I've forgotten both of these, and I'm standing in one.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "lastweek",
+    "ask": "Two Tuesdays running. What's next Tuesday?",
+    "lines": [
+     {
+      "t": "inez: It *is* Tuesday.",
+      "tell": "breath_hold"
+     },
+     "silas: So it is.",
+     "inez: Have you got anywhere to be that hasn't got stairs in it?"
+    ]
+   },
+   {
+    "id": "own",
+    "ask": "Are you insured?",
+    "lines": [
+     {
+      "t": "inez: With the Mutual. She came round in the spring. She was *lovely*. She said that I'd never be any trouble to her. I was a bit offended.",
+      "tell": "swallow"
+     }
     ]
    }
   ],

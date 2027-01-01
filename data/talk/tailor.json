@@ -151,6 +151,84 @@
       ]
      }
     ]
+   },
+   {
+    "id": "quick",
+    "ask": "How do you get a man out of a coat in the dark?",
+    "lines": [
+     {
+      "t": "sole: Press studs. You take him by the lapels, and you pull, and you've the next one on him before he's finished being surprised. Eleven seconds.",
+      "tell": "smile_late"
+     },
+     "silas: What happens if it's twelve?",
+     {
+      "t": "sole: Then the lights come up on a king in his vest. It's only ever happened the once. He was very nice about it. He got a round.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "floor_s",
+    "ask": "Everything in here leans a bit.",
+    "lines": [
+     {
+      "t": "sole: It's the stage, dear. It comes down to the front, an inch in every eighteen. So I've had the block cut to it. You pin a hem on a flat floor, and it'll look drunk from the gallery.",
+      "tell": "lean_forward"
+     },
+     "silas: And if somebody wore one of yours on a flat floor?",
+     {
+      "t": "sole: Nobody does. ... They'd be a little long at the back.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "smell",
+    "ask": "What is it that smells of violets?",
+    "lines": [
+     {
+      "t": "sole: Orris root. For the moths. My mother used it. You stop smelling it after a week. I expect that I walk about like a *florist's*.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "lise2",
+    "ask": "What was she like?",
+    "when": "sole_lise",
+    "lines": [
+     {
+      "t": "sole: Late. She was late for everything. I used to tell her half past five if it was six.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "silas: She put down the scissors to say the next part. I hadn't noticed that she was holding them.",
+      "narr": true
+     },
+     {
+      "t": "sole: That day I told her six. I thought, she's twenty-two, I can stop doing that now.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "understudy_s",
+    "ask": "Does anyone ever come down here and just talk?",
+    "lines": [
+     {
+      "t": "sole: They all do. You've got a man standing on a box with his arms out, and he can't go anywhere. He'll tell you anything.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "sole: I had one who told me that he'd been on a jury. I'd got pins in my mouth, so I couldn't say.",
+      "tell": "hand_still",
+      "do": [
+       "set sole_jurymen"
+      ]
+     },
+     "silas: Which jury?",
+     "sole: They all look the same from the front row, dear."
+    ]
    }
   ],
   "fallback": {
@@ -361,6 +439,65 @@
       ]
      }
     ]
+   },
+   {
+    "id": "trade",
+    "ask": "How can you tell a good coat from a bad one?",
+    "lines": [
+     {
+      "t": "finch: One can't see a good one. One meets a gentleman, and one thinks, what a *straightforward* fellow. Then he takes it off, and he's the shape of a pear.",
+      "tell": "lean_forward"
+     },
+     "finch: The client always believes that it was him."
+    ]
+   },
+   {
+    "id": "poppers_f",
+    "ask": "Who'd put press studs in a dress coat?",
+    "when": "note:ta_poppers",
+    "lines": [
+     {
+      "t": "finch: Nobody that I'd sit next to. It's for people who've got to be somebody else by the next scene.",
+      "tell": "shoulders_up"
+     },
+     "silas: Theatre people.",
+     {
+      "t": "finch: One has *supplied* the Alhambra. Cloth only. Miss Sole does the cutting herself. She's better than I am. I've never told her. I've never told anyone.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "son",
+    "ask": "Is your son in the business?",
+    "lines": [
+     {
+      "t": "finch: He's the *and Son*. It's been up there since he was four. He drives a tram.",
+      "tell": "breath_hold"
+     },
+     "silas: Does he know that he's on the sign?",
+     {
+      "t": "finch: He goes past it eleven times a day. He rings the bell.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "sleep_f",
+    "ask": "You don't look as if you've been sleeping.",
+    "when": "note:ta_alibi",
+    "lines": [
+     {
+      "t": "finch: One has the accounts.",
+      "tell": "hand_still",
+      "lie": 0.6
+     },
+     "silas: For three years?",
+     {
+      "t": "finch: There was a woman who sat behind him. Every day. She never looked at the judge, she only looked at *me*. She was looking at my hands.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -537,6 +674,66 @@
       ]
      }
     ]
+   },
+   {
+    "id": "trial_f",
+    "ask": "What was it like, being tried?",
+    "lines": [
+     {
+      "t": "farr: Oh, *heaven*. You sit in the middle, and everybody's dressed up, and they only talk about you.",
+      "tell": "smile_late"
+     },
+     "farr: You ought to try it. You'd be good. You've got the cheekbones, and you look as though you'd done something."
+    ]
+   },
+   {
+    "id": "tailor_f",
+    "ask": "Was Finch really fitting you, at six?",
+    "lines": [
+     {
+      "t": "farr: It's in the book.",
+      "tell": "hand_still",
+      "lie": 0.8
+     },
+     "silas: There's a lot of rubbing-out in that book.",
+     {
+      "t": "farr: He's seventy-four. He rubs out his own *name*. And a man can only be tried once. It's a lovely system, isn't it? You'd think I'd invented it.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "wine",
+    "ask": "There was something on your sleeve.",
+    "lines": [
+     {
+      "t": "farr: Claret. I offered to let them taste it.",
+      "tell": "eyes_away",
+      "lie": 0.9
+     },
+     {
+      "t": "silas: Nobody laughed when he said that. He waited, in case somebody was going to.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "owe",
+    "ask": "Do you pay your tailor?",
+    "lines": [
+     {
+      "t": "farr: Does anybody? I owed that poor old thing ninety pounds for about a year. And then I thought, no, Julian, be a *gentleman*. I sent it round the day after I got off.",
+      "tell": "lean_back"
+     },
+     "silas: The very next day.",
+     {
+      "t": "farr: I was in a marvellous mood.",
+      "tell": "smile_late",
+      "do": [
+       "set farr_paid"
+      ]
+     }
+    ]
    }
   ],
   "fallback": {
@@ -645,6 +842,66 @@
      {
       "t": "udall: Oh, I know that. It's far worse, isn't it? She's forgiven me.",
       "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "lamb",
+    "ask": "Tell me about the other two. Before they were in the paper.",
+    "lines": [
+     {
+      "t": "udall: Mr Lamb baked. He brought us rolls. He'd put a bit of sugar on mine, as he'd heard that I was a widow.",
+      "tell": "worry"
+     },
+     "udall: Miss Vince had a book under the table the entire week. It was a detective story. She told me that she'd guessed it.",
+     "silas: Had she?",
+     {
+      "t": "udall: No. She told me who it was, and then she was quite wrong.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "orme_u",
+    "ask": "What was the impression? Mr Orme's.",
+    "lines": [
+     {
+      "t": "udall: (She looks at her gloves for a while.)",
+      "narr": true
+     },
+     {
+      "t": "udall: He put his handkerchief on his head, like a shawl, and he made his mouth go. She'd been *praying*, you see. In the gallery. He only did it for a second.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "udall: The door was open. I've always wondered if the door was open.",
+      "do": [
+       "set udall_door"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "letter_u",
+    "ask": "What did you put in the letter?",
+    "lines": [
+     {
+      "t": "udall: That I was sorry, and that I was weak, and that I'd have liked to hear her daughter sing. It took me eleven goes. I kept trying to explain. Then I took all of the explaining out, and there was only one line left.",
+      "tell": "swallow"
+     },
+     {
+      "t": "silas: I used to do that for a living. It's always the line that's left.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "lessons",
+    "ask": "Do you still teach?",
+    "lines": [
+     {
+      "t": "udall: I've nine pupils. They think that I'm deaf. I'm not. I only stopped saying when it was wrong. I hadn't the face to.",
+      "tell": "smile_late"
      }
     ]
    }
@@ -777,6 +1034,29 @@
     "ask": "I want everybody down in Wardrobe.",
     "lines": [
      "inez: There's a call bell. They'll all come when that goes. They can't help it, they're theatre people. Even the police stand up straighter."
+    ]
+   },
+   {
+    "id": "others",
+    "ask": "Who found the other two?",
+    "lines": [
+     {
+      "t": "inez: Lamb was in his own bakery, by the ovens, with the trousers folded up under his heels so that he shouldn't trip. Vince was at her desk. She'd got the cuffs turned back.",
+      "tell": "eyes_away"
+     },
+     "silas: So that they'd look right.",
+     "inez: So they'd be *comfortable*. I don't know which is worse."
+    ]
+   },
+   {
+    "id": "money_t",
+    "ask": "What's a coat like that worth?",
+    "lines": [
+     {
+      "t": "inez: I asked Finch. He said sixty guineas, and then he had to sit down. Nobody's reported one missing. Nobody's been paid for one. Who makes sixty guineas' worth of anything for *nothing*?",
+      "tell": "lean_forward"
+     },
+     "silas: Somebody who isn't selling it."
     ]
    }
   ],

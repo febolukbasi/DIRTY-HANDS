@@ -234,6 +234,83 @@
       "tell": "eyes_away"
      }
     ]
+   },
+   {
+    "id": "best",
+    "ask": "What's the best room you've ever had through your hands?",
+    "lines": [
+     {
+      "t": "acre: Oh. There was a pantry in Gull Street. It'd got a child's height up the door frame, in pencil. Eleven years of it. The new people painted over it in an *afternoon*.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "acre: I went back at night and I took the frame. Nobody missed it. It's only wood, if you weren't there.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "lonely_a",
+    "ask": "Do you ever turn anybody away?",
+    "lines": [
+     {
+      "t": "acre: If they're happy. You can tell on the stairs. They talk to each other about curtains. I've got nothing for people like that.",
+      "tell": "lean_forward"
+     },
+     "silas: And the others?",
+     {
+      "t": "acre: The others stand in the middle, and they don't touch anything. And then they say, \"It was a bit like this.\" I do love it when they say that.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "other_two",
+    "ask": "A signalman, and a cook. Were they clients?",
+    "when": "note:la_three",
+    "lines": [
+     {
+      "t": "acre: Mr Amos wanted to hear the sea. He'd been forty years beside a railway. Mrs Peat had once been snowed in, at nine years old, and she'd never been so warm.",
+      "tell": "hand_still"
+     },
+     "silas: I hadn't told you what was in the windows.",
+     {
+      "t": "acre: ... It's on their forms. I read them over. In the evenings.",
+      "tell": "swallow",
+      "do": [
+       "set acre_forms"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sleep_a",
+    "ask": "Do you sleep well, Mr Acre?",
+    "lines": [
+     {
+      "t": "acre: I don't care for it. You've got to wake up in the same place.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "silas: He said it so reasonably that I'd nodded before I'd heard it.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "wall_a",
+    "ask": "Do they ever wake up disappointed?",
+    "when": "acre_theatre",
+    "lines": [
+     {
+      "t": "acre: Everybody does. That's what morning *is*. You have the whole of it, the light, and somebody on the stairs, and then you put your hand out.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "acre: I used to think, if only someone'd let you *stop* there.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -398,6 +475,58 @@
       ]
      }
     ]
+   },
+   {
+    "id": "craft",
+    "ask": "How do you paint a window so that it looks real?",
+    "lines": [
+     {
+      "t": "hobb: You don't paint what's out there. You paint what it does to the *sill*. Bit of warm along the bottom edge. The eye does the rest. The eye's very lazy, bless it.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "orders",
+    "ask": "What did his letters ask for?",
+    "lines": [
+     {
+      "t": "hobb: He'd want to know things. \"Was it a cold blue, or a kind one?\" I said, mister, it's two and six a tin.",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "hobb: And the last one, he wrote, \"She says there was blossom. I make that the second week of May. Please be careful.\" Nobody's ever asked me to be *careful*.",
+      "tell": "breath_hold",
+      "do": [
+       "set hobb_letters"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "two",
+    "ask": "Did you never wonder why the film had no camera?",
+    "lines": [
+     {
+      "t": "hobb: I asked him that. In the note. He put, \"It is a very small camera.\"",
+      "tell": "swallow"
+     },
+     "silas: And you believed that?",
+     {
+      "t": "hobb: I'd got the rent, hadn't I? You believe a lot of things, of a Friday.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "sign_h",
+    "ask": "You've done that sign before.",
+    "lines": [
+     {
+      "t": "hobb: Every spring. ACRE AND CO. There's no *Co.* I said, shall I leave it off? He said no. He said that it was nice to have it up there.",
+      "tell": "smile_late"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -505,6 +634,60 @@
       "tell": "swallow"
      }
     ]
+   },
+   {
+    "id": "dairy",
+    "ask": "What was it like, over the dairy?",
+    "lines": [
+     {
+      "t": "walter: Cold. It smelled of pennies. She'd a bed, and a hook, and a picture of a boat off a calendar. I said, \"Aggie, get yourself a rug.\" She said that she was *saving* for something.",
+      "tell": "eyes_away"
+     },
+     "silas: What was it?",
+     {
+      "t": "walter: She never said. There was eleven pounds in the teapot. He hadn't touched it.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "man_w",
+    "ask": "What did she say about this man?",
+    "when": "walter_man",
+    "lines": [
+     {
+      "t": "walter: That he'd a fire lit, and he wrote it down. She said, \"He asked me what the *stairs* sounded like, Walter.\" She was pink. I thought that she'd got a sweetheart.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "walter: I was glad. I thought, that's her off my hands.",
+      "tell": "worry"
+     }
+    ]
+   },
+   {
+    "id": "wrong_w",
+    "ask": "Is there anything else wrong with that room?",
+    "lines": [
+     {
+      "t": "walter: It's too big. I had to reach up for the handle. I thought it was the shock. I was little in there, see. And then I thought, well, no. I'm five foot six. I shouldn't be little *now*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "tibbs",
+    "ask": "What happened, when your father came back without the rabbit?",
+    "lines": [
+     {
+      "t": "walter: He'd been eleven miles, on a bike, in the rain. He stood there and he said, \"He's gone to be a guard, Ag.\" She waved at trains till she was *twelve*.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "walter: She never told that to anyone. She'd have been teased. That'll have been on the form, and all.",
+      "tell": "swallow"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -599,6 +782,51 @@
      {
       "t": "lunn: I put \"Not applicable\" and \"None of your business\". And then I was at the bus stop, and I found that I was crying about a *sledge*.",
       "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "street_l",
+    "ask": "How many on your round are by themselves?",
+    "lines": [
+     {
+      "t": "lunn: All of them. You think I'm there for the *legs*? I'm the only person who touches some of them from one Tuesday to the next.",
+      "tell": "lean_forward"
+     },
+     "lunn: I do the blood pressure twice. It doesn't need doing twice."
+    ]
+   },
+   {
+    "id": "note_l",
+    "ask": "What did the note say? When your bag came back.",
+    "when": "lunn_bag",
+    "lines": [
+     {
+      "t": "lunn: \"With apologies. You left this behind. It is a horrible feeling, to leave something.\" I thought, what a nice man. And I'd counted eleven bottles, and there'd been twelve.",
+      "tell": "breath_hold"
+     },
+     "silas: Did you report it?",
+     {
+      "t": "lunn: I put \"breakage\". I've been a nurse for thirty-one years, and I've never had a breakage.",
+      "tell": "swallow",
+      "do": [
+       "set lunn_breakage"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "home_l",
+    "ask": "Did you ever work at St Brannock's?",
+    "lines": [
+     {
+      "t": "lunn: One winter. Forty beds. They'd tuck themselves in, so that you wouldn't have to. Tight as a drum. They'd heard that if you did it properly then somebody'd come and say goodnight.",
+      "tell": "eyes_away"
+     },
+     "silas: Did anybody?",
+     {
+      "t": "lunn: There were two of us, and forty of them.",
+      "tell": "swallow"
      }
     ]
    }
@@ -713,6 +941,50 @@
     "ask": "I want them all round his desk.",
     "lines": [
      "inez: He's got a brass bell. It says \"Please ring, we're home.\" I'd like that taken into evidence."
+    ]
+   },
+   {
+    "id": "smell_i",
+    "ask": "You said that you'd caught yourself humming.",
+    "lines": [
+     {
+      "t": "inez: It's the lamp. It's on the wrong side for a grown-up. It's just where you'd want it if somebody was going to read to you.",
+      "tell": "eyes_away"
+     },
+     "silas: Did anybody?",
+     {
+      "t": "inez: My brother read us the racing. I went to sleep on the three-thirty at Marl for about six years.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "empty",
+    "ask": "How does he get the houses?",
+    "lines": [
+     {
+      "t": "inez: They're on his books. They're all to let, and nobody ever goes to look. I rang up, as a Mrs Brown. He told me that it was damp. He's an estate agent, Silas, and he told me it was *damp*.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "tell_i",
+    "ask": "I might fill in that form.",
+    "when": [
+     "note:la_form",
+     "!la_told"
+    ],
+    "lines": [
+     {
+      "t": "inez: With what?",
+      "tell": "breath_hold"
+     },
+     "silas: I don't know yet.",
+     {
+      "t": "inez: Two years, and I've had \"I had a bed\". If you tell that man before you've told me, I shan't say anything. I'll only *know* it.",
+      "tell": "eyes_away"
+     }
     ]
    }
   ],

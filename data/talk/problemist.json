@@ -144,6 +144,91 @@
       "tell": "eyes_away"
      }
     ]
+   },
+   {
+    "id": "tea_p",
+    "ask": "What's the secret of a good cup of tea?",
+    "lines": [
+     {
+      "t": "pike: Remembering. Anybody can boil a kettle. But if you put it down by somebody's elbow, and it's right, and they don't have to *look*...",
+      "tell": "breath_hold"
+     },
+     "silas: They don't look.",
+     "pike: No, sir. That's how you know that it's right."
+    ]
+   },
+   {
+    "id": "learn",
+    "ask": "Who taught you to play?",
+    "lines": [
+     {
+      "t": "pike: I had it out of a library book. I never had anyone to play with, so I'd turn the board round. I used to lose quite a lot.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "best_p",
+    "ask": "What was your best game?",
+    "when": {
+     "any": [
+      "note:pr_struck",
+      "pike_plays",
+      "chess_played"
+     ]
+    },
+    "lines": [
+     {
+      "t": "pike: I've got it here. (He takes it out of his inside pocket. It's been folded so often that it's come apart into four.)",
+      "tell": "lean_forward",
+      "narr": true
+     },
+     {
+      "t": "pike: That's Dr Ormerod's king, and it's got nowhere to go. You can see that. Anybody could see.",
+      "tell": "breath_hold"
+     },
+     {
+      "t": "pike: My mother had it on the mantelpiece, till he crossed it out. Then she took it down. She said that she wouldn't have a *lie* up there.",
+      "do": [
+       "set pike_mother"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "queens",
+    "ask": "Why do you always swap the queens?",
+    "when": {
+     "any": [
+      "chess_played",
+      "note:pr_sheets",
+      "note:pr_three"
+     ]
+    },
+    "lines": [
+     {
+      "t": "pike: They go everywhere, don't they? You can't get on with anything. It's a much more *ordinary* game without them.",
+      "tell": "hand_still"
+     }
+    ]
+   },
+   {
+    "id": "after_p",
+    "ask": "What do you do, when you've locked up?",
+    "lines": [
+     {
+      "t": "pike: I go and see people, sometimes. I take a flask.",
+      "tell": "smile_late"
+     },
+     "silas: Club people?",
+     {
+      "t": "pike: It's nice to see where they live. They've all got such a lot of books.",
+      "tell": "eyes_away",
+      "do": [
+       "set pike_visits"
+      ]
+     }
+    ]
    }
   ],
   "fallback": {
@@ -316,6 +401,56 @@
      },
      "ilse: I think it's the only time that anybody's kept one of mine."
     ]
+   },
+   {
+    "id": "beat_i",
+    "ask": "What's it like, being better than everyone in the room?",
+    "lines": [
+     {
+      "t": "ilse: Boring. Then lonely. Then it's your turn to do the washing-up.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "shaw",
+    "ask": "What did Colonel Shaw say, when you beat him?",
+    "lines": [
+     {
+      "t": "ilse: \"Well played, my dear. I had a cold.\" Miss Crale had the sun in her eyes. It was *January*. Dr Ormerod said that he'd been letting me.",
+      "tell": "shoulders_up"
+     },
+     "silas: Did it bother you?",
+     {
+      "t": "ilse: I went home, and I wrote it down in my own book, in ink. It did happen. I don't need them to say so. ... Most people do, though. Don't they?",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "slow_i",
+    "ask": "Could a slow player beat Ormerod?",
+    "lines": [
+     {
+      "t": "ilse: If Ormerod wasn't well. Look at the end of it. He's putting pieces where they used to be *safe*. He isn't thinking. It's his hands that are playing.",
+      "tell": "breath_hold"
+     },
+     "silas: He'd been given something.",
+     {
+      "t": "ilse: Then it isn't a good win. He'll have known that. Whoever he is. That's why he had to do it again.",
+      "tell": "eyes_away",
+      "do": [
+       "set ilse_ill"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "waitress",
+    "ask": "Do you like the other job?",
+    "lines": [
+     "ilse: I've eleven tables, and I know what they'll all order, and I'm always right, and nobody writes that down either."
+    ]
    }
   ],
   "fallback": {
@@ -453,6 +588,60 @@
       ]
      }
     ]
+   },
+   {
+    "id": "vicar",
+    "ask": "You said that a vicar won the guinea.",
+    "lines": [
+     {
+      "t": "strand: He'd set it up with salt cellars. He wrote, \"Black is no genius, but he is very *sincere*.\" I cut that. One doesn't contradict the front page.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "crale",
+    "ask": "You knew Miss Crale?",
+    "lines": [
+     {
+      "t": "strand: I proposed to her. Twice. By post. She sent the first one back with the spelling corrected, and to the second one she put, \"Knight to king's bishop three.\"",
+      "tell": "swallow"
+     },
+     "silas: What did that mean?",
+     {
+      "t": "strand: I've been trying to work that out for nineteen years. I think that it only meant \"your move\".",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "tea_s",
+    "ask": "Did you ever have tea with any of them?",
+    "lines": [
+     {
+      "t": "strand: One doesn't *have* tea. Tea simply occurs. There's a cup, and one drinks it, and there's another. I've no idea how it gets there.",
+      "tell": "lean_back"
+     },
+     "silas: Somebody brings it.",
+     {
+      "t": "strand: ... D'you know, I suppose that they must.",
+      "tell": "eyes_away",
+      "do": [
+       "set strand_tea"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "capitals",
+    "ask": "What did you make of the notes?",
+    "when": "note:pr_letter",
+    "lines": [
+     {
+      "t": "strand: They weren't *boasting*. It's what puzzled me. A man who's killed somebody, and he writes, \"Kindly print.\" It's how you'd write in about a wrong score at the bowls.",
+      "tell": "lean_forward"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -551,6 +740,56 @@
      {
       "t": "ketter: He's staff. One doesn't like to mention it. He does ask, every Christmas.",
       "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "standards",
+    "ask": "What does it take, to be a member?",
+    "lines": [
+     {
+      "t": "ketter: Two guineas, and a proposer. And one ought to be the sort of fellow that one wouldn't mind *losing* to.",
+      "tell": "lean_back"
+     },
+     "silas: Have you many of those?",
+     "ketter: We're looking for one."
+    ]
+   },
+   {
+    "id": "nights_k",
+    "ask": "Did any of them mention having a visitor?",
+    "lines": [
+     {
+      "t": "ketter: Rupert did, now that you say so. He'd rung me up, to put off our game. He said that he'd \"got somebody coming, and it would be unkind not to.\"",
+      "tell": "breath_hold"
+     },
+     "silas: Unkind to whom?",
+     {
+      "t": "ketter: I didn't ask. One didn't think that there'd be anybody.",
+      "tell": "swallow",
+      "do": [
+       "set ketter_rupert"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "doctor_k",
+    "ask": "Was Dr Ormerod a real doctor?",
+    "lines": [
+     {
+      "t": "ketter: Of divinity. Dreadful player in the endgame. He always thought that something would turn up.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "afraid_k",
+    "ask": "You're keeping your coat on.",
+    "lines": [
+     {
+      "t": "ketter: I'm board four. I've been living on tinned salmon. I open it *myself*. ... Is that my cup? Who put that there?",
+      "tell": "swallow"
      }
     ]
    }
@@ -669,6 +908,41 @@
     "ask": "I want them all round that board.",
     "lines": [
      "inez: There's a bell on the president's table. It means that your time's up."
+    ]
+   },
+   {
+    "id": "scene_p",
+    "ask": "How did he get in?",
+    "lines": [
+     {
+      "t": "inez: They let him in. All three of them. There's no lock forced, there's two chairs pulled up, and there's a fire been lit. You don't light a fire for somebody you're frightened of.",
+      "tell": "lean_forward"
+     },
+     "silas: Or for somebody you've noticed.",
+     {
+      "t": "inez: No. You'd do it if you were sorry for them.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "poison",
+    "ask": "What did Bunny say that it was?",
+    "lines": [
+     {
+      "t": "inez: Foxglove. It takes an hour or two. You go green, and you see yellow, and you can't count. He'd have sat there and watched them lose the thread.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "horse",
+    "ask": "Would you like me to teach you?",
+    "lines": [
+     {
+      "t": "inez: I had a go, with the desk sergeant. He beat me in four moves, and I said that I'd been thinking about my tea. I heard myself say it.",
+      "tell": "eyes_away"
+     }
     ]
    }
   ],

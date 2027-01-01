@@ -94,6 +94,25 @@ sole: ... You've a thread loose. Stand still. {tell hand_still} {do set sole_glo
 > ask gentle | You could stop. There are nine more of them. | when: believe:margit
 sole: No. Mrs Udall said no for two days. She wrote to me. She's got her gloves. {tell swallow}
 sole: And the rest were only tired. I do know that. I know what tired looks like. {tell breath_hold} It was only the three who *laughed*. {do set sole_three}
+> ask quick | How do you get a man out of a coat in the dark?
+sole: Press studs. {tell smile_late} You take him by the lapels, and you pull, and you've the next one on him before he's finished being surprised. Eleven seconds.
+silas: What happens if it's twelve?
+sole: Then the lights come up on a king in his vest. {tell hand_still} It's only ever happened the once. He was very nice about it. He got a round.
+> ask floor_s | Everything in here leans a bit.
+sole: It's the stage, dear. It comes down to the front, an inch in every eighteen. So I've had the block cut to it. {tell lean_forward} You pin a hem on a flat floor, and it'll look drunk from the gallery.
+silas: And if somebody wore one of yours on a flat floor?
+sole: Nobody does. {tell hand_still} ... They'd be a little long at the back.
+> ask smell | What is it that smells of violets?
+sole: Orris root. For the moths. {tell smile_late} My mother used it. You stop smelling it after a week. I expect that I walk about like a *florist's*.
+> ask lise2 | What was she like? | when: sole_lise
+sole: Late. {tell breath_hold} She was late for everything. I used to tell her half past five if it was six.
+silas: She put down the scissors to say the next part. I hadn't noticed that she was holding them. {narr}
+sole: That day I told her six. I thought, she's twenty-two, I can stop doing that now. {tell swallow}
+> ask understudy_s | Does anyone ever come down here and just talk?
+sole: They all do. You've got a man standing on a box with his arms out, and he can't go anywhere. He'll tell you anything. {tell eyes_away}
+sole: I had one who told me that he'd been on a jury. I'd got pins in my mouth, so I couldn't say. {tell hand_still} {do set sole_jurymen}
+silas: Which jury?
+sole: They all look the same from the front row, dear.
 > fallback charm
 sole: Arms up.
 > fallback provoke
@@ -143,6 +162,21 @@ finch: I should so like to tell somebody. It was four o'clock. It was four, and 
 finch: Six! I said six and I'll say it again! {tell shoulders_up} {lie .9}
 > ask swear | Will you say that to a judge? | when: k_finch_told
 finch: Perjury's two years. {tell swallow} ... I expect that they'll let me sew. {do set finch_swear}
+> ask trade | How can you tell a good coat from a bad one?
+finch: One can't see a good one. {tell lean_forward} One meets a gentleman, and one thinks, what a *straightforward* fellow. Then he takes it off, and he's the shape of a pear.
+finch: The client always believes that it was him.
+> ask poppers_f | Who'd put press studs in a dress coat? | when: note:ta_poppers
+finch: Nobody that I'd sit next to. {tell shoulders_up} It's for people who've got to be somebody else by the next scene.
+silas: Theatre people.
+finch: One has *supplied* the Alhambra. Cloth only. Miss Sole does the cutting herself. {tell eyes_away} She's better than I am. I've never told her. I've never told anyone.
+> ask son | Is your son in the business?
+finch: He's the *and Son*. {tell breath_hold} It's been up there since he was four. He drives a tram.
+silas: Does he know that he's on the sign?
+finch: He goes past it eleven times a day. {tell swallow} He rings the bell.
+> ask sleep_f | You don't look as if you've been sleeping. | when: note:ta_alibi
+finch: One has the accounts. {tell hand_still} {lie .6}
+silas: For three years?
+finch: There was a woman who sat behind him. Every day. She never looked at the judge, she only looked at *me*. {tell swallow} She was looking at my hands.
 > fallback charm
 finch: Sir has a very *forgiving* back.
 > fallback provoke
@@ -186,6 +220,20 @@ silas: She'll think of some. She's very creative. {do set farr_kept; time 15}
 farr: Whose?
 silas: The girl.
 farr: ... It was three years ago. {tell eyes_away} {do set farr_forgot}
+> ask trial_f | What was it like, being tried?
+farr: Oh, *heaven*. You sit in the middle, and everybody's dressed up, and they only talk about you. {tell smile_late}
+farr: You ought to try it. You'd be good. You've got the cheekbones, and you look as though you'd done something.
+> ask tailor_f | Was Finch really fitting you, at six?
+farr: It's in the book. {tell hand_still} {lie .8}
+silas: There's a lot of rubbing-out in that book.
+farr: He's seventy-four. He rubs out his own *name*. {tell smile_late} And a man can only be tried once. It's a lovely system, isn't it? You'd think I'd invented it.
+> ask wine | There was something on your sleeve.
+farr: Claret. {tell eyes_away} {lie .9} I offered to let them taste it.
+silas: Nobody laughed when he said that. He waited, in case somebody was going to. {narr}
+> ask owe | Do you pay your tailor?
+farr: Does anybody? {tell lean_back} I owed that poor old thing ninety pounds for about a year. And then I thought, no, Julian, be a *gentleman*. I sent it round the day after I got off.
+silas: The very next day.
+farr: I was in a marvellous mood. {tell smile_late} {do set farr_paid}
 > fallback charm
 farr: Aren't we getting on!
 > fallback provoke
@@ -214,6 +262,20 @@ udall: The tailor. He was being measured, he said, at six o'clock. You don't thi
 udall: They came in the post, with no name. I'd written to her, you see. To say sorry. {jot ta_gloves} {tell breath_hold} I've got very wide hands, and nothing ever fits.
 > ask safe | I don't think you're in danger. | when: note:ta_gloves
 udall: Oh, I know that. {tell worry} It's far worse, isn't it? She's forgiven me.
+> ask lamb | Tell me about the other two. Before they were in the paper.
+udall: Mr Lamb baked. He brought us rolls. He'd put a bit of sugar on mine, as he'd heard that I was a widow. {tell worry}
+udall: Miss Vince had a book under the table the entire week. It was a detective story. She told me that she'd guessed it.
+silas: Had she?
+udall: No. {tell swallow} She told me who it was, and then she was quite wrong.
+> ask orme_u | What was the impression? Mr Orme's.
+udall: (She looks at her gloves for a while.) {narr}
+udall: He put his handkerchief on his head, like a shawl, and he made his mouth go. She'd been *praying*, you see. In the gallery. He only did it for a second. {tell breath_hold}
+udall: The door was open. I've always wondered if the door was open. {do set udall_door}
+> ask letter_u | What did you put in the letter?
+udall: That I was sorry, and that I was weak, and that I'd have liked to hear her daughter sing. {tell swallow} It took me eleven goes. I kept trying to explain. Then I took all of the explaining out, and there was only one line left.
+silas: I used to do that for a living. It's always the line that's left. {narr}
+> ask lessons | Do you still teach?
+udall: I've nine pupils. They think that I'm deaf. {tell smile_late} I'm not. I only stopped saying when it was wrong. I hadn't the face to.
 > fallback charm
 udall: You'd have been a good second violin.
 > fallback provoke
@@ -243,6 +305,13 @@ inez: Not for that. {do set inez_perjury}
 inez: I can get him to come and be charming at us. I'll have him at Finch's. {do set farr_here}
 > ask end | I want everybody down in Wardrobe.
 inez: There's a call bell. They'll all come when that goes. They can't help it, they're theatre people. Even the police stand up straighter.
+> ask others | Who found the other two?
+inez: Lamb was in his own bakery, by the ovens, with the trousers folded up under his heels so that he shouldn't trip. Vince was at her desk. She'd got the cuffs turned back. {tell eyes_away}
+silas: So that they'd look right.
+inez: So they'd be *comfortable*. I don't know which is worse.
+> ask money_t | What's a coat like that worth?
+inez: I asked Finch. He said sixty guineas, and then he had to sit down. {tell lean_forward} Nobody's reported one missing. Nobody's been paid for one. Who makes sixty guineas' worth of anything for *nothing*?
+silas: Somebody who isn't selling it.
 > fallback charm
 inez: It's the coat.
 > fallback provoke

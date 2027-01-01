@@ -191,6 +191,90 @@
       ]
      }
     ]
+   },
+   {
+    "id": "start",
+    "ask": "How did the walk begin?",
+    "lines": [
+     {
+      "t": "vale: I was resting. I'd been resting since the *spring*. And a lady outside the fish market asked me, was this where it happened? And I said, \"Madam... it was a night like this.\"",
+      "tell": "eyes_away"
+     },
+     {
+      "t": "vale: She gave me sixpence. She *cried*. Eleven years in the profession, and I'd never made anybody cry on purpose.",
+      "tell": "lean_forward"
+     }
+    ]
+   },
+   {
+    "id": "parts",
+    "ask": "What parts have you played?",
+    "lines": [
+     {
+      "t": "vale: Third Citizen. Second Murderer! A Voice. I was four nights as Horatio, when Dennis Orr had his tooth, and I'm told that one could hear a *pin*.",
+      "tell": "smile_late"
+     },
+     "silas: \"Mr Vale's Horatio listens to the Prince as if he were waiting for a tram.\"",
+     {
+      "t": "vale: ... You've read it.",
+      "tell": "swallow"
+     },
+     {
+      "t": "silas: I sat across from the man who wrote it. He read it out to us.",
+      "narr": true
+     }
+    ]
+   },
+   {
+    "id": "page_v",
+    "ask": "What would you put in an obituary, Mr Vale?",
+    "lines": [
+     {
+      "t": "vale: *Feeling!* That's what these are all missing. They're so terribly dry. You want a \"tragically\". You want a \"wasn't he, though?\" You've got to *reach* people.",
+      "tell": "lean_forward"
+     },
+     "silas: The real ones don't do that.",
+     {
+      "t": "vale: No. Well. He isn't trained.",
+      "tell": "shoulders_up"
+     }
+    ]
+   },
+   {
+    "id": "beard",
+    "ask": "Do you wear a beard, for the tour?",
+    "lines": [
+     {
+      "t": "vale: For the Third House only. Grey. It's real hair. It's murder to get off, the gum gets into absolutely... Why?",
+      "tell": "breath_hold"
+     },
+     "silas: You've missed a bit.",
+     {
+      "t": "vale: (His hand's at his jaw before he can stop it.)",
+      "narr": true,
+      "do": [
+       "set vale_beard"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "afraid",
+    "ask": "Are you frightened of him?",
+    "lines": [
+     {
+      "t": "vale: Of *him*? I've been him nine times a week! One grows rather fond.",
+      "tell": "lean_back"
+     },
+     {
+      "t": "silas: I've met people who've been in the same room as him. They were all dead.",
+      "narr": true
+     },
+     {
+      "t": "vale: ... Do you suppose he's ever come? On the walk? One would like to think that he'd come.",
+      "tell": "worry"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -345,6 +429,58 @@
       "tell": "worry"
      }
     ]
+   },
+   {
+    "id": "walkers",
+    "ask": "What sort of person comes on a thing like this?",
+    "lines": [
+     {
+      "t": "plumb: Couples. It gets them holding hands. Widows. Policemen, on their day off. And you get the quiet ones, by themselves, who know it better than he does.",
+      "tell": "smile_late"
+     },
+     {
+      "t": "plumb: There's one who's been more than once. He always brings his cup back. Nobody ever brings their *cup* back.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "urn",
+    "ask": "How long have you been doing this?",
+    "lines": [
+     {
+      "t": "plumb: Eleven years. I came in to get out of the wet. He was doing his voices to four people and a dog. He was ever so bad. And he looked up, as if I'd come specially.",
+      "tell": "breath_hold"
+     }
+    ]
+   },
+   {
+    "id": "quiet_p",
+    "ask": "Did Mr Vale seem different, this week?",
+    "lines": [
+     {
+      "t": "plumb: He was *happy*. He came in on Thursday, and he'd had his hair cut, and he said, \"Dorothy, we're going to need more cups.\"",
+      "tell": "worry"
+     },
+     "silas: Before the papers?",
+     {
+      "t": "plumb: He'd brought me a bun. It was ten to seven. The papers don't come till half past.",
+      "tell": "swallow",
+      "do": [
+       "set plumb_bun"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "towels",
+    "ask": "Who designs the tea towels?",
+    "lines": [
+     {
+      "t": "plumb: I do. It's all in the best possible taste. There's a chair, and it says, \"Wish You Were Here.\" ... Oh, dear. I've never read it out loud before.",
+      "tell": "hand_still"
+     }
+    ]
    }
   ],
   "fallback": {
@@ -454,6 +590,65 @@
      {
       "t": "pell: ... I don't care for how you put that.",
       "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "pamphlet",
+    "ask": "What's in the pamphlet?",
+    "lines": [
+     {
+      "t": "pell: Eleven characteristics. He's a bachelor. He's methodical. He was unhappy at school.",
+      "tell": "lean_back"
+     },
+     "silas: That's you.",
+     {
+      "t": "pell: ... It's a *type*, Crane.",
+      "tell": "eyes_away"
+     }
+    ]
+   },
+   {
+    "id": "knew_s",
+    "ask": "Did you know Sloane?",
+    "lines": [
+     {
+      "t": "pell: He reviewed my book. \"Mr Pell has solved a great many crimes, and one hopes that some day one of them will have happened.\"",
+      "tell": "shoulders_up"
+     },
+     {
+      "t": "silas: I laughed. I'd told myself that I wouldn't.",
+      "narr": true
+     },
+     {
+      "t": "pell: Yes. Everyone did that.",
+      "tell": "swallow"
+     }
+    ]
+   },
+   {
+    "id": "shop_p",
+    "ask": "Have you ever been on the walk?",
+    "lines": [
+     {
+      "t": "pell: Professionally. He does a voice for me. He's made me *stout*.",
+      "tell": "hand_still",
+      "lie": 0.4
+     }
+    ]
+   },
+   {
+    "id": "why_p",
+    "ask": "Why do you do this, Pell?",
+    "lines": [
+     "pell: Why do you?",
+     "silas: You know why.",
+     {
+      "t": "pell: ... Yes. I had a mother, and a great deal of time. It isn't the same. I do know that it isn't the same.",
+      "tell": "breath_hold",
+      "do": [
+       "set pell_mother"
+      ]
      }
     ]
    }
@@ -596,6 +791,38 @@
     "ask": "I want them all in that shop.",
     "lines": [
      "inez: There's a bell. It's for the start of the tour. God forgive me."
+    ]
+   },
+   {
+    "id": "sleep_u",
+    "ask": "Did you sleep?",
+    "lines": [
+     {
+      "t": "inez: I came past yours at two, and your light was on. I stood there and I thought, I'll go up. And then I thought, he'll only make me a cup of tea, and be funny at me.",
+      "tell": "eyes_away"
+     },
+     "silas: I'd have been very funny.",
+     "inez: I know. I was too tired for it."
+    ]
+   },
+   {
+    "id": "critic",
+    "ask": "Who'd want to kill a critic?",
+    "lines": [
+     {
+      "t": "inez: I've got a list. It's the *telephone directory*. There's a tenor who's offered to confess. He wasn't even in the country.",
+      "tell": "smile_late"
+     }
+    ]
+   },
+   {
+    "id": "press_u",
+    "ask": "How did the papers get it so fast?",
+    "lines": [
+     {
+      "t": "inez: Somebody rang them up. Four of them, before seven. A man's voice. They all said the same thing, that he'd got a *lovely* voice, and that he went on a bit.",
+      "tell": "lean_forward"
+     }
     ]
    }
   ],

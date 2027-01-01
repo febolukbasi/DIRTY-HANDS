@@ -101,6 +101,24 @@ silas: Forty-seven. He was changing a bulb.
 loam: No. No, that's fifteen. That can't be right, it's *full*. {tell shoulders_up} There were only the four wanted. If I'd known there was a real one coming, I'd have... {tell swallow}
 silas: You'd have what?
 loam: ... I'd have waited. {do set loam_waited}
+> ask average | Have you ever met an average person?
+loam: Oh, yes! {tell smile_late} Mr Nye, very nearly. He was a quarter of an inch out. And there was a lady in Marl who'd two and a half children. She'd one on the way.
+loam: They're the ones that I worry about. {tell breath_hold} It's always got to be *somebody*, and who'd notice?
+> ask drawings | Who did the pictures in the leaflet? | when: note:tu_leaflet / note:tu_fig5
+loam: I did. They wanted a proper artist, but he made it all so *dramatic*. {tell hand_still} It isn't, you know. They go over like a coat coming off a hook.
+silas: You've seen one?
+loam: ... One has to imagine it, dear. {tell swallow} {lie .6} {do set loam_seen}
+> ask tuesdays | Why Tuesdays?
+loam: Mondays are washing. Wednesdays are half-day closing. Everybody's in, on a Tuesday. {tell smile_late} More people fall on a Tuesday than on any other day. It's in the Table.
+silas: Is that why you go on Tuesdays, or is it why they fall?
+loam: (She thinks about it. She really does think about it.) {narr}
+loam: What a *good* question. {tell eyes_away}
+> ask widows | What do you say to them, when you bring the money?
+loam: I tell them that it was nobody's fault. {tell breath_hold} It's what they want. They've been lying awake, thinking that if they'd only moved the rug.
+loam: And I can say to them, "No, dear. It was coming. It was only ever a matter of which house." You should see their *faces*. {do set loam_faces}
+> ask short_l | What would happen if it never came out right? | when: loam_owing
+loam: Then he'd have been lying to me. The man with the book. {tell swallow}
+loam: I was *nine*. I've built rather a lot on it.
 > fallback charm
 loam: Aren't you nice. One in nine of you is.
 > fallback provoke
@@ -149,6 +167,17 @@ silas: Go home. Don't touch anything on the way that you'd call sensible.
 quire: It isn't half past yet. {do set quire_safe}
 > ask ledger | Could I see the claims as they came in? | when: believe:staged / note:tu_short
 quire: You're not allowed. {tell eyes_away} I'll go and look for my spectacles. They're on my head. It may take me some time. {do set quire_ledger}
+> ask nobody_q | When did you first think that something was wrong?
+quire: July. {tell lean_forward} I'd a bet on, with myself. I bet that we'd be out by two. I've made that bet every month for nineteen years, and I've lost it about half of the time. That's how I know that I'm awake.
+quire: I lost it in May, and June, and July.
+> ask police_q | Why did you write to the police?
+quire: I told Sir Hartley first. He gave me a cigar. {tell eyes_away} I said, "Sir, it's too good," and he said, "That's the *spirit*, Quire."
+> ask loam_q | Do you like Miss Loam?
+quire: Everybody does. She brought me soup, when I'd the influenza. She'd worked out how many days it would last. She brought exactly enough. {tell swallow}
+silas: Was she right?
+quire: To the *bowl*. {tell breath_hold} I've been thinking about that soup.
+> ask joke | It was a good joke. "Will nobody oblige?"
+quire: I don't make them, as a rule. I'd written it on my cuff. {tell worry} It's the only time that anyone's laughed, in nineteen years. And there was one person in that room who thought that I was *asking*. {do set quire_joke}
 > fallback charm
 quire: I'm told I grow on people. By the ninth year.
 > fallback provoke
@@ -185,6 +214,17 @@ silas: It's going to be in the papers either way. It's either "Mutual kills its 
 boon: ... I say. {tell swallow}
 silas: Nobody's ever written a nice letter about the second one.
 boon: We'll let it stand. A gesture. I'll say it was my idea. {do set k_bess_paid}
+> ask founder | Who started the Mutual?
+boon: My grandfather. He was hit by a cab, and he thought, there's money in this. {tell smile_late} There he is, over the clock. You can see the dent.
+> ask leaflet_b | How many of those leaflets did you send out? | when: note:tu_leaflet / note:tu_fig5
+boon: Forty thousand! It was all Petty's idea. Draw the accident, d'you see, and people won't have it. {tell lean_back}
+silas: And did they stop?
+boon: Went *up*, oddly enough. Right up to the line. {tell eyes_away} Quire said something about it. I gave him a cigar.
+> ask stores_b | Who signs for things from the stores?
+boon: Department heads. Ladders, and whatnot. {tell eyes_away} Petty had three in the summer. For demonstrating. I did wonder what one demonstrates with a *ladder*. I mean, one goes up it. {do set boon_stores}
+> ask scared | Are you an average sort of man, Sir Hartley?
+boon: Certainly not! {tell shoulders_up} ... Why? Is that bad?
+silas: At the moment it's very good.
 > fallback charm
 boon: Ha! Very good. Who are you, again?
 > fallback provoke
@@ -220,6 +260,17 @@ bess: (She sits down. She looks at the floor, at one part of it.) {narr}
 bess: She'd waved to me from the gate. *After*. {tell breath_hold} I waved back. {do set bess_told}
 > ask court | Would you tell people about the wave? | when: bess_told
 bess: I'd tell the moon. {do set bess_witness}
+> ask mum | What was your mother like?
+bess: Loud. You could hear her in the next street, telling people that she wasn't one to talk. {tell smile_late}
+bess: She'd never had a day off in her life, and she'd just had her *first*. She'd taken her shoes off. {tell swallow} She'd have been in her stockings. On that floor.
+> ask loam_b | What did they talk about, at tea?
+bess: Everything. She asked Mum how tall she was. {tell eyes_away} And when did she generally put the kettle on, and did she run to the door or did she walk? Mum thought that it was ever so *thorough*. {do set bess_thorough}
+silas: And which was it?
+bess: She ran. She always thought that it'd be good news.
+> ask leaflet_t | Where did that leaflet come from? | when: note:tu_fig5
+bess: Miss Loam put it up. She'd brought her own nail. {tell breath_hold} She stood back and looked at it, and then she looked at the floor. I thought that she was thinking about the *lino*.
+> ask shop_t | What sort of shop?
+bess: Dresses. For big women. {tell smile_late} Mum could never get anything. She used to say, "They think that we all died in the war."
 > fallback charm
 bess: You've got a button loose. Leave it here, if you like.
 > fallback provoke
@@ -251,6 +302,16 @@ silas: Had he?
 dudley: She'd brought him one. {do set dudley_ladder}
 > ask money | Four hundred pounds. | when: note:tu_policy_n
 dudley: He'd got me down for fifty. She talked him up. I thought, good old girl. {tell swallow} I didn't think anything *else*. I ought to have, oughtn't I?
+> ask nobody_d | Would anybody have wanted to hurt him?
+dudley: Uncle C? He apologised to *furniture*. {tell eyes_away} There was a man at the bowls club who thought that he was two different people.
+> ask tea_d | Did he like having the insurance lady round?
+dudley: He'd bought a cake! He'd got the good cups down. {tell worry} He said, "She's most interested in me, Dudley. She says that I'm almost exactly in the middle." He was *chuffed*. Nobody'd ever said that he was in the middle of anything.
+> ask car_d | What sort of car is it?
+dudley: Red. {tell smile_late} It's got a horn that does two notes. {tell breath_hold} I sat in it, and I thought, I'd like to take him out in this. And then I thought, oh. {tell swallow}
+> ask time_d | You're sure he rang at three? | when: dudley_ladder
+dudley: The landlord called time on the darts, and that's at three. {tell lean_forward} He said, "I've got to go, she's washing up, and I don't know where she's putting things."
+silas: She was still there.
+dudley: She'd just brought the ladder in. {do set dudley_three}
 > fallback charm
 dudley: I say, d'you want a sherry? It's mine now.
 > fallback provoke
@@ -279,6 +340,14 @@ inez: He asked me how old I was, and then he said "Good." {tell smile_late} {if 
 inez: He *wrote* to us. He did the one thing we're always asking people to do. {if quire_dead}
 > ask end | I want them all at the Mutual, looking at that chart.
 inez: They've a quarterly meeting. It's the only time anybody lets Mr Quire speak.
+> ask trombone | Tell me about the trombone.
+inez: Man on Dock Road. He'd gone up to hit a pigeon with it. {tell smile_late} He was all right. The pigeon's got a limp. ... You see? You don't *forget* that one. I've forgotten both of these, and I'm standing in one.
+> ask lastweek | Two Tuesdays running. What's next Tuesday?
+inez: It *is* Tuesday. {tell breath_hold}
+silas: So it is.
+inez: Have you got anywhere to be that hasn't got stairs in it?
+> ask own | Are you insured?
+inez: With the Mutual. She came round in the spring. She was *lovely*. {tell swallow} She said that I'd never be any trouble to her. I was a bit offended.
 > fallback charm
 inez: One in nine, I heard.
 > fallback provoke

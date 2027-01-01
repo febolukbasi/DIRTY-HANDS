@@ -111,6 +111,23 @@ acre: Then nobody comes to take it down. {tell breath_hold} {do set acre_mine; n
 > ask chair | You put out one chair too many. | when: note:g_nursery
 acre: I *didn't*. {tell shoulders_up} I know where everything goes, I did the shadows myself. I locked up at six, and in the morning it was there. {tell swallow}
 acre: Somebody had sat with her. After. {tell eyes_away} It's put me right off.
+> ask best | What's the best room you've ever had through your hands?
+acre: Oh. {tell smile_late} There was a pantry in Gull Street. It'd got a child's height up the door frame, in pencil. Eleven years of it. The new people painted over it in an *afternoon*.
+acre: I went back at night and I took the frame. {tell eyes_away} Nobody missed it. It's only wood, if you weren't there.
+> ask lonely_a | Do you ever turn anybody away?
+acre: If they're happy. {tell lean_forward} You can tell on the stairs. They talk to each other about curtains. I've got nothing for people like that.
+silas: And the others?
+acre: The others stand in the middle, and they don't touch anything. And then they say, "It was a bit like this." {tell breath_hold} I do love it when they say that.
+> ask other_two | A signalman, and a cook. Were they clients? | when: note:la_three
+acre: Mr Amos wanted to hear the sea. He'd been forty years beside a railway. {tell hand_still} Mrs Peat had once been snowed in, at nine years old, and she'd never been so warm.
+silas: I hadn't told you what was in the windows.
+acre: ... It's on their forms. {tell swallow} I read them over. In the evenings. {do set acre_forms}
+> ask sleep_a | Do you sleep well, Mr Acre?
+acre: I don't care for it. {tell eyes_away} You've got to wake up in the same place.
+silas: He said it so reasonably that I'd nodded before I'd heard it. {narr}
+> ask wall_a | Do they ever wake up disappointed? | when: acre_theatre
+acre: Everybody does. That's what morning *is*. {tell breath_hold} You have the whole of it, the light, and somebody on the stairs, and then you put your hand out.
+acre: I used to think, if only someone'd let you *stop* there. {tell swallow}
 > fallback charm
 acre: You had a mother who read to you. I can always tell.
 > fallback provoke
@@ -156,6 +173,17 @@ silas: No, Mr Hobb.
 hobb: ... I did her a robin. {tell breath_hold} In the corner. It wasn't on the order. I thought it'd be nice.
 > ask flats | Who buys the old flats?
 hobb: Anyone. Fiver a load. There was a chap who was at the Alhambra when I was, he's had three loads. He knows how to brace them. {tell eyes_away} You don't *see* that now. {do set hobb_flats}
+> ask craft | How do you paint a window so that it looks real?
+hobb: You don't paint what's out there. You paint what it does to the *sill*. {tell lean_forward} Bit of warm along the bottom edge. The eye does the rest. The eye's very lazy, bless it.
+> ask orders | What did his letters ask for?
+hobb: He'd want to know things. "Was it a cold blue, or a kind one?" {tell eyes_away} I said, mister, it's two and six a tin.
+hobb: And the last one, he wrote, "She says there was blossom. I make that the second week of May. Please be careful." {tell breath_hold} Nobody's ever asked me to be *careful*. {do set hobb_letters}
+> ask two | Did you never wonder why the film had no camera?
+hobb: I asked him that. In the note. {tell swallow} He put, "It is a very small camera."
+silas: And you believed that?
+hobb: I'd got the rent, hadn't I? {tell eyes_away} You believe a lot of things, of a Friday.
+> ask sign_h | You've done that sign before.
+hobb: Every spring. ACRE AND CO. There's no *Co.* {tell smile_late} I said, shall I leave it off? He said no. He said that it was nice to have it up there.
 > fallback charm
 hobb: You're standing in my light, but you do it nicely.
 > fallback provoke
@@ -186,6 +214,18 @@ walter: Me. Every Christmas. {tell eyes_away} I'd stopped listening, a bit. I sa
 walter: She said that she'd found a man who did. {do set walter_man}
 > ask happy | Was she lonely?
 walter: She sold milk. She knew everyone's name. {tell swallow} That's a yes, isn't it?
+> ask dairy | What was it like, over the dairy?
+walter: Cold. It smelled of pennies. {tell eyes_away} She'd a bed, and a hook, and a picture of a boat off a calendar. I said, "Aggie, get yourself a rug." She said that she was *saving* for something.
+silas: What was it?
+walter: She never said. {tell swallow} There was eleven pounds in the teapot. He hadn't touched it.
+> ask man_w | What did she say about this man? | when: walter_man
+walter: That he'd a fire lit, and he wrote it down. She said, "He asked me what the *stairs* sounded like, Walter." {tell breath_hold} She was pink. I thought that she'd got a sweetheart.
+walter: I was glad. I thought, that's her off my hands. {tell worry}
+> ask wrong_w | Is there anything else wrong with that room?
+walter: It's too big. I had to reach up for the handle. I thought it was the shock. {tell lean_forward} I was little in there, see. And then I thought, well, no. I'm five foot six. I shouldn't be little *now*.
+> ask tibbs | What happened, when your father came back without the rabbit?
+walter: He'd been eleven miles, on a bike, in the rain. He stood there and he said, "He's gone to be a guard, Ag." {tell smile_late} She waved at trains till she was *twelve*.
+walter: She never told that to anyone. She'd have been teased. {tell swallow} That'll have been on the form, and all.
 > fallback charm
 walter: You're all right.
 > fallback provoke
@@ -215,6 +255,17 @@ silas: A row?
 lunn: Of beds. {do set lunn_row}
 > ask form | Did you fill in his form? | when: note:la_form
 lunn: I put "Not applicable" and "None of your business". {tell smile_late} And then I was at the bus stop, and I found that I was crying about a *sledge*.
+> ask street_l | How many on your round are by themselves?
+lunn: All of them. {tell lean_forward} You think I'm there for the *legs*? I'm the only person who touches some of them from one Tuesday to the next.
+lunn: I do the blood pressure twice. It doesn't need doing twice.
+> ask note_l | What did the note say? When your bag came back. | when: lunn_bag
+lunn: "With apologies. You left this behind. It is a horrible feeling, to leave something." {tell breath_hold} I thought, what a nice man. And I'd counted eleven bottles, and there'd been twelve.
+silas: Did you report it?
+lunn: I put "breakage". {tell swallow} I've been a nurse for thirty-one years, and I've never had a breakage. {do set lunn_breakage}
+> ask home_l | Did you ever work at St Brannock's?
+lunn: One winter. {tell eyes_away} Forty beds. They'd tuck themselves in, so that you wouldn't have to. Tight as a drum. They'd heard that if you did it properly then somebody'd come and say goodnight.
+silas: Did anybody?
+lunn: There were two of us, and forty of them. {tell swallow}
 > fallback charm
 lunn: You want iron.
 > fallback provoke
@@ -246,6 +297,16 @@ silas: He'll only be there if I am.
 inez: Then I'm in the hall. If you so much as *yawn*, I'm coming through the wall. It's only canvas. {do set inez_hall}
 > ask end | I want them all round his desk.
 inez: He's got a brass bell. It says "Please ring, we're home." I'd like that taken into evidence.
+> ask smell_i | You said that you'd caught yourself humming.
+inez: It's the lamp. It's on the wrong side for a grown-up. {tell eyes_away} It's just where you'd want it if somebody was going to read to you.
+silas: Did anybody?
+inez: My brother read us the racing. {tell smile_late} I went to sleep on the three-thirty at Marl for about six years.
+> ask empty | How does he get the houses?
+inez: They're on his books. They're all to let, and nobody ever goes to look. I rang up, as a Mrs Brown. He told me that it was damp. {tell lean_forward} He's an estate agent, Silas, and he told me it was *damp*.
+> ask tell_i | I might fill in that form. | when: note:la_form; !la_told
+inez: With what? {tell breath_hold}
+silas: I don't know yet.
+inez: Two years, and I've had "I had a bed". If you tell that man before you've told me, I shan't say anything. {tell eyes_away} I'll only *know* it.
 > fallback charm
 inez: Go to sleep.
 > fallback provoke
