@@ -356,7 +356,7 @@ func morgue() -> void:
 
 
 func court() -> void:
-	await to_case("court", ["note h_treats", "note h_dog", "note h_blood", "note h_log", "note h_wound", "note h_void", "note h_draft", "set sawed"])
+	await to_case("court", ["note h_treats", "note h_dog", "note h_blood", "note h_log", "note h_wound", "note h_void", "note h_draft", "set sawed", "set k_edmund_saved"])
 	await rummage(["docket"])
 	await chat("poole")
 	g.hands.pick(g.builder.props["docket"])
@@ -366,6 +366,7 @@ func court() -> void:
 		buttons(g.pages.body)[i].pressed.emit()
 		await frames(2)
 	await click(g.pages.body, "That's the case")
+	ok(g.pages.body.find_children("*", "Label", true, false).any(func(l: Node) -> bool: return "Lisle" in (l as Label).text), "somebody from before has written in")
 	for i: int in 12:
 		if State.data.outcome != "":
 			break
@@ -532,6 +533,37 @@ func ride_ways(b: Dictionary, at: String) -> Array:
 
 
 ## Silas's rooms and the station: travel, the wall, the wireless, the tray.
+## Out of the bottom drawer, through to the end, and home with nothing changed.
+func replay() -> void:
+	State.new_game()
+	State.data.outcomes.merge({"opening": "late", "house_arrest": "open", "clocks": "open"})
+	g.pages.close()
+	g.start_case("home")
+	await until(walking, "the apartment")
+	g.enter("station")
+	await until(func() -> bool: return walking() and State.data.scene_id == "station", "the station")
+	g.pages.files()
+	await click(g.pages.body, "bottom drawer")
+	await click(g.pages.body, "laundry")
+	await until(func() -> bool: return walking() and State.data.case_id == "house_arrest", "the laundry again")
+	ok(State.replaying() and State.data.outcomes.is_empty(), "it starts on a clean page")
+	State.apply(["outcome clean"])
+	g.after_change()
+	await until(func() -> bool: return g.pages.root.visible and buttons(g.pages.body).size() > 0, "the newspaper")
+	await click(g.pages.body, "Turn the page")
+	await click(g.pages.body, "Go on")
+	await until(func() -> bool: return walking() and State.data.case_id == "home", "the station again")
+	ok(not State.replaying() and State.data.scene_id == "station" and State.data.outcomes["house_arrest"] == "open", "the story never heard about it")
+	g.pages.files()
+	await click(g.pages.body, "bottom drawer")
+	await click(g.pages.body, "the hard way")
+	await until(func() -> bool: return walking() and State.replaying(), "and again")
+	await press("pause")
+	await click(g.menu.body, "Put this file back")
+	await until(func() -> bool: return walking() and not State.replaying(), "putting it back unfinished")
+	ok(State.data.scene_id == "station" and State.data.flags["k_hard_house_arrest"] == "clean", "which costs nothing either")
+
+
 func hub() -> void:
 	State.new_game()
 	State.data.outcomes["opening"] = "late"

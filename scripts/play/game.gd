@@ -298,6 +298,10 @@ func conclude() -> void:
 
 func next_case() -> void:
 	ending = false
+	if State.replaying():
+		State.end_replay()
+		resume()
+		return
 	var o: Dictionary = case()["outcomes"][st().outcome]
 	var n: String = o.get("next", case().get("next", ""))
 	if n == "":

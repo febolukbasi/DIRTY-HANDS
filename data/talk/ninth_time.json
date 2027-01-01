@@ -649,6 +649,29 @@
       "tell": "eyes_away"
      }
     ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:is_double",
+      "believe:is_oz",
+      "believe:waxed",
+      "believe:cramped",
+      "believe:new_man",
+      "believe:love",
+      "believe:sacked"
+     ]
+    }
    }
   ],
   "fallback": {

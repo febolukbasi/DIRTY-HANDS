@@ -693,6 +693,28 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:below",
+      "believe:side",
+      "believe:shield",
+      "believe:one_true",
+      "believe:cook",
+      "believe:kit"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want to say it in front of everyone.",
     "lines": [

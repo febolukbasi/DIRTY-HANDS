@@ -658,6 +658,28 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:swapped",
+      "believe:mistaken",
+      "believe:early",
+      "believe:gossip",
+      "believe:rusk",
+      "believe:dolly"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want to reopen it. Tonight, in there.",
     "lines": [

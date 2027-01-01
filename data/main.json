@@ -807,5 +807,98 @@
   "understudies": "The likeness is too good. Somebody at the museum has *talent*. I have drawn up a list of everybody there who has not, and I am working inward.",
   "paid_in_full": "Forty-one debts, and forty of them paid. I perceive that the murderer is a generous person with a poor head for figures.",
   "last_orders": "All five of them left last. I have timed it with a stopwatch, and it can be done, if they all leave at once and don't look."
- }
+ },
+ "witnesses": [
+  {
+   "id": "tench",
+   "who": "Mrs Tench, and it's on prison paper",
+   "when": "k_tench_jailed",
+   "good": false,
+   "t": "He was very civil. He asked me how I took my tea. I thought, there's a man who listens. I've had a good deal of time to think about what he did with it."
+  },
+  {
+   "id": "fray",
+   "who": "Miss Ottoline Fray",
+   "when": "k_fray_friend",
+   "good": true,
+   "t": "He waited for me to finish. I should like it to be known how rare that is."
+  },
+  {
+   "id": "nan",
+   "who": "somebody who won't sign it. There's a tram ticket pinned to the corner",
+   "when": "act:blackmailed",
+   "good": false,
+   "t": "One and ninepence. He knew it was for the boy's shoes, and he said it ever so nicely. That's all. I've got a shift."
+  },
+  {
+   "id": "dolly",
+   "who": "Miss Dorothy Vance",
+   "when": "outcome:exhibits:clean",
+   "good": true,
+   "t": "Eleven days, they'd been calling me the accused. He called me Miss Vance. Then he went and proved it."
+  },
+  {
+   "id": "bryony",
+   "who": "Miss Bryony Quay, and it's on prison paper",
+   "when": "k_bryony_jailed",
+   "good": false,
+   "t": "I kept a light for two years so that nobody'd hit the rocks. Then he came up the stairs. I hope he never has to find his way home by me."
+  },
+  {
+   "id": "bryony2",
+   "who": "Miss Bryony Quay, keeper, Mawes Rock",
+   "when": "outcome:won_twice:clean",
+   "good": true,
+   "t": "He could have had me for the pension. He asked who was minding the light while we talked. Nobody else has ever asked that. He's all right."
+  },
+  {
+   "id": "goss",
+   "who": "Mr Goss the modeller, and it's on prison paper",
+   "when": "k_goss_jailed",
+   "good": false,
+   "t": "I've done his head. From memory, inside. It took me a while to find what was wrong with the face, and it's that there's nothing wrong with it. He just wasn't looking."
+  },
+  {
+   "id": "dowd",
+   "who": "Miss Hesper Dowd, pilot",
+   "when": "outcome:fog_signal:clean",
+   "good": true,
+   "t": "Everybody on that quay knew it was me. He went and counted the bells. That's all I've got to say. The tide's at four."
+  },
+  {
+   "id": "abel",
+   "who": "Roy Abel, and it's on prison paper",
+   "when": "k_abel_jailed",
+   "good": false,
+   "t": "I'd done time before, so it had to be me. That's the whole of his reasoning. I could've done it for him, and saved him the walk."
+  },
+  {
+   "id": "abel2",
+   "who": "Mr Roy Abel, porter",
+   "when": "outcome:lot19:clean",
+   "good": true,
+   "t": "I'd been telling people for an hour. He's the one that knocked. I don't care how he gets things. He *knocked*."
+  },
+  {
+   "id": "stott",
+   "who": "Mr Dennis Stott. It smells of butter",
+   "when": "outcome:second_helping:clean",
+   "good": true,
+   "t": "I'm nineteen, and they'd left me the kitchen. I'd have arrested me. He went and looked at a plate instead. I've named a pudding after him. It's bitter. It's good, though."
+  },
+  {
+   "id": "mara_jailed",
+   "who": "Miss Mara Quill, of the Courier",
+   "when": "k_wrong_jailed",
+   "good": false,
+   "t": "I have a letter here from somebody that Mr Crane helped to put away. I've read the evidence since, and I have printed a correction. I'd like to ask him where his is."
+  },
+  {
+   "id": "edmund",
+   "who": "Mr Edmund Lisle, piano tuner",
+   "when": "k_edmund_saved",
+   "good": true,
+   "t": "He came to write my obituary. He was very put out to find that it was early. He's the only man I ever met who was pleased to have wasted an afternoon."
+  }
+ ]
 }

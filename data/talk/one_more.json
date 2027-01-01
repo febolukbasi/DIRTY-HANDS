@@ -612,6 +612,28 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:room",
+      "believe:box_room",
+      "believe:clara",
+      "believe:dora",
+      "believe:hiding",
+      "believe:held"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "Where do I give them the answer?",
     "lines": [

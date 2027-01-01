@@ -644,6 +644,28 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:actor",
+      "believe:amnesia",
+      "believe:sign",
+      "believe:inherit",
+      "believe:inside",
+      "believe:ballast"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I'd like to say a few words.",
     "lines": [

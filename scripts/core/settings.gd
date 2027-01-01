@@ -26,6 +26,8 @@ func _ready() -> void:
 
 
 func g(k: String) -> Variant:
+	if k == "difficulty" and State.replaying():
+		return 2
 	return values[k]
 
 
@@ -41,7 +43,7 @@ func put(k: String, v: Variant) -> void:
 
 ## 0 relaxed, 1 detective, 2 unforgiving
 func clock_rate() -> float:
-	return [0.55, 1.0, 1.35][int(values["difficulty"])]
+	return [0.55, 1.0, 1.35][int(g("difficulty"))] * (1.25 if State.replaying() else 1.0)
 
 
 func apply() -> void:

@@ -794,6 +794,31 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:staged",
+      "believe:luck",
+      "believe:back",
+      "believe:faulty",
+      "believe:table",
+      "believe:money",
+      "believe:loam",
+      "believe:dudley",
+      "believe:quire"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want them all at the Mutual, looking at that chart.",
     "lines": [

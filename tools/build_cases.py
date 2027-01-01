@@ -213,6 +213,11 @@ def compile(path):
         else: die('unknown section '+k)
     for w,t in tk.items():
         if t['nerve']<50: c.setdefault('begin',[]).insert(0,f"add nerve_{w} {t['nerve']}")
+    # Whoever has hints and answers written for her can be asked for them. Write `> ask hint` or `> ask report` in the case only to gate them.
+    if 'inez' in tk and not c.get('hub'):
+        ts=tk['inez']['topics']; at=next((i for i,t in enumerate(ts) if t['id']=='end'),len(ts))
+        for i,f,q,on in (('report','report','This is what I think.',{'any':['believe:'+x for x in c['report']]}),('hint','hints','What would you do?',None)):
+            if c[f] and not any(t.get(i) for t in ts): ts.insert(at,{'id':i,'ask':q,i:True,'lines':[],**({'when':on} if on else {})})
     def dump(d,p):
         os.makedirs(os.path.dirname(p),exist_ok=True); s=json.dumps(d,indent=1,ensure_ascii=False)
         if not os.path.exists(p) or open(p).read()!=s: open(p,'w').write(s)

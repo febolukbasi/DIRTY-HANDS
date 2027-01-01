@@ -479,6 +479,31 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:asked",
+      "believe:house",
+      "believe:heard",
+      "believe:posed",
+      "believe:ferry",
+      "believe:house2",
+      "believe:him",
+      "believe:thea",
+      "believe:penn"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "We'd better have the inquest.",
     "lines": [

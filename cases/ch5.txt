@@ -53,6 +53,8 @@ inez: Then I'll want a word. Something that he can't type. {tell eyes_away} If y
 > choice Ask if she's got anything to eat.
 inez: There's an egg. {tell worry}
 silas: I had the egg. I kept my coat on. She looked at the coat. {narr} {do set hid_from_rook; set k_hid_offer; add k_lies_to_inez 1}
+> ask hint | What would you do? | hint | when: told_rook
+> ask report | This is what I think. | report | when: told_rook
 > ask stop | You could stop me. | when: told_rook
 inez: I could. I've got handcuffs, and I've got a mangle. {tell smile_late}
 inez: Two years, Silas. Nobody's ever been closer to him than you'll be tonight. I hate it. *Go*. {do set rook_go}

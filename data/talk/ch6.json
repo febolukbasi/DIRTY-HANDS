@@ -387,6 +387,20 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "when": "rook_knows_list",
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "when": "rook_knows_list",
+    "lines": []
+   },
+   {
     "id": "stage",
     "ask": "If she dies, he'll come and look at his handiwork. She could *die*.",
     "when": [

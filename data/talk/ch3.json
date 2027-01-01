@@ -568,6 +568,31 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:cut",
+      "believe:lost",
+      "believe:order",
+      "believe:wren",
+      "believe:strake",
+      "believe:corder",
+      "believe:holloway",
+      "believe:della",
+      "believe:unlucky"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want it on the record. All of it. Down here.",
     "lines": [

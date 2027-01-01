@@ -748,6 +748,31 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:oneman",
+      "believe:insult",
+      "believe:stage",
+      "believe:shop",
+      "believe:jury",
+      "believe:grudge",
+      "believe:margit",
+      "believe:finch",
+      "believe:farr"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want everybody down in Wardrobe.",
     "lines": [

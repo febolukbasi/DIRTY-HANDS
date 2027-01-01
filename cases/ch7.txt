@@ -156,6 +156,7 @@ inez: ... If you say so. {tell worry} I'll pick him up tonight. I'll have to bri
 inez: Do you know what you're asking me to do? {tell breath_hold} All right. If you're sure. Are you *sure*? {do set named_holl; set told_someone}
 > choice Not yet.
 inez: You're doing it again. {tell eyes_away} You're putting a cup on it. {do add k_lies_to_inez 1; add k_inez_suspects 1}
+> ask report | This is what I think. | report | when: told_someone
 > ask end7 | It's enough. | when: told_someone
 inez: The court rises at five. {tell breath_hold} He'll pack up his little machine. He always lets everyone else go first. {do set end_ready; clock 17:00}
 silas: I've got till five, then. {narr}

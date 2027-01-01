@@ -586,6 +586,29 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:own_cup",
+      "believe:his_cup",
+      "believe:himself",
+      "believe:chemist",
+      "believe:wife",
+      "believe:planned",
+      "believe:honest"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "If I've got it, where do I say it?",
     "lines": [

@@ -13,6 +13,29 @@ func new_game() -> void:
 	data = StateData.new()
 
 
+## A closed case done again, harder, on a clean page. The story waits inside it, so any save of the replay carries the story too.
+func begin_replay() -> void:
+	var story: Dictionary = data.to_dict()
+	data = StateData.new()
+	data.flags["k_replay"] = story
+
+
+func replaying() -> bool:
+	return data.flags.has("k_replay")
+
+
+## Back to the story exactly as it was. All that comes back is how the replay went.
+func end_replay() -> void:
+	var id: String = data.case_id
+	var how: String = data.outcome
+	var story: Dictionary = data.flags["k_replay"]
+	data = StateData.new()
+	data.from_dict(story)
+	if how != "":
+		data.flags["k_hard_" + id] = how
+	save_game("auto")
+
+
 func check(c: Variant) -> bool:
 	return Rules.check(c, data)
 

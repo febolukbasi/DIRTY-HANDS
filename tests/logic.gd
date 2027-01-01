@@ -20,6 +20,9 @@ func _ready() -> void:
 		clues(id)
 		play(id)
 	saves()
+	replay()
+	witnesses()
+	asks()
 	lives()
 	Sound.ambience(["sea"])
 	for f: int in 400:
@@ -130,6 +133,55 @@ func saves() -> void:
 	ok(State.load_game("test"), "loading")
 	ok(JSON.stringify(JSON.parse_string(JSON.stringify(State.data.to_dict()))) == a, "save and load give the same state")
 	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://saves/test.json"))
+
+
+## A closed case done again must not touch the story, even through a save in the middle of it.
+func replay() -> void:
+	State.new_game()
+	State.data.begin_case("home", DB.cases["home"])
+	State.data.outcomes["clocks"] = "open"
+	State.apply(["set k_tam_free", "act pickpocket"])
+	var before: String = JSON.stringify(JSON.parse_string(JSON.stringify(State.data.to_dict())))
+	var rate: float = Settings.clock_rate()
+	var helps: Callable = func(t: Dictionary) -> bool: return t.get("hint", false)
+	ok(Talk.new("inez", DB.cases["clocks"], StateData.new()).topics().any(helps), "Rook helps, as a rule")
+	State.begin_replay()
+	State.data.begin_case("clocks", DB.cases["clocks"])
+	ok(Settings.clock_rate() > rate and int(Settings.g("difficulty")) == 2, "the clock is quicker the second time")
+	ok(not State.data.acts.has("pickpocket") and Hearing.new(DB.cases["clocks"], State.data).credibility == 2, "a clean page, and a colder room")
+	ok(not Talk.new("inez", DB.cases["clocks"], State.data).topics().any(helps), "but Rook won't help")
+	ok(State.save_game("test") and State.load_game("test"), "a replay can be saved")
+	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://saves/test.json"))
+	State.data.outcome = "clean"
+	State.end_replay()
+	ok(State.data.flags.get("k_hard_clocks") == "clean", "how it went is remembered")
+	State.data.flags.erase("k_hard_clocks")
+	ok(not State.replaying() and JSON.stringify(JSON.parse_string(JSON.stringify(State.data.to_dict()))) == before, "and the story is just as it was")
+
+
+## Every hint and every answer Rook has written for her can be asked for.
+func asks() -> void:
+	for id: String in DB.cases:
+		var c: Dictionary = DB.cases[id]
+		var ts: Array = (c.get("talk", {}) as Dictionary).get("inez", {}).get("topics", [])
+		if ts.is_empty() or c.get("hub", false):
+			continue
+		for k: Array in [["hints", "hint"], ["report", "report"]]:
+			ok((c.get(k[0], {}) as Dictionary).is_empty() or ts.any(func(t: Dictionary) -> bool: return t.get(k[1], false)), "%s: Rook can be asked for her %s" % [id, k[0]])
+
+
+func witnesses() -> void:
+	var st: StateData = StateData.new()
+	st.begin_case("clocks", DB.cases["clocks"])
+	ok(Hearing.new(DB.cases["clocks"], st).witness().is_empty(), "nobody writes in about a stranger")
+	for w: Dictionary in DB.main["witnesses"]:
+		ok((w["when"] as Variant) != null and str(w["t"]) != "", "a letter from " + str(w["id"]))
+	Rules.apply(["set k_tench_jailed", "set k_fray_friend"], st)
+	var h: Hearing = Hearing.new(DB.cases["clocks"], st)
+	h.witness()
+	ok(h.credibility == 2, "somebody he ruined costs him a point")
+	h.witness()
+	ok(h.credibility == 3 and h.witness().is_empty(), "somebody he helped gives it back, and each writes once")
 
 
 ## The recap, the one-liners, the letters and the thing that moves.

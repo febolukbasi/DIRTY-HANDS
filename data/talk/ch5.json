@@ -72,6 +72,20 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "when": "told_rook",
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "when": "told_rook",
+    "lines": []
+   },
+   {
     "id": "stop",
     "ask": "You could stop me.",
     "when": "told_rook",

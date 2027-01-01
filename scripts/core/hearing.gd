@@ -17,7 +17,7 @@ func _init(case_: Dictionary, st_: StateData) -> void:
 	case = case_
 	h = case_["hearing"]
 	st = st_
-	credibility = 3 + int(st.num("k_standing"))
+	credibility = 3 + int(st.num("k_standing")) - (1 if st.flags.has("k_replay") else 0)
 
 
 func available() -> Array[Dictionary]:
@@ -38,6 +38,23 @@ func exhibit(id: String) -> Dictionary:
 func is_tainted(id: String) -> bool:
 	var e: Dictionary = exhibit(id)
 	return e.has("tainted_when") and Rules.check(e["tainted_when"], st)
+
+
+## A letter from one person out of an earlier case, once each, helped or ruined. It moves the room by a point, and never decides it alone.
+## Not in the chapters: Rook has other things on her mind there.
+func witness() -> Dictionary:
+	if st.case_id.begins_with("ch"):
+		return {}
+	for w: Dictionary in DB.main["witnesses"]:
+		var key: String = "k_spoke_" + str(w["id"])
+		if not st.flags.has(key) and Rules.check(w["when"], st):
+			st.flags[key] = true
+			if w["good"]:
+				credibility += 1
+			elif credibility > 1:
+				credibility -= 1
+			return w
+	return {}
 
 
 ## Exhibits the defence will go after, in order.

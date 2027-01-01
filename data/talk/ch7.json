@@ -399,6 +399,13 @@
     ]
    },
    {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "when": "told_someone",
+    "lines": []
+   },
+   {
     "id": "end7",
     "ask": "It's enough.",
     "when": "told_someone",
@@ -416,6 +423,12 @@
       "narr": true
      }
     ]
+   },
+   {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
    }
   ],
   "fallback": {

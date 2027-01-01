@@ -43,6 +43,8 @@ func topics() -> Array[Dictionary]:
 	if lawyered():
 		return out
 	for t: Dictionary in d.get("topics", []):
+		if t.get("hint", false) and st.flags.has("k_replay"):
+			continue
 		if asked(t["id"]) and not t.get("repeat", false) and not t.get("hint", false) and not t.get("report", false):
 			continue
 		if Rules.check(t.get("when"), st):

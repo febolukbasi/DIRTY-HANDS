@@ -627,6 +627,28 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:stamp",
+      "believe:threat",
+      "believe:clerk",
+      "believe:doctor",
+      "believe:sister",
+      "believe:inside"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want to give it back to whoever it belongs to.",
     "lines": [

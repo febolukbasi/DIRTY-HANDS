@@ -552,6 +552,29 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:register",
+      "believe:fault",
+      "believe:struck",
+      "believe:fell_off",
+      "believe:vail",
+      "believe:rudd",
+      "believe:countess"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want them all down here.",
     "lines": [

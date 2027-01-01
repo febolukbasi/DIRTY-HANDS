@@ -182,6 +182,8 @@ func options(ret: Callable, focus: String = "") -> void:
 	v.add_theme_constant_override("separation", 0)
 	v.add_child(Look.label("Options", 50, "type", Look.PAPER))
 	for o: Array in OPTIONS:
+		if o[0] == "difficulty" and State.replaying():
+			continue
 		var names: Array = ["Off", "On"]
 		var vals: Array = [false, true]
 		if o[2] is Array:
@@ -441,7 +443,30 @@ func files() -> void:
 			break
 	if n == 0:
 		v.add_child(Look.label("Empty. It won't last.", 34, "hand", Look.FADED))
+	if not _closed().is_empty():
+		v.add_child(Look.choice("The bottom drawer. Cases that are over.", 30, drawer, "hand", Look.INK, 800))
 	v.add_child(Look.choice("Not tonight.", 30, _resume, "hand", Look.FADED))
+	Look.grab_first.call_deferred(v)
+
+
+## Chapters stay shut: they lean on everything that came before them.
+func _closed() -> Array:
+	return ([{"id": "house_arrest", "label": "The laundry"}] + (DB.main.get("tray", []) as Array)).filter(func(f: Dictionary) -> bool:
+		return State.data.outcomes.has(f["id"]) and not (f["id"] as String).begins_with("ch"))
+
+
+func drawer() -> void:
+	_page(0.5)
+	back = files
+	var v: VBoxContainer = _column(Vector2.ZERO, 820, true)
+	v.add_child(Look.label("Do one again, the hard way. Rook won't help, the clock's quicker, locks are stiffer, and the judge has heard of me. It changes nothing that's happened.", 28, "hand", Look.INK, 800))
+	for f: Dictionary in _closed():
+		var id: String = f["id"]
+		var done: bool = State.data.flags.get("k_hard_" + id, "") in ["clean", "found", "kept", "saved"]
+		v.add_child(Look.choice(str(f["label"]) + ("   (done, the hard way)" if done else ""), 32, func() -> void:
+			State.begin_replay()
+			game.start_case(id), "hand", Look.INK, 800))
+	v.add_child(Look.choice("Close the drawer.", 30, files, "hand", Look.FADED))
 	Look.grab_first.call_deferred(v)
 
 
@@ -607,11 +632,24 @@ func _exhibits(focus: String) -> void:
 		v.add_child(b)
 		if e["id"] == focus:
 			target = b
-	v.add_child(Look.choice(_word("done", "That's the case, your honour."), 32, func() -> void: _cross(0), "type", Look.INK))
+	v.add_child(Look.choice(_word("done", "That's the case, your honour."), 32, _witness, "type", Look.INK))
 	if target != null:
 		target.grab_focus.call_deferred()
 	else:
 		Look.grab_first.call_deferred(v)
+
+
+## Somebody from an earlier case has written in to say what Silas is like.
+func _witness() -> void:
+	var w: Dictionary = court.witness()
+	if w.is_empty():
+		_cross(0)
+		return
+	back = Callable()
+	var v: VBoxContainer = _court_page("Rook has a letter. It came to the station, and it asks to be read out the next time I do this. It's from %s.\n\n\"%s\"\n\n%s" % [w["who"], w["t"],
+		"She folds it up, and for a moment they all look at me as if I might be worth hearing." if w["good"] else "She reads all of it. She doesn't look at me, and then everybody does."])
+	v.add_child(Look.choice("Go on", 32, _cross.bind(0), "type"))
+	Look.grab_first.call_deferred(v)
 
 
 func _cross(i: int) -> void:

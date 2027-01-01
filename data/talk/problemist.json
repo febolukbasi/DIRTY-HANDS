@@ -640,6 +640,31 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:same",
+      "believe:problems",
+      "believe:average",
+      "believe:master",
+      "believe:count",
+      "believe:barred",
+      "believe:pike",
+      "believe:ilse",
+      "believe:strand"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want them all round that board.",
     "lines": [

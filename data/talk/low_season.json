@@ -527,6 +527,29 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:is_dickie",
+      "believe:prop_man",
+      "believe:wilf_wrote",
+      "believe:wilf_stole",
+      "believe:dickie_wrote",
+      "believe:brake",
+      "believe:spanner"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I'd like to tell it to all of them at once.",
     "lines": [

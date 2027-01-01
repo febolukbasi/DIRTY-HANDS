@@ -567,6 +567,31 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:copy",
+      "believe:real",
+      "believe:show",
+      "believe:hurry",
+      "believe:notice",
+      "believe:fame",
+      "believe:vale",
+      "believe:pell",
+      "believe:plumb"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want them all in that shop.",
     "lines": [

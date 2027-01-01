@@ -624,6 +624,28 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:conductor",
+      "believe:dodger",
+      "believe:coal",
+      "believe:home",
+      "believe:mail",
+      "believe:vicar"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want all of them where I can see them.",
     "lines": [

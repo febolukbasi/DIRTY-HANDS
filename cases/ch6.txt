@@ -139,6 +139,8 @@ inez: I won't write it down. {tell eyes_away} I've got a notebook, and I'm not w
 > choice Make a proper statement. She'll need it for the file.
 inez: Sign there. {tell swallow} That'll be typed up in the morning, in fours.
 silas: I'd signed it before I heard what she'd said. {narr} {do set rook_knows_list; add k_slips 1}
+> ask hint | What would you do? | hint | when: rook_knows_list
+> ask report | This is what I think. | report | when: rook_knows_list
 > ask stage | If she dies, he'll come and look at his handiwork. She could *die*. | when: rook_knows_list; k_told_inez
 inez: Bunny would do it. She'd be thrilled. {tell smile_late} She's been wanting a live one for years.
 inez: An ambulance, a sheet, and a notice in the *Courier*. You'd have to write the notice.

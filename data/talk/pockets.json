@@ -703,6 +703,28 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:clerk",
+      "believe:owners",
+      "believe:pushed",
+      "believe:slipped",
+      "believe:thorne",
+      "believe:nan"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "I want everybody in here, and I want them quiet.",
     "lines": [

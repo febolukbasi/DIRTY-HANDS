@@ -75,6 +75,10 @@ func _menu() -> void:
 	v.add_child(Look.choice("Options", 42, options.bind(_menu), "type", Look.PAPER))
 	v.add_child(Look.choice("How this works", 42, manual.bind(_menu), "type", Look.PAPER))
 	v.add_child(Look.choice("Photograph this", 42, photograph, "type", Look.PAPER))
+	if free and State.replaying():
+		v.add_child(Look.choice("Put this file back, unfinished", 42, go.bind(func() -> void:
+			State.end_replay()
+			game.resume()), "type", Look.PAPER))
 	if free:
 		v.add_child(Look.choice("Save", 42, func() -> void:
 			if State.save_game("manual"):

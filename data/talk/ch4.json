@@ -437,6 +437,29 @@
     ]
    },
    {
+    "id": "hint",
+    "ask": "What would you do?",
+    "hint": true,
+    "lines": []
+   },
+   {
+    "id": "report",
+    "ask": "This is what I think.",
+    "report": true,
+    "lines": [],
+    "when": {
+     "any": [
+      "believe:visit",
+      "believe:quarrel",
+      "believe:framed",
+      "believe:boy",
+      "believe:court",
+      "believe:wires",
+      "believe:pell"
+     ]
+    }
+   },
+   {
     "id": "end",
     "ask": "Let's have the remand.",
     "lines": [
