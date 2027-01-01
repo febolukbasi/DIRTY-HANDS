@@ -622,6 +622,25 @@
     "when": "note:u_oil"
    },
    {
+    "id": "u_x_thumb",
+    "name": "A thumbprint in fixer, on the back of a dead man's watch",
+    "against": [
+     "teague"
+    ],
+    "proves": [
+     "hand"
+    ],
+    "when": "bunny_has_marl",
+    "tainted_when": "act:stole_body",
+    "challenge": {
+     "q": "And how did the deceased get to the mortuary, Mr Crane?",
+     "truth": "\"In the front seat. He had my hat on.\" There's a very long silence, and then the watch is put back in its bag, and the bag is put away.",
+     "lie": "\"By road.\" It's true. Nobody asks which seat.",
+     "caught": "\"By road,\" says the solicitor, \"in your *hat*. A constable has described it to me.\"",
+     "caught_when": "act:caught_with_body"
+    }
+   },
+   {
     "id": "u_x_type",
     "name": "A chipped e, on a machine four people use",
     "against": [

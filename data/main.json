@@ -448,6 +448,10 @@
    "t": "He knew what one moneylender had for supper, and could not afterwards look at a pea."
   },
   {
+   "when": "act:stole_body",
+   "t": "He drove a dead man across Vesper in the front seat, and lent him a hat."
+  },
+  {
    "when": "act:blackmailed",
    "t": "He once made a tram conductress cry over one and ninepence."
   },

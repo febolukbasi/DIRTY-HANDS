@@ -1,22 +1,240 @@
-{"talk":[
-{"say":["inez: You drive like you're being followed.","silas: I drive like I'm being charged for it.","inez: It's the department's petrol."]},
-{"say":["silas: Who lives there? Third floor, green curtain.","inez: How should I know?","silas: A man with a cat and no wife. The saucer's out and the curtain's been shut with a clothes peg."]},
-{"say":["inez: My mother asks after you.","silas: Kindly?","inez: She asks whether you've been arrested."]},
-{"say":["silas: I wrote four hundred and six obituaries. Do you know how many were about somebody's hat?","inez: Go on.","silas: All of them, if you read them right."]},
-{"say":["inez: There's a mint in the glovebox. It's older than my career.","silas: I ate it in March.","inez: ... I was wondering where that went."]},
-{"say":["inez: If I ask you something, will you answer it or will you be funny?","silas: Ask it and we'll both find out.","inez: No. It's gone."]},
-{"say":["silas: That's the corner where the Courier used to be. I had the desk by the window.","inez: Good view?","silas: A wall. You learn a lot from a wall. It was very well informed."]},
-{"say":["inez: You wrote everything down yet?","silas: I write it down when it bothers me.","inez: And if it doesn't bother you?","silas: Then it's probably true."]},
-{"say":["inez: The captain wants this one quick.","silas: The captain wants them all quick.","inez: The captain wants them all *over*. It's different."]},
-{"say":["silas: Do you ever turn your chair round? At home.","inez: It's against the wall.","silas: Good.","inez: It wasn't always."]},
-{"say":["inez: Watch the tram lines.","silas: There aren't any on this street.","inez: I know. I like to see you look."]},
-{"say":["silas: She'd have hated this car.","inez: Your sister?","silas: She said a car was a cupboard with ambitions.","inez: (She doesn't say anything. She turns the heater towards him.)"]},
-{"say":["inez: I read one of yours. The woman with the forty umbrellas.","silas: Thirty-nine. She'd lent me one.","inez: It was good."]},
-{"say":["silas: How's the knee?","inez: I haven't mentioned my knee.","silas: No. You've been not mentioning it since Tuesday."]},
-{"say":["inez: When we get there, let me do the first hello.","silas: What's wrong with my hello?","inez: You do it to their shoes."]},
-{"say":["inez: Somebody left the gas on under an empty pan at the station.","silas: Poole?","inez: He said he was warming the room."]},
-{"say":["silas: Count the lit windows.","inez: Why?","silas: No reason. It's only that somebody in one of them's counting us."]},
-{"say":["inez: Do you ever miss it? The paper.","silas: I miss knowing how it ends before I start.","inez: You still do that."]},
-{"when":"k_wrong_jailed","say":["inez: I went to see them. The one we put away.","silas: And?","inez: They asked if it was raining. I said yes. That was the whole visit."]},
-{"when":"k_wrong_jailed","say":["silas: I could have been wrong about it.","inez: You could have said that at the time."]}
-]}
+{
+ "talk": [
+  {
+   "say": [
+    "inez: You drive like you're being followed.",
+    "silas: I drive like I'm being charged for it.",
+    "inez: It's the department's petrol."
+   ]
+  },
+  {
+   "say": [
+    "silas: Who lives there? Third floor, green curtain.",
+    "inez: How should I know?",
+    "silas: A man with a cat and no wife. The saucer's out and the curtain's been shut with a clothes peg."
+   ]
+  },
+  {
+   "say": [
+    "inez: My mother asks after you.",
+    "silas: Kindly?",
+    "inez: She asks whether you've been arrested."
+   ]
+  },
+  {
+   "say": [
+    "silas: I wrote four hundred and six obituaries. Do you know how many were about somebody's hat?",
+    "inez: Go on.",
+    "silas: All of them, if you read them right."
+   ]
+  },
+  {
+   "say": [
+    "inez: There's a mint in the glovebox. It's older than my career.",
+    "silas: I ate it in March.",
+    "inez: ... I was wondering where that went."
+   ]
+  },
+  {
+   "say": [
+    "inez: If I ask you something, will you answer it or will you be funny?",
+    "silas: Ask it and we'll both find out.",
+    "inez: No. It's gone."
+   ]
+  },
+  {
+   "say": [
+    "silas: That's the corner where the Courier used to be. I had the desk by the window.",
+    "inez: Good view?",
+    "silas: A wall. You learn a lot from a wall. It was very well informed."
+   ]
+  },
+  {
+   "say": [
+    "inez: You wrote everything down yet?",
+    "silas: I write it down when it bothers me.",
+    "inez: And if it doesn't bother you?",
+    "silas: Then it's probably true."
+   ]
+  },
+  {
+   "say": [
+    "inez: The captain wants this one quick.",
+    "silas: The captain wants them all quick.",
+    "inez: The captain wants them all *over*. It's different."
+   ]
+  },
+  {
+   "say": [
+    "silas: Do you ever turn your chair round? At home.",
+    "inez: It's against the wall.",
+    "silas: Good.",
+    "inez: It wasn't always."
+   ]
+  },
+  {
+   "say": [
+    "inez: Watch the tram lines.",
+    "silas: There aren't any on this street.",
+    "inez: I know. I like to see you look."
+   ]
+  },
+  {
+   "say": [
+    "silas: She'd have hated this car.",
+    "inez: Your sister?",
+    "silas: She said a car was a cupboard with ambitions.",
+    "inez: (She doesn't say anything. She turns the heater towards him.)"
+   ]
+  },
+  {
+   "say": [
+    "inez: I read one of yours. The woman with the forty umbrellas.",
+    "silas: Thirty-nine. She'd lent me one.",
+    "inez: It was good."
+   ]
+  },
+  {
+   "say": [
+    "silas: How's the knee?",
+    "inez: I haven't mentioned my knee.",
+    "silas: No. You've been not mentioning it since Tuesday."
+   ]
+  },
+  {
+   "say": [
+    "inez: When we get there, let me do the first hello.",
+    "silas: What's wrong with my hello?",
+    "inez: You do it to their shoes."
+   ]
+  },
+  {
+   "say": [
+    "inez: Somebody left the gas on under an empty pan at the station.",
+    "silas: Poole?",
+    "inez: He said he was warming the room."
+   ]
+  },
+  {
+   "say": [
+    "silas: Count the lit windows.",
+    "inez: Why?",
+    "silas: No reason. It's only that somebody in one of them's counting us."
+   ]
+  },
+  {
+   "say": [
+    "inez: Do you ever miss it? The paper.",
+    "silas: I miss knowing how it ends before I start.",
+    "inez: You still do that."
+   ]
+  },
+  {
+   "when": "k_wrong_jailed",
+   "say": [
+    "inez: I went to see them. The one we put away.",
+    "silas: And?",
+    "inez: They asked if it was raining. I said yes. That was the whole visit."
+   ]
+  },
+  {
+   "when": "k_wrong_jailed",
+   "say": [
+    "silas: I could have been wrong about it.",
+    "inez: You could have said that at the time."
+   ]
+  }
+ ],
+ "rides": {
+  "understudies": {
+   "who": "hollis",
+   "arrive": [
+    "set bunny_has_marl",
+    "time 45"
+   ],
+   "arrived": [
+    "bunny: You've brought him *sitting up*! Nobody ever brings them sitting up!",
+    "bunny: ... There's a thumb on the back of this watch, dear boy. In fixer. Somebody set it and didn't wipe."
+   ],
+   "say": [
+    "silas: You're very quiet, Mr Marl.",
+    "silas: I'd open a window, but you'd only lean out of it.",
+    "silas: I did pawn a watch with you once. I'm not bringing it up to be awkward.",
+    "silas: Nobody's ever let me drive this long without an opinion.",
+    "silas: If you could look a bit more as if you disagreed with me. That's how people will know you're alive."
+   ],
+   "barrier": {
+    "stop": {
+     "say": "Evening, sir. Just a check. There's a pawnbroker missing. ... Is your friend all right?",
+     "pick": [
+      [
+       "He's a waxwork. I'm taking him back to Bevin's.",
+       "wax"
+      ],
+      [
+       "He's drunk. He's my brother-in-law.",
+       "drunk"
+      ],
+      [
+       "He's dead. I'm driving him to the morgue.",
+       "dead"
+      ]
+     ]
+    },
+    "wax": {
+     "say": "Go on! Is he? He's ever so good. ... He's got *hairs* in his ears. May I touch him?",
+     "pick": [
+      [
+       "Please don't. He's not set.",
+       "through"
+      ],
+      [
+       "Of course. Shake hands.",
+       "caught"
+      ]
+     ]
+    },
+    "drunk": {
+     "say": "He's a terrible color, sir. My uncle went that color. Sir? SIR? What's his name?",
+     "pick": [
+      [
+       "Hollis. Don't wake him, he sings.",
+       "caught"
+      ],
+      [
+       "Uncle Bernard. Lean in, if you like. He's been sick in the hat.",
+       "through"
+      ]
+     ]
+    },
+    "dead": {
+     "say": "... Ha! Very good, sir. They said you were funny. No, but really, what's the matter with him?",
+     "pick": [
+      [
+       "He's been dead for nine days and he still won't pay for the petrol.",
+       "through"
+      ],
+      [
+       "I mean it. Feel his hand.",
+       "caught"
+      ]
+     ]
+    },
+    "through": {
+     "say": "Right you are, sir. Mind how you go. Good night, sir. Good night ... sir.",
+     "do": [
+      "act fooled_police"
+     ]
+    },
+    "caught": {
+     "say": "He's cold. He's ever so cold. I'm going to have to blow my whistle, sir, and I'm very sorry, I've never done it before.",
+     "do": [
+      "act caught_with_body public",
+      "add k_standing -1",
+      "time 90"
+     ]
+    }
+   }
+  }
+ }
+}

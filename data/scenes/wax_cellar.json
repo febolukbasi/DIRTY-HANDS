@@ -239,7 +239,26 @@
      "note": "u_suit"
     }
    },
-   "when": "found_marl"
+   "when": [
+    "found_marl",
+    "!marl_gone"
+   ],
+   "acts": [
+    {
+     "label": "Put him over my shoulder, and take him to Bunny in the car",
+     "when": "!bunny_has_marl",
+     "do": [
+      "note u_body",
+      "note u_suit",
+      "act stole_body",
+      "method breakin 1",
+      "set marl_gone",
+      "set riding"
+     ],
+     "say": "He's stiff as a deckchair and about as easy to carry. I sit him up in the passenger seat and put my hat on him. It suits him better than it does me.",
+     "region": "chest"
+    }
+   ]
   }
  ],
  "on_enter": [

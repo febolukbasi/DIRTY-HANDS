@@ -458,6 +458,18 @@ func _way_there(f: Dictionary) -> void:
 	Look.grab_first.call_deferred(v)
 
 
+## Somebody has put his lamp through the car window, and wants an answer.
+func barrier(who: String, n: Dictionary, pick: Callable) -> void:
+	_page(0.0)
+	back = func() -> void: pass
+	var v: VBoxContainer = _column(Vector2(0, 260), 900, true)
+	v.add_child(Look.label(who, 24, "type", Look.FADED))
+	v.add_child(Look.label(n["say"], 32, "type", Look.INK, 880))
+	for p: Array in n["pick"]:
+		v.add_child(Look.choice(p[0], 36, pick.bind(p[1]), "hand", Look.INK, 880))
+	Look.grab_first.call_deferred(v)
+
+
 ## The wireless reports what Silas did, as far as anybody knows.
 func radio() -> void:
 	var st: StateData = State.data

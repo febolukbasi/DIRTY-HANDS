@@ -492,6 +492,37 @@ func road() -> void:
 	ok(g.mode == Game.Mode.DRIVE, "she asks first")
 	await press("touch")
 	await until(func() -> bool: return g.mode == Game.Mode.WALK and State.data.scene_id == "perpetual_bar", "Rook to drive")
+	# A dead man in her seat, and a policeman at the window.
+	g.start_case("understudies")
+	await until(walking, "the waxworks")
+	State.apply(["set found_marl", "act stole_body", "set marl_gone", "set riding"])
+	g.after_change()
+	await until(func() -> bool: return g.mode == Game.Mode.DRIVE and not g.busy, "the ride")
+	rd = g.world.find_children("*", "Road", true, false)[0] as Road
+	ok(rd.rook.data["who"] == "hollis", "he's in the passenger seat")
+	for t: Vector2i in rd.plan.route(rd.plan.from, rd.plan.goal):
+		if g.mode == Game.Mode.DRIVE:
+			rd.drive.car.global_position = rd.plan.centre(t)
+			await frames(6)
+	ok(g.mode == Game.Mode.PAGE, "the checkpoint stops the car")
+	for at: String in ride_ways(rd.ride["barrier"], "stop"):
+		ok(rd.ride["barrier"].has(at), "checkpoint answer leads somewhere: " + at)
+	rd._barrier("wax")
+	rd._barrier("through")
+	ok(g.mode == Game.Mode.DRIVE and State.check("act:fooled_police"), "talked past")
+	rd.drive.car.global_position = rd.plan.centre(rd.plan.goal)
+	await frames(20)
+	await press("touch")
+	await until(func() -> bool: return g.mode == Game.Mode.WALK and State.data.scene_id == "wax_hall", "Bunny")
+	ok(State.data.flags.has("bunny_has_marl") and not State.data.flags.has("riding"), "delivered")
+
+
+func ride_ways(b: Dictionary, at: String) -> Array:
+	var out: Array = []
+	for p: Array in b.get(at, {}).get("pick", []):
+		out.append(p[1])
+		out.append_array(ride_ways(b, p[1]))
+	return out
 
 
 ## Silas's rooms and the station: travel, the wall, the wireless, the tray.

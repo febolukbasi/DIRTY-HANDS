@@ -569,6 +569,30 @@
     ]
    },
    {
+    "id": "bunny_m",
+    "ask": "Can Bunny have a proper look at him?",
+    "when": [
+     "found_marl",
+     "!marl_gone",
+     "!bunny_has_marl"
+    ],
+    "do": [
+     "set bunny_has_marl",
+     "set marl_gone",
+     "note u_body",
+     "note u_suit",
+     "time 150"
+    ],
+    "lines": [
+     {
+      "t": "inez: With a warrant for the cellar, a van, and Mrs Bevin's signature in two places. It'll take half the day.",
+      "tell": "eyes_away"
+     },
+     "silas: And then?",
+     "inez: And then it's *evidence*, Silas, and not a thing that you did. (Half a day later:) Bunny's found a thumb. On the back of the watch, in fixer."
+    ]
+   },
+   {
     "id": "hint",
     "ask": "What would you do?",
     "hint": true,

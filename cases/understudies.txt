@@ -210,6 +210,10 @@ inez: And a pawnbroker called Hollis Marl, who's been reported missing. His sist
 inez: Locked, tidy, and the ledger open on the desk. There's a name in it from this building. R. Teague, forty pounds, against a camera. {jot u_debt}
 > ask suit | What about the clothes?
 inez: Brown suit, decent cloth, sleeves let down by an expert. {jot u_suit} Bunny says the chalk inside the collar smells of orris root, and he said it twice, and looked at me.
+> ask bunny_m | Can Bunny have a proper look at him? | when: found_marl; !marl_gone; !bunny_has_marl | do: set bunny_has_marl; set marl_gone; note u_body; note u_suit; time 150
+inez: With a warrant for the cellar, a van, and Mrs Bevin's signature in two places. {tell eyes_away} It'll take half the day.
+silas: And then?
+inez: And then it's *evidence*, Silas, and not a thing that you did. (Half a day later:) Bunny's found a thumb. On the back of the watch, in fixer.
 > ask hint | What would you do? | hint
 > ask report | This is what I think. | report
 > ask end | Put everybody in front of the tableau.
@@ -239,7 +243,10 @@ Mind the ropes.;;Thirty years in wax.;;Takings are takings.
 @person beddoe Mr Beddoe | tenor_low | clasp
 {"sex":"m","h":1.7,"skin":"#c8a088","age":0.66,"width":0.98,"jaw":1.02,"cheek":1.0,"nose":1.06,"hair":"sides","hair_c":"#b8b2a8","brow_thick":0.5,"iris":"#5a6260","curl":0.4,"outfit":{"kind":"coat","color":"#2e3238","length":0.32,"legs":"#2c2e32","shirt":"#ccc4b0","tie":"#2a3a42","buttons":5}}
 I dust it all, every morning.;;Mind the rope.;;He's somebody's, that's all I say.
-@person hollis Hollis Marl |  | slump sit
+@person nutley Constable Nutley | tenor_soft | clasp
+{"sex":"m","h":1.82,"skin":"#dcae92","age":0.1,"width":0.9,"jaw":0.9,"chin":0.8,"cheek":1.1,"nose":1.2,"ears":1.3,"ruddy":1.2,"hair":"short","hair_c":"#8a6a40","brow_thick":0.4,"iris":"#6a8aa0","outfit":{"kind":"coat","color":"#1e2533","legs":"#1a1e28","shirt":"#1e2533","buttons":5}}
+Evening, sir.;;Is it my buttons?;;I'm only asking.
+@person hollis Hollis Marl |  | slump sit sit_low
 {"sex":"m","h":1.72,"skin":"#bdb0a4","age":0.68,"width":1.06,"jaw":1.06,"cheek":1.0,"nose":1.12,"fat":0.2,"hair":"sides","hair_c":"#9a9288","brow_thick":0.55,"iris":"#55504a","dead":true,"curl":0.5,"outfit":{"kind":"coat","color":"#4a3a28","length":0.34,"legs":"#443626","shirt":"#cfc6ac","tie":"#5a4030"}}
 ...;;...;;...
 @travel
@@ -329,8 +336,9 @@ crate 2.8,0,-3.0 rot=-20
 d_pipes 3.2,0,2.8 rot=-90
 d_mould_shelf -3.3,1.6,1.8 rot=90
 person hollis slump 1.4,-2.0 yaw=14 look_at_player=false head_turn=0,0.08,0
- when found_marl
+ when found_marl; !marl_gone
  head note u_body
+ act chest Put him over my shoulder, and take him to Bunny in the car | when: !bunny_has_marl | do: note u_body; note u_suit; act stole_body; method breakin 1; set marl_gone; set riding | say: He's stiff as a deckchair and about as easy to carry. I sit him up in the passenger seat and put my hat on him. It suits him better than it does me.
  hand_l His watch is on his right wrist. It has stopped, which is the only ordinary thing about any of this.
  chest note u_suit
 @scene darkroom
@@ -419,6 +427,9 @@ x u_x_hypo | Fixer, in the cuticles, and nothing printed | teague | hand | when:
 x u_x_nine | "Nine days," before anybody said nine | teague | hand | when: note:u_nine
 x u_x_sheet | A sheet folded back, and put straight, and folded back | teague | hand | when: note:u_sheet
 x u_x_oil | A padlock oiled this month | teague bevin | hand | when: note:u_oil
+x u_x_thumb | A thumbprint in fixer, on the back of a dead man's watch | teague | hand | when: bunny_has_marl | tainted: act:stole_body
+q And how did the deceased get to the mortuary, Mr Crane? | "In the front seat. He had my hat on." There's a very long silence, and then the watch is put back in its bag, and the bag is put away. | "By road." It's true. Nobody asks which seat. | "By road," says the solicitor, "in your *hat*. A constable has described it to me."
+caught act:caught_with_body
 x u_x_type | A chipped e, on a machine four people use | teague bevin | where | when: note:u_type
 @outcomes
 clean | WAXWORKS PHOTOGRAPHER CHARGED | Mr Rowan Teague has been charged with the murder of Mr Hollis Marl, pawnbroker, whose body was recovered from the cellar of Bevin's Waxworks. The tableau has been withdrawn. Mr Goss has asked for the head to be destroyed and has been told that it is evidence. | At Bevin's he found the man before the museum did. | after: add k_standing 2; set k_found_marl

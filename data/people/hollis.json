@@ -3,7 +3,8 @@
  "voice": "",
  "poses": [
   "slump",
-  "sit"
+  "sit",
+  "sit_low"
  ],
  "look": {
   "sex": "m",

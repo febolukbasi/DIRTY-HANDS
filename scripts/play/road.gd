@@ -17,6 +17,10 @@ var quiet: float = 5.0
 var told: String = ""
 var offered: float = 0.0
 var over: bool = false
+## Somebody who shouldn't be in the passenger seat, and the policeman who'll ask about him.
+var ride: Dictionary = {}
+var crossed: int = 0
+var checked: bool = false
 
 
 ## Lays the streets for the case in hand. The same case always gets the same ones, so a saved game wakes up on them.
@@ -34,12 +38,17 @@ func start(g: Game) -> void:
 	drive.road = self
 	g.world.add_child(drive)
 	drive.start(g, car)
+	var all: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(TALK))
+	if State.data.flags.has("riding"):
+		ride = all["rides"][State.data.case_id]
 	rook = Person.new()
-	rook.setup({"who": "inez", "pose": "sit_low", "at": [0, 0, 0], "look_at_player": true})
+	rook.setup({"who": ride.get("who", "inez"), "pose": "sit_low", "at": [0, 0, 0], "look_at_player": ride.is_empty()})
 	car.add_child(rook)
 	rook.position = Vector3(0.38, 0.1, -0.5)
 	rook.setup_done = true
-	var all: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(TALK))
+	if not ride.is_empty():
+		talk.assign(ride["say"])
+		return
 	for i: int in (all["talk"] as Array).size():
 		if not State.data.flags.has("k_road_%d" % i) and State.check(all["talk"][i].get("when")):
 			lines.append([i, all["talk"][i]["say"]])
@@ -60,6 +69,10 @@ func _process(dt: float) -> void:
 	var t: Vector2i = plan.tile_at(car.global_position)
 	if t != here and plan.ways.has(t):
 		here = t
+		crossed += 1
+		if not ride.is_empty() and not checked and crossed > 2:
+			_barrier("stop")
+			return
 		_direct(car)
 	elif quiet <= 0.0 and not talk.is_empty():
 		var l: String = talk.pop_front()
@@ -97,7 +110,7 @@ func _direct(car: Node3D) -> void:
 					said = _one(["Straight on.", "Keep on."])
 		told = now if now != "on" else then
 	if said != "":
-		_say("inez", said)
+		_say("inez" if ride.is_empty() else "silas", said)
 
 
 func _one(a: Array) -> String:
@@ -108,15 +121,22 @@ func _one(a: Array) -> String:
 func leave() -> void:
 	if over:
 		return
-	if here == plan.goal:
+	if not ride.is_empty() and not checked:
+		_barrier("stop")
+	elif here == plan.goal:
 		arrive()
 	elif offered > 0.0:
-		_say("inez", "Shove over, then.")
+		if ride.is_empty():
+			_say("inez", "Shove over, then.")
 		arrive()
 	else:
 		offered = 6.0
-		_say("inez", "We're not there. Do you want me to drive?")
-		game.hud.hint.text = "[E] again: Rook drives the rest"
+		if ride.is_empty():
+			_say("inez", "We're not there. Do you want me to drive?")
+			game.hud.hint.text = "[E] again: Rook drives the rest"
+		else:
+			_say("silas", "I can't leave him here. I know a short cut.")
+			game.hud.hint.text = "[E] again: take the short cut"
 
 
 func arrive() -> void:
@@ -124,4 +144,28 @@ func arrive() -> void:
 	drive.quit()
 	game.hud.hint.text = ""
 	Sound.play("car_door", -6.0)
-	game.enter(str(DB.cases[State.data.case_id]["start_scene"]))
+	if not ride.is_empty():
+		State.data.flags.erase("riding")
+		State.apply(ride["arrive"])
+	game.enter_saying(str(DB.cases[State.data.case_id]["start_scene"]), ride.get("arrived", []))
+
+
+## A lamp, a wave, and a young constable at the window.
+func _barrier(at: String) -> void:
+	var n: Dictionary = ride["barrier"][at]
+	if not checked:
+		checked = true
+		drive.speed = 0.0
+		var pc: Person = Person.new()
+		pc.setup({"who": "nutley", "pose": "clasp", "at": [0, 0, 0], "look_at_player": true})
+		drive.car.add_child(pc)
+		pc.position = Vector3(-1.5, 0.0, 0.15)
+		pc.rotation.y = deg_to_rad(100.0)
+	State.apply(n.get("do", []))
+	if n.has("pick"):
+		game.set_mode(Game.Mode.PAGE)
+		game.pages.barrier(DB.person_name("nutley"), n, _barrier)
+	else:
+		game.pages.close()
+		game.set_mode(Game.Mode.DRIVE)
+		_say("nutley", n["say"])

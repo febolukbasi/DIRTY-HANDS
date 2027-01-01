@@ -269,6 +269,9 @@ func _events() -> void:
 			return
 		st().flags["deadline_done"] = true
 		State.apply(dl["do"])
+	if st().flags.has("riding") and st().scene_id != Road.SCENE and mode == Mode.WALK and not busy:
+		enter(Road.SCENE)
+		return
 	if st().pending_case != "" and not ending and mode in [Mode.WALK, Mode.HOLD, Mode.WORK]:
 		var n: String = st().pending_case
 		st().pending_case = ""
@@ -536,6 +539,11 @@ func record(d: Dictionary) -> void:
 func say_raw(line: String) -> void:
 	var i: int = line.find(": ")
 	hud.say(line.substr(0, i), line.substr(i + 2))
+
+
+func enter_saying(scene: String, lines: Array) -> void:
+	await enter(scene)
+	run_lines(lines)
 
 
 func run_lines(lines: Array) -> void:

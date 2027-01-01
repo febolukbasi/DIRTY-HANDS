@@ -142,7 +142,7 @@ Every smaller case got a second round of questions on 1 Jan (about ten each): wh
 
 
 ## Missing from the brief (found 1 Jan, in build order)
-- [ ] Steal a body, drive it in the passenger seat, talk past a checkpoint (the road: `scripts/play/road.gd`)
+- [x] (understudies) Steal a body, drive it in the passenger seat, talk past a checkpoint (the road: `scripts/play/road.gd`)
 - [x] Search a stomach for a swallowed key (paid_in_full)
 - [x] Impersonate a priest (regrets)
 - [x] Blackmail somebody (pockets)

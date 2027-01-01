@@ -1,0 +1,36 @@
+{
+ "name": "Constable Nutley",
+ "voice": "tenor_soft",
+ "poses": [
+  "clasp"
+ ],
+ "look": {
+  "sex": "m",
+  "h": 1.82,
+  "skin": "#dcae92",
+  "age": 0.1,
+  "width": 0.9,
+  "jaw": 0.9,
+  "chin": 0.8,
+  "cheek": 1.1,
+  "nose": 1.2,
+  "ears": 1.3,
+  "ruddy": 1.2,
+  "hair": "short",
+  "hair_c": "#8a6a40",
+  "brow_thick": 0.4,
+  "iris": "#6a8aa0",
+  "outfit": {
+   "kind": "coat",
+   "color": "#1e2533",
+   "legs": "#1a1e28",
+   "shirt": "#1e2533",
+   "buttons": 5
+  }
+ },
+ "noticed": [
+  "Evening, sir.",
+  "Is it my buttons?",
+  "I'm only asking."
+ ]
+}
