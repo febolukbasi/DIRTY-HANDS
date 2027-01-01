@@ -145,12 +145,14 @@ func _verb(text: String, f: Callable) -> void:
 
 
 func _result(d: Dictionary) -> void:
-	if d.has("say") and d.has("note"):
-		State.data.write_note(d["note"])
+	if d.has("say"):
 		game.hud.say("silas", d["say"])
-		game.hud.write(DB.note_text(d["note"]))
+	if d.has("note"):
+		if State.data.write_note(d["note"]):
+			game.hud.write(DB.note_text(d["note"]))
+		elif not d.has("say"):
+			game.hud.say("silas", "I've got that already.")
 	elif d.has("say"):
-		game.hud.say("silas", d["say"])
 		State.data.jot(d["say"])
 	State.apply(d.get("do", []))
 	game.after_change()

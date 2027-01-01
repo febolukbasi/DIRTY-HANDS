@@ -295,7 +295,7 @@ bentwood_chair -0.75,0,0.55 rot=195 id=chair
  fixed
  look It's a garden chair. It matches hers. It's the most ordinary thing in the world, and I've got to hold on to the door.
  d 0,0.46,0,0.24 note ec_square
- d 0,0.8,0.1,0.3 note ec_chair
+ d 0,0.8,-0.22,0.3 note ec_chair
  d 0,0.05,0.2,0.28 note ec_feet
 floor_dots -0.62,0.004,0.18 id=dots aim=true
  name Spilt soil

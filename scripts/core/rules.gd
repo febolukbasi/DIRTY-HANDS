@@ -95,7 +95,9 @@ static func apply(effects: Variant, st: StateData) -> void:
 			"set": st.flags[p[1]] = true
 			"clear": st.flags.erase(p[1])
 			"add": st.vars[p[1]] = st.num(p[1]) + (p[2].to_float() if p.size() > 2 else 1.0)
-			"note": st.write_note(p[1])
+			"note":
+				if st.write_note(p[1]):
+					st.cue.emit("note:" + p[1])
 			"item": st.items[p[1]] = p[2] if p.size() > 2 else "clean"
 			"taint": if st.items.has(p[1]): st.items[p[1]] = "tainted"
 			"drop": st.items.erase(p[1])

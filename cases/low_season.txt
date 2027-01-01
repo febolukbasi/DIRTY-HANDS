@@ -293,9 +293,13 @@ lamp 2.8,1.7,-1.6 e=1.8
 workbench -1.2,0,-2.2 id=bench
  name Dickie's bench
  fixed
- look Everything has its outline painted on the wall behind it. One outline's empty.
+ look It's tidier than he was. All his tools are up on a board, next to the window.
  d 0,0.86,0.2,0.4 note l_hand
- d 0,1.4,-0.2,0.5 note l_spanner
+shadow_board 0,1.5,-2.685 id=board
+ name Dickie's tool board
+ fixed
+ look Every tool has its outline painted behind it.
+ d 0.24,-0.08,0.03,0.2 note l_spanner
 paper_sheet -0.8,0.862,-2.1 rot=14 id=chit
  name A chit on a nail
  look One brake rod, car three, nineteen shillings. URGENT, underlined by a gentle person.

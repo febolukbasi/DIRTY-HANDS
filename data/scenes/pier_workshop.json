@@ -134,7 +134,7 @@
    "x": {
     "name": "Dickie's bench",
     "fixed": true,
-    "look": "Everything has its outline painted on the wall behind it. One outline's empty.",
+    "look": "It's tidier than he was. All his tools are up on a board, next to the window.",
     "details": [
      {
       "at": [
@@ -144,14 +144,30 @@
       ],
       "r": 0.4,
       "note": "l_hand"
-     },
+     }
+    ]
+   }
+  },
+  {
+   "m": "shadow_board",
+   "at": [
+    0.0,
+    1.5,
+    -2.685
+   ],
+   "id": "board",
+   "x": {
+    "name": "Dickie's tool board",
+    "fixed": true,
+    "look": "Every tool has its outline painted behind it.",
+    "details": [
      {
       "at": [
-       0.0,
-       1.4,
-       -0.2
+       0.24,
+       -0.08,
+       0.03
       ],
-      "r": 0.5,
+      "r": 0.2,
       "note": "l_spanner"
      }
     ]

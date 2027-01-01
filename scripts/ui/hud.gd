@@ -26,6 +26,7 @@ var cursor: Vector2 = Vector2.ZERO
 var timer: float = 0.0
 var reveal: float = 0.0
 var scribble_t: float = 0.0
+var scribble_for: float = 3.4
 
 
 func _ready() -> void:
@@ -152,10 +153,18 @@ func hush() -> void:
 	timer = 0.0
 
 
+var wrote_at: int = -1
+
+
 func write(text: String) -> void:
+	# Two things found at once share the page.
+	if Engine.get_process_frames() == wrote_at and scribble_label.text != text:
+		text = scribble_label.text + "\n" + text
+	wrote_at = Engine.get_process_frames()
 	scribble_label.text = text
 	scribble.reset_size()
-	scribble_t = 3.4
+	scribble_for = maxf(3.4, text.length() / 18.0)
+	scribble_t = scribble_for
 	wrote.emit()
 	Sound.play("scribble", -8.0)
 
@@ -177,7 +186,7 @@ func _process(dt: float) -> void:
 	bars[1].size = Vector2(dot.size.x, vh * 0.105 * bar_amt)
 	bars[1].position.y = vh - bars[1].size.y
 	scribble_t -= real
-	var a: float = clampf(minf(scribble_t * 2.0, (3.4 - scribble_t) * 5.0), 0.0, 1.0)
+	var a: float = clampf(minf(scribble_t * 2.0, (scribble_for - scribble_t) * 5.0), 0.0, 1.0)
 	scribble.modulate.a = a
 	scribble.position = Vector2(46, dot.size.y - scribble.size.y - 50 + (1.0 - a) * 40)
 

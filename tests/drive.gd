@@ -426,6 +426,43 @@ func reach() -> void:
 			if not await _can_aim(p):
 				bad.append(id)
 		ok(bad.is_empty(), "%s: %d things, unreachable: %s" % [sc, n, bad])
+		# Opening or smelling something writes down what's in it, and shows it: through the buttons, as a player would.
+		g.player.set_physics_process(true)
+		var mute: Array = []
+		for id: String in g.builder.props:
+			for k: String in ["open", "smell"]:
+				var p: Prop = g.builder.props[id]
+				var o: Dictionary = p.info.get(k, {})
+				var finds: Array = ([o["note"]] if o.has("note") else []) + (o.get("do", []) as Array).filter(func(e: String) -> bool: return e.begins_with("note ")).map(func(e: String) -> String: return e.substr(5))
+				if finds.is_empty():
+					continue
+				State.data.begin_case(_home_of(finds[0]), DB.cases[_home_of(finds[0])])
+				g._connect()
+				g.hands.pick(p)
+				await click(g.hands.list, o.get("label", "Open it" if k == "open" else "Smell it"))
+				if not finds.all(func(n: String) -> bool: return State.data.notes.has(n) and DB.note_text(n) != "" and DB.note_text(n) in g.hud.scribble_label.text):
+					mute.append([id, k])
+				g.hands.drop()
+				await until(walking, "putting it back")
+		ok(mute.is_empty(), "%s: opened, and nothing to show for it: %s" % [sc, mute])
+		# Every spot that means something is on the thing itself, where a finger can land, and isn't hidden behind another.
+		var lost: Array = []
+		for id: String in g.builder.props:
+			var p: Prop = g.builder.props[id]
+			var inv: Transform3D = p.model.global_transform.affine_inverse()
+			for d: Dictionary in p.info.get("details", []):
+				if d.has("note") and Rules.check(d.get("when"), State.data) and not _touches(p, inv, d):
+					lost.append([id, d["note"]])
+		ok(lost.is_empty(), "%s: clues with nowhere to point: %s" % [sc, lost])
+		# And what there is to see about people can be seen: their shoes aren't behind a counter.
+		g.player.set_physics_process(false)
+		var unseen: Array = []
+		for who: String in g.builder.people:
+			var p: Person = g.builder.people[who]
+			for k: String in p.data.get("details", {}):
+				if p.data["details"][k].has("note") and p.visible and not _can_see(p, k):
+					unseen.append([who, k, p.data["details"][k]["note"]])
+		ok(unseen.is_empty(), "%s: can't be seen on them: %s" % [sc, unseen])
 		# People, and things that only turn up later: somewhere to stand beside each.
 		var cut: Array = []
 		for p: Dictionary in DB.scenes[sc]["people"] + DB.scenes[sc]["props"].filter(func(x: Dictionary) -> bool: return x.has("x") and not x.has("far")):
@@ -890,6 +927,50 @@ func staged(c: Dictionary) -> void:
 		await click(g.pages.body, "Show me")
 		await until(walking, "a staged theory", 9000)
 		ok(State.data.flags.has("recon_fits") == right, "staged, it fits: %s" % right)
+
+
+func _can_see(p: Person, k: String) -> bool:
+	for c: Vector2i in floor_map:
+		var at: Vector3 = Vector3(c.x * STEP, floor_map[c], c.y * STEP)
+		if Vector2(at.x - p.global_position.x, at.z - p.global_position.z).length() > 1.85:
+			continue
+		for eye: float in [Player.EYE, 0.94]:
+			g.player.global_position = at
+			g.player.cam.global_position = at + Vector3.UP * eye
+			g.player.cam.look_at(p.region_point(k) + Vector3(0.0005, 0, 0.0003))
+			var a: Dictionary = g.aimed()
+			if a.get("person") == p and a.get("region") == k:
+				return true
+	return false
+
+
+func _touches(p: Prop, inv: Transform3D, d: Dictionary) -> bool:
+	var c: Vector3 = Builder.v3(d["at"])
+	for m: Node in p.model.find_children("*", "MeshInstance3D", true, false):
+		var mi: MeshInstance3D = m as MeshInstance3D
+		var t: Transform3D = inv * mi.global_transform
+		var f: PackedVector3Array = mi.mesh.get_faces()
+		for i: int in range(0, f.size(), 3):
+			var a: Vector3 = t * f[i]
+			var b: Vector3 = t * f[i + 1]
+			var e: Vector3 = t * f[i + 2]
+			# The nearest point of each face, and a few round it.
+			var near: Vector3 = Plane(a, b, e).project(c)
+			if Geometry3D.ray_intersects_triangle(near + (b - a).cross(e - a).normalized() * 0.01, -(b - a).cross(e - a).normalized(), a, b, e) == null:
+				near = Geometry3D.get_closest_point_to_segment(c, a, b)
+				for q: Vector3 in [Geometry3D.get_closest_point_to_segment(c, b, e), Geometry3D.get_closest_point_to_segment(c, e, a)]:
+					near = q if q.distance_to(c) < near.distance_to(c) else near
+			for q: Vector3 in [near, a, b, e, (a + b + e) / 3.0, near.lerp((a + b + e) / 3.0, 0.3)]:
+				if q.distance_to(c) < float(d["r"]) and p.detail_at(q, State.data) == d:
+					return true
+	return false
+
+
+func _home_of(note: String) -> String:
+	for c: String in DB.cases:
+		if (DB.cases[c].get("notes", {}) as Dictionary).has(note):
+			return c
+	return State.data.case_id
 
 
 func _belongs(s: String, id: String) -> bool:

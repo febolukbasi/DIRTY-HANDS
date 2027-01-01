@@ -179,7 +179,7 @@ func opens() -> void:
 		for p: Dictionary in DB.scenes[sc]["props"]:
 			var o: Dictionary = (p.get("x", {}) as Dictionary).get("open", {})
 			if not o.is_empty():
-				ok(o.has("say") or o.has("note") or JSON.stringify(o.get("do", [])).contains("goto "), "%s: %s has something in it" % [sc, p.get("id", p["m"])])
+				ok(o.has("say") or o.has("note") or (o.get("do", []) as Array).any(func(e: String) -> bool: return e.begins_with("goto ") or e.begins_with("note ")), "%s: %s has something in it" % [sc, p.get("id", p["m"])])
 
 
 func saves() -> void:

@@ -1235,6 +1235,17 @@ def d_cruet(m): m.lathe('glass_green',[(0,0),(.028,0),(.03,.11),(.012,.15),(.012
 @model
 def d_tools(m): m.tube('steel',[(-.1,.02,.006),(.02,.03,.006)],.005,7).tube('enamel_red',[(.02,.03,.009),(.1,.036,.009)],.011,9).box('steel',-.03,-.05,.001,.17,.022,.006,.002,rz=12).cyl('steel',.09,-.05,0,.016,.012,seg=6).cyl('steel',.06,-.075,0,.012,.01,seg=6)
 @model
+def shadow_board(m):
+    """Tools on a wall board, each over its own painted outline. One's gone: a spanner."""
+    m.box('wood_pale',0,-.012,-.36,.8,.022,.72,.004)
+    def spanner(mat,x,z,k,y,t): m.box(mat,x,y,z-.15*k,.034*k,t,.3*k,.004); [m.box(mat,x+s*.022*k,y,z+e*.17*k-.03*k,.026*k,t,.06*k,.004) for e in(-1,1) for s in(-1,1)]; [m.box(mat,x,y,z+e*.14*k-.016*k,.06*k,t,.03*k,.004) for e in(-1,1)]
+    def hammer(mat,x,z,k,y,t): m.box(mat if mat!='steel' else 'wood_mid',x,y,z-.15*k,.026*k,t,.27*k,.005).box(mat,x,y,z+.11*k,.13*k,t,.045*k,.005)
+    def driver(mat,x,z,k,y,t): m.box(mat if mat!='steel' else 'enamel_red',x,y,z+.01,.032*k,t,.11*k,.008).box(mat,x,y,z-.13*k,.011*k,t,.15*k,.002)
+    for f,x,z,k in((hammer,-.28,.14,1),(spanner,-.1,.14,.8),(driver,.05,.16,1),(driver,.14,.16,.9),(hammer,-.27,-.18,.8),(driver,-.1,-.16,1.1)):
+        f('enamel_white',x,z,k*1.09,-.0245,.003); f('steel',x,z,k,-.034,.014)
+    spanner('enamel_white',.24,-.08,1.3,-.0245,.003)
+    m.cyl('steel',.24,-.026,.13,.004,.03,ax='y',seg=8)
+@model
 def d_oilcan(m): m.lathe('copper_tin',[(0,0),(.05,0),(.052,.05),(.014,.1),(0,.1)],seg=20).tube('copper_tin',[(0,0,.095),(.02,0,.14),(.1,0,.2)],[.008,.006,.002],8)
 @model
 def d_brushes(m): m.lathe('steel',[(0,0),(.036,0),(.036,.1),(.032,.1),(.032,.006),(0,.006)],seg=18); [m.tube('wood_pale',[(0,0,.02),(math.cos(a)*.03,math.sin(a)*.03,.19)],.004,6).lathe('biscuit',[(0,0),(.007,0),(.009,.02),(0,.036)],math.cos(a)*.03,math.sin(a)*.03,.185,seg=8) for a in(.2,1.7,3,4.6)]

@@ -303,7 +303,7 @@ cistern_x 0.4,0,-0.6 rot=14 id=tank
  name The cistern
  fixed
  look Six feet of iron tank, with the lid up and the water pumped out. There's two years of silt in the bottom of it and a shape in the silt where he was.
- d 0,0.9,0.3,0.4 note m_knight
+ d 0,0.12,0,0.7 note m_knight
  smell Cold iron and old water. It's the cleanest-smelling bad place I've ever stood in.
 slab_table 1.4,0,1.6 rot=-20 id=slab
  name The Board's trestle

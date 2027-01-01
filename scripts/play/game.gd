@@ -229,6 +229,8 @@ func _warm() -> void:
 
 
 func _on_cue(c: String) -> void:
+	if c.begins_with("note:") and not busy:
+		hud.write(DB.note_text(c.substr(5)))
 	match c:
 		"unlocked": Sound.play("lock_open")
 		"hatch_lift": hands.lift_hatch()
