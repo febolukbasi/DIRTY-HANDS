@@ -337,7 +337,7 @@ dust_sheet 1.4,0,-2.0 rot=-10 id=sheet
  name A dust sheet, over something
  look Museum linen, folded back at the corner and put straight again. More than once. You can see where the folds have crossed.
  d 0,0.3,0,0.4 note u_sheet
- use Take it off | when: !found_marl | do: set found_marl; set k_found_marl; time 2 | sound: cloth | say: Hollis Marl, nine days dead, in a brown suit, in the cold, behind the blanks. Somebody has been coming down to look at him, and somebody has been very careful with the sheet.
+ use Take it off | when: !found_marl | do: set found_marl; set k_found_marl; time 2 | sound: page | say: Hollis Marl, nine days dead, in a brown suit, in the cold, behind the blanks. Somebody has been coming down to look at him, and somebody has been very careful with the sheet.
 padlock_x 0.4,1.2,-3.9 id=padlock
  name The padlock
  look Oiled this month. There's a run of it on the whitewash under the hasp, and nothing else in this building has been oiled since the war.
@@ -362,7 +362,7 @@ spawn -1.0,2.0,-15
 enter silas: Red light, four trays, and a smell that gets into your mouth. A careful man works here, and he has been working very hard at nothing.
 env sky=#3a2a2a ambient=#6a3a34 ambient_energy=0.5 fog=0.015 fog_color=#6a3630 exposure=1.05
 room 0,0 4.6x5.0 h=2.8 wall=char floor=tile_floor ceil=char
-open s 0.9 fill=door id=d_door
+open s -1.5 fill=door id=d_door
  name The darkroom door
  travel Go
 lamp 0,2.4,0 e=2.6 r=7 c=#ff6a5a

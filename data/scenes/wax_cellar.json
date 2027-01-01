@@ -159,7 +159,7 @@
       "set k_found_marl",
       "time 2"
      ],
-     "sound": "cloth",
+     "sound": "page",
      "say": "silas: Hollis Marl, nine days dead, in a brown suit, in the cold, behind the blanks. Somebody has been coming down to look at him, and somebody has been very careful with the sheet.",
      "show_when": "!found_marl"
     }

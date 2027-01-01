@@ -433,7 +433,7 @@
   "cold_hum"
  ],
  "music": "urgent",
- "floor_sound": "tile",
+ "floor_sound": "stone",
  "spawn": {
   "at": [
    2.9,

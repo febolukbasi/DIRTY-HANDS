@@ -941,6 +941,63 @@ func staged(c: Dictionary) -> void:
 		ok(State.data.flags.has("recon_fits") == right, "staged, it fits: %s" % right)
 
 
+## Presses every button that does something to the world, and checks that it does. Conditions are lifted: the rules are tested elsewhere.
+func uses() -> void:
+	var n: int = 0
+	for sc: String in DB.scenes:
+		var ids: Array = []
+		var at: String = ""
+		for p: Dictionary in DB.scenes[sc]["props"]:
+			var u: Dictionary = (p.get("x", {}) as Dictionary).get("use", {})
+			if u.has("do") and p.get("id", "") != "":
+				ids.append(p["id"])
+		for id: String in ids:
+			var owner_: String = "house_arrest"
+			for c: String in DB.cases:
+				var mine: Dictionary = DB.cases[c]
+				var use: Dictionary = (DB.scenes[sc]["props"] as Array).filter(func(x: Dictionary) -> bool: return x.get("id", "") == id)[0]["x"]["use"]
+				var ends: Array = (use["do"] as Array).filter(func(e: String) -> bool: return e.begins_with("outcome "))
+				if (ends.is_empty() and ('goto %s"' % sc in JSON.stringify(mine) or mine["start_scene"] == sc)) or (not ends.is_empty() and (mine["outcomes"] as Dictionary).has(ends[0].substr(8)) and _belongs(sc, c)):
+					owner_ = c
+			State.new_game()
+			State.data.begin_case(owner_, DB.cases[owner_])
+			g._connect()
+			g.pages.close()
+			g.ending = false
+			g.enter(sc)
+			await until(walking, sc)
+			var p: Prop = g.builder.props[id]
+			var u: Dictionary = p.info["use"].duplicate()
+			var was: Dictionary = p.info
+			p.info = p.info.duplicate()
+			p.info["use"] = u
+			u.erase("when")
+			u.erase("show_when")
+			p.visible = true
+			at = "%s: %s: \"%s\"" % [sc, id, u["label"]]
+			g.hands.pick(p)
+			await frames(2)
+			await click(g.hands.list, u["label"])
+			n += 1
+			for e: String in u["do"]:
+				var w: PackedStringArray = e.split(" ")
+				match w[0]:
+					"set": ok_quiet(State.data.flags.has(w[1]), at + " does " + e)
+					"act": ok_quiet(State.data.acts.has(w[1]), at + " does " + e)
+					"note": ok_quiet(State.data.notes.has(w[1]), at + " does " + e)
+					"goto": await until(func() -> bool: return State.data.scene_id == w[1] and (walking() or g.mode == Game.Mode.DRIVE), at + " goes there")
+					"outcome":
+						if (DB.cases[owner_]["outcomes"] as Dictionary).has(w[1]):
+							await until(func() -> bool: return g.pages.root.visible and not buttons(g.pages.body).is_empty(), at + " ends it")
+							ok_quiet(State.data.outcome == w[1], at + " ends it as " + w[1])
+			if g.hands.held != null:
+				g.hands.drop()
+			if is_instance_valid(p):
+				p.info = was
+			await frames(2)
+	ok(n > 20, "pressed %d buttons" % n)
+
+
 func _can_see(p: Person, k: String) -> bool:
 	for c: Vector2i in floor_map:
 		var at: Vector3 = Vector3(c.x * STEP, floor_map[c], c.y * STEP)

@@ -202,7 +202,7 @@ I'm minuting this.;;Twenty-two years, and nobody has ever seconded me first time
 name Sorrel's, the kitchen
 ambience boiler cold_hum
 music urgent
-floor_sound tile
+floor_sound stone
 spawn 2.9,1.9,55
 from vane_room -3.2,1.4,-60
 enter silas: Every lamp on, every pan still warm, and nobody shouting. A kitchen with nobody shouting in it is the loneliest room there is.
