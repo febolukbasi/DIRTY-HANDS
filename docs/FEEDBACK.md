@@ -44,7 +44,7 @@ Verdict: "it's good, but it's not something I'd want to play currently", "not re
 - **D3. What am I doing?** A current task in the notebook, and on a key press ("Find out about Mr Lisle for the notice"). It states the job, never the clue, so the rule against pointing at evidence stands.
 
 ### E. Taste
-- **E1. "The water that's flowing" is really annoying.** Not sure which they mean: the drops running down the main menu, the drops on the windows, or the sound of rain. **Ask.** Until then: still drops on the menu, fewer and slower on windows, quieter rain, and a switch for each.
+- **E1. "The water that's flowing" is really annoying.** Confirmed by the player: the drops running down the main menu. Take them out and keep the blurred street lights, still (`assets/shaders`, the title's window shader). Leave the rain on windows in the rooms and the rain sound as they are.
 - **E2. Voices are "just a robot", Silas too.** They're built from tones, not speech. Options: (a) off by default, with soft text sounds instead; (b) real generated speech from a free, properly licensed voice model, a different voice per person, made here and shipped as files. The game already plays a recording if there is one (`sound.gd` `voice`). (b) is what would fix it, but it needs a download site allowed, and may add a lot to the game's size. Until then do (a).
 
 ## Ideas of my own, for the same problem
